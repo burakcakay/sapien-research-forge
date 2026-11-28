@@ -1,0 +1,264 @@
+{
+  "schema_version": "1.0",
+  "record_id": "DISCRIMINATOR-QUOTIENT-INTAKE-2026-11-28",
+  "date": "2026-11-28",
+  "comparison": {
+    "repository": "burakcakay/sapien-research-forge",
+    "base_branch": "main",
+    "open_prs_checked": [
+      7,
+      8,
+      14,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "scope": "Main tree and open PR metadata/changed filenames inspected, with #22 and #23 intake patches read. Additive mathematical and synthetic experimental records only; no originality claim."
+  },
+  "sources": [
+    {
+      "id": "XD",
+      "artifact": "Xi-Discriminator-Pilot-v0.1.zip",
+      "sha256": "46c607018075296118de32d2ede8b96b6bb2c5af6bd1b5c4c184b174adf00c48",
+      "members": [
+        "REPORT.md",
+        "pilot.py",
+        "verify_pilot.py",
+        "inputs.jsonl",
+        "raw_results.jsonl",
+        "run_manifest.json",
+        "g3_summary.txt"
+      ],
+      "verification": "Archive read and supplied verifier executed on frozen inputs and results in temporary directory. Input digest checked by verifier; no complete archive manifest claimed."
+    },
+    {
+      "id": "FQ",
+      "artifact": "QLANG_functional_quotient_pilot.zip",
+      "sha256": "d5196514af296d8b54316d7feb00aeceed29777f5e3fe6564ac31765440f93bd",
+      "members": [
+        "README.md",
+        "verify.py",
+        "results.json",
+        "SHA256SUMS.json"
+      ],
+      "manifest_matched": 3,
+      "manifest_total": 3
+    },
+    {
+      "id": "CF",
+      "artifact": "ILORA_Q-LANG_0.2.46.zip",
+      "sha256": "b92e1d035616979ed1199c35600121513d643981c43b32c3a4ab993e89b0c119",
+      "members": [
+        "VERIFIERS/FiberDistance.lean",
+        "EVIDENCE/two-batch-contact/geometry.json",
+        "EVIDENCE/registration-contact/packet-orbit.json",
+        "PAKET_SHA256.json"
+      ],
+      "manifest_matched": 50,
+      "manifest_total": 50,
+      "scope": "Only mathematical coding geometry abstracted; private orchestration and interaction evidence excluded."
+    }
+  ],
+  "records": [
+    {
+      "id": "XI-DISCRIMINATOR-T1-T4",
+      "source_ids": [
+        "XD"
+      ],
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "claim": "For finite hypotheses, fixed deterministic noiseless binary observations of positive costs, and a binary target Q, a fixed observation set suffices iff it separates every pair with distinct Q labels. Minimum cost is weighted set cover on these pairs. Adaptive minimax value obeys V(S)=min_o[c(o)+max_y V(S intersect o^{-1}(y))] over splitting observations; homogeneous blocks have value zero, and unsplittable mixed blocks are impossible. Within a single adaptive block, a costlier observation with the same unordered partition is dominated. This does not imply global dominance in a fixed experiment set.",
+      "verification": "Source arguments inspected; finite replay below. No formal proof certificate, literature priority, or general intelligence claim."
+    },
+    {
+      "id": "XI-DISCRIMINATOR-SPARSE-ADDRESS-WITNESS",
+      "source_ids": [
+        "XD"
+      ],
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "claim": "Let k>=1, D=2^k, Q(a,x)=x[a]. Observations are the k address and D data coordinates with unit cost, plus only constants or equal/complement aliases. A domain containing (a,0),(a,e_a) for every address a and (2^j,e_0) for j=0,...,k-1 has fixed optimum k+D and adaptive minimax optimum k+1. For fixed observations each of k+D coordinates has an opposing-label witness pair differing only in that coordinate (up to aliases). Along a path on an all-zero input that reads t address bits, D/2^t compatible one-hot alternatives require distinct data reads, hence at least t+2^(k-t)>=k+1 queries. Any row-deleted child retaining these 2D+k witnesses inherits the bounds if observations, labels and costs remain calibrated. Loss of witnesses invalidates the certificate, not necessarily the optimum.",
+      "scope": "Classical addressing function; contribution is a sparse transferable certificate under explicitly scoped deletions, not a novelty claim.",
+      "verification": "Proof candidate read, sample plans and optimality replayed in bounded panel; no formal theorem verification."
+    },
+    {
+      "id": "XI-DISCRIMINATOR-PILOT-V01",
+      "source_ids": [
+        "XD"
+      ],
+      "status": "NUMERICAL",
+      "fresh_verification": {
+        "exit_code": 0,
+        "optimality_cases": 14,
+        "plans_or_impossibility_witnesses": 56,
+        "method": "Executed supplied verify_pilot.py against frozen inputs/results; verifier uses shared task representation and separately implemented bounded lower-cost search. Not a new full benchmark or independent implementation."
+      },
+      "source_reported": {
+        "test_tasks": 11,
+        "solvable": 10,
+        "adaptive_strictly_better": 8,
+        "adaptive_equal": 2,
+        "fixed_adaptive_cost_pairs": {
+          "full_k2": [
+            6,
+            3
+          ],
+          "full_k3": [
+            11,
+            4
+          ],
+          "sparse_k3": [
+            11,
+            4
+          ],
+          "no_address_witness_k2": [
+            4,
+            3
+          ],
+          "locked": [
+            1,
+            1
+          ],
+          "cost_drift": [
+            13,
+            10
+          ],
+          "joint_observation": [
+            1,
+            1
+          ],
+          "missing_channel": [
+            "IMPOSSIBLE",
+            "IMPOSSIBLE"
+          ]
+        },
+        "solution_cpu_ms": {
+          "B0": 673.998,
+          "B1": 1134.438,
+          "B2": 11.712,
+          "B3": 13.764
+        },
+        "G3": {
+          "parent_rows": 2048,
+          "witness_rows": 19,
+          "valid_updates": 12,
+          "rejected_updates": 2,
+          "setup_ms": 3.0127,
+          "warm_total_ms": 0.26528,
+          "rederive_total_ms": 29.82295
+        }
+      },
+      "limitations": "Source timing numbers not rerun. Synthetic fixed stress categories, not blind external test. B3 slower than B2 with no candidate savings on this panel. G3 savings assume verified deletion delta and omit provenance establishment, fallback, and audit costs. Discovery cost not fully accounted. No general acceleration or cognition claim."
+    },
+    {
+      "id": "QLANG-FUNCTIONAL-QUOTIENT-AFFINE",
+      "source_ids": [
+        "FQ"
+      ],
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "claim": "For a finite-dimensional affine system x'=A_a x+b_a over a finite field and linear outputs Qx, with all states allowed and fixed action/query sets, let W be the smallest row space containing rows(Q) and closed under right multiplication by every A_a. For basis matrix B of W, Q=DB and BA_a=R_a B. Then z=Bx gives exact outputs Dz and updates z'=R_a z+B b_a. Two initial states agree on every finite action-word output iff their difference lies in ker B: affine offsets cancel and the rows generated by action words span W. Thus the behavioral equivalence partition has |F|^rank(B) classes. New queries or actions can refine the quotient and make previously discarded distinctions indispensable.",
+      "scope": "Classical finite-field observability / behavioral quotient; no general neural compression, new mathematical priority or recovery of omitted state.",
+      "verification": "Source construction and finite-state oracle replay below; no formal proof assistant or independent human review."
+    },
+    {
+      "id": "QLANG-FUNCTIONAL-QUOTIENT-PILOT",
+      "source_ids": [
+        "FQ"
+      ],
+      "status": "NUMERICAL",
+      "fresh_verification": {
+        "exit_code": 0,
+        "results_json_exact_structural_match": true,
+        "small_cases": 200,
+        "state_comparisons": 12182,
+        "transition_comparisons": 23674,
+        "strict_reductions": 125,
+        "trajectory_transition_checks": 10000,
+        "sharp_horizon_cases": 32,
+        "mismatches": 0
+      },
+      "example": {
+        "original_bits": 128,
+        "quotient_bits": 2,
+        "rank_after_new_query": 128,
+        "rank_after_new_action": 128,
+        "scope": "Two 64-bit block parities, block rotations, block swap and affine flip. An added individual-bit query or, separately, a clear-bit-0 action restores full rank."
+      },
+      "limitations": "Synthetic GF(2) only; supplied verifier rerun with its separate finite partition oracle and algebraic checks. No time, energy, GPU, model integration or general software-correctness claim."
+    },
+    {
+      "id": "QLANG-PACKET-FIBER-DISTANCE",
+      "source_ids": [
+        "CF"
+      ],
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "claim": "For a packet of fixed size n and binary-category counts (u,n-u) and (v,n-v), the componentwise minimum is their largest common deletion descendant. Each world needs exactly |u-v| deletions to reach it. Across identified packets the minimum global deletion cost is the sum of these distances, and the uniform per-packet budget threshold is their maximum. With four source columns in N^2 and distinct subset sums, zero-error decoding of every binary source assignment under budget e requires pairwise subset-sum L1 distance >= e+1 globally or L-infinity distance >= e+1 per packet. Assumes common fixed packet lengths before deletion, registered packet identities, fixed source-to-category assignments and deletions only.",
+      "verification": "Read supplied Lean source containing shared_budget and per_packet lemmas; not compiled in this run. No FORMAL promotion."
+    },
+    {
+      "id": "QLANG-PACKET-FIBER-FOUR-SOURCE-CENSUS",
+      "source_ids": [
+        "CF"
+      ],
+      "status": "NUMERICAL",
+      "fresh_verification": {
+        "method": "Separate exhaustive Python enumeration of all unordered four-element sets of distinct nonnegative integer column pairs with total sum <=12; duplicate columns and zero column cannot yield injective subset sums, so excluding repeats loses no feasible design. Test all 16 subset sums and all pair distances.",
+        "column_sets_checked": 3734,
+        "global_minimum_cost": 10,
+        "per_packet_minimum_cost": 12,
+        "global_witness": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            2,
+            0
+          ]
+        ],
+        "per_packet_witness": [
+          [
+            0,
+            2
+          ],
+          [
+            0,
+            4
+          ],
+          [
+            2,
+            0
+          ],
+          [
+            4,
+            0
+          ]
+        ],
+        "deletion_budget": 1
+      },
+      "scope": "Four sources, two identified packets, binary categories; finite exhaustive result only. Unordered-packet optimum and other source-reported geometry not independently checked in this run. No physical timing, hardware or arbitrary-dimension claim."
+    }
+  ],
+  "integrity": {
+    "manifest_matched": 53,
+    "manifest_total": 53,
+    "scope": "Two available full manifests; Xi pilot input digest separately checked. Hash matching is internal consistency only."
+  },
+  "unchanged": [
+    "THREEBODY-P05 certificate",
+    "THREEBODY-X10 referee status"
+  ],
+  "proof_status_promoted": false,
+  "privacy": "Only derived scientific abstracts, source artifact names and aggregate synthetic results. No private conversations, raw archives, local models, agent interaction records or personal information published.",
+  "limitations": "No complete coverage of external folders or large private development handoffs. No new P05 certificate or X10 referee evidence in inspected sources. No peer review or originality review.",
+  "merge_policy": "Draft PR; no automatic merge."
+}
