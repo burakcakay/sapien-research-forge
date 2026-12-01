@@ -64,6 +64,32 @@ function geometry(n,rows){
  return {components,basis,quotient,rank:quotient.length}
 }
 
+function independentGeometry(n,rows,g){
+ // Independent general finite-field checker: no DSU, no cardinality classification.
+ // Reconstruct local annihilators by checking every shift and every dual row.
+ if(!g||!Array.isArray(g.basis)||!Array.isArray(g.quotient)||!Number.isInteger(g.rank))return false;
+ const dot=(a,b)=>{let x=a&b,t=0;while(x){t^=1;x&=x-1n}return t};
+ const pack=(v)=>v.reduce((a,b,i)=>a|(BigInt(b)<<BigInt(i)),0n);
+ const rank=(rows)=>{const piv=new Map();for(let v of rows){while(v){const i=v.toString(2).length-1;if(piv.has(i))v^=piv.get(i);else{piv.set(i,v);break}}}return piv.size};
+ const K=[];
+ for(const {support:s,allowed:R} of rows){
+   const size=1<<s.length,shifts=Array.from({length:size},(_,i)=>i).filter(d=>R.every(x=>R.includes(x^d)));
+   for(let h=1;h<size;h++)if(shifts.every(d=>dot(BigInt(h),BigInt(d))===0)){
+     K.push(s.reduce((v,i,j)=>v|((h>>j)&1?1n<<BigInt(i):0n),0n))
+   }
+ }
+ const basis=[];
+ for(const v of g.basis){if(!Array.isArray(v)||v.length!==n||!v.every(x=>x===0||x===1))return false;basis.push(pack(v))}
+ const r=rank(K);
+ if(basis.length!==n-r||rank(basis)!==basis.length||!basis.every(v=>K.every(k=>dot(v,k)===0)))return false;
+ const D=[];
+ for(const row of g.quotient){
+  if(!Array.isArray(row)||row.length<1||row.length>2||new Set(row).size!==row.length||!row.every(i=>Number.isInteger(i)&&i>=0&&i<n))return false;
+  D.push(row.reduce((v,i)=>v|(1n<<BigInt(i)),0n))
+ }
+ return D.length===r&&g.rank===r&&rank(D)===r&&D.every(d=>basis.every(v=>dot(d,v)===0))
+}
+
 function make(c){
  require_(validClaim(c),"outside profile");require_(solve(graph(c)).model,"UNSAT outside nonempty profile");
  const local=supports(c).map(s=>({support:s,cells:Array.from({length:1<<s.length},(_,p)=>{
@@ -93,7 +119,7 @@ function verify(c,cert){
    if(!allowed.length)return false;rows.push({support:s,allowed})
   }
   // Canonical graph-derived basis and quotient; not a self-issued verifier verdict.
-  return eq(cert.geometry,geometry(c.n,rows))
+  return independentGeometry(c.n,rows,cert.geometry)&&eq(cert.geometry,geometry(c.n,rows))
  }catch(e){return false}
 }
 
@@ -134,6 +160,8 @@ function run(){
    const bad3=clone(cert);bad3.geometry.rank++;wrongs.push(bad3);
    if(cert.geometry.basis.length){const z=clone(cert);z.geometry.basis.pop();wrongs.push(z)}
    const bad4=clone(cert);bad4.geometry.basis.push(Array(c.n).fill(0));wrongs.push(bad4);
+   if(cert.geometry.basis.length){const zz=clone(cert);zz.geometry.basis[0]=Array(c.n).fill(0);wrongs.push(zz)}
+   if(cert.geometry.quotient.length){const zz=clone(cert);zz.geometry.quotient[0]=[];wrongs.push(zz)}
    const bad5=clone(cert);const pos=bad5.local.flatMap(r=>r.cells).find(v=>v.kind==="MODEL");pos.x=[];wrongs.push(bad5);
    const neg=clone(cert);const nv=neg.local.flatMap(r=>r.cells).find(v=>v.kind==="UNSAT_PATHS");if(nv){nv.forward=[];wrongs.push(neg)}
    for(const z of wrongs){require_(!verify(c,z),"accepted mutation");stats.rejected_mutations++}
