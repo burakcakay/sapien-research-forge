@@ -135,6 +135,19 @@ function formulaOfRelation(n,S){
 
 function span(basis){let s=[0];for(const v of basis){const m=mask(v);s=s.concat(s.map(x=>x^m))}return s.sort((a,b)=>a-b)}
 
+function separationWitness(c,cert,d){
+ // Precondition: verify(c,cert) succeeded and d is a length-n Boolean vector.
+ if(!Array.isArray(d)||d.length!==c.n||!d.every(x=>x===0||x===1))throw Error("invalid translation");
+ for(const row of cert.local){
+   const shift=project(d,row.support);
+   for(let p=0;p<row.cells.length;p++){
+     const w=row.cells[p];
+     if(w.kind==="MODEL"&&row.cells[p^shift].kind==="UNSAT_PATHS")return w.x.slice()
+   }
+ }
+ return null
+}
+
 function exhaustive(c,cert){
  const X=assignments(c.n),S=X.filter(x=>satisfies(c,x)).map(mask),set=new Set(S);
  const H=X.map(mask).filter(d=>S.every(x=>set.has(x^d)));
@@ -142,15 +155,17 @@ function exhaustive(c,cert){
  const q=x=>cert.geometry.quotient.map(row=>row.reduce((a,i)=>a^x[i],0)).join("");
  const keys=new Set(X.map(q));require_(keys.size===2**cert.geometry.rank,"quotient rank");
  for(const x of X)require_((q(x)===q(X[0]))===H.includes(mask(x)),"quotient kernel");
- return {directions:X.length,classes:keys.size}
+ let witnesses=0;
+ for(const d of X){const w=separationWitness(c,cert,d);if(H.includes(mask(d))){require_(w===null,'false separator')}else{require_(w!==null&&satisfies(c,w)&&!satisfies(c,w.map((v,i)=>v^d[i])),'invalid separator');witnesses++}}
+ return {directions:X.length,classes:keys.size,witnesses}
 }
 
 function clone(x){return JSON.parse(JSON.stringify(x))}
 
 function run(){
- const stats={relations:0,by_n:{},random_satisfiable:0,random_unsat:0,oracle_directions:0,local_cells:0,models:0,negative_paths:0,rejected_mutations:0,quotient_checks:0,certificate_ascii_bytes:0};
+ const stats={relations:0,by_n:{},random_satisfiable:0,random_unsat:0,oracle_directions:0,local_cells:0,models:0,negative_paths:0,rejected_mutations:0,quotient_checks:0,explicit_separation_witnesses:0,certificate_ascii_bytes:0};
  function test(c,mutate){
-  const cert=make(c);require_(verify(c,cert),"correct certificate rejected");const b=exhaustive(c,cert);stats.oracle_directions+=b.directions;stats.quotient_checks++;
+  const cert=make(c);require_(verify(c,cert),"correct certificate rejected");const b=exhaustive(c,cert);stats.oracle_directions+=b.directions;stats.quotient_checks++;stats.explicit_separation_witnesses+=b.witnesses;
   stats.certificate_ascii_bytes+=JSON.stringify(cert).length;
   for(const r of cert.local)for(const v of r.cells){stats.local_cells++;if(v.kind==="MODEL")stats.models++;else stats.negative_paths++}
   if(mutate){
