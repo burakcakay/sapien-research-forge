@@ -65,8 +65,8 @@ function star(n,k){let q=n-2;return model([...Array(n-1).fill(0),1],[Array.from(
 function allMaps(n){return Array.from({length:n**n},(_,u)=>Array.from({length:n},(_,i)=>Math.floor(u/n**i)%n))}
 function run(){
  const counts={contracts:0,exhaustive_contracts:0,random_contracts:0,star_contracts:0,support_states:0,labelled_states:0,action_checks:0,strict_state_reductions:0,negative_checks:0,reference_rounds:0,depth_exceeds_pair_bound:0};
- let stars=[],maxReduction={ratio:0},seed=20261202;
- function rand(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed%n}
+ let stars=[],maxReduction={ratio:0},seed=20261202,unique=new Set();
+ function rand(n){seed=(Math.imul(seed,1664525)+1013904223)>>>0;return Math.floor(seed/4294967296*n)}
  function test(s,lane){
   let c=certificate(s),g=graph(quotient(s,c.p),true),ref=graph(s,false),r=reference(ref);
   need(enc(r.goal)===enc(c.goal),'oracle mismatch');need(verify(s,r.goal,c));
@@ -83,7 +83,7 @@ function run(){
   return c
  }
  for(let n=1;n<=3;n++){let maps=allMaps(n);for(let obs=0;obs<2**n;obs++)for(let a of maps)for(let b of maps)for(let k of [1,2])test(model(Array.from({length:n},(_,i)=>(obs>>i)&1),[a,b],k),'exhaustive')}
- for(let i=0;i<160;i++){let n=4;test(model(Array.from({length:n},()=>rand(2)),[Array.from({length:n},()=>rand(n)),Array.from({length:n},()=>rand(n))],1+(i%3)),'random')}
+ for(let i=0;i<160;i++){let n=4;let s=model(Array.from({length:n},()=>rand(2)),[Array.from({length:n},()=>rand(n)),Array.from({length:n},()=>rand(n))],1+(i%3));if(unique.has(enc(s)))throw Error('duplicate larger contract');unique.add(enc(s));test(s,'random')}
  for(let n=4;n<=6;n++)for(let k=1;k<=n-2;k++)test(star(n,k),'star');
  // Cyclic Bellman equality alone can falsely certify an unreachable two-leaf reward.
  let s=model([0,0],[[0,1],[0,1]],1),g=graph(quotient(s,[0,1]),true);
@@ -102,6 +102,6 @@ function run(){
   }
   benchmark.push({n,k,median_ms:Object.fromEntries(Object.entries(trials).map(([k,v])=>[k,median(v)])),certificate_bytes:enc(c).length});
  }
- return {status:'PASS',counts,stars,maxReduction,benchmark,seed:20261202,clock:'Date.now integer ms; values near zero are unresolved',controls:{cyclic_false_optimum_rejected:true,duplicate_columns:{k1:x.goal,k2:y.goal}},unmeasured:['peak RSS','peak allocations','energy','network','authentication','actual Corsa runtime']};
+ return {status:'PASS',counts,unique_larger_contracts:unique.size,stars,maxReduction,benchmark,seed:20261202,clock:'Date.now integer ms; values near zero are unresolved',controls:{cyclic_false_optimum_rejected:true,duplicate_columns:{k1:x.goal,k2:y.goal}},unmeasured:['peak RSS','peak allocations','energy','network','authentication','actual Corsa runtime']};
 }
 const result=run();if(typeof console!=='undefined')console.log(JSON.stringify(result,null,2));
