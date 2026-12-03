@@ -1,0 +1,108 @@
+{
+  "seed": 20261203,
+  "counts": {
+    "graphs": 38,
+    "exhaustive": 2432,
+    "seeded": 180,
+    "rawChecks": 2612,
+    "invalidWitnessRejected": 2612,
+    "sharedGap": 3
+  },
+  "benchmarks": [
+    {
+      "n": 9,
+      "m": 11,
+      "p": 2,
+      "cycles": 3,
+      "blocks": 3,
+      "hist": 7,
+      "blockCandidates": 7,
+      "globalCandidates": 64,
+      "cost": 25,
+      "scopeBytes": 131,
+      "flowBytes": 23,
+      "compile1000Ms": 29,
+      "optimize1000Ms": 6,
+      "witnessCheck1000Ms": 3,
+      "raw10Ms": 1
+    },
+    {
+      "n": 18,
+      "m": 23,
+      "p": 2,
+      "cycles": 6,
+      "blocks": 6,
+      "hist": 14,
+      "blockCandidates": 14,
+      "globalCandidates": 4096,
+      "cost": 45,
+      "scopeBytes": 266,
+      "flowBytes": 47,
+      "compile1000Ms": 52,
+      "optimize1000Ms": 11,
+      "witnessCheck1000Ms": 6,
+      "raw10Ms": 137
+    },
+    {
+      "n": 36,
+      "m": 47,
+      "p": 2,
+      "cycles": 12,
+      "blocks": 12,
+      "hist": 28,
+      "blockCandidates": 28,
+      "globalCandidates": 16777216,
+      "cost": 116,
+      "scopeBytes": 542,
+      "flowBytes": 95,
+      "compile1000Ms": 115,
+      "optimize1000Ms": 23,
+      "witnessCheck1000Ms": 13,
+      "raw10Ms": null
+    },
+    {
+      "n": 72,
+      "m": 95,
+      "p": 2,
+      "cycles": 24,
+      "blocks": 24,
+      "hist": 52,
+      "blockCandidates": 52,
+      "globalCandidates": 281474976710656,
+      "cost": 224,
+      "scopeBytes": 1094,
+      "flowBytes": 191,
+      "compile1000Ms": 226,
+      "optimize1000Ms": 50,
+      "witnessCheck1000Ms": 25,
+      "raw10Ms": null
+    }
+  ],
+  "sharedCounterexample": {
+    "graph": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        2,
+        1
+      ],
+      [
+        0,
+        2,
+        1
+      ]
+    ],
+    "labels": [
+      1,
+      2,
+      3
+    ],
+    "allThreeNonzeroIndividualCosts": 1,
+    "commonSupportCost": 2
+  },
+  "scope": "connected undirected positive integer weights, p<=8, <=24 fundamental cycles, non-singleton block p*g<=20; tests synthetic; V8 Date.now ms; witness verification checks feasibility/cost only, optimum via exact block recurrence, not formal proof"
+}
