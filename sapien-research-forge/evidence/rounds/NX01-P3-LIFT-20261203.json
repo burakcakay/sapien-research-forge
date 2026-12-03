@@ -1,0 +1,122 @@
+{
+  "status": "PASS",
+  "counts": {
+    "relations": 1525,
+    "by_n": [
+      {
+        "n": 1,
+        "relations": 2
+      },
+      {
+        "n": 2,
+        "relations": 8
+      },
+      {
+        "n": 3,
+        "relations": 73
+      },
+      {
+        "n": 4,
+        "relations": 1442
+      }
+    ],
+    "equivalence": 23692,
+    "minimum_and_count": 1525,
+    "kernel_shifts": 23692,
+    "mutations_rejected": 9142,
+    "path_witnesses": 13062
+  },
+  "census_ms": 480,
+  "bench": [
+    {
+      "n": 8,
+      "input_clauses": 20,
+      "output_clauses": 7,
+      "certificate_json_bytes": 945,
+      "source_json_bytes": 201,
+      "output_json_bytes": 71,
+      "produce_ms": 1,
+      "verify_ms": 0,
+      "dead": 7,
+      "live_groups": 1
+    },
+    {
+      "n": 16,
+      "input_clauses": 80,
+      "output_clauses": 15,
+      "certificate_json_bytes": 3002,
+      "source_json_bytes": 851,
+      "output_json_bytes": 163,
+      "produce_ms": 1,
+      "verify_ms": 1,
+      "dead": 15,
+      "live_groups": 1
+    },
+    {
+      "n": 32,
+      "input_clauses": 307,
+      "output_clauses": 32,
+      "certificate_json_bytes": 10598,
+      "source_json_bytes": 3509,
+      "output_json_bytes": 365,
+      "produce_ms": 8,
+      "verify_ms": 7,
+      "dead": 32,
+      "live_groups": 0
+    },
+    {
+      "n": 64,
+      "input_clauses": 1166,
+      "output_clauses": 64,
+      "certificate_json_bytes": 37366,
+      "source_json_bytes": 13612,
+      "output_json_bytes": 749,
+      "produce_ms": 54,
+      "verify_ms": 51,
+      "dead": 64,
+      "live_groups": 0
+    },
+    {
+      "n": 16,
+      "kind": "live_equality_chain",
+      "input_clauses": 128,
+      "output_clauses": 23,
+      "certificate_json_bytes": 4821,
+      "source_json_bytes": 1377,
+      "output_json_bytes": 248,
+      "produce_ms": 3,
+      "verify_ms": 2,
+      "dead": 0,
+      "live_groups": 8
+    },
+    {
+      "n": 32,
+      "kind": "live_equality_chain",
+      "input_clauses": 512,
+      "output_clauses": 47,
+      "certificate_json_bytes": 22029,
+      "source_json_bytes": 5825,
+      "output_json_bytes": 536,
+      "produce_ms": 19,
+      "verify_ms": 13,
+      "dead": 0,
+      "live_groups": 16
+    },
+    {
+      "n": 64,
+      "kind": "live_equality_chain",
+      "input_clauses": 2048,
+      "output_clauses": 95,
+      "certificate_json_bytes": 118662,
+      "source_json_bytes": 23937,
+      "output_json_bytes": 1112,
+      "produce_ms": 153,
+      "verify_ms": 99,
+      "dead": 0,
+      "live_groups": 32
+    }
+  ],
+  "seed_initial": 20261203,
+  "clock": "V8 Date.now integer ms; single runs, no speedup inference",
+  "scope": "normalized Horn 2-CNF in known satisfying base coordinates; no auxiliary variables; no Corsa or proof assistant invocation"
+}
