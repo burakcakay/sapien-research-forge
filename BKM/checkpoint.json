@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-016",
-  "last_path": "BKM/runs/20261204T191121Z-BKM-016.json",
-  "last_commit": "61bd8566ff256e8d675a4e7f151da5ed717a627a",
+  "last_run": "BKM-017",
+  "last_path": "BKM/runs/20261204T201121Z-BKM-017.json",
+  "last_commit": "5e9b960c8846fcf6e763cd3d2de2506ebe955514",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -87,9 +87,13 @@
     "10.1038/s41598-020-57934-7",
     "10.1016/j.biopsycho.2020.107994",
     "10.1098/rspb.2021.0267",
-    "10.1038/s41598-022-05019-y"
+    "10.1038/s41598-022-05019-y",
+    "10.1101/lm.046359.117",
+    "10.7554/eLife.72484",
+    "10.1038/s41562-023-01729-z",
+    "10.1111/psyp.14429"
   ],
-  "next_frontier": "F02o",
+  "next_frontier": "F02p",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -132,7 +136,9 @@
     "Tekampe NTR 4651 data record DOI 10.34894/PAKM0F metadata restrictedAccess; raw reanalysis not performed",
     "Audit cohort overlap among Essen conditioning studies; retain endocrine and skin response nulls",
     "F02n: target-contingent randomization witness excludes target-independent spontaneous recovery only; cue reflex and common arousal can pass; remap novel targets with matched cue controls and independent sensor calibration.",
-    "Greening OSF R87Z9/OpenNeuro ds003425 and Mertens OSF 7J56P datasets reported by publishers; no raw reanalysis. Preserve SCR upregulation null and delayed instruction limits."
+    "Greening OSF R87Z9/OpenNeuro ds003425 and Mertens OSF 7J56P datasets reported by publishers; no raw reanalysis. Preserve SCR upregulation null and delayed instruction limits.",
+    "F02o: crossed cue/rule active-minus-cue-only contrast rejects fixed/shared reflex only under independently bounded active-specific interaction; automatic semantic mapping remains observationally equivalent. Validate in held-out novel mappings with simultaneous uncertainty.",
+    "Preserve Patterson generalized EDA null and Kay imagery-luminance null in aphantasia; Meissner immediate feedback-free transfer is not delayed retention. No raw data reanalysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -216,15 +222,19 @@
     "31988311",
     "33248154",
     "33715433",
-    "35046506"
+    "35046506",
+    "29339561",
+    "35356890",
+    "37904022",
+    "37661638"
   ],
-  "next_question": "Can novel instruction-to-target remapping plus matched cue-only control isolate generalizable physiological target selection from learned cue reflex and shared arousal? Search benign pupil/EDA/BCI transfer and preregistered feedback-free studies; independent nuisance calibration and decoding on held-out sessions.",
+  "next_question": "Can an active-specific shared arousal/semantic interaction be independently bounded using orthogonal physiological channels and held-out cue mappings? Examine nuisance-subspace calibration and causal measurement invariance, including pupil/EDA dissociation and feedback-free delayed transfer.",
   "last_delta": {
     "human_papers": 4,
-    "mixed_human_animal_papers": 0,
     "math_results": 1,
-    "exact_sequence_policy_cases": 16384,
-    "histogram_mismatches": 0
+    "exact_factorial_cases": 19683,
+    "bound_violations": 0,
+    "null_false_positives": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
