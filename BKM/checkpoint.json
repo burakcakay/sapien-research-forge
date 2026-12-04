@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-009",
-  "last_path": "BKM/runs/20261204T121121Z-BKM-009.json",
-  "last_commit": "9172bcf96063eeec9f53e3e17d575d3982f1bb0c",
+  "last_run": "BKM-010",
+  "last_path": "BKM/runs/20261204T131121Z-BKM-010.json",
+  "last_commit": "76beb72f1a192bf1b18dbe236df771ee26d31a79",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -50,9 +50,13 @@
     "10.1523/JNEUROSCI.5317-05.2006",
     "10.1371/journal.pcbi.1002012",
     "10.1523/JNEUROSCI.3619-13.2014",
-    "10.7554/eLife.39882"
+    "10.7554/eLife.39882",
+    "10.1111/ejn.14213",
+    "10.1371/journal.pcbi.1010005",
+    "10.1152/jn.00061.2023",
+    "10.1007/s00221-023-06667-w"
   ],
-  "next_frontier": "F02h",
+  "next_frontier": "F02i",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -77,7 +81,10 @@
     "F02f: support identifiability remains open without certified input coverage and regularity; calibrate fixed joint score on independent blocks; OSF VPFZ5 inaccessible",
     "F02g: actuator versus policy is structurally nonidentifiable without calibrated latent input; match command/initial state/budget and full-rank probes; prove expansion separately",
     "Audit prior PMID 999990 and historical DOI/PMID pairings; do not treat raw ledger count as verified bibliography",
-    "eLife 39882 trial-level source data available as figure supplements; no reanalysis yet"
+    "eLife 39882 trial-level source data available as figure supplements; no reanalysis yet",
+    "F02h: equal-retention gated dual states observationally equivalent to gain; test independently calibrated matched pulse decay and attention controls on held-out data; contingency not independently modeled yet",
+    "Tsay target_jump public repository landing page verified, Zenodo 7982916 landing inaccessible; raw motor data reanalysis pending",
+    "Al-Fawakhiri final 2023 article counted once; preprint version not independent"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -124,15 +131,21 @@
     "16597717",
     "21423711",
     "24553942",
-    "31033439"
+    "31033439",
+    "30339299",
+    "35320276",
+    "37403601",
+    "37468766"
   ],
-  "next_question": "Can feedback-contingency, apparent task outcome and sensory prediction error be separated causally in a safe digital model and existing open motor data? Test whether a gain-interaction or dual-error state-space model can be distinguished under held-out cue switches; then assess whether the distinction can transfer to already approved autonomic biofeedback datasets.",
+  "next_question": "Can independent outcome cues and sensory error innovations predict genuine feedback-contingent physiological learning rather than displayed-score learning? Examine sham/yoked feedback and attention-matched human autonomic biofeedback studies, and use a preregistered retained no-feedback endpoint with calibrated physiological sensors.",
   "last_delta": {
     "human_papers": 4,
     "math_results": 1,
-    "exact_checks": 1536,
-    "hidden_full_rank": 0,
-    "hidden_rank_deficient": 64
+    "exact_checks": 69984,
+    "equivalent_cases": 38880,
+    "equivalence_violations": 0,
+    "nondegenerate_pulse_cases": 24,
+    "pulse_failures": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
