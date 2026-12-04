@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-017",
-  "last_path": "BKM/runs/20261204T201121Z-BKM-017.json",
-  "last_commit": "5e9b960c8846fcf6e763cd3d2de2506ebe955514",
+  "last_run": "BKM-018",
+  "last_path": "BKM/runs/20261204T211121Z-BKM-018.json",
+  "last_commit": "f0fa6952b4901686acb2f82cb0d42e7efcbd493e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -91,9 +91,13 @@
     "10.1101/lm.046359.117",
     "10.7554/eLife.72484",
     "10.1038/s41562-023-01729-z",
-    "10.1111/psyp.14429"
+    "10.1111/psyp.14429",
+    "10.1111/j.1469-8986.2008.00654.x",
+    "10.1111/psyp.12816",
+    "10.1093/nc/nix021",
+    "10.3389/fneur.2018.01029"
   ],
-  "next_frontier": "F02p",
+  "next_frontier": "F02q",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -138,7 +142,9 @@
     "F02n: target-contingent randomization witness excludes target-independent spontaneous recovery only; cue reflex and common arousal can pass; remap novel targets with matched cue controls and independent sensor calibration.",
     "Greening OSF R87Z9/OpenNeuro ds003425 and Mertens OSF 7J56P datasets reported by publishers; no raw reanalysis. Preserve SCR upregulation null and delayed instruction limits.",
     "F02o: crossed cue/rule active-minus-cue-only contrast rejects fixed/shared reflex only under independently bounded active-specific interaction; automatic semantic mapping remains observationally equivalent. Validate in held-out novel mappings with simultaneous uncertainty.",
-    "Preserve Patterson generalized EDA null and Kay imagery-luminance null in aphantasia; Meissner immediate feedback-free transfer is not delayed retention. No raw data reanalysis."
+    "Preserve Patterson generalized EDA null and Kay imagery-luminance null in aphantasia; Meissner immediate feedback-free transfer is not delayed retention. No raw data reanalysis.",
+    "F02p: exact auxiliary-channel nuisance interval requires independently validated context-specific gain and target exclusion; hidden target-aligned nuisance is not identifiable. Test calibration invariance and bounded leakage on held-out synchronized physiology.",
+    "Preserve Kinner downregulation/SCR null, Wang evoked GSR null and range-overflow exclusions, Tooley unaware dissociation and post-assignment exclusions; no delayed retention or raw-data analysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -226,15 +232,22 @@
     "29339561",
     "35356890",
     "37904022",
-    "37661638"
+    "37661638",
+    "18282202",
+    "28072452",
+    "30042852",
+    "30559707"
   ],
-  "next_question": "Can an active-specific shared arousal/semantic interaction be independently bounded using orthogonal physiological channels and held-out cue mappings? Examine nuisance-subspace calibration and causal measurement invariance, including pupil/EDA dissociation and feedback-free delayed transfer.",
+  "next_question": "Can multiple nuisance channels be calibrated across contexts with held-out invariance tests, and can target leakage be bounded rather than assumed zero? Explore multi-channel partial identification and public synchronized pupil/EDA/ECG/respiration datasets with independent task contrasts.",
   "last_delta": {
     "human_papers": 4,
     "math_results": 1,
-    "exact_factorial_cases": 19683,
+    "exact_interval_cases": 729,
     "bound_violations": 0,
-    "null_false_positives": 0
+    "null_cases": 243,
+    "null_false_positives": 0,
+    "naive_false_positives": 32,
+    "certified_cases": 442
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
