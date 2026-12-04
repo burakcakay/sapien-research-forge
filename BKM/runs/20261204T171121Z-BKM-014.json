@@ -1,0 +1,345 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-014",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-013",
+  "previous_path": "BKM/runs/20261204T161121Z-BKM-013.json",
+  "previous_commit": "e64841692880335abc08bf96c65eed70e46f643a",
+  "frontier": "F02l",
+  "scope": "Temporal proxy identifiability: ligand competition vs receptor adaptation; not direct voluntary control.",
+  "source_platforms": [
+    "PubMed",
+    "indexed PMC methods/results",
+    "Nature publisher",
+    "SAGE publisher",
+    "OpenAlex bibliographic crosscheck",
+    "indexed author-paper mirror"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Skinbjerg et al., NeuroImage 2010",
+      "date": "2010-05-01",
+      "online": "2010-01-22",
+      "doi": "10.1016/j.neuroimage.2010.01.055",
+      "pmid": "20097293",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20097293/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2838946/",
+      "type": "controlled_genetic_animal",
+      "species": "mouse",
+      "n": 30,
+      "n_basis": "baseline figure: 15 WT and 15 KO; unique total across tracer cohorts not verified",
+      "control": "wild-type vs arrestin3 knockout; baseline/retest, 30 min and 4 h groups",
+      "measurement": "striatal D2 tracer BP_ND",
+      "unit": "dimensionless; hours",
+      "effect": {
+        "baseline_MNPA_WT": 0.91,
+        "baseline_MNPA_KO": 0.92,
+        "baseline_fallypride_WT": 3.31,
+        "baseline_fallypride_KO": 3.08,
+        "late_group_difference": null
+      },
+      "uncertainty": {
+        "baseline_SD": [
+          0.18,
+          0.14,
+          0.99,
+          0.77
+        ],
+        "late_CI": null
+      },
+      "access": "PubMed abstract and indexed PMC discussion, baseline figure caption via author-paper mirror",
+      "confounders": [
+        "knockout may affect other mechanisms",
+        "tracer occupancy may exceed tracer-limit for agonist",
+        "dopamine recovery timing cited from prior work, not direct contemporaneous assay"
+      ],
+      "finding": "At 4 h binding remained reduced in WT but recovered in KO; retest showed no alteration. Counterevidence to equating persistent tracer change with persistent extracellular dopamine."
+    },
+    {
+      "citation": "Normandin, Schiffer & Morris, NeuroImage 2012",
+      "date": "2012-02-01",
+      "online": "2011-07-13",
+      "doi": "10.1016/j.neuroimage.2011.07.002",
+      "pmid": "21767654",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21767654/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3702051/",
+      "type": "simulation_and_animal_validation",
+      "species": "rat and simulated data",
+      "n": null,
+      "control": "p-ntPET comparator; simultaneous microdialysis",
+      "measurement": "estimated dopamine temporal profile; extracellular dopamine microdialysis",
+      "unit": "minutes",
+      "effect": {
+        "simulated_early_response_timing_SD_min": 3,
+        "computation_speedup": "several orders of magnitude per authors",
+        "microdialysis_agreement_numeric": null
+      },
+      "uncertainty": null,
+      "access": "abstract; PMC direct open blocked",
+      "confounders": [
+        "model-dependent timing",
+        "pharmacological rat validation not human voluntary control",
+        "microdialysis spatial and temporal averaging"
+      ],
+      "finding": "Linearized ntPET recovers simulated temporal profiles and authors report agreement with rat microdialysis; timing precision is not molecular selectivity."
+    },
+    {
+      "citation": "Sander et al., Neuropsychopharmacology 2016",
+      "date": "2016-04",
+      "online": "2015-09-21",
+      "doi": "10.1038/npp.2015.296",
+      "pmid": "26388148",
+      "url": "https://www.nature.com/articles/npp2015296",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4793127/",
+      "type": "controlled_animal_multimodal_imaging",
+      "species": "rhesus macaque",
+      "n": 2,
+      "n_sessions": 12,
+      "control": "comparison of receptor agonist and antagonist conditions",
+      "measurement": "dynamic PET BP and fMRI cerebral blood volume",
+      "unit": "min^-1; minutes; percent CBV",
+      "effect": {
+        "model_RDI_rate_per_min": 0.2,
+        "CBV_response_duration_min_upper": 30
+      },
+      "uncertainty": null,
+      "access": "publisher abstract and indexed PMC methods/results/discussion",
+      "confounders": [
+        "two anesthetized animals",
+        "sessions not independent subjects",
+        "neurovascular coupling model",
+        "desensitization vs internalization not directly measured"
+      ],
+      "finding": "Apparent occupancy persisted while CBV response was transient; model estimates receptor adaptation, not direct measurement of trafficking."
+    },
+    {
+      "citation": "Mandeville et al., NeuroImage 2023",
+      "date": "2023-12-01",
+      "online": "2023-10-20",
+      "doi": "10.1016/j.neuroimage.2023.120416",
+      "pmid": "37866759",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37866759/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10841768/",
+      "bibliographic_crosscheck": "https://openalex.org/W4387827408",
+      "type": "controlled_genetic_animal",
+      "species": "mouse",
+      "n": 50,
+      "subgroups": {
+        "WT": 26,
+        "KO": 24,
+        "repeat_challenge": 33
+      },
+      "control": "WT vs beta-arrestin-2 KO; naive vs prior exposure",
+      "measurement": "raclopride BP_ND and estimated occupancy response",
+      "unit": "percent relative difference",
+      "effect": {
+        "WT_BP_relative_to_KO_percent": -15,
+        "WT_repeat_occupancy_suppression_percent": 60
+      },
+      "uncertainty": {
+        "genotype_by_prior_exposure_BP_p_upper": 0.05,
+        "genotype_by_prior_exposure_response_p_upper": 0.01,
+        "CI": null
+      },
+      "access": "PubMed abstract, indexed PMC methods and figure captions; OpenAlex bibliographic crosscheck",
+      "confounders": [
+        "male mice",
+        "genetic and pharmacological context",
+        "partial volume correction and kinetic fit",
+        "not direct ligand assay"
+      ],
+      "finding": "Prior exposure altered subsequent proxy response in WT but not KO, consistent with receptor history dependence. Shares an author with Sander; not an independent replication of that experiment."
+    },
+    {
+      "citation": "Hanania et al., J Cereb Blood Flow Metab 2026",
+      "date": "2026-01",
+      "online": "2025-09-19",
+      "doi": "10.1177/0271678X251362958",
+      "pmid": "40973126",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40973126/",
+      "full_text_url": "https://journals.sagepub.com/doi/10.1177/0271678X251362958",
+      "type": "simulation_and_human_comparative_imaging",
+      "species": "human and simulation",
+      "n": 28,
+      "subgroups": {
+        "healthy": 15,
+        "Parkinson": 13
+      },
+      "control": "comparison of healthy and Parkinson cohorts; method comparators; simulated release-free region",
+      "measurement": "dynamic raclopride PET residual maps, detection sensitivity and false positive rate",
+      "unit": "percentage points; percent",
+      "effect": {
+        "simulated_global_release_sensitivity_improvement_absolute_percent": 18,
+        "at_false_positive_rate_percent": 5,
+        "human_effect_numeric": null
+      },
+      "uncertainty": null,
+      "access": "PubMed abstract/figure captions and indexed SAGE methods",
+      "confounders": [
+        "nonrandomized cohort",
+        "motor side and disease differ",
+        "motion, baseline prediction and kinetic assumptions",
+        "no independent direct ligand assay in humans"
+      ],
+      "finding": "Simulation detection improvement plus human proof-of-principle; not validation of absolute concentrations or intentional dopamine control."
+    }
+  ],
+  "new_evidence_count": 5,
+  "new_methodology_count": 0,
+  "independence": "Five distinct DOI/PMID pairs relative to checkpoint; four author-group clusters, Sander/Mandeville overlap; not five independent replications.",
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "feedback_v",
+      "ligand_release_L",
+      "receptor_adaptation_R",
+      "PET_binding",
+      "functional_CBV",
+      "arousal_w",
+      "microdialysis"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "ligand_release_L",
+        "sign": "unknown",
+        "evidence": "hypothesis; Hanania motor task not selective control",
+        "condition": "human causal attribution unresolved"
+      },
+      {
+        "from": "feedback_v",
+        "to": "intent_u",
+        "sign": "unknown",
+        "evidence": "model hypothesis",
+        "condition": "not tested this round"
+      },
+      {
+        "from": "ligand_release_L",
+        "to": "PET_binding",
+        "sign": "negative",
+        "evidence": "Normandin 2012",
+        "condition": "competitive model, calibrated tracer"
+      },
+      {
+        "from": "ligand_release_L",
+        "to": "receptor_adaptation_R",
+        "sign": "positive",
+        "evidence": "Skinbjerg 2010; Mandeville 2023",
+        "condition": "D2/D3 pharmacological animal models"
+      },
+      {
+        "from": "receptor_adaptation_R",
+        "to": "PET_binding",
+        "sign": "negative or tracer dependent",
+        "evidence": "Skinbjerg 2010; Mandeville 2023",
+        "condition": "history-dependent availability/affinity"
+      },
+      {
+        "from": "receptor_adaptation_R",
+        "to": "functional_CBV",
+        "sign": "context dependent attenuation",
+        "evidence": "Sander 2016",
+        "condition": "model-based, anesthetized macaque"
+      },
+      {
+        "from": "ligand_release_L",
+        "to": "microdialysis",
+        "sign": "positive",
+        "evidence": "Normandin 2012",
+        "condition": "rat extracellular sampling, calibration required"
+      },
+      {
+        "from": "arousal_w",
+        "to": "functional_CBV",
+        "sign": "unknown",
+        "evidence": "nuisance hypothesis",
+        "condition": "not measured here"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "L excess ligand",
+      "R receptor adaptation burden",
+      "tracer kinetic states"
+    ],
+    "u": "voluntary intent/behavior",
+    "v": "external feedback/context",
+    "w": "motion, arousal, blood flow, tracer kinetics, receptor baseline and unmeasured release",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dL/dt=P(u,v,w)-lambda*L; dR/dt=k*L-mu*R; not fitted; during free decay two independent effective modes may arise, but positivity of modal weights is an extra assumption, not guaranteed by coupled equations",
+    "measurement": "y=H(x)+epsilon; dynamic PET time-activity curves are filtered by tracer kinetics; for calibrated local proxy deficit z(t) approximate H=L-weight + R-weight with fixed baseline, not raw PET counts",
+    "access_assessment": {
+      "measurement": "dynamic proxy timing supported in models and rat validation; no direct molecular selectivity",
+      "modulation": "motor task association in human imaging, animal pharmacological effects",
+      "causal_effect": "genotype contrast supports receptor adaptation contribution in animals; no isolated intentional molecular effect",
+      "selective_control": "not established",
+      "bidirectional_control": "not established",
+      "retention_without_feedback": "not established; persistent proxy may reflect receptor adaptation, not learned retention",
+      "generalization": "human voluntary opioid control not established; D2 results not transferable quantitatively"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0015",
+    "type": "analytic conditional temporal mixture witness, standard Hankel/Prony algebra applied to BKM",
+    "assumptions": "Three equally spaced samples after input cessation; baseline calibrated/subtracted; effective proxy deficit y_k=A*a^k+B*b^k with A,B>=0, 0<a,b<=1; no ongoing forcing, nonlinear tracer artifacts, offsets or sign-changing coefficients; measurement |e_k|<=eta independently bounded, no independence required.",
+    "derivation": "D=y0*y2-y1^2=A*B*(a-b)^2. Single exponential gives D=0; two positive distinct decay modes give D>0. Observed z=y+e, E=eta*(abs(z0)+2*abs(z1)+abs(z2))+2*eta^2 bounds |D(z)-D(y)| by expansion with y=z-e. D(z)>E excludes single exponential within model. D(z)<=E inconclusive; negative D beyond error falsifies positive mixture. No claim that two modes imply two molecular mechanisms.",
+    "label_ambiguity": "Permutation (A,a)<->(B,b) preserves all samples. A single forced state with input q_k=y_{k+1}-a*y_k also reproduces arbitrary trajectory if input unrestricted. Receptor/ligand labels need independently calibrated rate intervals or orthogonal assays; slow component alone is not proof of internalization.",
+    "example": {
+      "A": 1,
+      "B": 1,
+      "a": 0.25,
+      "b": 0.75,
+      "y": [
+        2,
+        1,
+        0.625
+      ],
+      "D": 0.25,
+      "eta": 0.01,
+      "E_at_exact_samples": 0.04645
+    },
+    "falsification": "On archived data only: independently establish cessation, baseline, proxy observation kernel and simultaneous uncertainty; test held-out samples, compare positive one- and two-mode models and competing drift/forced/offset models; reject positive mixture when D(z)<-E; fail molecular assignment if orthogonal measurement contradicts labels.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer arithmetic; scale y by 16, rates i/4,j/4; noise each -1,0,1 in scaled units; D scale 256; 400 parameter cases, 10800 nested noise cases",
+      "code": "()=>{let total=0,identity_fail=0,noise_cases=0,bound_fail=0,certified=0,false_certificates=0,degenerate=0;for(let A=0;A<=4;A++)for(let B=0;B<=4;B++)for(let i=1;i<=4;i++)for(let j=1;j<=4;j++){let y=[16*(A+B),4*(A*i+B*j),A*i*i+B*j*j];let D=y[0]*y[2]-y[1]*y[1];total++;if(D!==16*A*B*(i-j)**2)identity_fail++;if(!D)degenerate++;for(let e0=-1;e0<=1;e0++)for(let e1=-1;e1<=1;e1++)for(let e2=-1;e2<=1;e2++){let z=[y[0]+e0,y[1]+e1,y[2]+e2];let Dz=z[0]*z[2]-z[1]*z[1],E=Math.abs(z[0])+2*Math.abs(z[1])+Math.abs(z[2])+2;noise_cases++;if(Math.abs(Dz-D)>E)bound_fail++;if(Dz>E){certified++;if(D<=0)false_certificates++}}}return{total,identity_fail,degenerate,noise_cases,bound_fail,certified,false_certificates}}",
+      "output": {
+        "total": 400,
+        "identity_fail": 0,
+        "degenerate": 208,
+        "noise_cases": 10800,
+        "bound_fail": 0,
+        "certified": 2584,
+        "false_certificates": 0
+      },
+      "limitations": "finite grid only; not human data, not clinical accuracy; rates may coincide; zero false certificates conditional on model and bounded errors"
+    },
+    "novelty": "BKM-specific operational witness; no novel general theorem claim"
+  },
+  "red_team": [
+    "Causal genetic comparisons do not prove human volitional control",
+    "PET occupancy is a proxy, CBV also indirect; no direct receptor localization in primate imaging",
+    "Small animal samples, repeated sessions and shared author groups, publication bias not assessed",
+    "Noise, baseline drift, tracer convolution and ongoing input can mimic multiexponential dynamics; unknown calibration invalidates witness",
+    "Arousal and task movement may alter human PET/fMRI outputs",
+    "Receptor adaptation can be downstream of ligand release, not exclusive competing cause",
+    "No risky intervention instructions; archival/simulation research only"
+  ],
+  "negative_null_findings": [
+    "Skinbjerg retest unaltered; late binding deficit absent in KO, challenging pure sustained ligand interpretation.",
+    "Mandeville repeat occupancy suppression in WT despite preserved KO response, challenging history-invariant proxy calibration.",
+    "Sander authors explicitly acknowledge imaging does not directly prove receptor adaptation mechanism.",
+    "No human molecular-selective, bidirectional, feedback-free learned control established."
+  ],
+  "next_frontier": "F02m",
+  "next_question": "Can a previously learned conditioned physiological response persist and remain target-specific in a feedback-free transfer test when receptor history, expectation and context are controlled? Search human conditioned autonomic/endocrine/immune responses, extinction and generalization, with randomized controls and delayed tests; retain molecular calibration as unresolved.",
+  "limitations": [
+    "PMC direct reopen captcha blocked; indexed passages and publisher abstracts used; no raw biological data reanalysis or registry accessed.",
+    "Skinbjerg baseline figure count not verified as unique across all tracer cohorts; Normandin animal n not extracted; null missing CIs.",
+    "Nominal slot derived from prior file progression; not actual execution timestamp.",
+    "Historical DOI/PMID audit still open; only newly added identifiers checked for duplicates."
+  ]
+}
