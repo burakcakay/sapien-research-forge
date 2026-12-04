@@ -1,4 +1,242 @@
 /*
+NX-01/P3 CORRECTION / BOUNDARY SOUNDNESS, 2026-12-04.
+Audit parent 07bf36480b2456abb93f6c2235c67620845da6a5; original composition commit b1a888d2eb66270b60bcafba09fee09c5c0c94a6,
+original script blob 9275a321f49ce7d651819ff09dfc7e93dbfeb244. Main 9af0a9bf576cb29ac30a8d037caf255628a4bfe9;
+95 PR #27 paths, 13 open PR summaries, PR #24, proof policy, CLOSURE
+and deletion sources, accessible program and REDTEAM excerpts inspected.
+Historical OMEGA-006 original packet/translator and full proof archive
+not recovered; no actual Corsa/Olivia or formal proof assistant.
+
+NEGATIVE RESULT: the historical check() did not enforce its documented
+bounded bitset profile. For i=32..39, j=i-32, three distinct failure
+families were reproduced against the exact historical function:
+(1) n=i+1, A=[2^i], b=1, P=[1]; false empty receipt w=1.
+    Exact satisfying witness x=2^i.
+(2) n=1, m=i+1, A[j]=A[i]=1 and all other rows 0,
+    b=2^j+2^i, false empty receipt w=2^j. Exact witness x=1.
+(3) n=1, A empty, P has its only 1 at output i, fake image
+    B=[2^j], L=[1], Q=[2^j], x0=y0=0, D all zero.
+    Actual image {0,2^i}, not {0,2^j}.
+All 24 false claims accepted by legacy; independent BigInt checks establish
+the source witnesses / wrong image. Counterexamples are OUTSIDE the earlier
+declared profile; they do not refute the affine composition theorem or
+invalidate its bounded mathematical examples. They refute treating that
+unchecked function as a general external receiver. Quarantine this use
+of the old blob; preserve its historical evidence and commit, no deletion.
+
+ANALYTIC SOUNDNESS GUARD (not machine-formal): with 0<=n,m,k<=30 and
+dense vectors whose entries are integers in [0,2^width), every bit index
+is at most 29, XOR/AND stay in the nonnegative signed-32-bit range, shifts
+never wrap modulo 32, and bitwise parity/combinations implement GF(2)
+exactly. Left inverse and both image inclusions from prior theorem then
+apply to accepted bounded receipts. Reject malformed/sparse input vectors,
+and reject a conditioning stage BEFORE any bit packing if new row count,
+output count, RHS or coefficient widths are invalid. Bound 30 is
+conservative; no claim of sharp implementation limit. No arbitrary JS
+proxy/getter hardening, external wire authentication or resource theorem.
+Composition still assumes checked parent and lower receipts; final
+source-bound check required. ECMA-262 2026 Number bitwise operations,
+https://tc39.es/ecma262/2026/multipage/ecmascript-data-types-and-values.html
+(the explicit guard and counterexamples are an implementation audit,
+not an academic mathematical novelty claim).
+
+Actual V8 evidence (legacy exact function extracted from pinned blob,
+then guarded function and full existing regression executed):
+{
+  "legacyAudit": {
+    "cases": 24,
+    "legacyFalseAccepts": 24,
+    "guardRejected": 24,
+    "validEdges": 3,
+    "malformedRejected": 8,
+    "stageRejected": 3
+  },
+  "guardedRegression": {
+    "contracts": 3280,
+    "emptyParent": 771,
+    "emptyChild": 907,
+    "nonempty": 1602,
+    "zeroRank": 1300,
+    "outputMembershipChecks": 10520,
+    "mutationsRejected": 3280,
+    "chainSteps": 720
+  },
+  "boundaryAudit": {
+    "cases": 24,
+    "legacyFalseAccepts": null,
+    "guardRejected": 24,
+    "validEdges": 3,
+    "malformedRejected": 8,
+    "stageRejected": 3
+  },
+  "priorTimingPanelReexecuted": [
+    {
+      "n": 12,
+      "m": 8,
+      "k": 4,
+      "scopes": 160,
+      "replays": 5,
+      "medianMs": [
+        1,
+        2,
+        1,
+        1,
+        3
+      ],
+      "samples": [
+        [
+          1,
+          2,
+          2,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          2,
+          2,
+          1,
+          1,
+          3
+        ],
+        [
+          1,
+          3,
+          1,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "n": 20,
+      "m": 16,
+      "k": 4,
+      "scopes": 160,
+      "replays": 5,
+      "medianMs": [
+        1,
+        4,
+        1,
+        1,
+        5
+      ],
+      "samples": [
+        [
+          2,
+          4,
+          1,
+          0,
+          5
+        ],
+        [
+          1,
+          5,
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          5,
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          4,
+          1,
+          0,
+          5
+        ],
+        [
+          1,
+          4,
+          1,
+          1,
+          4
+        ]
+      ]
+    },
+    {
+      "n": 28,
+      "m": 24,
+      "k": 4,
+      "scopes": 160,
+      "replays": 5,
+      "medianMs": [
+        1,
+        7,
+        1,
+        1,
+        6
+      ],
+      "samples": [
+        [
+          1,
+          7,
+          1,
+          1,
+          5
+        ],
+        [
+          2,
+          6,
+          1,
+          1,
+          6
+        ],
+        [
+          1,
+          7,
+          2,
+          0,
+          6
+        ],
+        [
+          10,
+          7,
+          1,
+          0,
+          6
+        ],
+        [
+          1,
+          7,
+          1,
+          1,
+          6
+        ]
+      ]
+    }
+  ]
+}
+Existing 3280 regression checks are repeated, not new discoveries.
+The old evidence comment below remains historical. The extra guard
+changes timing, and joint validation still mixes two paths; no new
+speedup inference. Peak RAM, energy, discovery, IO, dependency
+authentication, formal proof, real agents, strongest equal-assurance
+reference NOT MEASURED. G0 OPEN/G1 LOCKED, NX-01 PARTIAL.
+NEXT: apply explicit representation-domain guards to the other receiver
+entrypoints and bind scoped affine identities to a real independent
+formal kernel; recover original G0 provenance. No merge, status promotion,
+private archive publication, P05/X10 changes or new optimizer variants.
+*/
+/*
 NX-01/P3: source-bound composition of affine image receipts, 2026-12-04.
 Parent 75375daa517f23249bb5bb401244dd5c7f6c441f; main 9af0a9bf576cb29ac30a8d037caf255628a4bfe9; draft PR #27.
 Main tree, 13 open PR summaries, parent tree, prior affine receipt and PR #24
@@ -249,6 +487,9 @@ function research(){
  const mul=(A,B)=>A.map(r=>sum(B,r));
  const trans=(cols,k)=>Array.from({length:k},(_,i)=>cols.reduce((s,c,j)=>s|((c>>>i&1)<<j),0));
  const fit=(x,n)=>Number.isInteger(x)&&x>=0&&x<2**n;
+ // Profile guard: signed JS bitwise operations are exact only in the declared domain.
+ const denseFit=(xs,n)=>Array.isArray(xs)&&xs.length<=30&&Array.from(xs).every(x=>fit(x,n));
+ const validScope=s=>!!s&&Number.isInteger(s.n)&&s.n>=0&&s.n<=30&&denseFit(s.A,s.n)&&denseFit(s.P,s.n)&&fit(s.b,s.A.length);
  const eq=(a,b)=>a.length===b.length&&a.every((x,i)=>x===b[i]);
  function elim(A,b,n){
   let piv=Array(n).fill(null);
@@ -262,6 +503,7 @@ function research(){
   return {base:solve(0,false),kernel:piv.flatMap((x,j)=>x?[]:[solve(1<<j,true)]),repr};
  }
  function build(s){
+  assert(validScope(s),"unsupported source scope");
   const {n,A,b,P}=s,k=P.length,E=elim(A,b,n);
   if(E.bad!==undefined)return {kind:"empty",w:E.bad};
   let B=[],L=[],span=new Set([0]);
@@ -277,17 +519,18 @@ function research(){
   return {kind:"image",x0:E.base,y0:apply(P,E.base),B,L,Q,D};
  }
  function check(s,c){
+  if(!c||!validScope(s))return false;
   const {n,A,b,P}=s,k=P.length,m=A.length;
-  if(!c||!fit(b,m)||!A.every(x=>fit(x,n))||!P.every(x=>fit(x,n)))return false;
   if(c.kind==="empty")return fit(c.w,m)&&sum(A,c.w)===0&&parity(c.w&b)===1;
   if(c.kind!=="image"||!fit(c.x0,n)||!fit(c.y0,k)||apply(A,c.x0)!==b||apply(P,c.x0)!==c.y0)return false;
   const {B,L,Q,D}=c;
-  if(![B,L,Q,D].every(Array.isArray)||B.length>k||L.length!==B.length||Q.length!==B.length||D.length!==k||!B.every(x=>fit(x,k))||!L.every(x=>fit(x,n))||!Q.every(x=>fit(x,k))||!D.every(x=>fit(x,m)))return false;
+  if(![B,L,Q,D].every(Array.isArray)||B.length>k||L.length!==B.length||Q.length!==B.length||D.length!==k||!denseFit(B,k)||!denseFit(L,n)||!denseFit(Q,k)||!denseFit(D,m))return false;
   for(let j=0;j<B.length;j++)if(apply(A,L[j])!==0||apply(P,L[j])!==B[j]||apply(Q,B[j])!==1<<j)return false;
   for(let i=0;i<k;i++){let h=1<<i;for(let j=0;j<B.length;j++)if(B[j]>>>i&1)h^=Q[j];if(sum(P,h)!==sum(A,D[i])||parity(h&c.y0)!==parity(D[i]&b))return false}
   return true;
  }
  function stage(s,c,C,d,R){
+  assert(validScope(s)&&denseFit(C,s.P.length)&&denseFit(R,s.P.length)&&s.A.length+C.length<=30&&fit(d,C.length),"unsupported composition scope");
   let next={n:s.n,A:[...s.A,...mul(C,s.P)],b:s.b|(d<<s.A.length),P:mul(R,s.P)};
   if(c.kind==="empty")return {next,lower:null};
   let Bt=trans(c.B,s.P.length);
@@ -309,6 +552,46 @@ function research(){
   let v=new Set();for(let x=0;x<2**s.n;x++)if(apply(s.A,x)===s.b)v.add(apply(s.P,x));
   return [...v].sort((a,b)=>a-b);
  }
+
+ function boundaryAudit(legacy){
+  let cases=0,legacyFalseAccepts=0,guardRejected=0,validEdges=0,malformedRejected=0,stageRejected=0;
+  const exactDot=(a,b)=>{let x=BigInt(a)&BigInt(b),p=0;while(x){p^=1;x&=x-1n}return p};
+  const exactApply=(rows,x)=>rows.reduce((v,r,i)=>v|(BigInt(exactDot(r,x))<<BigInt(i)),0n);
+  function falsify(s,c,x,wrongImage=false){
+   assert(exactApply(s.A,x)===BigInt(s.b),"literal source witness");
+   if(wrongImage){let actual=[exactApply(s.P,0),exactApply(s.P,1)];assert(actual[0]===0n&&actual[1]!==BigInt(c.B[0]),"literal wrong image")}
+   cases++;
+   if(legacy){assert(legacy(s,c),"legacy counterexample did not reproduce");legacyFalseAccepts++}
+   assert(!check(s,c),"out-of-profile claim accepted");guardRejected++;
+  }
+  for(let i=32;i<40;i++){
+   let j=i-32,u=2**j,v=2**i;
+   falsify({n:i+1,A:[v],b:1,P:[1]},{kind:"empty",w:1},v);
+   let A=Array(i+1).fill(0);A[j]=A[i]=1;
+   falsify({n:1,A,b:u+v,P:[1]},{kind:"empty",w:u},1);
+   let P=Array(i+1).fill(0);P[i]=1;
+   falsify({n:1,A:[],b:0,P},{kind:"image",x0:0,y0:0,B:[u],L:[1],Q:[u],D:Array(i+1).fill(0)},1,true);
+  }
+  // Exact bit-29 boundary, 30 rows, 30 outputs, and zero-dimensional source.
+  let A=Array(30).fill(0),P=Array(30).fill(0);A[29]=P[29]=2**29;
+  for(let s of [{n:30,A,b:2**29,P},{n:0,A:[],b:0,P:[]},{n:1,A:[0],b:1,P:[1]}]){
+   let c=build(s);assert(check(s,c),"valid edge rejected");validEdges++;
+  }
+  const good={n:1,A:[1],b:0,P:[1]},c=build(good);
+  const holes=Array(1);
+  for(let s of [null,{...good,n:-1},{...good,n:1.5},{...good,n:NaN},{...good,b:2},{...good,A:[null]},{...good,A:holes}]){
+   assert(!check(s,c),"malformed scope accepted");malformedRejected++;
+  }
+  // A typed D row may not be silently omitted, even when it is zero.
+  const zero={n:1,A:[],b:0,P:[0]},zc=build(zero);
+  assert(!check(zero,{...zc,D:Array(1)}),"sparse receipt accepted");malformedRejected++;
+  for(let [s,C,d,R] of [[{n:1,A:Array(30).fill(0),b:0,P:[1]},[1],0,[1]],[good,[1],2,[1]],[good,[1],0,Array(31).fill(1)]]){
+   let rejected=false;try{stage(s,build(s),C,d,R)}catch(e){rejected=true}
+   assert(rejected,"unsafe stage accepted");stageRejected++;
+  }
+  return {cases,legacyFalseAccepts:legacy?legacyFalseAccepts:null,guardRejected,validEdges,malformedRejected,stageRejected};
+ }
+
  let counts={contracts:0,emptyParent:0,emptyChild:0,nonempty:0,zeroRank:0,outputMembershipChecks:0,mutationsRejected:0,chainSteps:0};
  function run(s,c,C,d,R,chain=false){
   assert(check(s,c),"parent");
@@ -365,6 +648,6 @@ function research(){
   let med=samples[0].map((_,i)=>samples.map(a=>a[i]).sort((a,b)=>a-b)[2]);
   bench.push({n,m,k,scopes:scopes.length,replays:5,medianMs:med,samples});
  }
- return {status:"FINITE_PASS_NOT_FORMAL",counts,bench,timingColumns:["shared scope construction","fresh full producer","reduced producer","receipt composition","joint validation and image comparison"],hiddenPredicateCounterexample:true};
+ return {status:"FINITE_PASS_NOT_FORMAL",boundaryAudit:boundaryAudit(),counts,bench,timingColumns:["shared scope construction","fresh full producer","reduced producer","receipt composition","joint validation and image comparison"],hiddenPredicateCounterexample:true};
 }
 console.log(JSON.stringify(research(),null,2));
