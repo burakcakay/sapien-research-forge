@@ -1,0 +1,390 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-017",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-016",
+  "previous_path": "BKM/runs/20261204T191121Z-BKM-016.json",
+  "previous_commit": "61bd8566ff256e8d675a4e7f151da5ed717a627a",
+  "frontier": "F02o",
+  "scope": "Instruction-to-target remapping versus fixed cue reflex, rule-sensitive automatic responses and immediate feedback-free transfer. Select benign pupil/EDA readouts for conceptual design; no human intervention performed.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "eLife publisher",
+    "Wiley publisher"
+  ],
+  "source_ledger": [
+    {
+      "id": "BKM-017-S1",
+      "citation": "Atlas & Phelps, Learning & Memory (2018)",
+      "date": "2018-02",
+      "doi": "10.1101/lm.046359.117",
+      "pmid": "29339561",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772389/",
+      "access": "full text methods/results; detailed supplement not inspected",
+      "type": "controlled_human_randomized_stimulus_group",
+      "species": "human",
+      "n": 40,
+      "n_groups": [
+        20,
+        20
+      ],
+      "comparator": "fear-relevant versus neutral stimuli; both received reversal instructions; unreinforced pre/post comparisons",
+      "measurement": "normalized skin conductance response (SCR)",
+      "unit": "normalized, dimensionless",
+      "effect": {
+        "stimulus_by_reversal_beta": 0.13,
+        "p": "<0.001",
+        "fitted_reversal_parameter_both": 1
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "instruction/expectancy not separated from intent",
+        "habituation",
+        "model-dependent jackknife estimates",
+        "no cue-only arm that lacks instructed reversal"
+      ],
+      "finding": "SCR reversed following instructions before new reinforcement. No detected group difference in instructed reversal. This establishes rapid instruction-dependent response, not direct sudomotor control."
+    },
+    {
+      "id": "BKM-017-S2",
+      "citation": "Kay et al., eLife (2022)",
+      "date": "2022-03-31",
+      "doi": "10.7554/eLife.72484",
+      "pmid": "35356890",
+      "url": "https://elifesciences.org/articles/72484",
+      "access": "indexed full-text results and exclusion criteria; direct re-open blocked",
+      "type": "controlled_human_nonrandom_group",
+      "species": "human",
+      "n": 60,
+      "n_recruited": 75,
+      "n_groups": [
+        42,
+        18
+      ],
+      "comparator": "general imagery sample versus self-selected aphantasia; actual perception and set-size contrasts",
+      "measurement": "pupil diameter change from baseline",
+      "unit": "mm; statistical effects dimensionless",
+      "effect": {
+        "imagery_luminance_F_general": 67.42,
+        "df_general": [
+          1,
+          41
+        ],
+        "p_general": "<0.0001",
+        "imagery_luminance_F_aphantasia": 0.193,
+        "df_aphantasia": [
+          1,
+          17
+        ],
+        "p_aphantasia": 0.67,
+        "BF01_aphantasia": 3.18,
+        "imagery_strength_r_general": 0.62
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "nonrandom cohorts differ in age and recruitment",
+        "imagery-group criteria include binocular rivalry performance",
+        "cognitive load and afterimages affect pupil",
+        "15 exclusions overall"
+      ],
+      "finding": "Imagery luminance modulated pupil in general sample but not detectably in aphantasia; perceptual response and effort-related dilation remained. Supports distinct sensory imagery route, not direct pupil actuator access."
+    },
+    {
+      "id": "BKM-017-S3",
+      "citation": "Meissner et al., Nature Human Behaviour (2024)",
+      "date": "2023-10-30 online; 2024-01 issue",
+      "doi": "10.1038/s41562-023-01729-z",
+      "pmid": "37904022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10810759/",
+      "access": "indexed full-text methods/results/discussion; direct reopen CAPTCHA",
+      "type": "controlled_human_yoked_feedback_and_independent_cohort",
+      "species": "human",
+      "n": 54,
+      "n_scope": "experiment 1A final analyses only; experiment 1B independent cohort n=25, not added to n",
+      "n_groups": [
+        27,
+        27
+      ],
+      "comparator": "veridical pupil feedback versus yoked visual feedback; separate within-person pre/post cohort",
+      "measurement": "Up minus Down pupil modulation index; secondary brainstem BOLD and cardiovascular readouts",
+      "unit": "pupil diameter; exact figure scale not extracted; partial eta squared dimensionless",
+      "effect": {
+        "group_main_effect_F": 21.49,
+        "df": [
+          1,
+          21.58
+        ],
+        "p": 0.001,
+        "partial_eta_squared": 0.5,
+        "scope": "across sessions including immediate no-feedback session, not isolated transfer effect"
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "experimenter not blinded in 1A",
+        "pupil reflects multiple neuromodulatory systems and luminance/effort",
+        "mental strategies differ",
+        "immediate transfer not delayed retention",
+        "group-by-session interaction not significant"
+      ],
+      "finding": "Veridical feedback group had greater modulation overall; immediate no-feedback performance remained and separate cohort showed pre/post improvement. LC BOLD and other nuclei co-modulated, not selective LC access."
+    },
+    {
+      "id": "BKM-017-S4",
+      "citation": "Patterson, Lipp & Luck, Psychophysiology (2024)",
+      "date": "2023-09-03 online; 2024-01 issue",
+      "doi": "10.1111/psyp.14429",
+      "pmid": "37661638",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.14429",
+      "access": "indexed full-text methods/results and PubMed abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 106,
+      "n_scope": "EDA analysis; 108 recruited; 107 self-report analysis",
+      "n_groups": [
+        55,
+        51
+      ],
+      "comparator": "reversed category instruction versus unchanged category instruction",
+      "measurement": "range-corrected square-root-transformed EDA, expectancy and valence ratings",
+      "unit": "dimensionless normalized EDA; raw conductance in microsiemens",
+      "effect": {
+        "valence_GS_phase_group_F": 17.19,
+        "df_valence": [
+          1,
+          105
+        ],
+        "p_valence": "<0.001",
+        "partial_eta_squared_valence": 0.141,
+        "EDA_second_interval_GS_main_F": 5.96,
+        "df_EDA": [
+          1,
+          104
+        ],
+        "p_EDA": 0.016,
+        "partial_eta_squared_EDA": 0.054,
+        "EDA_second_interval_remaining_omnibus_p": ">0.244"
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "perceptual similarity may dominate abstract category instruction",
+        "response habituation",
+        "EDA nonresponder exclusion",
+        "not an equivalence test"
+      ],
+      "finding": "Reclassification removed differential self-reported valence and expectancy without reversing generalized EDA. A key negative result for generic physiological remapping."
+    }
+  ],
+  "new_evidence_count": 4,
+  "new_methodology_count": 0,
+  "independence": "Four distinct DOI/PMID records checked against bootstrap and checkpoint; different author groups, not four replications of one protocol. Historical ledger not independently audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "physical_cue",
+      "abstract_rule",
+      "intent",
+      "imagery",
+      "expectancy",
+      "arousal",
+      "pupil",
+      "sudomotor_activity",
+      "EDA",
+      "feedback",
+      "learned_policy",
+      "LC_BOLD"
+    ],
+    "edges": [
+      {
+        "from": "physical_cue",
+        "to": "expectancy",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S1",
+          "BKM-017-S4"
+        ],
+        "conditions": "conditioned cues"
+      },
+      {
+        "from": "abstract_rule",
+        "to": "expectancy",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S1",
+          "BKM-017-S4"
+        ],
+        "conditions": "instruction and learned associations"
+      },
+      {
+        "from": "expectancy",
+        "to": "EDA",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S1"
+        ],
+        "conditions": "not uniquely mediated; S4 null for generalized EDA"
+      },
+      {
+        "from": "intent",
+        "to": "imagery",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S2"
+        ],
+        "conditions": "imagery task; mediation not isolated"
+      },
+      {
+        "from": "imagery",
+        "to": "pupil",
+        "sign": "bright negative relative to dark",
+        "evidence": [
+          "BKM-017-S2"
+        ],
+        "conditions": "general imagery group; aphantasia null"
+      },
+      {
+        "from": "feedback",
+        "to": "learned_policy",
+        "sign": "positive modulation association",
+        "evidence": [
+          "BKM-017-S3"
+        ],
+        "conditions": "veridical vs yoked; acquisition mechanism not isolated"
+      },
+      {
+        "from": "learned_policy",
+        "to": "arousal",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S3"
+        ],
+        "conditions": "inferred mental strategy route"
+      },
+      {
+        "from": "arousal",
+        "to": "pupil",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S3"
+        ],
+        "conditions": "constant lighting; not exclusive"
+      },
+      {
+        "from": "arousal",
+        "to": "LC_BOLD",
+        "sign": "conditional",
+        "evidence": [
+          "BKM-017-S3"
+        ],
+        "conditions": "association; not specific neurotransmitter measurement"
+      },
+      {
+        "from": "sudomotor_activity",
+        "to": "EDA",
+        "sign": "positive proxy",
+        "evidence": [
+          "BKM-017-S1",
+          "BKM-017-S4"
+        ],
+        "conditions": "sensor and skin calibration"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "pupil diameter",
+      "sudomotor state",
+      "arousal",
+      "expectancy",
+      "imagery state",
+      "learned policy"
+    ],
+    "u": "intent and chosen cognitive strategy",
+    "v": "external feedback, separate from instruction cue/rule",
+    "w": [
+      "luminance",
+      "accommodation",
+      "effort",
+      "respiration",
+      "drift",
+      "movement",
+      "history"
+    ],
+    "theta": "unknown subject-specific dynamics",
+    "dynamics": "dx/dt=F(x,u,v,w;theta) with cue and rule as exogenous components of w under experimental randomization; no estimated parameters",
+    "measurement": "y=H(x)+epsilon, H includes pupil diameter and EDA readouts; BOLD optional indirect proxy"
+  },
+  "control_assessment": {
+    "measurement": "supported pupil diameter and EDA, not specific neural actuator",
+    "modulation": "supported context-dependent",
+    "causal_effect": "instruction manipulation and feedback comparison support protocol effects, not intent mediation",
+    "selective_control": "not established; pupil and arousal coupled",
+    "bidirectional": "pupil Up/Down contrast supported; independent absolute bidirectionality and EDA generalization not certified",
+    "retention_without_feedback": "immediate pupil transfer supported; delayed retention not established",
+    "generalization": "novel arbitrary mapping not established; EDA category reclassification null"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0018",
+    "type": "bounded factorial interaction witness; standard factorial contrasts, BKM application; not claimed novel general theorem",
+    "assumptions": [
+      "balanced crossed cue C and mapping R each in {-1,+1}, target T=C*R, active A=1 vs matched cue-only A=0",
+      "cell means measured in prespecified units, independent calibration; identical cue/rule interaction nuisance shared across arms, active-specific nuisance additive in C,R plus bounded residual per cell |e|<=eta",
+      "random assignment of factors or valid design-specific inference; no target leakage, comparable history and sensors; empirical sampling uncertainty must be included separately or in eta"
+    ],
+    "model": "mu[a,c,r]=h(c,r)+a*(k0+kc*c+kr*r+beta*c*r)+e[a,c,r]",
+    "derivation": "W=(1/4)*sum_{c,r} c*r*(mu[1,c,r]-mu[0,c,r]). Orthogonality on the four cells cancels arbitrary shared h and additive active terms. W=beta+(1/4)*sum c*r*(e1-e0); hence |W-beta|<=2eta and |beta|>=max(0,|W|-2eta). With beta=0 a strict |W|>2eta rejects this restricted null. A fixed cue reflex alone cancels, even a shared rule-aware reflex cancels.",
+    "counterexample": "An active-only automatic semantic mapping process q=C*R, y=h+A*(k0+kc*C+kr*R+beta*q) has identical cell means to deliberate target controller q=T. Nonzero W cannot establish direct intentional access, if active-specific semantic/arousal response has the same interaction. This is an observational equivalence, not a biological assertion.",
+    "falsification": "Analyze held-out novel mappings in existing or ethics-approved benign data with matched cue-only arm, fixed endpoints and independently calibrated residual bound plus simultaneous confidence intervals. If the bound is exceeded, reject the restricted null only. If active-specific automatic semantic processing is not bounded, no direct access inference. Delayed feedback-free test and independent physiological channels needed.",
+    "limitations": [
+      "No empirical eta estimated; no calibrated participant-level inference",
+      "Matching instruction does not guarantee matching expectancy, effort or rule processing",
+      "Factorial contrast is a population-level contrast, not individual selective or bidirectional actuation proof",
+      "Null is not equivalence; arbitrary active-specific interaction can mimic beta"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaustive integer errors {-1,0,1} across eight cells and beta in {-3,0,3}; fixed nonzero shared interaction and additive nuisance; eta=1; W4=4W",
+      "code": "const cells=[[-1,-1],[-1,1],[1,-1],[1,1]];\nlet cases=0, violations=0, nullFalsePositive=0, nullCases=0, certified=0, equivalent=0;\nfor(const b of [-3,0,3]){\n for(let m=0;m<3**8;m++){\n  let k=m, e=[];for(let j=0;j<8;j++){e.push(k%3-1);k=Math.floor(k/3);}\n  let w4=0;\n  for(let j=0;j<4;j++){\n   const [c,r]=cells[j], t=c*r, shared=5*c-2*r+7*t;\n   const passive=shared+e[j], active=shared+2+3*c-r+b*t+e[j+4];\n   w4+=t*(active-passive);\n   const direct=shared+2+3*c-r+b*t;\n   const automatic=shared+2+3*c-r+b*(c*r);\n   if(direct===automatic)equivalent++;\n  }\n  cases++;\n  if(Math.abs(w4-4*b)>8)violations++;\n  if(b===0){nullCases++;if(Math.abs(w4)>8)nullFalsePositive++;}\n  if(Math.abs(w4)>8)certified++;\n }\n}\nreturn {cases,violations,nullCases,nullFalsePositive,certified,equivalent_cell_checks:equivalent};",
+      "output": {
+        "cases": 19683,
+        "violations": 0,
+        "nullCases": 6561,
+        "nullFalsePositive": 0,
+        "certified": 12276,
+        "equivalent_cell_checks": 78732
+      }
+    }
+  },
+  "red_team": [
+    "RCT assignment supports protocol-level causal claims only; mediator remains unidentified.",
+    "EDA and pupil are proxies, BOLD is not neurotransmitter concentration.",
+    "Small samples, nonrandom imagery groups, post-assignment exclusions; historical publication and cohort overlap audit remains open.",
+    "Arousal/effort may be active-specific and rule-dependent, invalidating the nuisance bound.",
+    "Patterson EDA null is not proof of zero or contradicted by Atlas (different remapping and task).",
+    "Meissner immediate transfer cannot certify delayed retention; no significant group-by-session interaction in cited analysis.",
+    "No risky self-experiment, no stimulation parameters or intervention guidance; clinical research requires oversight."
+  ],
+  "negative_null_findings": [
+    "Generalized EDA did not reverse with category instructions in S4 despite changes to subjective responses.",
+    "Imagery-luminance effect not significant in aphantasia S2; effort-related dilation preserved.",
+    "Direct, arbitrary, cue-free actuator access not identified, even in ideal contrast model."
+  ],
+  "next_frontier": "F02p",
+  "next_question": "Can an active-specific shared arousal/semantic interaction be independently bounded using orthogonal physiological channels and held-out cue mappings? Examine nuisance-subspace calibration and causal measurement invariance, including pupil/EDA dissociation and feedback-free delayed transfer.",
+  "limitations": [
+    "No raw human data reanalysis, no new biological experiment.",
+    "Some full-text pages accessible only through indexed sections; missing effect estimates and intervals are null.",
+    "No clinical registry or OSF dataset inspected this turn; targeted publisher/PubMed scope selected for remapping question.",
+    "Mathematical model and finite parameter grid selected for clarity; no general physiological effect size inferred."
+  ]
+}
