@@ -1,0 +1,463 @@
+{
+  "schema": "bkm.run.v1",
+  "run_id": "BKM-002",
+  "date_utc": "2026-12-04T05:11:21Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "path": "BKM/runs/20261204T031121Z-BKM-001.json",
+    "commit": "bebbd73af28709dba9ce2c7e0f4a7cd85bd95031"
+  },
+  "frontier": "F01b",
+  "question": "Can retained target-specific gain be separated from common physiological nuisance?",
+  "source_ledger": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers publisher",
+      "OpenAlex",
+      "OSCR"
+    ],
+    "attempted_unavailable": [
+      "OSF dataset 58mgx direct access",
+      "direct PMC page for 2026 review (challenge)"
+    ],
+    "new_primary_count": 3,
+    "new_review_count": 1,
+    "scope": "Targeted search, not systematic; DOI deduplicated against checkpoint; review overlaps earlier primary literature and is not counted as an independent experiment."
+  },
+  "evidence": [
+    {
+      "id": "BKM-E0008",
+      "authors": "Weiss et al.",
+      "date_online": "2020-01-25",
+      "date_issue": "2020-04-15",
+      "doi": "10.1016/j.neuroimage.2020.116580",
+      "pmid": "31987998",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31987998/",
+      "access": "abstract_only",
+      "class": "randomized_double_blind_yoked_control_feasibility_human",
+      "n": 38,
+      "population": "healthy participants",
+      "comparator": "yoked feedback",
+      "intervention": "single-session frontostriatal connectivity neurofeedback",
+      "measurement": "network connectivity estimates and respiratory parameters",
+      "units": "correlation-based connectivity; exact scale not extracted",
+      "effect": {
+        "estimate": null,
+        "ci": null
+      },
+      "finding": "Respiration rate and regularity associated strongly with connectivity estimates; global signal regression was the most effective tested correction in this dataset.",
+      "confounders": [
+        "shared BOLD data for reward and offline outcome",
+        "respiratory vascular contribution",
+        "global regression can remove neural variance",
+        "one session"
+      ],
+      "control": {
+        "observability": "mixed proxy",
+        "modulation": "not adjudicated from abstract",
+        "causal_effect": "randomized design; respiratory association itself correlational",
+        "selectivity": "not established",
+        "bidirectional": "not established",
+        "retention": "not established",
+        "generalization": "not established"
+      }
+    },
+    {
+      "id": "BKM-E0009",
+      "authors": "Marxen et al.",
+      "date": "2016-04-26",
+      "doi": "10.3389/fnhum.2016.00183",
+      "pmid": "27199706",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2016.00183/full",
+      "access": "publisher methods/results/discussion and PubMed abstract",
+      "class": "human_within_subject_balanced_direction",
+      "n": 32,
+      "n_physiology": 27,
+      "comparator": "balanced direction assignment; no separate sham group or equivalent pre-training measurement",
+      "measurement": "bilateral amygdala BOLD up-minus-down contrast after three sessions",
+      "units": "standardized Cohen d",
+      "effect": {
+        "d": 0.43,
+        "ci95": [
+          0.23,
+          0.64
+        ],
+        "reported_bodily_strategies_n": 13,
+        "respiration_rank_correlation": {
+          "r": -0.183,
+          "p": 0.361
+        }
+      },
+      "finding": "Post-training no-feedback contrast favored assigned direction; both active conditions were below rest. Authors caution respiratory contribution may inflate effect. Rank correlation of respiration and regulation not significant; possible effect in subset.",
+      "confounders": [
+        "respiration",
+        "body tension",
+        "arousal",
+        "no independent sham",
+        "outlier sensitivity"
+      ],
+      "control": {
+        "observability": "BOLD proxy",
+        "modulation": "relative direction supported",
+        "causal_effect": "balanced assignment supports use of feedback information, not specific neural pathway",
+        "selectivity": "not established",
+        "bidirectional": "relative contrast only, not above and below rest",
+        "retention": "immediate no-feedback signal contrast",
+        "generalization": "not established"
+      }
+    },
+    {
+      "id": "BKM-E0010",
+      "authors": "Haruki et al.",
+      "date": "2025-09-09",
+      "doi": "10.1162/imag.a.142",
+      "pmid": "40937158",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12421695/",
+      "access": "full_text_methods_results",
+      "class": "single_blind_nonrandom_sequential_sham_control_human",
+      "n": 54,
+      "groups": {
+        "active": 28,
+        "sham": 26
+      },
+      "comparator": "noncontingent feedback; sequential assignment",
+      "measurement": "right insula pattern classifier, heartbeat counting accuracy, heart rate, emotional appraisal",
+      "units": "dimensionless standardized effects; beats/min",
+      "effect": {
+        "heartbeat_accuracy_interaction": {
+          "F": 5.733,
+          "df": [
+            1,
+            52
+          ],
+          "p": 0.02,
+          "partial_eta2": 0.099
+        },
+        "active_prepost": {
+          "d": 0.466,
+          "p_corrected": 0.005,
+          "ci": null
+        },
+        "actual_heart_rate_interaction": {
+          "F": 1.069,
+          "p": 0.306
+        },
+        "emotion_interaction": {
+          "p": 0.982
+        },
+        "pattern_learning_accuracy_correlation": {
+          "r": 0.602,
+          "ci95": [
+            0.296,
+            0.796
+          ]
+        },
+        "age_difference_p": "<0.001"
+      },
+      "finding": "Heartbeat counting accuracy improved relative to sham in group-by-session analysis; no differential heart-rate change or emotional appraisal effect detected; group-level NF scores not significantly different. Mean ROI activation did not systematically change.",
+      "confounders": [
+        "nonrandom sequential allocation and age imbalance",
+        "heartbeat counting affected by beliefs/estimation",
+        "single session",
+        "classifier proxy",
+        "correlation does not establish mediation"
+      ],
+      "open_data": {
+        "url": "https://osf.io/58mgx/",
+        "status": "author-reported BIDS data; direct access failed; not downloaded/reanalyzed"
+      },
+      "control": {
+        "observability": "pattern and behavior proxies",
+        "modulation": "some pattern discrimination and counting performance",
+        "causal_effect": "limited by allocation",
+        "selectivity": "not established for neural state",
+        "bidirectional": "not established for physiology",
+        "retention": "no delayed test; immediate behavioral transfer only",
+        "generalization": "emotion null; organ actuation not shown"
+      }
+    },
+    {
+      "id": "BKM-R0001",
+      "authors": "Zhang et al.",
+      "date": "2026-04-13",
+      "doi": "10.1162/imag.a.1215",
+      "pmid": "41993140",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13081740/",
+      "access": "indexed abstract and full-text methods/results excerpts; direct page challenge",
+      "class": "systematic_review_meta_analysis",
+      "n_studies": 227,
+      "n_humans": null,
+      "comparator": "cross-study online physiological correction vs no reported correction",
+      "measurement": "reported physiology recording and correction, last-run target activation",
+      "units": "study counts, percentages, standardized d",
+      "effect": {
+        "physiology_recorded": {
+          "n": 41,
+          "percent": 18.1
+        },
+        "online_correction": {
+          "n": 71,
+          "percent": 31.3
+        },
+        "offline_correction": {
+          "n": 66,
+          "percent": 29.1
+        },
+        "BOLD_meta_n": 47,
+        "corrected": {
+          "d": 0.73,
+          "ci95": [
+            0.44,
+            1.02
+          ]
+        },
+        "uncorrected": {
+          "d": 0.68,
+          "ci95": [
+            0.51,
+            0.86
+          ]
+        },
+        "subgroup_p": 0.8
+      },
+      "finding": "Physiological monitoring rarely reported; no detected subgroup difference in target regulation effect size. This is not equivalence or a randomized comparison of denoising.",
+      "confounders": [
+        "heterogeneity",
+        "reporting bias",
+        "nonrandom study-level correction choice",
+        "overlapping source literature",
+        "clinical outcome not assessed"
+      ],
+      "control": {
+        "observability": "measurement-quality review",
+        "modulation": "aggregate proxy effect",
+        "causal_effect": "not identified for correction",
+        "selectivity": "not established",
+        "bidirectional": "not addressed",
+        "retention": "not addressed",
+        "generalization": "not addressed"
+      }
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_strategy"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "x",
+        "type": "target_neural_state"
+      },
+      {
+        "id": "a",
+        "type": "shared_arousal_vascular_motion"
+      },
+      {
+        "id": "y",
+        "type": "multi_output_BOLD_proxy"
+      },
+      {
+        "id": "z",
+        "type": "heartbeat_counting"
+      },
+      {
+        "id": "h",
+        "type": "actual_heart_rate"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context_dependent",
+        "status": "candidate target pathway",
+        "evidence": [
+          "BKM-E0009",
+          "BKM-E0010"
+        ]
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "context_dependent",
+        "status": "possible learned nuisance route",
+        "evidence": [
+          "BKM-E0008",
+          "BKM-E0009"
+        ]
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "variable",
+        "status": "physiological association, not isolated causal loading",
+        "evidence": [
+          "BKM-E0008",
+          "BKM-R0001"
+        ]
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement_dependent",
+        "status": "neurovascular measurement model"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "protocol_defined",
+        "status": "feedback derived from same proxy"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "status": "candidate adaptation"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "unknown",
+        "status": "candidate mediation, not established",
+        "evidence": [
+          "BKM-E0010"
+        ]
+      },
+      {
+        "from": "h",
+        "to": "z",
+        "sign": "measurement_dependent",
+        "status": "heartbeat count accuracy depends on reference heart rate",
+        "evidence": [
+          "BKM-E0010"
+        ]
+      }
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0003",
+    "class": "exact_linear_algebra_specialization_not_novel_general_theorem",
+    "state_model": "dx/dt=F(x,u,v,w;theta); feedback-off matched contrast approximated by y=s*b+G*a+e. b scalar retained target contrast, s known calibrated target signature, G known nuisance loading matrix, a arbitrary nuisance amplitude, e bounded noise. y is vector of observed contrasts, not full biological state.",
+    "assumptions": [
+      "linear additive contrast at fixed context",
+      "s and G calibrated independently, common coordinate units",
+      "Euclidean norm, noise bound E known",
+      "not a causal proof; feedback-off pre/post sham contrast required to label learning"
+    ],
+    "derivation": "P=I-G G^+ is orthogonal projection onto col(G) perpendicular. If P*s=0, then s=G*c and (b,a) and (b+delta,a-c*delta) produce identical y for every delta. Otherwise q=P*s, q^T G=0, q^T s=||q||^2, so b_hat=q^T y/||q||^2. Cauchy-Schwarz gives |b_hat-b|<=E/||q||, tight for e parallel q. Nonzero target contrast is certified only if |b_hat|>E/||q||. If true G=G0+DeltaG, ||DeltaG||op<=D, ||a||<=A, use E+D*A in bound (known s); unknown nuisance amplitude or target signature voids guarantee. Equal channel subtraction is valid only for equal nuisance loadings, and even then can delete target signal. Projection does not identify causality or independent organ control.",
+    "simulation": {
+      "executed": true,
+      "language": "Python NumPy",
+      "code": "import numpy as np\nG=np.array([[1.],[2.],[1.]])\ns=np.array([1.,0.,0.]); P=np.eye(3)-G@np.linalg.pinv(G); q=P@s\nfor b,a in [(0,3),(2,3),(-2,-3)]:\n y=s*b+G[:,0]*a; print(b,a,y.tolist(),float(y[0]-y[1]),float(q@y/(q@q)))\nprint(q,np.linalg.norm(q),.1/np.linalg.norm(q))\nfor d in [1,.1,.01,.001,0]:\n st=G[:,0]/np.linalg.norm(G)+d*q/np.linalg.norm(q); n=np.linalg.norm(P@st); print(d,n,None if n<1e-12 else .1/n)",
+      "outputs": [
+        {
+          "b": 0,
+          "a": 3,
+          "y": [
+            3,
+            6,
+            3
+          ],
+          "naive": -3,
+          "estimate": -1.332267629550188e-15
+        },
+        {
+          "b": 2,
+          "a": 3,
+          "y": [
+            5,
+            6,
+            3
+          ],
+          "naive": -1,
+          "estimate": 1.9999999999999982
+        },
+        {
+          "b": -2,
+          "a": -3,
+          "y": [
+            -5,
+            -6,
+            -3
+          ],
+          "naive": 1,
+          "estimate": -1.9999999999999982
+        }
+      ],
+      "q": [
+        0.8333333333333333,
+        -0.3333333333333335,
+        -0.16666666666666674
+      ],
+      "q_norm": 0.9128709291752768,
+      "error_bound_at_E_point1": 0.10954451150103324,
+      "near_collinear": {
+        "delta": [
+          1,
+          0.1,
+          0.01,
+          0.001,
+          0
+        ],
+        "error_bound": [
+          0.1,
+          1,
+          10,
+          100,
+          null
+        ]
+      },
+      "units": "dimensionless synthetic",
+      "biological_fit": false
+    },
+    "test_design": "Use pre-registered target signatures and independently estimated nuisance subspaces, compare raw and corrected feedback/offline effects, hold out calibration data, assess singular values and sensitivity to calibration error, randomized sham and delayed transfer. Test on accessible public datasets only or supervised ethically approved trials.",
+    "falsification": "Held-out nuisance-only samples with residual above declared E+D*A refute the specified calibration/bound. Nonlinear or time-varying residuals refute stationary additive model. A null projected contrast may reflect low separability rather than absence of skill."
+  },
+  "red_team": [
+    "No universal nuisance basis; physiological fluctuation can be a meaningful neural mediator, not merely artefact.",
+    "Regression may remove genuine shared neural variation or create biased connectivity.",
+    "Feedback-off measured target contrast can retain a nuisance strategy, not necessarily specific control.",
+    "The 2025 insula study was sequential rather than randomized, with age imbalance; behavioral counting is not direct sensory proof.",
+    "Meta-analysis subgroup p=0.80 is not equivalence; neither proof of pervasive artefact nor proof of absence.",
+    "No raw data download or biological experiment; no clinical advice or risky self-experiment."
+  ],
+  "negative_findings": [
+    {
+      "id": "BKM-E0008",
+      "result": "Respiration-associated connectivity threatens interpretation of nominal neural feedback."
+    },
+    {
+      "id": "BKM-E0009",
+      "result": "Respiratory confounding possible even in feedback-free directional contrast; both active states below rest."
+    },
+    {
+      "id": "BKM-E0010",
+      "result": "No detected group-specific actual heart-rate or emotion change; counting skill not organ control."
+    }
+  ],
+  "next_frontier": {
+    "id": "F02a",
+    "question": "Can independently measured interoceptive accuracy be dissociated from estimation bias and autonomic actuation in cardiac feedback studies?",
+    "search": [
+      "heartbeat counting versus discrimination psychometrics",
+      "randomized cardiac interoceptive feedback false feedback replication",
+      "central autonomic network causal intervention multimodal measurement"
+    ],
+    "reason": "Separate sensor calibration/learned observation from actuator control, then evaluate target-specific causal gain."
+  },
+  "pending": [
+    "independent calibration of nuisance loadings and target signatures",
+    "delayed transfer and generalization",
+    "causal autonomic control",
+    "neurochemical selectivity and proxy limits",
+    "rare voluntary control replication",
+    "bootstrap bibliographic and numerical audit"
+  ],
+  "limitations": "One primary abstract-only; 2026 review indexed full-text excerpts only; OSF access failed; no new empirical experiment or clinical inference. Latest current-hour slot used; no record found for intervening 04:11 slot, not backfilled."
+}
