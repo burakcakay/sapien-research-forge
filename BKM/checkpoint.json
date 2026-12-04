@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-010",
-  "last_path": "BKM/runs/20261204T131121Z-BKM-010.json",
-  "last_commit": "76beb72f1a192bf1b18dbe236df771ee26d31a79",
+  "last_run": "BKM-011",
+  "last_path": "BKM/runs/20261204T141121Z-BKM-011.json",
+  "last_commit": "7ede003705079f34813debebc5a744af9246f0b1",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -54,9 +54,14 @@
     "10.1111/ejn.14213",
     "10.1371/journal.pcbi.1010005",
     "10.1152/jn.00061.2023",
-    "10.1007/s00221-023-06667-w"
+    "10.1007/s00221-023-06667-w",
+    "10.1007/BF00998624",
+    "10.1007/BF00998562",
+    "10.3390/s21113670",
+    "10.3389/fneur.2021.669843",
+    "10.3389/fnins.2022.828283"
   ],
-  "next_frontier": "F02i",
+  "next_frontier": "F02j",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -84,7 +89,9 @@
     "eLife 39882 trial-level source data available as figure supplements; no reanalysis yet",
     "F02h: equal-retention gated dual states observationally equivalent to gain; test independently calibrated matched pulse decay and attention controls on held-out data; contingency not independently modeled yet",
     "Tsay target_jump public repository landing page verified, Zenodo 7982916 landing inaccessible; raw motor data reanalysis pending",
-    "Al-Fawakhiri final 2023 article counted once; preprint version not independent"
+    "Al-Fawakhiri final 2023 article counted once; preprint version not independent",
+    "F02i: separate genuine feedback contingency from instruction, outcome cue, respiration and expectancy; matched marginal feedback is insufficient; delayed ITT outcome needed",
+    "Audit Ratajczak post-assignment fidelity exclusions and compare assigned-group effects; Schach raw data not public"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -135,17 +142,21 @@
     "30339299",
     "35320276",
     "37403601",
-    "37468766"
+    "37468766",
+    "612352",
+    "667190",
+    "34070475",
+    "34122314",
+    "35310086"
   ],
-  "next_question": "Can independent outcome cues and sensory error innovations predict genuine feedback-contingent physiological learning rather than displayed-score learning? Examine sham/yoked feedback and attention-matched human autonomic biofeedback studies, and use a preregistered retained no-feedback endpoint with calibrated physiological sensors.",
+  "next_question": "Can feedback contingency be isolated from instruction, expectancy and respiration through randomized matched-display designs, with objective delayed feedback-free outcomes and intention-to-treat analysis? Investigate causal mediation and post-randomization fidelity selection, then neurochemical expectancy pathways.",
   "last_delta": {
-    "human_papers": 4,
+    "human_papers": 5,
     "math_results": 1,
-    "exact_checks": 69984,
-    "equivalent_cases": 38880,
-    "equivalence_violations": 0,
-    "nondegenerate_pulse_cases": 24,
-    "pulse_failures": 0
+    "exact_checks": 1024,
+    "failed_assertions": 0,
+    "source_full_text": 3,
+    "source_abstract": 2
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
