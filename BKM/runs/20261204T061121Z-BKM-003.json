@@ -1,0 +1,455 @@
+{
+  "schema": "bkm.run.v1",
+  "run_id": "BKM-003",
+  "date_utc": "2026-12-04",
+  "slot_utc": "2026-12-04T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "run": "BKM-002",
+    "path": "BKM/runs/20261204T051121Z-BKM-002.json",
+    "commit": "103af0b8cf66201bb5b69f9eb42fb7de86659ca1"
+  },
+  "frontier": "F02a",
+  "question": "Can independently measured interoceptive accuracy be dissociated from estimation bias and autonomic actuation in cardiac feedback studies?",
+  "source_ledger": {
+    "new_distinct_primary_papers": 5,
+    "doi_pmids": [
+      {
+        "doi": "10.1016/j.biopsycho.2014.12.010",
+        "pmid": "25553874"
+      },
+      {
+        "doi": "10.1016/j.biopsycho.2018.09.004",
+        "pmid": "30218689"
+      },
+      {
+        "doi": "10.1371/journal.pone.0248246",
+        "pmid": "33725020"
+      },
+      {
+        "doi": "10.1016/j.biopsycho.2021.108239",
+        "pmid": "34902450"
+      },
+      {
+        "doi": "10.1111/psyp.70284",
+        "pmid": "41928425"
+      }
+    ],
+    "platforms_accessed": [
+      "PubMed",
+      "PMC",
+      "PLOS publisher",
+      "UCLouvain research portal",
+      "University of Birmingham research portal",
+      "Aarhus University research portal"
+    ],
+    "attempted_unavailable": [
+      "OSF vgeq4 inaccessible",
+      "OSF 9fxn6 no readable content"
+    ],
+    "dedup": "all five DOI/PMID pairs absent from checkpoint; mirrors counted once",
+    "raw_data_reanalysis": false
+  },
+  "evidence": [
+    {
+      "id": "BKM-E0012",
+      "citation": "Ring et al., Biological Psychology, 2015 Jan",
+      "doi": "10.1016/j.biopsycho.2014.12.010",
+      "pmid": "25553874",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25553874/",
+        "https://research.birmingham.ac.uk/en/publications/effects-of-heartbeat-feedback-on-beliefs-about-heart-rate-and-hea/"
+      ],
+      "access": "abstract and university bibliographic record; full text not inspected",
+      "species": "human",
+      "design": "controlled feedback comparison",
+      "n": null,
+      "comparator": "delayed versus immediate cardiac feedback; both informative about rate",
+      "measurement": "heartbeat counting accuracy",
+      "unit": "dimensionless score",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Both feedback types produced similar significant counting improvement; event-synchronous information was not necessary for the observed improvement.",
+      "confounds": [
+        "prior rate knowledge",
+        "time estimation",
+        "abstract does not provide sample/effect estimates"
+      ],
+      "negative": "Counting improvement cannot uniquely establish improved event sensing."
+    },
+    {
+      "id": "BKM-E0013",
+      "citation": "Desmedt, Luminet & Corneille, Biological Psychology, 2018 Oct",
+      "doi": "10.1016/j.biopsycho.2018.09.004",
+      "pmid": "30218689",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30218689/",
+        "https://research.dial.uclouvain.be/entities/publication/45d19a6c-1f49-4701-adc8-5d3ec65a7d1e"
+      ],
+      "access": "abstract and university bibliographic record; full text not inspected",
+      "species": "human",
+      "design": "within-participant measurement comparison",
+      "n": 123,
+      "comparator": "original counting versus explicit felt-beat-only instructions",
+      "measurement": "heartbeat counting accuracy",
+      "unit": "dimensionless score",
+      "effect": {
+        "relative_reduction_approx": 0.5
+      },
+      "uncertainty": null,
+      "finding": "Instruction restricting reports to felt events roughly halved the counting score; participants also reported rate-estimation strategies.",
+      "confounds": [
+        "instruction-dependent response criterion",
+        "self-reported strategies",
+        "not direct estimate of proportion of sensed beats"
+      ],
+      "negative": "Original count metric is sensitive to nonsensory strategy."
+    },
+    {
+      "id": "BKM-E0014",
+      "citation": "Rominger et al., PLOS ONE, 2021-03-16",
+      "doi": "10.1371/journal.pone.0248246",
+      "pmid": "33725020",
+      "urls": [
+        "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0248246",
+        "https://pubmed.ncbi.nlm.nih.gov/33725020/",
+        "https://osf.io/9fxn6/"
+      ],
+      "access": "publisher full text methods/results/discussion; OSF landing page had no readable contents",
+      "species": "human",
+      "design": "preregistered randomized conceptual replication",
+      "n": 93,
+      "comparator": "contingent biofeedback vs breathing comparator vs film control",
+      "measurement": "pre/post heartbeat temporal discrimination",
+      "unit": "dimensionless standardized effect",
+      "effect": {
+        "group_time_cohen_f_reported": 0,
+        "group_time_p": 0.98,
+        "biofeedback_d": 0.15,
+        "biofeedback_p": 0.42,
+        "across_group_d": 0.19,
+        "across_group_p": 0.08
+      },
+      "uncertainty": {
+        "confidence_interval": null,
+        "reported_power_for_medium_interaction": 0.96
+      },
+      "finding": "No detectable condition-specific improvement on the discrimination measure.",
+      "confounds": [
+        "different outcome than original study",
+        "fixed temporal offsets may not match individual sensation latency",
+        "brief intervention; null not equivalence"
+      ],
+      "negative": "Does not support generalized transfer from this training to temporal discrimination."
+    },
+    {
+      "id": "BKM-E0015",
+      "citation": "Legrand et al., Biological Psychology, 2022 Feb",
+      "doi": "10.1016/j.biopsycho.2021.108239",
+      "pmid": "34902450",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/34902450/",
+        "https://pure.au.dk/portal/en/publications/the-heart-rate-discrimination-task-a-psychophysical-method-to-est/"
+      ],
+      "access": "indexed abstract and Aarhus university record; full text not inspected",
+      "species": "human",
+      "design": "psychophysical method validation",
+      "n": 223,
+      "comparator": "exteroceptive control",
+      "measurement": "rate-belief bias, precision, metacognitive insight",
+      "unit": "bias in rate; numerical estimate not extracted",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Cardiac rate beliefs were less accurate/precise and metacognitive insight poorer than in the external-signal task.",
+      "confounds": [
+        "rate estimation is not individual-event detection",
+        "task and comparator differences",
+        "not a training intervention"
+      ],
+      "negative": "Rate-belief parameters are not direct proof of afferent sensitivity or organ control."
+    },
+    {
+      "id": "BKM-E0016",
+      "citation": "Moffatt et al., Psychophysiology, 2026-04-02",
+      "doi": "10.1111/psyp.70284",
+      "pmid": "41928425",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13047253/",
+        "https://osf.io/vgeq4/"
+      ],
+      "access": "PMC full text methods/results; OSF inaccessible",
+      "species": "human",
+      "design": "three measurement validation experiments, not a training efficacy trial",
+      "n": 224,
+      "sample_details": {
+        "experiment1_completed": 41,
+        "experiment2_attention_passed": 149,
+        "experiment3_completed": 34,
+        "experiment3_HRD_analysis": 31,
+        "n_definition": "sum of reported cohort counts, not assertion of unique pooled participants or common endpoint; analyses have additional exclusions"
+      },
+      "comparator": "adapted/original counting; temporal discrimination; external audio matching; rate discrimination",
+      "measurement": "heart rate matching (HRM) signed/absolute rate bias and reliability; ECG and camera-derived rPPG",
+      "unit": "BPM, dimensionless ICC/rho",
+      "effect": {
+        "exp1_rppg_underestimate_bpm": 7.52,
+        "exp2_count_HRM_signed_bias_spearman_rho": 0.26,
+        "p": 0.015,
+        "exp3_signed_bias_ICC": 0.722,
+        "exp3_absolute_bias_ICC": 0.343,
+        "exp3_HRM_HRD_session1_r": 0.33,
+        "exp3_HRM_HRD_session1_p": 0.072
+      },
+      "uncertainty": {
+        "rppg_underestimate_95CI_bpm": [
+          4.74,
+          10.31
+        ],
+        "signed_bias_ICC_95CI": [
+          0.51,
+          0.85
+        ],
+        "absolute_bias_ICC_95CI": [
+          0.01,
+          0.61
+        ],
+        "HRM_HRD_r_95CI": [
+          -0.03,
+          0.61
+        ]
+      },
+      "finding": "Rate estimation dissociated from adapted count and temporal discrimination in experiment 1; original count correlated with signed bias in experiment 2, but comparison against external matching bias correlation was not significant. Signed bias was moderately repeatable; absolute bias poorly repeatable.",
+      "confounds": [
+        "camera sensor bias",
+        "sample selection and exclusions",
+        "different counting instructions in different cohorts",
+        "small lab samples; nonsignificance not equivalence"
+      ],
+      "negative": "A convenient rate-matching interface is not validated as a direct event detector or actuator."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_attention"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "h",
+        "type": "physical_cardiac_state"
+      },
+      {
+        "id": "z",
+        "type": "latent_event_perception"
+      },
+      {
+        "id": "p",
+        "type": "rate_belief"
+      },
+      {
+        "id": "r",
+        "type": "reported_count_or_events"
+      },
+      {
+        "id": "q",
+        "type": "ECG_reference"
+      },
+      {
+        "id": "a",
+        "type": "autonomic_actuation"
+      },
+      {
+        "id": "w",
+        "type": "disturbances"
+      }
+    ],
+    "edges": [
+      {
+        "from": "h",
+        "to": "q",
+        "sign": "measurement",
+        "evidence": [
+          "BKM-E0014",
+          "BKM-E0016"
+        ],
+        "conditions": "ECG reference not direct subjective perception"
+      },
+      {
+        "from": "h",
+        "to": "z",
+        "sign": "unknown gain",
+        "evidence": [],
+        "conditions": "latent model, not quantified here"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "context dependent",
+        "evidence": [
+          "BKM-E0012"
+        ],
+        "conditions": "rate-informative feedback; mediation not separately estimated"
+      },
+      {
+        "from": "p",
+        "to": "r",
+        "sign": "context dependent",
+        "evidence": [
+          "BKM-E0012",
+          "BKM-E0013",
+          "BKM-E0016"
+        ],
+        "conditions": "count/rate estimate task"
+      },
+      {
+        "from": "z",
+        "to": "r",
+        "sign": "hypothesized positive",
+        "evidence": [],
+        "conditions": "event reporting; latent sensitivity not identified by count"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis not tested by this literature"
+      },
+      {
+        "from": "a",
+        "to": "h",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "separate actuation channel"
+      },
+      {
+        "from": "w",
+        "to": "h",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "physiological variation"
+      }
+    ]
+  },
+  "control_assessment": {
+    "measurement": "ECG and psychophysical report measurable, different estimands",
+    "modulation": "count score may change after information or instructions",
+    "causal_effect": "randomized Rominger trial found no specific discrimination improvement; Ring design supports alternative rate-belief pathway, not exclusive mediation",
+    "selective_control": "not shown",
+    "bidirectionality": "not tested",
+    "feedback_free_retention": "not established here",
+    "generalization": "negative evidence for transfer in one specific intervention",
+    "actuation": "not established by perception studies"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0004",
+    "type": "exact illustrative combinatorial counterexample; known entropy and hypergeometric principles, not a novelty claim",
+    "state_model": "dx/dt=F(x,u,v,w;theta), x=(h,z,p,a); measured ECG q=H_ECG(h)+epsilon; reports r=H_report(z,p)+eta. Discretized event sequence S in {0,1}^T with N=sum S, separate count and timing report.",
+    "assumptions": [
+      "integer 0<N<T",
+      "conditional on N, true event locations are uniform over all N-subsets of T slots",
+      "rate-only predictor receives N but no within-trial phase information; timing guess G of size N independent of S conditional on N",
+      "ideal reference and exact bin matches; toy model not physiological timing distribution"
+    ],
+    "derivation": [
+      "Count score C=1-|N-Nhat|/N. Choose Nhat=N; C=1 without sensing any event location.",
+      "Because output is constant given N (or independent random guess conditional on N), I(S;G|N)=0 and H(S|N,G)=log2 choose(T,N).",
+      "For any fixed G size N, overlap K=|S intersect G| has P(K=k|N)=choose(N,k) choose(T-N,N-k)/choose(T,N). Since E[K]=N^2/T, E[F1]=E[K/N]=N/T. Exact event-set match probability is 1/choose(T,N).",
+      "Thus count score=1 puts no positive lower bound on conditional timing information. A perfect event detector G=S also gets C=1, but I(S;G|N)=log2 choose(T,N) and F1=1. Count score cannot distinguish these two extremes."
+    ],
+    "simulation": {
+      "executed": true,
+      "language": "Python 3 standard library",
+      "code": "from itertools import combinations\nfrom collections import Counter\nfrom math import comb, log2\nfor T,N in [(8,2),(12,4),(16,5)]:\n g=set(range(N)); c=Counter(len(g.intersection(s)) for s in combinations(range(T),N)); m=sum(k*v for k,v in c.items())/(N*comb(T,N)); p=1/comb(T,N); assert sum(c.values())==comb(T,N); assert abs(m-N/T)<1e-12\n print(T,N,dict(sorted(c.items())),m,p,log2(comb(T,N)))",
+      "outputs": [
+        {
+          "T": 8,
+          "N": 2,
+          "hist": [
+            15,
+            12,
+            1
+          ],
+          "F1": 0.25,
+          "match_probability": 0.03571428571428571,
+          "entropy_bits": 4.807354922057604
+        },
+        {
+          "T": 12,
+          "N": 4,
+          "hist": [
+            70,
+            224,
+            168,
+            32,
+            1
+          ],
+          "F1": 0.3333333333333333,
+          "match_probability": 0.00202020202020202,
+          "entropy_bits": 8.951284714966972
+        },
+        {
+          "T": 16,
+          "N": 5,
+          "hist": [
+            462,
+            1650,
+            1650,
+            550,
+            55,
+            1
+          ],
+          "F1": 0.3125,
+          "match_probability": 0.00022893772893772894,
+          "entropy_bits": 12.092757140919852
+        }
+      ],
+      "total_enumerated": 4891,
+      "biological_fit": false
+    },
+    "test_design": "On public timestamped data or approved supervised studies, compare held-out event-time reporting against rate-only and timing-history predictors, with individual latency/tolerance calibrated on separate data. Use ECG-conditioned surrogates preserving rate, temporal autocorrelation and refractory constraints; account for cue leakage and motor timing. Independently measure rate belief and actual physiology; randomize informational cues if approved. A training contrast on held-out phase information, over matched noncontingent feedback, tests sensory transfer; no clinical self-experiment.",
+    "falsification": "For toy null, evidence of phase dependence after conditioning on N violates the conditional independence assumption, not the algebra. For realistic data, a preregistered event-timing improvement above calibrated null supports additional timing information only; does not by itself prove visceral rather than somatosensory channel or actuation."
+  },
+  "negative_findings": [
+    "BKM-E0012: similar count gains even with nonsynchronous rate feedback",
+    "BKM-E0013: count changes with instructions",
+    "BKM-E0014: no significant transfer to discrimination",
+    "BKM-E0016: camera HR underestimate; poor absolute bias reliability"
+  ],
+  "red_team": [
+    "Uniform fixed-count subsets are deliberately unrealistic; actual beats have temporal dependence and refractory constraints; do not apply numerical chance levels to humans.",
+    "Count is informative about rate; zero conditional timing information is not zero total physiological information.",
+    "Even event-phase performance can reflect external cue leakage, tactile pulsation or learned periodic prediction. Conditional null must preserve realistic history.",
+    "Nonsignificant contrasts do not establish absence or equivalence; fixed delays can penalize genuine detection.",
+    "No estimate of causal autonomic actuation in these studies; read versus write remains distinct.",
+    "No clinical or self-experiment guidance; no private data."
+  ],
+  "next_frontier": {
+    "id": "F02b",
+    "question": "Can a model of latent cardiac event sensing distinguish event-phase information from rate prediction and autonomic output using realistic ECG-conditioned surrogate nulls and supervised multimodal datasets?",
+    "search": [
+      "point-process surrogate tests preserving rate and autocorrelation",
+      "cardiac interoception phase adjustment individual latency",
+      "interoceptive signal detection and cardiac afferent pathway",
+      "randomized informational cues plus independent physiological outcomes"
+    ]
+  },
+  "pending": [
+    "multi-output identifiability and physiological noise",
+    "delayed no-booster retention, intention-to-treat replication",
+    "causal autonomic control",
+    "neurochemical selectivity and proxy limits",
+    "rare voluntary control replications",
+    "bootstrap bibliographic and numerical audit",
+    "independent nuisance calibration and target signature uncertainty",
+    "heartbeat counting bias versus cardiac discrimination",
+    "OSF 58mgx dataset access and independent analysis",
+    "realistic ECG-conditioned event timing null and independent latency calibration",
+    "OSF 9fxn6 and vgeq4 raw data availability"
+  ],
+  "limitations": "Two papers inspected via full text; three via abstracts/institutional bibliographic records. No raw biological data analyzed, no new biological experiment. OSF access inadequate. Existing bootstrap bibliography audit still pending. Current nominal slot used; earlier missing slot not backfilled."
+}
