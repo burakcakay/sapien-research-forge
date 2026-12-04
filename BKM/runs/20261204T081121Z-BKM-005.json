@@ -1,0 +1,452 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-005",
+  "date_utc": "2026-12-04",
+  "slot_utc": "2026-12-04T08:11:21Z",
+  "slot_note": "canonical next slot, not execution timestamp",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "run": "BKM-004",
+    "path": "BKM/runs/20261204T071121Z-BKM-004.json",
+    "commit": "3a64a67b45ddb2a2cbc020437beec1f076f7bc2b"
+  },
+  "frontier": "F02c",
+  "question": "Can visceral versus somatosensory cardiac routes be identified using differential timing and clinical natural contrasts?",
+  "source_ledger": {
+    "new_distinct_dois": 6,
+    "new_primary_human_papers": 5,
+    "systematic_reviews": 1,
+    "platforms_accessed": [
+      "PubMed",
+      "PMC",
+      "Nature",
+      "Wiley",
+      "Cambridge repository"
+    ],
+    "doi_pmids": [
+      {
+        "doi": "10.1093/braincomms/fcaa095",
+        "pmid": "32954340"
+      },
+      {
+        "doi": "10.1097/00006842-199809000-00007",
+        "pmid": "9773758"
+      },
+      {
+        "doi": "10.1038/nn.2411",
+        "pmid": "19881506"
+      },
+      {
+        "doi": "10.1113/eph8802548",
+        "pmid": "12955162"
+      },
+      {
+        "doi": "10.1038/s41598-021-90334-z",
+        "pmid": "34031511"
+      },
+      {
+        "doi": "10.1111/psyp.70297",
+        "pmid": "41943417"
+      }
+    ],
+    "dedup": "All six DOI and PMID identifiers absent from current checkpoint; independent primary datasets not individually linked; review not a new cohort.",
+    "raw_data_reanalysis": false
+  },
+  "evidence": [
+    {
+      "id": "BKM-E0022",
+      "citation": "Salamone et al., Brain Communications, 2020-07-08",
+      "doi": "10.1093/braincomms/fcaa095",
+      "pmid": "32954340",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7472900/",
+      "access": "full text methods/results; Cambridge institutional abstract cross-check",
+      "type": "longitudinal clinical human observational natural contrast",
+      "n": 13,
+      "controls_reported": 30,
+      "controls_recruited": 31,
+      "n_patients_T2": 11,
+      "n_patients_T3": 13,
+      "comparator": "pre-transplant, ~4.32 and ~15.12 months post-transplant; non-longitudinal healthy reference; external auditory tracking condition",
+      "measurement": "ECG-synchronized tapping accuracy, frontal EEG heartbeat-evoked potential (HEP)",
+      "effect": {
+        "T2_group_partial_eta_squared": 0.15,
+        "T2_interaction_partial_eta_squared": 0.21,
+        "T3_group_partial_eta_squared": 0.06,
+        "HEP_T2_windows_ms": [
+          [
+            266,
+            407
+          ],
+          [
+            430.5,
+            508.6
+          ]
+        ],
+        "HEP_T3_windows_ms": [
+          [
+            282,
+            466
+          ],
+          [
+            481,
+            536
+          ]
+        ]
+      },
+      "uncertainty": {
+        "IA_T1_p": 0.12,
+        "IA_T2_p": "<0.01",
+        "IA_T3_p": 0.1,
+        "T2_group_p": 0.01,
+        "T3_group_p": 0.11
+      },
+      "finding": "Cardiac tracking impaired at early follow-up, late difference not significant, whereas HEP differences persisted. Does not establish equivalence or route recovery.",
+      "confounders": [
+        "small cohort, attrition/exclusion",
+        "30 matched controls in methods summary versus 31 recruited in detailed text; preserve both",
+        "surgery, medication, hemodynamics and efferent/afferent changes co-occur",
+        "healthy controls not followed longitudinally",
+        "reinnervation not directly measured; HEP not a validated selective vagal marker"
+      ],
+      "data_access": "anonymized results and scripts on reasonable request; not obtained"
+    },
+    {
+      "id": "BKM-E0023",
+      "citation": "Barsky et al., Psychosomatic Medicine, 1998 Sep-Oct",
+      "doi": "10.1097/00006842-199809000-00007",
+      "pmid": "9773758",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9773758/",
+      "access": "abstract",
+      "type": "cross-sectional human clinical comparative",
+      "n": 26,
+      "n_eligible": 41,
+      "n_studied": 34,
+      "comparator": "historical ambulatory medical and asymptomatic samples",
+      "measurement": "ECG-triggered tone simultaneity discrimination",
+      "effect": {
+        "detectors": 9,
+        "denominator": 26,
+        "percent": 34.6
+      },
+      "uncertainty": null,
+      "finding": "Some recipients discriminated resting heartbeat timing; direct donor-heart innervation not established as necessary by this task.",
+      "confounders": [
+        "incomplete data, selection",
+        "historical comparisons",
+        "possible reinnervation not individually excluded in abstract",
+        "task cue and peripheral routes"
+      ],
+      "data_access": null
+    },
+    {
+      "id": "BKM-E0024",
+      "citation": "Khalsa et al., Nature Neuroscience, 2009-11-01",
+      "doi": "10.1038/nn.2411",
+      "pmid": "19881506",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2787640/",
+      "access": "indexed manuscript results and figure captions; publisher abstract",
+      "type": "human lesion case with clinical experimental contrast",
+      "n": 12,
+      "n_lesion": 1,
+      "n_control": 11,
+      "comparator": "age-matched healthy men; clinical pharmacological and local sensory perturbation conditions",
+      "measurement": "subjective dynamic cardiac sensation ratings and heart rate",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Patient with extensive bilateral damage including insula and ACC retained induced heartbeat sensations; localized sensory attenuation suppressed these responses in the patient, not the healthy comparison group, despite similar cardiac rate responses.",
+      "confounders": [
+        "single lesion case; damage not anatomically selective",
+        "induced cardiac sensation, not resting event timing",
+        "residual pathways and compensatory plasticity",
+        "other physiological effects of clinical perturbation"
+      ],
+      "data_access": null
+    },
+    {
+      "id": "BKM-E0025",
+      "citation": "Macefield, Experimental Physiology, 2003 Sep",
+      "doi": "10.1113/eph8802548",
+      "pmid": "12955162",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/10.1113/eph8802548",
+      "access": "publisher and PubMed abstracts",
+      "type": "human peripheral single-unit electrophysiology",
+      "n": null,
+      "n_recorded_units": 65,
+      "comparator": "fast versus slow adapting tactile afferents; within-unit cardiac phase",
+      "measurement": "median nerve single-unit recordings, ECG, skin blood flow, BP, respiration",
+      "effect": {
+        "all_units_modulated_percent": 44,
+        "slow_adapting_percent": 57,
+        "SA_I_percent": 47,
+        "SA_II_percent": 65,
+        "FA_I_modulated": 2,
+        "FA_I_n": 18,
+        "FA_II_modulated": 2,
+        "FA_II_n": 3
+      },
+      "uncertainty": null,
+      "finding": "Peripheral tactile afferents can carry cardiac rhythm. Neural signal existence does not imply conscious access.",
+      "confounders": [
+        "unit count not participant count",
+        "within-person clustering unknown",
+        "finger site not necessarily site of perceived heartbeat",
+        "no conscious timing report"
+      ],
+      "data_access": null
+    },
+    {
+      "id": "BKM-E0026",
+      "citation": "Betka et al., Scientific Reports, 2021-05-24",
+      "doi": "10.1038/s41598-021-90334-z",
+      "pmid": "34031511",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8144555/",
+      "access": "indexed full text methods/results and PubMed abstract",
+      "type": "human psychophysics",
+      "n": 52,
+      "n_with_spatial_data": 50,
+      "comparator": "within-person multi-interval ECG-tone discrimination and body-location report",
+      "measurement": "perceived timing, body map, confidence",
+      "effect": {
+        "mean_latency_approx_ms": 250,
+        "latency_confidence_r": 0.212
+      },
+      "uncertainty": {
+        "latency_confidence_p": 0.13,
+        "latency_confidence_BF": 0.87,
+        "temporal_spatial_BF": null
+      },
+      "finding": "Bayesian analysis supported absence of measured temporal-spatial relationship in this sample; location and latency alone cannot reliably assign anatomical channel.",
+      "confounders": [
+        "selected sample/exclusions",
+        "subjective spatial report",
+        "ECG-contingent auditory cues",
+        "not a direct pathway perturbation"
+      ],
+      "data_access": null
+    },
+    {
+      "id": "BKM-R0001",
+      "citation": "Steinfath et al., Psychophysiology, 2026 Apr",
+      "doi": "10.1111/psyp.70297",
+      "pmid": "41943417",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13053922/",
+      "access": "PubMed abstract and indexed full text methods/results",
+      "type": "systematic review of human M/EEG methods",
+      "n": null,
+      "n_studies": 132,
+      "comparator": "methodological practices across studies",
+      "measurement": "reporting, power estimates, cardiac artifact handling",
+      "effect": {
+        "artifact_strategy_studies": 117,
+        "artifact_strategy_denominator": 132,
+        "adequate_power_percent": "<33",
+        "max_missing_reporting_percent": 80
+      },
+      "uncertainty": null,
+      "finding": "HER protocols vary substantially; cardiac electrical fields and pulse-linked movement can confound EEG/MEG. HER alone is not a route-specific certificate.",
+      "confounders": [
+        "review includes prior primary studies, not independent replication",
+        "power estimated against meta-level effects",
+        "artifact strategies not equivalent"
+      ],
+      "data_access": "extracted dataset shared by authors, not downloaded"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "C",
+        "type": "cardiac electrical/mechanical event"
+      },
+      {
+        "id": "V",
+        "type": "visceral afferent signal"
+      },
+      {
+        "id": "P",
+        "type": "peripheral pulse mechanics"
+      },
+      {
+        "id": "S",
+        "type": "cutaneous afferent signal"
+      },
+      {
+        "id": "R",
+        "type": "perceptual report"
+      },
+      {
+        "id": "H",
+        "type": "EEG heartbeat-locked observation"
+      },
+      {
+        "id": "A",
+        "type": "cardiac field and motion artifact"
+      },
+      {
+        "id": "L",
+        "type": "external cue or common cause"
+      },
+      {
+        "id": "W",
+        "type": "latent adaptation/reinnervation"
+      }
+    ],
+    "edges": [
+      {
+        "from": "C",
+        "to": "V",
+        "sign": "unknown",
+        "evidence": "BKM-E0022 indirect clinical contrast"
+      },
+      {
+        "from": "C",
+        "to": "P",
+        "sign": "+ timing",
+        "evidence": "BKM-E0025"
+      },
+      {
+        "from": "P",
+        "to": "S",
+        "sign": "phase dependent",
+        "evidence": "BKM-E0025"
+      },
+      {
+        "from": "S",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "BKM-E0024 lesion contrast"
+      },
+      {
+        "from": "V",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "BKM-E0022 indirect"
+      },
+      {
+        "from": "V",
+        "to": "H",
+        "sign": "unknown",
+        "evidence": "hypothesis, not route-specific"
+      },
+      {
+        "from": "C",
+        "to": "A",
+        "sign": "unknown",
+        "evidence": "BKM-R0001"
+      },
+      {
+        "from": "A",
+        "to": "H",
+        "sign": "unknown",
+        "evidence": "BKM-R0001"
+      },
+      {
+        "from": "L",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "alternative causal model"
+      },
+      {
+        "from": "W",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "compensation hypothesis BKM-E0022"
+      }
+    ]
+  },
+  "control_assessment": {
+    "measurability": "ECG, peripheral pulse, peripheral units, reports and EEG; distinct proxies",
+    "modulation": "clinical perturbations support multiple possible sensing routes, not voluntary cardiac output control",
+    "causal_effect": "lesion plus local sensory attenuation supports redundancy in one case; transplant multi-component natural contrast",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not established as learned skill; late clinical adaptation not equivalence",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0006",
+    "type": "linear identifiability and observational-equivalence counterexample; standard least-squares geometry applied to BKM, not novelty claim",
+    "state_model": "x=(cardiac generator, vascular timing, visceral and somatic sensory states, adaptive weights); dx/dt=F(x,u,v,w;theta); y=(ECG,PPG,report,EEG)=H(x,v)+epsilon. For paired cardiac events T_i and peripheral arrival T_i+tau_i, interval difference is tau_i-tau_(i-1). Residualize both interval and delay difference using only pre-event context. Denote residuals E and D in ms; model report interval residual R=a E+b(E+D)+eta.",
+    "assumptions": [
+      "paired events, calibrated reference clocks and pulse site relevant to modeled route",
+      "linear stationary gains a,b during recording; no unmeasured common causes or external timing leakage",
+      "visceral route simplified to E, peripheral route to E+D; biological visceral timing may vary independently, so proxy assumption requires verification",
+      "residual noise orthogonal to E,D; delay difference measured without error for identity"
+    ],
+    "derivation": [
+      "R=(a+b)E+bD+eta. Population Gram determinant is Var(E)Var(D)-Cov(E,D)^2 = Var(E) Var(D_perp), where D_perp=D-Cov(E,D)/Var(E)*E.",
+      "With positive Var(E) and Var(D_perp), b=Cov(D_perp,R)/Var(D_perp), a=Cov(E,R)/Var(E)-b*(1+Cov(E,D)/Var(E)). If D_perp=0, only one linear combination identifiable, irrespective of sample count.",
+      "If observed D*=D+q with independent centered q, population b* = b Var(D_perp)/(Var(D_perp)+Var(q)); rank can be full despite attenuation. Under near-collinearity OLS variance increases as residual delay variation vanishes.",
+      "Counterexample: model A b=.6,a=.1 gives R=.7E+.6D+eta. Model B b=0,a=.7 and unobserved common cause Z=D contributes .6Z to R. Identical observables, different causal route. No observational timing statistic alone can distinguish them.",
+      "Clinical recovery counterexample: observed total gain a+b=1 can arise from a=.7,b=.3 or a=.1,b=.9. HEP cannot identify a without separately validating its mixing weights and artifacts. Late nonsignificant group contrast is not proof of equality."
+    ],
+    "simulation": {
+      "executed": true,
+      "language": "Python NumPy",
+      "seed": 20261204,
+      "n_per_case": 10000,
+      "code": "import numpy as np\nrng=np.random.default_rng(20261204)\nn=10000\ne=rng.normal(0,20,n)\nz=rng.normal(0,1,n)\neta=rng.normal(0,4,n)\nq=rng.normal(0,10,n)\nrows=[]\nfor name,d,meas,conf in [('separable',10*z,0,0),('weak_variation',.1*z,0,0),('collinear',.5*e,0,0),('noisy_delay',10*z,q,0),('unmeasured_common_cause',10*z,0,.6)]:\n    r=.7*e+.6*d+eta if not conf else .7*e+conf*d+eta\n    X=np.column_stack([np.ones(n),e,d+meas])\n    fit=np.linalg.lstsq(X,r,rcond=None)[0]\n    Xc=X[:,1:]-X[:,1:].mean(0)\n    rows.append(dict(case=name,rank=int(np.linalg.matrix_rank(X)),condition_number=float(np.linalg.cond(Xc)),a_hat=float(fit[1]-fit[2]),b_hat=float(fit[2]),mse=float(np.mean((r-X@fit)**2))))\nprint(rows)",
+      "results": [
+        {
+          "case": "separable",
+          "rank_including_intercept": 3,
+          "condition_number": 1.9915270673249148,
+          "a_hat": 0.0966329126326424,
+          "b_hat": 0.6032571568041272,
+          "mse": 16.12008955699411
+        },
+        {
+          "case": "weak_variation",
+          "rank_including_intercept": 3,
+          "condition_number": 199.1412013007244,
+          "a_hat": -0.22582561097601184,
+          "b_hat": 0.9257156804127816,
+          "mse": 16.12008955699411
+        },
+        {
+          "case": "collinear",
+          "rank_including_intercept": 2,
+          "condition_number": 10924233381003902,
+          "a_hat": 0.3999474634305556,
+          "b_hat": 0.3999474634305557,
+          "mse": 16.121160144892464
+        },
+        {
+          "case": "noisy_delay",
+          "rank_including_intercept": 3,
+          "condition_number": 1.4047895291753267,
+          "a_hat": 0.3948417132728944,
+          "b_hat": 0.30437902837619135,
+          "mse": 34.04742782306316
+        },
+        {
+          "case": "unmeasured_common_cause",
+          "rank_including_intercept": 3,
+          "condition_number": 1.9915270673249148,
+          "a_hat": 0.0966329126326424,
+          "b_hat": 0.6032571568041272,
+          "mse": 16.12008955699411
+        }
+      ],
+      "interpretation": "First four synthetic cases true a=.1,b=.6; fifth b=0,a=.7 plus common cause. Collinear least-squares solution arbitrary minimum norm. MSE in synthetic ms^2. No human calibration; independent Gaussian residuals not realistic point-process timing."
+    },
+    "falsification": "In existing ethically acquired multimodal recordings, evaluate within-subject paired delay variation, independent reference-site calibration, causal timing and held-out stability. Under model, estimated gain should remain consistent across independently measured delay proxies and contexts with fixed gains; route claim requires independent anatomical evidence. Failure rejects the simplified model, not all possible sensory routes."
+  },
+  "negative_findings": [
+    "late transplant behavioral contrast p=.10 does not establish recovery equivalence",
+    "single lesion study challenges sole cortical-route necessity",
+    "spatial report and timing not reliably linked in Betka cohort",
+    "HER review limits electrophysiological specificity",
+    "synthetic common-cause model exactly duplicates selective-route observations"
+  ],
+  "red_team": [
+    "clinical contrasts confounded by surgery, treatment, recovery and varying reinnervation",
+    "PPG delay includes pre-ejection and transit components; measured site may not match actual sensing site",
+    "measurement error can make rank diagnostics misleading",
+    "correlated physiological disturbances and feedback cues can mimic a peripheral coefficient",
+    "no raw patient data, intervention, or independently replicated computation by another agent",
+    "no self-experiment protocol; clinical contrasts are published research only"
+  ],
+  "next_frontier": "F02d",
+  "next_question": "Can independent microneurography, validated multi-site ECG/PPG timing and HER artifact controls bound channel weights without assuming a single anatomical route? Then connect sensory redundancy to actuation reachability rather than equating READ and WRITE."
+}
