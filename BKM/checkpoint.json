@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-003",
-  "last_path": "BKM/runs/20261204T061121Z-BKM-003.json",
-  "last_commit": "a9f39bd53da96b234ead187c4a262e911cd76a89",
+  "last_run": "BKM-004",
+  "last_path": "BKM/runs/20261204T071121Z-BKM-004.json",
+  "last_commit": "3a64a67b45ddb2a2cbc020437beec1f076f7bc2b",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -20,9 +20,14 @@
     "10.1016/j.biopsycho.2018.09.004",
     "10.1371/journal.pone.0248246",
     "10.1016/j.biopsycho.2021.108239",
-    "10.1111/psyp.70284"
+    "10.1111/psyp.70284",
+    "10.1111/psyp.70346",
+    "10.1111/psyp.70415",
+    "10.1523/JNEUROSCI.0592-21.2021",
+    "10.1111/psyp.70310",
+    "10.1162/08997660252741149"
   ],
-  "next_frontier": "F02b",
+  "next_frontier": "F02c",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -34,7 +39,9 @@
     "heartbeat counting bias versus cardiac discrimination",
     "OSF 58mgx dataset access and independent analysis",
     "realistic ECG-conditioned event timing null and independent latency calibration",
-    "OSF 9fxn6 and vgeq4 raw data availability"
+    "OSF 9fxn6 and vgeq4 raw data availability",
+    "validate interval innovation method on real ECG and independently calibrated reporting latency",
+    "disentangle visceral, peripheral and external timing channels; overlap audit for pooled PAT papers"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -51,13 +58,19 @@
     "30218689",
     "33725020",
     "34902450",
-    "41928425"
+    "41928425",
+    "42345380",
+    "42816942",
+    "34853084",
+    "42126024",
+    "11802915"
   ],
-  "next_question": "Can a model of latent cardiac event sensing distinguish event-phase information from rate prediction and autonomic output using realistic ECG-conditioned surrogate nulls and supervised multimodal datasets?",
+  "next_question": "Which sensory routes carry cardiac timing (visceral afferents vs peripheral somatosensory pulse vs task cue), and what safe observational or approved experimental contrasts can distinguish them?",
   "last_delta": {
-    "primary_studies": 5,
-    "systematic_reviews": 0,
+    "human_papers": 4,
+    "independent_human_evidence_units_conservative": 3,
+    "methodology_references": 1,
     "math_results": 1,
-    "synthetic_model_tests": 3
+    "synthetic_model_cases": 3
   }
 }
