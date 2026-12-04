@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-013",
-  "last_path": "BKM/runs/20261204T161121Z-BKM-013.json",
-  "last_commit": "e64841692880335abc08bf96c65eed70e46f643a",
+  "last_run": "BKM-014",
+  "last_path": "BKM/runs/20261204T171121Z-BKM-014.json",
+  "last_commit": "2e9edb44fb83e52d673efb21af7d077e8eb4e599",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -71,9 +71,14 @@
     "10.1017/S1461145712000818",
     "10.1038/nm.2435",
     "10.1523/JNEUROSCI.19-01-00484.1999",
-    "10.1038/sj.jcbfm.9600493"
+    "10.1038/sj.jcbfm.9600493",
+    "10.1016/j.neuroimage.2010.01.055",
+    "10.1016/j.neuroimage.2011.07.002",
+    "10.1038/npp.2015.296",
+    "10.1016/j.neuroimage.2023.120416",
+    "10.1177/0271678X251362958"
   ],
-  "next_frontier": "F02l",
+  "next_frontier": "F02m",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -109,7 +114,9 @@
     "Zunhammer public analysis code link identified, raw reanalysis pending; review overlap audit pending",
     "F02k: independently calibrate receptor availability, tracer affinity and free fraction; same-receptor tracers may not add peptide selectivity; full rank alone not robust under nuisance",
     "F02k: reconcile time-dependent receptor trafficking with ligand competition; human kinetic validation and raw data pending",
-    "Check historical Turin cohort overlap and author-mirror sample totals; no pooled independent replication claim"
+    "Check historical Turin cohort overlap and author-mirror sample totals; no pooled independent replication claim",
+    "F02l: positive exponential decay witness only valid for independently calibrated free-decay proxy; molecular labels not identified without orthogonal assays/rate calibration; raw data validation pending",
+    "Distinguish receptor adaptation memory from learned feedback-free retention; no quantitative human transfer from D2 animal work"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -177,15 +184,21 @@
     "22932428",
     "21963514",
     "9870976",
-    "17519979"
+    "17519979",
+    "20097293",
+    "21767654",
+    "26388148",
+    "37866759",
+    "40973126"
   ],
-  "next_question": "Can temporally resolved ligand and receptor-pool proxies distinguish transient ligand competition from slower receptor trafficking under bounded kinetic uncertainty? Investigate dynamic PET identifiability, tracer kinetic nuisance, and independent molecular assays or published validation datasets, then return to causal conditioning and feedback-free transfer.",
+  "next_question": "Can a previously learned conditioned physiological response persist and remain target-specific in a feedback-free transfer test when receptor history, expectation and context are controlled? Search human conditioned autonomic/endocrine/immune responses, extinction and generalization, with randomized controls and delayed tests; retain molecular calibration as unresolved.",
   "last_delta": {
-    "human_papers": 4,
-    "animal_in_vitro_papers": 1,
-    "methodological_consensus": 1,
-    "math_results": 2,
-    "exact_checks": 821,
+    "human_papers": 1,
+    "animal_papers": 4,
+    "math_results": 1,
+    "exact_parameter_cases": 400,
+    "exact_noise_cases": 10800,
+    "false_certificates": 0,
     "failed_assertions": 0
   },
   "seen_other_ids": [
