@@ -1,0 +1,427 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-015",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-014",
+  "previous_path": "BKM/runs/20261204T171121Z-BKM-014.json",
+  "previous_commit": "2e9edb44fb83e52d673efb21af7d077e8eb4e599",
+  "frontier": "F02m",
+  "scope": "Conditioned immune/endocrine response retention vs context gating, not intentional immune manipulation.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Wiley",
+    "Amsterdam UMC",
+    "OpenAlex",
+    "B2FIND/DataverseNL metadata"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Wirth et al., Brain Behav Immun",
+      "date": "2011-10",
+      "online": "2011-05-27",
+      "doi": "10.1016/j.bbi.2011.05.011",
+      "pmid": "21645613",
+      "type": "controlled_human_and_animal",
+      "species": "human and rat",
+      "n": null,
+      "control": "conditioning and unreinforced recall comparisons; group sizes not extracted",
+      "measurement": "IL-2 and IFN-gamma production in T lymphocytes",
+      "unit": null,
+      "effect": {
+        "second_recall_interval_human_days": 11,
+        "second_recall_interval_rat_days": 6,
+        "amplitude": null
+      },
+      "uncertainty": null,
+      "access": "PubMed abstract; OpenAlex metadata",
+      "finding": "Suppression was reported again at a second unreinforced cue exposure, 11 days after first human recall.",
+      "confounders": [
+        "cue still present; no self-directed cue-free test",
+        "sample sizes and quantitative effects unavailable",
+        "Essen group shared with other immune studies"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21645613/"
+    },
+    {
+      "citation": "Albring et al., Clin Pharmacol Ther",
+      "date": "2014-08",
+      "online": "2014-04-03",
+      "doi": "10.1038/clpt.2014.75",
+      "pmid": "24699032",
+      "type": "randomized_human",
+      "species": "human",
+      "n": null,
+      "control": "unreinforced cue versus pharmacologically reinforced conditions; exact allocation not extracted",
+      "measurement": "T-cell function",
+      "unit": null,
+      "effect": {
+        "response_reported_at_reexposures": [
+          2,
+          4
+        ],
+        "extinction_reported_at_reexposure": 14,
+        "amplitude": null
+      },
+      "uncertainty": null,
+      "access": "PubMed and Wiley abstracts",
+      "finding": "Conditioned suppression was reported at early recalls but extinguished after repeated unreinforced recall; not evidence of erased latent memory.",
+      "confounders": [
+        "healthy men",
+        "number of recalls differs from elapsed time",
+        "reinforced conditions cannot establish autonomous retention"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24699032/"
+    },
+    {
+      "citation": "Petrakova et al., Psychopharmacology",
+      "date": "2017-11",
+      "online": "2017-08-13",
+      "doi": "10.1007/s00213-017-4718-2",
+      "pmid": "28804807",
+      "type": "randomized_double_blind_human",
+      "species": "human",
+      "n": 31,
+      "groups": {
+        "active": 17,
+        "placebo": 14
+      },
+      "control": "placebo acquisition comparator",
+      "measurement": "plasma cortisol, noradrenaline, HR, anxiety",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract",
+      "finding": "Acquisition challenge increased endocrine measures but conditioned cue did not reproduce neuroendocrine increases at recall.",
+      "confounders": [
+        "specific cue and acquisition design",
+        "small male sample",
+        "null result not equivalence"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28804807/"
+    },
+    {
+      "citation": "Kirchhof et al., PNAS",
+      "date": "2018-04-17",
+      "online": "2018-04-02",
+      "doi": "10.1073/pnas.1720548115",
+      "pmid": "29610294",
+      "type": "within_subject_clinical_proof_of_concept",
+      "species": "human",
+      "n": 30,
+      "control": "own baseline under ongoing standard immunosuppression; no parallel sham group established",
+      "measurement": "ex vivo T cell proliferation, cytokine mRNA, plasma endocrine markers",
+      "unit": "partial eta squared dimensionless",
+      "effect": {
+        "proliferation_partial_eta2": 0.34,
+        "cortisol_interaction_partial_eta2": 0.15
+      },
+      "uncertainty": {
+        "proliferation_F": 14.36,
+        "df": [
+          2,
+          56
+        ],
+        "p_upper": 0.001,
+        "CI": null
+      },
+      "access": "PMC full text results and PubMed",
+      "finding": "Lower proliferative capacity relative to baseline under unchanged routine medication. No significant catecholamine or drug-level difference reported.",
+      "confounders": [
+        "ongoing drug treatment",
+        "order/time and expectation",
+        "ex vivo surrogate not graft outcome",
+        "nonsignificance does not establish equal exposure"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29610294/"
+    },
+    {
+      "citation": "Besedovsky et al., PNAS",
+      "date": "2020-05-19",
+      "online": "2020-05-04",
+      "doi": "10.1073/pnas.1920564117",
+      "pmid": "32366650",
+      "type": "randomized_mixed_design_human_with_separate_context_and_sham_controls",
+      "species": "human",
+      "n": 25,
+      "n_basis": "main experiment completed, 30 enrolled; additional context control 10 and sham 7; tryptase analysis main n=23",
+      "control": "sleep/wake main groups; separate changed-context and sham groups",
+      "measurement": "nasal mucosal tryptase; Lebel symptom score",
+      "unit": "microgram/L; Cohen d dimensionless",
+      "effect": {
+        "same_context_sleep_d": 0.74,
+        "cue_tryptase_d": 0.64,
+        "delay_days": 7
+      },
+      "uncertainty": {
+        "same_context_sleep_p": 0.021,
+        "context_sleep_interaction_p": 0.021,
+        "changed_context_within_p": 0.713,
+        "planned_contrast_p": 0.018,
+        "cue_tryptase_p": 0.045,
+        "CI": null
+      },
+      "access": "PMC full text methods and results; PubMed",
+      "confounders": [
+        "small groups and attrition",
+        "59/128 assay measurements below detection; substituted half limit",
+        "changed context includes physical and social changes",
+        "no complete sleep-by-context factorial",
+        "no voluntary control or immune benefit demonstrated"
+      ],
+      "finding": "Delayed context-associated tryptase increase in same-context sleep group; not detected in changed context, while discrete cue response was reported in changed-context control. Context and cue retrieval can dissociate.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32366650/"
+    },
+    {
+      "citation": "Tekampe et al., Psychoneuroendocrinology",
+      "date": "2021-02",
+      "online": "2020-12-01",
+      "doi": "10.1016/j.psyneuen.2020.105081",
+      "pmid": "33340878",
+      "type": "randomized_placebo_controlled_human",
+      "species": "human",
+      "n": 48,
+      "control": "placebo acquisition group",
+      "measurement": "salivary cortisol, alpha-amylase, HR, skin conductance and affect",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract and Amsterdam UMC institutional metadata; OpenAlex crosscheck",
+      "finding": "First recall suggestive but baseline imbalance precludes clear conclusion; no significant later recall or stress transfer effect.",
+      "confounders": [
+        "baseline cortisol imbalance",
+        "circadian dynamics",
+        "young women only",
+        "null not equivalence"
+      ],
+      "registration": "NTR 4651",
+      "data_record": {
+        "doi": "10.34894/PAKM0F",
+        "url": "https://b2find.eudat.eu/dataset/cd577220-4490-56fa-99ab-7bf3596c5e8b",
+        "access": "metadata labels restrictedAccess; raw data not retrieved"
+      },
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33340878/"
+    },
+    {
+      "citation": "Booth et al., Psychosom Med",
+      "date": "1995-09/10",
+      "doi": "10.1097/00006842-199509000-00012",
+      "pmid": "8552741",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "contralateral saline and concealed reversal comparison",
+      "measurement": "allergic skin test response",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract",
+      "finding": "No changes attributable to conditioning in this specific protocol.",
+      "confounders": [
+        "sample and effect sizes unavailable",
+        "different immune endpoint and cue",
+        "not a direct replication"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8552741/"
+    }
+  ],
+  "new_evidence_count": 7,
+  "new_methodology_count": 0,
+  "independence": "Seven distinct DOI/PMID pairs absent from checkpoint; four broad author-group clusters (Essen shared by four papers; Tuebingen; Dutch endocrine; Auckland). Not seven independent replications; cohort overlap within Essen not audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "conditioned_cue",
+      "context",
+      "association_memory",
+      "retrieval_gate",
+      "expectancy",
+      "autonomic_or_endocrine_mediator",
+      "immune_state",
+      "assay",
+      "disturbance",
+      "intent"
+    ],
+    "edges": [
+      {
+        "from": "conditioned_cue",
+        "to": "retrieval_gate",
+        "sign": "context-dependent",
+        "evidence": [
+          "21645613",
+          "32366650"
+        ],
+        "conditions": "learned cue recall"
+      },
+      {
+        "from": "context",
+        "to": "retrieval_gate",
+        "sign": "context-dependent",
+        "evidence": [
+          "32366650"
+        ],
+        "conditions": "specific clinical laboratory context"
+      },
+      {
+        "from": "association_memory",
+        "to": "retrieval_gate",
+        "sign": "+",
+        "evidence": "model hypothesis, latent"
+      },
+      {
+        "from": "retrieval_gate",
+        "to": "autonomic_or_endocrine_mediator",
+        "sign": "unknown",
+        "evidence": "hypothesis; not directly isolated"
+      },
+      {
+        "from": "autonomic_or_endocrine_mediator",
+        "to": "immune_state",
+        "sign": "unknown/context dependent",
+        "evidence": "hypothesis; no human mediator identification here"
+      },
+      {
+        "from": "immune_state",
+        "to": "assay",
+        "sign": "assay specific",
+        "evidence": [
+          "29610294",
+          "32366650"
+        ]
+      },
+      {
+        "from": "expectancy",
+        "to": "immune_state",
+        "sign": "unknown",
+        "evidence": "alternative causal route"
+      },
+      {
+        "from": "disturbance",
+        "to": "assay",
+        "sign": "unknown",
+        "evidence": "circadian, assay, medication and arousal nuisance"
+      },
+      {
+        "from": "intent",
+        "to": "retrieval_gate",
+        "sign": "unknown",
+        "evidence": "untested; no voluntary command claim"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "m association memory",
+      "z expressed immune/endocrine deviation",
+      "h peripheral history"
+    ],
+    "u": "voluntary command, effect unknown",
+    "v": "external performance feedback, absent in proposed retention contrast; conditioned cues c are not feedback",
+    "w": "unmeasured arousal, circadian phase, medication and context",
+    "equations": [
+      "dm/dt=F_m(m,c,w;theta)",
+      "dz/dt=-lambda*z+k*m*g(c)+B*u+D*v+E*h+w_z",
+      "dh/dt=F_h(h,w;theta)",
+      "y=H(x)+epsilon"
+    ],
+    "status": "illustrative, not calibrated"
+  },
+  "control_assessment": {
+    "measurability": "immune assays and cortisol measurable, not direct latent memory",
+    "modulation": "supported in specific conditioned immune paradigms",
+    "causal_effect": "controlled context/cue effects supported in some protocols; not isolated conscious intention",
+    "selective_control": "not established; different pathways and assays across studies",
+    "bidirectional_control": "not established for same target and participant",
+    "retention_without_feedback": "cue-dependent delayed recall supported; cue-free voluntary retention unproven",
+    "generalization": "limited; changed context can eliminate measured context response; endocrine stress transfer null"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0016",
+    "type": "conditional algebraic certificate and counterexample; known rank-one factorization, new BKM application, not novelty claim",
+    "assumptions": [
+      "R[n,c] is pre-specified matched-history conditioned-minus-control mean contrast at recall index n and context c",
+      "single scalar latent memory m_n and time-invariant context gate g_c",
+      "additive nuisance removed by matched comparator or independently bounded",
+      "no unmeasured context-by-history interaction, no order carryover; independently bounded per-cell error eta"
+    ],
+    "derivation": "R[n,c]=m_n*g_c. For two recall indices and two contexts, det(R)=R00*R11-R01*R10=0. For observed Y=R+E with |Eij|<=eta, expand det(Y-E): |det(Y)-det(R)|<=eta*sum(abs(Yij))+2*eta^2. Thus |det(Y)| above this bound rejects separability. A nonzero matched old-context contrast with new-context contrast indistinguishable from zero excludes global memory zero under model, not proves storage or specific gate. A single-context decline is observationally equivalent to declining memory or time-varying retrieval gain.",
+    "counterexample": {
+      "observed_same_context": [
+        4,
+        2,
+        0
+      ],
+      "storage_model": {
+        "m": [
+          4,
+          2,
+          0
+        ],
+        "g": [
+          1,
+          1,
+          1
+        ]
+      },
+      "gating_model": {
+        "m": [
+          4,
+          4,
+          4
+        ],
+        "g": [
+          1,
+          0.5,
+          0
+        ]
+      },
+      "interpretation": "Identical expression, distinct memory; latent memory cannot be recovered from one context."
+    },
+    "falsification": "Independent bounded errors and matched histories; determinant witness rejects the scalar separable model, not automatically proves multiple memory states. A calibrated context-return contrast can test global extinction vs context-dependent expression; use existing data or approved safe noninvasive tasks, not clinical self-experiment.",
+    "limitations": [
+      "zero determinant does not prove a unique latent mechanism",
+      "scale m->a*m, g->g/a unidentifiable",
+      "context-specific carryover, drift or interactions may violate rank-one model",
+      "uncertainty bounds for estimated group means require simultaneous coverage; not inferred from p-values"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact small integer exhaustive grid; error bound eta=1; synthetic only",
+      "code": "let rankCases=0,rankFailures=0,noiseCases=0,falseReject=0,violations=0,witnesses=0,nonrankCases=0;\nconst det=([a,b,c,d])=>a*d-b*c;\nfor(let m0=0;m0<=3;m0++)for(let m1=0;m1<=3;m1++)for(let g0=0;g0<=3;g0++)for(let g1=0;g1<=3;g1++){\n const x=[m0*g0,m0*g1,m1*g0,m1*g1];rankCases++;if(det(x)!==0)rankFailures++;\n for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++)for(let d=-1;d<=1;d++){\n const y=x.map((v,i)=>v+[a,b,c,d][i]);const B=y.reduce((s,v)=>s+Math.abs(v),0)+2;\n noiseCases++;if(Math.abs(det(y)-det(x))>B)violations++;if(Math.abs(det(y))>B)falseReject++;\n }\n}\nfor(let a=0;a<=4;a++)for(let b=0;b<=4;b++)for(let c=0;c<=4;c++)for(let d=0;d<=4;d++){const y=[a,b,c,d];if(det(y)!==0){nonrankCases++;if(Math.abs(det(y))>y.reduce((s,v)=>s+Math.abs(v),0)+2)witnesses++;}}\nreturn {rankCases,rankFailures,noiseCases,falseReject,violations,nonrankCases,witnesses};",
+      "output": {
+        "rankCases": 256,
+        "rankFailures": 0,
+        "noiseCases": 20736,
+        "falseReject": 0,
+        "violations": 0,
+        "nonrankCases": 512,
+        "witnesses": 46
+      }
+    }
+  },
+  "red_team": [
+    "Cue exposure is not conscious command or absence of all external information.",
+    "Immune suppression not inherently beneficial; allergic response is maladaptive.",
+    "Baseline drift, expectancy, arousal, medications, assay censoring and order may confound effects.",
+    "Small samples and selective reporting; no pooled estimate or claim of independent replication across shared authors.",
+    "Endocrine and immune responses cannot be treated as exchangeable outputs.",
+    "No human experiments, no medical or self-experiment guidance; clinical interventions require expert supervision."
+  ],
+  "negative_null_findings": [
+    "Albring: extinction of expressed response after repeated unreinforced recall; storage erasure not demonstrated.",
+    "Petrakova: no conditioned endocrine rise in tested paradigm.",
+    "Tekampe: no later or stress transfer effect and baseline imbalance.",
+    "Booth: negative skin response conditioning.",
+    "Besedovsky: no significant changed-context contrast; not proof of exactly zero."
+  ],
+  "next_frontier": "F02n",
+  "next_question": "Can cue-free instructed target selection be distinguished from context-gated retrieval and spontaneous recovery using matched history, independently calibrated baseline, and delayed transfer in safe noninvasive physiological readouts? Investigate context renewal, expectation versus associative learning, and voluntary target switching; retain molecular calibration as unresolved.",
+  "limitations": [
+    "Four abstracts and one institutional abstract plus two PMC results/methods; some direct PubMed page loads limited; missing values null.",
+    "Raw data not analyzed; identified dataset access restricted by metadata.",
+    "No quantitative pooling, prior bibliographic audit unresolved.",
+    "Slot inferred from prior run sequence and current date; filename is not actual completion timestamp."
+  ]
+}
