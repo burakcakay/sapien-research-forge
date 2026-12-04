@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-015",
-  "last_path": "BKM/runs/20261204T181121Z-BKM-015.json",
-  "last_commit": "52479c8b4590ed23ae3e6de8e1363665c60abcde",
+  "last_run": "BKM-016",
+  "last_path": "BKM/runs/20261204T191121Z-BKM-016.json",
+  "last_commit": "61bd8566ff256e8d675a4e7f151da5ed717a627a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -83,9 +83,13 @@
     "10.1073/pnas.1720548115",
     "10.1073/pnas.1920564117",
     "10.1016/j.psyneuen.2020.105081",
-    "10.1097/00006842-199509000-00012"
+    "10.1097/00006842-199509000-00012",
+    "10.1038/s41598-020-57934-7",
+    "10.1016/j.biopsycho.2020.107994",
+    "10.1098/rspb.2021.0267",
+    "10.1038/s41598-022-05019-y"
   ],
-  "next_frontier": "F02n",
+  "next_frontier": "F02o",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -126,7 +130,9 @@
     "Distinguish receptor adaptation memory from learned feedback-free retention; no quantitative human transfer from D2 animal work",
     "F02m: distinguish cue-dependent recall, expression extinction, latent storage loss and context generalization; scalar separability requires matched-history independent errors; no proof of voluntary cue-free immune control",
     "Tekampe NTR 4651 data record DOI 10.34894/PAKM0F metadata restrictedAccess; raw reanalysis not performed",
-    "Audit cohort overlap among Essen conditioning studies; retain endocrine and skin response nulls"
+    "Audit cohort overlap among Essen conditioning studies; retain endocrine and skin response nulls",
+    "F02n: target-contingent randomization witness excludes target-independent spontaneous recovery only; cue reflex and common arousal can pass; remap novel targets with matched cue controls and independent sensor calibration.",
+    "Greening OSF R87Z9/OpenNeuro ds003425 and Mertens OSF 7J56P datasets reported by publishers; no raw reanalysis. Preserve SCR upregulation null and delayed instruction limits."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -206,18 +212,19 @@
     "29610294",
     "32366650",
     "33340878",
-    "8552741"
+    "8552741",
+    "31988311",
+    "33248154",
+    "33715433",
+    "35046506"
   ],
-  "next_question": "Can cue-free instructed target selection be distinguished from context-gated retrieval and spontaneous recovery using matched history, independently calibrated baseline, and delayed transfer in safe noninvasive physiological readouts? Investigate context renewal, expectation versus associative learning, and voluntary target switching; retain molecular calibration as unresolved.",
+  "next_question": "Can novel instruction-to-target remapping plus matched cue-only control isolate generalizable physiological target selection from learned cue reflex and shared arousal? Search benign pupil/EDA/BCI transfer and preregistered feedback-free studies; independent nuisance calibration and decoding on held-out sessions.",
   "last_delta": {
-    "human_papers": 7,
-    "mixed_human_animal_papers": 1,
+    "human_papers": 4,
+    "mixed_human_animal_papers": 0,
     "math_results": 1,
-    "exact_rank_cases": 256,
-    "exact_noise_cases": 20736,
-    "exact_nonrank_cases": 512,
-    "false_certificates": 0,
-    "failed_assertions": 0
+    "exact_sequence_policy_cases": 16384,
+    "histogram_mismatches": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
