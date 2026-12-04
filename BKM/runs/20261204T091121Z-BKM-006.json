@@ -1,0 +1,390 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-006",
+  "date_utc": "2026-12-04T09:11:21Z",
+  "previous_run": "BKM-005",
+  "frontier": "F02d",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "source_ledger": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers",
+      "Springer",
+      "PNAS",
+      "Nature"
+    ],
+    "new_dois": [
+      "10.1016/0301-0511(76)90015-6",
+      "10.2466/pms.1986.63.2.631",
+      "10.3389/fphys.2012.00394",
+      "10.1007/s10286-024-01015-6",
+      "10.1016/j.biopsycho.2026.109254",
+      "10.1038/nature13665",
+      "10.1073/pnas.1820296116"
+    ],
+    "new_pmids": [
+      "999990",
+      "3774468",
+      "23060818",
+      "38308178",
+      "41905438",
+      "25164754",
+      "31182595"
+    ],
+    "human_primary": 5,
+    "animal_primary_publications": 2,
+    "independence_note": "Two BCI papers share comparison material; not independent replication. No raw data reanalysis."
+  },
+  "new_evidence": [
+    {
+      "id": "BKM-006-S01",
+      "authors": "Gatchel",
+      "date": "1976-12",
+      "doi": "10.1016/0301-0511(76)90015-6",
+      "pmid": "999990",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/999990/",
+      "access": "indexed abstract",
+      "species": "human",
+      "design": "controlled biofeedback",
+      "n": 24,
+      "comparator": "visual tracking task",
+      "measurement": "heart rate and skin conductance",
+      "unit": "bpm and skin conductance (exact reporting units not extracted)",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Learned heart-rate slowing was accompanied by rising skin conductance; outputs need not move in a single arousal direction.",
+      "confounders": [
+        "male students only",
+        "respiration and mediator details unavailable in abstract",
+        "opposite changes do not prove independent commands"
+      ]
+    },
+    {
+      "id": "BKM-006-S02",
+      "authors": "Barrett and Pettaway",
+      "date": "1986-10",
+      "doi": "10.2466/pms.1986.63.2.631",
+      "pmid": "3774468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3774468/",
+      "access": "indexed abstract",
+      "species": "human",
+      "design": "within-person differential feedback",
+      "n": 8,
+      "comparator": "opposite target directions and no-feedback periods",
+      "measurement": "temperature difference between hands",
+      "unit": "temperature, exact units not extracted",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Differential output differed across directions but was small, commonly reflecting both hands cooling at different rates. No acquisition of feedback-free self-control or improvement across sessions.",
+      "confounders": [
+        "small male cohort",
+        "ambient conditions and absolute temperature data not extracted",
+        "difference score does not identify absolute actuation"
+      ]
+    },
+    {
+      "id": "BKM-006-S03",
+      "authors": "Brown et al.",
+      "date": "2012-10-01",
+      "doi": "10.3389/fphys.2012.00394",
+      "pmid": "23060818",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2012.00394/full",
+      "access": "full text methods and results",
+      "species": "human",
+      "design": "within-person passive stimulus contrast",
+      "n": 10,
+      "comparator": "neutral images and rest",
+      "measurement": "direct multiunit skin sympathetic nerve activity (SSNA), heart rate, pressure, skin flow and sweat",
+      "unit": "burst count, normalized burst amplitude, bpm, mmHg",
+      "effect": {
+        "direction": "SSNA burst count increased for both emotional conditions; other listed organ outputs did not significantly change",
+        "p_threshold": "p<0.05 for burst count contrasts",
+        "numeric_effect": null
+      },
+      "uncertainty": null,
+      "finding": "Nerve modulation may be detectable even when downstream organ proxies are not significantly changed. No voluntary selective control tested.",
+      "confounders": [
+        "small sample",
+        "passive stimuli not commands",
+        "mixed sudomotor/vasoconstrictor recording",
+        "null organ effects not equivalence",
+        "abstract stronger valence contrast than detailed results; do not infer significant count difference between valences"
+      ]
+    },
+    {
+      "id": "BKM-006-S04",
+      "authors": "McCarthy et al.",
+      "date": "2024-02-03",
+      "doi": "10.1007/s10286-024-01015-6",
+      "pmid": "38308178",
+      "url": "https://link.springer.com/article/10.1007/s10286-024-01015-6",
+      "access": "indexed full text methods, tables and results via Springer/PMC",
+      "species": "human",
+      "design": "laboratory repeated task contrast",
+      "n": 29,
+      "comparator": "within-task baseline; MSNA versus SSNA in subset measured on separate visits",
+      "measurement": "microneurography spike counts per 50 ECG R-waves",
+      "unit": "spikes/50 R-waves",
+      "effect": {
+        "mental_arithmetic_MSNA_n": 16,
+        "baseline_mean": 153.5,
+        "baseline_SD": 59.9,
+        "end_mean": 365.6,
+        "end_SD": 253.1,
+        "mean_difference": 212.1,
+        "p": 0.0059,
+        "paired_both_n": 8,
+        "paired_arithmetic_n": 4
+      },
+      "uncertainty": "SDs reported; paired difference CI not extracted",
+      "finding": "MSNA increased during arithmetic; pooled SSNA pairwise baseline contrast not significant in detailed results; responder subset n=9 had an increase p=.0061. Stroop pooled contrasts and paired MSNA/SSNA comparison did not establish differential responses.",
+      "confounders": [
+        "abstract's pooled SSNA claim broader than detailed pairwise results",
+        "subset defined by response",
+        "small paired sample, separate visits",
+        "different recording scales and metric sensitivity",
+        "not a command-to-setpoint experiment"
+      ]
+    },
+    {
+      "id": "BKM-006-S05",
+      "authors": "Minjoz et al.",
+      "date": "2026-03-27",
+      "doi": "10.1016/j.biopsycho.2026.109254",
+      "pmid": "41905438",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41905438/",
+      "access": "indexed abstract; direct page access challenged",
+      "species": "human",
+      "design": "randomized sham-controlled HRV biofeedback trial",
+      "n": 47,
+      "comparator": "sham n=23 versus active n=24",
+      "measurement": "HRV, electrodermal activity at rest, task and recovery; psychological outcomes",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Psychological benefits reported, but no autonomic modulation relative to sham at assessment; physiological control acquisition cannot be inferred from clinical improvement.",
+      "confounders": [
+        "abstract only",
+        "age imbalance described",
+        "effect sizes and confidence intervals not extracted",
+        "no proof of equivalence"
+      ]
+    },
+    {
+      "id": "BKM-006-S06",
+      "authors": "Sadtler et al.",
+      "date": "2014-08-27",
+      "doi": "10.1038/nature13665",
+      "pmid": "25164754",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4393644/",
+      "access": "publisher abstract and indexed full text figure results",
+      "species": "rhesus macaque",
+      "design": "intracortical BCI decoder perturbation",
+      "n": 2,
+      "comparator": "within-manifold versus outside-manifold mappings",
+      "measurement": "normalized learning, cursor performance",
+      "unit": "dimensionless learning score",
+      "effect": {
+        "within_sessions": 42,
+        "outside_sessions": 54,
+        "direction": "within-manifold easier in single session"
+      },
+      "uncertainty": null,
+      "finding": "Existing neural activity covariance constrains short-term learnability.",
+      "confounders": [
+        "two animals; sessions not independent animals",
+        "artificial decoder, motor cortex not autonomic effector",
+        "related to S07, not independent replication"
+      ]
+    },
+    {
+      "id": "BKM-006-S07",
+      "authors": "Oby et al.",
+      "date": "2019-06-10",
+      "doi": "10.1073/pnas.1820296116",
+      "pmid": "31182595",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6660765/",
+      "access": "indexed full text methods and results via PMC and PNAS",
+      "species": "rhesus macaque",
+      "design": "multiday intracortical BCI",
+      "n": 2,
+      "comparator": "short-term outside-manifold learning and intuitive decoder controls",
+      "measurement": "cursor performance and novel neural patterns",
+      "unit": "days, normalized learning, proportion of new patterns",
+      "effect": {
+        "multiday_experiments": 15,
+        "mean_days": 9.2,
+        "range_days": [
+          6,
+          16
+        ],
+        "multiday_vs_single_day_p": "<0.0001",
+        "new_pattern_increase_p": 0.0015
+      },
+      "uncertainty": null,
+      "finding": "New neural activity patterns can enable improved performance with a known artificial readout; no incremental training gave inconsistent learning.",
+      "confounders": [
+        "two animals, repeated experiments",
+        "shares historical comparison data with S06",
+        "feedback-dependent artificial mapping",
+        "no evidence of new autonomic anatomical route"
+      ]
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intention or task"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "z",
+        "type": "neural population activity"
+      },
+      {
+        "id": "s",
+        "type": "skin sympathetic traffic"
+      },
+      {
+        "id": "m",
+        "type": "muscle sympathetic traffic"
+      },
+      {
+        "id": "p",
+        "type": "organ output"
+      },
+      {
+        "id": "y",
+        "type": "measured proxy"
+      },
+      {
+        "id": "w",
+        "type": "context/disturbances"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "context dependent",
+        "evidence": "S06,S07 artificial motor decoder only"
+      },
+      {
+        "from": "v",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "S06,S07"
+      },
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "task dependent",
+        "evidence": "S03,S04; passive stimulus in S03"
+      },
+      {
+        "from": "u",
+        "to": "m",
+        "sign": "task dependent",
+        "evidence": "S04"
+      },
+      {
+        "from": "s",
+        "to": "p",
+        "sign": "mixed",
+        "evidence": "S03; mixed efferent fibers"
+      },
+      {
+        "from": "m",
+        "to": "p",
+        "sign": "context dependent",
+        "evidence": "S04; not estimated causal gain"
+      },
+      {
+        "from": "p",
+        "to": "y",
+        "sign": "sensor dependent",
+        "evidence": "S03"
+      },
+      {
+        "from": "w",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": "alternative model"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "mapping dependent",
+        "evidence": "feedback design"
+      }
+    ]
+  },
+  "control_assessment": {
+    "measurability": "direct nerve recordings and organ proxies; different levels",
+    "modulation": "demonstrated context-specific changes",
+    "causal_effect": "controlled task contrasts and randomized feedback comparisons; individual route attribution not established",
+    "selective_control": "not established for independent absolute autonomic setpoints",
+    "bidirectional": "differential sign change in S02 is not absolute sign reversal",
+    "feedback_free_retention": "negative in S02; no durable autonomic change in S05 assessments",
+    "generalization": "no established transfer from artificial motor BCI to internal organ control"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0007",
+    "type": "exact illustrative constrained-reachability result; standard linear control and positive-cone geometry, not a novelty claim",
+    "state_model": "dx/dt=F(x,u,v,w;theta), y=H(x,v)+epsilon; discrete toy specialization x_(t+1)=A x_t+B u_t, A=diag(a,b), B=(1,1)^T, x0=0, v=0,w=0; y=x for exact illustration.",
+    "assumptions": [
+      "0<a<b<1",
+      "constant linear dynamics, dimensionless deviations",
+      "single shared input",
+      "compare signed unconstrained input to nonnegative input; optional finite amplitude bound only shrinks reachability",
+      "no physiological calibration"
+    ],
+    "derivation": [
+      "rank([B,AB])=2 since determinant b-a is nonzero; unconstrained signed endpoint control at T=2 is possible.",
+      "For nonnegative u and nonzero endpoint, x1/x2=sum_j (a/b)^j w_j / sum_j w_j where w_j=b^j u_(T-1-j)>=0.",
+      "Consequently (a/b)^(T-1)<=x1/x2<=1, tight by earliest/latest single pulse. For unbounded nonnegative inputs the reachable set is exactly the closed wedge with these rays (plus zero); bounded inputs yield subset.",
+      "For target x2=q>0, x1>=q(a/b)^(T-1). For target x1=q>0, x2>=q. No nonzero axis endpoint at finite horizon even though rank is full.",
+      "A separate contrast counterexample: absolute changes (-2,-1) and (-1,-2) yield opposite differences but neither output increases. This is not proof of bidirectional absolute control."
+    ],
+    "simulation": {
+      "executed": true,
+      "language": "Python standard library exact rational arithmetic",
+      "code": "from fractions import Fraction as F\nfrom itertools import product\na,b=F(1,4),F(3,4)\nfor T in range(1,7):\n r=[]\n for u in product(range(4),repeat=T):\n  if not any(u): continue\n  x=sum(a**(T-1-i)*v for i,v in enumerate(u));y=sum(b**(T-1-i)*v for i,v in enumerate(u))\n  assert y>0 and x>0\n  r.append(x/y)\n assert min(r)==(a/b)**(T-1) and max(r)==1\n print(T,len(r),str(min(r)),str(max(r)))\nfor u0,u1 in [(F(-2),F(3,2)),(F(2),F(-1,2))]:\n print('signed',str(a*u0+u1),str(b*u0+u1))",
+      "output": [
+        "1 3 1 1",
+        "2 15 1/3 1",
+        "3 63 1/9 1",
+        "4 255 1/27 1",
+        "5 1023 1/81 1",
+        "6 4095 1/243 1",
+        "signed 1 0",
+        "signed 0 1"
+      ],
+      "nonzero_sequences": 5454,
+      "disagreements": 0,
+      "notes": "Enumerated u in {0,1,2,3} at horizons 1..6; signed examples are algebraic toy inputs only."
+    },
+    "falsification": "In already ethically acquired multimodal data, estimate impulse-response directions with calibration and held-out contexts. An endpoint outside a prespecified uncertainty-expanded wedge falsifies this model's positivity or fixed dynamics assumptions; it does not prove arbitrary access. A true expansion requires held-out target attainment outside the pre-training feasible set with uncertainty, matched constraints and feedback status, not merely changed contrast scores."
+  },
+  "negative_findings": [
+    "S02 feedback-free self-control not acquired; contrast can mask same-sign absolute changes",
+    "S04 paired output difference not established; responder selection caveat",
+    "S05 no detectable autonomic modulation versus sham at assessments",
+    "S06 short-term outside-manifold limitation; S07 partial longer-term overcoming under artificial decoder"
+  ],
+  "red_team": [
+    "different signs are not necessarily independent control; time constants can produce dissociation",
+    "readout rank is not constrained reachable rank; full rank does not overcome positivity",
+    "organ readouts and mixed nerve recordings need separate calibration",
+    "no independent raw data analysis, clinical experiment or external computational reproduction",
+    "study samples and effect uncertainty heterogeneous; no pooled effect",
+    "no self-experiment instructions"
+  ],
+  "next_frontier": "F02e",
+  "next_question": "Can pre/post-training impulse-response confidence sets, matched command budgets and held-out multi-output targets distinguish genuine expansion of constrained reachable sets from learned selection within the original cone? Search human multi-target differential biofeedback, motor synergies and positive-system reachability; audit actual signed command availability and distinguish control-space changes from readout changes."
+}
