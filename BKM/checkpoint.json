@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-014",
-  "last_path": "BKM/runs/20261204T171121Z-BKM-014.json",
-  "last_commit": "2e9edb44fb83e52d673efb21af7d077e8eb4e599",
+  "last_run": "BKM-015",
+  "last_path": "BKM/runs/20261204T181121Z-BKM-015.json",
+  "last_commit": "52479c8b4590ed23ae3e6de8e1363665c60abcde",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -76,9 +76,16 @@
     "10.1016/j.neuroimage.2011.07.002",
     "10.1038/npp.2015.296",
     "10.1016/j.neuroimage.2023.120416",
-    "10.1177/0271678X251362958"
+    "10.1177/0271678X251362958",
+    "10.1016/j.bbi.2011.05.011",
+    "10.1038/clpt.2014.75",
+    "10.1007/s00213-017-4718-2",
+    "10.1073/pnas.1720548115",
+    "10.1073/pnas.1920564117",
+    "10.1016/j.psyneuen.2020.105081",
+    "10.1097/00006842-199509000-00012"
   ],
-  "next_frontier": "F02m",
+  "next_frontier": "F02n",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -116,7 +123,10 @@
     "F02k: reconcile time-dependent receptor trafficking with ligand competition; human kinetic validation and raw data pending",
     "Check historical Turin cohort overlap and author-mirror sample totals; no pooled independent replication claim",
     "F02l: positive exponential decay witness only valid for independently calibrated free-decay proxy; molecular labels not identified without orthogonal assays/rate calibration; raw data validation pending",
-    "Distinguish receptor adaptation memory from learned feedback-free retention; no quantitative human transfer from D2 animal work"
+    "Distinguish receptor adaptation memory from learned feedback-free retention; no quantitative human transfer from D2 animal work",
+    "F02m: distinguish cue-dependent recall, expression extinction, latent storage loss and context generalization; scalar separability requires matched-history independent errors; no proof of voluntary cue-free immune control",
+    "Tekampe NTR 4651 data record DOI 10.34894/PAKM0F metadata restrictedAccess; raw reanalysis not performed",
+    "Audit cohort overlap among Essen conditioning studies; retain endocrine and skin response nulls"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -189,15 +199,23 @@
     "21767654",
     "26388148",
     "37866759",
-    "40973126"
+    "40973126",
+    "21645613",
+    "24699032",
+    "28804807",
+    "29610294",
+    "32366650",
+    "33340878",
+    "8552741"
   ],
-  "next_question": "Can a previously learned conditioned physiological response persist and remain target-specific in a feedback-free transfer test when receptor history, expectation and context are controlled? Search human conditioned autonomic/endocrine/immune responses, extinction and generalization, with randomized controls and delayed tests; retain molecular calibration as unresolved.",
+  "next_question": "Can cue-free instructed target selection be distinguished from context-gated retrieval and spontaneous recovery using matched history, independently calibrated baseline, and delayed transfer in safe noninvasive physiological readouts? Investigate context renewal, expectation versus associative learning, and voluntary target switching; retain molecular calibration as unresolved.",
   "last_delta": {
-    "human_papers": 1,
-    "animal_papers": 4,
+    "human_papers": 7,
+    "mixed_human_animal_papers": 1,
     "math_results": 1,
-    "exact_parameter_cases": 400,
-    "exact_noise_cases": 10800,
+    "exact_rank_cases": 256,
+    "exact_noise_cases": 20736,
+    "exact_nonrank_cases": 512,
     "false_certificates": 0,
     "failed_assertions": 0
   },
