@@ -1,0 +1,327 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-020",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-04T23:11:21Z",
+  "slot_note": "next nominal ledger slot; not measured execution time",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-019",
+  "previous_path": "BKM/runs/20261204T221121Z-BKM-019.json",
+  "previous_commit": "fa6f12f43e2d192d3abce8268903661b3d5dfe0c",
+  "frontier": "F02r",
+  "scope": "Dynamic nuisance cancellation, target leakage and finite-horizon inversion; temporal proxy specificity",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC indexed/full text",
+    "University Leipzig Qucosa author-version metadata",
+    "IEEE EMBC bibliographic record"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Wierda et al., PNAS",
+      "date": "2012-05-14",
+      "doi": "10.1073/pnas.1201858109",
+      "pmid": "22586101",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3365158/",
+      "access": "indexed full-text methods and results; direct reload CAPTCHA",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 20,
+      "n_analyzed": 18,
+      "control": "within-subject attentional blink, target/no-target contrasts",
+      "measurement": "pupil diameter and fitted attentional pulse amplitudes",
+      "unit": "ms for kernel timing; amplitude effect unit not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "quantitative_result": {
+        "kernel_peak_ms": 930,
+        "stimulus_interval_ms": 100
+      },
+      "finding": "Convolution-based fitting can separate task-linked events in a slow pupil response under a specified kernel.",
+      "confounders": [
+        "fixed assumed impulse response",
+        "two exclusions",
+        "latent attention inferred not directly measured",
+        "no independent LC assay"
+      ]
+    },
+    {
+      "citation": "Widmann et al., Biological Psychology",
+      "date": "2018-02-04",
+      "doi": "10.1016/j.biopsycho.2018.01.010",
+      "pmid": "29378283",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29378283/",
+      "access": "abstract; university archive author-version metadata located, not full methods",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "neutral versus emotional novel sounds; darkness versus moderate lighting",
+      "measurement": "pupil dilation and ERP P3; PCA components",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Early component absent in darkness; later component present in both lighting conditions and enhanced by emotional stimuli. Autonomic attribution is inferential.",
+      "confounders": [
+        "lighting affects baseline and dynamic range",
+        "PCA components not uniquely biological",
+        "emotional stimuli can differ in salience"
+      ]
+    },
+    {
+      "citation": "Schumann et al., IEEE EMBC",
+      "date": "2019-07",
+      "doi": "10.1109/EMBC.2019.8857713",
+      "pmid": "31945999",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31945999/",
+      "access": "indexed abstract; direct reload failed",
+      "type": "observational_human_conference_paper",
+      "species": "human",
+      "n": 83,
+      "control": "random non-SCF time anchors within rest recordings",
+      "measurement": "skin conductance fluctuation and pupil diameter derivatives; event-aligned pupil amplitude/AUC",
+      "unit": "s, percent, normalized units",
+      "effect_size": null,
+      "uncertainty": {
+        "auc_reported_dispersion": 110,
+        "dispersion_type": null,
+        "p_value": "<0.001"
+      },
+      "quantitative_result": {
+        "mean_lag_s": 2.5,
+        "mean_max_pupil_dilation_percent": 9,
+        "auc_normalized_units": 70
+      },
+      "finding": "Event alignment revealed a mean lag and pupil changes linked to spontaneous conductance fluctuations.",
+      "confounders": [
+        "observational shared causes",
+        "lag estimated from same signals",
+        "event selection",
+        "not a calibrated individual transfer function"
+      ]
+    },
+    {
+      "citation": "Megemont et al., eLife",
+      "date": "2022-02-02",
+      "doi": "10.7554/eLife.70510",
+      "pmid": "35107419",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8809893/",
+      "access": "full text methods and results",
+      "type": "animal_controlled_and_observational",
+      "species": "mouse",
+      "n": null,
+      "cohorts": [
+        {
+          "n": 7,
+          "recordings": 19,
+          "description": "single-unit task data; six recordings reused from prior dataset"
+        },
+        {
+          "n": 8,
+          "sessions": 68,
+          "description": "optical stimulation cohort; overlap not established"
+        }
+      ],
+      "control": "matched baseline paired sessions; spike-count and pupil-event comparisons",
+      "measurement": "LC spikes, pupil diameter, ROC discrimination",
+      "unit": "spike count, SD, ROC AUC",
+      "effect_size": {
+        "dprime_threshold": 1,
+        "reported_auc_approx": 0.75,
+        "large_event_frequency_upper_percent": 10
+      },
+      "uncertainty": null,
+      "finding": "Only infrequent strong events were well predicted; identical stimulation yielded variable pupil responses across sessions.",
+      "confounders": [
+        "mouse not human",
+        "behavioral state",
+        "movement",
+        "single-unit proxy versus population",
+        "partial dataset reuse",
+        "small animal cohorts"
+      ],
+      "negative": true
+    }
+  ],
+  "new_evidence_count": 4,
+  "new_methodology_count": 0,
+  "independence": "Four DOI/PMID pairs new relative to checkpoint, different teams; not independent replications of one protocol. Mouse paper reuses six prior recordings. Historical ledger audit remains open.",
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "attention",
+        "type": "latent_cognitive_state"
+      },
+      {
+        "id": "sympathetic",
+        "type": "latent_autonomic_state"
+      },
+      {
+        "id": "parasympathetic",
+        "type": "latent_autonomic_state"
+      },
+      {
+        "id": "LC",
+        "type": "neural_state"
+      },
+      {
+        "id": "pupil",
+        "type": "measurement"
+      },
+      {
+        "id": "EDA",
+        "type": "measurement"
+      },
+      {
+        "id": "light",
+        "type": "context"
+      }
+    ],
+    "edges": [
+      {
+        "from": "attention",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": [
+          "10.1073/pnas.1201858109"
+        ],
+        "conditions": "task-dependent, inferred kernel"
+      },
+      {
+        "from": "sympathetic",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.biopsycho.2018.01.010",
+          "10.1109/EMBC.2019.8857713"
+        ],
+        "conditions": "proposed autonomic contribution, context dependent"
+      },
+      {
+        "from": "parasympathetic",
+        "to": "pupil",
+        "sign": "-",
+        "evidence": [
+          "10.1016/j.biopsycho.2018.01.010"
+        ],
+        "conditions": "proposed sphincter pathway, not directly measured"
+      },
+      {
+        "from": "sympathetic",
+        "to": "EDA",
+        "sign": "+",
+        "evidence": [
+          "10.1109/EMBC.2019.8857713"
+        ],
+        "conditions": "rest event association; latent common cause possible"
+      },
+      {
+        "from": "LC",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": [
+          "10.7554/eLife.70510"
+        ],
+        "conditions": "mouse stimulation; variable gain"
+      },
+      {
+        "from": "light",
+        "to": "pupil",
+        "sign": "-",
+        "evidence": [
+          "10.1016/j.biopsycho.2018.01.010"
+        ],
+        "conditions": "illumination context affects early component"
+      },
+      {
+        "from": "u",
+        "to": "attention",
+        "sign": null,
+        "evidence": [],
+        "conditions": "hypothetical in this model; not direct voluntary access"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta); illustrative local linear family F=Ax+B_u u+B_v v+B_w w; x includes latent autonomic drives and sensor memory; no fitted parameters",
+    "measurement": "y=H(x)+epsilon; H includes sensor-specific causal convolution kernels, modeled with delay states",
+    "inputs": {
+      "u": "intent/behavior",
+      "v": "external feedback",
+      "w": "disturbances incl illumination and respiration"
+    },
+    "discrete_witness": "y1[t]=beta[t]+a[t-1]+e1[t]; y2[t]=a[t]+lambda*beta[t]+e2[t]"
+  },
+  "control_assessment": {
+    "measurement": "supported proxy, not exact LC readout",
+    "modulation": "task/stimulus-linked evidence; no new voluntary intervention",
+    "causal_effect": "mouse LC perturbation supports pathway; human mediation unresolved",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "context-dependent, not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0021",
+    "type": "analytic derivation and synthetic counterexample using known causal filtering and geometric series; no novelty claim",
+    "assumptions": [
+      "one-step nuisance delay known",
+      "constant known lambda in [0,1]",
+      "beta[-1] calibrated or bounded",
+      "residual noise |e1[t]-e2[t-1]|<=E",
+      "additive linear local model, aligned timestamps"
+    ],
+    "derivation": "r[t]=y1[t]-y2[t-1]=beta[t]-lambda*beta[t-1]+delta[t]. Define beta_hat[t]=r[t]+lambda*beta_hat[t-1]. Error magnitude <=lambda^(t+1)*initial_error+E*sum_{j=0}^t lambda^j. For lambda<1 asymptotic noise bound E/(1-lambda); for lambda=1 bound initial_error+(t+1)E. Sign certificate |beta_hat[t]|>bound. Transfer function 1-lambda z^-1; at lambda=1 DC zero. Finite-horizon recovery still possible with known initial state, but not bounded uniformly under arbitrary bounded error.",
+    "counterexample": "At lambda=1, unknown prehistory: beta'=beta+k, a'=a-k produces identical y1 and y2 at all times, including history. Dynamic cancellation alone cannot recover constant target offset. Same-time subtraction can create apparent target in noiseless nuisance-only trajectories.",
+    "falsification": "Independent held-out calibration must validate delays, cross-leakage, noise and initial-state bounds; known calibration input outside interval rejects model. No estimate of actual biological coefficients.",
+    "computation": {
+      "language": "JavaScript exact dyadic arithmetic (scale 8; all intermediate values exact)",
+      "code": "function test(){\n const triples=[];for(let a=-2;a<=2;a+=2)for(let b=-2;b<=2;b+=2)for(let c=-2;c<=2;c+=2)triples.push([a,b,c]);\n const noises=[];for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++)noises.push([a,b,c]);\n let cases=0,points=0,violations=0,zeroTargetCases=0,falseCertificates=0,certifiedPoints=0,staticNullPoints=0,staticFalse=0,lagNullNonzero=0;\n for(const L of [0,1,2])for(const b of triples)for(const e of noises){\n // L=2*lambda; b_-1=0; residual noise e in {-1,0,1}\n let B=0,E=0;cases++;const nul=b.every(v=>v===0);if(nul)zeroTargetCases++;\n for(let t=0;t<3;t++){\n const R=2*b[t]-L*(t?b[t-1]:0)+2*e[t];\n B=4*R+L*B/2;E=8+L*E/2;points++;\n if(Math.abs(B-8*b[t])>E)violations++;\n if(Math.abs(B)>E){certifiedPoints++;if(b[t]===0)falseCertificates++}\n }\n }\n for(const a of triples)for(let t=1;t<3;t++){staticNullPoints++;if(a[t-1]-a[t]!==0)staticFalse++;if(a[t-1]-a[t-1]!==0)lagNullNonzero++}\n let gaugeCases=0,gaugeViolations=0;\n for(const a of triples)for(const b of triples)for(const k of [-1,1])for(let t=1;t<3;t++){\n gaugeCases++;if(b[t]+a[t-1]!==b[t]+k+a[t-1]-k || a[t]+b[t]!==a[t]-k+b[t]+k)gaugeViolations++;\n }\n return {cases,points,violations,zeroTargetCases,falseCertificates,certifiedPoints,staticNullPoints,staticFalse,lagNullNonzero,gaugeCases,gaugeViolations};\n}",
+      "output": {
+        "cases": 2187,
+        "points": 6561,
+        "violations": 0,
+        "zeroTargetCases": 81,
+        "falseCertificates": 0,
+        "certifiedPoints": 2376,
+        "staticNullPoints": 54,
+        "staticFalse": 36,
+        "lagNullNonzero": 0,
+        "gaugeCases": 2916,
+        "gaugeViolations": 0
+      }
+    },
+    "limitations": [
+      "synthetic units",
+      "unknown additional nuisance not modeled",
+      "variable lag or lambda violates assumptions",
+      "subtracting mediator changes estimand",
+      "no human efficacy inference"
+    ]
+  },
+  "red_team": [
+    "Temporal precedence not causality; shared arousal and respiration may drive both channels",
+    "deconvolution depends on kernel and regularization; timing resolution not independent ground truth",
+    "mouse LC proxy specificity not human voluntary control",
+    "publication bias and overlap beyond noted reuse not quantified",
+    "event-aligned controls do not establish causal mediation",
+    "No risky self-experiment or clinical advice; only public literature and synthetic computation"
+  ],
+  "negative_null_findings": [
+    "Megemont: momentary LC activity largely not accurately predicted by pupil; same stimulation gives variable response",
+    "Widmann: early component absent in darkness; physiological mapping not invariant",
+    "lambda=1 unknown-baseline gauge symmetry and accumulating noise; no new biological retention or selective-control evidence"
+  ],
+  "next_frontier": "F02s",
+  "next_question": "Can a causal finite-horizon reconstruction with uncertain lag, unknown initial state and time-varying kernel be certified against an independently calibrated joint envelope, and can total versus mediated target effects be distinguished without conditioning away real pathways?",
+  "limitations": [
+    "No raw human or animal data reanalysis",
+    "Widmann sample and numerical effects not extracted; Schumann abstract only; null fields retained",
+    "No synchronized four-channel dataset validated this round",
+    "Nominal slot inferred from ledger; historical bibliography audit remains open"
+  ]
+}
