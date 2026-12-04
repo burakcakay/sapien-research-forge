@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-004",
-  "last_path": "BKM/runs/20261204T071121Z-BKM-004.json",
-  "last_commit": "3a64a67b45ddb2a2cbc020437beec1f076f7bc2b",
+  "last_run": "BKM-005",
+  "last_path": "BKM/runs/20261204T081121Z-BKM-005.json",
+  "last_commit": "261ee5d61f131b942a4c4d003f6ab60f1e5ba386",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -25,9 +25,15 @@
     "10.1111/psyp.70415",
     "10.1523/JNEUROSCI.0592-21.2021",
     "10.1111/psyp.70310",
-    "10.1162/08997660252741149"
+    "10.1162/08997660252741149",
+    "10.1093/braincomms/fcaa095",
+    "10.1097/00006842-199809000-00007",
+    "10.1038/nn.2411",
+    "10.1113/eph8802548",
+    "10.1038/s41598-021-90334-z",
+    "10.1111/psyp.70297"
   ],
-  "next_frontier": "F02c",
+  "next_frontier": "F02d",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -41,7 +47,9 @@
     "realistic ECG-conditioned event timing null and independent latency calibration",
     "OSF 9fxn6 and vgeq4 raw data availability",
     "validate interval innovation method on real ECG and independently calibrated reporting latency",
-    "disentangle visceral, peripheral and external timing channels; overlap audit for pooled PAT papers"
+    "disentangle visceral, peripheral and external timing channels; overlap audit for pooled PAT papers",
+    "calibrate site-specific pulse-arrival difference and measurement error; distinguish actual afferent route from latent common cause",
+    "HER artifact controls and independent validation of channel-specific readout; do not infer recovery from nonsignificance"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -63,14 +71,19 @@
     "42816942",
     "34853084",
     "42126024",
-    "11802915"
+    "11802915",
+    "32954340",
+    "9773758",
+    "19881506",
+    "12955162",
+    "34031511",
+    "41943417"
   ],
-  "next_question": "Which sensory routes carry cardiac timing (visceral afferents vs peripheral somatosensory pulse vs task cue), and what safe observational or approved experimental contrasts can distinguish them?",
+  "next_question": "Can independent microneurography, validated multi-site ECG/PPG timing and HER artifact controls bound channel weights without assuming a single anatomical route? Then connect sensory redundancy to actuation reachability rather than equating READ and WRITE.",
   "last_delta": {
-    "human_papers": 4,
-    "independent_human_evidence_units_conservative": 3,
-    "methodology_references": 1,
+    "human_papers": 5,
+    "systematic_reviews": 1,
     "math_results": 1,
-    "synthetic_model_cases": 3
+    "synthetic_model_cases": 5
   }
 }
