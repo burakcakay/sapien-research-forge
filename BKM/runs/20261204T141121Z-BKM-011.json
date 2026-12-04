@@ -1,0 +1,441 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-011",
+  "date": "2026-12-04",
+  "frontier": "F02i",
+  "previous": "BKM/runs/20261204T131121Z-BKM-010.json",
+  "previous_commit": "76beb72f1a192bf1b18dbe236df771ee26d31a79",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "metadata": {
+    "branch": "bkm-research-20261204",
+    "source_platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers",
+      "MDPI"
+    ],
+    "source_access": "3 full text, 2 abstracts; IEEE landing blocked and not counted",
+    "dedup": "case insensitive DOI and exact PMID against checkpoint; Minjoz 2026 already seen, not counted",
+    "new_human_publications": 5,
+    "independent_cohorts": "5 distinct reported studies, no known sample overlap; not independent replications of one protocol",
+    "new_biological_experiment": false
+  },
+  "source_ledger": [
+    {
+      "id": "BKM-011-S1",
+      "citation": "Lacroix JM, Biofeedback Self Regul",
+      "date": "1977-12",
+      "doi": "10.1007/BF00998624",
+      "pmid": "612352",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/612352/",
+      "access": "abstract",
+      "species": "human",
+      "design": "controlled experiment; randomization not confirmed",
+      "n": 24,
+      "groups": [
+        "accurate interpretation",
+        "reversed interpretation",
+        "no feedback"
+      ],
+      "measurement": "skin potential response discrimination and regulation",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Both feedback groups improved discrimination; evidence of control only in accurately instructed group.",
+      "confounders": [
+        "small sample",
+        "interpretation versus signal contingency not independently randomized",
+        "no long-term retention result extracted"
+      ]
+    },
+    {
+      "id": "BKM-011-S2",
+      "citation": "Kotses H, Rapaport I, Glaus KD, Biofeedback Self Regul",
+      "date": "1978-03",
+      "doi": "10.1007/BF00998562",
+      "pmid": "667190",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/667190/",
+      "access": "indexed abstract; direct open incomplete",
+      "species": "human",
+      "design": "randomized four-group experiment",
+      "n": 36,
+      "groups": [
+        9,
+        9,
+        9,
+        9
+      ],
+      "comparator": "noncontingent feedback matched for reinforcement density; order of reinforced directions varied",
+      "measurement": "tonic skin resistance",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Accurate feedback associated with intended changes; control not clearly maintained after reinforcement direction reversed.",
+      "confounders": [
+        "male students only",
+        "historical methods not fully accessible",
+        "order and carryover",
+        "no delayed feedback-free test extracted"
+      ]
+    },
+    {
+      "id": "BKM-011-S3",
+      "citation": "Ratajczak et al., Sensors",
+      "date": "2021-05-25",
+      "doi": "10.3390/s21113670",
+      "pmid": "34070475",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8197468/",
+      "access": "full text methods/results",
+      "species": "human",
+      "design": "semi-random controlled training",
+      "n": 57,
+      "n_enrolled": 65,
+      "groups": {
+        "real": 28,
+        "sham": 29,
+        "per_protocol": 49
+      },
+      "comparator": "prerecorded sham animations",
+      "measurement": "resting HRV, log-transformed SDNN, RMSSD and spectral power",
+      "unit": "SDNN and RMSSD in ms before log transform; partial eta squared dimensionless",
+      "effect_size": [
+        {
+          "metric": "lnSDNN group*time pre-post",
+          "original_partial_eta_squared": 0.08,
+          "p": 0.038,
+          "per_protocol_partial_eta_squared": 0.12,
+          "per_protocol_p": 0.014
+        },
+        {
+          "metric": "lnRMSSD group*time pre-post",
+          "original_partial_eta_squared": 0.05,
+          "p": 0.101,
+          "per_protocol_partial_eta_squared": 0.11,
+          "per_protocol_p": 0.021
+        }
+      ],
+      "uncertainty": {
+        "ci": null,
+        "df_original": [
+          1,
+          55
+        ],
+        "df_per_protocol": [
+          1,
+          47
+        ],
+        "multiplicity": "table marks original SDNN at FDR 0.1, per-protocol at 0.05"
+      },
+      "finding": "Some resting HRV indices changed differentially; RMSSD result stronger after excluding 8 based on physiological training fidelity.",
+      "confounders": [
+        "semi-random assignment",
+        "different visual displays and respiratory patterns",
+        "post-assignment selection on physiological response",
+        "resting respiration not controlled adequately"
+      ]
+    },
+    {
+      "id": "BKM-011-S4",
+      "citation": "Siepmann et al., Front Neurol",
+      "date": "2021-05-26",
+      "doi": "10.3389/fneur.2021.669843",
+      "pmid": "34122314",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8187903/",
+      "access": "full text methods/results",
+      "species": "human",
+      "design": "single-masked randomized pilot",
+      "n": 48,
+      "groups": {
+        "real": 24,
+        "sham": 24
+      },
+      "comparator": "static sham display without breathing instructions",
+      "measurement": "SDNN, RMSSD; paced and normal breathing",
+      "unit": "ms",
+      "effect_size": [
+        {
+          "metric": "paced SDNN active",
+          "baseline_median": 34.1,
+          "post_median": 43.5,
+          "baseline_IQR": 45,
+          "post_IQR": 79,
+          "p_within": 0.015
+        },
+        {
+          "metric": "normal SDNN active",
+          "baseline_median": 27.1,
+          "post_median": 40.2,
+          "baseline_IQR": 43.5,
+          "post_IQR": 30.8,
+          "p_within": 0.63
+        },
+        {
+          "metric": "normal SDNN sham",
+          "baseline_median": 25.4,
+          "post_median": 29.5,
+          "p_within": 0.46
+        }
+      ],
+      "uncertainty": {
+        "between_group_change_ci": null
+      },
+      "finding": "Within-group improvement under paced but not normal breathing; no long-term physiological follow-up extracted.",
+      "confounders": [
+        "acute stroke recovery",
+        "breathing instructions differ between groups",
+        "within-group significance difference is not interaction test",
+        "symptom follow-up not physiological retention"
+      ]
+    },
+    {
+      "id": "BKM-011-S5",
+      "citation": "Schach et al., Front Neurosci",
+      "date": "2022-03-03",
+      "doi": "10.3389/fnins.2022.828283",
+      "pmid": "35310086",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8927283/",
+      "access": "full text methods/results",
+      "species": "human",
+      "design": "prospective quasi-random controlled single-session trial in epilepsy",
+      "n": 30,
+      "groups": {
+        "arousal": 10,
+        "sham": 10,
+        "relaxation": 10
+      },
+      "measurement": "EDA change and EEG network properties",
+      "unit": "microSiemens",
+      "effect_size": {
+        "arousal_mean": -0.17,
+        "arousal_sd": 0.93,
+        "sham_mean": 0.31,
+        "sham_sd": 1.34,
+        "relaxation_mean": -0.63,
+        "relaxation_sd": 1.15
+      },
+      "uncertainty": {
+        "between_group_percentage_change_H": 4.45,
+        "p": 0.11,
+        "all_within_group_p_greater_than": 0.05,
+        "ci": null
+      },
+      "finding": "No significant within or between group EDA change; sham had larger descriptive increase than arousal; EEG network effects mostly nonspecific.",
+      "confounders": [
+        "small groups",
+        "clinical heterogeneity and medication",
+        "frustration or expectation",
+        "EDA proxy for sympathetic activity",
+        "one session"
+      ]
+    }
+  ],
+  "new_evidence_count": 5,
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "respiration",
+      "x_autonomic",
+      "y_sensor",
+      "v_display",
+      "c_contingency",
+      "s_outcome_cue",
+      "expectancy_arousal",
+      "k_learned_policy"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "respiration",
+        "sign": "context_dependent",
+        "evidence": [
+          "BKM-011-S3",
+          "BKM-011-S4"
+        ],
+        "conditions": "behavioral strategy"
+      },
+      {
+        "from": "respiration",
+        "to": "x_autonomic",
+        "sign": "context_dependent",
+        "evidence": [
+          "BKM-011-S3",
+          "BKM-011-S4"
+        ],
+        "conditions": "HRV proxy; not selective organ control"
+      },
+      {
+        "from": "x_autonomic",
+        "to": "y_sensor",
+        "sign": "measurement_mapping",
+        "evidence": [
+          "BKM-011-S3",
+          "BKM-011-S5"
+        ],
+        "conditions": "independent sensor calibration"
+      },
+      {
+        "from": "y_sensor",
+        "to": "v_display",
+        "sign": "protocol_defined",
+        "evidence": [
+          "BKM-011-S1",
+          "BKM-011-S2",
+          "BKM-011-S3"
+        ],
+        "conditions": "contingent condition only"
+      },
+      {
+        "from": "v_display",
+        "to": "k_learned_policy",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-011-S1",
+          "BKM-011-S2"
+        ],
+        "conditions": "hypothesis, not direct neural measurement"
+      },
+      {
+        "from": "s_outcome_cue",
+        "to": "expectancy_arousal",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-011-S5"
+        ],
+        "conditions": "plausible confound, not demonstrated mediator"
+      },
+      {
+        "from": "expectancy_arousal",
+        "to": "x_autonomic",
+        "sign": "context_dependent",
+        "evidence": [
+          "BKM-011-S5"
+        ],
+        "conditions": "hypothesis"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta); dk/dt=L(x,u,v,w,s;k); y=H(x)+epsilon",
+    "definitions": {
+      "x": "autonomic and respiratory state",
+      "u": "intent and voluntary behavioral inputs",
+      "v": "external feedback",
+      "w": "disturbances including arousal, medication, context",
+      "s": "independent success cue",
+      "k": "latent learned policy"
+    },
+    "assessment": {
+      "measurability": "HRV/EDA measurable proxies, not direct neural command",
+      "modulation": "context-dependent supported",
+      "causal_effect": "some protocol-level controlled evidence; isolated contingency unresolved",
+      "selective_control": "not established",
+      "bidirectional_control": "limited historical evidence; reversal persistence unclear",
+      "feedback_free_retention": "durable intentional control not established",
+      "generalization": "not established; clinical cohorts differ"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0012",
+    "type": "exact synthetic factorial identifiability result and counterexample",
+    "novelty": "application of standard factorial contrasts and finite geometric sums; no claim of novel general theorem",
+    "assumptions": "Independent equiprobable r,z in {-1,+1}, fixed randomized C in {0,1}, independently randomized s in {-1,+1}, v=C*r+(1-C)*z. r represents synthetic physiological innovation; v is displayed signal. Zero initial k, a=1/2, identical retention, independent mean-zero readout noise. Not a human intervention.",
+    "derivation": "E[v|C]=0, distribution of v identical, E[r*v|C]=C. k(t+1)=a*k(t)+alpha*r*v+beta*s+gamma*r*v*s. Let L=k(T)/W, W=sum_{j=0}^{T-1} a^j. Then mu(C,s)=beta*s+C*(alpha+gamma*s). Delta_s=mu(1,s)-mu(0,s); alpha=(Delta_+ + Delta_-)/2, gamma=(Delta_+ - Delta_-)/2, beta=(mu(0,+)-mu(0,-))/2. For delayed outcome multiply W by a^delay if known; otherwise retention and gain confounded.",
+    "counterexample": "Alternative k'(t+1)=a*k'(t)+beta*s+C*(alpha+gamma*s), representing a label/expectancy pathway perfectly tracking condition without using r or v. Identical four cell means, different trial-level variance generally. Random assignment identifies total protocol effect, not the internal mediator. A measured group-dependent expectation or unblinding can mimic contingency effects.",
+    "test_design": "Use matched display statistics, identical instructions and behavioral context, independent randomized cue, blinded calibrated outcome, delayed no-feedback assessment, trial-level logged contingency and expectation, ITT. Observational mediation alone not causal; any clinical study requires expert/ethics approval.",
+    "falsification": "Under model assumptions, independent held-out cell means or conditional trial-level dynamics that fail predictions reject this parametric model; null contrast does not establish no physiological capability. If actual and sham display distributions differ, pure contingency interpretation invalid.",
+    "simulation": {
+      "language": "JavaScript exact integer arithmetic; scaled k_T=8*k_T, normalized mean divides by 15",
+      "code": "const out=[];let checks=0;for(const C of [0,1])for(const s of [-1,1]){let sum=0,sumAlt=0,sumV=0,sumRV=0,min=Infinity,max=-Infinity;for(let mask=0;mask<256;mask++){let k=0,h=0;for(let t=0;t<4;t++){const r=((mask>>t)&1)?1:-1,z=((mask>>(t+4))&1)?1:-1,v=C?r:z;k+=(1<<t)*(2*r*v+s+r*v*s);h+=(1<<t)*(s+C*(2+s));sumV+=v;sumRV+=r*v;}sum+=k;sumAlt+=h;min=Math.min(min,k);max=Math.max(max,k);checks++;}if(sum!==256*15*(s+C*(2+s))||sum!==sumAlt||sumV!==0||sumRV!==1024*C)throw Error(\"mismatch\");out.push({C,s,n:256,sum_scaled:sum,mean_normalized:sum/(256*15),alternative_mean:sumAlt/(256*15),sum_v:sumV,sum_rv:sumRV,min_scaled:min,max_scaled:max});}return {checks,out};",
+      "output": {
+        "checks": 1024,
+        "out": [
+          {
+            "C": 0,
+            "s": -1,
+            "n": 256,
+            "sum_scaled": -3840,
+            "mean_normalized": -1,
+            "alternative_mean": -1,
+            "sum_v": 0,
+            "sum_rv": 0,
+            "min_scaled": -30,
+            "max_scaled": 0
+          },
+          {
+            "C": 0,
+            "s": 1,
+            "n": 256,
+            "sum_scaled": 3840,
+            "mean_normalized": 1,
+            "alternative_mean": 1,
+            "sum_v": 0,
+            "sum_rv": 0,
+            "min_scaled": -30,
+            "max_scaled": 60
+          },
+          {
+            "C": 1,
+            "s": -1,
+            "n": 256,
+            "sum_scaled": 0,
+            "mean_normalized": 0,
+            "alternative_mean": 0,
+            "sum_v": 0,
+            "sum_rv": 1024,
+            "min_scaled": 0,
+            "max_scaled": 0
+          },
+          {
+            "C": 1,
+            "s": 1,
+            "n": 256,
+            "sum_scaled": 15360,
+            "mean_normalized": 4,
+            "alternative_mean": 4,
+            "sum_v": 0,
+            "sum_rv": 1024,
+            "min_scaled": 60,
+            "max_scaled": 60
+          }
+        ]
+      },
+      "parameters": {
+        "T": 4,
+        "a": 0.5,
+        "alpha": 2,
+        "beta": 1,
+        "gamma": 1
+      },
+      "checks": 1024,
+      "failed_assertions": 0
+    }
+  },
+  "red_team": [
+    "Matched reward density or marginal distribution alone does not match expectations, timing or respiration.",
+    "Sham is not biologically inert; frustration and other common arousal routes may affect endpoints.",
+    "Post-assignment fidelity exclusion can bias causal effects. Ratajczak original lnRMSSD p=.101 versus selected p=.021 is not proof of stronger causal effect.",
+    "Within-group p differences do not establish between-group effect.",
+    "Proxy measurement, artifact, small samples, historical reporting, publication bias and unverified replications limit inference.",
+    "No risky self-experiment or clinical advice; simulation dimensionless and not calibrated."
+  ],
+  "negative_null_findings": [
+    "Schach: no significant EDA change, between-group percent change p=.11.",
+    "Kotses: reversal not clearly sustained.",
+    "Lacroix: discrimination without control in reversed interpretation condition.",
+    "Siepmann: normal-breathing SDNN and RMSSD within-group results nonsignificant.",
+    "No evidence of arbitrary organ access."
+  ],
+  "open_data": {
+    "raw_human_data_reanalyzed": false,
+    "Schach": "not public due to privacy",
+    "prior_open_questions_preserved": true
+  },
+  "next_frontier": "F02j",
+  "next_question": "Can feedback contingency be isolated from instruction, expectancy and respiration through randomized matched-display designs, with objective delayed feedback-free outcomes and intention-to-treat analysis? Investigate causal mediation and post-randomization fidelity selection, then neurochemical expectancy pathways.",
+  "limitations": [
+    "Three full text and two abstracts only; exact effect and CI unavailable for historical studies.",
+    "No human raw data analyzed.",
+    "Synthetic factorial example verifies algebra, not biology.",
+    "Historical ledger audit remains pending."
+  ]
+}
