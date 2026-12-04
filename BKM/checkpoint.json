@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-005",
-  "last_path": "BKM/runs/20261204T081121Z-BKM-005.json",
-  "last_commit": "261ee5d61f131b942a4c4d003f6ab60f1e5ba386",
+  "last_run": "BKM-006",
+  "last_path": "BKM/runs/20261204T091121Z-BKM-006.json",
+  "last_commit": "7ae9e74bc37f04408145d2ecdd8685857cfd4cca",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -31,9 +31,16 @@
     "10.1038/nn.2411",
     "10.1113/eph8802548",
     "10.1038/s41598-021-90334-z",
-    "10.1111/psyp.70297"
+    "10.1111/psyp.70297",
+    "10.1016/0301-0511(76)90015-6",
+    "10.2466/pms.1986.63.2.631",
+    "10.3389/fphys.2012.00394",
+    "10.1007/s10286-024-01015-6",
+    "10.1016/j.biopsycho.2026.109254",
+    "10.1038/nature13665",
+    "10.1073/pnas.1820296116"
   ],
-  "next_frontier": "F02d",
+  "next_frontier": "F02e",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -49,7 +56,9 @@
     "validate interval innovation method on real ECG and independently calibrated reporting latency",
     "disentangle visceral, peripheral and external timing channels; overlap audit for pooled PAT papers",
     "calibrate site-specific pulse-arrival difference and measurement error; distinguish actual afferent route from latent common cause",
-    "HER artifact controls and independent validation of channel-specific readout; do not infer recovery from nonsignificance"
+    "HER artifact controls and independent validation of channel-specific readout; do not infer recovery from nonsignificance",
+    "test constrained reachable-set expansion with independently calibrated signed inputs and absolute outputs; distinguish target selectivity from differential score",
+    "retain sensory-route calibration question F02d as open, not solved"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -77,13 +86,20 @@
     "19881506",
     "12955162",
     "34031511",
-    "41943417"
+    "41943417",
+    "999990",
+    "3774468",
+    "23060818",
+    "38308178",
+    "41905438",
+    "25164754",
+    "31182595"
   ],
-  "next_question": "Can independent microneurography, validated multi-site ECG/PPG timing and HER artifact controls bound channel weights without assuming a single anatomical route? Then connect sensory redundancy to actuation reachability rather than equating READ and WRITE.",
+  "next_question": "Can pre/post-training impulse-response confidence sets, matched command budgets and held-out multi-output targets distinguish genuine expansion of constrained reachable sets from learned selection within the original cone? Search human multi-target differential biofeedback, motor synergies and positive-system reachability; audit actual signed command availability and distinguish control-space changes from readout changes.",
   "last_delta": {
     "human_papers": 5,
-    "systematic_reviews": 1,
+    "animal_papers": 2,
     "math_results": 1,
-    "synthetic_model_cases": 5
+    "exact_nonzero_sequences": 5454
   }
 }
