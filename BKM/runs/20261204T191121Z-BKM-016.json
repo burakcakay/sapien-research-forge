@@ -1,0 +1,519 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-016",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-015",
+  "previous_path": "BKM/runs/20261204T181121Z-BKM-015.json",
+  "previous_commit": "52479c8b4590ed23ae3e6de8e1363665c60abcde",
+  "frontier": "F02n",
+  "scope": "Internal imagery as a retrieval cue versus spontaneous recovery and instruction-dependent response; no clinical protocol",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC indexed HTML",
+    "Nature publisher indexed HTML",
+    "Elsevier indexed HTML",
+    "Tilburg University repository abstract"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Wendt et al., Scientific Reports 10, 1202",
+      "date": "2020-01-27",
+      "doi": "10.1038/s41598-020-57934-7",
+      "pmid": "31988311",
+      "url": "https://www.nature.com/articles/s41598-020-57934-7",
+      "access": "indexed full-text methods/results; direct PMC blocked",
+      "type": "controlled human two-day experiment",
+      "species": "human",
+      "n": 120,
+      "n_followup": 112,
+      "comparator": "no extinction instructions vs verbal instructions vs instructions plus removal of threat apparatus",
+      "measurements": [
+        {
+          "name": "SCR",
+          "unit": "square-root transformed, range-corrected T-score",
+          "effect": null,
+          "uncertainty": {
+            "p": 0.736,
+            "bayes_factor_reported": 0.09
+          },
+          "contrast": "day 2 differential response without apparatus"
+        },
+        {
+          "name": "SCR",
+          "unit": "T-score",
+          "effect": {
+            "partial_R2_reported": 0.03
+          },
+          "uncertainty": {
+            "p": 0.016,
+            "CI": null
+          },
+          "contrast": "day 2 differential response after apparatus reattached"
+        }
+      ],
+      "finding": "Instruction accelerated extinction expression, but did not reliably improve delayed return-of-fear outcomes. Day 2 context changed differential SCR.",
+      "confounders": [
+        "fixed order of context changes",
+        "attrition",
+        "SCR/startle different temporal sampling",
+        "expectancy",
+        "no direct measure of memory storage"
+      ]
+    },
+    {
+      "id": "S2",
+      "citation": "Mertens et al., Biological Psychology 158, 107994",
+      "date": "2021-01",
+      "online_date": "2020-11-25",
+      "doi": "10.1016/j.biopsycho.2020.107994",
+      "pmid": "33248154",
+      "url": "https://doi.org/10.1016/j.biopsycho.2020.107994",
+      "access": "indexed publisher methods/results and university abstract",
+      "type": "randomized human study",
+      "species": "human",
+      "n": 102,
+      "group_n": [
+        35,
+        33,
+        34
+      ],
+      "comparator": "precise, general or absent contingency instructions; reversal instruction delivered to all groups",
+      "measurements": [
+        {
+          "name": "SCR differential reversal",
+          "unit": "range corrected square-root transformed dimensionless",
+          "effect": {
+            "partial_eta_squared": 0.28,
+            "CS_plus_before": 0.4,
+            "CS_minus_before": 0.2,
+            "CS_plus_after": 0.32,
+            "CS_minus_after": 0.41
+          },
+          "uncertainty": {
+            "p_interaction": "<0.001",
+            "CI": null
+          }
+        },
+        {
+          "name": "startle differential reversal",
+          "unit": "T score",
+          "effect": {
+            "partial_eta_squared": 0.35
+          },
+          "uncertainty": {
+            "p_interaction": "<0.001",
+            "CI": null
+          }
+        }
+      ],
+      "finding": "Instruction-dependent acquisition and rapid reversal before renewed reinforcement; reversal phase was not separately randomized against an uninstructed reversal comparator.",
+      "confounders": [
+        "verbal cues remain present",
+        "expectancy and attention",
+        "technical replacements",
+        "no delayed retention test"
+      ],
+      "data_url": "https://doi.org/10.17605/OSF.IO/7J56P",
+      "data_access": "reported in article; raw files not inspected"
+    },
+    {
+      "id": "S3",
+      "citation": "Wicken, Keogh & Pearson, Proceedings of the Royal Society B 288, 20210267",
+      "date": "2021-03-10",
+      "doi": "10.1098/rspb.2021.0267",
+      "pmid": "33715433",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7944105/",
+      "access": "indexed full-text methods/results",
+      "type": "human observational group comparison with perceptual control experiment",
+      "species": "human",
+      "n": 46,
+      "n_perception": 31,
+      "overlap_aphantasia": 8,
+      "comparator": "22 verified aphantasic volunteers vs 24 imagery-intact controls in imagery experiment; separate partially overlapping perception experiment",
+      "measurements": [
+        {
+          "name": "baseline-corrected skin conductance level",
+          "unit": null,
+          "effect": {
+            "Cohen_d": 0.628
+          },
+          "uncertainty": {
+            "CI95": [
+              0.031,
+              1.217
+            ],
+            "p": 0.039
+          },
+          "contrast": "imagery controls minus aphantasia"
+        },
+        {
+          "name": "skin conductance level perception group difference",
+          "unit": null,
+          "effect": {
+            "Cohen_d": -0.003
+          },
+          "uncertainty": {
+            "CI95": [
+              -0.702,
+              0.707
+            ],
+            "p": 0.994,
+            "BF01": 2.938
+          }
+        }
+      ],
+      "finding": "Imagery-associated electrodermal response differed by imagery ability; perceptual group difference not established. Not a randomized intervention.",
+      "confounders": [
+        "different recruitment and ages",
+        "partial cohort overlap",
+        "trial exclusions",
+        "wide confidence interval",
+        "nonresponders"
+      ],
+      "data_url": "https://doi.org/10.6084/m9.figshare.c.5320339",
+      "data_access": "supplement link identified; not inspected"
+    },
+    {
+      "id": "S4",
+      "citation": "Greening et al., Scientific Reports 12, 997",
+      "date": "2022-01-19",
+      "doi": "10.1038/s41598-022-05019-y",
+      "pmid": "35046506",
+      "url": "https://www.nature.com/articles/s41598-022-05019-y",
+      "access": "indexed publisher full-text results and methods; direct page failed",
+      "type": "human within-participant two-visit study",
+      "species": "human",
+      "n": 13,
+      "n_visit2": 12,
+      "n_SCR_visit1": 12,
+      "n_SCR_visit2": 9,
+      "comparator": "imagined conditioned versus safe stimulus; view-only versus opposing imagery",
+      "measurements": [
+        {
+          "name": "imagery differential SCR",
+          "unit": "microsiemens",
+          "effect": {
+            "reported_d": 0.58
+          },
+          "uncertainty": {
+            "p": 0.034,
+            "test": "one-sided",
+            "CI": null
+          }
+        },
+        {
+          "name": "SCR downregulation",
+          "unit": "microsiemens",
+          "effect": {
+            "reported_d": 0.86
+          },
+          "uncertainty": {
+            "p": 0.01,
+            "CI": null
+          }
+        },
+        {
+          "name": "SCR upregulation",
+          "unit": "microsiemens",
+          "effect": null,
+          "uncertainty": null,
+          "result": "not demonstrated"
+        },
+        {
+          "name": "right anterior insula BOLD regulation interaction",
+          "unit": "percent signal change",
+          "effect": {
+            "generalized_eta_squared": 0.282
+          },
+          "uncertainty": {
+            "p": "<0.001",
+            "CI": null
+          }
+        }
+      ],
+      "finding": "Imagined stimulus can retrieve conditioned SCR and reduce threat-associated SCR; SCR upregulation was not established despite BOLD and subjective changes.",
+      "confounders": [
+        "small cohort and missing SCR data",
+        "audio instruction is an external cue",
+        "learned imagery is itself an internal cue",
+        "attention and general arousal",
+        "no independent cue-free retention"
+      ],
+      "data_urls": [
+        "https://doi.org/10.17605/OSF.IO/R87Z9",
+        "https://doi.org/10.18112/openneuro.ds003425.v1.0.0"
+      ],
+      "data_access": "publisher links identified; raw data not inspected"
+    }
+  ],
+  "new_evidence_count": 4,
+  "new_methodology_count": 0,
+  "independence": "Four distinct DOI/PMID and author groups; different questions, not independent replications of one protocol. Cohort overlap across papers not formally audited.",
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "c",
+        "type": "external instruction/context"
+      },
+      {
+        "id": "m",
+        "type": "learned association"
+      },
+      {
+        "id": "i",
+        "type": "internal imagery representation"
+      },
+      {
+        "id": "a",
+        "type": "arousal/expectancy"
+      },
+      {
+        "id": "x",
+        "type": "autonomic state"
+      },
+      {
+        "id": "y",
+        "type": "measured SCR/startle/BOLD"
+      }
+    ],
+    "edges": [
+      {
+        "from": "c",
+        "to": "i",
+        "sign": "context dependent",
+        "evidence": [
+          "S4"
+        ],
+        "conditions": "instructed imagery"
+      },
+      {
+        "from": "u",
+        "to": "i",
+        "sign": "context dependent",
+        "evidence": [
+          "S4"
+        ],
+        "conditions": "hypothesized intent-mediated generation, not independently isolated"
+      },
+      {
+        "from": "m",
+        "to": "a",
+        "sign": "context dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "conditions": "conditioned associations"
+      },
+      {
+        "from": "i",
+        "to": "a",
+        "sign": "context dependent",
+        "evidence": [
+          "S3",
+          "S4"
+        ],
+        "conditions": "imagery versus perception; mediation not proven"
+      },
+      {
+        "from": "c",
+        "to": "a",
+        "sign": "context dependent",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "instructions/context change"
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "conditions": "candidate shared arousal path; not isolated"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "sensor dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "conditions": "calibrated outcome-specific proxy; BOLD not direct autonomic sensor"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x,a,i)+epsilon; separate SCR, startle and BOLD mappings",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)=-Lambda*x+B*q(u,i,m,c)+G*a+W*w; di/dt=f_i(i,u,c,m); dm/dt=f_m(m,i,c,w)",
+    "u": "intent/target",
+    "v": "external feedback, absent in challenge assessment; instructions c distinct from feedback",
+    "w": "drift, respiration, movement, temperature, attention and unmeasured context",
+    "status": "hypothetical uncalibrated model"
+  },
+  "control_assessment": {
+    "measurement": "supported for proxies, not molecular states",
+    "modulation": "supported in instructed tasks",
+    "causal_effect": "randomized instruction assignment supports protocol-level effect in S2; imagery mediation not isolated",
+    "selective_control": "conditioned stimulus specificity, no independent organ specificity",
+    "bidirectional_control": "SCR reduction supported; SCR increase not established in S4",
+    "retention_without_feedback": "delayed context-dependent expression supported, no verified independent voluntary recall",
+    "generalization": "view-to-imagery transfer supported; not across organs or contexts"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0017",
+    "type": "conditional randomization witness and observational-equivalence counterexample; standard probability, BKM application",
+    "assumptions": [
+      "Fresh target T_t is an independent fair bit given all past data and latent pre-target state; target order not forced balanced.",
+      "Decoder fixed before holdout; predicts bit from prespecified physiological window alone; no target label leakage; no adaptive inclusion or optional stopping.",
+      "Under null, decoded bit Z_t conditionally independent of current T_t given pre-target history; spontaneous drift, recovery and history-dependent strategies allowed."
+    ],
+    "derivation": "Let I_t=1[Z_t=T_t]. Conditional on history, P(I_t=1)=1/2 under null by independence and fairness. Iteration gives iid Bernoulli(1/2) indicators, even if Z_t depends arbitrarily on past. S_n=sum I_t ~ Bin(n,1/2). For n=12 and S>=10 the exact tail is 79/4096. This rejects the target-independent null, not proves voluntary control. If cue carries T, a conditioned reflex Z=T passes perfectly without any deliberate actuator control.",
+    "counterexamples": [
+      {
+        "direct": "x=T, Z=1[x>0], T in {-1,+1}",
+        "cue_mediated": "c=T, q=c, x=q, Z=1[x>0]; no u-to-x edge",
+        "consequence": "both identical observable output including perfect decoding; cannot distinguish intent from instruction-triggered or internal cue response"
+      },
+      {
+        "direct": "y=(T,-T)",
+        "shared_arousal": "a=T, y=(a,-a)",
+        "consequence": "two opposite outputs and perfect decoding still rank-one modulation; not independent organ control"
+      }
+    ],
+    "falsification": "Prespecified held-out target decoding beyond null with matched cues, independent baseline and blinded sensor pipeline; separate randomized mapping/cue-only controls and delayed no-feedback tests; cue-free private intent cannot be certified by unverified self-report. Existing public data or ethically approved benign tasks only.",
+    "limitations": [
+      "Null assumes independent random assignments; forced balance needs design-specific permutation inference",
+      "Cue-induced expectation, behavior, respiration and common arousal may legitimately pass; cannot infer direct or selective biological control",
+      "Multiple outcomes/decoders require multiplicity control; repeated tests/participants need design-specific inference",
+      "Synthetic exact enumeration validates implementation not biological effect or novelty"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaustive integer counts across all 12-bit strings and four predictable policies",
+      "code": "const n=12, hist=Array.from({length:4},()=>Array(n+1).fill(0));\nfor(let mask=0;mask<2**n;mask++){\n let prev=0, parity=0, scores=[0,0,0,0];\n for(let t=0;t<n;t++){\n  const bit=(mask>>t)&1;\n  const guesses=[0,prev,parity,t%2];\n  for(let j=0;j<4;j++) scores[j]+=Number(guesses[j]===bit);\n  prev=bit;parity^=bit;\n }\n for(let j=0;j<4;j++)hist[j][scores[j]]++;\n}\nlet choose=[1];for(let i=1;i<=n;i++)choose.push(choose[i-1]*(n-i+1)/i);\nlet mismatches=0;for(const h of hist)for(let i=0;i<=n;i++)if(h[i]!==choose[i])mismatches++;\nreturn {n,policies:4,sequence_policy_cases:4*2**n,histograms:hist,expected:choose,mismatches,tail_ge_10_numerator:choose.slice(10).reduce((a,b)=>a+b,0),denominator:2**n};",
+      "output": {
+        "n": 12,
+        "policies": 4,
+        "sequence_policy_cases": 16384,
+        "histograms": [
+          [
+            1,
+            12,
+            66,
+            220,
+            495,
+            792,
+            924,
+            792,
+            495,
+            220,
+            66,
+            12,
+            1
+          ],
+          [
+            1,
+            12,
+            66,
+            220,
+            495,
+            792,
+            924,
+            792,
+            495,
+            220,
+            66,
+            12,
+            1
+          ],
+          [
+            1,
+            12,
+            66,
+            220,
+            495,
+            792,
+            924,
+            792,
+            495,
+            220,
+            66,
+            12,
+            1
+          ],
+          [
+            1,
+            12,
+            66,
+            220,
+            495,
+            792,
+            924,
+            792,
+            495,
+            220,
+            66,
+            12,
+            1
+          ]
+        ],
+        "expected": [
+          1,
+          12,
+          66,
+          220,
+          495,
+          792,
+          924,
+          792,
+          495,
+          220,
+          66,
+          12,
+          1
+        ],
+        "mismatches": 0,
+        "tail_ge_10_numerator": 79,
+        "denominator": 4096
+      }
+    }
+  },
+  "red_team": [
+    "Randomized instruction is not randomized private intent; feedback-free is not external-cue-free.",
+    "SCR indexes sympathetic sudomotor activity, not a unique emotion or molecular pathway; startle and BOLD differ.",
+    "Small samples, attrition and one-sided testing reduce certainty; natural aphantasia comparison confounded by recruitment.",
+    "Null findings are not equivalence proofs; Wendt context order confounded with time.",
+    "Publication and cohort overlap audit pending; no pooled effect estimate.",
+    "No clinical experiment, distress induction instructions, drug manipulation or self-experiment."
+  ],
+  "negative_null_findings": [
+    "S4 no evidence of SCR upregulation despite subjective and neural changes.",
+    "S1 instruction facilitation did not reliably prevent delayed return of conditioned fear.",
+    "S3 perception comparison not significant; CI wide, not equivalence.",
+    "No evidence of cue-free selective immune or endocrine command in these papers."
+  ],
+  "next_frontier": "F02o",
+  "next_question": "Can novel instruction-to-target remapping plus matched cue-only control isolate generalizable physiological target selection from learned cue reflex and shared arousal? Search benign pupil/EDA/BCI transfer and preregistered feedback-free studies; independent nuisance calibration and decoding on held-out sessions.",
+  "limitations": [
+    "Nominal slot label follows existing archive sequence, not execution timestamp.",
+    "Indexed sections rather than complete independently downloaded articles; direct access blocks recorded.",
+    "No raw human data reanalysis. OSF/OpenNeuro/figshare links only identified.",
+    "Earlier bibliography not fully audited; historical ledger totals are counts, not certified bibliography."
+  ]
+}
