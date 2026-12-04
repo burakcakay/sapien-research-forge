@@ -1,0 +1,311 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-007",
+  "date": "2026-12-04",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "prior_run": "BKM-006",
+  "prior_commit": "7ae9e74bc37f04408145d2ecdd8685857cfd4cca",
+  "frontier": "F02e",
+  "source_ledger": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "PLOS",
+      "Springer Nature",
+      "American Physiological Society"
+    ],
+    "attempted_unavailable": [
+      "OSF VPFZ5 direct page",
+      "APS direct full-text open"
+    ],
+    "dedup": "All four DOIs and PMIDs absent from checkpoint; distinct cohorts as described; no independent replication claim for related Seo papers.",
+    "raw_data_reanalysis": false
+  },
+  "new_evidence": [
+    {
+      "id": "BKM-007-S01",
+      "authors": "Seo, Park, Park, Roh",
+      "date": "2023-09-01",
+      "doi": "10.1186/s12984-023-01236-2",
+      "pmid": "37658406",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10474681/",
+      "access": "full text methods and results",
+      "species": "human",
+      "design": "single-cohort longitudinal EMG-guided training",
+      "n": 10,
+      "comparator": "within-person baseline and habitual vs as-trained assessment; no untrained randomized cohort",
+      "measurement": "normalized EMG target/suppressed muscle amplitude ratio; 12-muscle NMF in untrained isometric force task",
+      "unit": "dimensionless ratio",
+      "effect": {
+        "BRD_ratio_T1": 1.3,
+        "BRD_ratio_T7": 2.3,
+        "BRD_SE": [
+          0.22,
+          0.31
+        ],
+        "BRD_p": 0.026,
+        "BI_ratio_T1": 1.2,
+        "BI_ratio_T13": 1.6,
+        "BI_SE": [
+          0.31,
+          0.12
+        ],
+        "BI_p": 0.046,
+        "as_trained_similarity_week2": 0.65,
+        "similarity_SD": 0.22,
+        "threshold": 0.78
+      },
+      "uncertainty": "group SE for ratios, SD for similarity; paired CI not extracted",
+      "finding": "Targeted decoupling and altered coordination patterns in a different force task; habitual patterns and typical five-synergy count persisted.",
+      "confounders": [
+        "small uncontrolled sample",
+        "NMF and EMG normalization do not uniquely identify neural pathways",
+        "baseline repertoire not exhaustive",
+        "no delayed no-booster test"
+      ]
+    },
+    {
+      "id": "BKM-007-S02",
+      "authors": "Gabriel, Mushtaq, Morehead",
+      "date": "2024-10-10",
+      "doi": "10.1371/journal.pcbi.1012492",
+      "pmid": "39388463",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1012492",
+      "access": "full text PMC methods, results and supplemental descriptions; publisher indexed",
+      "species": "human",
+      "design": "five-day myoelectric training, congruent vs incongruent mapping",
+      "n": 20,
+      "n_analyzed": 18,
+      "comparator": "trained versus untrained trajectories and session 1 vs 5; two mapping groups",
+      "measurement": "cursor shape/timing, EMG peak and per-channel functional PCA similarity",
+      "unit": "dimensionless feature space; timing seconds",
+      "effect": {
+        "hand_fPCA_variance_percent": 89.3,
+        "shin_fPCA_variance_percent": 85.8,
+        "hand_profile_percent_close_to_baseline": 99,
+        "profile_distance_numeric": null
+      },
+      "uncertainty": "99th percentile nearest-neighbor analysis; numerical distance/CI not extracted",
+      "finding": "Task performance improved while single-channel outputs largely resembled baseline outputs; timing transfer more general than shape transfer. Supports policy selection without requiring novel per-channel commands.",
+      "confounders": [
+        "two post hoc exclusions",
+        "single-channel similarity is not joint reachability",
+        "three PCs omit residual variation",
+        "baseline finite sampling",
+        "feedback removal within training not delayed retention"
+      ],
+      "data_url": "https://doi.org/10.17605/OSF.IO/VPFZ5",
+      "data_access": "OSF page not accessible in this run; raw data not downloaded"
+    },
+    {
+      "id": "BKM-007-S03",
+      "authors": "Seo, Kishta, Mugler, Slutzky, Roh",
+      "date": "2022-07-01",
+      "doi": "10.1186/s12984-022-01045-z",
+      "pmid": "35778757",
+      "url": "https://link.springer.com/article/10.1186/s12984-022-01045-z",
+      "access": "publisher full text results and indexed PMC methods",
+      "species": "human",
+      "design": "secondary analysis of longitudinal stroke rehabilitation cohort",
+      "n": 32,
+      "comparator": "baseline vs post-training; post hoc responders n=15 vs nonresponders n=17; no sham arm in this analysis",
+      "measurement": "8-muscle EMG NMF and muscle-pair disparity index (DI)",
+      "unit": "dimensionless index",
+      "effect": {
+        "responder_DI_change": 0.044,
+        "responder_SD": 0.11,
+        "responder_p": 0.046,
+        "nonresponder_DI_change": 0.018,
+        "nonresponder_SD": 0.11,
+        "nonresponder_p": 0.1,
+        "synergy_count_change_responder": -0.27,
+        "count_p_responder": 0.37,
+        "count_change_nonresponder": -0.37,
+        "count_p_nonresponder": 0.19
+      },
+      "uncertainty": "reported SDs; no extracted between-group CI",
+      "finding": "Within-synergy target weights changed in selected responders; global synergy count did not consistently change. Different within-group significance is not evidence for a significant between-group difference.",
+      "confounders": [
+        "response-defined groups",
+        "secondary analysis",
+        "multiple comparisons",
+        "stroke population; recovery not necessarily new capability"
+      ],
+      "registry": "NCT03579992"
+    },
+    {
+      "id": "BKM-007-S04",
+      "authors": "Lee, Ofner, Huang, Mulder, Ibañez, Farina, Mehring",
+      "date": "2026-04-09",
+      "issue_date": "2026-06",
+      "doi": "10.1152/jn.00070.2025",
+      "pmid": "41956737",
+      "url": "https://journals.physiology.org/doi/10.1152/jn.00070.2025",
+      "access": "indexed publisher methods and PubMed abstract; direct publisher open blocked",
+      "species": "human",
+      "design": "two single-session motor-unit neurofeedback tasks",
+      "n": 33,
+      "n_task": 31,
+      "comparator": "displacement task n=10, difference task n=21, baseline firing-rate relationships",
+      "measurement": "pairs of tibialis anterior motor unit firing rates during visual feedback",
+      "unit": "firing rate; numeric contrasts not extracted",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Neither task gave robust evidence of independent firing-rate control violating usual coupling in this muscle.",
+      "confounders": [
+        "single-session exposure",
+        "specific muscle and paired motor units",
+        "two excluded for decomposition quality; one missing baseline",
+        "four previously exposed including two authors",
+        "null does not establish permanent impossibility"
+      ],
+      "supplement_url": "https://doi.org/10.5281/zenodo.17943366",
+      "data_access": "supplement link identified, not downloaded"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/task"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "p",
+        "type": "policy selection"
+      },
+      {
+        "id": "z",
+        "type": "neural population activity"
+      },
+      {
+        "id": "x",
+        "type": "muscle activation/physical output"
+      },
+      {
+        "id": "y",
+        "type": "calibrated EMG/force measurement"
+      },
+      {
+        "id": "r",
+        "type": "decoder performance"
+      },
+      {
+        "id": "w",
+        "type": "context, calibration, fatigue"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "p",
+        "sign": "task dependent",
+        "evidence": "S01,S02"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "learning dependent",
+        "evidence": "S01,S02,S04; feedback is insufficient in S04"
+      },
+      {
+        "from": "p",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesized neural mediator, not recorded directly in S01/S02"
+      },
+      {
+        "from": "z",
+        "to": "x",
+        "sign": "mixed",
+        "evidence": "S04 paired MU measurements; coupling"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "sensor dependent",
+        "evidence": "S01-S04"
+      },
+      {
+        "from": "y",
+        "to": "r",
+        "sign": "decoder dependent",
+        "evidence": "S02"
+      },
+      {
+        "from": "r",
+        "to": "v",
+        "sign": "mapping dependent",
+        "evidence": "S02"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "alternative measurement model"
+      }
+    ]
+  },
+  "control_assessment": {
+    "measurability": "EMG, force, decomposed motor-unit discharge; not internal-organ neural efferents",
+    "modulation": "task-specific muscle modulation established",
+    "causal_effect": "within-person learning contrasts; sham-free S01/S03 and no causal anatomy",
+    "selective_control": "targeted decoupling in S01/S03; S04 negative for MU pairs",
+    "bidirectional": "relative ratio shifts in S01, not arbitrary signed absolute state control",
+    "feedback_free_retention": "S02 immediate transfer timing, not delayed retention; S03 has follow-up but no independently extracted feedback-free certificate",
+    "generalization": "S01 transfer to untrained force task; S02 partial; autonomic transfer not shown"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0008",
+    "type": "exact model-conditional support-function certificate; standard convex analysis/robust optimization application, no novelty claim",
+    "state_model": "dx/dt=F(x,u,v,w;theta); y=H(x)+epsilon; local endpoint z=Gq, G columns are calibrated endpoint impulse responses, q>=0, sum(q)<=U, y=z+e. Matched baseline and post horizon, initial-state adjustment, physical units and safety budget; feedback v and disturbances w controlled or included in error bound.",
+    "assumptions": [
+      "baseline true columns g_i satisfy ||g_i-g_hat_i||_infty<=delta simultaneously",
+      "post measurement error ||e||_infty<=eta; error includes drift/model mismatch if bounded",
+      "all admissible baseline trajectories covered by linear endpoint model and budget; baseline estimated sample hull alone is insufficient",
+      "q nonnegative; signed inputs require distinct positive/negative columns or revised bound",
+      "fixed direction d or simultaneous valid bounds; matched calibration, no decoder gain changes masquerading as physiological output"
+    ],
+    "derivation": [
+      "R0={Gq:q>=0,1^Tq<=U}=U conv(0,g1,...,gm). For direction d, exact support h0(d)=U max(0,max_i d^T g_i), attained at zero or one column.",
+      "For coordinate-box uncertainty, d^T g_i<=d^T g_hat_i+delta||d||_1; so H0(d)=U max(0,max_i d^T g_hat_i+delta||d||_1) bounds every admissible baseline model. Bound is sharp when column box corners independently admissible.",
+      "Post true direction score >= d^T y-eta||d||_1. If margin M=d^T y-eta||d||_1-H0(d)>0, at least one attained post endpoint lies outside every admissible baseline reachable set. If bounds hold simultaneously with probability >=1-alpha, implication holds at that coverage; not a p-value.",
+      "A witness of new endpoint is not proof of R0 subset R1, anatomical novelty, or learning causality; demonstrate baseline preservation separately and compare randomized training vs control for causal attribution.",
+      "Marginal counterexample: R0={(0,0),(1,1)}, R1 adds (1,0). Both marginal sets identical, joint set differs. Single-channel similarity cannot certify absence of new coordination. Convex hull of sampled baseline is inner rather than outer unless model/coverage justified."
+    ],
+    "simulation": {
+      "executed": true,
+      "language": "Python exact integer arithmetic",
+      "code": "from itertools import product\nG=((2,1),(1,2),(1,1)); U=4\nV=[u for u in product(range(U+1),repeat=3) if sum(u)<=U]\nD=[d for d in product((-1,0,1),repeat=2) if any(d)]\nE=list(product((-1,1),repeat=6))\ndot=lambda d,x:sum(a*b for a,b in zip(d,x))\nchecks=0\nfor d in D:\n h=U*max(0,max(dot(d,g) for g in G)); bound=U*max(0,max(dot(d,g) for g in G)+sum(map(abs,d)))\n seen=[]\n for e in E:\n  Q=[(g[0]+e[2*i],g[1]+e[2*i+1]) for i,g in enumerate(G)]\n  for u in V:\n   y=tuple(sum(u[i]*Q[i][j] for i in range(3)) for j in range(2)); val=dot(d,y); assert val<=bound; seen.append(val); checks+=1\n assert max(seen)==bound\nprint(len(V),len(D),len(E),checks)\nd=(1,-1); h=U*max(0,max(dot(d,g) for g in G)+sum(map(abs,d))); print('bound',h)\nfor y in [(8,4),(12,0),(16,0)]:\n lower=dot(d,y)-sum(map(abs,d)); print(y,lower,lower-h,lower>h)",
+      "output": [
+        "35 8 64 17920",
+        "bound 12",
+        "(8, 4) 2 -10 False",
+        "(12, 0) 10 -2 False",
+        "(16, 0) 14 2 True"
+      ],
+      "cases": 17920,
+      "disagreements": 0,
+      "notes": "Enumerated 35 integer input triples, 8 directions, 64 uncertainty corners. Exact support equality at sampled corners; analytic proof covers continuous simplex and box. Synthetic dimensionless examples only."
+    },
+    "falsification": "Held-out baseline endpoint exceeding H0 falsifies coverage/model; after independent calibration, held-out post endpoint with positive margin falsifies no-new-endpoint hypothesis under matched conditions. No positive margin is inconclusive. Pre-register direction/bounds or ensure simultaneous coverage; use held-out multi-output data and randomized sham to attribute change to training."
+  },
+  "negative_findings": [
+    "S02 improvement without required new single-channel outputs; not evidence of unchanged joint space",
+    "S03 synergy number did not consistently change; nonresponders did not show significant DI change",
+    "S04 no robust independent MU firing control in single-session paradigms"
+  ],
+  "red_team": [
+    "No physiological calibration, no human experiment or raw data reanalysis",
+    "EMG scaling and decoder gain can falsely change output scores; compare calibrated physical variables",
+    "Fixed rank or NMF component count neither implies nor excludes set expansion",
+    "No randomized control in S01; responder selection in S03; S04 duration and muscle specific",
+    "Prior checkpoint bibliography audit remains open, not silently corrected; DOI totals count ledger entries not verified literature quality",
+    "No unsafe intervention or personal records"
+  ],
+  "next_frontier": "F02f",
+  "next_question": "How can a defensible baseline outer envelope be calibrated when biological inputs are latent and finite baseline samples provide only inner coverage? Investigate set-membership system identification, independent excitation, EMG/force joint trajectories and simultaneous uncertainty; attempt accessible open data VPFZ5 and distinguish joint from marginal repertoire. Keep autonomic transfer as unverified."
+}
