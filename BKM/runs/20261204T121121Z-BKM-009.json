@@ -1,0 +1,316 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-009",
+  "date": "2026-12-04",
+  "frontier": "F02g",
+  "previous": "BKM-008",
+  "previous_commit": "2e765eeb3e6856ad7f5463e41ecfa30f975858a4",
+  "status": "research_draft_not_peer_reviewed",
+  "source_ledger": [
+    {
+      "doi": "10.1523/JNEUROSCI.5317-05.2006",
+      "pmid": "16597717",
+      "date": "2006-04-05",
+      "citation": "Mazzoni & Krakauer, J Neurosci",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6674132/",
+      "additional_url": "https://doi.org/10.1523/JNEUROSCI.5317-05.2006",
+      "access": "indexed full-text methods and results, PubMed metadata",
+      "type": "randomized controlled human motor adaptation",
+      "species": "human",
+      "n": 18,
+      "comparator": "rotation with instructed compensation versus rotation without strategy; strategy-only condition",
+      "measurement": "directional error at movement reversal",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Instructed compensation initially eliminated error; subsequent implicit adaptation increased task error despite conscious intent. Initial implicit adaptation rate was not significantly different from control.",
+      "negative": true,
+      "confounders": [
+        "small sample",
+        "artificial visuomotor perturbation",
+        "no direct recording of central commands"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1002012",
+      "pmid": "21423711",
+      "date": "2011-03-10",
+      "citation": "Izawa & Shadmehr, PLOS Comput Biol",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1002012",
+      "access": "publisher full-text methods and results plus PubMed",
+      "type": "controlled human motor adaptation, three experiments",
+      "species": "human",
+      "n": null,
+      "n_by_experiment": [
+        14,
+        27,
+        11
+      ],
+      "comparator": "full sensory feedback and reward versus reward only versus endpoint feedback",
+      "measurement": "reach angle, localization report and transfer to neighboring directions",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": {
+        "localization_comparison_endpoint_vs_full_p": 0.007,
+        "localization_comparison_endpoint_vs_reward_p": 0.006,
+        "p_values_are_upper_bounds": true
+      },
+      "result": "Comparable motor adaptation coexisted with different localization shifts and spatial generalization. Reward-only learning did not yield detectable sensory remapping in this experiment.",
+      "negative": true,
+      "confounders": [
+        "feedback quality affects uncertainty",
+        "localization is a proxy",
+        "latent estimator/action selector interpretation model-dependent",
+        "sample overlap across experiments not audited"
+      ]
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.3619-13.2014",
+      "pmid": "24553942",
+      "date": "2014-02-19",
+      "citation": "Taylor, Krakauer & Ivry, J Neurosci",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3931506/",
+      "access": "full-text methods and results inspected",
+      "type": "controlled factorial human visuomotor adaptation",
+      "species": "human",
+      "n": 60,
+      "comparator": "aim report vs no report crossed with online vs endpoint feedback; 15/group",
+      "measurement": "heading angle, verbal aim, immediate no-feedback aftereffect",
+      "unit": "degree",
+      "effect_size": {
+        "no_report_online_aftereffect": 31.5,
+        "no_report_endpoint_aftereffect": 22,
+        "report_online_aftereffect": 25.8,
+        "report_endpoint_aftereffect": 21.5
+      },
+      "uncertainty": {
+        "kind": "reported 95% CI half-width",
+        "no_report_online": 3.76,
+        "no_report_endpoint": 5.62,
+        "report_online": 4.92,
+        "report_endpoint": 4.46,
+        "feedback_main_effect_p": 0.002
+      },
+      "result": "Reported aiming and inferred implicit adaptation have different trajectories. All groups show immediate aftereffects; online feedback yields larger aftereffects. Two measures of implicit learning agree only modestly at individual level (r=0.36).",
+      "confounders": [
+        "verbal report alters timing",
+        "additivity and accurate aim reports assumed",
+        "aftereffect decays during probe",
+        "no long-term follow-up"
+      ]
+    },
+    {
+      "doi": "10.7554/eLife.39882",
+      "pmid": "31033439",
+      "date": "2019-04-29",
+      "citation": "Kim, Parvin & Ivry, eLife",
+      "url": "https://elifesciences.org/articles/39882",
+      "access": "indexed publisher full-text results and PubMed; direct publisher reopen challenged",
+      "type": "controlled human clamped visuomotor feedback with model comparison",
+      "species": "human",
+      "n": null,
+      "n_by_experiment": {
+        "exp1": 48,
+        "exp3": 36
+      },
+      "comparator": "fixed angular clamp, vary target size to manipulate apparent task outcome; switch target size in transfer",
+      "measurement": "late hand angle and immediate retention",
+      "unit": "degree and standardized difference",
+      "effect_size": {
+        "exp1_hit_late_learning_relative_reduction_approx": 0.35,
+        "exp1_hit_vs_miss_d": 1.01,
+        "exp3_straddle_to_hit_change_deg": -5.7
+      },
+      "uncertainty": {
+        "exp1_hit_vs_miss_95ci_deg": [
+          -16.76,
+          -2.79
+        ],
+        "exp1_hit_vs_miss_p": 0.008,
+        "exp3_change_95ci_deg": [
+          -8.2,
+          -3.1
+        ],
+        "exp3_p": 0.0005,
+        "exp1_relative_retention_group_p": 0.139
+      },
+      "result": "Apparent success attenuated adaptation even with noncontingent feedback. Transfer contradicted the tested independent movement-reinforcement model; gain modulation and dual-error models remained compatible.",
+      "negative": true,
+      "confounders": [
+        "target size may change perceived error",
+        "reward signal not independently measured",
+        "multiple model fits remain possible",
+        "shared author networks not independent replications"
+      ],
+      "open_data": "https://elifesciences.org/articles/39882/figures",
+      "data_reanalysis": false
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four distinct human experimental publications, not four independent replications; several share authors. Deduplicated against current DOI ledger; historical ledger not independently audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "goal",
+      "explicit_policy",
+      "latent_command",
+      "actuator",
+      "physical_output",
+      "sensor",
+      "sensory_prediction_error",
+      "task_outcome",
+      "implicit_adaptation",
+      "internal_state_estimate"
+    ],
+    "edges": [
+      {
+        "from": "goal",
+        "to": "explicit_policy",
+        "sign": "context dependent",
+        "evidence": "Taylor 2014"
+      },
+      {
+        "from": "explicit_policy",
+        "to": "latent_command",
+        "sign": "context dependent",
+        "evidence": "Mazzoni 2006"
+      },
+      {
+        "from": "latent_command",
+        "to": "actuator",
+        "sign": "model-dependent",
+        "evidence": "illustrative hypothesis"
+      },
+      {
+        "from": "actuator",
+        "to": "physical_output",
+        "sign": "model-dependent",
+        "evidence": "illustrative hypothesis"
+      },
+      {
+        "from": "physical_output",
+        "to": "sensor",
+        "sign": "measurement-dependent",
+        "evidence": "illustrative model"
+      },
+      {
+        "from": "sensor",
+        "to": "sensory_prediction_error",
+        "sign": "context dependent",
+        "evidence": "Izawa 2011"
+      },
+      {
+        "from": "sensory_prediction_error",
+        "to": "implicit_adaptation",
+        "sign": "error-correcting in task coordinates",
+        "evidence": "Mazzoni 2006; Taylor 2014; Izawa 2011"
+      },
+      {
+        "from": "task_outcome",
+        "to": "implicit_adaptation",
+        "sign": "attenuation for displayed hit relative to miss in specific clamp task",
+        "evidence": "Kim 2019"
+      },
+      {
+        "from": "implicit_adaptation",
+        "to": "internal_state_estimate",
+        "sign": "hypothesized",
+        "evidence": "Izawa 2011"
+      },
+      {
+        "from": "implicit_adaptation",
+        "to": "latent_command",
+        "sign": "may oppose explicit goal",
+        "evidence": "Mazzoni 2006"
+      }
+    ]
+  },
+  "state_model": {
+    "general": "dx/dt=F(x,u,v,w;theta), y=H(x)+epsilon; u=volitional command, v=feedback, w=disturbances",
+    "local_endpoint": "r=goal cue, q=K r latent command, x=B q, y=x+epsilon, assume fixed calibrated output and initial state; K captures policy; B captures local command-to-output map",
+    "control_dimensions": {
+      "observability": "behavioral endpoint and report measurable; latent command and physiological state incompletely observed",
+      "modulation": "shown in motor tasks",
+      "causal_effect": "experimental feedback/strategy manipulation changes motor behavior",
+      "selective_control": "not established for autonomic organs",
+      "bidirectional": "not established for same organ or target",
+      "retention_without_feedback": "immediate motor aftereffects only; not long-term voluntary retention",
+      "generalization": "task-specific motor transfer varies with feedback; autonomic generalization unverified"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0010",
+    "type": "analytic_counterexample_and_known_linear_identifiability_application",
+    "novelty": "BKM application; no general novelty claim",
+    "assumptions": "Scalar or multivariate static local linear endpoint model. Fixed initial state, invariant independently calibrated q and y, fixed command budget, no unmodeled drift for exact result. For noisy result infinity-norm bounded errors and exact matched q.",
+    "gauge_symmetry": "For invertible S, (B,K) and (B S,S^-1 K) have identical B K, so even all noiseless goal-output pairs cannot identify B versus K; transformed latent commands must satisfy admissible budget. This is structural nonidentifiability.",
+    "counterexample": {
+      "baseline": {
+        "B": 1,
+        "K": 0.5
+      },
+      "policy_only_post": {
+        "B": 1,
+        "K": 1
+      },
+      "actuator_change_post": {
+        "B": 2,
+        "K": 0.5
+      },
+      "r_domain": [
+        -1,
+        1
+      ],
+      "q_domain": [
+        -1,
+        1
+      ],
+      "observed_baseline": "y=r/2",
+      "observed_post_both": "y=r",
+      "physical_reach_baseline": [
+        -1,
+        1
+      ],
+      "physical_reach_policy_post": [
+        -1,
+        1
+      ],
+      "physical_reach_actuator_post": [
+        -2,
+        2
+      ],
+      "note": "Physical reach means hypothetical all allowed q at fixed budget, not necessarily achievable by the current voluntary policy. Both post models expand goal-conditioned operational repertoire; only one expands actuator envelope."
+    },
+    "matched_probe_certificate": "Let Q have columns q_i. D=B1-B0. Matched-command difference Y1-Y0=D Q. If rank(Q)=m (latent input dimension), D= (Y1-Y0)Q^T(Q Q^T)^-1, uniquely. If rank deficient choose nonzero row z in left nullspace of Q and a nonzero output vector a; D=a z^T is invisible. In noisy case ||epsilon_j||_infty<=eta_j and exact matched q imply |d^T(y1-y0)|>(eta0+eta1)||d||_1 rejects unchanged local B at that q. No expansion follows from B change alone.",
+    "test_design": "In existing approved motor data or synthetic bench, match independently measured command proxies, initial state, budget, fatigue, context and sensor calibration before and after training. Use independent calibration and rank diagnostics. A randomized target alone is not a randomized latent command. Sham controls address training attribution. No risky human experiment proposed.",
+    "falsification": "A reproducible matched-command endpoint difference beyond calibrated error rejects policy-only invariant local B model under assumptions. Failure to see a difference does not prove B unchanged if Q rank-deficient, noisy, or nonlinear; expansion still requires BKM-M0008/M0009 reachability certificate.",
+    "simulation": {
+      "language": "JavaScript exact small integer arithmetic",
+      "code": "function verify(){const q=[],d=[];for(let i=-1;i<=1;i++)for(let j=-1;j<=1;j++)if(i||j)q.push([i,j]);for(let i=-2;i<=2;i++)for(let j=-2;j<=2;j++)if(i||j)d.push([i,j]);let trials=0,full=0,deficient=0,hiddenFull=0,hiddenDef=0;const dot=(a,b)=>a[0]*b[0]+a[1]*b[1];for(const a of q)for(const b of q)for(const r of d){const rank2=a[0]*b[1]-a[1]*b[0]!==0;const hidden=dot(a,r)===0&&dot(b,r)===0;trials++;if(rank2){full++;if(hidden)hiddenFull++;}else{deficient++;if(hidden)hiddenDef++;}}return {trials,full,deficient,hiddenFull,hiddenDef};}\nconsole.log(verify());",
+      "output": {
+        "trials": 1536,
+        "full": 1152,
+        "deficient": 384,
+        "hiddenFull": 0,
+        "hiddenDef": 64
+      },
+      "interpretation": "All nonzero delta rows in [-2,2]^2 crossed with ordered pairs of nonzero probes in {-1,0,1}^2. Zero hidden differences in full rank subset; nonzero invisible differences when rank deficient. Exhaustive finite demonstration not independent proof or human data."
+    }
+  },
+  "red_team": [
+    "No direct measurement of latent command: EMG itself can be downstream, cross-talk or calibration drift. Matching an EMG value does not guarantee matching central input.",
+    "Different learned policies are meaningful functional changes even if actuator capacity unchanged. Do not conflate with new anatomy.",
+    "Implicit adaptation can oppose explicit intention; reward and sensory error may interact. Additive model is a simplified probe, not universal biology.",
+    "Task-dependent generalization, immediate aftereffects, small cohorts, shared authors and publication bias; no direct autonomic inference.",
+    "No clinical interventions or personal data, no unsafe procedures. No raw data reanalysis."
+  ],
+  "negative_null_findings": [
+    "Mazzoni: conscious strategy did not sustain performance despite initially successful compensation.",
+    "Izawa: reward-only adaptation did not produce detectable sensory remapping in task.",
+    "Kim: tested independent reinforcement architecture fails transfer prediction; relative immediate retention difference not significant.",
+    "Unresolved: no certified autonomic actuator-map expansion, no long-term no-feedback transfer in these records."
+  ],
+  "next_frontier": "F02h",
+  "next_question": "Can feedback-contingency, apparent task outcome and sensory prediction error be separated causally in a safe digital model and existing open motor data? Test whether a gain-interaction or dual-error state-space model can be distinguished under held-out cue switches; then assess whether the distinction can transfer to already approved autonomic biofeedback datasets.",
+  "open_data": "eLife figure-level trial data identified but not downloaded/reanalyzed",
+  "limitations": "No raw biological data analysis or independent peer validation. Direct eLife re-open challenged; indexed full text accessed. Earlier checkpoint PMID 999990 retained but flagged unverified, not counted as audited. Existing historical bibliography not audited."
+}
