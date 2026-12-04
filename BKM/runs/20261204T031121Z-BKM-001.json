@@ -1,0 +1,496 @@
+{
+  "schema": "bkm.run.v1",
+  "run_id": "BKM-001",
+  "date_utc": "2026-12-04T03:11:21Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "path": "BKM/bootstrap.json",
+    "commit": "3ac5a30a506b45544722ad2a5d9d25551aa24e56"
+  },
+  "frontier": "F01",
+  "question": "Can learned modulation persist after feedback removal, and how to distinguish retained skill from feedback-dependent assistance?",
+  "source_ledger": {
+    "platforms": [
+      "PubMed",
+      "PubMed Central",
+      "Frontiers",
+      "Oxford Academic"
+    ],
+    "new_primary_count": 4,
+    "methodological_source": {
+      "doi": "10.1093/brain/awaa009",
+      "pmid": "32176800",
+      "url": "https://academic.oup.com/brain/article/143/6/1674/5807912",
+      "date_online": "2020-03-16",
+      "class": "consensus_guideline_not_primary_study",
+      "use": "CRED-nf distinguishes training, transfer, follow-up, controls and null results"
+    },
+    "scope": "targeted purposive search, not systematic review; no raw data reproduction; registry identifier extracted from article, registry not independently queried",
+    "duplicates": "deduplicated by DOI across mirrors"
+  },
+  "evidence": [
+    {
+      "id": "BKM-E0004",
+      "authors": "Robineau et al.",
+      "date": "2017-03-23",
+      "doi": "10.3389/fnhum.2017.00131",
+      "pmid": "28386224",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00131/full",
+      "access": "full_text_methods_results",
+      "class": "observational_longitudinal_followup_human",
+      "population": "healthy adults selected from successful initial learners",
+      "n": 5,
+      "n_initial": 14,
+      "n_initial_learners": 8,
+      "n_first_followup": 4,
+      "n_second_followup": 5,
+      "comparator": "prior within-participant performance; no sham group",
+      "measurement": "differential visual cortex BOLD GLM beta",
+      "units": "GLM beta estimates; physical scaling not extracted",
+      "intervention": "previous differential visual cortex fMRI neurofeedback with attention and imagery; first follow-up included feedback booster; second had no feedback",
+      "effect": {
+        "followup_months": [
+          9,
+          13,
+          14,
+          14,
+          14
+        ],
+        "first_followup_months": [
+          3,
+          6,
+          7,
+          7
+        ],
+        "comparison_to_end_training_p": 0.21,
+        "comparison_to_end_transfer_p": 0.29,
+        "estimate": null,
+        "ci": null
+      },
+      "finding": "Selected learners maintained differential visual cortex regulation at delayed no-feedback tests. Four received a booster at earlier follow-up; one did not. Nonsignificant differences do not prove equivalence.",
+      "confounders": [
+        "selection on learning success",
+        "attrition",
+        "booster",
+        "practice",
+        "same context",
+        "no sham",
+        "small sample"
+      ],
+      "control": {
+        "observability": "BOLD proxy",
+        "modulation": "supported",
+        "causal_specificity": "not established",
+        "selectivity": "differential ROI signal only",
+        "bidirectional": "not tested",
+        "feedback_free_retention": "preliminary at 9-14 months; booster caveat",
+        "generalization": "not established"
+      }
+    },
+    {
+      "id": "BKM-E0005",
+      "authors": "McDermott et al.",
+      "date_online": "2026-10-05",
+      "date_issue": "2026-11-01",
+      "doi": "10.1016/j.neuroimage.2026.122269",
+      "pmid": "42833463",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833463/",
+      "full_text_locator": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13739041/",
+      "access": "indexed abstract plus PMC methods/discussion excerpts; direct page challenge prevented complete inspection",
+      "class": "randomized_double_blind_human",
+      "population": "healthy adults",
+      "n": 70,
+      "groups": {
+        "active": 37,
+        "sham": 33
+      },
+      "comparator": "feedback from left postcentral gyrus",
+      "intervention": "left dlPFC neurofeedback during emotional cognitive control",
+      "measurement": "ROI BOLD and emotional cognitive control (self-report and task)",
+      "units": "Cohen d standardized between-group contrasts",
+      "effect": {
+        "interaction_p": 0.031,
+        "run1": {
+          "d": 0.66,
+          "p": 0.03,
+          "ci": null
+        },
+        "run2": {
+          "d": 0.62,
+          "p": 0.042,
+          "ci": null
+        },
+        "run3": {
+          "d": null,
+          "p": null,
+          "significant": false
+        },
+        "no_feedback_transfer": {
+          "d": null,
+          "p": null,
+          "significant": false
+        },
+        "behavior": {
+          "effect": null,
+          "significant": false
+        }
+      },
+      "finding": "Early between-group target engagement was not detected in later run or no-feedback transfer; no significant emotional cognitive control effect.",
+      "confounders": [
+        "single session",
+        "active comparison region may affect other networks",
+        "hemodynamic proxy",
+        "fatigue or strategy adaptation not identified",
+        "no equivalence test extracted"
+      ],
+      "control": {
+        "observability": "BOLD proxy",
+        "modulation": "early supported",
+        "causal_specificity": "randomized contrast supports early protocol effect",
+        "selectivity": "not established beyond target contrast",
+        "bidirectional": "not tested",
+        "feedback_free_retention": "not demonstrated even at immediate transfer",
+        "generalization": "behavioral benefit not demonstrated"
+      }
+    },
+    {
+      "id": "BKM-E0006",
+      "authors": "Schabus et al.",
+      "date_online": "2017-02-23",
+      "doi": "10.1093/brain/awx011",
+      "pmid": "28335000",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5382955/",
+      "publisher": "https://academic.oup.com/brain/article/140/4/1041/3039235",
+      "access": "full_text_methods_results",
+      "class": "randomized_double_blind_counterbalanced_crossover_human",
+      "population": "primary insomnia; additional healthy comparison cohorts",
+      "n": 25,
+      "n_recruited_patients": 30,
+      "registration": "DRKS00003265",
+      "comparator": "12 sessions of real EEG feedback on varying other frequency bands versus 12 SMR sessions",
+      "measurement": "EEG SMR power 12-15 Hz; polysomnography; subjective sleep",
+      "units": "Hz; partial eta squared; sleep minutes/percent",
+      "effect": {
+        "resting_SMR_time": {
+          "F": 0.624,
+          "df": [
+            11,
+            242
+          ],
+          "p": 0.792,
+          "partial_eta_squared": 0.028
+        },
+        "resting_SMR_pre_post": {
+          "F": 0.677,
+          "df": [
+            1,
+            22
+          ],
+          "p": 0.419,
+          "partial_eta_squared": 0.03
+        },
+        "objective_sleep_effect": null,
+        "subjective_specific_effect": null,
+        "ci": null
+      },
+      "finding": "During feedback, patients could increase SMR relative to comparison training; no corresponding persistent resting EEG change or objective sleep benefit was detected. Subjective benefit did not distinguish feedback types.",
+      "confounders": [
+        "active sham may have nonspecific effects",
+        "resting measurement differs from intentional no-feedback test",
+        "transfer blocks had end-of-block reward and were excluded from main training analysis",
+        "cross-over carryover possible"
+      ],
+      "control": {
+        "observability": "EEG band power proxy",
+        "modulation": "within training supported",
+        "causal_specificity": "training condition contrast; no specific clinical efficacy established",
+        "selectivity": "not established, contralateral change noted",
+        "bidirectional": "not tested",
+        "feedback_free_retention": "resting persistence not demonstrated; intentional transfer not established by main analysis",
+        "generalization": "objective sleep benefit not demonstrated"
+      }
+    },
+    {
+      "id": "BKM-E0007",
+      "authors": "Van den Boom et al.",
+      "date_online": "2018-09-11",
+      "doi": "10.1016/j.euroneuro.2018.08.508",
+      "pmid": "30217551",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6420021/",
+      "access": "full_text_methods_results",
+      "class": "randomized_human_sham_control",
+      "population": "healthy young adults",
+      "n": 24,
+      "groups": {
+        "active": 13,
+        "sham": 11
+      },
+      "sample_note": "Methods and statistical degrees of freedom indicate 13+11; figure caption states 14+11 and text mentions scanner exclusion. Preserve discrepancy; do not infer exact recruitment flow.",
+      "comparator": "yoked sham training, real feedback at both pre/post performance tests",
+      "measurement": "number of alternating BOLD threshold cycles in 2.5 min task, BOLD temporal characteristics",
+      "units": "cycles per 2.5 min",
+      "effect": {
+        "active_pre": {
+          "mean": 3.31,
+          "sd": 1.44
+        },
+        "active_post": {
+          "mean": 4.92,
+          "sd": 2.49
+        },
+        "sham_pre": {
+          "mean": 4,
+          "sd": 2.24
+        },
+        "sham_post": {
+          "mean": 4,
+          "sd": 2.49
+        },
+        "active_pre_post_p": 0.007,
+        "group_training_effect": {
+          "F": 3.38,
+          "df": [
+            1,
+            22
+          ],
+          "p_reported": 0.04,
+          "tail_note": "paper reports one-tailed performance significance; do not treat as conventional two-sided p"
+        },
+        "ci": null
+      },
+      "finding": "Training improved alternating threshold task performance; improvement chiefly associated with faster return toward baseline. Tests retained real feedback, not a demonstration of independent off-feedback skill.",
+      "confounders": [
+        "BOLD temporal response",
+        "arithmetic versus rest strategies",
+        "small sample",
+        "one-tailed inference",
+        "real feedback at tests",
+        "sample count discrepancy"
+      ],
+      "control": {
+        "observability": "BOLD proxy",
+        "modulation": "alternation supported in task",
+        "causal_specificity": "randomized training contrast",
+        "selectivity": "not established",
+        "bidirectional": "high-low proxy alternation, not independent below-baseline neural suppression",
+        "feedback_free_retention": "not tested for alternating task",
+        "generalization": "not established"
+      }
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_strategy"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "L",
+        "type": "latent_learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "physiological_state"
+      },
+      {
+        "id": "y",
+        "type": "proxy_measurement"
+      },
+      {
+        "id": "w",
+        "type": "arousal_motion_vascular_and_context"
+      },
+      {
+        "id": "z",
+        "type": "behavioral_outcome"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "target_and_context_dependent",
+        "evidence": [
+          "BKM-E0004",
+          "BKM-E0005",
+          "BKM-E0006",
+          "BKM-E0007"
+        ],
+        "status": "modulation supported; mechanisms not isolated"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement_model_dependent",
+        "evidence": [
+          "BKM-E0004",
+          "BKM-E0005",
+          "BKM-E0006",
+          "BKM-E0007"
+        ],
+        "status": "proxy, not direct cellular measurement"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "protocol_defined",
+        "evidence": [
+          "BKM-E0004",
+          "BKM-E0005",
+          "BKM-E0006",
+          "BKM-E0007"
+        ]
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-E0005",
+          "BKM-E0007"
+        ],
+        "status": "feedback-guided strategy hypothesized"
+      },
+      {
+        "from": "v",
+        "to": "L",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-E0004"
+        ],
+        "status": "candidate mediation, not identified"
+      },
+      {
+        "from": "L",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-E0004"
+        ],
+        "status": "candidate retained control"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [],
+        "status": "possible confounding"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-E0005",
+          "BKM-E0006"
+        ],
+        "status": "outcome transfer not established"
+      }
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0002",
+    "class": "exact_elementary_identifiability_result_under_assumptions_not_new_general_theorem",
+    "continuous_model": "dx/dt=F(x,u,v,w;theta), y=H(x)+epsilon; for BOLD H may include hemodynamic convolution and vascular nuisance",
+    "discrete_specialization": "x[t+1]=rho*x[t]+(b+c*m[t])*u[t]+w[t]; y[t]=x[t]+epsilon[t]; m=1 feedback available, m=0 absent; b retained effective gain, c context-dependent gain. m gates external feedback, not a direct physiological actuation.",
+    "assumptions": [
+      "scalar measured state; known rho",
+      "constant b,c across matched test blocks",
+      "nonzero u at both m values",
+      "no unmodeled systematic condition difference",
+      "noise-free for exact result; statistical identification needs exogeneity and adequate precision"
+    ],
+    "derivation": "For r[t]=x[t+1]-rho*x[t], design columns u and m*u. Under m=1 only, columns coincide, so (b,c) and (b+delta,c-delta) give identical observations. With m in {0,1}, Gram determinant = S0*S1, where Sj=sum_{t:m=j} u[t]^2. If both positive, rank is 2, so b,c uniquely identifiable in noiseless model. Feedback-only training cannot identify retained gain regardless of length. This is a special case of linear regression rank, not a new general theorem.",
+    "simulation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "const models=[{b:1,c:0},{b:0,c:1}]; const traces=models.map(({b,c})=>{let x=0;return [1,1,1,0,0,0].map(m=>x=x/2+b+c*m)}); const D=[1,1,1,0,0,0].map(m=>[1,m]); const G=[[6,3],[3,3]]; const det=G[0][0]*G[1][1]-G[0][1]*G[1][0];",
+      "rho": 0.5,
+      "u": 1,
+      "x0": 0,
+      "feedback_mask": [
+        1,
+        1,
+        1,
+        0,
+        0,
+        0
+      ],
+      "traces": {
+        "retained": [
+          1,
+          1.5,
+          1.75,
+          1.875,
+          1.9375,
+          1.96875
+        ],
+        "assisted_only": [
+          1,
+          1.5,
+          1.75,
+          0.875,
+          0.4375,
+          0.21875
+        ]
+      },
+      "gram": [
+        [
+          6,
+          3
+        ],
+        [
+          3,
+          3
+        ]
+      ],
+      "det": 9,
+      "training_equal": true,
+      "transfer_different": true,
+      "units": "dimensionless synthetic",
+      "biological_fit": false
+    },
+    "test_design": "Counterbalanced matched feedback-on/off tests after training with sham comparator, pre-training baseline, washout of signal transients and prespecified equivalence or minimum effect margin. Delayed no-booster test and intention-to-treat analysis. Distinguish causal retained gain from pre-existing b via baseline and group-time contrast. Use non-invasive observational datasets or ethically approved study only.",
+    "falsification": "Residual dependence on history, mask order or u contradicts fixed-gain model. Significant off-feedback contrast after matched sham/baseline supports retained effect on measured target only; no-significance does not establish b=0. If H is non-injective or inputs are endogenous, full biological control remains unidentifiable."
+  },
+  "red_team": [
+    "No pooling heterogeneous EEG/BOLD endpoints or samples.",
+    "Feedback-off success can be learned task strategy rather than direct control of cells; same context is not generalization.",
+    "A booster and learner-only selection prevent claims of population-wide durable learning; nonsignificant difference is not equivalence.",
+    "Negative transfer does not prove impossible control; power, design, dose and fatigue matter.",
+    "Physiological proxies and latent arousal can couple target and nuisance; monitor independent measures and model uncertainty.",
+    "No new human or animal experiment; no self-experiment or clinical recommendation."
+  ],
+  "negative_findings": [
+    {
+      "id": "BKM-E0005",
+      "result": "Early dlPFC effect did not persist to immediate transfer; behavioral effect not established."
+    },
+    {
+      "id": "BKM-E0006",
+      "result": "Objective sleep and persistent resting EEG benefit not demonstrated despite within-training modulation."
+    }
+  ],
+  "next_frontier": {
+    "id": "F01b",
+    "question": "Can target-specific retained gain be identified independently of common arousal using multi-output measurements and feedback-off tests?",
+    "search": [
+      "physiological noise and respiration in real-time fMRI neurofeedback",
+      "multi-target neurofeedback specificity sham controlled",
+      "CRED-nf independent transfer and delayed retention open datasets"
+    ],
+    "reason": "Scalar retained gain model isolates feedback dependency but cannot separate correlated nuisance channels or target specificity."
+  },
+  "pending": [
+    "F02 causal autonomic pathways",
+    "F03 neurochemical selectivity and proxy limits",
+    "F04 rare control claim replications",
+    "F01b common arousal identifiability",
+    "bootstrap bibliographic and numerical audit"
+  ],
+  "limitations": "No complete 2026 full-text read due to browser challenge; effect-size CI not extracted; no clinical conclusions; no systematic review or independent raw-data replication."
+}
