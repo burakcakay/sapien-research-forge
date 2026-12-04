@@ -1,0 +1,423 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-012",
+  "date": "2026-12-04",
+  "frontier": "F02j",
+  "previous": "BKM/runs/20261204T141121Z-BKM-011.json",
+  "previous_commit": "7ede003705079f34813debebc5a744af9246f0b1",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "metadata": {
+    "branch": "bkm-research-20261204",
+    "source_platforms": [
+      "PubMed",
+      "PMC",
+      "Nature Communications",
+      "JAMA Network"
+    ],
+    "new_primary_human": 4,
+    "new_meta_analyses": 2,
+    "dedup": "six unique DOI and PMID vs checkpoint; preprint 37790543 not counted; meta-analyses not independent cohorts; primary cohort overlap not comprehensively audited",
+    "new_biological_experiment": false,
+    "slot_checked": true
+  },
+  "source_ledger": [
+    {
+      "citation": "Benedetti, Arduino & Amanzio, J Neurosci",
+      "date": "1999-05-01",
+      "doi": "10.1523/JNEUROSCI.19-09-03639.1999",
+      "pmid": "10212322",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6782226/",
+      "access": "full text methods/results",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 173,
+      "additional_blinding_participants": 20,
+      "groups": [
+        48,
+        20,
+        25,
+        27,
+        24,
+        29
+      ],
+      "control": "natural history, masked antagonist alone, untreated sites, antagonist with expectancy",
+      "measurement": "four-site subjective NRS 0–10 pain; article AUC via triangulation; electrical pain threshold also measured",
+      "unit": "reported AUC units; NRS 0–10",
+      "effect": {
+        "left_hand_auc": {
+          "natural_history": {
+            "mean": 45.9,
+            "sd": 16.1
+          },
+          "antagonist_only": {
+            "mean": 40.4,
+            "sd": 15.7
+          },
+          "target_expectancy": {
+            "mean": 21.1,
+            "sd": 18.3
+          },
+          "target_expectancy_plus_antagonist": {
+            "mean": 47.2,
+            "sd": 17.3
+          }
+        },
+        "target_vs_natural_p": "<0.001",
+        "target_vs_target_plus_antagonist_p": "<0.001",
+        "right_hand_left_foot_target_auc": [
+          17.2,
+          25.4
+        ]
+      },
+      "uncertainty": "group SDs; interaction CI not extracted",
+      "confounders": [
+        "attention and expectancy bundled",
+        "ratings and thresholds involve report",
+        "systemic blockade cannot localize ligand release",
+        "historical analgesic exposure",
+        "non-significant untargeted effects not equivalence"
+      ],
+      "finding": "Targeted pain reduction was spatially selective under this experimental protocol and was suppressed by opioid antagonism; receptor dependence does not localize molecular release."
+    },
+    {
+      "citation": "Zubieta et al., J Neurosci",
+      "date": "2005-08-24",
+      "doi": "10.1523/JNEUROSCI.0439-05.2005",
+      "pmid": "16120776",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16120776/",
+      "secondary_n_source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3073412/",
+      "access": "abstract, indexed primary full-text excerpts and review corroboration of n; direct PMC reopen blocked",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 14,
+      "control": "within participant sustained pain without placebo versus with placebo",
+      "measurement": "mu-opioid PET receptor binding potential and pain report",
+      "unit": "dimensionless binding potential",
+      "effect": {
+        "regional_directions": "reduced availability consistent with increased endogenous opioid signaling in rACC, DLPFC, insula, nucleus accumbens",
+        "magnitude": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small male-only sample",
+        "PET binding affected by availability, affinity and kinetic assumptions",
+        "pain stimulus titration",
+        "no individual peptide concentration"
+      ],
+      "finding": "Molecular imaging supports context-dependent regional opioid receptor signaling, not direct command of individual peptides."
+    },
+    {
+      "citation": "Eippert et al., Neuron",
+      "date": "2009-08-27",
+      "doi": "10.1016/j.neuron.2009.07.014",
+      "pmid": "19709634",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19709634/",
+      "access": "abstract; indexed figure caption reports n=48 but full primary methods not verified",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 48,
+      "control": "saline versus masked opioid antagonist, placebo versus control conditions",
+      "measurement": "pain report, fMRI BOLD responses and rACC–PAG functional coupling",
+      "unit": null,
+      "effect": {
+        "direction": "antagonist attenuated behavioral and neural placebo effects and abolished placebo-related rACC–PAG coupling",
+        "magnitude": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "BOLD and coupling are indirect",
+        "systemic antagonist may change multiple pathways",
+        "directional anatomical causation not established by functional coupling"
+      ],
+      "finding": "Evidence for opioid-sensitive descending pain network participation in this protocol."
+    },
+    {
+      "citation": "Botvinik-Nezer et al., Nature Communications",
+      "date": "2024-07-17",
+      "doi": "10.1038/s41467-024-50103-8",
+      "pmid": "39019888",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11255344/",
+      "publisher": "https://www.nature.com/articles/s41467-024-50103-8",
+      "access": "abstract and indexed final full-text results; direct reopen blocked",
+      "type": "controlled_human_preregistered_analysis",
+      "species": "human",
+      "n": 392,
+      "control": "placebo versus control sites; conditioned thermal and unconditioned mechanical modalities",
+      "measurement": "pain report, NPS, SIIPS and spinothalamic regions fMRI",
+      "unit": "reported model beta; standardized d",
+      "effect": {
+        "thermal_SIIPS": {
+          "beta": -0.129,
+          "se": 0.034,
+          "ci95": [
+            -0.195,
+            -0.063
+          ],
+          "d_magnitude": 0.19,
+          "bayes_factor": 93.92
+        },
+        "NPS": "no reduction; Bayes factors supported null",
+        "behavior": "analgesia transferred across modalities"
+      },
+      "uncertainty": "SIIPS CI as reported; NPS exact BF not extracted",
+      "confounders": [
+        "neural signatures are proxies",
+        "conditioning and expectancy not isolated",
+        "not all nociceptive processes captured by NPS"
+      ],
+      "finding": "Behavioral analgesia can generalize without corresponding reductions in measured nociceptive signatures; higher-level evaluative signature changed."
+    },
+    {
+      "citation": "Zunhammer et al., JAMA Neurology",
+      "date": "2018-11-01",
+      "doi": "10.1001/jamaneurol.2018.2017",
+      "pmid": "30073258",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30073258/",
+      "fulltext": "https://jamanetwork.com/journals/jamaneurology/fullarticle/2694717",
+      "access": "abstract and indexed full-text results",
+      "type": "systematic_review_IPD_meta_analysis",
+      "species": "human",
+      "n": 603,
+      "studies": 20,
+      "eligible_studies": 28,
+      "control": "stimulus intensity matched placebo and control",
+      "measurement": "pain ratings and fMRI NPS",
+      "unit": "Hedges g",
+      "effect": {
+        "pain": {
+          "g": -0.66,
+          "ci95": [
+            -0.8,
+            -0.53
+          ]
+        },
+        "NPS": {
+          "g": -0.08,
+          "ci95": [
+            -0.15,
+            -0.01
+          ]
+        }
+      },
+      "uncertainty": "95% CI; 20 of 28 eligible datasets",
+      "confounders": [
+        "data availability",
+        "study heterogeneity",
+        "proxy specificity",
+        "overlap with historical primary papers possible"
+      ],
+      "finding": "Average pain report effects are much larger than NPS effects; standardized effects are not a mediation fraction.",
+      "code_url": "https://github.com/mzunhammer/PlaceboImagingMetaAnalysis"
+    },
+    {
+      "citation": "Meier et al., Pain",
+      "date": "2026-11-01",
+      "online": "2026-09-14",
+      "doi": "10.1097/j.pain.0000000000004097",
+      "pmid": "42751725",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42751725/",
+      "access": "abstract; PMC direct reopen blocked",
+      "type": "systematic_review_meta_analysis",
+      "species": "human",
+      "n": 2706,
+      "studies": 67,
+      "control": "double-blind randomized antagonist vs placebo",
+      "measurement": "acute pain intensity, tolerance, unpleasantness, threshold",
+      "unit": "Hedges g and equivalent 0–100 scale points",
+      "effect": {
+        "g": 0.18,
+        "ci95": [
+          0.11,
+          0.25
+        ],
+        "equivalent_points": 2.8,
+        "I2_percent": 66
+      },
+      "uncertainty": "95% CI, substantial heterogeneity, reporting bias",
+      "confounders": [
+        "heterogeneous pain contexts",
+        "healthy participants",
+        "possible reporting bias",
+        "pooled antagonist effect is not specific to placebo conditioning"
+      ],
+      "finding": "Small overall antagonist effect, with strongest evidence in placebo hypoalgesia; does not support universal strong opioid control."
+    }
+  ],
+  "new_evidence_count": 6,
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_external_context",
+      "expectancy",
+      "conditioning",
+      "attention_arousal",
+      "opioid_receptor_signaling",
+      "nonopioid_pathway",
+      "descending_network",
+      "nociception",
+      "evaluation",
+      "pain_report",
+      "PET_BP",
+      "BOLD_signature",
+      "w_disturbance"
+    ],
+    "edges": [
+      {
+        "from": "v_external_context",
+        "to": "expectancy",
+        "sign": "+",
+        "evidence": "Benedetti 1999",
+        "condition": "targeted contextual cues; intent not isolated"
+      },
+      {
+        "from": "expectancy",
+        "to": "opioid_receptor_signaling",
+        "sign": "+",
+        "evidence": "Zubieta 2005; Benedetti 1999",
+        "condition": "experimental analgesia; indirect measurement"
+      },
+      {
+        "from": "opioid_receptor_signaling",
+        "to": "descending_network",
+        "sign": "context-dependent",
+        "evidence": "Eippert 2009",
+        "condition": "systemic antagonist and fMRI; coupling not directed causal proof"
+      },
+      {
+        "from": "descending_network",
+        "to": "nociception",
+        "sign": "potential negative",
+        "evidence": "Eippert 2009; limited by Botvinik-Nezer 2024",
+        "condition": "not universal"
+      },
+      {
+        "from": "expectancy",
+        "to": "evaluation",
+        "sign": "context-dependent",
+        "evidence": "Botvinik-Nezer 2024",
+        "condition": "SIIPS proxy"
+      },
+      {
+        "from": "evaluation",
+        "to": "pain_report",
+        "sign": "context-dependent",
+        "evidence": "Botvinik-Nezer 2024",
+        "condition": "not a quantified mediation estimate"
+      },
+      {
+        "from": "opioid_receptor_signaling",
+        "to": "PET_BP",
+        "sign": "typically negative",
+        "evidence": "Zubieta 2005",
+        "condition": "stable tracer kinetics and receptor assumptions"
+      },
+      {
+        "from": "attention_arousal",
+        "to": "pain_report",
+        "sign": "unknown",
+        "evidence": "hypothesis/confounding",
+        "condition": "unmeasured"
+      },
+      {
+        "from": "conditioning",
+        "to": "nonopioid_pathway",
+        "sign": "unknown",
+        "evidence": "hypothesis for next round",
+        "condition": "not independently quantified here"
+      },
+      {
+        "from": "nociception",
+        "to": "BOLD_signature",
+        "sign": "context-dependent",
+        "evidence": "Zunhammer 2018",
+        "condition": "proxy calibration"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "regional opioid receptor signaling",
+      "nonopioid pathway",
+      "nociception",
+      "evaluation"
+    ],
+    "u": "voluntary goal/strategy",
+    "v": "external cue and feedback",
+    "w": "stimulus, arousal, attention, prior conditioning, measurement drift",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); F not empirically identified",
+    "measurement": "y=H(x)+epsilon; PET BP, BOLD signatures and pain ratings are different, non-invertible measurements",
+    "access_assessment": {
+      "measurement": "supported proxy-specific",
+      "modulation": "context-dependent evidence",
+      "causal_effect": "targeted context and antagonist contrasts support protocol-specific contribution; intent alone unisolated",
+      "selectivity": "spatial pain response supported in one protocol; molecular selectivity unproven",
+      "bidirectionality": "not established",
+      "retention_without_feedback": "not established",
+      "generalization": "thermal to mechanical pain behavior in 2024; no inference to arbitrary organ or peptide"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0013",
+    "type": "exact_counterexample_and_partial_identification_known_principles",
+    "model": "For binary target vector t in {0,1}^m, gain a>0, fractional receptor signaling remaining b in [0,1]: model A local molecular field O_i=a*t_i and Y_i=b*O_i; model B global field O_i=a and downstream gate Y_i=b*t_i*O_i. Outputs identical for every t,b; latent fields differ for untargeted sites. With singleton target patterns output matrix is b*a*I_m and full rank for b>0 although model B has only one common molecular command. This is an illustrative model, not a claim that either describes humans.",
+    "derivation": "For each i both Y_i=b*a*t_i. Full output rank does not imply molecular actuator rank. The target-dependent downstream gate in model B is itself an additional functional control mechanism, not a single control input overall.",
+    "partial_identification": {
+      "definition": "Y=analgesia (larger is better), C=targeted expectancy condition, A=antagonist assignment. D=(E[Y|C=1,A=0]-E[Y|C=0,A=0])-(E[Y|C=1,A=1]-E[Y|C=0,A=1]). Assume D=q*O+z, O>=0, 0<q_min<=q<=q_max<=1, |z|<=epsilon; z captures antagonist-by-context non-target interaction.",
+      "bound": "max(0,(D-epsilon)/q_max)<=O<=(D+epsilon)/q_min for feasible model; if D+epsilon<0 model inconsistent. If q_min=0 upper bound generally not finite. No molecular concentration claim; O is outcome-scale contribution under additive assumptions.",
+      "observed_example": {
+        "source": "Benedetti Table 2 and 3 left-hand AUC; descriptive only",
+        "D": 31.6,
+        "calculation": "(45.9-21.1)-(40.4-47.2)",
+        "unit": "reported AUC units",
+        "ci": null,
+        "q_bounds": null,
+        "epsilon": null,
+        "conclusion": "no numeric mediated component bound for human data without validated q and epsilon; no interaction CI computed"
+      }
+    },
+    "falsification": "Measure independently calibrated molecular and downstream gate proxies across targeted and untargeted conditions; if model B predicts invariant molecular signal across target locations and reliable measurements contradict that, reject B under its measurement assumptions. Preregister randomized context comparisons, assess off-target and interaction uncertainty, not self-experiment.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "executed integer arithmetic enumeration; b scaled by two and q by four",
+      "code": "let cases=0,fail=0,different_latent=0;\nfor(let mask=0;mask<16;mask++) for(let a=1;a<=4;a++) for(let b=0;b<=2;b++){\n const t=Array.from({length:4},(_,i)=>(mask>>i)&1);\n // b is twice the fractional remaining receptor activity; all outputs scaled by 2.\n const local=t.map(x=>a*x),global=Array(4).fill(a);\n const yA=local.map(x=>b*x),yB=global.map((x,i)=>b*x*t[i]);\n cases++; if(yA.some((x,i)=>x!==yB[i]))fail++;\n if(local.some((x,i)=>x!==global[i]))different_latent++;\n}\nlet bounds_cases=0,bounds_fail=0;\n// Integer delta = q*O + z, q in {1,2,3}/4, scaled by 4; |z|<=2.\nfor(let O=0;O<=12;O++) for(let q=1;q<=3;q++) for(let z=-2;z<=2;z++){\n const D4=q*O+4*z;\n // lower=max(0,(D4-8)/3), upper=(D4+8)/1\n bounds_cases++;if(3*O<Math.max(0,D4-8)||O>D4+8)bounds_fail++;\n}\nreturn {cases,fail,different_latent,bounds_cases,bounds_fail};",
+      "output": {
+        "cases": 192,
+        "fail": 0,
+        "different_latent": 180,
+        "bounds_cases": 195,
+        "bounds_fail": 0
+      }
+    },
+    "novelty": "BKM-specific construction using standard observational equivalence and partial identification, no claim of new general theorem"
+  },
+  "red_team": [
+    "randomization identifies protocol effects, not natural indirect effect without mediation assumptions",
+    "systemic antagonism cannot localize peptide source; receptor occupancy and signaling not equivalent to peptide concentration",
+    "ratings are genuine subjective outcomes but do not certify nociceptive or molecular selectivity",
+    "NPS/SIIPS BOLD signatures not exhaustive and can be noisy; shared arousal/attention and expectancy manipulation confounds",
+    "historical group effects and non-significant off-target differences do not establish equivalence",
+    "publication/reporting bias and overlapping cohorts in reviews; no pooled count across sources",
+    "no intervention advice or drug instructions; all clinical manipulations described only as literature under expert supervision"
+  ],
+  "negative_null_findings": [
+    "2024 preregistered NPS and spinothalamic measures did not show expected reductions despite behavioral analgesia; some mechanical-region activity increased",
+    "2018 IPD meta-analysis shows very small NPS effect compared to pain report effect; cannot interpret ratio as fraction mediated",
+    "2026 antagonist meta-analysis shows small average effect and heterogeneity",
+    "no proof of selective peptide release, direct voluntary molecular command, bidirectionality or retained control"
+  ],
+  "open_data": {
+    "code_identified": "https://github.com/mzunhammer/PlaceboImagingMetaAnalysis",
+    "reanalysis": false,
+    "notes": "link reported in article, not independently opened this round"
+  },
+  "next_frontier": "F02k",
+  "next_question": "Can a multi-proxy molecular measurement model separate ligand competition from receptor availability/affinity and kinetic nuisance, and distinguish opioid versus nonopioid conditioned analgesia? Seek receptor occupancy identifiability, independent tracer calibration and negative/replication evidence; keep original contingency/ITT question open.",
+  "limitations": [
+    "No raw human data reanalysis, no new experiment",
+    "Zubieta and Eippert full methods not directly accessible; Eippert n from indexed figure caption",
+    "Meier PMC and Nature direct reopens blocked; final indexed results used",
+    "no independent replication of synthetic computation",
+    "prior bibliography audit remains open",
+    "historical DOI/PMID ledger count is not verification of all prior pairs"
+  ]
+}
