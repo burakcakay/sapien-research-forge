@@ -1,0 +1,271 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-008",
+  "date": "2026-12-04",
+  "frontier": "F02f",
+  "previous": "BKM-007",
+  "status": "research_draft_not_peer_reviewed",
+  "source_ledger": [
+    {
+      "doi": "10.1088/1361-6579/ac9773",
+      "pmid": "36195081",
+      "date": "2022-10-31",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36195081/",
+      "citation": "Zhao et al., Physiological Measurement",
+      "access": "indexed abstract and bibliographic metadata; direct PubMed blocked; OpenAlex cross-check",
+      "type": "within-subject methodological human study",
+      "n": 15,
+      "comparator": "concatenated vs averaged vs single-trial EMG; variable number of repetitions and directions",
+      "measurement": "extracted muscle synergy number and composition",
+      "unit": "count, similarity",
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Extracted dimensionality and composition depended on data organization and sampled tasks; authors recommend at least five trials and four directions for their setting.",
+      "confounders": [
+        "factorization and preprocessing",
+        "task selection",
+        "not a guarantee of full reachable-set coverage"
+      ]
+    },
+    {
+      "doi": "10.3389/fphys.2019.01231",
+      "pmid": "31611812",
+      "date": "2019-09-27",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6777095/",
+      "citation": "Scano et al., Frontiers in Physiology",
+      "access": "full-text methods and abstract inspected",
+      "type": "human descriptive motor study",
+      "n": 16,
+      "n_analyzed": 14,
+      "comparator": "five workspace sectors",
+      "measurement": "surface EMG and kinematics, NMF synergy composition",
+      "unit": "normalized EMG and synergy count/similarity",
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Task and spatial diversity affect inferred repertoire; two participants excluded for fatigue or inability to finish.",
+      "confounders": [
+        "fatigue and exclusion",
+        "normalization and averaging",
+        "finite workspace",
+        "nonunique factorization"
+      ]
+    },
+    {
+      "doi": "10.1152/jn.00499.2021",
+      "pmid": "35235466",
+      "date": "2022-03-02",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00499.2021",
+      "citation": "Saito et al., Journal of Neurophysiology",
+      "access": "indexed abstract and methods excerpt; direct full-page access failed",
+      "type": "human within-subject descriptive EMG study",
+      "n": 8,
+      "comparator": "24 manipulation tasks, 8 repetitions per task",
+      "measurement": "20 muscle EMG channels; NMF",
+      "unit": "synergy count",
+      "effect_size": {
+        "nine_shared_units": 9,
+        "channels": 20,
+        "tasks": 24
+      },
+      "uncertainty": null,
+      "result": "Nine extracted basic modules accounted for diverse tasks via combinations; compatible with reuse rather than formation of new modules.",
+      "confounders": [
+        "small all-male sample",
+        "algorithm dependence",
+        "observational latent factor interpretation"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroscience.2021.10.021",
+      "pmid": "34718076",
+      "date": "2021-10-27",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34718076/",
+      "citation": "Ranganathan et al., Neuroscience",
+      "access": "indexed abstract and bibliographic metadata; direct PubMed blocked",
+      "type": "human motor learning study",
+      "n": 50,
+      "comparator": "unconstrained baseline vs constrained asymmetric bimanual virtual task",
+      "measurement": "task error and amount/structure of movement variability",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Greater baseline variability did not predict better initial or final performance on the new solution and was associated with greater error.",
+      "confounders": [
+        "task-specific relation",
+        "baseline variability not randomized",
+        "not a test of autonomic control"
+      ],
+      "negative": true
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "id": "pmlr-v120-devonport20a",
+      "date": "2020",
+      "url": "https://proceedings.mlr.press/v120/devonport20a.html",
+      "citation": "Devonport and Arcak",
+      "access": "proceedings abstract",
+      "type": "control theory methodology",
+      "n": null,
+      "comparator": null,
+      "measurement": null,
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Scenario optimization gives probabilistic guarantees for data-driven reachable set approximations, not unconditional support identification."
+    },
+    {
+      "doi": null,
+      "pmid": null,
+      "id": "pmlr-v204-tebjou23a",
+      "date": "2023",
+      "url": "https://proceedings.mlr.press/v204/tebjou23a.html",
+      "citation": "Tebjou et al.",
+      "access": "proceedings abstract",
+      "type": "control theory methodology",
+      "n": null,
+      "comparator": null,
+      "measurement": null,
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Christoffel functions and conformal calibration can improve sample-efficient probabilistic reachable set approximation."
+    }
+  ],
+  "model": {
+    "state": "x",
+    "input": "u latent voluntary command",
+    "feedback": "v external feedback",
+    "disturbance": "w",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon",
+    "graph": {
+      "nodes": [
+        "task_context",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "preprocessing",
+        "inferred_repertoire"
+      ],
+      "edges": [
+        {
+          "from": "task_context",
+          "to": "u",
+          "sign": "context-dependent",
+          "evidence": "Zhao, Scano, Saito; task manipulation",
+          "condition": "motor tasks only"
+        },
+        {
+          "from": "u",
+          "to": "x",
+          "sign": "unknown",
+          "evidence": "model assumption",
+          "condition": "latent motor command"
+        },
+        {
+          "from": "v",
+          "to": "u",
+          "sign": "unknown",
+          "evidence": "hypothesis",
+          "condition": "feedback matched"
+        },
+        {
+          "from": "w",
+          "to": "x",
+          "sign": "unknown",
+          "evidence": "model assumption",
+          "condition": "fatigue etc"
+        },
+        {
+          "from": "x",
+          "to": "y",
+          "sign": "unknown",
+          "evidence": "EMG/kinematic proxy",
+          "condition": "sensor calibration"
+        },
+        {
+          "from": "y",
+          "to": "preprocessing",
+          "sign": "not applicable",
+          "evidence": "Zhao",
+          "condition": "analysis pipeline"
+        },
+        {
+          "from": "preprocessing",
+          "to": "inferred_repertoire",
+          "sign": "nonmonotonic",
+          "evidence": "Zhao",
+          "condition": "NMF/data organization"
+        }
+      ]
+    },
+    "control_axes": {
+      "observability": "EMG and motion observed, latent command not identified",
+      "modulation": "motor task changes observed",
+      "causal_effect": "task and preprocessing contrasts, no learning causal claim from this turn",
+      "selectivity": "not established",
+      "bidirectionality": "not established",
+      "retention_no_feedback": "not measured",
+      "generalization": "limited to sampled motor tasks; autonomic transfer unverified"
+    }
+  },
+  "mathematics": {
+    "id": "BKM-M0009",
+    "classification": "standard order-statistic tolerance bound and finite-support counterexample applied to BKM; no novelty claim",
+    "counterexample": "Baseline law P0=point mass at 0 vs P1=(1-p) point mass at 0 + p point mass at z. All n observations equal zero under both with probability 1 and (1-p)^n respectively. Any excluded z could already be reachable; finite observations alone cannot identify unrestricted support. With latent commands, even p=0 under baseline sampling policy does not exclude reachability under another allowed policy.",
+    "certificate": "Fix a scalar score S(y)=max_j(d_j^T y-c_j)/a_j, a_j>0, chosen independently of IID calibration sample. M=max_i S(Y_i). With confidence >=1-delta over calibration, P(S(Y)>M)<=epsilon whenever (1-epsilon)^n<=delta. For arbitrary score law, failure event F(M)<1-epsilon has probability <=(1-epsilon)^n; continuous scores equality. This covers all directions jointly via a single scalar score; it is a distributional prediction/tolerance region, not the full reachability support. For bounded score error e, use M+e to cover true scores and test post-training lower score S(y_post)-e; not proof of causal expansion. Separate directions calibrated individually require union bound k(1-epsilon)^n <= delta for simultaneous per-direction tail bounds; not joint epsilon unless allocate epsilon across directions.",
+    "deterministic_bridge": "If known allowed input domain U is covered by observed inputs u_i with covering radius r, endpoint map f is independently certified L-Lipschitz, and ||measurement error||<=eta in endpoint norm, then sup_{u in U} d^T f(u)<=max_i d^T y_i + ||d||_* (L r+eta). Proof nearest covered point and dual norm. Latent commands or unverified Lipschitz bound invalidate this deterministic certificate.",
+    "falsification": "For probabilistic certificate use preregistered independent blocks and test exceedances against the stated calibration distribution; repeated excess may indicate drift or assumptions failure. For deterministic certificate an independently measured endpoint beyond bound falsifies at least one coverage, Lipschitz, measurement, or model assumption. Compare matched sham and post training; do not infer new neural pathway from tail exceedance.",
+    "sample_sizes_delta_005": [
+      {
+        "epsilon": 0.1,
+        "n": 29,
+        "k8": 49
+      },
+      {
+        "epsilon": 0.05,
+        "n": 59,
+        "k8": 99
+      },
+      {
+        "epsilon": 0.01,
+        "n": 299,
+        "k8": 505
+      },
+      {
+        "epsilon": 0.001,
+        "n": 2995,
+        "k8": 5073
+      }
+    ],
+    "test": {
+      "executed": true,
+      "language": "Python 3",
+      "method": "exact Fraction enumeration of all 3^n sequences for n=1..8, three target coverages .9,.95,.99; distribution masses 1/2,2/5,1/10",
+      "code": "from fractions import Fraction as F\nfrom itertools import product\nfrom math import ceil,log\np=[F(1,2),F(2,5),F(1,10)]\ncases=0\nfor n in range(1,9):\n for gamma in [F(9,10),F(19,20),F(99,100)]:\n  fail=F(0)\n  for seq in product(range(3),repeat=n):\n   cases+=1\n   mass=F(1)\n   for k in seq: mass*=p[k]\n   if sum(p[:max(seq)+1])<gamma: fail+=mass\n  c=max([F(0)]+[sum(p[:k+1]) for k in range(3) if sum(p[:k+1])<gamma])\n  assert fail==c**n and fail<=gamma**n\nprint(cases)\nfor e in [.1,.05,.01,.001]: print(e,ceil(log(.05)/log(1-e)),ceil(log(.05/8)/log(1-e)))",
+      "stdout": "29520\n0.1 29 49\n0.05 59 99\n0.01 299 505\n0.001 2995 5073",
+      "violations": 0,
+      "limits": "discrete synthetic validation only; analytical proof handles general IID score distributions"
+    }
+  },
+  "negative_findings": [
+    "Ranganathan: baseline variability not a reliable proxy for learning flexibility in the studied task.",
+    "Unseen output does not imply previously inaccessible output.",
+    "OSF VPFZ5 direct access failed; no raw data reanalysis."
+  ],
+  "red_team": [
+    "IID calibration units must be independent blocks, not autocorrelated EMG samples",
+    "score fixed before calibration; post hoc direction selection breaks simple bound",
+    "tail probability depends on policy and context; no support guarantee",
+    "matched baseline/post budgets, feedback, calibration and initial states required",
+    "NMF factors not uniquely identified neural modules",
+    "measurement error and latent arousal may mimic expansion",
+    "no clinical intervention or self-experiment"
+  ],
+  "next_frontier": "F02g",
+  "next_question": "Can a randomized matched-budget multi-target training study distinguish a change in reachable output distribution from changes in exploration policy, fatigue and sensor calibration? Study persistent excitation, block-level conformal calibration and causal sham controls, with safe motor data first; autonomic transfer remains open.",
+  "limits": "No raw human data analyzed; effect sizes and CIs not extracted where unavailable; literature access varied; four distinct empirical cohorts by publication, participant overlap between studies not independently audited; two methodology abstracts, no DOI counted for them."
+}
