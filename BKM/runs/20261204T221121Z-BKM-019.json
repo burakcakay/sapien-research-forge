@@ -1,0 +1,298 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-019",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T22:11:21Z",
+  "slot_note": "next nominal ledger slot inferred from previous filename; not execution timestamp",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-018",
+  "previous_path": "BKM/runs/20261204T211121Z-BKM-018.json",
+  "previous_commit": "f0fa6952b4901686acb2f82cb0d42e7efcbd493e",
+  "frontier": "F02q",
+  "scope": "Respiratory-phase coupling and context-dependent nuisance calibration with nonzero target leakage; independent data metadata search",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed text",
+    "Wiley full text",
+    "Nature indexed text",
+    "NEMAR",
+    "PhysioNet",
+    "OSF attempted"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Kluger, Gross & Keitel, A Dynamic Link between Respiration and Arousal",
+      "date": "2024-11-20",
+      "doi": "10.1523/JNEUROSCI.1173-24.2024",
+      "pmid": "39379154",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11580776/",
+      "type": "secondary analysis of prior human experimental recordings",
+      "species": "human",
+      "n": 81,
+      "cohorts": [
+        56,
+        27,
+        25
+      ],
+      "n_note": "27 subset of 56; 25 independent per methods; discussion gives 28 for a breathing comparison, exact analysis denominator requires audit",
+      "comparator": "within-person rest versus visual task; respiratory conditions",
+      "measurement": "respiratory-pupil magnitude-squared coherence",
+      "unit": "dimensionless coherence, Hz for frequency",
+      "effect_size": {
+        "cluster_T_sum": 27.17,
+        "frequency_range_Hz": [
+          0.16,
+          0.31
+        ],
+        "direction": "rest stronger than task"
+      },
+      "uncertainty": {
+        "cluster_permutation_p": 0.001,
+        "CI": null
+      },
+      "confounders": [
+        "task followed by rest, order/time",
+        "pupil is not direct LC measurement",
+        "previously collected datasets; overlap within paper"
+      ],
+      "access": "indexed full-text methods/results; direct PMC reopening CAPTCHA"
+    },
+    {
+      "citation": "Schaefer et al., The pupillary respiratory-phase response",
+      "date": "2025-02-21",
+      "doi": "10.1113/JP287205",
+      "pmid": "39981599",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP287205",
+      "type": "human repeated-measures experiments, exploratory first and preregistered subsequent analysis",
+      "species": "human",
+      "n": 194,
+      "cohorts": [
+        50,
+        53,
+        112,
+        57,
+        34
+      ],
+      "n_note": "194 unique in aggregate, overlapping cohorts not summed; experiment 1 complete relative pupil recordings 38",
+      "comparator": "within-person phase, route and task contrasts; congenital anosmia comparison",
+      "measurement": "pupil size across respiratory phase",
+      "unit": "mm and participant z score",
+      "effect_size": {
+        "cycle_range_mm": [
+          0.11,
+          0.23
+        ],
+        "cycle_range_z": [
+          0.12,
+          0.35
+        ],
+        "experiment1_eta_squared": 0.079
+      },
+      "uncertainty": {
+        "experiment1_phase_p_upper": 0.001,
+        "route_p": 0.506,
+        "phase_route_interaction_p": 0.664,
+        "CI": null
+      },
+      "confounders": [
+        "eye tracker missingness and interpolation",
+        "within-person repeated data",
+        "nonrandom congenital anosmia group",
+        "no direct brainstem recording"
+      ],
+      "access": "publisher full-text methods/results and PubMed",
+      "data_url": "https://osf.io/nk7zh/",
+      "data_access": "publisher reports processed data/code; direct landing access failed; raw data by request"
+    },
+    {
+      "citation": "Stetza & Kayser, Spontaneous perceptual reversals are accompanied by systematic changes in pupil size but not respiration phase",
+      "date": "2026-06-05",
+      "doi": "10.1038/s41598-026-53388-5",
+      "pmid": "42248945",
+      "url": "https://www.nature.com/articles/s41598-026-53388-5",
+      "type": "human observational repeated-measures perceptual task",
+      "species": "human",
+      "n": 20,
+      "comparator": "within-person spontaneous perceptual reversals; no randomized physiology intervention",
+      "measurement": "pupil time course, respiratory phase, model AIC",
+      "unit": "delta AIC dimensionless; time seconds",
+      "effect_size": {
+        "max_delta_AIC_for_phase_predicting_pupil": 50.44,
+        "max_delta_AIC_for_frequency_predicting_pupil": 4.01
+      },
+      "uncertainty": {
+        "pupil_cluster_p": [
+          0.019,
+          0.019,
+          0.039
+        ],
+        "phase_predicting_pupil_p_upper": 0.00001,
+        "CI": null
+      },
+      "finding": "Pupil changes around reversals and covaries with breathing phase; respiratory phase alignment to reversals much weaker than in prior externally paced tasks; frequency was not a strong pupil predictor by model comparison.",
+      "confounders": [
+        "button-report latency and motor response",
+        "small sample",
+        "comparison with earlier paradigms not randomized",
+        "observational association"
+      ],
+      "access": "PubMed and indexed publisher/PMC results; direct publisher reopen failed"
+    }
+  ],
+  "new_evidence_count": 3,
+  "new_methodology_count": 0,
+  "independence": "Three distinct author groups and DOI/PMID pairs absent from checkpoint; not three replications of a single experiment; Kluger reuses earlier recordings, no full historical cohort overlap audit.",
+  "additional_resources": [
+    {
+      "url": "https://www.nemar.org/dataset/on003838",
+      "doi": "10.18112/openneuro.ds003838.v1.0.6",
+      "n": 86,
+      "channels": [
+        "EEG",
+        "pupil",
+        "ECG",
+        "PPG"
+      ],
+      "note": "rest, passive listening and digit span; respiration/EDA not listed; metadata only; 253.3 GB archive"
+    },
+    {
+      "url": "https://www.physionet.org/content/qol-stress/1.1.0/",
+      "doi": "10.13026/77d1-qx05",
+      "n": 66,
+      "channels": [
+        "ECG",
+        "EDA",
+        "HR"
+      ],
+      "note": "fixed relaxation then stress sequence, no pupil/respiration listed, recordings not established as synchronized; metadata only, not independent paper"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "task_context",
+      "respiratory_phase",
+      "arousal",
+      "pupil",
+      "auxiliary_channel",
+      "target_component",
+      "feedback_v"
+    ],
+    "edges": [
+      {
+        "from": "respiratory_phase",
+        "to": "pupil",
+        "sign": "phase dependent",
+        "evidence": [
+          "10.1113/JP287205",
+          "10.1523/JNEUROSCI.1173-24.2024"
+        ],
+        "conditions": "recorded human conditions; association and condition contrasts, not isolated molecular mechanism"
+      },
+      {
+        "from": "task_context",
+        "to": "respiration_pupil_coupling",
+        "sign": "context dependent",
+        "evidence": [
+          "10.1523/JNEUROSCI.1173-24.2024"
+        ],
+        "conditions": "rest versus visual task, order confound"
+      },
+      {
+        "from": "target_component",
+        "to": "auxiliary_channel",
+        "sign": "unknown bounded",
+        "evidence": [],
+        "conditions": "mathematical hypothesis, leakage not measured"
+      },
+      {
+        "from": "arousal",
+        "to": "pupil",
+        "sign": "unknown context dependent",
+        "evidence": [],
+        "conditions": "latent model; pupil not direct LC readout"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "target state",
+      "respiration phase",
+      "latent arousal",
+      "other nuisance"
+    ],
+    "u": "voluntary intent/behavior",
+    "v": "external feedback",
+    "w": "light, task context, spontaneous physiology, measurement and unmodeled disturbances",
+    "theta": "context-dependent dynamics and observation mixing",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), not fitted; illustrative local contrast y=s*beta+M*a+epsilon",
+    "measurement": "y=H_c(x)+epsilon; context c may alter H; beta is target-specific model component not necessarily direct voluntary access"
+  },
+  "control_assessment": {
+    "measurability": "pupil and respiration measured; latent arousal not directly identified",
+    "modulation": "phase and task associations supported",
+    "causal_effect": "respiratory condition manipulation supports context effects; no isolated intent-to-actuator causal path",
+    "selective_control": "not demonstrated",
+    "bidirectional_control": "not assessed",
+    "retention_without_feedback": "not assessed",
+    "generalization": "phase pattern across tested settings; coupling strength not invariant; no universal calibration"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0020",
+    "type": "analytic derivation using known linear projection and interval arithmetic; not novel general theorem",
+    "assumptions": [
+      "Local contrast model y=s beta+M a+epsilon; independently calibrated M0 and nominal target signature s0",
+      "q^T M0=0; target gain g=q^T s in [gL,gU] with 0<gL<=gU",
+      "|a_j|<=A_j; |(q^T(M-M0))_j|<=d_j; |epsilon_i|<=eta_i; bounds simultaneous and transportable to held-out context"
+    ],
+    "derivation": "r=q^T y=g beta+delta, |delta|<=E=sum_j d_j A_j+sum_i |q_i|eta_i by triangle inequality. Exact interval for reduced scalar rectangular model is hull of (r±E)/{gL,gU}; outer interval for full vector model, not necessarily sharp. Sign certified if |r|>E; |beta|>=max(0,(|r|-E)/gU).",
+    "counterexample": "If g can be zero, beta arbitrarily large may be invisible: y=(beta+a,a+beta), q=(1,-1), r=0. Even nonzero r cannot name mechanism absent nuisance coverage. If target signature lies in nuisance column space, every nuisance-null projection removes target.",
+    "falsification": "On held-out calibration contexts, reject claimed transportability if measured joint contrast lies outside predicted envelope after accounting for simultaneous error; independent leakage bounds must be established, not fitted using target outcome. A sign-certified residual rejects calibrated nuisance-only model, not all semantic reflexes.",
+    "test_example": "y0=beta+a+b+noise; y1=a+l1 beta+noise; y2=b+l2 beta+noise; q=(1,-1,-1); l_i in [0,1/4]; gain in [1/2,1]; noise <=1/4 each; drift +/-1/4 on each nuisance coefficient and |a|,|b|<=2 gives E=7/4. Bounds chosen for synthetic grid only.",
+    "computation": {
+      "language": "JavaScript, exact scaled integer arithmetic",
+      "code": "function experiment(){\n let cases=0,violations=0,nullCases=0,falsePositive=0,certified=0,naiveOutside=0,driftCases=0,driftViolations=0,naiveDriftFalse=0;\n // all quantities scaled by 4; beta,a,b integer; leak q/4, noise e/4, drift d/4\n for(let B=-2;B<=2;B++)for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let q1=0;q1<=1;q1++)for(let q2=0;q2<=1;q2++)for(let e0=-1;e0<=1;e0++)for(let e1=-1;e1<=1;e1++)for(let e2=-1;e2<=1;e2++){\n const y0=4*(B+a+b)+e0,y1=4*a+q1*B+e1,y2=4*b+q2*B+e2,R=y0-y1-y2;\n // scaled beta interval endpoints: 4*(R±3)/g, g in [2,4]\n const lo=Math.min(R-3,2*(R-3),R+3,2*(R+3)),hi=Math.max(R-3,2*(R-3),R+3,2*(R+3));\n cases++;if(4*B<lo||4*B>hi)violations++;if(B===0)nullCases++;if(lo>0||hi<0){certified++;if(B===0)falsePositive++}if(4*B<R-3||4*B>R+3)naiveOutside++;\n for(let d1=-1;d1<=1;d1++)for(let d2=-1;d2<=1;d2++){const Rd=R+d1*a+d2*b,E=7;const l=Math.min(Rd-E,2*(Rd-E),Rd+E,2*(Rd+E)),h=Math.max(Rd-E,2*(Rd-E),Rd+E,2*(Rd+E));driftCases++;if(4*B<l||4*B>h)driftViolations++;if(B===0&&Math.abs(Rd)>3)naiveDriftFalse++}\n }\n return {cases,violations,nullCases,falsePositive,certified,naiveOutside,driftCases,driftViolations,naiveDriftFalse};\n}",
+      "output": {
+        "cases": 13500,
+        "violations": 0,
+        "nullCases": 2700,
+        "falsePositive": 0,
+        "certified": 6850,
+        "naiveOutside": 1550,
+        "driftCases": 121500,
+        "driftViolations": 0,
+        "naiveDriftFalse": 2496
+      }
+    },
+    "limitations": [
+      "not fitted to physiology",
+      "no direct causal identification",
+      "unknown target-aligned nuisance remains invisible",
+      "correlations alone do not validate mixing coefficients; phase and frequency dependence may require dynamic operators",
+      "uncertainty from sample estimates requires independent simultaneous coverage"
+    ]
+  },
+  "red_team": [
+    "pupil, EDA and ECG are proxies and share both respiratory and cognitive influences",
+    "context-dependent calibration invalidates naive static subtraction; respiratory variable may be mediator rather than nuisance depending on estimand",
+    "no independent leakage bound found in retrieved studies; no all-four-channel dataset verified",
+    "publication bias and participant overlap not quantified",
+    "no raw data reanalysis, no clinical experiment, no self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "Stetza & Kayser: weak respiratory phase alignment to spontaneous reversals despite pupil response; not proof of zero effect",
+    "Schaefer experiment 1 route and interaction not significant; no equivalence claim",
+    "Kluger task/rest coupling difference contradicts assumption of universal constant coupling",
+    "No new proof of feedback-free delayed retention or selective voluntary control"
+  ],
+  "next_frontier": "F02r",
+  "next_question": "Can time-varying nuisance signatures be removed by lagged multichannel projections without erasing the target pathway? Compare held-out task/rest calibration and causal mediator versus nuisance estimands; seek synchronized respiration/pupil/EDA/ECG and independent target interventions.",
+  "limitations": [
+    "Slot label inferred from ledger cadence; not actual execution timestamp",
+    "Three publications distinct but not independent same-protocol replications; historical cohort reuse not fully audited",
+    "OSF landing blocked and no raw-data analysis",
+    "No simultaneous four-channel dataset confirmed; NEMAR and PhysioNet partial coverage only",
+    "Chosen mathematical model and bounds synthetic; prior bibliographic audit preserved"
+  ]
+}
