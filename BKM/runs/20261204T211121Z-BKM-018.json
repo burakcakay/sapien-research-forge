@@ -1,0 +1,386 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-018",
+  "date": "2026-12-04",
+  "slot_utc": "2026-12-04T21:11:21Z",
+  "slot_note": "Nominal sequential slot inferred from prior run; not actual execution timestamp.",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-017",
+  "previous_path": "BKM/runs/20261204T201121Z-BKM-017.json",
+  "previous_commit": "5e9b960c8846fcf6e763cd3d2de2506ebe955514",
+  "frontier": "F02p",
+  "scope": "Context-sensitive autonomic coupling; robust auxiliary-channel nuisance bound on held-out target contrasts.",
+  "source_platforms": [
+    "PubMed",
+    "PMC full-text HTML",
+    "Wiley abstract",
+    "ORBi university repository metadata"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Bradley et al., The pupil as a measure of emotional arousal and autonomic activation",
+      "date": "2008-02-11",
+      "doi": "10.1111/j.1469-8986.2008.00654.x",
+      "pmid": "18282202",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3612940/",
+      "access": "full text methods/results",
+      "type": "controlled_human within-subject stimulus experiment; correlational cross-picture analysis",
+      "species": "human",
+      "n": 27,
+      "comparator": "96 luminance-matched grayscale pictures across pleasant, neutral, unpleasant categories; neutral comparator",
+      "measurement": "pupil diameter change, skin conductance response, ECG heart rate",
+      "units": "heart rate bpm; SCR log-transformed; pupil unit not extracted",
+      "effect": {
+        "picture_level_residual_pupil_SCR_F": 10.5,
+        "df": [
+          1,
+          92
+        ],
+        "p": "<0.005",
+        "heart_rate_change_bpm": {
+          "unpleasant": -1.76,
+          "pleasant": -0.87,
+          "neutral": -0.81
+        }
+      },
+      "uncertainty": {
+        "confidence_interval": null
+      },
+      "finding": "Pupil and SCR covary across pictures after luminance adjustment; heart rate is not a predictor in that regression.",
+      "confounders": [
+        "picture-level aggregation not subject-level mechanism",
+        "emotional stimulus content and attention",
+        "small student sample",
+        "no independent actuation or pathway perturbation"
+      ]
+    },
+    {
+      "citation": "Kinner et al., What our eyes tell us about feelings: Tracking pupillary responses during emotion regulation processes",
+      "date": "2017-01-10",
+      "doi": "10.1111/psyp.12816",
+      "pmid": "28072452",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/psyp.12816",
+      "secondary_url": "https://orbilu.uni.lu/handle/10993/37589",
+      "access": "publisher and PubMed abstract; university repository metadata only",
+      "type": "controlled_human instructed emotion regulation",
+      "species": "human",
+      "n": 30,
+      "comparator": "maintain versus instructed up/down regulation via reappraisal or distraction; neutral and negative pictures",
+      "measurement": "early and late pupil response, skin conductance, self report",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Early pupil dilation increased across regulation strategies; late dilation differed with emotion upregulation. No consistent downregulation or additional SCR modulation reported.",
+      "confounders": [
+        "effort and arousal overlap",
+        "female-only sample",
+        "abstract does not establish precise null bounds or pathway",
+        "no delayed transfer endpoint"
+      ]
+    },
+    {
+      "citation": "Tooley et al., Dissociating the physiological components of unconscious emotional responses",
+      "date": "2017-10-31",
+      "doi": "10.1093/nc/nix021",
+      "pmid": "30042852",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6007137/",
+      "access": "full text methods/results",
+      "type": "randomized_human visual awareness manipulation with post-assignment exclusions",
+      "species": "human",
+      "n": 63,
+      "n_analyzed": 48,
+      "comparator": "aware versus visually suppressed group (24 each after exclusions); emotional versus neutral scrambled images",
+      "measurement": "SCR, heart rate deceleration, eye-blink and post-auricular reflexes",
+      "units": "partial eta squared dimensionless; raw units not extracted",
+      "effect": {
+        "unaware_SCR": {
+          "partial_eta_squared": 0.22,
+          "F": 6.37,
+          "df": [
+            1,
+            23
+          ],
+          "p": 0.019
+        },
+        "unaware_HR_image_type": {
+          "partial_eta_squared": 0.04,
+          "F": 1.03,
+          "df": [
+            2,
+            46
+          ],
+          "p": 0.364
+        },
+        "unaware_HR_emotional_contrast_BF10": 0.332
+      },
+      "uncertainty": {
+        "confidence_interval": null
+      },
+      "finding": "Emotional SCR modulation survives masking in analyzed sample while cardiac response modulation is not established. Autonomic dissociation can occur without reported awareness.",
+      "confounders": [
+        "15 participant exclusions for awareness/trial criteria",
+        "female-only sample",
+        "masking and stimulus differences",
+        "awareness operationalized by task reports and discrimination",
+        "BF prior based on aware condition; near threshold"
+      ]
+    },
+    {
+      "citation": "Wang et al., Arousal Effects on Pupil Size, Heart Rate, and Skin Conductance in an Emotional Face Task",
+      "date": "2018-12-03",
+      "doi": "10.3389/fneur.2018.01029",
+      "pmid": "30559707",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6287044/",
+      "access": "full text methods/results",
+      "type": "controlled_human visual task with within-person correlation analysis",
+      "species": "human",
+      "n": 30,
+      "comparator": "pre-stimulus versus stimulus-evoked epochs; luminance, contrast and spatial frequency controlled",
+      "measurement": "pupil diameter mm, ear pulse heart rate bpm, GSR microsiemens",
+      "units": "r, d and BF dimensionless",
+      "effect": {
+        "pre_GSR_pupil": {
+          "median_r": 0.05,
+          "n": 23,
+          "p": 0.034,
+          "BF": 0.87,
+          "d": 0.53
+        },
+        "evoked_GSR_pupil": {
+          "median_r": 0.025,
+          "n": 23,
+          "p": 0.27,
+          "BF": 0.26,
+          "d": 0.18
+        },
+        "evoked_HR_pupil": {
+          "median_r": 0.067,
+          "n": 24,
+          "p": 0.017,
+          "BF": 1.91,
+          "d": 0.64
+        }
+      },
+      "uncertainty": {
+        "confidence_interval": null
+      },
+      "finding": "Weak pupil-GSR association before stimulus; not demonstrated after stimulus, while HR association remains weak. Separate phase results are not a formal test of correlation difference.",
+      "confounders": [
+        "48.7% of trials removed from GSR analysis due to range overflow",
+        "sensor timing and interpolation",
+        "small correlations and modest Bayes factors",
+        "different valid n by endpoint",
+        "no causal manipulation of autonomic channels"
+      ]
+    }
+  ],
+  "new_evidence_count": 4,
+  "new_methodology_count": 0,
+  "independence": "Four DOI/PMID-unique human studies, distinct author teams; not independent replications of a shared protocol; participant overlap not formally audited.",
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "cue",
+        "type": "external_context"
+      },
+      {
+        "id": "effort",
+        "type": "latent"
+      },
+      {
+        "id": "sym",
+        "type": "latent sympathetic drive"
+      },
+      {
+        "id": "para",
+        "type": "latent parasympathetic drive"
+      },
+      {
+        "id": "pupil",
+        "type": "measured output"
+      },
+      {
+        "id": "eda",
+        "type": "measured output"
+      },
+      {
+        "id": "hr",
+        "type": "measured output"
+      },
+      {
+        "id": "light",
+        "type": "disturbance"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "effort",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1111/psyp.12816"
+        ],
+        "conditions": "instructed emotion regulation; causal mediator not isolated"
+      },
+      {
+        "from": "cue",
+        "to": "sym",
+        "sign": "+",
+        "evidence": [
+          "10.1111/j.1469-8986.2008.00654.x",
+          "10.1093/nc/nix021"
+        ],
+        "conditions": "emotional stimuli; sympathetic drive inferred from SCR"
+      },
+      {
+        "from": "sym",
+        "to": "eda",
+        "sign": "+",
+        "evidence": [
+          "10.3389/fneur.2018.01029"
+        ],
+        "conditions": "sudomotor pathway; not universal scalar proxy"
+      },
+      {
+        "from": "sym",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": [
+          "10.1111/j.1469-8986.2008.00654.x"
+        ],
+        "conditions": "physiological dilation pathway; contribution context-dependent"
+      },
+      {
+        "from": "para",
+        "to": "pupil",
+        "sign": "-",
+        "evidence": [
+          "10.3389/fneur.2018.01029"
+        ],
+        "conditions": "pupillary sphincter pathway"
+      },
+      {
+        "from": "para",
+        "to": "hr",
+        "sign": "-",
+        "evidence": [
+          "10.1093/nc/nix021"
+        ],
+        "conditions": "cardiac vagal contribution; not isolated in study"
+      },
+      {
+        "from": "light",
+        "to": "pupil",
+        "sign": "-",
+        "evidence": [
+          "10.1111/j.1469-8986.2008.00654.x"
+        ],
+        "conditions": "light reflex"
+      },
+      {
+        "from": "effort",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": [
+          "10.1111/psyp.12816"
+        ],
+        "conditions": "early dilation; proposed mechanism"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesized feedback loop not tested in these four studies"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "sympathetic states by effector",
+      "parasympathetic states by effector",
+      "cognitive effort",
+      "adaptation"
+    ],
+    "measurement": "y=H(x,w)+epsilon; y=(pupil,EDA,HR); H can be context and time dependent",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local illustrative form dx/dt=A_c x+B_c u+G_c v+D_c w",
+    "u": "intent and associated voluntary strategy",
+    "v": "external feedback",
+    "w": "light, respiration, cue, movement, effort not captured in u, sensor drift",
+    "theta": "unknown; not fitted"
+  },
+  "control_assessment": {
+    "measurability": "supported for proxies, not latent drive identification",
+    "modulation": "supported for instructed emotion and pupil in selected conditions",
+    "causal_effect": "cue/assignment effects conditional on design; no selective latent pathway mediation established",
+    "selective_control": "not established; channel dissociation insufficient",
+    "bidirectionality": "not established; Kinner downregulation inconsistent",
+    "retention_without_feedback": "not assessed by selected studies",
+    "generalizability": "not established; phase/context transfer of calibration specifically suspect"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0019",
+    "type": "exact scalar partial-identification interval for bounded auxiliary-channel calibration; standard interval arithmetic application, not novel general theorem",
+    "model": "y1=beta+k*a+e1; y2=a+e2; y1,y2 are prespecified active-minus-passive target contrasts in fixed scaled units. beta target component, a shared nuisance, k unknown calibration coefficient.",
+    "assumptions": [
+      "auxiliary channel has no beta contribution and nuisance loading fixed to one by independent calibration",
+      "k in [kL,kU] independently validated for target context and time window",
+      "absolute errors bounded by eta1,eta2 including simultaneous statistical uncertainty where applicable",
+      "no additional unmeasured nuisance component; free real parameters within bounds"
+    ],
+    "derivation": "a in [y2-eta2,y2+eta2]. Product k*a has extrema pmin,pmax at the four corners of the rectangle (bilinear). beta=y1-k*a-e1, so exact feasible interval [y1-pmax-eta1,y1-pmin+eta1]. Continuous product image is an interval; all beta values in interval attainable under stated independent rectangular bounds. Null beta=0 rejected iff interval excludes zero. Does not certify volition.",
+    "counterexample": "If unobserved effort z enters target channel only, y1=beta+k*a+z+e1, y2=a+e2, then beta=0,z=b and beta=b,z=0 generate identical outputs for any b. More sensors do not resolve if hidden nuisance has target signature. Likewise auxiliary target leakage invalidates exclusion.",
+    "falsification": "Use held-out benign public datasets or ethics-approved research to independently estimate context-specific nuisance loading interval, sensor error and auxiliary exclusion; prespecify simultaneous coverage. Reject restricted shared-nuisance null only if interval excludes zero. If calibration fails across epochs or auxiliary leakage appears, mark model uncertified.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer arithmetic, target channel multiplied by 2; k=0.5,1,1.5; beta=-6,0,6; a=-4..4; errors -1,0,1; compare naive k=1 contrast threshold 2",
+      "code": "let cases=0, violations=0, nullCases=0, falsePos=0, certified=0, naiveFalsePos=0;\nfor(const b of [-6,0,6])for(const a of [-4,-3,-2,-1,0,1,2,3,4])for(const k2 of [1,2,3])for(const e1 of [-1,0,1])for(const e2 of [-1,0,1]){\n const y12=2*b+k2*a+2*e1,y2=a+e2;\n const corners=[y2-1,y2+1].flatMap(v=>[v,3*v]);\n const lo=y12-2-Math.max(...corners),hi=y12+2-Math.min(...corners);\n cases++;if(2*b<lo||2*b>hi)violations++;\n const cert=lo>0||hi<0;if(cert)certified++;\n if(b===0){nullCases++;if(cert)falsePos++;if(Math.abs(y12-2*y2)>4)naiveFalsePos++;}\n}\nreturn {cases,violations,nullCases,falsePos,certified,naiveFalsePos};",
+      "output": {
+        "cases": 729,
+        "violations": 0,
+        "nullCases": 243,
+        "falsePos": 0,
+        "certified": 442,
+        "naiveFalsePos": 32
+      }
+    },
+    "limitations": [
+      "No estimated biological calibration or nuisance exclusion",
+      "Bilinear interval assumes independently admissible rectangular parameter bounds",
+      "No participant-level model fitting or raw data reanalysis",
+      "Synthetic detection rate not empirical",
+      "One shared nuisance not sufficient for arbitrary autonomic physiology"
+    ]
+  },
+  "red_team": [
+    "Cross-channel correlations do not identify common cause; no causal direction from proxy association.",
+    "Luminance, accommodation, respiration, effort, baseline and temporal filtering may change apparent coupling.",
+    "Small samples, exclusions, selection, publication bias not quantitatively audited.",
+    "A significant association in one phase and a null in another does not establish significant phase interaction.",
+    "An auxiliary sensor may itself respond to target or omit a relevant nuisance; interval certificate then invalid.",
+    "Only literature, math and simulated data; no clinical or self-experiment intervention."
+  ],
+  "negative_null_findings": [
+    "Kinner: no consistent downregulation or SCR modulation beyond stimulus effect.",
+    "Wang: evoked pupil-GSR association not demonstrated; major range-overflow exclusions.",
+    "Tooley: physiological dissociation without reported awareness; no evidence that dissociation implies deliberate control.",
+    "No new evidence of delayed feedback-free retention, direct molecular control or independently validated auxiliary exclusion."
+  ],
+  "next_frontier": "F02q",
+  "next_question": "Can multiple nuisance channels be calibrated across contexts with held-out invariance tests, and can target leakage be bounded rather than assumed zero? Explore multi-channel partial identification and public synchronized pupil/EDA/ECG/respiration datasets with independent task contrasts.",
+  "limitations": [
+    "No raw data analysis; three full texts and one abstract, university repository metadata only.",
+    "No clinical registry or OSF dataset opened in this round.",
+    "Prior bibliography audit remains unresolved.",
+    "Nominal slot label follows previous record convention; no claim of actual execution time."
+  ]
+}
