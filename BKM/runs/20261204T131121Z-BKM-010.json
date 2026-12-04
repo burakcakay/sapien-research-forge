@@ -1,0 +1,279 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-010",
+  "date": "2026-12-04",
+  "frontier": "F02h",
+  "previous": "BKM-009",
+  "previous_commit": "9172bcf96063eeec9f53e3e17d575d3982f1bb0c",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "source_ledger": [
+    {
+      "citation": "Leow et al., Eur J Neurosci 2018",
+      "date": "2018-11-09",
+      "doi": "10.1111/ejn.14213",
+      "pmid": "30339299",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/ejn.14213",
+      "access": "publisher and PubMed indexed abstract; full text not inspected",
+      "species": "human",
+      "design": "randomized controlled trial per PubMed",
+      "n": null,
+      "comparator": "target error removed versus enforced during visuomotor perturbation",
+      "measure": "hand angle adaptation and post-removal aftereffect",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Removing task error reduced adaptation and immediate aftereffects despite knowledge of perturbation removal.",
+      "confounders": [
+        "target movement changes salience/attention",
+        "aftereffect is not unique evidence of a particular neural circuit",
+        "task error is not independently measured reward prediction error"
+      ]
+    },
+    {
+      "citation": "Tsay et al., PLoS Comput Biol 2022",
+      "date": "2022-03-23",
+      "doi": "10.1371/journal.pcbi.1010005",
+      "pmid": "35320276",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010005",
+      "access": "publisher full-text sections and PubMed",
+      "species": "human",
+      "design": "multiple controlled motor experiments",
+      "n": null,
+      "n_by_experiment": {
+        "exp1B": 87,
+        "exp2": 40
+      },
+      "comparator": "task error only, combined SPE and TE, target jumps and flicker",
+      "measure": "next trial hand angle change",
+      "unit": "degree; slope degree/degree",
+      "effect_size": {
+        "exp2_stationary_deg": 1.5,
+        "exp2_clamp_deg": 4,
+        "exp2_jump_to_reduction_percent": 13,
+        "exp2_jump_past_reduction_percent": 33,
+        "exp2_TE_only_D_reported": [
+          0.1,
+          0.1
+        ]
+      },
+      "uncertainty": {
+        "exp2_TE_only_p": [
+          0.62,
+          0.72
+        ],
+        "exp2_TE_only_slope_mean_SEM_rounded": [
+          [
+            0,
+            0.1
+          ],
+          [
+            0,
+            0.1
+          ]
+        ]
+      },
+      "result": "Task error alone did not produce detectable sign-dependent recalibration; combined error effects depend on target movement and visual transient. Flickering the stationary target also attenuated learning, undermining a pure success explanation.",
+      "confounders": [
+        "attention not independently established as causal mediator",
+        "online versus laboratory apparatus",
+        "shared authors with Kim 2019",
+        "null is not equivalence"
+      ],
+      "open_data": "https://github.com/xiaotsay2015/target_jump"
+    },
+    {
+      "citation": "Al-Fawakhiri et al., J Neurophysiol 2023",
+      "date": "2023-07-05",
+      "doi": "10.1152/jn.00061.2023",
+      "pmid": "37403601",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00061.2023",
+      "access": "indexed full-text methods/results and university record; direct full-text reopen blocked",
+      "species": "human",
+      "design": "four controlled experiments, includes replication attempt",
+      "n": null,
+      "n_by_experiment": {
+        "exp1": 48,
+        "exp4": 42
+      },
+      "comparator": "hit versus miss using target size, versus target jump across error sizes",
+      "measure": "adaptation and single-trial hand angle change",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": {
+        "exp1_entire_block_posthoc_p": 0.3,
+        "exp1_max_difference_posthoc_p": 0.1
+      },
+      "result": "Target size replication did not detect significant group difference; target jumps more reliably attenuated adaptation. Effects depend on error magnitude.",
+      "confounders": [
+        "subjective success",
+        "target motion changes attention",
+        "post hoc comparisons",
+        "preprint contains additional experiments and must not be double counted"
+      ],
+      "open_data": "https://doi.org/10.5281/zenodo.7982916"
+    },
+    {
+      "citation": "Matsuda & Abe, Exp Brain Res 2023",
+      "date": "2023-07-19",
+      "doi": "10.1007/s00221-023-06667-w",
+      "pmid": "37468766",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37468766/",
+      "access": "indexed abstract; direct reopen blocked",
+      "species": "human",
+      "design": "controlled reaching experiment",
+      "n": null,
+      "comparator": "intermittent noncontingent visual errors versus gradual adaptation task",
+      "measure": "next-trial movement shift and correlation with adaptation rate",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": null,
+      "result": "Intermittent task-irrelevant error elicited next-trial correction and its magnitude correlated with gradual adaptation rate.",
+      "confounders": [
+        "correlation not mechanism identification",
+        "sample and uncertainty not extracted",
+        "only motor task"
+      ]
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four distinct DOI/PMID records absent from previous ledger. Separate cohorts not exhaustively audited; Tsay and Al-Fawakhiri share authors with previous literature. Not four independent replications. Journal and preprint versions not counted twice.",
+  "mechanism_graph": {
+    "nodes": [
+      "volitional_goal",
+      "physical_motor_state",
+      "visual_SPE",
+      "apparent_task_outcome",
+      "visual_transient",
+      "attention",
+      "implicit_adaptation",
+      "explicit_strategy",
+      "measured_hand_angle"
+    ],
+    "edges": [
+      {
+        "from": "visual_SPE",
+        "to": "implicit_adaptation",
+        "sign": "corrective, task coordinates",
+        "evidence": "Tsay 2022; Matsuda 2023",
+        "condition": "visual reaching feedback"
+      },
+      {
+        "from": "apparent_task_outcome",
+        "to": "implicit_adaptation",
+        "sign": "context-dependent attenuation",
+        "evidence": "Leow 2018; Al-Fawakhiri 2023",
+        "condition": "target size/jump differs; not pure reward"
+      },
+      {
+        "from": "visual_transient",
+        "to": "implicit_adaptation",
+        "sign": "attenuation",
+        "evidence": "Tsay 2022",
+        "condition": "stationary target flicker"
+      },
+      {
+        "from": "visual_transient",
+        "to": "attention",
+        "sign": "hypothesized redistribution",
+        "evidence": "Tsay 2022 interpretation",
+        "condition": "not directly established"
+      },
+      {
+        "from": "attention",
+        "to": "implicit_adaptation",
+        "sign": "hypothesized gain",
+        "evidence": "model",
+        "condition": "unverified"
+      },
+      {
+        "from": "volitional_goal",
+        "to": "explicit_strategy",
+        "sign": "context-dependent",
+        "evidence": "BKM-009",
+        "condition": "motor task"
+      },
+      {
+        "from": "implicit_adaptation",
+        "to": "physical_motor_state",
+        "sign": "context-dependent",
+        "evidence": "Matsuda 2023",
+        "condition": "next trial"
+      },
+      {
+        "from": "physical_motor_state",
+        "to": "measured_hand_angle",
+        "sign": "measurement map",
+        "evidence": "motor experiment",
+        "condition": "kinematic proxy"
+      }
+    ]
+  },
+  "state_model": {
+    "general": "dx/dt=F(x,u,v,w;theta), y=H(x)+epsilon; u=volitional action, v=external feedback, w=disturbances",
+    "discrete": "e_t=experimenter-imposed signed sensory discrepancy proxy, s_t=binary outcome cue (not reward itself), y_t=latent adaptation endpoint plus measurement error; e and s are ideally independently assigned in digital model",
+    "control_dimensions": {
+      "observability": "hand angle measurable; internal error and attention latent",
+      "modulation": "motor learning modulation observed",
+      "causal_effect": "assigned feedback manipulation affects behavior, mediation unresolved",
+      "selective_control": "not established for autonomic target",
+      "bidirectional": "signed motor responses not evidence of bidirectional organ control",
+      "retention_without_feedback": "immediate aftereffects in Leow, not durable voluntary control",
+      "generalization": "no autonomic transfer established"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0011",
+    "type": "analytic equivalence and impulse-response separation in restricted synthetic models",
+    "novelty": "application of standard linear state-space and impulse response concepts; no novelty claim",
+    "models": {
+      "gain": "x[t+1]=a*x[t]+b*e[t]+c*e[t]*s[t]; y=x",
+      "gated_dual": "p[t+1]=a*p[t]+b*e[t]; z[t+1]=d*z[t]+c*e[t]*s[t]; y=p+z"
+    },
+    "assumptions": "zero initial states; matched b,c and independently calibrated a; fixed parameters, no hidden switching, linear observation, independent digital cue and error; a,d in (0,1). This gated dual model is not the literal dual-error model of any cited paper.",
+    "derivation": "If d=a, p+z obeys gain recurrence; if c=0, z remains zero. Thus complete input-output equivalence for all sequences in either case. Conversely pulse e0=s0=1 then e1=0 gives y1=b+c in both and y2_dual-y2_gain=c(d-a). For c!=0,d!=a this pulse separates matched models. With a independently calibrated by s=0 pulse and c estimated from immediate difference between s=1 and s=0 pulses, difference-of-pulse trajectories D1=c, D2=a*c or d*c. Residual D2-aD1=c(d-a).",
+    "noise_bound": "If each of four matched endpoint measurements has absolute error <=eta and a is known exactly, |D2hat-a D1hat|>2 eta (1+|a|) rejects the matched gain model. With a estimate error <=delta, add delta*|D1hat| using conservative decomposition with true a. Requires equal initial state and identical non-cue conditions. Non-rejection does not identify a single process.",
+    "falsification": "Known a and nonzero cue response c, reproducible delayed contrast exceeding bound falsifies one-state gain model under assumptions. Equal retention dual states, measurement noise, drifting gain, cue-dependent output or other latent dynamics remain possible. Task error alone null does not eliminate a gated second state.",
+    "simulation": {
+      "language": "JavaScript exact small integers, scaled by 4^t for rational retention",
+      "code": "function verify(){let cases=0,equivalentCases=0,equivalenceViolations=0,nondegenerateCases=0,nondegenerateSequencesDistinguished=0,pulseCases=0,pulseFailures=0;for(const a of [1,2,3])for(const d of [1,2,3])for(const b of [1,2])for(const c of [-1,0,1]){const eq=a===d||c===0;for(let k=0;k<1296;k++){let j=k,g=0,p=0,z=0,scale=1,unequal=false;for(let t=0;t<4;t++){const v=j%6;j=Math.floor(j/6);const e=Math.floor(v/2)-1,s=v%2;g=a*g+4*scale*(b*e+c*e*s);p=a*p+4*scale*b*e;z=d*z+4*scale*c*e*s;scale*=4;if(g!==p+z)unequal=true;}cases++;if(eq){equivalentCases++;if(unequal)equivalenceViolations++;}else{nondegenerateCases++;if(unequal)nondegenerateSequencesDistinguished++;}}if(!eq){pulseCases++;let g=4*(b+c),p=4*b,z=4*c;g=a*g;p=a*p;z=d*z;if(p+z-g!==4*c*(d-a)||p+z===g)pulseFailures++;}}return {cases,equivalentCases,equivalenceViolations,nondegenerateCases,nondegenerateSequencesDistinguished,pulseCases,pulseFailures};}\nconsole.log(verify());",
+      "output": {
+        "cases": 69984,
+        "equivalentCases": 38880,
+        "equivalenceViolations": 0,
+        "nondegenerateCases": 31104,
+        "nondegenerateSequencesDistinguished": 21888,
+        "pulseCases": 24,
+        "pulseFailures": 0
+      },
+      "method": "all 6^4 sequences of signed e in {-1,0,1}, s in {0,1}; a,d numerators 1,2,3 over 4; b=1,2; c=-1,0,1; compare all four observed time steps; separately test one cue pulse for all nondegenerate parameter combinations"
+    },
+    "test_design": "Digital simulation or retrospective approved motor data only: match initial state and attention transients, use independent cue and sensory discrepancy, include no-error cue, flicker-only and cue-switch blocks; estimate a on no-cue trials, compare held-out matched impulse trajectories with participant-level uncertainty. Contingency must be independently varied to identify its effect; not included in current model."
+  },
+  "red_team": [
+    "A task hit is not a reward prediction error or direct readout of conscious intent.",
+    "Visual target shifts also alter attention, stimulus reliability and perceived discrepancy; avoid attributing mediation to reward alone.",
+    "Null results do not prove zero effect; raw n and CIs not always recoverable.",
+    "State-space realizations may remain observationally equivalent; one-state rejection does not identify anatomical number of controllers.",
+    "No approved autonomic dataset reanalysis, no human intervention, no extrapolation to organ access.",
+    "Historical ledger audit remains open including PMID 999990."
+  ],
+  "negative_null_findings": [
+    "Al-Fawakhiri target-size replication did not show significant difference (post hoc overall p=.30).",
+    "Tsay task-error-only conditions did not show reliable signed adaptation.",
+    "Flicker alone changes response; success manipulation is not pure.",
+    "Equal retention or zero cue coupling prevents distinguishing gated dual and gain models even with perfect outputs."
+  ],
+  "open_data": [
+    {
+      "url": "https://github.com/xiaotsay2015/target_jump",
+      "status": "repository landing page accessed; files not downloaded or reanalyzed"
+    },
+    {
+      "url": "https://doi.org/10.5281/zenodo.7982916",
+      "status": "publisher data statement verified; Zenodo landing access failed; not reanalyzed"
+    }
+  ],
+  "next_frontier": "F02i",
+  "next_question": "Can independent outcome cues and sensory error innovations predict genuine feedback-contingent physiological learning rather than displayed-score learning? Examine sham/yoked feedback and attention-matched human autonomic biofeedback studies, and use a preregistered retained no-feedback endpoint with calibrated physiological sensors. Preserve motor-data reanalysis as open.",
+  "limitations": "No raw dataset reanalysis; 4 distinct papers, no complete cohort independence audit; sample sizes null when not verified; model is synthetic, exact test not biological validation. No clinical instructions."
+}
