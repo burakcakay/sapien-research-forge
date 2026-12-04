@@ -1,0 +1,116 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "created_date": "2026-12-04",
+  "mission": "Map empirically supported and learnable human physiological control, its causal pathways, identifiability, safe reachability and hard limits; not maximize intoxication or propose unsafe self-experiments.",
+  "protocol": {
+    "source_policy": "Use primary papers, systematic reviews, registered studies and open data; alternate publisher/platform and discipline across rounds; new DOI/PMID per distinct study, mirrors are not independent studies. Read methods/results when accessible; mark abstract-only and unavailable. Search negative results, failed replications, confounds, retractions. Never invent data.",
+    "evidence_classes": [
+      "case_report",
+      "observational",
+      "controlled_human",
+      "randomized_human",
+      "replication",
+      "animal_or_in_vitro",
+      "systematic_review",
+      "mathematical_derivation",
+      "hypothesis"
+    ],
+    "math_policy": "Represent state x, intent/behavior u, external feedback v, disturbances w, measured y=H(x)+epsilon, model dx/dt=F(x,u,v,w;theta). Separate measurement, modulation, causal evidence, selective controllability, bidirectionality, retention without feedback and generalization. Record effect size, units, uncertainty, sample and comparator when available; null when absent. No fabricated scores; formalize assumptions, test counterexamples, and distinguish known theorems from novel candidates.",
+    "safety_policy": "Only public scientific data and non-personal records. No risky self-experiment instructions, drug manipulation, oxygen deprivation, dangerous autonomic manipulation, or claims of root access. Clinical interventions belong to supervised research.",
+    "sync_policy": "Append per-round JSON in BKM/runs/ on bkm-research-20261204. Maintain BKM/checkpoint.json with prior path, deduplicated DOI/PMID ledger, unresolved questions and next frontier; reconcile if interrupted. Never modify main, merge, release, alter other projects or commit personal records. A verified commit SHA is required to claim sync. If no new usable evidence, record a null result with reason."
+  },
+  "seed_evidence": [
+    {
+      "id": "BKM-E0001",
+      "citation": "Manninen et al., J Neurosci, 2017",
+      "doi": "10.1523/JNEUROSCI.0688-16.2017",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28536272/",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6596504/",
+      "evidence": "controlled_human",
+      "n": 12,
+      "population": "healthy men in PET study",
+      "intervention": "social laughter condition versus time alone",
+      "measurement": "mu-opioid receptor radioligand binding potential by PET",
+      "finding": "Regional changes consistent with endogenous opioid release after social laughter.",
+      "limits": "Social interaction and comedy co-vary; does not isolate intentional laughter or identify a particular opioid peptide concentration.",
+      "control_status": "context-dependent modulation, not selective voluntary control"
+    },
+    {
+      "id": "BKM-E0002",
+      "citation": "Patel et al., Brain, 2021",
+      "doi": "10.1093/brain/awab370",
+      "url": "https://academic.oup.com/brain/article/144/12/3651/6384572",
+      "evidence": "controlled_human",
+      "n": 11,
+      "population": "individuals with epilepsy undergoing intracranial recording",
+      "intervention": "visual feedback contingent on a selected neuron's firing",
+      "measurement": "single-unit firing rate and burst frequency",
+      "finding": "A subset learned to increase activity of the target neuron; neighboring activity was comparatively less modulated.",
+      "limits": "Selected recorded neurons, subset of participants, invasive research environment; no inference to arbitrary neurons, full control or retained feedback-free capability.",
+      "control_status": "learned target-specific upregulation with feedback in selected cases"
+    },
+    {
+      "id": "BKM-E0003",
+      "citation": "Eberhardt et al., Int J Psychophysiol, 2021",
+      "doi": "10.1016/j.ijpsycho.2021.08.001",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0167876021008448",
+      "evidence": "case_report",
+      "n": 1,
+      "intervention": "commanded pupillary constriction and dilation",
+      "measurement": "pupillometry, optometry, skin conductance, perception and fMRI",
+      "finding": "Case evidence of voluntary bidirectional pupil size modulation; authors considered likely direct voluntary control.",
+      "limits": "Single case; pathway, prevalence, trainability, and independent replication not established.",
+      "control_status": "rare bidirectional modulation; mechanism uncertain"
+    }
+  ],
+  "mathematical_seed": {
+    "id": "BKM-M0001",
+    "type": "illustrative_counterexample_not_empirical_or_novel_theorem",
+    "assumptions": "Two scalar state variables receive identical scalar input; dynamics dx1/dt=u, dx2/dt=u; no disturbance.",
+    "derivation": "d(x1-x2)/dt=0; hence x1(T)-x2(T)=x1(0)-x2(0). Reachability is restricted to an affine line even if both states are perfectly observable.",
+    "consequence": "Observed modulation of multiple physiological outputs does not establish independent controllability. Test coupling and input rank before inferring access expansion.",
+    "falsifier_for_specific_model": "A reproducible independent change of x1-x2 under allowed input violates assumed dynamics; does not itself establish full control."
+  },
+  "frontier": [
+    {
+      "id": "F01",
+      "question": "Does neurofeedback-induced modulation transfer to feedback-free tasks, and does it persist?",
+      "search_targets": [
+        "sham-controlled neurofeedback",
+        "retention and transfer",
+        "negative trials"
+      ]
+    },
+    {
+      "id": "F02",
+      "question": "Which central autonomic pathways mediate volitional physiological effects and which outputs remain coupled?",
+      "search_targets": [
+        "central autonomic network",
+        "interoception",
+        "causal perturbation"
+      ]
+    },
+    {
+      "id": "F03",
+      "question": "How can mediation and measurement limitations distinguish true neurochemical selectivity from shared arousal?",
+      "search_targets": [
+        "placebo PET opioid",
+        "endocannabinoid",
+        "causal mediation"
+      ]
+    },
+    {
+      "id": "F04",
+      "question": "Which physiological control claims have independent replication, null findings or only case evidence?",
+      "search_targets": [
+        "pupil voluntary control",
+        "thermoregulation meditation",
+        "systematic review"
+      ]
+    }
+  ],
+  "next": "F01",
+  "notes": "Initial source synthesis; no new biological experiment or clinical proof. Effect sizes not extracted at bootstrap; next rounds may enrich from full texts."
+}
