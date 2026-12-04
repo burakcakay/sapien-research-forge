@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-012",
-  "last_path": "BKM/runs/20261204T151121Z-BKM-012.json",
-  "last_commit": "dc6fa2e761d2224d114569781cf297d27679d458",
+  "last_run": "BKM-013",
+  "last_path": "BKM/runs/20261204T161121Z-BKM-013.json",
+  "last_commit": "e64841692880335abc08bf96c65eed70e46f643a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -65,9 +65,15 @@
     "10.1016/j.neuron.2009.07.014",
     "10.1038/s41467-024-50103-8",
     "10.1001/jamaneurol.2018.2017",
-    "10.1097/j.pain.0000000000004097"
+    "10.1097/j.pain.0000000000004097",
+    "10.1007/s00259-008-0935-6",
+    "10.1038/jcbfm.2014.117",
+    "10.1017/S1461145712000818",
+    "10.1038/nm.2435",
+    "10.1523/JNEUROSCI.19-01-00484.1999",
+    "10.1038/sj.jcbfm.9600493"
   ],
-  "next_frontier": "F02k",
+  "next_frontier": "F02l",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -100,7 +106,10 @@
     "Audit Ratajczak post-assignment fidelity exclusions and compare assigned-group effects; Schach raw data not public",
     "F02j: molecular actuator versus downstream gating is nonidentifiable from spatial outcome and global blockade; calibrate occupancy, spatial proxies and context-dependent off-target interactions",
     "Reconcile 2024 NPS null with opioid-sensitive network evidence; do not infer mediation percentage from standardized effect ratio",
-    "Zunhammer public analysis code link identified, raw reanalysis pending; review overlap audit pending"
+    "Zunhammer public analysis code link identified, raw reanalysis pending; review overlap audit pending",
+    "F02k: independently calibrate receptor availability, tracer affinity and free fraction; same-receptor tracers may not add peptide selectivity; full rank alone not robust under nuisance",
+    "F02k: reconcile time-dependent receptor trafficking with ligand competition; human kinetic validation and raw data pending",
+    "Check historical Turin cohort overlap and author-mirror sample totals; no pooled independent replication claim"
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -162,17 +171,22 @@
     "19709634",
     "39019888",
     "30073258",
-    "42751725"
+    "42751725",
+    "18779961",
+    "25005876",
+    "22932428",
+    "21963514",
+    "9870976",
+    "17519979"
   ],
-  "next_question": "Can a multi-proxy molecular measurement model separate ligand competition from receptor availability/affinity and kinetic nuisance, and distinguish opioid versus nonopioid conditioned analgesia? Seek receptor occupancy identifiability, independent tracer calibration and negative/replication evidence; keep original contingency/ITT question open.",
+  "next_question": "Can temporally resolved ligand and receptor-pool proxies distinguish transient ligand competition from slower receptor trafficking under bounded kinetic uncertainty? Investigate dynamic PET identifiability, tracer kinetic nuisance, and independent molecular assays or published validation datasets, then return to causal conditioning and feedback-free transfer.",
   "last_delta": {
     "human_papers": 4,
-    "meta_analyses": 2,
+    "animal_in_vitro_papers": 1,
+    "methodological_consensus": 1,
     "math_results": 2,
-    "exact_checks": 387,
-    "failed_assertions": 0,
-    "source_full_text": 1,
-    "source_indexed_or_abstract": 5
+    "exact_checks": 821,
+    "failed_assertions": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
