@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-018",
-  "last_path": "BKM/runs/20261204T211121Z-BKM-018.json",
-  "last_commit": "f0fa6952b4901686acb2f82cb0d42e7efcbd493e",
+  "last_run": "BKM-019",
+  "last_path": "BKM/runs/20261204T221121Z-BKM-019.json",
+  "last_commit": "fa6f12f43e2d192d3abce8268903661b3d5dfe0c",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -95,9 +95,12 @@
     "10.1111/j.1469-8986.2008.00654.x",
     "10.1111/psyp.12816",
     "10.1093/nc/nix021",
-    "10.3389/fneur.2018.01029"
+    "10.3389/fneur.2018.01029",
+    "10.1523/JNEUROSCI.1173-24.2024",
+    "10.1113/JP287205",
+    "10.1038/s41598-026-53388-5"
   ],
-  "next_frontier": "F02q",
+  "next_frontier": "F02r",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -144,7 +147,8 @@
     "F02o: crossed cue/rule active-minus-cue-only contrast rejects fixed/shared reflex only under independently bounded active-specific interaction; automatic semantic mapping remains observationally equivalent. Validate in held-out novel mappings with simultaneous uncertainty.",
     "Preserve Patterson generalized EDA null and Kay imagery-luminance null in aphantasia; Meissner immediate feedback-free transfer is not delayed retention. No raw data reanalysis.",
     "F02p: exact auxiliary-channel nuisance interval requires independently validated context-specific gain and target exclusion; hidden target-aligned nuisance is not identifiable. Test calibration invariance and bounded leakage on held-out synchronized physiology.",
-    "Preserve Kinner downregulation/SCR null, Wang evoked GSR null and range-overflow exclusions, Tooley unaware dissociation and post-assignment exclusions; no delayed retention or raw-data analysis."
+    "Preserve Kinner downregulation/SCR null, Wang evoked GSR null and range-overflow exclusions, Tooley unaware dissociation and post-assignment exclusions; no delayed retention or raw-data analysis.",
+    "F02q: bounded leakage/transport drift projection certificate requires independent joint calibration; pupil-respiration coupling varies with context; preserve Stetza spontaneous alignment negative and Schaefer route null. OSF nk7zh access blocked; NEMAR ds003838 and PhysioNet QoL_Stress partial channel datasets only; raw analysis pending."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -236,18 +240,24 @@
     "18282202",
     "28072452",
     "30042852",
-    "30559707"
+    "30559707",
+    "39379154",
+    "39981599",
+    "42248945"
   ],
-  "next_question": "Can multiple nuisance channels be calibrated across contexts with held-out invariance tests, and can target leakage be bounded rather than assumed zero? Explore multi-channel partial identification and public synchronized pupil/EDA/ECG/respiration datasets with independent task contrasts.",
+  "next_question": "Can time-varying nuisance signatures be removed by lagged multichannel projections without erasing the target pathway? Compare held-out task/rest calibration and causal mediator versus nuisance estimands; seek synchronized respiration/pupil/EDA/ECG and independent target interventions.",
   "last_delta": {
-    "human_papers": 4,
+    "human_papers": 3,
     "math_results": 1,
-    "exact_interval_cases": 729,
-    "bound_violations": 0,
-    "null_cases": 243,
-    "null_false_positives": 0,
-    "naive_false_positives": 32,
-    "certified_cases": 442
+    "cases": 13500,
+    "violations": 0,
+    "nullCases": 2700,
+    "falsePositive": 0,
+    "certified": 6850,
+    "naiveOutside": 1550,
+    "driftCases": 121500,
+    "driftViolations": 0,
+    "naiveDriftFalse": 2496
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
