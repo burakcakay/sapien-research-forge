@@ -1,0 +1,403 @@
+{
+  "schema": "bkm.research.run.v1",
+  "run_id": "BKM-004",
+  "date_utc": "2026-12-04",
+  "slot_utc": "2026-12-04T07:11:21Z",
+  "slot_note": "Canonical next hourly slot inferred from prior run naming; not asserted as execution timestamp.",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "run": "BKM-003",
+    "path": "BKM/runs/20261204T061121Z-BKM-003.json",
+    "commit": "a9f39bd53da96b234ead187c4a262e911cd76a89"
+  },
+  "frontier": "F02b",
+  "question": "Can a model of latent cardiac event sensing distinguish event-phase information from rate prediction and autonomic output using realistic ECG-conditioned surrogate nulls and supervised multimodal datasets?",
+  "source_ledger": {
+    "new_distinct_dois": 5,
+    "new_human_papers": 4,
+    "independent_human_evidence_units_conservative": 3,
+    "methodology_references": 1,
+    "doi_pmids": [
+      {
+        "doi": "10.1111/psyp.70346",
+        "pmid": "42345380"
+      },
+      {
+        "doi": "10.1111/psyp.70415",
+        "pmid": "42816942"
+      },
+      {
+        "doi": "10.1523/JNEUROSCI.0592-21.2021",
+        "pmid": "34853084"
+      },
+      {
+        "doi": "10.1111/psyp.70310",
+        "pmid": "42126024"
+      },
+      {
+        "doi": "10.1162/08997660252741149",
+        "pmid": "11802915"
+      }
+    ],
+    "platforms_accessed": [
+      "PubMed",
+      "PMC",
+      "Wiley"
+    ],
+    "methodology": {
+      "citation": "Brown et al., Neural Comput, 2002 Feb",
+      "doi": "10.1162/08997660252741149",
+      "pmid": "11802915",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11802915/",
+      "access": "abstract",
+      "population": "animal neural spike train examples, not cardiac validation",
+      "finding": "Conditional-intensity time rescaling can diagnose point-process fit."
+    },
+    "dedup": "all five DOIs absent from prior checkpoint; Adams treated as related analysis rather than independent replication",
+    "raw_data_reanalysis": false
+  },
+  "evidence": [
+    {
+      "id": "BKM-E0018",
+      "citation": "Palmer et al., Psychophysiology, 2026-06-25",
+      "doi": "10.1111/psyp.70346",
+      "pmid": "42345380",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13296266/",
+      "access": "full text methods/results",
+      "type": "pooled human psychophysics secondary analysis",
+      "n": 526,
+      "n_initial": 657,
+      "comparator": "simulated chance distributions; fixed-delay versus cycle-phase scoring",
+      "measurement": "smartphone PPG phase adjustment; circular consistency",
+      "effect": {
+        "above_chance": 76,
+        "phase_only": 16,
+        "delay_only": 15,
+        "both": 45,
+        "phase_only_fraction_of_classified": 0.21052631578947367,
+        "unit": "people/fraction"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "pooled convenience samples and exclusions",
+        "PPG pulse arrival delay and device timing",
+        "classification conditional on statistical model",
+        "phase consistency not direct proof of event-by-event conscious sensing"
+      ],
+      "data_access": "individual raw data by reasonable request",
+      "finding": "Some responses track fractional cycle phase rather than absolute delay; fixed-latency measurement may misclassify these cases."
+    },
+    {
+      "id": "BKM-E0019",
+      "citation": "Hodgetts et al., Psychophysiology, 2026-09-30",
+      "doi": "10.1111/psyp.70415",
+      "pmid": "42816942",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1111/psyp.70415",
+      "access": "full text methods/results",
+      "type": "within-person human method demonstration, new laboratory cohort",
+      "n": 91,
+      "n_analyzed": 84,
+      "comparator": "exteroceptive vibration task, participant-conditioned Monte Carlo null; eight classification variants",
+      "measurement": "ECG R-wave (2500 Hz), relative delay choices, circular resultant",
+      "effect": {
+        "any_of_eight": 14,
+        "all_eight": 10,
+        "phase_only_unweighted_observed": 1,
+        "delay_only_unweighted_observed": 1,
+        "both_unweighted_observed": 11,
+        "denominator": 84,
+        "anticipated_minus_observed_median_ms": "<5",
+        "unit": "people/ms"
+      },
+      "uncertainty": {
+        "comparison_to_Palmer_combined_z": -0.18,
+        "p": 0.86
+      },
+      "confounders": [
+        "exteroceptive screen excludes 7",
+        "multiple analytic routes; familywise error not inferred from per-route 95% null",
+        "tones coupled to ECG create possible informational side channel",
+        "no direct ECG vs PPG equivalence study"
+      ],
+      "data_access": "publisher supplementary summary dataset/code linked; not downloaded or reanalyzed",
+      "finding": "ECG timing enables individual null calibration; agreement across scoring methods is incomplete. Authors explicitly do not claim population prevalence or ECG/PPG equivalence."
+    },
+    {
+      "id": "BKM-E0020",
+      "citation": "Grund et al., J Neurosci, 2022-01-26",
+      "doi": "10.1523/JNEUROSCI.0592-21.2021",
+      "pmid": "34853084",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805629/",
+      "access": "full text methods/results",
+      "type": "human multimodal psychophysics",
+      "n": 41,
+      "comparator": "within-person near-threshold stimulus detection across cardiac/respiratory phases; 33% null trials",
+      "measurement": "ECG, respiration, finger PPG, tactile reports",
+      "effect": {
+        "minimum_detection_window_ms": [
+          250,
+          300
+        ],
+        "respiration_locking_vs_detection_r": -0.38,
+        "respiration_locking_measure": "circular variance",
+        "unit": "ms and correlation"
+      },
+      "uncertainty": {
+        "time_window_ANOVA_p": 0.007,
+        "posthoc_FDR_p": 0.038,
+        "respiration_correlation_p": 0.013
+      },
+      "confounders": [
+        "respiratory sinus arrhythmia",
+        "task expectation",
+        "cardiac phase not randomized in this analysis",
+        "sensory decision and motor effects"
+      ],
+      "data_access": "physiology data on request; analysis code at https://github.com/grundm/respirationCA (linked, not inspected)",
+      "finding": "Cardiac and respiratory timing co-vary with perception and behavior without demonstrating intentional cardiac event readout."
+    },
+    {
+      "id": "BKM-E0021",
+      "citation": "Adams and Palmer et al., Psychophysiology, 2026-05-13",
+      "doi": "10.1111/psyp.70310",
+      "pmid": "42126024",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13170068/",
+      "access": "full text methods/results",
+      "type": "pooled human data methodological counterevidence; modeled misclassification",
+      "n": 43,
+      "n_pool": 381,
+      "n_classified_overall": 55,
+      "comparator": "individual PAT timing versus standard 2AFC heartbeat detection delays under assumed temporal tolerances",
+      "measurement": "PPG delay consistency; hypothetical correspondence to fixed stimuli",
+      "effect": {
+        "range_pct": [
+          53.5,
+          97.7
+        ],
+        "assumed_precision_ms": [
+          50,
+          100,
+          150
+        ],
+        "unit": "percent of selected delay-based perceivers outside conventional correspondence under modeled conditions"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "selection on PAT classification",
+        "overlapping recruitment sources with Palmer 2026 cannot be ruled out",
+        "model-derived mismatch not directly measured false-negative rate",
+        "assumed tolerances"
+      ],
+      "independence": "not counted as an independent cohort relative to Palmer",
+      "finding": "Fixed synchronous/asynchronous stimulus definitions may miss many selected perceivers; cannot infer actual population false-negative rate."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "H",
+        "type": "past cardiac intervals"
+      },
+      {
+        "id": "A",
+        "type": "respiration/task context"
+      },
+      {
+        "id": "E",
+        "type": "cardiac timing innovation"
+      },
+      {
+        "id": "S",
+        "type": "latent sensory channel"
+      },
+      {
+        "id": "V",
+        "type": "external feedback or cue leakage"
+      },
+      {
+        "id": "P",
+        "type": "rhythm prediction"
+      },
+      {
+        "id": "R",
+        "type": "behavioral report"
+      },
+      {
+        "id": "Y",
+        "type": "ECG reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "H",
+        "to": "P",
+        "sign": "context-dependent",
+        "evidence": "hypothesis; prior BKM-003"
+      },
+      {
+        "from": "A",
+        "to": "Y",
+        "sign": "phase-dependent",
+        "evidence": "BKM-E0020"
+      },
+      {
+        "from": "A",
+        "to": "R",
+        "sign": "phase-dependent",
+        "evidence": "BKM-E0020; tactile report not cardiac readout"
+      },
+      {
+        "from": "E",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "model definition"
+      },
+      {
+        "from": "E",
+        "to": "S",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "S",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "E",
+        "to": "V",
+        "sign": "unknown",
+        "evidence": "possible task cue; not established as actual leakage"
+      },
+      {
+        "from": "V",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "P",
+        "to": "R",
+        "sign": "+",
+        "evidence": "model assumption"
+      }
+    ]
+  },
+  "control_assessment": {
+    "measurability": "ECG time reference and PPG/respiration measured in relevant studies",
+    "modulation": "not tested as voluntary cardiac actuation",
+    "causal_effect": "not established for sensory channel",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not established",
+    "generalization": "not established; delay vs phase heterogeneity and selected cohorts"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0005",
+    "type": "conditional residual identity and observational-equivalence counterexample; standard projection principles applied to BKM; no originality claim",
+    "state_model": "x=(cardiac timing state, respiratory context, sensory state, prediction state); dx/dt=F(x,u,v,w;theta), y=H_ECG(x)+epsilon, report R=H_report(x,v)+eta. Discrete illustrative interval model: J_i=800+0.7(J_{i-1}-800)+35 A_i+E_i; all intervals in ms; A_i dimensionless, E_i bounded independent.",
+    "assumptions": [
+      "C contains past intervals and measured pre-event context, not future events or descendants of the target event",
+      "J_i=m(C_i)+E_i; E[E_i|C_i]=0",
+      "R_i=g(C_i)+beta E_i+eta_i; E[eta_i E_i|C_i]=0 and E[eta_i|C_i]=0",
+      "reference timing measured without error for the identity",
+      "report evaluated only after target event; motor latency and causal ordering independently validated in real data"
+    ],
+    "derivation": [
+      "Residualize J and R against C: e=J-E[J|C], r=R-E[R|C]. Under model, e=E and r=beta E+eta; Cov(e,r)=beta Var(E).",
+      "If Var(E)>0 and errors orthogonal, beta=Cov(e,r)/Var(e). Without innovations (Var(E)=0) beta cannot be identified.",
+      "Raw correlation may be high even when beta=0 because m(C) and g(C) co-vary. Held-out improvement from adding e measures additional timing information under model, not anatomical origin.",
+      "Model A: R=g(C)+beta E+eta via internal sensing. Model B: R=g(C)+beta E+eta via external cue carrying E. Identical joint distribution of observables by construction; no observational statistic distinguishes these pathways.",
+      "With a valid continuous conditional distribution F(J|C), probability-integral transform U=F(J|C) is conditionally uniform. For real point processes use validated conditional intensity/time rescaling and preserve refractory/history/context structure in surrogate nulls; not uniform shuffling. Cross-fit nuisance models by session and use appropriate dependence-aware uncertainty."
+    ],
+    "simulation": {
+      "executed": true,
+      "language": "Python NumPy",
+      "code": "import numpy as np\nrng=np.random.default_rng(20261204)\nn=12000\na=rng.uniform(-1,1,n)\ne=rng.uniform(-30,30,n)\neta=rng.normal(0,12,n)\nr=np.zeros(n+1);r[0]=800\nfor i in range(n):\n    r[i+1]=800+.7*(r[i]-800)+35*a[i]+e[i]\nh=r[:-1]-800\nz=r[1:]-800\nX=np.column_stack([np.ones(n),h,a])\nrows=[]\nfor name,y in [('prediction_only',.7*h+35*a+eta),('event_read',.7*h+35*a+.8*e+eta),('external_leak',.7*h+35*a+.8*e+eta)]:\n    tr=slice(0,6000);te=slice(6000,None)\n    ez=z-X@np.linalg.lstsq(X[tr],z[tr],rcond=None)[0]\n    ry=y-X@np.linalg.lstsq(X[tr],y[tr],rcond=None)[0]\n    M=np.column_stack([X,ez])\n    p0=X[te]@np.linalg.lstsq(X[tr],y[tr],rcond=None)[0]\n    p1=M[te]@np.linalg.lstsq(M[tr],y[tr],rcond=None)[0]\n    v0=np.mean((y[te]-p0)**2);v1=np.mean((y[te]-p1)**2)\n    rows.append(dict(case=name,raw_r=float(np.corrcoef(z[te],y[te])[0,1]),innovation_r=float(np.corrcoef(ez[te],ry[te])[0,1]),mse0=float(v0),mse1=float(v1),mse_gain=float(1-v1/v0)))\nprint(r.min(),r.max(),rows)",
+      "seed": 20261204,
+      "n": 12000,
+      "train": 6000,
+      "test": 6000,
+      "interval_range_ms": [
+        684.3206408057993,
+        930.4700880160996
+      ],
+      "results": [
+        {
+          "case": "prediction_only",
+          "raw_r": 0.8321215814981323,
+          "innovation_r": 0.0011839532756350772,
+          "mse0": 140.34404367873552,
+          "mse1": 140.38553770038223,
+          "mse_gain": -0.00029565929952601877
+        },
+        {
+          "case": "event_read",
+          "raw_r": 0.9457293584699671,
+          "innovation_r": 0.7615233311322399,
+          "mse0": 333.8613094093023,
+          "mse1": 140.38553770038226,
+          "mse_gain": 0.579509413807892
+        },
+        {
+          "case": "external_leak",
+          "raw_r": 0.9457293584699671,
+          "innovation_r": 0.7615233311322399,
+          "mse0": 333.8613094093023,
+          "mse1": 140.38553770038226,
+          "mse_gain": 0.579509413807892
+        }
+      ],
+      "mse_unit": "ms^2",
+      "expected_event_residual_r": 0.7559289460184546,
+      "biological_fit": false,
+      "limitations": "synthetic bounded autoregression, not real ECG; no inference or significance claimed; exact cue case deliberately identical"
+    },
+    "test_design": "Approved study or public data: compare held-out interval/phase reports against history+respiration+task predictors; preserve contextual autocorrelation in simulated null, verify conditional calibration, separate latency calibration and use a locked analysis. Compare contingent vs masked/noncontingent cues and independently measured somatosensory channels; no risky perturbation. Without cue and common-cause control, claim additional timing information only.",
+    "falsification": "A reproducible held-out gain above a calibrated history-only null contradicts conditional independence; does not identify internal sensory channel. If masking removes gain, cue dependence is supported but not definitive (attention may change). If phase and delay models cannot be distinguished because interval range is too narrow, report nonidentifiability."
+  },
+  "negative_findings": [
+    "Fixed-delay models can misclassify phase responders; related Adams analysis is modeled mismatch not a direct observed false-negative rate.",
+    "Hodgetts found no significant descriptive difference from prior PAT classification proportions (p=.86), not evidence of equivalence.",
+    "Synthetic history-only report has raw r=.832 but residual r=.001; cue leakage reproduces genuine readout exactly."
+  ],
+  "red_team": [
+    "unmeasured common causes can produce residual association",
+    "conditioning on post-event variables can induce bias",
+    "ECG not same as visceral sensation; peripheral pulse is a competing sensory pathway",
+    "multiple classifier selection, convenience sampling, overlap and measurement uncertainty",
+    "no valid evidence for selective actuation or physiological root access"
+  ],
+  "next_frontier": {
+    "id": "F02c",
+    "question": "Which sensory routes carry cardiac timing (visceral afferents vs peripheral somatosensory pulse vs task cue), and what safe observational or approved experimental contrasts can distinguish them?",
+    "search": [
+      "cardiac interoception heart transplant",
+      "somatosensory versus insular pathways",
+      "pulse transit time and heartbeat perception",
+      "cue masking and sensory dissociation"
+    ]
+  },
+  "pending": [
+    "multi-output identifiability and physiological noise",
+    "delayed no-booster retention, intention-to-treat replication",
+    "causal autonomic control",
+    "neurochemical selectivity and proxy limits",
+    "rare voluntary control replications",
+    "bootstrap bibliographic and numerical audit",
+    "independent nuisance calibration and target signature uncertainty",
+    "heartbeat counting bias versus cardiac discrimination",
+    "OSF 58mgx dataset access and independent analysis",
+    "realistic ECG-conditioned event timing null and independent latency calibration",
+    "OSF 9fxn6 and vgeq4 raw data availability",
+    "validate interval innovation method on real ECG and independently calibrated reporting latency",
+    "disentangle visceral, peripheral and external timing channels; overlap audit for pooled PAT papers"
+  ],
+  "limitations": [
+    "No raw ECG or participant data reanalysis, no new biological experiment.",
+    "Supplementary dataset/code links located but not downloaded.",
+    "No proof of selective control, direct visceral sensing or root access.",
+    "Prior records kept unchanged, bibliographic audit still pending."
+  ]
+}
