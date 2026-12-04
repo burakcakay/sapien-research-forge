@@ -1,0 +1,384 @@
+{
+  "schema": "bkm.research.run.v1",
+  "project": "BKM",
+  "run_id": "BKM-013",
+  "date": "2026-12-04",
+  "slot_utc": "20261204T161121Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-012",
+  "previous_path": "BKM/runs/20261204T151121Z-BKM-012.json",
+  "previous_commit": "dc6fa2e761d2224d114569781cf297d27679d458",
+  "frontier": "F02k",
+  "scope": "Receptor occupancy and ligand identifiability; context-specific opioid/nonopioid pathways",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed text",
+    "SAGE publisher indexed text",
+    "Nature publisher abstract",
+    "University of Turin institutional record",
+    "author supplement/table mirrors"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Hirvonen et al. Eur J Nucl Med Mol Imaging 2009",
+      "date": "2009-02",
+      "online": "2008-09-09",
+      "doi": "10.1007/s00259-008-0935-6",
+      "pmid": "18779961",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18779961/",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 8,
+      "control": "within-person repeat scan on same day; arterial and reference tissue models",
+      "measurement": "mu-opioid PET BP_ND and V_T",
+      "unit": "dimensionless BP_ND; percent variability; ICC",
+      "effect": {
+        "BP_ND_variability_percent_upper": 10,
+        "BP_ND_ICC_lower": 0.9,
+        "VT_variability_percent_upper": 6,
+        "VT_ICC_lower": 0.93
+      },
+      "uncertainty": null,
+      "access": "abstract",
+      "confounders": [
+        "small sample",
+        "same-day reliability is not longitudinal validity",
+        "reference tissue and free fraction assumptions"
+      ],
+      "finding": "Repeatability of binding estimates supports proxy measurement, not specificity for endogenous ligand concentration."
+    },
+    {
+      "citation": "Quelch et al. J Cereb Blood Flow Metab 2014",
+      "date": "2014-10",
+      "online": "2014-07-09",
+      "doi": "10.1038/jcbfm.2014.117",
+      "pmid": "25005876",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25005876/",
+      "full_text_url": "https://journals.sagepub.com/doi/10.1038/jcbfm.2014.117",
+      "type": "controlled_animal_and_in_vitro",
+      "species": "rat and in vitro",
+      "n": null,
+      "n_substudy": {
+        "carfentanil_uptake_groups": [
+          4,
+          4,
+          5
+        ],
+        "diprenorphine_uptake_groups": [
+          5,
+          5,
+          4
+        ]
+      },
+      "control": "saline comparison; two radioligands; microscopy and fractionation",
+      "measurement": "tissue:cerebellum uptake ratio, receptor/endosome colocalization, binding in compartment-like buffers",
+      "unit": "dimensionless ratio",
+      "effect": {
+        "hypothalamus_carfentanil_control_mean": 12.3,
+        "hypothalamus_carfentanil_challenge_mean": 5.7,
+        "relative_difference_percent": -53.6585365854,
+        "hypothalamus_diprenorphine_control_mean": 5.3,
+        "hypothalamus_diprenorphine_challenge_mean": 5.7
+      },
+      "uncertainty": {
+        "control_SEM": 5.2,
+        "challenge_SEM": 1.2,
+        "carfentanil_comparison_p_upper": 0.01,
+        "relative_difference_CI": null
+      },
+      "access": "indexed full-text results/table 2; direct PMC reopen blocked",
+      "confounders": [
+        "small animal subgroups",
+        "different tracer selectivity and kinetics",
+        "pharmacological context not voluntary modulation",
+        "ratio not human PET BP_ND"
+      ],
+      "finding": "Agonist-associated receptor internalization and compartment-dependent binding can contribute to signal changes; diprenorphine did not show the same regional decrease. No quantified human mediation."
+    },
+    {
+      "citation": "Guterstam et al. Int J Neuropsychopharmacol 2013",
+      "date": "2013-05",
+      "online": "2012-08-29",
+      "doi": "10.1017/S1461145712000818",
+      "pmid": "22932428",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22932428/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3622172/",
+      "type": "randomized_double_blind_crossover_human",
+      "species": "human",
+      "n": 10,
+      "control": "within-person placebo and baseline",
+      "measurement": "ventral striatal mu-opioid PET BP_ND",
+      "unit": "dimensionless; percent",
+      "effect": {
+        "mean_difference": -0.037,
+        "SD": 0.24
+      },
+      "uncertainty": {
+        "CI95": [
+          -0.186,
+          0.111
+        ],
+        "relative_CI95_percent": [
+          -6.4,
+          3.8
+        ]
+      },
+      "access": "abstract and indexed full-text results",
+      "confounders": [
+        "small male sample",
+        "timing and administration route differ from positive studies",
+        "subjective effects can unblind",
+        "kinetic model assumptions"
+      ],
+      "finding": "No significant binding change versus placebo despite subjective effects; negative for this specific context, not proof of zero opioid release."
+    },
+    {
+      "citation": "Benedetti et al. Nat Med 2011",
+      "date": "2011-10-02",
+      "doi": "10.1038/nm.2435",
+      "pmid": "21963514",
+      "url": "https://www.nature.com/articles/nm.2435",
+      "supplement_crosscheck": "https://www.academia.edu/53662270/Supplemetary_material_for_non_opioid_placebo_analgesia_is_mediated_by_CB1_cannabinoid_receptors_Benedetti_Amanzio_et_al_Nature_Medicine",
+      "institutional_record": "https://iris.unito.it/handle/2318/90053",
+      "type": "controlled_human_conditioning_antagonist",
+      "species": "human",
+      "n": 82,
+      "n_basis": "sum of six assigned groups 12,12,14,15,15,14 in author supplement mirror; primary abstract does not list n",
+      "control": "natural history, antagonist alone, opioid and nonopioid conditioned comparisons with and without CB1 antagonist",
+      "measurement": "experimental pain tolerance",
+      "unit": "time; exact numeric effect not extracted",
+      "effect": null,
+      "uncertainty": null,
+      "access": "publisher abstract and indexed supplement mirror methods",
+      "confounders": [
+        "conditioning and context",
+        "systemic antagonist does not localize pathway",
+        "possible cohort overlap with other Turin work not verified"
+      ],
+      "finding": "CB1 blockade attenuated nonopioid-conditioned analgesia but did not block opioid-conditioned response; context-dependent pathway recruitment, not intentional molecule selection."
+    },
+    {
+      "citation": "Amanzio & Benedetti J Neurosci 1999",
+      "date": "1999-01-01",
+      "doi": "10.1523/JNEUROSCI.19-01-00484.1999",
+      "pmid": "9870976",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9870976/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6782391/",
+      "table_crosscheck": "https://www.researchgate.net/publication/13417422_Neuropharmacological_Dissection_of_Placebo_Analgesia_Expectation-Activated_Opioid_Systems_versus_Conditioning_Activated_Specific_Subsystems",
+      "type": "controlled_human_conditioning",
+      "species": "human",
+      "n": 229,
+      "n_basis": "sum of 12 groups in table 1, indexed mirror; 56+25+16+15+13+14+14+16+17+15+14+14",
+      "control": "expectancy and conditioning contexts; antagonist comparison",
+      "measurement": "pain tolerance",
+      "unit": "minutes",
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract, indexed full text and table mirror; direct PMC reopen blocked",
+      "confounders": [
+        "experimental pain context",
+        "small individual arms",
+        "not a direct replication of 2011",
+        "same research group; cohort independence not proven"
+      ],
+      "finding": "Opioid antagonist sensitivity depended on conditioning context; nonopioid conditioning alone had antagonist-insensitive effects."
+    },
+    {
+      "citation": "Innis et al. J Cereb Blood Flow Metab 2007",
+      "date": "2007-09",
+      "online": "2007-05-09",
+      "doi": "10.1038/sj.jcbfm.9600493",
+      "pmid": "17519979",
+      "url": "https://journals.sagepub.com/doi/10.1038/sj.jcbfm.9600493",
+      "type": "methodological_consensus",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "binding potential definitions",
+      "unit": "BP_ND dimensionless",
+      "effect": null,
+      "uncertainty": null,
+      "access": "indexed full text/table",
+      "confounders": [
+        "model-dependent equilibrium and nondisplaceable uptake assumptions"
+      ],
+      "finding": "BP_ND combines available receptor density, tracer affinity and nondisplaceable free fraction; not a peptide concentration."
+    }
+  ],
+  "new_evidence_count": 5,
+  "new_methodology_count": 1,
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_context",
+      "conditioning_history",
+      "expectancy",
+      "opioid_ligand_vector_L",
+      "CB1_signaling",
+      "receptor_surface_pool_R",
+      "internalization",
+      "affinity_KD",
+      "free_fraction_fND",
+      "tracer_kinetics",
+      "PET_BP",
+      "pain_outcome",
+      "w_arousal"
+    ],
+    "edges": [
+      {
+        "from": "v_context",
+        "to": "expectancy",
+        "sign": "+",
+        "evidence": "Amanzio 1999",
+        "condition": "experimental contextual cue; intent unisolated"
+      },
+      {
+        "from": "conditioning_history",
+        "to": "CB1_signaling",
+        "sign": "context dependent",
+        "evidence": "Benedetti 2011",
+        "condition": "nonopioid conditioning, antagonist evidence; no direct ligand assay"
+      },
+      {
+        "from": "conditioning_history",
+        "to": "opioid_ligand_vector_L",
+        "sign": "hypothesized",
+        "evidence": "Amanzio 1999 antagonist evidence",
+        "condition": "receptor dependence not molecular concentration"
+      },
+      {
+        "from": "opioid_ligand_vector_L",
+        "to": "PET_BP",
+        "sign": "negative in competition model",
+        "evidence": "Innis 2007 plus assumed equilibrium",
+        "condition": "other parameters fixed"
+      },
+      {
+        "from": "internalization",
+        "to": "receptor_surface_pool_R",
+        "sign": "negative",
+        "evidence": "Quelch 2014",
+        "condition": "rat/in vitro, agonist and compartment dependent"
+      },
+      {
+        "from": "receptor_surface_pool_R",
+        "to": "PET_BP",
+        "sign": "+",
+        "evidence": "Innis 2007; Quelch 2014",
+        "condition": "available receptor fraction and kinetics fixed"
+      },
+      {
+        "from": "affinity_KD",
+        "to": "PET_BP",
+        "sign": "negative with increasing KD",
+        "evidence": "Innis 2007",
+        "condition": "fixed receptor availability"
+      },
+      {
+        "from": "free_fraction_fND",
+        "to": "PET_BP",
+        "sign": "+",
+        "evidence": "Innis 2007",
+        "condition": "fixed receptor and affinity"
+      },
+      {
+        "from": "tracer_kinetics",
+        "to": "PET_BP",
+        "sign": "unknown",
+        "evidence": "Hirvonen 2009; model nuisance",
+        "condition": "estimation effects"
+      },
+      {
+        "from": "CB1_signaling",
+        "to": "pain_outcome",
+        "sign": "context-dependent analgesia",
+        "evidence": "Benedetti 2011",
+        "condition": "specific conditioned context; systemic antagonist"
+      },
+      {
+        "from": "w_arousal",
+        "to": "pain_outcome",
+        "sign": "unknown",
+        "evidence": "confounding hypothesis",
+        "condition": "not estimated"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "L_i free endogenous ligand concentrations",
+      "R_j surface receptor pool",
+      "receptor internalized pool",
+      "CB1 and opioid signaling",
+      "pain evaluation"
+    ],
+    "u": "voluntary intent/strategy",
+    "v": "external cues/feedback and conditioning context",
+    "w": "arousal, stimulus, baseline receptor state, motion, blood flow, free fraction, affinity and kinetic model nuisance",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dL/dt=P(u,v,x,w)-D(L); dR/dt=k_rec*(R_total-R)-k_int*phi(L)*R; no fitted parameters",
+    "measurement": "y=H(x)+epsilon; BP_ND=fND*Bavail/KD; simplified model H_j=A_j/(1+sum_i C_ji L_i) with A_j representing precompetition available pool times tracer factors",
+    "access_assessment": {
+      "measurement": "PET proxy repeatability supported; ligand-specific concentration not identified",
+      "modulation": "context-specific analgesia supported",
+      "causal_effect": "antagonist and conditioning contrasts support pathway dependence, not independent voluntary molecular command",
+      "selective_control": "not established; pathway recruitment differs by conditioned context",
+      "bidirectional_control": "not established",
+      "retention_without_feedback": "not established",
+      "generalization": "not established outside studied pain context; animal mechanism not validated quantitatively in humans"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0014",
+    "type": "exact nonidentifiability and conditional recovery using standard competitive binding and linear algebra",
+    "assumptions": "tracer-limit equilibrium, independent single-site competitive binding at each receptor class, nonnegative L and known affinities C_ji=1/K_ji, no allostery or kinetic transients; A_j>0 includes calibrated precompetition receptor pool, tracer affinity and free fraction; no assumption that real tracers satisfy model",
+    "model": "y_j=A_j/(1+(CL)_j), y_j>0. For multiple tracers at same receptor class with common accessible receptor pool and calibrated tracer constants, normalization yields same competition denominator; extra tracers do not generate independent ligand selectivity in this idealization.",
+    "derivation": "For arbitrary L' >=0, set A'_j=y_j*(1+(CL')_j); identical y for all j. Thus unknown unrestricted availability/affinity factors make L nonidentifiable even with many proxies. If A independently calibrated, s_j=A_j/y_j-1=(CL)_j; full column rank C identifies L uniquely. If rank deficient, an interior positive L can be perturbed along ker(C) without changing outputs. Nonnegative boundary solutions may be unique despite rank deficiency. Example C=[[1,2],[2,1]] gives L1=(2*s2-s1)/3, L2=(2*s1-s2)/3; same receptor repeated rows rank 1, incapable of identifying two interior ligand concentrations.",
+    "partial_bound": "Single aggregate S>=0, A in [Amin,Amax], observed y in [ymin,ymax] positive: max(0,Amin/ymax-1)<=S<=Amax/ymin-1, provided feasible. For exact y=0.8 normalized and A in [0.8,1.2], S in [0,0.5], whereas fixed A=1 implies S=0.25. This is dimensionless competitive burden, not concentration.",
+    "test_and_falsification": "In existing supervised or archived data, calibrate A and C independently, test their stability and held-out proxy predictions; reject simplified equilibrium model if validated measurements yield s outside C applied to the nonnegative orthant beyond propagated uncertainty. Rank alone does not guarantee numerical stability; assess singular values and uncertainty. No new clinical protocol or self-experiment.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "executed exact small-integer arithmetic, three finite grids; rational equality by cross multiplication",
+      "code": "let single=0,fail=0,collisions=0,rank=0,rankfail=0,bound=0,boundfail=0;\nfor(let p=1;p<=5;p++)for(let q=1;q<=5;q++)for(let l=0;l<=10;l++){\n const A=p*(1+l),den=q*(1+l);\n single++;if(A*q!==p*den)fail++;\n if(l>0)collisions++;\n}\nfor(let l1=0;l1<=20;l1++)for(let l2=0;l2<=20;l2++){\n const s1=l1+2*l2,s2=2*l1+l2;\n rank++;if(2*s2-s1!==3*l1||2*s1-s2!==3*l2)rankfail++;\n}\nfor(let A=8;A<=12;A++)for(let L=0;L<=20;L++){\n bound++;if(L*A<Math.max(0,8*(10+L)-10*A)||L*A>12*(10+L)-10*A)boundfail++;\n}\nreturn {single,fail,collisions,rank,rankfail,bound,boundfail,total:single+rank+bound};",
+      "output": {
+        "single": 275,
+        "fail": 0,
+        "collisions": 250,
+        "rank": 441,
+        "rankfail": 0,
+        "bound": 105,
+        "boundfail": 0,
+        "total": 821
+      },
+      "limitations": "not a simulation of clinical PET kinetics, not a proof beyond algebra; 250 nonzero-l alternatives counted against l=0, not distinct measured humans"
+    },
+    "novelty": "BKM-specific identifiability and calibration formulation; no general mathematical novelty claim"
+  },
+  "red_team": [
+    "Repeated PET measurements do not establish biological specificity; same-day ICC does not quantify individual change threshold",
+    "Receptor internalization can be downstream of endogenous ligand release rather than independent alternative; effect decomposition not estimated",
+    "Animal uptake ratio not comparable to human BP_ND effect size",
+    "Systemic antagonist effects may include off-target/context interactions; no natural indirect effect identified",
+    "Null PET difference is not proof of zero release; timing, route, sample and measurement sensitivity matter",
+    "Shared arousal and expectancy may influence pain or sensor output",
+    "Historical Turin studies may share investigators and possibly participants; no pooled replication claim",
+    "Publication bias, small samples, reference region validity, motion, affinity changes and nondisplaceable binding uncertainty",
+    "No drug or physiological manipulation instructions; specialist-supervised evidence only"
+  ],
+  "negative_null_findings": [
+    "Guterstam: no significant ventral striatal or other ROI binding change vs placebo; CI retained",
+    "Quelch: regional carfentanil reduction not mirrored by diprenorphine; cannot treat all tracer responses as equivalent",
+    "Benedetti: CB1 antagonist did not block opioid-conditioned response; no universal pathway",
+    "No selective peptide control, absolute concentration, bidirectional control, feedback-free retention or human internalization calibration demonstrated"
+  ],
+  "next_frontier": "F02l",
+  "next_question": "Can temporally resolved ligand and receptor-pool proxies distinguish transient ligand competition from slower receptor trafficking under bounded kinetic uncertainty? Investigate dynamic PET identifiability, tracer kinetic nuisance, and independent molecular assays or published validation datasets, then return to causal conditioning and feedback-free transfer.",
+  "limitations": [
+    "No raw human or animal data reanalysis; no new biological experiment",
+    "Quantitative effect/CI not extracted for two conditioning papers; sample totals from indexed secondary mirrors of author tables/supplement, not independently verified individual-level",
+    "Direct PMC reopen blocked for Quelch and Amanzio; accessible indexed results used",
+    "No registry or raw data repository accessed in this round",
+    "Prior bibliography audit remains open",
+    "Counts are new relative to checkpoint ledger, not complete historical validation",
+    "Nominal slot filename selected from previous record progression; exact execution timestamp not asserted"
+  ]
+}
