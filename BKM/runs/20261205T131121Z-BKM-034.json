@@ -1,0 +1,385 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-034",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-033",
+  "previous_path": "BKM/runs/20261205T121121Z-BKM-033.json",
+  "previous_commit": "856812e305db94919a6f50119be794a5397d320c",
+  "frontier": "F03f",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed article sections",
+    "Nature indexed article metadata",
+    "Dryad README",
+    "NLM Dataset Catalog"
+  ],
+  "source_ledger": [
+    {
+      "id": "BKM-E-IWAMA2022",
+      "citation": "Iwama, Zhang, Ushiba (2022), eNeuro",
+      "date": "2022-11-28",
+      "doi": "10.1523/eneuro.0145-22.2022",
+      "pmid": "36376067",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36376067/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9721308/",
+      "access": "PubMed metadata and indexed PMC methods/results; direct PMC open blocked",
+      "species": "human",
+      "type": "randomized classifier comparison",
+      "n": 21,
+      "comparator": "model-based fixed vs de novo fixed vs adaptive classifier; 7 per group",
+      "measurement": "BCI score regression slope; EEG embedded geometry; angle and target projection",
+      "units": "score slope units not extracted; Cohen d dimensionless",
+      "effect": [
+        {
+          "metric": "score slope model-based",
+          "p": 0.0078,
+          "d": 1.86
+        },
+        {
+          "metric": "score slope adaptive",
+          "p": 0.023,
+          "d": 0.97
+        },
+        {
+          "metric": "score slope de novo",
+          "p": 0.055,
+          "d": 0.74
+        },
+        {
+          "metric": "de novo angle change",
+          "p": 0.016,
+          "d": 1.3
+        },
+        {
+          "metric": "de novo target projection change",
+          "p": 0.078
+        },
+        {
+          "metric": "adaptive target projection and angle change",
+          "p": [
+            0.47,
+            0.82
+          ]
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "small groups",
+        "t-SNE reduced features capture about 20% of target feature variance",
+        "attention and motor strategy",
+        "within-group significance not between-group effect",
+        "decoder adaptation changes behavior without measured cortical change"
+      ],
+      "finding": "Fixed de novo classifier altered measured angle but did not demonstrate group-level score slope significance; adaptive classifier improved score without detected geometric changes."
+    },
+    {
+      "id": "BKM-E-IORDAN2024",
+      "citation": "Iordan et al. (2024), PNAS",
+      "date": "2024-12-03",
+      "doi": "10.1073/pnas.2410445121",
+      "pmid": "39625982",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39625982/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11648923/",
+      "access": "indexed PMC methods/results and PubMed metadata",
+      "species": "human",
+      "type": "within-subject randomized target category, controlled by perpendicular category",
+      "n": 10,
+      "n_recruited": 25,
+      "comparator": "untrained category boundary within participant; no separate sham group",
+      "measurement": "neurofeedback ROI category log likelihood ratio change, behavioral psychometric slope",
+      "units": "LLR dimensionless",
+      "effect": {
+        "trained_minus_control_LLR_change": 0.369,
+        "SEM_reported": 0.154,
+        "t_reported": 2.27,
+        "df": 9,
+        "p": 0.049,
+        "cohen_d_reported": 1.421,
+        "positive_individual": 6,
+        "negative_individual": 4,
+        "trained_LLR_change": 0.234,
+        "trained_p": 0.019,
+        "control_LLR_change": -0.136,
+        "control_p": 0.174
+      },
+      "uncertainty": "SEM and p as reported, no new CI",
+      "confounders": [
+        "15/25 not completed: 2 MRI safety, 8 performance screening, 5 withdrawal",
+        "target category not disclosed",
+        "visual stimulus and reward",
+        "no independent sham",
+        "selected high baseline decoder accuracy"
+      ],
+      "finding": "Target-related neural and perceptual changes after training without explicit awareness of target categories; not evidence of explicit target command or newly reachable absolute neural states."
+    },
+    {
+      "id": "BKM-E-MOHSENI2026",
+      "citation": "Mohseni et al. (2026), PNAS",
+      "date": "2026-05-27",
+      "doi": "10.1073/pnas.2601546123",
+      "pmid": "42201954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42201954/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13229229/",
+      "access": "PubMed abstract and figure captions; full article not assessed",
+      "species": "human",
+      "type": "within-subject visuomotor adaptation with independent dataset validation reported",
+      "n": 32,
+      "n_replication": null,
+      "comparator": "baseline veridical movement, rotation and washout, repeated next day",
+      "measurement": "angular error and fMRI manifold path length/displacement",
+      "units": "degrees for error; embedding units for path length",
+      "effect": {
+        "initial_error_day2_vs_day1_p": "<0.001",
+        "path_length_early_vs_late_epochs_p": "<0.01 for significant comparisons",
+        "day_by_epoch_interaction": "not significant",
+        "individual_initial_error_association": "not significant"
+      },
+      "uncertainty": "figure SEM; numeric effects not extracted",
+      "confounders": [
+        "movement/task error and attention",
+        "correlational neural trajectory changes",
+        "sliding windows overlap",
+        "no manipulation of manifold itself"
+      ],
+      "finding": "Path geometry compressed during early adaptation, relaxed later, repeated next day; better performance is not synonymous with monotonic repertoire enlargement."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 3,
+    "primary_human_publications": 3,
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0
+  },
+  "dataset_access": {
+    "busch_article": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13318486/",
+    "dryad": "https://doi.org/10.5061/dryad.9cnp5hr0w",
+    "source_data_fig3_fig4": "publisher lists XLSX; publisher open failed, container HTTPS DNS failed; not downloaded",
+    "session_tracker": "README schema includes order, exclusion flags, simulated flag; actual CSV not accessed; counterbalance IDs placeholder persists",
+    "trial_events": "README describes trial IDs, start/end TR, success, condition and BrainControl, not actual completeness",
+    "normalization": "past-only voxel running mean/SD initialized with first ten volumes, fixed encoder and projection afterwards; raw preprocessing chain is history-dependent",
+    "raw_reanalysis": false
+  },
+  "published_aggregate_reanalysis": {
+    "busch_existing_source_not_counted_new": {
+      "n": 18,
+      "braincontrol_change": {
+        "IM": [
+          49.33,
+          45.33,
+          55.33
+        ],
+        "WMP": [
+          16.67,
+          7.78,
+          25.56
+        ],
+        "OMP": [
+          -0.67,
+          -6.67,
+          5.78
+        ]
+      },
+      "PEV_change": {
+        "IM": [
+          1.06,
+          0.35,
+          1.72
+        ],
+        "WMP": [
+          0.71,
+          0.01,
+          1.49
+        ],
+        "OMP": [
+          -0.45,
+          -1.36,
+          0.39
+        ]
+      },
+      "units": "BrainControl score and percentage points of explained variance; arrays mean, published 95% CI lower and upper",
+      "note": "OMP nonsignificance does not certify zero; null simulations n=20 reported by authors, not reproduced"
+    },
+    "iordan_completion_fraction": 0.4,
+    "iordan_positive_fraction_completers": 0.6,
+    "iordan_positive_fraction_all_recruited_bounds": [
+      0.24,
+      0.84
+    ],
+    "bounds_caution": "Pure arithmetic if all 15 unknown treated binary; not ITT efficacy or applicable target population; some were ineligible and untrained."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/mental action"
+      },
+      {
+        "id": "x",
+        "type": "latent neural state"
+      },
+      {
+        "id": "r",
+        "type": "aligned pre-normalization BOLD proxy"
+      },
+      {
+        "id": "m_s",
+        "type": "running normalization state"
+      },
+      {
+        "id": "z",
+        "type": "normalized proxy"
+      },
+      {
+        "id": "d",
+        "type": "fixed encoder and projection"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "k",
+        "type": "learned policy"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": null,
+        "evidence": "hypothesis, not isolated by EEG/BOLD"
+      },
+      {
+        "from": "x",
+        "to": "r",
+        "sign": null,
+        "evidence": "BOLD proxy, hemodynamic confounds"
+      },
+      {
+        "from": "r",
+        "to": "m_s",
+        "sign": null,
+        "evidence": "Busch preprocessing, prior samples only"
+      },
+      {
+        "from": "r",
+        "to": "z",
+        "sign": "+",
+        "conditions": "scalar fixed mean and positive scale"
+      },
+      {
+        "from": "m_s",
+        "to": "z",
+        "sign": null,
+        "evidence": "deterministic transformation"
+      },
+      {
+        "from": "z",
+        "to": "d",
+        "sign": null,
+        "evidence": "Busch fixed nonlinear encoder"
+      },
+      {
+        "from": "d",
+        "to": "v",
+        "sign": null,
+        "evidence": "BCI design"
+      },
+      {
+        "from": "v",
+        "to": "k",
+        "sign": null,
+        "evidence": "Iwama group results, causal path not isolated"
+      },
+      {
+        "from": "k",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "r",
+        "sign": null,
+        "evidence": "motion, vascular, sensor confounds"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta), dk/dt=G(k,u,v,w;theta); y=H(x)+epsilon",
+    "discrete": "r_t=H(x_t)+epsilon_t; m_t=mean(r_1,...,r_(t-1)); s_t=SD(r_1,...,r_(t-1))>0; z_t=(r_t-m_t)/s_t; d_t=f(z_t); v_t=V(d_t)",
+    "scope": "r is a measured proxy, not molecular state"
+  },
+  "control_assessment": {
+    "measurement": "EEG/BOLD measurable proxy, not direct state",
+    "modulation": "supported in selected task contexts",
+    "causal_effect": "assigned decoder/category effects plausible; no target-specific direct actuator identified",
+    "selective_control": "not established for absolute latent state or autonomous organs",
+    "bidirectional": "not assessed",
+    "feedback_free_retention": "behavioral posttest and day-2 relearning are not delayed command-specific no-feedback retention",
+    "generalization": "not established across physiological outputs; selected cohorts and tasks"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0035",
+    "type": "structural counterexample and elementary affine invariance; not novel general theorem",
+    "assumptions": "scalar aligned raw proxy r, history-dependent mean and strictly positive population SD, fixed decoder identity (special case), arbitrary reachable r in {-1,+1}; histories contain both values; same time budget and raw support",
+    "derivation": [
+      "For history of n samples, S=sum(r), Q=sum(r^2), V=nQ-S^2; z=(n*r-S)/sqrt(V).",
+      "Under per-run r'=a*r+b with a>0, S'=aS+nb, V'=a^2 V, so z'=z for every nondegenerate history. Thus identical normalized trajectories and decoder output do not identify absolute raw reachability.",
+      "Conversely for unchanged raw support {-1,1}, balanced history gives mean 0, SD 1, z(+1)=1; nine -1 and one +1 give mean -0.8, SD 0.6, z(+1)=3, z(-1)=-1/3. Apparent normalized range width increases from 2 to 10/3 without raw change.",
+      "For vector normalized proxy z=diag(s)^(-1)(r-m), a frozen L-Lipschitz decoder f satisfies |f(z1)-f(z0)| <= L ||diag(s1)^(-1)(r-m1)-diag(s0)^(-1)(r-m0)|| for the same r. An independent bound on this term can exclude calibration-only explanations if measured difference exceeds it, assuming remaining measurement error bounded; no L or raw calibration is estimated here.",
+      "If all m,s,z are recorded, r=m+diag(s)z is recoverable in proxy units before clipping/loss. Fixed end-to-end calibration plus independently measured baseline outer envelope is required for absolute proxy range expansion; even then latent biological reachability not established."
+    ],
+    "falsifier": "For normalization-only hypothesis, a held-out difference in fixed-calibration raw proxy exceeding independently calibrated drift/error bounds rejects this specific explanation; test matched command, initial state, budget, cue and feedback. Compare both frozen and running preprocessing, preserve all trials and subject-level simultaneous uncertainty.",
+    "limitations": "Not evidence Busch result is an artifact. Authors used realistic null simulations and counterbalanced perturbation order; own synthetic model not calibrated to their nonlinear decoder. Running normalization is causal but not invariant. Affine transformation may represent measurement drift or physical change; raw proxy is still BOLD, not neuron state.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){\n let histories=0,cases=0,apparent=0,rawViolations=0,affineCases=0,affineViolations=0,widthExpanded=0;\n const sum=a=>a.reduce((s,x)=>s+x,0);\n const stats=a=>{const n=a.length,S=sum(a),Q=sum(a.map(x=>x*x));return [n,S,n*Q-S*S]};\n for(let mask=1;mask<1023;mask++){\n  const h=Array.from({length:10},(_,i)=>(mask>>i)&1?1:-1);\n  const [n,S,V]=stats(h);histories++;\n  if(4*n*n>4*V)widthExpanded++;\n  for(const x of [-1,1]){\n   cases++;const N=n*x-S;\n   if(N*N>V && Math.sign(N)===x)apparent++;\n   if(x!==-1&&x!==1)rawViolations++;\n   for(const a of [1,2,3,4])for(const b of [-2,-1,0,1,2]){\n    const [nn,SS,VV]=stats(h.map(t=>a*t+b)),NN=nn*(a*x+b)-SS;\n    affineCases++;if(NN!==a*N||VV!==a*a*V)affineViolations++;\n   }\n  }\n }\n return {histories,cases,apparent,rawViolations,widthExpanded,affineCases,affineViolations,example:{balanced_z:1,rare_positive_z:3,balanced_width:2,rare_positive_width:10/3}};\n} \\nconsole.log(test());",
+      "output": {
+        "histories": 1022,
+        "cases": 2044,
+        "apparent": 770,
+        "rawViolations": 0,
+        "widthExpanded": 770,
+        "affineCases": 40880,
+        "affineViolations": 0,
+        "example": {
+          "balanced_z": 1,
+          "rare_positive_z": 3,
+          "balanced_width": 2,
+          "rare_positive_width": 3.3333333333333335
+        }
+      },
+      "method": "enumerated all 10-bit nonconstant histories, two raw endpoints, 20 positive affine transforms per endpoint; integer comparisons avoid square-root floating error; balanced baseline z=±1",
+      "interpretation": "counts are exhaustive for selected synthetic universe, not physiological rates"
+    }
+  },
+  "red_team": [
+    "No evidence of new direct autonomic actuator; do not extrapolate BCI to immune/endocrine control.",
+    "Running normalization artifact is a structural possibility, not demonstrated in Busch data; published null simulations reduce pipeline-only explanations for their tested process.",
+    "Population mean vs individual reachability, selection, small n, post hoc geometry, BOLD/EEG proxy, common arousal and vascular effects, missing trial logs and publication bias.",
+    "No claim of full biological admin access; no clinical or self-experiment instructions.",
+    "Historical ledger contains unresolved bibliographic issues; new DOI/PMID pairs checked against checkpoint, not full historical audit."
+  ],
+  "negative_null_findings": [
+    "Iwama de novo score slope p=0.055 and target projection p=0.078, adaptive geometry null despite score improvement.",
+    "Iordan four of ten negative individual LLR differences; high screening loss; control change nonsignificant.",
+    "Mohseni day-by-epoch null and individual early error association null.",
+    "Busch OMP score and PEV intervals include zero; no equivalence threshold; XLSX and raw data not obtained.",
+    "No independently calibrated physical expansion or selective/bidirectional autonomic control or delayed feedback-free retention."
+  ],
+  "new_frontier": "F03g",
+  "next_question": "Can a fixed end-to-end calibrated physiological proxy, with matched baseline and post-training command probes and independent calibration logs, show a reproducible increase in target-specific response beyond normalization drift? Prioritize smaller accessible trial-level datasets and compare frozen vs running normalization under identical held-out trials; audit Busch source spreadsheets if available.",
+  "decisions": [
+    "Selected running normalization as concrete new mechanism from previous source audit, and synthetic binary history grid.",
+    "Used published aggregate data only; did not claim raw reanalysis or infer unobserved parameters.",
+    "No directory listing available through file fetch; checked expected path and branch head; alternate filename duplicate not fully excluded."
+  ]
+}
