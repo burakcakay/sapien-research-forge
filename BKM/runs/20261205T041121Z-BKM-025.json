@@ -1,0 +1,397 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-025",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-024",
+  "previous_path": "BKM/runs/20261205T031121Z-BKM-024.json",
+  "previous_commit": "767adc10108ae54714770ae168c19903cd30b234",
+  "frontier": "F02w",
+  "scope": "Held-out-subject observational sensor bridge transport across baseline/stress; not causal intervention.",
+  "source_platforms": [
+    "PMC",
+    "PubMed indexed abstracts",
+    "ACM",
+    "university archive metadata",
+    "arXiv abstract",
+    "GitHub public processed data"
+  ],
+  "source_ledger": [
+    {
+      "population_type": "human",
+      "effect_uncertainty": {
+        "reported_95_CI": [
+          0.05,
+          0.86
+        ]
+      },
+      "pmid": "31304344",
+      "control_group": "majority-class prediction comparator; no randomized group",
+      "authors": "Smets et al.",
+      "date": "2018-12-12",
+      "doi": "10.1038/s41746-018-0074-9",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6550211/",
+      "access": "full-text methods/results",
+      "study_type": "observational ambulatory",
+      "n": 1002,
+      "n_analysis": 568,
+      "measurement": "subject-wise stress classification from ECG, skin conductance, skin temperature and context",
+      "unit": "dimensionless weighted F1",
+      "effect": {
+        "F1": 0.43,
+        "majority_baseline": 0.36
+      },
+      "confounders": [
+        "self-report labels",
+        "class imbalance",
+        "complete-case and low-motion selection",
+        "office worker population"
+      ],
+      "finding": "Weak population transfer despite large cohort and heterogeneous physiological dynamic range."
+    },
+    {
+      "population_type": "human",
+      "effect_uncertainty": null,
+      "pmid": "32210441",
+      "control_group": "within-person self-reported nonstress periods",
+      "authors": "Pakhomov et al.",
+      "date": "2020-03-25",
+      "doi": "10.1371/journal.pone.0229942",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32210441/",
+      "access": "indexed abstract; direct open blocked",
+      "study_type": "observational repeated measures",
+      "n": 18,
+      "measurement": "Fitbit optical heart rate; mixed effects",
+      "unit": "beats/min",
+      "effect": {
+        "exam_vs_baseline": 8.9,
+        "nonexam_stress_vs_baseline": 3.2
+      },
+      "confounders": [
+        "self-report",
+        "activity",
+        "time of day",
+        "small student cohort"
+      ],
+      "finding": "Context-dependent cardiac response; not intentional modulation."
+    },
+    {
+      "population_type": "human",
+      "effect_uncertainty": null,
+      "pmid": "32589065",
+      "control_group": "cross-validation comparators; randomized control not reported in abstract",
+      "authors": "Han et al.",
+      "date": "2020-06-26",
+      "doi": "10.1080/03091902.2020.1759707",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32589065/",
+      "access": "abstract and metadata",
+      "study_type": "controlled stress assessment plus everyday evaluation",
+      "n": 17,
+      "n_everyday": null,
+      "measurement": "stress classification using ECG, PPG, GSR",
+      "unit": "percent accuracy",
+      "effect": {
+        "tenfold": 94.55,
+        "subjectwise": 85.71,
+        "everyday": 81.82
+      },
+      "confounders": [
+        "motion artifacts",
+        "evaluation schemes differ",
+        "small sample"
+      ],
+      "finding": "Accuracy decreases under subject-wise and everyday evaluation; no causal control claim."
+    },
+    {
+      "population_type": "human",
+      "effect_uncertainty": null,
+      "pmid": null,
+      "control_group": "cross-dataset training/testing contrasts",
+      "authors": "Prajod, Mahesh, André",
+      "date": "2024-11-04",
+      "doi": "10.1145/3678957.3685738",
+      "url": "https://doi.org/10.1145/3678957.3685738",
+      "access": "publisher abstract and university archive metadata; arXiv abstract same study",
+      "study_type": "secondary cross-dataset evaluation",
+      "n": null,
+      "n_datasets": 4,
+      "measurement": "HRV-based stress classifier generalizability",
+      "unit": null,
+      "effect": null,
+      "confounders": [
+        "dataset label definitions",
+        "stressor type confounded with protocol",
+        "cohort overlap with previously catalogued WESAD"
+      ],
+      "finding": "Transfer depended particularly on stressor type; no new independent participant cohort."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_cohorts": 3,
+    "secondary_cross_dataset": 1,
+    "new_voluntary_control_trials": 0
+  },
+  "independence": "Three separate primary teams; Prajod reuses WESAD and is not an additional independent cohort. WESAD analysis reuses previously catalogued original dataset DOI.",
+  "dataset_access": {
+    "original": "https://doi.org/10.1145/3242969.3242985",
+    "derived": "https://github.com/Dharani-SK/Stress_Classification_WESAD/blob/main/data/processed/wesad_wrist_features_all.csv",
+    "blob_sha": "d8fc329ceff3351be7efc0e8616db0128e1e473d",
+    "format": "third-party 30 s feature CSV, not raw waveform",
+    "rows": 1795,
+    "participants": 15,
+    "license_note": "Only original aggregate analysis stored; no participant rows or IDs exported. Source provenance and preprocessing not independently validated.",
+    "physionet": "Metadata only, raw CSV not obtained in this run."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "c",
+        "type": "task_context"
+      },
+      {
+        "id": "a",
+        "type": "latent_autonomic_state"
+      },
+      {
+        "id": "m",
+        "type": "motion_and_artifact"
+      },
+      {
+        "id": "y",
+        "type": "skin_conductance"
+      },
+      {
+        "id": "z",
+        "type": "auxiliary_features"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "c",
+        "to": "a",
+        "sign": "context dependent",
+        "evidence": "Smets/Pakhomov/Han; associations",
+        "conditions": "stress vs baseline"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "hypothesized latent pathway",
+        "conditions": "not isolated"
+      },
+      {
+        "from": "a",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "not calibrated"
+      },
+      {
+        "from": "m",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "Han motion artifacts",
+        "conditions": "wearable sensing"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "possible artifact",
+        "conditions": "not tested causally"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not identified in dataset",
+        "conditions": "not measured"
+      },
+      {
+        "from": "v",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not manipulated",
+        "conditions": "no feedback trial"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta_c), x=(latent autonomic state, motion, other physiological states), w includes context/temperature and unmeasured nuisance",
+    "measurement": "y=H_c(x)+epsilon; z=G_c(x)+nu; y observed as window EDA_mean; z=(BVP_peak_count,TEMP_mean,ACC_VM_std)",
+    "status": "hypothetical state-space notation, no fitted differential dynamics"
+  },
+  "control_assessment": {
+    "measurement": "observed derived features",
+    "modulation": "task-associated only",
+    "causal_effect": "not identified",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "negative descriptive result for particular bridge"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0026",
+    "type": "applied linear prediction and nonidentifiability counterexample; not novel general theorem",
+    "assumptions": "For diagnostic model, baseline linear predictor is trained only on other participants. Additive context drift d_c, target effect beta_c and residual noise in an extended measurement model.",
+    "derivation": "Let y_c=q0^T z_c+b0+beta_c+d_c+epsilon_c. With baseline beta_0=0, mean residual contrast Delta=E[r_1]-E[r_0]=E[beta_1]+E[d_1-d_0]+E[epsilon_1-epsilon_0]. If the nuisance drift and mean noise contrasts jointly have independently validated absolute bound B, |E[beta_1]|>=max(0,|Delta|-B). Without B, transformation beta_1'=beta_1+h, d_1'=d_1-h yields identical observations for any h. Held-out baseline predictive performance cannot certify causal transport.",
+    "falsification": "Reject a proposed numerical drift budget only using independently verified beta=0 negative-control contexts and simultaneous uncertainty; without that, residual contrast is a diagnostic not proof of drift or selectivity. Compare held-out macro MAE against intercept only.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript float64",
+      "method": "LOSO 15 folds, equal subject training weights, other-person baseline only, training-only standardization; full plus each feature ablation refitted, intercept-only comparator; motion groups split at training baseline median. Macro means give each held-out subject equal weight.",
+      "code": "function analyze(csv){\nconst lines=csv.trim().split(/\\r?\\n/), h=lines.shift().split(\",\"); const ix=k=>h.indexOf(k);\nconst fields=[\"BVP_peak_count\",\"TEMP_mean\",\"ACC_VM_std\",\"EDA_mean\"]; if(fields.some(k=>ix(k)<0))throw Error(\"schema\");\nconst rows=lines.map(l=>{const a=l.split(\",\");if(a.length!==h.length)throw Error(\"width\");return {id:a[ix(\"subject\")],c:a[ix(\"label_name\")],x:fields.slice(0,3).map(k=>Number(a[ix(k)])),y:Number(a[ix(\"EDA_mean\")]),start:Number(a[ix(\"start_time\")]),end:Number(a[ix(\"end_time\")])}});\nif(rows.some(r=>!Number.isFinite(r.y)||r.x.some(x=>!Number.isFinite(x))||![\"baseline\",\"stress\"].includes(r.c)))throw Error(\"invalid\");\nconst ids=[...new Set(rows.map(r=>r.id))],mean=a=>a.reduce((s,x)=>s+x,0)/a.length,quant=(a,p)=>[...a].sort((x,y)=>x-y)[Math.ceil(p*a.length)-1];\nconst models={constant:[],all:[0,1,2],no_pulse:[1,2],no_temp:[0,2],no_motion:[0,1]};\nfunction fit(train,cols){let ns={};for(const r of train)ns[r.id]=(ns[r.id]||0)+1;let w=train.map(r=>1/ns[r.id]),sw=w.reduce((a,b)=>a+b,0),wm=f=>train.reduce((s,r,i)=>s+w[i]*f(r),0)/sw;\nlet mu=cols.map(j=>wm(r=>r.x[j])),sd=cols.map((j,k)=>Math.sqrt(wm(r=>(r.x[j]-mu[k])**2)));let z=r=>[1,...cols.map((j,k)=>(r.x[j]-mu[k])/sd[k])];let p=cols.length+1,A=Array.from({length:p},()=>Array(p+1).fill(0));\ntrain.forEach((r,i)=>{let v=z(r);for(let j=0;j<p;j++){for(let k=0;k<p;k++)A[j][k]+=w[i]*v[j]*v[k];A[j][p]+=w[i]*v[j]*r.y}});\nfor(let j=0;j<p;j++){let k=j;for(let i=j+1;i<p;i++)if(Math.abs(A[i][j])>Math.abs(A[k][j]))k=i;[A[j],A[k]]=[A[k],A[j]];let d=A[j][j];if(Math.abs(d)<1e-10)throw Error(\"singular\");A[j]=A[j].map(v=>v/d);for(let i=0;i<p;i++)if(i!==j){let t=A[i][j];A[i]=A[i].map((v,k)=>v-t*A[j][k])}}\nlet b=A.map(a=>a[p]);return r=>z(r).reduce((s,v,i)=>s+v*b[i],0)}\nlet folds=[];for(let id of ids){let train=rows.filter(r=>r.id!==id&&r.c===\"baseline\"),test=rows.filter(r=>r.id===id),cut=quant(train.map(r=>r.x[2]),.5),f={};for(let [name,cols] of Object.entries(models)){let pred=fit(train,cols);f[name]={};for(let c of [\"baseline\",\"stress\"]){let rr=test.filter(r=>r.c===c),es=rr.map(r=>r.y-pred(r));f[name][c]={n:rr.length,mae:mean(es.map(Math.abs)),bias:mean(es)};if(name===\"all\")for(let high of [false,true]){let sub=rr.filter(r=>(r.x[2]>cut)===high);f[name][c][high?\"high_motion\":\"low_motion\"]={n:sub.length,mae:sub.length?mean(sub.map(r=>Math.abs(r.y-pred(r)))):null}}}}folds.push(f)}\nlet out={n:ids.length,windows:rows.length,counts:{},models:{},motion:{},diagnostic:{}};\nfor(let c of [\"baseline\",\"stress\"]){out.counts[c]=rows.filter(r=>r.c===c).length;for(let name of Object.keys(models)){out.models[name]??={};let a=folds.map(f=>f[name][c]);out.models[name][c]={macro_mae:mean(a.map(v=>v.mae)),macro_bias:mean(a.map(v=>v.bias)),median_mae:quant(a.map(v=>v.mae),.5),worse_than_constant:folds.filter(f=>f[name][c].mae>f.constant[c].mae).length}}for(let k of [\"high_motion\",\"low_motion\"]){let a=folds.map(f=>f.all[c][k]).filter(v=>v.n);out.motion[c]??={};out.motion[c][k]={subjects:a.length,windows:a.reduce((s,v)=>s+v.n,0),macro_mae:mean(a.map(v=>v.mae))}}}\nout.diagnostic.stress_mae_gt_baseline=folds.filter(f=>f.all.stress.mae>f.all.baseline.mae).length;out.diagnostic.same_subject_residual_shift=mean(folds.map(f=>f.all.stress.bias-f.all.baseline.bias));out.diagnostic.abs_subject_residual_shift=mean(folds.map(f=>Math.abs(f.all.stress.bias-f.all.baseline.bias)));out.diagnostic.window_duration_values=[...new Set(rows.map(r=>Math.round((r.end-r.start)*1000)/1000))];out.diagnostic.within_subject_overlapping_adjacent_pairs=0;for(let id of ids){let a=rows.filter(r=>r.id===id).sort((a,b)=>a.start-b.start);for(let i=1;i<a.length;i++)if(a[i].start<a[i-1].end-1e-6)out.diagnostic.within_subject_overlapping_adjacent_pairs++}return out\n}",
+      "output": {
+        "n": 15,
+        "windows": 1795,
+        "counts": {
+          "baseline": 1151,
+          "stress": 644
+        },
+        "models": {
+          "constant": {
+            "baseline": {
+              "macro_mae": 1.418597913833006,
+              "macro_bias": 8.089825106101973e-15,
+              "median_mae": 1.1115636422164412,
+              "worse_than_constant": 0
+            },
+            "stress": {
+              "macro_mae": 2.5272307404309413,
+              "macro_bias": 2.127177360530998,
+              "median_mae": 1.0606285685963115,
+              "worse_than_constant": 0
+            }
+          },
+          "all": {
+            "baseline": {
+              "macro_mae": 1.4478281664357542,
+              "macro_bias": -0.025892043168502746,
+              "median_mae": 1.1420495944186067,
+              "worse_than_constant": 9
+            },
+            "stress": {
+              "macro_mae": 2.5962604795179103,
+              "macro_bias": 1.9340138180359772,
+              "median_mae": 1.298130028163944,
+              "worse_than_constant": 11
+            }
+          },
+          "no_pulse": {
+            "baseline": {
+              "macro_mae": 1.4053953667821015,
+              "macro_bias": -0.006190904617913478,
+              "median_mae": 1.1376619403458188,
+              "worse_than_constant": 9
+            },
+            "stress": {
+              "macro_mae": 2.629324019118387,
+              "macro_bias": 2.013104006706411,
+              "median_mae": 1.3329149481791422,
+              "worse_than_constant": 11
+            }
+          },
+          "no_temp": {
+            "baseline": {
+              "macro_mae": 1.492577649893543,
+              "macro_bias": -0.0025194737774063614,
+              "median_mae": 1.1733001821757503,
+              "worse_than_constant": 9
+            },
+            "stress": {
+              "macro_mae": 2.548675165966259,
+              "macro_bias": 1.7030906283735285,
+              "median_mae": 1.4508658382938986,
+              "worse_than_constant": 7
+            }
+          },
+          "no_motion": {
+            "baseline": {
+              "macro_mae": 1.4262748549546704,
+              "macro_bias": -0.035752545440773574,
+              "median_mae": 1.1718806217930222,
+              "worse_than_constant": 8
+            },
+            "stress": {
+              "macro_mae": 2.5543403032586642,
+              "macro_bias": 2.04943119780067,
+              "median_mae": 1.097889822228698,
+              "worse_than_constant": 10
+            }
+          }
+        },
+        "motion": {
+          "baseline": {
+            "high_motion": {
+              "subjects": 15,
+              "windows": 578,
+              "macro_mae": 1.6042482283533173
+            },
+            "low_motion": {
+              "subjects": 15,
+              "windows": 573,
+              "macro_mae": 1.2670763933685765
+            }
+          },
+          "stress": {
+            "high_motion": {
+              "subjects": 15,
+              "windows": 393,
+              "macro_mae": 2.5429924757511833
+            },
+            "low_motion": {
+              "subjects": 15,
+              "windows": 251,
+              "macro_mae": 2.7429243456318706
+            }
+          }
+        },
+        "diagnostic": {
+          "stress_mae_gt_baseline": 11,
+          "same_subject_residual_shift": 1.95990586120448,
+          "abs_subject_residual_shift": 2.1854873014368734,
+          "window_duration_values": [
+            30
+          ],
+          "within_subject_overlapping_adjacent_pairs": 1765
+        }
+      },
+      "uncertainty": "descriptive only; no independent window inference or confidence interval; overlapping windows and only 15 clusters",
+      "units": "EDA source feature units nominally microsiemens, independently unverified; all error metrics in original CSV EDA_mean units",
+      "note": "Feature ablation is simulated loss with refit, not actual sensor outage."
+    }
+  },
+  "red_team": [
+    "No randomized target, no direct biological access inference; residual mixes target/context/motion/measurement drift.",
+    "Third-party processed feature provenance, waveform accuracy, units and preprocessing leakage not independently audited.",
+    "Overlapping windows not independent; no confidence intervals or preregistration. All model choices exploratory.",
+    "Small cohort, stress label task-defined, unknown ambient temperature, respiration and order effects, common arousal, selection and publication bias.",
+    "Motion split not causal and sensor removal simulated; no actual dropout test. No raw waveform replication.",
+    "No risky physical intervention; clinical research requires supervised protocols."
+  ],
+  "negative_null_findings": [
+    "All-feature model worse than constant comparator in macro MAE both contexts; not universal impossibility.",
+    "No new intentional selective control, bidirectional control or retention evidence.",
+    "No independent physiological negative control proving drift budget; no raw waveform analysis."
+  ],
+  "next_frontier": "F02x",
+  "next_question": "Can individual baseline-only calibration on non-overlapping time blocks beat population intercept and estimate a held-out nuisance envelope in a genuine negative-control context? Use separate baseline calibration and validation, block-level or subject-level uncertainty; verify raw source provenance and distinguish task response from drift.",
+  "limitations": [
+    "Exact slot path checked, directory listing not available in current connector; alternate filename duplicate not exhaustively checked.",
+    "Date label taken from next hourly sequence.",
+    "No confidence intervals for exploratory reanalysis, no clinical use. No original raw waveforms.",
+    "Historical bibliography remains unaudited."
+  ]
+}
