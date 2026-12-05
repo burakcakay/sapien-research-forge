@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-022",
-  "last_path": "BKM/runs/20261205T011121Z-BKM-022.json",
-  "last_commit": "5cfef2e72676c7ff88f646593e91718df7f01a5e",
+  "last_run": "BKM-023",
+  "last_path": "BKM/runs/20261205T021121Z-BKM-023.json",
+  "last_commit": "e3c2e6a6291cd8ddf8a31b71590fec1ccd8b6230",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -109,9 +109,14 @@
     "10.1016/j.jpain.2018.04.012",
     "10.1007/s10484-024-09674-x",
     "10.1038/s41598-026-53333-6",
-    "10.1177/0962280216666111"
+    "10.1177/0962280216666111",
+    "10.1093/ije/dyx213",
+    "10.1186/s12874-022-01687-6",
+    "10.1093/biomet/asae064",
+    "10.1257/aer.20240636",
+    "10.1186/s12916-026-05260-6"
   ],
-  "next_frontier": "F02u",
+  "next_frontier": "F02v",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -163,7 +168,9 @@
     "F02r: causal lag cancellation may preserve transients despite static blindness but unknown baseline at unit leakage is unidentifiable; validate delay and gain transport with independent synchronized data; distinguish mediated and direct estimands; no new retention evidence.",
     "F02s: variable-lag interval recursion is a sound outer enclosure only under independently joint-calibrated bounds; mediator versus confounder observational equivalence remains; preserve total effect separately; validate on held-out synchronized data; Hoeppli public preprocessing code not executed.",
     "F02t: separate randomized assignment total effect from mediator-relative direct/indirect effect; bounded exclusion IV intersection requires independent off-target bounds, nonzero first stages, common slope and simultaneous uncertainty. No physical intervention or raw human analysis.",
-    "Preserve Rhudy NFR facilitation and conditioning-only null; Jung performance association is postassignment, original assignment emotion contrast null; Suminska resting HRV null and retrospective registration. Audit cohort overlap and registry; no new retention."
+    "Preserve Rhudy NFR facilitation and conditioning-only null; Jung performance association is postassignment, original assignment emotion contrast null; Suminska resting HRV null and retrospective registration. Audit cohort overlap and registry; no new retention.",
+    "F02u: negative-control bridge e=gamma*n+r must be independently bounded and transported; zero control does not rule out hidden path. Weak first stage can yield unbounded sets; use simultaneous coverage and common-parameter feasibility.",
+    "Preserve Sanderson measurement error, Hwang inconsistent bias correction, Danieli functional-form falsification, Zhang window dependence. No new physiological intervention or retention evidence; return to synchronized datasets."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -269,23 +276,24 @@
     "29758356",
     "39516353",
     "42156977",
-    "27647810"
+    "27647810",
+    "29088358",
+    "35896966",
+    "40046718"
   ],
-  "next_question": "Can independently calibrated negative-control outcomes bound exclusion violations without assuming transport of mediator slopes? Develop joint feasibility and weak-instrument diagnostics with simultaneous sampling uncertainty.",
+  "next_question": "Can independently measured multi-channel negative controls span all relevant off-target directions, with bounded residuals and held-out context transport? Derive a rank/conditioning certificate and return to real synchronized physiology datasets.",
   "last_delta": {
-    "human_papers": 3,
-    "methodological_papers": 1,
-    "animal_papers": 0,
+    "distinct_publications": 5,
+    "methodological": 4,
+    "observational_primary": 1,
+    "physiology_trials": 0,
     "math_results": 1,
-    "n": 18000,
-    "viol": 0,
-    "one": 9120,
-    "two": 11600,
-    "strict": 12500,
-    "naive": 9600,
-    "naiveFalseSign": 2400,
-    "zeroTotalOpposing": 1728,
-    "zeroDirectFalse": 0
+    "cases": 42525,
+    "miss": 0,
+    "naiveFalse": 6636,
+    "zeroFirstStage": 8505,
+    "unbounded": 25515,
+    "zeroExcluded": 6648
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
