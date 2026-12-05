@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-032",
-  "last_path": "BKM/runs/20261205T111121Z-BKM-032.json",
-  "last_commit": "e2d55b5362b96bae9d15c6a3376ce72196d1ba0f",
+  "last_run": "BKM-033",
+  "last_path": "BKM/runs/20261205T121121Z-BKM-033.json",
+  "last_commit": "856812e305db94919a6f50119be794a5397d320c",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -150,9 +150,12 @@
     "10.3389/fnrgo.2026.1804143",
     "10.1088/2057-1976/ab872c",
     "10.1186/s12984-025-01598-9",
-    "10.1186/s12984-026-01912-z"
+    "10.1186/s12984-026-01912-z",
+    "10.1038/s41593-026-02311-2",
+    "10.1016/j.neuron.2019.02.012",
+    "10.1038/s41467-026-75435-5"
   ],
-  "next_frontier": "F03e",
+  "next_frontier": "F03f",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -224,7 +227,9 @@
     "F03c: causal feature computation alone does not guarantee causal trial inclusion. Preserve all assigned trial IDs and pre-label predictions; postselection counterexample and fixed-N exact negative-control null verified. Selection and missingness bounds do not identify retained policy.",
     "Bai aggregate Table 1 timely predictions 75/96 and coverage 75/235; Bulea acausal preprocessing risk not measured leakage; Haith low-preparation savings null; Schurger stochastic alternative. OSF swj4c still unavailable; raw EEG reanalysis and all-trial provenance pending.",
     "F03d: worst-cue training-by-target contrast bounds sharp for independent missing cell outcomes, not a causal pathway or retention certificate; add simultaneous subject-level inference and independent nuisance calibration.",
-    "Preserve Trocellier cue-related accuracy gains and missing subject/Lee test-label limits; Power lateralization null; Butet EEG session/ROI nulls and 32 vs 30 denominator; Marcos placebo cluster count 27 vs expected 26 and cognitive transfer null. Public code README inspected, no raw/all-trial logs obtained."
+    "Preserve Trocellier cue-related accuracy gains and missing subject/Lee test-label limits; Power lateralization null; Butet EEG session/ROI nulls and 32 vs 30 denominator; Marcos placebo cluster count 27 vs expected 26 and cognitive transfer null. Public code README inspected, no raw/all-trial logs obtained.",
+    "F03e: equal baseline covariance does not imply equal reachable support; rare-state exclusion requires independently calibrated conditional hit lower bound; flexible automatic rule remains observationally equivalent.",
+    "Busch OMP null and Dryad 38.82 GB metadata only; session-order README placeholder; source spreadsheets and all-trial audit pending. Sakellaridi single participant nonfeasible mapping null; Wang follow-up n=16/31 with online feedback, no feedback-free retention; keep separate metric denominators."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -365,32 +370,37 @@
     "42866011",
     "33438669",
     "40134017",
-    "41742172"
+    "41742172",
+    "42265352",
+    "30853300",
+    "42457692"
   ],
-  "next_question": "Can an independently calibrated multisensor target score, evaluated in novel held-out cue mappings and delayed feedback-free sessions, distinguish target-dependent voluntary modulation from automatic learned cue-rule interactions? Prioritize publicly available cue-independent event tables with all assigned trial IDs; use subject-cluster uncertainty and simultaneous nuisance bounds.",
+  "next_question": "Can held-out fixed-decoder command probes with independently calibrated exploration coverage and simultaneous subject-level uncertainty distinguish rare pre-existing neural patterns from newly reachable patterns, without treating low baseline variance as zero reachability? First inspect Busch Fig. 3/4 source data and Dryad session_tracker/event completeness; model decoder sensitivity and compare matched feedback-free probes.",
   "last_delta": {
-    "distinct_publications": 4,
+    "distinct_publications": 3,
     "primary_human_publications": 3,
-    "secondary_human_publications": 1,
-    "independent_cohort_overlap_audit": "different teams; historical cohort overlap not fully audited",
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
     "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "partial": 6561,
-      "completions": 65536,
+      "cases": 6479,
       "violations": 0,
-      "sharpFailures": 0,
-      "robust": 81,
-      "meanOnly": 496,
-      "fullMeanPositive": 93,
-      "fullMeanNotUniform": 68,
-      "clinical_bounds": {
-        "complete_case_RD": 0.3333333333333333,
-        "lower": 0.25,
-        "upper": 0.375
+      "example": {
+        "p": 0.1,
+        "M": 10,
+        "q": 0.0005,
+        "miss_1000": 0.6064548228400615,
+        "min_n_for_95pct_detection": 5990,
+        "coupling_all_common_1000": 1.7478712517226947e-46
+      },
+      "aggregate": {
+        "solvable_loss_pp": 6.810000000000002,
+        "non_solvable_loss_pp": 38.900000000000006,
+        "extra_loss_pp": 32.09,
+        "wang_followup_fraction": 0.5161290322580645,
+        "wang_joint_followup_fraction": 0.4
       }
     }
   },
