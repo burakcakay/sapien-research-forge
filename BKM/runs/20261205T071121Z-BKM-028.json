@@ -1,0 +1,326 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-028",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T07:11:21Z",
+  "slot_note": "Next sequential scheduled label; not measured execution time.",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-027",
+  "previous_path": "BKM/runs/20261205T061121Z-BKM-027.json",
+  "previous_commit": "e0e7f9188e046352492af1405c7c3f592e569443",
+  "frontier": "F02z",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC indexed discussion",
+    "Springer full-text HTML",
+    "Taylor & Francis abstract",
+    "University of Chicago working paper abstract",
+    "Oxford Academic abstract and indexed introduction",
+    "Zenodo metadata"
+  ],
+  "source_ledger": [
+    {
+      "authors": "Prinsloo et al.",
+      "date": "2013",
+      "doi": "10.1007/s10484-013-9210-0",
+      "pmid": "23435801",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23435801/",
+      "access": "indexed PubMed abstract; direct PubMed view blocked; DOI corroborated by journal index",
+      "study_type": "randomized pilot parallel groups",
+      "population_type": "human",
+      "n": 18,
+      "control_group": "comparative group; healthy men with work stress",
+      "measurement": "HR, RMSSD, HF/LF HRV, respiratory frequency during pre/post cognitive stress",
+      "unit": "RMSSD ms; frequency-domain power unit not extracted",
+      "effect": null,
+      "effect_uncertainty": null,
+      "finding": "Reported short-term carryover after biofeedback, including higher RMSSD during second versus first stress task in intervention group. This within-group contrast does not by itself establish between-group effect.",
+      "confounders": [
+        "small male sample",
+        "respiration and feedback bundled",
+        "repeated task",
+        "no delayed retention evidence",
+        "between-group effect magnitude unavailable"
+      ]
+    },
+    {
+      "authors": "Fonkoue et al.",
+      "date": "2020-08-26",
+      "doi": "10.1152/ajpregu.00079.2020",
+      "pmid": "32847397",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32847397/",
+      "access": "PubMed abstract and indexed PMC discussion; direct PMC blocked",
+      "study_type": "randomized double-masked sham-controlled parallel human trial",
+      "population_type": "human",
+      "n": 25,
+      "control_group": "12 device-guided intervention, 13 sham; veterans with PTSD",
+      "measurement": "muscle sympathetic nerve activity (MSNA), BP, HR, baroreflex sensitivity at rest and mental task",
+      "unit": "MSNA bursts/min and bursts/100 beats; BP mmHg; HR beats/min",
+      "effect": {
+        "MSNA_stress_reactivity_direction": "decrease relative to sham",
+        "burst_frequency_p": 0.012,
+        "burst_incidence_p": 0.008
+      },
+      "effect_uncertainty": null,
+      "finding": "Stress-evoked MSNA reactivity decreased relative to sham, but resting MSNA/BP/HR, baroreflex sensitivity and BP/HR stress reactivity did not show the predicted between-group improvement.",
+      "confounders": [
+        "small clinical population",
+        "respiratory intervention and device cues",
+        "post-training measurement not delayed washout",
+        "multiple outcomes",
+        "cohort overlap with earlier acute study not audited"
+      ]
+    },
+    {
+      "authors": "Srinivasan, Kumar & Sundaram",
+      "date": "2026-11-24",
+      "doi": "10.1007/s10484-026-09816-3",
+      "pmid": "43076992",
+      "url": "https://link.springer.com/article/10.1007/s10484-026-09816-3",
+      "access": "publisher full-text methods/results/limitations and PubMed abstract; registry ID reported, not independently checked",
+      "study_type": "exploratory randomized parallel pilot",
+      "population_type": "human",
+      "n": 30,
+      "control_group": "15 adaptive multimodal feedback, 15 fixed respiratory pacing",
+      "measurement": "resting RMSSD, SDNN, RSA, EDA and perceived stress",
+      "unit": "RMSSD/SDNN ms; other endpoint units not extracted",
+      "effect": {
+        "RMSSD_group_time_F": 12.73,
+        "RMSSD_p": 0.001,
+        "SDNN_F": 24.29,
+        "RSA_F": 50.65,
+        "SDNN_p_reported": "<0.001",
+        "RSA_p_reported": "<0.001"
+      },
+      "effect_uncertainty": null,
+      "registry": "CTRI/2026/04/107535 (reported)",
+      "finding": "Resting HRV changes favored the bundled adaptive intervention; component-specific effects were not identified.",
+      "confounders": [
+        "small pilot",
+        "participants not blinded",
+        "no sham",
+        "individualization and adaptive controller confounded",
+        "no long-term followup",
+        "emotion recognition not independently validated during trial"
+      ]
+    },
+    {
+      "authors": "Bai, Romano & Shaikh",
+      "date": "2021",
+      "doi": "10.1080/01621459.2021.1883437",
+      "pmid": null,
+      "url": "https://doi.org/10.1080/01621459.2021.1883437",
+      "access": "publisher abstract and supplement description; university working paper abstract",
+      "study_type": "mathematical methodology, simulation and empirical illustration",
+      "population_type": "methodological",
+      "n": null,
+      "control_group": null,
+      "measurement": "average treatment effect inference under matched-pair randomization",
+      "unit": null,
+      "effect": null,
+      "effect_uncertainty": null,
+      "finding": "Conventional paired tests may be conservative asymptotically; adjusted standard error and appropriately implemented randomization methods support asymptotically exact inference under stated design assumptions.",
+      "confounders": [
+        "iid population sampling and pairing conditions differ from repeated sessions on one person",
+        "not a general exact weak-null result",
+        "no carryover model in cited abstract"
+      ]
+    },
+    {
+      "authors": "Fogarty",
+      "date": "2022-08-18",
+      "issue_date": "2023-09",
+      "doi": "10.1111/biom.13741",
+      "pmid": "35980014",
+      "url": "https://academic.oup.com/biometrics/article/79/3/2196/7513815",
+      "access": "publisher abstract and indexed introductory methods; PubMed abstract",
+      "study_type": "methodological sensitivity analysis and simulations",
+      "population_type": "methodological",
+      "n": null,
+      "control_group": null,
+      "measurement": "weak-null inference with heterogeneous effects and hidden bias",
+      "unit": null,
+      "effect": null,
+      "effect_uncertainty": null,
+      "finding": "Weak average-null sensitivity inference under effect heterogeneity may require conservative bounds or extra restrictions; sharp-null exactness cannot be transferred without justification.",
+      "confounders": [
+        "observational matched design, not repeated physiological intervention",
+        "assumption-dependent",
+        "no direct biological evidence"
+      ]
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "primary_human_cohorts": 3,
+    "new_voluntary_control_trials": 3,
+    "selective_control_trials": 0
+  },
+  "dataset_access": {
+    "zenodo": "https://zenodo.org/records/7323547",
+    "file": "rankStab_R1.zip",
+    "download": "DNS resolution failed on fresh attempt",
+    "raw_reanalysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "T1",
+        "type": "prior randomized assignment"
+      },
+      {
+        "id": "T2",
+        "type": "current randomized assignment"
+      },
+      {
+        "id": "u",
+        "type": "actual voluntary behavior"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "x",
+        "type": "latent autonomic state"
+      },
+      {
+        "id": "w",
+        "type": "arousal, session, respiration, instrumentation"
+      },
+      {
+        "id": "y",
+        "type": "target measurement"
+      },
+      {
+        "id": "n",
+        "type": "negative control measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "T1",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": "Prinsloo short-term carryover, pathway not isolated",
+        "conditions": "prior intervention; not delayed retention"
+      },
+      {
+        "from": "T2",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "assignment design hypothesis",
+        "conditions": "compliance not guaranteed"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "Fonkoue and Srinivasan intervention bundles; specific path not identified",
+        "conditions": "clinical or pilot settings"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "Srinivasan bundled adaptive intervention",
+        "conditions": "component effects unidentifiable"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "variable",
+        "evidence": "model assumption",
+        "conditions": "context dependent"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "proxy model; MSNA, HRV not interchangeable",
+        "conditions": "measurement-specific"
+      },
+      {
+        "from": "w",
+        "to": "n",
+        "sign": "unknown",
+        "evidence": "unvalidated negative-control bridge",
+        "conditions": "independent calibration needed"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta); discrete history h=T1 may affect x at second period",
+    "measurement": "y=H(x)+epsilon; n=G(x,w)+eta; frozen scalar score s=y-q^T n, D=s2-s1",
+    "status": "illustrative not fitted to biological data"
+  },
+  "control_assessment": {
+    "measurement": "MSNA and HRV measured in primary studies",
+    "modulation": "context-specific intervention-bundle effects",
+    "causal_effect": "randomized bundle effect; no direct pathway identification",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not established; immediate and post-training changes not delayed no-feedback skill",
+    "generalization": "limited, no cross-context calibration"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0029",
+    "type": "known factorial randomization, Horvitz-Thompson and Hoeffding applied to BKM; illustrative counterexample; no general novelty claim",
+    "assumptions": "m independent session assignments conditional on fixed potential outcomes, each T1,T2 independently fair; D_i(h,t)=s2_i(h,t)-s1_i(h), no anticipation of concealed T2, no between-session interference, complete observations, fixed q; D potential scores bounded a priori by L_i; outcome scale explicitly fixed. Repeated single-person sessions need no cross-session interference or alternative sequential inference.",
+    "derivation": "AB/BA observes only (0,1),(1,0). For D=d+a*t+b*h+c*h*t, off-diagonal contrast D(0,1)-D(1,0)=a-b; history-balanced current effect theta_i=a+c/2. Worlds D_A=t, D_B=1-h coincide in both observed cells, yet current effect 1 vs 0. Both can have identical first-period scores (zero), so first-period observations alone do not identify second-period effect without stationarity. Independent 2x2 assignment gives estimator X_i=2(2*T2_i-1)*D_i(T1_i,T2_i), E[X_i]=theta_i. Mean estimates finite-session target effect despite heterogeneous a,b,c and arbitrary fixed offsets. If |D_i(h,t)|<=L_i, X_i in [-2L_i,2L_i]. Hoeffding two-sided radius R=sqrt(8*sum_i L_i^2*ln(2/alpha))/m. If independently calibrated mean unwanted contrast magnitude <=B, lower bound for target-specific signed mean = mean(X)-R-B, upper=mean(X)+R+B; use separate joint error budget if B estimated. This is an assignment effect on a score, not direct neural access. A frozen negative-control projection can remove real target signal; leakage bound required. History-balanced effect includes history interaction, not isolated molecular pathway.",
+    "falsification": "For real data require independent logs and concealed second allocation, prespecified bounded score or clipping (changes estimand), independently calibrated nuisance bound and target leakage, all four cells, delayed no-feedback outcome, no differential missingness. Test whether history-specific effects differ and whether negative-control bounds transfer. If assumptions fail no certificate. Synthetic exact expectation check and counterexample are reproducible.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript exact integer sums for enumeration; floating-point Hoeffding radius",
+      "code": "function simulate(){\n const d=[-3,2,5,-1,0,4], a=[-2,0,2,4,-1,3], b=[3,-1,4,2,0,5], c=[2,-2,0,2,-2,4], m=d.length;\n const D=(i,h,t)=>d[i]+a[i]*t+b[i]*h+c[i]*h*t;\n const theta2=a.reduce((s,v,i)=>s+2*v+c[i],0);\n const off=a.reduce((s,v,i)=>s+v-b[i],0);\n let sum4=0,sum2=0,offBiasViol=0,rangeViol=0,covMiss=0;\n const L=d.map((_,i)=>Math.max(...[0,1].flatMap(h=>[0,1].map(t=>Math.abs(D(i,h,t))))));\n const radius=Math.sqrt(8*L.reduce((s,v)=>s+v*v,0)*Math.log(40))/m;\n for(let mask=0;mask<4**m;mask++){let z=0;for(let i=0;i<m;i++){let j=(mask>>(2*i))&3,h=j>>1,t=j&1;let x=2*(2*t-1)*D(i,h,t);z+=x;if(Math.abs(x)>2*L[i])rangeViol++}sum4+=z;if(Math.abs(z/m-theta2/(2*m))>radius)covMiss++}\n for(let mask=0;mask<2**m;mask++){let z=0;for(let i=0;i<m;i++){let t=(mask>>i)&1,h=1-t;z+=2*(2*t-1)*D(i,h,t)}sum2+=z}\n const worlds=[(h,t)=>t,(h,t)=>1-h];for(let h of [0,1])if(worlds[0](h,1-h)!==worlds[1](h,1-h))offBiasViol++;\n return {sessions:m,factorial_assignments:4**m,off_diagonal_assignments:2**m,true_target_mean:theta2/(2*m),factorial_sum_estimator_numerator:sum4,factorial_mean:sum4/(m*4**m),off_diagonal_sum_estimator_numerator:sum2,off_diagonal_expected_contrast:off/m,off_diagonal_mean:sum2/(m*2**m),off_diagonal_bias:(off-theta2/2)/m,off_diagonal_world_mismatches:offBiasViol,world_A_current_effect:1,world_B_current_effect:0,range_bounds:L,range_violations:rangeViol,hoeffding_95_radius:radius,coverage_misses:covMiss};\n}",
+      "output": {
+        "sessions": 6,
+        "factorial_assignments": 4096,
+        "off_diagonal_assignments": 64,
+        "true_target_mean": 1.3333333333333333,
+        "factorial_sum_estimator_numerator": 32768,
+        "factorial_mean": 1.3333333333333333,
+        "off_diagonal_sum_estimator_numerator": -448,
+        "off_diagonal_expected_contrast": -1.1666666666666667,
+        "off_diagonal_mean": -1.1666666666666667,
+        "off_diagonal_bias": -2.5,
+        "off_diagonal_world_mismatches": 0,
+        "world_A_current_effect": 1,
+        "world_B_current_effect": 0,
+        "range_bounds": [
+          5,
+          2,
+          11,
+          7,
+          3,
+          16
+        ],
+        "range_violations": 0,
+        "hoeffding_95_radius": 19.502934632219763,
+        "coverage_misses": 0
+      }
+    }
+  },
+  "red_team": [
+    "No clinical intervention or self-experiment performed.",
+    "AB/BA can estimate first-period assignment effect, but not general second-period current effect without extra assumptions; the four-cell design still assumes no cross-session interference and no anticipation.",
+    "Prinsloo within-group results not between-group effect; Fonkoue small trial and multiple outcomes; Srinivasan active bundle lacks sham and long follow-up; publication bias not estimated.",
+    "MSNA is nerve activity measurement at sampled site; HRV and EDA indirect proxies; neither identifies arbitrary autonomic pathways.",
+    "Independent bounded negative control, score range and target leakage are not established on human data. Hoeffding guarantee concerns score estimand, not arbitrary unbounded physiology.",
+    "No raw reanalysis, Zenodo DNS failure; not an independent biological replication. Historical bibliography audit retained."
+  ],
+  "negative_null_findings": [
+    "Fonkoue resting and BP/HR stress outcomes not improved relative to sham; null is not equivalence.",
+    "Off-diagonal assignment can reverse inferred sign under history effects and cannot distinguish two observationally equivalent worlds.",
+    "No selective bidirectional or delayed feedback-free control evidence; negative-control calibration remains open."
+  ],
+  "new_frontier": "F03a",
+  "next_question": "Can independently randomized feedback availability and target instruction, with a prespecified bounded target score and negative-control sensitivity bounds, distinguish short-lived expression from retained voluntary capability? Seek open trial-level datasets with all four assignment cells and delayed feedback-free outcomes.",
+  "decisions": [
+    "Chose four-cell factorial design rather than assuming washout or across-day stationarity.",
+    "Selected synthetic heterogeneous coefficients and bounded-score illustration; bounds calculated from synthetic potential outcomes only.",
+    "Target path checked 404 and previous branch comparison showed only checkpoint; directory listing unsupported. Next sequential slot label used.",
+    "No participant records or full-text articles copied."
+  ]
+}
