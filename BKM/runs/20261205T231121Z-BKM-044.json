@@ -1,0 +1,399 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-044",
+  "utc_slot": "2026-12-05T23:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-043",
+    "path": "BKM/runs/20261205T221121Z-BKM-043.json",
+    "commit": "df95af42855e4c2825fc9ff8d177b411266d0f9f",
+    "checkpoint_blob": "a8fcddd1cf74f8813877ae70a6b230d8ba33d35c"
+  },
+  "frontier": "F03p",
+  "question": "Can a delayed first-run randomized active-vs-yoked study with independent frozen scoring, prespecified retention fraction and monitored rehearsal distinguish persistent skill from practice-dependent recall, and bound time-varying measurement drift?",
+  "source_ledger": [
+    {
+      "author": "Lee, Jang, Park",
+      "date": "2018-12-30",
+      "issue_date": "2019-03",
+      "doi": "10.1016/j.neuroimage.2018.12.055",
+      "pmid": "30599191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30599191/",
+      "access": "indexed abstract only; direct PubMed open returned no article",
+      "type": "controlled human fMRI",
+      "population": "human",
+      "n": 20,
+      "groups": "10 real-time feedback; 10 matched mental task repetitions without feedback",
+      "measurement": "trial-wise neural pattern consistency, classification accuracy, network strength/efficiency",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Feedback group had larger improvements in consistency and classification and network changes than repetition group.",
+      "confounders": [
+        "feedback expectancy and engagement not matched by no-feedback control",
+        "no delayed no-rehearsal outcome established",
+        "randomization not verified"
+      ]
+    },
+    {
+      "author": "Huberdeau, Krakauer, Haith",
+      "date": "2019-08-07",
+      "issue_date": "2019-09",
+      "doi": "10.1152/jn.00830.2018",
+      "pmid": "31389741",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00830.2018",
+      "access": "publisher indexed methods/results/discussion; not independently downloaded",
+      "type": "controlled human motor adaptation",
+      "population": "human",
+      "n": 41,
+      "groups": "experiment 1 recruited 21, 2 excluded; experiment 2 remaining 20 recruited; short and long preparation, aftereffect probes",
+      "measurement": "reach direction under ±30 degree rotations and preparation time",
+      "unit": "degrees and milliseconds",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Repeated practice enabled strategic compensation at short preparation times; implicit recalibration rate did not improve in experiment 1. Cached strategy is one interpretation, not demonstrated neural substrate.",
+      "confounders": [
+        "repeated perturbation exposure",
+        "possible parametric rather than qualitative representation change",
+        "motor task not autonomic"
+      ]
+    },
+    {
+      "author": "Yin, Wei",
+      "date": "2020-02-26",
+      "issue_date": "2020-03",
+      "doi": "10.1152/jn.00524.2019",
+      "pmid": "32101495",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00524.2019",
+      "access": "publisher indexed methods and results plus PubMed abstract; direct find unavailable",
+      "type": "randomized human motor adaptation across 2 experiments",
+      "population": "human",
+      "n": 86,
+      "groups": "experiment 1 three groups of 10; experiment 2 14 abrupt, 14 clamped, 28 gradual; gradual subgroups 16/12 defined after performance",
+      "measurement": "early relearning reach-angle summary",
+      "unit": "degrees",
+      "effect_size": {
+        "clamp_mean": 20.98,
+        "gradual_mean": 16.84,
+        "clamp_vs_initial_control_t": 2.91,
+        "df": 27,
+        "p": 0.01
+      },
+      "uncertainty": {
+        "type": "SE",
+        "clamp": 1.3,
+        "gradual": 1.32
+      },
+      "finding": "Clamp exposure enabled savings without initial reported strategic adjustment; gradual exposure without report did not, but with report savings was observed. Faster relearning is not unchanged capability before new feedback.",
+      "confounders": [
+        "aim report changes task",
+        "post hoc strategy classification",
+        "initial clamp does not establish absence of all internal strategies",
+        "same laboratory as Zhang but cohort overlap not audited"
+      ]
+    },
+    {
+      "author": "Song, Bedard",
+      "date": "2014-12-10",
+      "issue_date": "2015-02",
+      "doi": "10.1177/0956797614557868",
+      "pmid": "25501806",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4323941/",
+      "access": "PMC indexed methods/results; direct open CAPTCHA; PubMed abstract",
+      "type": "randomized human motor context experiment and replication",
+      "population": "human",
+      "n": 98,
+      "groups": "48 in experiment 1; 50 new in experiment 2; matched vs changed attentional context",
+      "measurement": "visuomotor savings; reaching error",
+      "unit": "degrees for reach error; partial eta squared dimensionless",
+      "effect_size": {
+        "replication_group_F": 5.2,
+        "df": [
+          2,
+          27
+        ],
+        "partial_eta_squared": 0.28,
+        "p": 0.01
+      },
+      "uncertainty": null,
+      "finding": "Context match improved savings compared with high-load training followed by no-load recall; replicated with eye position control. Initial learning group main effect in replication F(2,27)=0.97,p=.39, partial eta squared=.07.",
+      "confounders": [
+        "task context is itself causal for expression",
+        "not a direct perturbation of stored memory",
+        "savings not delayed feedback-free physiological retention"
+      ]
+    },
+    {
+      "author": "Zhang, Zhang, Wei",
+      "date": "2025-09-09",
+      "issue_date": "2025-10",
+      "doi": "10.1152/jn.00262.2025",
+      "pmid": "40924717",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00262.2025",
+      "access": "publisher indexed methods/results and PubMed abstract; no PDF analysis",
+      "type": "randomized human dual-task motor adaptation",
+      "population": "human",
+      "n": 32,
+      "groups": "16 concurrent visual working-memory task; 16 control",
+      "measurement": "visuomotor reach adaptation, implicit/explicit estimates, working memory performance over three consecutive days",
+      "unit": "degrees; F statistic dimensionless",
+      "effect_size": {
+        "early_group_F": 32.603,
+        "late_group_F": 18.422,
+        "df": [
+          1,
+          30
+        ],
+        "p_both": "<0.001",
+        "late_group_partial_eta_squared_derived": 0.3804469042996985,
+        "stable_component_group_F": 10.394,
+        "stable_component_p": 0.003
+      },
+      "uncertainty": null,
+      "finding": "Dual task reduced total adaptation and explicit learning; relative implicit contribution increased. Stable-component estimate differed between groups, so load is not a pure strategy-off intervention.",
+      "confounders": [
+        "task interference and compensation",
+        "three days repeated training rather than delayed first-run retention",
+        "implicit estimate is operational",
+        "age imbalance and shared laboratory with Yin"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "distinct_publications": 5,
+    "independent_cohort_count": null,
+    "publication_novelty": "case-insensitive DOI and PMID checked against current checkpoint; historical ledger not fully audited",
+    "summary": "Rehearsal-only control can differ from neurofeedback; fast retrieval is not proof of implicit recalibration; task load changes the learned state and recall context; implicit savings can occur with limited strategic evidence."
+  },
+  "dataset": {
+    "raw_human_reanalysis": false,
+    "public_data_downloaded": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "A",
+        "type": "randomized training assignment"
+      },
+      {
+        "id": "R",
+        "type": "interval rehearsal history"
+      },
+      {
+        "id": "M",
+        "type": "latent learned state"
+      },
+      {
+        "id": "C",
+        "type": "retrieval context"
+      },
+      {
+        "id": "U",
+        "type": "current intended action"
+      },
+      {
+        "id": "P",
+        "type": "cached/explicit policy"
+      },
+      {
+        "id": "X",
+        "type": "physiological or motor state"
+      },
+      {
+        "id": "Y",
+        "type": "fixed proxy score"
+      },
+      {
+        "id": "W",
+        "type": "common disturbances/ability"
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": [
+          "Lee"
+        ],
+        "condition": "training bundle, not pure mechanism"
+      },
+      {
+        "from": "A",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis postassignment mediator"
+      },
+      {
+        "from": "R",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": [
+          "Huberdeau"
+        ],
+        "condition": "motor practice, extrapolation to unsupervised rehearsal unverified"
+      },
+      {
+        "from": "C",
+        "to": "P",
+        "sign": "context dependent",
+        "evidence": [
+          "Song"
+        ],
+        "condition": "motor retrieval"
+      },
+      {
+        "from": "M",
+        "to": "P",
+        "sign": "unknown",
+        "evidence": [
+          "Huberdeau"
+        ],
+        "condition": "candidate caching mechanism"
+      },
+      {
+        "from": "M",
+        "to": "X",
+        "sign": "unknown",
+        "evidence": [
+          "Yin",
+          "Zhang"
+        ],
+        "condition": "motor adaptation only"
+      },
+      {
+        "from": "U",
+        "to": "P",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "model hypothesis"
+      },
+      {
+        "from": "P",
+        "to": "X",
+        "sign": "unknown",
+        "evidence": [
+          "Huberdeau"
+        ],
+        "condition": "motor task"
+      },
+      {
+        "from": "X",
+        "to": "Y",
+        "sign": "calibrated direction required",
+        "evidence": [
+          "Lee"
+        ],
+        "condition": "BOLD is indirect"
+      },
+      {
+        "from": "W",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "possible selection confounding"
+      },
+      {
+        "from": "W",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "possible common arousal/ability"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta,m,p); dm/dt=G(m,u,v,R,w;theta); p=Pi(m,u,C); y=H(x)+epsilon",
+    "definitions": {
+      "u": "voluntary command",
+      "v": "external feedback; zero at delayed test",
+      "w": "disturbances including arousal",
+      "m": "latent learned state",
+      "R": "intervening rehearsal history",
+      "C": "context",
+      "H": "frozen independently calibrated observation map"
+    },
+    "status": "hypothetical; coefficients not estimated"
+  },
+  "control_assessment": {
+    "measurement": "motor kinematics measured; BOLD proxy indirect",
+    "modulation": "supported in motor and mental imagery tasks",
+    "causal_effect": "randomized motor task load effects; feedback vs rehearsal comparator not established randomized from abstract",
+    "selectivity": "not established for independent autonomic targets",
+    "bidirectional": "not established for autonomic targets",
+    "feedback_free_retention": "no new delayed first-run no-rehearsal physiological trial",
+    "generalization": "context mismatch may suppress motor savings; no cross-organ generalization"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0045",
+    "type": "sharp partial-identification application of bounded potential-outcome/Manski reasoning; not novel general theorem",
+    "estimand": "Delta0=E[Y(1,0)]-E[Y(0,0)] controlled no-interval-rehearsal effect; not a natural direct effect or latent storage",
+    "assumptions": [
+      "randomized training A, consistency, no interference, standardized well-defined no-interval-rehearsal regime R=0 and test context",
+      "binary R correctly observed; first delayed outcome Y in [0,1], complete follow-up; independent frozen score",
+      "no exchangeability assumption for postassignment R; population identification separate from sample uncertainty"
+    ],
+    "derivation": "Within arm a, m_a=E[Y*1(R=0)|A=a], r_a=P(R=1|A=a). Consistency fixes no-rehearsal outcomes for actual nonrehearsers, and unobserved counterfactuals of rehearsers lie in [0,1]. Hence E[Y(a,0)] in [m_a,m_a+r_a]; independent endpoint choices give sharp Delta0 in [m1-m0-r0,m1+r1-m0]. With only mean mu_a and rate upper bound r_a, coarser interval [max(0,mu_a-r_a),min(1,mu_a+r_a)] per arm. Positive lower bound excludes pure interval-rehearsal explanation for score contrast, not cached strategy, mediation or biological selectivity.",
+    "counterexample": {
+      "active": {
+        "nonrehearsal_success": 2,
+        "nonrehearsal_failure": 0,
+        "rehearsal_success": 2,
+        "rehearsal_failure": 0
+      },
+      "control": {
+        "nonrehearsal_success": 0,
+        "nonrehearsal_failure": 2,
+        "rehearsal_success": 0,
+        "rehearsal_failure": 2
+      },
+      "note": "This example has lower=0 despite ITT +1 and complete-case +1, equal rehearsal 0.5. Set active rehearsers no-rehearsal outcome 0 and control rehearsers no-rehearsal outcome 1 to realize zero."
+    },
+    "falsification": "A fully observed randomized controlled rehearsal regime with matched context and measured outcome outside simultaneous calibrated bound would contradict assumed measurement/consistency; bounds alone cannot test latent memory. Independently validate detection and estimate simultaneous sampling intervals before claiming sign.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "enumerate 4-category count compositions for n=4 per arm and all possible binary counterfactual success counts among rehearsers; compare sharp endpoints and naive sign claims. Each composition weighted once, not probability.",
+      "code": "function audit(n=4){\n const rows=[];for(let a=0;a<=n;a++)for(let b=0;b<=n-a;b++)for(let c=0;c<=n-a-b;c++){let d=n-a-b-c;rows.push({a,b,c,d})}\n let pairs=0,completions=0,violations=0,endpointMismatch=0,ittPositive=0,ittNotCertified=0,certified=0,completeCasePositive=0,completeCaseNotCertified=0,equalRateTrap=0,verifiedLabelsGain=0;\n for(const x of rows)for(const y of rows){\n  pairs++;const r=x.c+x.d,s=y.c+y.d;const lo=x.b-y.b-s,hi=x.b+r-y.b;\n  let mn=Infinity,mx=-Infinity;for(let i=0;i<=r;i++)for(let j=0;j<=s;j++){const v=x.b+i-y.b-j;completions++;if(v<lo||v>hi)violations++;mn=Math.min(mn,v);mx=Math.max(mx,v)}\n  if(mn!==lo||mx!==hi)endpointMismatch++;\n  const itt=x.b+x.d-y.b-y.d;if(itt>0){ittPositive++;if(lo<=0)ittNotCertified++}\n  if(lo>0)certified++;\n  if(n>r&&n>s&&x.b*(n-s)>y.b*(n-r)){completeCasePositive++;if(lo<=0){completeCaseNotCertified++;if(r===s)equalRateTrap++}}\n  const coarseLo=Math.max(0,x.b+x.d-r)-Math.min(n,y.b+y.d+s);if(lo>coarseLo)verifiedLabelsGain++;\n }\n return {n,rows:rows.length,pairs,completions,violations,endpointMismatch,ittPositive,ittNotCertified,certified,completeCasePositive,completeCaseNotCertified,equalRateTrap,verifiedLabelsGain}\n}\nconsole.log(audit());",
+      "output": {
+        "n": 4,
+        "rows": 35,
+        "pairs": 1225,
+        "completions": 11025,
+        "violations": 0,
+        "endpointMismatch": 0,
+        "ittPositive": 483,
+        "ittNotCertified": 399,
+        "certified": 84,
+        "completeCasePositive": 337,
+        "completeCaseNotCertified": 253,
+        "equalRateTrap": 55,
+        "verifiedLabelsGain": 600
+      },
+      "scope": "synthetic arithmetic only, not human frequencies; observed-arm plug-in contrast, not finite sample causal confidence interval"
+    }
+  },
+  "red_team": [
+    "Rehearsal is itself biological learning; distinguish operational no interval practice from no current strategy; latent stored memory and retrieval are not opposites.",
+    "Postassignment exclusion selects different people even at identical rehearsal rates; ITT remains valid for assignment total effect, not a controlled no-rehearsal contrast.",
+    "Self-report misses covert rehearsal; binary treatment versions and monitoring reactivity threaten consistency.",
+    "Cognitive load modifies expression and acquisition, may change implicit state; not a valid exclusion-restricted strategy blockade.",
+    "Proxy BOLD, task arousal, respiration, expectancy and repeated measurement confound mechanism; motor task findings cannot establish autonomic control.",
+    "Small samples, multiple outcomes, cohort overlap and publication selection; no new clinical intervention or unsafe self-experiment."
+  ],
+  "negative_null_findings": [
+    "Huberdeau implicit recalibration rate no improvement",
+    "Yin gradual no-report savings absent; post hoc groups cannot establish causal strategy effect",
+    "Song changed retrieval context suppresses savings; replication initial learning group main effect null",
+    "Zhang dual-task total learning lower; cognitive load not a pure selective blocker",
+    "no new independent selective autonomic control, no delayed no-rehearsal autonomic retention, no raw human analysis"
+  ],
+  "new_frontier": "F03q",
+  "next_question": "Can independently validated rehearsal monitoring and novel mapping probes separate cached policy retrieval, implicit recalibration and practice-dependent recall without treating cognitive load as a selective intervention? Quantify false-negative rehearsal bounds and context-dependent target expression.",
+  "decisions": [
+    "Chose motor adaptation and mental practice comparator to expose confounds in delayed neurofeedback claims.",
+    "Publisher indexed text and PubMed/PMC snippets used; no full data downloads or clinical experiments.",
+    "Expected slot path 404 and commit searches for run/slot empty; directory listing not supported; cannot exclude alternate filename without searchable commit.",
+    "No clinical application; bounded normalized score model selected for identification, not fitted."
+  ]
+}
