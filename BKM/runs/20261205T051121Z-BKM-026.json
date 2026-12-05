@@ -1,0 +1,398 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-026",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-025",
+  "previous_path": "BKM/runs/20261205T041121Z-BKM-025.json",
+  "previous_commit": "419365e77ecc03dd9b81fef3fc90d85805519f5b",
+  "frontier": "F02x",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Cambridge publisher",
+    "Springer publisher",
+    "GitHub public derived CSV"
+  ],
+  "source_ledger": [
+    {
+      "authors": "O'Gorman and Horneman",
+      "date": "1979-07",
+      "doi": "10.1016/0301-0511(79)90019-x",
+      "pmid": "534667",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/534667/",
+      "access": "abstract",
+      "study_type": "repeated measures",
+      "population_type": "human",
+      "n": 40,
+      "control_group": "within-subject relaxation, vigilance, arithmetic; two sessions two weeks apart",
+      "measurement": "frequency of nonspecific electrodermal responses",
+      "unit": "dimensionless ICC",
+      "effect": {
+        "large_response_ICC": 0.58,
+        "small_response_ICC": 0.5
+      },
+      "effect_uncertainty": null,
+      "confounders": [
+        "male-only cohort",
+        "response threshold",
+        "task/order",
+        "respiratory effects"
+      ],
+      "finding": "Moderate trait consistency, not a proof of stable individual sensor gains."
+    },
+    {
+      "authors": "Schell et al.",
+      "date": "2002-03",
+      "doi": "10.1017/s0048577202010193",
+      "pmid": "12212661",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12212661/",
+      "access": "abstract; publisher alternative DOI not counted separately",
+      "alternate_doi": "10.1111/1469-8986.3920124",
+      "study_type": "longitudinal repeated measures",
+      "population_type": "human",
+      "n": 107,
+      "control_group": "36 demographically matched controls; 71 recent-onset schizophrenia participants",
+      "measurement": "SCL, nonspecific and orienting responses, response status over one year",
+      "unit": null,
+      "effect": null,
+      "effect_uncertainty": null,
+      "confounders": [
+        "clinical status",
+        "medication potential",
+        "attrition not extracted",
+        "measure-specific reliability"
+      ],
+      "finding": "Most indices showed stability; correlations generally higher in controls. No equivalence or causal transport claim."
+    },
+    {
+      "authors": "Doberenz et al.",
+      "date": "2011-02-21",
+      "doi": "10.1016/j.ijpsycho.2011.02.002",
+      "pmid": "21320551",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3075336/",
+      "access": "PMC full-text landing and abstract; numeric extraction from abstract",
+      "study_type": "24-hour ambulatory observational",
+      "population_type": "human",
+      "n": 48,
+      "control_group": "within-person waking/sleep and alternative electrode deterioration assessments",
+      "measurement": "skin conductance, temperature, activity",
+      "unit": "percent change",
+      "effect": {
+        "electrode_deterioration_method1_mean_decline_percent": 20,
+        "method2": "no significant change"
+      },
+      "effect_uncertainty": null,
+      "confounders": [
+        "electrode interface",
+        "ambient temperature",
+        "activity",
+        "sleep/wake",
+        "demographics"
+      ],
+      "finding": "Alternative methods disagree about recording deterioration; context and instrumentation can shift signal."
+    },
+    {
+      "authors": "Akkaya",
+      "date": "2026-09-14",
+      "doi": "10.1186/s12911-026-03842-1",
+      "pmid": null,
+      "url": "https://link.springer.com/article/10.1186/s12911-026-03842-1",
+      "access": "publisher abstract/methods summary and result summary; full article landing accessible",
+      "study_type": "secondary cross-dataset evaluation",
+      "population_type": "human",
+      "n": null,
+      "n_datasets": 3,
+      "control_group": "LOSO gradient-boosted and deep models; retrospective vs chronological calibration",
+      "measurement": "AUROC and expected calibration error",
+      "unit": "dimensionless",
+      "effect": {
+        "WESAD_AUROC": 0.99,
+        "Nurse_AUROC": 0.6,
+        "Exercise_AUROC": 0.59,
+        "Nurse_recalibration_ECE_before": 0.22,
+        "Nurse_recalibration_ECE_after": 0.07,
+        "chronological_benefit": "did not survive"
+      },
+      "effect_uncertainty": {
+        "Nurse_AUROC_95CI": [
+          0.52,
+          0.68
+        ],
+        "Exercise_AUROC_95CI": [
+          0.51,
+          0.67
+        ]
+      },
+      "confounders": [
+        "reused WESAD cohort",
+        "dataset/context differences",
+        "label availability",
+        "chronological shift"
+      ],
+      "finding": "Retrospective personalization benefit does not establish prospective calibration."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_cohorts": 3,
+    "secondary_cross_dataset": 1,
+    "new_voluntary_control_trials": 0
+  },
+  "dataset_access": {
+    "original": "https://doi.org/10.1145/3242969.3242985",
+    "derived": "https://github.com/Dharani-SK/Stress_Classification_WESAD/blob/main/data/processed/wesad_wrist_features_all.csv",
+    "blob_sha": "d8fc329ceff3351be7efc0e8616db0128e1e473d",
+    "raw_verified": false,
+    "format": "third-party derived 30 s window features",
+    "privacy": "Only aggregate statistics and executable analysis; no individual records or IDs committed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "c",
+        "type": "context"
+      },
+      {
+        "id": "p",
+        "type": "individual_baseline"
+      },
+      {
+        "id": "a",
+        "type": "autonomic_state"
+      },
+      {
+        "id": "m",
+        "type": "electrode_motion_temperature"
+      },
+      {
+        "id": "y",
+        "type": "EDA_feature"
+      },
+      {
+        "id": "z",
+        "type": "auxiliary_features"
+      }
+    ],
+    "edges": [
+      {
+        "from": "p",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "O'Gorman, Schell trait association",
+        "conditions": "not causal"
+      },
+      {
+        "from": "c",
+        "to": "a",
+        "sign": "context dependent",
+        "evidence": "WESAD task association",
+        "conditions": "baseline/stress"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "Doberenz",
+        "conditions": "ambulatory recording, methods disagree"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "latent model hypothesis",
+        "conditions": "not isolated"
+      },
+      {
+        "from": "a",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "uncalibrated"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not measured",
+        "conditions": "no intentional control trial"
+      },
+      {
+        "from": "v",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not measured",
+        "conditions": "no feedback trial"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta_i,c), x=(autonomic state, electrode state, other physiology), w=(context, motion, temperature, unobserved perturbations)",
+    "measurement": "y=H_i,c(x)+epsilon; z=G_i,c(x)+nu; EDA_mean predicted from BVP_peak_count,TEMP_mean,ACC_VM_std",
+    "status": "conceptual; no fitted dynamics"
+  },
+  "control_assessment": {
+    "measurement": "derived features observed",
+    "modulation": "context-associated only",
+    "causal_effect": "not identified",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "personalization improves late baseline errors for chosen models; poor stress transfer and envelope coverage"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0027",
+    "type": "known exchangeable rank prediction argument applied to BKM plus nonstationary counterexample; not novel theorem",
+    "assumptions": "Fix predictor before collecting calibration scores. Scores are maxima of absolute residuals over prespecified comparable whole blocks. Calibration and future scores must be jointly exchangeable; ties conservative. Chronological blocks of WESAD are not assumed exchangeable.",
+    "derivation": "For m exchangeable calibration blocks and one future block, rank of future score is uniform under continuous scores (ties can only improve coverage for <= max). P(S_new<=max S_cal)>=m/(m+1). Thus 95% marginal whole-block coverage requires at least 19 exchangeable calibration blocks with maximum rule; 15 independent blocks yield only 15/16=93.75%. This is probabilistic, not a deterministic nuisance bound and is not certified by LOSO folds. Counterexample: all historical residuals zero, later residual h>0 under context shift, so coverage zero regardless of historical count. Without independently verified target-null context residual bound cannot be assigned to causal nuisance.",
+    "falsification": "Prospectively freeze model and block design, compare observed whole-block coverage with predeclared coverage in independent matched sessions. If future score exchangeability fails or null context is not justified, do not use as a causal bound. Report width and coverage jointly; avoid treating windows as independent.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript float64",
+      "method": "Greedy chronological non-overlap per subject; baseline thirds train, calibrate, test, then later stress. Population comparator mean of other subjects' early baseline medians; population ridge trained on other early baseline rows (row-weighted); local median, population ridge plus median personal residual offset, and local ridge with fixed standardized penalty 1 on average squared loss. Calibrate max absolute residual on middle block, freeze before test; report equal-subject macro MAE, bias and window coverage, and count of subjects with all windows covered. Exploratory, not inferential.",
+      "code": "function analyze(csv){\nconst [header,...lines]=csv.trim().split(/\\r?\\n/),h=header.split(\",\"),ix=k=>h.indexOf(k),fields=[\"BVP_peak_count\",\"TEMP_mean\",\"ACC_VM_std\"];\nconst rows=lines.map(l=>{const a=l.split(\",\");if(a.length!==h.length)throw Error(\"width\");return {id:a[ix(\"subject\")],c:a[ix(\"label_name\")],t:+a[ix(\"start_time\")],end:+a[ix(\"end_time\")],x:fields.map(k=>+a[ix(k)]),y:+a[ix(\"EDA_mean\")]}});\nif(rows.some(r=>![r.t,r.end,r.y,...r.x].every(Number.isFinite)||![\"baseline\",\"stress\"].includes(r.c)))throw Error(\"invalid\");\nconst mean=a=>a.reduce((s,x)=>s+x,0)/a.length,median=a=>{let b=[...a].sort((x,y)=>x-y);return (b[Math.floor((b.length-1)/2)]+b[Math.floor(b.length/2)])/2};\nconst ids=[...new Set(rows.map(r=>r.id))],groups=ids.map(id=>{let a=rows.filter(r=>r.id===id).sort((a,b)=>a.t-b.t),keep=[],last=-Infinity;for(let r of a)if(r.t>=last-1e-8){keep.push(r);last=r.end}let b=keep.filter(r=>r.c===\"baseline\"),n=Math.floor(b.length/3),train=b.slice(0,n),cal=b.slice(n,2*n),test=b.slice(2*n),stress=keep.filter(r=>r.c===\"stress\"&&r.t>=test[test.length-1].end-1e-8);if(!n||!stress.length)throw Error(\"chronology\");return {train,cal,test,stress,removed:a.length-keep.length}});\nfunction ridge(train){\nlet mu=[0,1,2].map(j=>mean(train.map(r=>r.x[j]))),sd=mu.map((m,j)=>Math.sqrt(mean(train.map(r=>(r.x[j]-m)**2)))||1),m=mean(train.map(r=>r.y)),z=r=>r.x.map((v,j)=>(v-mu[j])/sd[j]);\nlet A=Array.from({length:3},(_,i)=>Array.from({length:4},(_,j)=>j===3?mean(train.map(r=>z(r)[i]*(r.y-m))):mean(train.map(r=>z(r)[i]*z(r)[j]))+(i===j?1:0)));\nfor(let i=0;i<3;i++){let p=i;for(let j=i+1;j<3;j++)if(Math.abs(A[j][i])>Math.abs(A[p][i]))p=j;[A[i],A[p]]=[A[p],A[i]];let d=A[i][i];A[i]=A[i].map(v=>v/d);for(let j=0;j<3;j++)if(j!==i){let v=A[j][i];A[j]=A[j].map((x,k)=>x-v*A[i][k])}}\nreturn r=>m+z(r).reduce((s,v,j)=>s+v*A[j][3],0)\n}\nlet folds=groups.map((g,i)=>{let other=groups.filter((_,j)=>i!==j),p=mean(other.map(g=>median(g.train.map(r=>r.y)))),pmed=median(g.train.map(r=>r.y)),pr=ridge(other.flatMap(g=>g.train)),off=median(g.train.map(r=>r.y-pr(r))),lr=ridge(g.train);let models={population:()=>p,local:()=>pmed,pop_ridge:pr,offset:r=>pr(r)+off,local_ridge:lr},o={};for(let [k,f] of Object.entries(models)){let E=Math.max(...g.cal.map(r=>Math.abs(r.y-f(r))));o[k]={E};for(let c of [\"cal\",\"test\",\"stress\"]){let a=g[c].map(r=>r.y-f(r));o[k][c]={mae:mean(a.map(Math.abs)),bias:mean(a),coverage:mean(a.map(e=>Math.abs(e)<=E+1e-10?1:0)),all:a.every(e=>Math.abs(e)<=E+1e-10)}}}return o});\nlet out={participants:ids.length,original:rows.length,removed:groups.reduce((s,g)=>s+g.removed,0),counts:{},models:{},compare:{}};for(let c of [\"train\",\"cal\",\"test\",\"stress\"])out.counts[c]=groups.reduce((s,g)=>s+g[c].length,0);\nfor(let k of Object.keys(folds[0])){out.models[k]={median_cal_max:median(folds.map(f=>f[k].E))};for(let c of [\"test\",\"stress\"]){let a=folds.map(f=>f[k][c]);out.models[k][c]={macro_mae:mean(a.map(v=>v.mae)),macro_bias:mean(a.map(v=>v.bias)),macro_coverage:mean(a.map(v=>v.coverage)),all_covered_subjects:a.filter(v=>v.all).length,better_than_population:folds.filter(f=>f[k][c].mae<f.population[c].mae).length,better_than_local:folds.filter(f=>f[k][c].mae<f.local[c].mae).length}}}\nreturn out\n}",
+      "output": {
+        "participants": 15,
+        "original": 1795,
+        "removed": 888,
+        "counts": {
+          "train": 191,
+          "cal": 191,
+          "test": 199,
+          "stress": 326
+        },
+        "models": {
+          "population": {
+            "median_cal_max": 1.5924477330357143,
+            "test": {
+              "macro_mae": 1.537908633757631,
+              "macro_bias": -0.7783929111721613,
+              "macro_coverage": 0.6128205128205129,
+              "all_covered_subjects": 6,
+              "better_than_population": 0,
+              "better_than_local": 3
+            },
+            "stress": {
+              "macro_mae": 2.4696125420260215,
+              "macro_bias": 1.6733814652242671,
+              "macro_coverage": 0.6106782106782107,
+              "all_covered_subjects": 8,
+              "better_than_population": 0,
+              "better_than_local": 6
+            }
+          },
+          "local": {
+            "median_cal_max": 0.20614443333333343,
+            "test": {
+              "macro_mae": 0.7935391473260075,
+              "macro_bias": -0.7783929111721613,
+              "macro_coverage": 0.3820512820512821,
+              "all_covered_subjects": 1,
+              "better_than_population": 12,
+              "better_than_local": 0
+            },
+            "stress": {
+              "macro_mae": 1.991337449099327,
+              "macro_bias": 1.673381465224267,
+              "macro_coverage": 0.16926406926406926,
+              "all_covered_subjects": 1,
+              "better_than_population": 9,
+              "better_than_local": 0
+            }
+          },
+          "pop_ridge": {
+            "median_cal_max": 1.9452214184050347,
+            "test": {
+              "macro_mae": 1.598812743391274,
+              "macro_bias": -0.931019926985433,
+              "macro_coverage": 0.9256410256410258,
+              "all_covered_subjects": 9,
+              "better_than_population": 8,
+              "better_than_local": 3
+            },
+            "stress": {
+              "macro_mae": 2.54487426604989,
+              "macro_bias": 1.2437829479411666,
+              "macro_coverage": 0.6329725829725829,
+              "all_covered_subjects": 5,
+              "better_than_population": 7,
+              "better_than_local": 6
+            }
+          },
+          "offset": {
+            "median_cal_max": 0.77724965155857,
+            "test": {
+              "macro_mae": 0.9869563118003918,
+              "macro_bias": -0.9491854191103949,
+              "macro_coverage": 0.8384615384615386,
+              "all_covered_subjects": 7,
+              "better_than_population": 11,
+              "better_than_local": 1
+            },
+            "stress": {
+              "macro_mae": 2.134439670354334,
+              "macro_bias": 1.2256174558162052,
+              "macro_coverage": 0.30543290043290044,
+              "all_covered_subjects": 0,
+              "better_than_population": 4,
+              "better_than_local": 7
+            }
+          },
+          "local_ridge": {
+            "median_cal_max": 0.23853349020068743,
+            "test": {
+              "macro_mae": 0.5651005364183123,
+              "macro_bias": -0.285086095506483,
+              "macro_coverage": 0.4868131868131868,
+              "all_covered_subjects": 3,
+              "better_than_population": 12,
+              "better_than_local": 8
+            },
+            "stress": {
+              "macro_mae": 2.900884860743491,
+              "macro_bias": -0.10586669908429998,
+              "macro_coverage": 0.15021645021645022,
+              "all_covered_subjects": 0,
+              "better_than_population": 5,
+              "better_than_local": 6
+            }
+          }
+        },
+        "compare": {}
+      },
+      "units": "original EDA_mean CSV units, nominal microsiemens unverified",
+      "uncertainty": "No confidence interval; only 15 subjects; shared LOSO training and serial dependence; nonoverlap removes literal overlap but not autocorrelation; one recording per subject."
+    }
+  },
+  "red_team": [
+    "No target command, independent negative-control context or feedback assignment; residual shift is not a causal nuisance bound.",
+    "Third-party feature processing and original waveform provenance not independently audited; label/order and preprocessing leakage remain possible.",
+    "Personalization choices and ridge penalty selected for exploratory analysis; population comparator differs from prior round; no direct cross-round numerical comparison.",
+    "Motion, temperature, common arousal, device drift and stress-order confounds; sample selection and publication bias.",
+    "Coverage is descriptive and not calibrated probability; broad intervals may appear better simply by being wider.",
+    "No clinical use, personal data export or risky intervention."
+  ],
+  "negative_null_findings": [
+    "Local ridge has lowest late-baseline MAE but highest stress MAE among tested models.",
+    "Local median improves late baseline and stress macro MAE relative to population comparator, but middle baseline envelope fails on most late baseline/stress windows.",
+    "No independent null context; no new evidence for selective, bidirectional or retained voluntary control."
+  ],
+  "next_frontier": "F02y",
+  "next_question": "Can a predeclared subject-block uncertainty score calibrated on independent sessions provide useful coverage under independently verified null contexts, while retaining sensitivity to intentional effects? Test raw-source provenance and day-separated data; compare local median against ridge, restrict to matched context and abstain on shift.",
+  "limitations": [
+    "Expected slot path checked absent before analysis; directory listing unavailable; alternate filename duplicate not exhaustively checked.",
+    "Raw waveform provenance not verified; new primary cohorts from literature only, no new participants recruited.",
+    "No independent session or exchangeability certificate; no confidence interval.",
+    "Historical DOI/PMID audit remains open; Akkaya PMID not directly verified and null."
+  ]
+}
