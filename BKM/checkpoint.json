@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-041",
-  "last_path": "BKM/runs/20261205T201121Z-BKM-041.json",
-  "last_commit": "5e8c7111d7836a1f574bbd4133b427ddc4a81462",
+  "last_run": "BKM-042",
+  "last_path": "BKM/runs/20261205T211121Z-BKM-042.json",
+  "last_commit": "10266dd97f3d67fa4cf74b43faaa06536725d3cb",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -187,9 +187,14 @@
     "10.1007/s11517-020-02252-3",
     "10.3389/fnhum.2019.00141",
     "10.1109/TNSRE.2020.2980223",
-    "10.1038/s41598-023-27528-0"
+    "10.1038/s41598-023-27528-0",
+    "10.3389/fpsyg.2012.00131",
+    "10.1016/j.jneumeth.2012.06.011",
+    "10.1111/psyp.12437",
+    "10.1016/j.neuroimage.2019.01.026",
+    "10.1111/psyp.14531"
   ],
-  "next_frontier": "F03n",
+  "next_frontier": "F03o",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -279,7 +284,9 @@
     "F03l: central difference can hide even nonlinear distortion and sign reversal; use both signed one-sided gains, independently certified curvature/Lipschitz bounds and full replay state. Paired preservation and native residual are distinct; no real waveform or physical bounds established.",
     "Preserve Cooper trial rejection null, Chiarelli PCA deterioration/slow-artifact limit, Brigadoi 18/22 and no true HRF, Zhang segment provenance, Shaikh 31/303 source separation and 3/199 non-degradation. PhysioNet DNS failed; public NeuroKit path 404; no raw analysis.",
     "F03m: stateful processing replay must cover reachable histories and identical post-pulse suffix; product-state worst-case residual recurrence exact for finite deterministic model. Perfect instantaneous signed gain can coexist with false aftereffects; native null residual independently required. No physiological persistence inference.",
-    "Preserve Anders task-order/5-person cutoff differences and IC count null, Blum indoor null and stationary VEP, Chang 20 recordings not confirmed participants, Robbins 17-study proxy sensitivity and Delorme trial rejection/metric dependence. PhysioNet EDF DNS blocked, AWS/NEMAR metadata only, no raw analysis or independent target-null."
+    "Preserve Anders task-order/5-person cutoff differences and IC count null, Blum indoor null and stationary VEP, Chang 20 recordings not confirmed participants, Robbins 17-study proxy sensitivity and Delorme trial rejection/metric dependence. PhysioNet EDF DNS blocked, AWS/NEMAR metadata only, no raw analysis or independent target-null.",
+    "F03n: exact finite washout iff reachable co-bad pair graph acyclic; a silent cycle with an exit to a bad edge allows arbitrarily delayed error even without recurrent violations. Continuous abstraction requires sound edge bounds; spurious cycles not evidence; contraction sufficient only with calibrated uniform constants. Native residual and true target offset independent.",
+    "Preserve Rousselet selected 30/55 and lowpass context limit; Acunzo abstract and corrigendum pending; Tanner opposite polarity; Leske one person per modality and DFT/CleanLine failure; Zhang 12.2% vs 0.5% APP from simulated template, not physiological effect. ERP CORE metadata only; OSF unavailable; no raw analysis, new selective control or delayed retention. Return to controlled feedback-removal studies."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -457,9 +464,14 @@
     "32860085",
     "31105543",
     "32217478",
-    "36759667"
+    "36759667",
+    "22586415",
+    "22743800",
+    "25903295",
+    "30639330",
+    "38297978"
   ],
-  "next_question": "Can a sound abstraction of continuous adaptive preprocessing certify finite-horizon residual decay for all reachable histories, or identify persistent observational memory cycles, and can independent target-null waveform data bound the abstraction error?",
+  "next_question": "Can independent frozen raw-replay scoring and a certified processing-memory washout separate biological retention from measurement carryover in controlled feedback-removal studies, using matched history and subject-level inference?",
   "last_delta": {
     "distinct_publications": 5,
     "independent_cohort_count": null,
@@ -469,40 +481,67 @@
     "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "cases": 80,
-      "resetPass": 80,
-      "deployedFail": 20,
-      "immediatePass": 60,
-      "immediatePassFutureLeak": 10,
-      "maxLeak": 2,
-      "nativeMax": 2,
-      "nativeByState": [
-        2,
+      "models": 46656,
+      "cases": 139968,
+      "finite": 37152,
+      "unbounded": 102816,
+      "dormantOnly": 15744,
+      "mismatch": 0,
+      "maxFinite": 2,
+      "hist": [
+        16848,
+        15696,
+        4608,
         0
       ],
-      "dpChecks": 20,
-      "dpMismatch": 0,
-      "example": {
-        "initial": 0,
-        "n": 1,
-        "l": 1,
-        "a": 1,
-        "sign": 1,
-        "base": [
+      "witness": {
+        "T": [
           1,
+          0,
+          0,
+          0,
+          0,
           0
         ],
-        "injected": [
-          2,
-          1
-        ],
-        "nextBase": [
+        "P": [
+          0,
           1,
+          0,
+          0,
+          0,
           0
         ],
-        "nextInjected": [
+        "initial": [
           0,
           1
+        ],
+        "E": [
+          [
+            0,
+            -1
+          ],
+          [
+            0,
+            -1
+          ],
+          [
+            -1,
+            -1
+          ]
+        ],
+        "bad": [
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            true
+          ],
+          [
+            false,
+            false
+          ]
         ]
       }
     }
