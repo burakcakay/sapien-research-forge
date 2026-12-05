@@ -1,0 +1,364 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-031",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-030",
+  "previous_path": "BKM/runs/20261205T091121Z-BKM-030.json",
+  "previous_commit": "6bb2b3e33c99c489d36b88dd9d301390438bb048",
+  "frontier": "F03c",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Frontiers",
+    "Johns Hopkins university research portal",
+    "PNAS indexed",
+    "OSF attempted"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Bai et al., Prediction of human voluntary movement before it occurs",
+      "date": "2011-02",
+      "online_date": "2010-08-02",
+      "doi": "10.1016/j.clinph.2010.07.010",
+      "pmid": "20675187",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5558611/",
+      "access": "PMC full text Methods/Results, Table 1; PubMed identifiers",
+      "species": "human",
+      "study_type": "online within-person EEG prediction feasibility",
+      "n": 7,
+      "control": "separate calibration and validation sessions; idle periods; no randomized sham",
+      "measurement": "EEG movement prediction relative to EMG onset",
+      "unit": "seconds; counts",
+      "effect_size": {
+        "mean_lead_s": 0.62
+      },
+      "uncertainty": {
+        "reported_plus_minus_s": 0.25,
+        "ci": null
+      },
+      "findings": "Online predictions can precede measured EMG; not all movements predicted and some predictions had no subsequent timely movement.",
+      "confounders": [
+        "small cohort",
+        "self-paced timing",
+        "threshold selection",
+        "prediction stopped after movement or prediction",
+        "EMG threshold is not all sensory channels"
+      ],
+      "negative": "Not a test of learned retention or autonomic control; missed and ambiguous predictions.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Bulea et al., Sitting and standing intention can be decoded from scalp EEG recorded prior to movement execution",
+      "date": "2014-11-25",
+      "doi": "10.3389/fnins.2014.00376",
+      "pmid": "25505377",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2014.00376/full",
+      "access": "publisher full text Methods/Results, PubMed abstract",
+      "species": "human",
+      "study_type": "offline within-person classification",
+      "n": 10,
+      "control": "cued and self-paced tasks; quiet class; movement epochs comparison",
+      "measurement": "three-class EEG classification",
+      "unit": "percent accuracy",
+      "effect_size": {
+        "self_paced": 78,
+        "cued": 74.7,
+        "nominal_chance": 33.3
+      },
+      "uncertainty": {
+        "reported_plus_minus_self_paced": 2.6,
+        "reported_plus_minus_cued": 5.7,
+        "ci": null
+      },
+      "findings": "Above-chance offline classification reported. Both high-pass and band-pass preprocessing used zero-phase filtering; standardization and epoch selection also require provenance audit.",
+      "confounders": [
+        "acausal filtering",
+        "posture and movement sequence cues",
+        "offline processing",
+        "within-subject correlated samples"
+      ],
+      "negative": "Accuracy is not validated as prefix-only online performance; actual leakage magnitude not measured here.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Haith, Huberdeau and Krakauer, The influence of movement preparation time on the expression of visuomotor learning and savings",
+      "date": "2015-04-01",
+      "doi": "10.1523/jneurosci.3869-14.2015",
+      "pmid": "25834038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25834038/",
+      "additional_url": "https://pure.johnshopkins.edu/en/publications/the-influence-of-movement-preparation-time-on-the-expression-of-v-3/",
+      "access": "PubMed and university abstract; PMC direct challenge",
+      "species": "human",
+      "study_type": "controlled motor adaptation with preparation-time manipulation",
+      "n": null,
+      "control": "short versus longer preparation; re-exposure on successive days; washout",
+      "measurement": "movement adaptation, aftereffect and savings",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Savings on subsequent day was not seen under low preparation time; aftereffects could still be expressed with limited preparation.",
+      "confounders": [
+        "explicit strategy versus implicit learning",
+        "preparation time affects expression",
+        "motor rather than autonomic mechanism"
+      ],
+      "negative": "Absence of rapid savings does not imply absence of stored learning.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Schurger, Sitt and Dehaene, An accumulator model for spontaneous neural activity prior to self-initiated movement",
+      "date": "2012-10-16",
+      "online_date": "2012-08-06",
+      "doi": "10.1073/pnas.1210467109",
+      "pmid": "22869750",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22869750/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3479453/",
+      "access": "PubMed abstract and indexed PMC model discussion; direct PMC challenge",
+      "species": "human",
+      "study_type": "stochastic accumulator model and human EEG experiments",
+      "n": null,
+      "control": "unpredictable interruptions and self-initiated movement",
+      "measurement": "readiness potential and response timing",
+      "unit": "EEG voltage and time; exact extracted numerical units not available",
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Threshold-aligned stochastic fluctuations can account for a premovement readiness potential. A separate interruption experiment supported a prediction of the model.",
+      "confounders": [
+        "model nonuniqueness",
+        "event-conditioned averaging",
+        "weak imperative motor task",
+        "not a measure of retained skill"
+      ],
+      "negative": "Early EEG deflection is not uniquely diagnostic of a predetermined motor plan.",
+      "archive_unique": true
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_publications": 4,
+    "independent_cohort_overlap_audit": "different author teams; participant overlap not independently audited",
+    "new_selective_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0
+  },
+  "dataset_access": {
+    "osf_swj4c": "direct access failed; timestamps and raw data not obtained",
+    "raw_reanalysis": false,
+    "published_aggregate_reanalysis": true
+  },
+  "published_aggregate_reanalysis": {
+    "source": "10.1016/j.clinph.2010.07.010",
+    "table": 1,
+    "method": "Sum published counts, not raw recordings; no participant-level rows published in this archive except source-derived aggregate-count code inputs.",
+    "total_movements": 235,
+    "total_predictions": 96,
+    "timely_predictions": 75,
+    "timely_fraction_of_predictions": 0.78125,
+    "timely_fraction_of_movements": 0.3191489361702128,
+    "interpretation": "Prediction precision under timing definition differs from movement coverage. The paper also reports 40±7% of moves predicted; our pooled strict timely fraction uses explicit Table 1 true-prediction numerator, not that reported summary. Denominator and aggregation differ; do not conflate. No confidence interval due clustering and trial stopping."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent or assigned instruction"
+      },
+      {
+        "id": "k",
+        "type": "retained policy hypothesis"
+      },
+      {
+        "id": "a",
+        "type": "spontaneous neural fluctuation"
+      },
+      {
+        "id": "i",
+        "type": "intrinsic feedback"
+      },
+      {
+        "id": "x",
+        "type": "neural and peripheral state"
+      },
+      {
+        "id": "y",
+        "type": "sensor"
+      },
+      {
+        "id": "p",
+        "type": "prefix prediction"
+      },
+      {
+        "id": "r",
+        "type": "concealed future random label"
+      },
+      {
+        "id": "s",
+        "type": "evaluation inclusion"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": [
+          "10.1073/pnas.1210467109"
+        ],
+        "conditions": "threshold-accumulator model, alternative mechanism"
+      },
+      {
+        "from": "k",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "10.1523/jneurosci.3869-14.2015"
+        ],
+        "conditions": "retention interpretation not unique"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": [],
+        "conditions": "hypothesis"
+      },
+      {
+        "from": "i",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": [],
+        "conditions": "intrinsic information may precede external feedback"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "external feedback after cutoff"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "sensor dependent",
+        "evidence": [
+          "10.1016/j.clinph.2010.07.010"
+        ],
+        "conditions": "EEG and EMG proxies"
+      },
+      {
+        "from": "y",
+        "to": "p",
+        "sign": "algorithm dependent",
+        "evidence": [
+          "10.1016/j.clinph.2010.07.010",
+          "10.3389/fnins.2014.00376"
+        ],
+        "conditions": "prefix-only if all pipeline inputs frozen and causal"
+      },
+      {
+        "from": "p",
+        "to": "s",
+        "sign": "agreement dependent",
+        "evidence": [],
+        "conditions": "synthetic collider selection counterexample"
+      },
+      {
+        "from": "r",
+        "to": "s",
+        "sign": "agreement dependent",
+        "evidence": [],
+        "conditions": "synthetic collider, no arrow r to p before cutoff"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(neural preparation, peripheral state, latent skill, intrinsic feedback state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); intrinsic feedback i=I(x,w); v available after independently timestamped cutoff",
+    "measurement": "y=H(x)+epsilon; p_i=f_i(y_{<=cutoff},past assigned labels); selection s_i may depend on p_i and r_i",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "arousal, cue, spontaneous fluctuations, artifacts and timing uncertainty"
+    },
+    "calibrated": false
+  },
+  "control_assessment": {
+    "measurability": "EEG can precede EMG; end-to-end timing audit needed",
+    "modulation": "motor learning and preparation-dependent expression",
+    "causal_effect": "preparation manipulation in motor domain; no new autonomic effect",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not established for new autonomic skill; motor savings not a direct transfer",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0032",
+    "type": "selection-induced false temporal decoding counterexample and exact negative-control audit; standard conditional probability/randomization and missing-data bounds, no general novelty claim",
+    "assumptions": "Fixed scheduled N; every future label R_i independently generated fair binary, concealed until after immutable prediction P_i is logged; P_i can depend on past but not R_i; no adaptive stopping or future-conditioned inclusion. Missing predictions handled via predeclared abstention or bounds. This is an abstract research audit, not physical intervention.",
+    "derivation": "Given pre-label filtration F_i, P_i is measurable and R_i independent fair, so Pr(P_i=R_i|F_i)=1/2. Iterated conditioning yields iid Bernoulli(1/2) agreement indicators even for a predictor adaptive to past labels. K=sum agreement ~ Binomial(N,1/2). If S_i=1[P_i=R_i], retained-only accuracy is 1 whenever nonempty despite absence of leakage. If a observed successes and m missing outcomes out of N, full accuracy lies in [a/N,(a+m)/N], sharp without constraints. For fixed complete planned binary prediction estimand, conservative one-sided p is binomial upper tail at a because actual K>=a. If labels are blocked, unequal or dependent, use actual randomization design, not this binomial null.",
+    "counterexample": "P_i fixed alternating binary, R_i fresh independent binary, select only matches after reveal. Prefix/suffix invariance of P holds but reported subset accuracy is perfect. Thus causal filtering alone cannot establish evaluation provenance or identify retained skill. Also a generic cue policy and retained skill can emit the same prefix distribution; concealed future-label audit is negative control, not evidence of learning.",
+    "falsification": "Freeze pipeline and score before future-label reveal, hash or otherwise immutably record all trial IDs and predictions, report intention-to-evaluate denominators and missingness; compare complete cohort against postselected result; independently timestamp sensory and external channels. A positive negative-control association rejects the combined concealment/pipeline/sampling null; a null does not prove no leakage or retention. Test retained policy separately with training/sham and novel held-out commands, independently calibrated nuisance.",
+    "computation": {
+      "language": "JavaScript integer enumeration",
+      "code": "()=>{const n=12,N=1<<n;const C=(n,k)=>{let a=1;for(let j=1;j<=k;j++)a=a*(n-j+1)/j;return Math.round(a)};const tail=(k)=>{let s=0;for(let j=k;j<=n;j++)s+=C(n,j);return s};let naive=0,full=0,boundViolations=0,nonempty=0,perfect=0,adaptiveFull=0;let h=Array(n+1).fill(0);for(let z=0;z<N;z++){let k=0,ka=0;for(let i=0;i<n;i++){let r=(z>>i)&1,p=i%2,pa=i?((z>>(i-1))&1):0;k+=+(r===p);ka+=+(r===pa)}h[k]++;let a=k,m=n-k;if(k){nonempty++;if(a/k===1)perfect++;if(20<=2**k)naive++}if(20*tail(k)<=N)full++;if(20*tail(ka)<=N)adaptiveFull++;if(k<a||k>a+m)boundViolations++}return{n,assignments:N,retained_nonempty:nonempty,retained_perfect:perfect,naive_selected_rejections:naive,full_rejections:full,adaptive_prefix_rejections:adaptiveFull,bound_violations:boundViolations,histogram:h,empirical_table:{movements:[18,30,20,57,40,40,30].reduce((a,b)=>a+b),predictions:[8,13,7,29,13,14,12].reduce((a,b)=>a+b),timely_predictions:[6,9,4,26,10,10,10].reduce((a,b)=>a+b)}}}",
+      "output": {
+        "n": 12,
+        "assignments": 4096,
+        "retained_nonempty": 4095,
+        "retained_perfect": 4095,
+        "naive_selected_rejections": 3302,
+        "full_rejections": 79,
+        "adaptive_prefix_rejections": 79,
+        "bound_violations": 0,
+        "histogram": [
+          1,
+          12,
+          66,
+          220,
+          495,
+          792,
+          924,
+          792,
+          495,
+          220,
+          66,
+          12,
+          1
+        ],
+        "empirical_table": {
+          "movements": 235,
+          "predictions": 96,
+          "timely_predictions": 75
+        }
+      },
+      "interpretation": "All 4096 fair-label sequences at N=12; fixed alternating and adaptive previous-label predictors. Deliberately pathological selection on agreement, not prevalence estimate. Aggregate Table 1 sums are empirical; synthetic labels are not human data."
+    }
+  },
+  "red_team": [
+    "Conditioning on successful/accepted epochs can manufacture prediction of concealed labels even when feature computation is strictly causal.",
+    "Bulea zero-phase pipeline is a risk, not proof that reported result is entirely artifact.",
+    "Readiness potential may reflect stochastic threshold alignment rather than a specific preformed command; no inference about free will.",
+    "Motor studies are analogues, not evidence of autonomic access; latent arousal and intrinsic feedback still uncalibrated.",
+    "No raw data, no independent effect confidence intervals; small cohorts, selection and publication bias; historical bibliography audit still open.",
+    "No self-experiment or intervention instructions; passive analysis and supervised research only."
+  ],
+  "negative_null_findings": [
+    "Haith short-preparation savings absent despite other learning expression.",
+    "Bai strict pooled timely coverage 75/235, not 75/96; prediction does not imply execution.",
+    "OSF unavailable; no actual held-out EEG/EMG causal decoder test this round.",
+    "No new selective, bidirectional, persistent autonomic control evidence."
+  ],
+  "new_frontier": "F03d",
+  "next_question": "Can a fully enumerated, prospectively logged trial-level decoder distinguish retained target-specific control from generic cue/preparation and selection artifacts under a matched randomized training comparator? Seek accessible synchronized EEG/EMG or neurofeedback event tables with all rejected and accepted trial IDs, and validate full-cohort causal-prefix scoring before interpreting retention.",
+  "decisions": [
+    "Selected motor preparation and online decoding studies to test temporal identifiability, not claim autonomic transfer.",
+    "Used exact 12-bit enumeration with artificial worst-case postselection, plus published aggregate counts instead of inaccessible raw records.",
+    "Directory fetch unsupported; expected path returned 404 and branch head matched preceding checkpoint commit; alternate names cannot be exhaustively listed."
+  ]
+}
