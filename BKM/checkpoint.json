@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-038",
-  "last_path": "BKM/runs/20261205T171121Z-BKM-038.json",
-  "last_commit": "53c9f5a20493baec1026c8e5d76caf8932e1e0f7",
+  "last_run": "BKM-039",
+  "last_path": "BKM/runs/20261205T181121Z-BKM-039.json",
+  "last_commit": "5a993e58d725326fb0bff5fd11b9483309f8f2c1",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -173,9 +173,13 @@
     "10.1117/1.nph.1.1.015002",
     "10.1117/1.nph.7.3.035009",
     "10.1117/1.nph.12.4.045008",
-    "10.3389/fnins.2020.579353"
+    "10.3389/fnins.2020.579353",
+    "10.1117/1.nph.10.1.013503",
+    "10.1117/1.nph.10.2.025007",
+    "10.1088/1741-2552/abdb3a",
+    "10.1088/1361-6579/aeb8de"
   ],
-  "next_frontier": "F03k",
+  "next_frontier": "F03l",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -259,7 +263,9 @@
     "F03i: shared scalar nuisance joint feasibility across calibrated modalities can sharpen target extrema; opposing gain signs synthetic, not empirical. Hidden target-aligned common nuisance remains nonidentifiable; validate independently held-out source-null and positive contrasts, gain transport and time alignment.",
     "Preserve Zich cross-modal lateralization mismatch, Yakovlev ERD-hemodynamic null and anatomical-channel null, Seedat low-frequency interference and no equivalence claim, Richer phantom amplitude dependence. OSF z6w2t inaccessible; README says preprocessed data; no human raw reanalysis or delayed feedback-free control.",
     "F03j: exact target-null calibration only identifies B on span(Z); unexcited q can map to target signature g. Full input rank is necessary for uniform B recovery, not sufficient for target identifiability. Quotient-ball interval conditional on independent nuisance bound and target signature. No empirical norm bounds established.",
-    "Preserve Gagnon distant-reference null, Goodwin six self-regression exclusions and selected-channel denominator, Santosa stimulus-locked AUC degradation and serial noise false positives, Guglielmini virtual reference dependence/coherence selection and n=4 task cohort. NITRC file list verified, no raw download or analysis; synthetic HRF not true physiological ground truth."
+    "Preserve Gagnon distant-reference null, Goodwin six self-regression exclusions and selected-channel denominator, Santosa stimulus-locked AUC degradation and serial noise false positives, Guglielmini virtual reference dependence/coherence selection and n=4 task cohort. NITRC file list verified, no raw download or analysis; synthetic HRF not true physiological ground truth.",
+    "F03k: paired injections must include target signature in reference channels; frozen linear subtraction minimax error and preservation constraint exact only under known normalized gains and independent rectangular bounds. Long-only injection may pass while target erased. Validate full pipeline with independent native nuisance bounds and held-out participants.",
+    "Preserve Klein overcorrection and 23/30,24/32 denominators; Gao fakeSS privileged reference and marginal small-target effect; Galli high HbR error; Suzen reuse and symmetric LOMO null. NITRC login required, Zenodo metadata only, public SNIRF tree only, no raw reanalysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -423,33 +429,33 @@
     "26157972",
     "32995361",
     "41245625",
-    "33132833"
+    "33132833",
+    "36248616",
+    "37228904",
+    "33440365",
+    "42915317"
   ],
-  "next_question": "Can a target-null calibration bound on unprobed nuisance coupling be estimated with simultaneous held-out coverage, while preserving known injected target signals under short-channel leakage? Prioritize NITRC synthetic-HRF dataset or other small accessible benchmark, paired original/injected data, and participant-level splits; separate algorithm validation from physiological ground truth.",
+  "next_question": "Can a paired all-channel injection benchmark with uncertain target signature be made robust to nuisance-gain mismatch and nonlinear, adaptive preprocessing? Seek small openly downloadable participant-level fNIRS data or a publicly retrievable physiological waveform dataset, independent calibration, worst-case recovery across signatures, and separately test held-out native residual bounds. Do not use privileged pre-injection references as deployable inputs.",
   "last_delta": {
-    "distinct_publications": 5,
-    "primary_human_measurement_or_injection_benchmark": 3,
-    "model_validation_publications": 1,
-    "data_reports": 1,
+    "distinct_publications": 4,
+    "independent_cohort_count": null,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
     "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "obs": 2646,
-      "empty": 1856,
-      "certPos": 306,
-      "certNeg": 306,
-      "witness": 8904,
-      "violations": 0,
-      "naiveFalse": 332,
-      "endpointChecks": 1580,
-      "endpointViolations": 0,
-      "designs": 16,
-      "deficient": 15,
-      "indistinguishable": 15,
-      "full": 1
+      "settings": 2800,
+      "weights": 9360,
+      "corners": 299520,
+      "boundFailures": 0,
+      "optFailures": 0,
+      "strictImprovement": 938,
+      "noCorrection": 1862,
+      "fullCorrection": 690,
+      "partial": 248,
+      "blindCases": 1,
+      "overcorrection": 3
     }
   },
   "seen_other_ids": [
