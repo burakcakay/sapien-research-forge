@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-020",
-  "last_path": "BKM/runs/20261204T231121Z-BKM-020.json",
-  "last_commit": "ee9061b7e7be3cf21662cf8e5a7bb94fd2609a9f",
+  "last_run": "BKM-021",
+  "last_path": "BKM/runs/20261205T001121Z-BKM-021.json",
+  "last_commit": "8124001e4d934f09a4db058d0bb2f6f73922364e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -102,9 +102,12 @@
     "10.1073/pnas.1201858109",
     "10.1016/j.biopsycho.2018.01.010",
     "10.1109/EMBC.2019.8857713",
-    "10.7554/eLife.70510"
+    "10.7554/eLife.70510",
+    "10.1016/j.neuroimage.2007.11.059",
+    "10.1038/s42003-019-0659-0",
+    "10.1002/hbm.26447"
   ],
-  "next_frontier": "F02s",
+  "next_frontier": "F02t",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -153,7 +156,8 @@
     "F02p: exact auxiliary-channel nuisance interval requires independently validated context-specific gain and target exclusion; hidden target-aligned nuisance is not identifiable. Test calibration invariance and bounded leakage on held-out synchronized physiology.",
     "Preserve Kinner downregulation/SCR null, Wang evoked GSR null and range-overflow exclusions, Tooley unaware dissociation and post-assignment exclusions; no delayed retention or raw-data analysis.",
     "F02q: bounded leakage/transport drift projection certificate requires independent joint calibration; pupil-respiration coupling varies with context; preserve Stetza spontaneous alignment negative and Schaefer route null. OSF nk7zh access blocked; NEMAR ds003838 and PhysioNet QoL_Stress partial channel datasets only; raw analysis pending.",
-    "F02r: causal lag cancellation may preserve transients despite static blindness but unknown baseline at unit leakage is unidentifiable; validate delay and gain transport with independent synchronized data; distinguish mediated and direct estimands; no new retention evidence."
+    "F02r: causal lag cancellation may preserve transients despite static blindness but unknown baseline at unit leakage is unidentifiable; validate delay and gain transport with independent synchronized data; distinguish mediated and direct estimands; no new retention evidence.",
+    "F02s: variable-lag interval recursion is a sound outer enclosure only under independently joint-calibrated bounds; mediator versus confounder observational equivalence remains; preserve total effect separately; validate on held-out synchronized data; Hoeppli public preprocessing code not executed."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -252,24 +256,27 @@
     "22586101",
     "29378283",
     "31945999",
-    "35107419"
+    "35107419",
+    "18234517",
+    "31754651",
+    "37753711"
   ],
-  "next_question": "Can a causal finite-horizon reconstruction with uncertain lag, unknown initial state and time-varying kernel be certified against an independently calibrated joint envelope, and can total versus mediated target effects be distinguished without conditioning away real pathways?",
+  "next_question": "Can a baseline total-effect certificate and an independent mediator-path certificate coexist under latent common causes, and which safe externally validated observational designs can narrow the direct-effect identified set without assuming a mediator is noise?",
   "last_delta": {
     "human_papers": 3,
-    "animal_papers": 1,
-    "math_results": 1,
-    "cases": 2187,
-    "points": 6561,
+    "animal_papers": 0,
+    "math_results": 2,
+    "cases": 1259712,
+    "points": 2519424,
     "violations": 0,
-    "zeroTargetCases": 81,
-    "falseCertificates": 0,
-    "certifiedPoints": 2376,
-    "staticNullPoints": 54,
-    "staticFalse": 36,
-    "lagNullNonzero": 0,
-    "gaugeCases": 2916,
-    "gaugeViolations": 0
+    "falseCert": 0,
+    "cert": 75624,
+    "ambiguous": 2443800,
+    "naiveNull": 279936,
+    "naiveFalse": 155520,
+    "mediationCases": 50,
+    "observationalMismatch": 0,
+    "interventionDifferent": 42
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
