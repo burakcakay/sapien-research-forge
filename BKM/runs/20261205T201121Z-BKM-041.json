@@ -1,0 +1,360 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-041",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-040",
+  "previous_path": "BKM/runs/20261205T191121Z-BKM-040.json",
+  "previous_commit": "06301a857ef92a0ec686d02fb8597bedcb0dd990",
+  "frontier": "F03m",
+  "source_platforms": [
+    "PubMed",
+    "Springer",
+    "Frontiers",
+    "PMC indexed text",
+    "PhysioNet",
+    "AWS Open Data Registry",
+    "NEMAR"
+  ],
+  "source_ledger": [
+    {
+      "author": "Chang et al.",
+      "date": "2019-07-22",
+      "issue_date": "2020-04",
+      "doi": "10.1109/TBME.2019.2930186",
+      "pmid": "31329105",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31329105/",
+      "access": "abstract",
+      "type": "human recorded EEG method comparison",
+      "n": null,
+      "n_recordings": 20,
+      "comparator": "ASR settings; ICA component classifier",
+      "measurement": "component removal and power; cutoff dimensionless",
+      "effect": {
+        "recommended_cutoff": [
+          20,
+          30
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "simulated driving only",
+        "ICA labels are proxies",
+        "participant independence unconfirmed"
+      ],
+      "finding": "Eye/muscle components removed preferentially, some residual components remained."
+    },
+    {
+      "author": "Anders et al.",
+      "date": "2020-08-28",
+      "doi": "10.1007/s11517-020-02252-3",
+      "pmid": "32860085",
+      "url": "https://link.springer.com/article/10.1007/s11517-020-02252-3",
+      "access": "full text methods/results",
+      "type": "human within-recording preprocessing comparison",
+      "n": 5,
+      "comparator": "manual rejection versus 10 ASR cutoffs across three tasks",
+      "measurement": "cutoff in calibration SD units; ICA repeatability, dipolarity, classification",
+      "effect": {
+        "manual_equivalent_cutoff_after_reported_outlier_exclusion": {
+          "walking": [
+            7,
+            14
+          ],
+          "stance": [
+            5,
+            40
+          ],
+          "n_back": [
+            10,
+            45
+          ]
+        },
+        "component_count_test": {
+          "chi_square": 1.7163,
+          "df": 10,
+          "p": 0.9981
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "fixed task order",
+        "small convenience cohort",
+        "one device",
+        "manual rejection is not physiological truth",
+        "one n-back outlier excluded from range"
+      ],
+      "finding": "No benefit below cutoff 10; matching manual rejection depends on task; brain-classified component count showed no significant effect."
+    },
+    {
+      "author": "Blum et al.",
+      "date": "2019-04-26",
+      "doi": "10.3389/fnhum.2019.00141",
+      "pmid": "31105543",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2019.00141/full",
+      "access": "full text methods/results",
+      "type": "human secondary EEG method comparison",
+      "n": 27,
+      "n_blocks": 158,
+      "comparator": "ASR versus Riemannian ASR",
+      "measurement": "runtime seconds, blink topography similarity, VEP",
+      "effect": {
+        "runtime_s": {
+          "asr": 10,
+          "rasr": 5.6
+        },
+        "runtime_sd_s": {
+          "asr": 1.5,
+          "rasr": 0.7
+        },
+        "outdoor_blink_topography_d": 1.03,
+        "outdoor_p": 0.00012,
+        "indoor_p": null
+      },
+      "uncertainty": "runtime SD; outdoor test reported; indoor nonsignificant, not equivalence",
+      "confounders": [
+        "repeated blocks",
+        "VEP measured while stationary",
+        "rest calibration at block start",
+        "blink labels algorithmic",
+        "postblink cortical potential versus residual artifact unresolved"
+      ],
+      "finding": "Outdoor blink topography reduction favored rASR; indoor difference nonsignificant. Other artifact types not tested."
+    },
+    {
+      "author": "Robbins et al.",
+      "date": "2020-03-26",
+      "doi": "10.1109/TNSRE.2020.2980223",
+      "pmid": "32217478",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32217478/",
+      "access": "indexed abstract; direct open returned no text",
+      "type": "human EEG secondary benchmark",
+      "n": null,
+      "n_studies": 17,
+      "comparator": "LARG, MARA, two ASR variants",
+      "measurement": "ERP, ERSP, spectral and residual blink differences",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "dataset overlap unknown",
+        "no independent native target truth"
+      ],
+      "finding": "Broad structure similar but low-frequency features and blink residuals differed significantly across pipelines."
+    },
+    {
+      "author": "Delorme",
+      "date": "2023-02-09",
+      "doi": "10.1038/s41598-023-27528-0",
+      "pmid": "36759667",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9911389/",
+      "access": "indexed full-text sections and PubMed abstract; publisher direct open unavailable",
+      "type": "human EEG secondary preprocessing benchmark",
+      "n": null,
+      "n_collections": 3,
+      "comparator": "high-pass only versus preprocessing and optimized pipelines",
+      "measurement": "percentage of significant channels within 100 ms poststimulus interval",
+      "effect": {
+        "asr_cutoff_10_fixed_50_trial_bootstrap_rejected_fraction": [
+          0.6,
+          0.8
+        ],
+        "face_and_oddball_p_upper": 0.0001
+      },
+      "uncertainty": null,
+      "confounders": [
+        "significance not native target truth",
+        "relatively clean laboratory recordings",
+        "pipeline tuning/double dipping discussed",
+        "fixed 50 trial resampling does not preserve total trial coverage"
+      ],
+      "finding": "Most corrections did not improve or reduced full-data statistical yield; fixed-size resampling can improve while rejecting many trials; only one optimized pipeline outperformed high-pass alone significantly."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "independent_cohort_count": null,
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0
+  },
+  "dataset_access": {
+    "name": "EEG Motor Movement/Imagery Dataset",
+    "url": "https://physionet.org/content/eegmmidb/1.0.0/",
+    "doi": "10.13026/C28G6P",
+    "n": 109,
+    "channels": 64,
+    "hz": 160,
+    "runs_per_person": 14,
+    "alternate": "https://registry.opendata.aws/eegmmidb/",
+    "nemar": "https://nemar.org/dataset/on004362?v=v2.0.0",
+    "nemar_same_cohort": true,
+    "download_attempt": "PhysioNet S001R01.edf DNS resolution failure in container; no raw data obtained; AWS and NEMAR metadata only",
+    "limit": "rest annotation does not establish zero cortical target; no independent target truth"
+  },
+  "published_aggregate_reanalysis": {
+    "rasr_runtime_reduction_from_rounded_means": 0.44,
+    "note": "10 to 5.6 s; paper reports 44.5% using unrounded results; not biological effect"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "x_target",
+      "w_nuisance",
+      "raw_y",
+      "raw_r",
+      "processing_state_s",
+      "score",
+      "v"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x_target",
+        "sign": null,
+        "evidence": "hypothesis only"
+      },
+      {
+        "from": "x_target",
+        "to": "raw_y",
+        "sign": "+",
+        "evidence": "synthetic model assumption"
+      },
+      {
+        "from": "x_target",
+        "to": "raw_r",
+        "sign": "+ or 0",
+        "evidence": "synthetic leakage assumption"
+      },
+      {
+        "from": "w_nuisance",
+        "to": "raw_y",
+        "sign": "+",
+        "evidence": "synthetic mixing"
+      },
+      {
+        "from": "w_nuisance",
+        "to": "raw_r",
+        "sign": "+",
+        "evidence": "synthetic mixing"
+      },
+      {
+        "from": "raw_r",
+        "to": "processing_state_s",
+        "sign": "threshold on absolute magnitude",
+        "evidence": "synthetic hysteresis; Anders/Chang motivate adaptive threshold, not this rule"
+      },
+      {
+        "from": "processing_state_s",
+        "to": "score",
+        "sign": "context dependent",
+        "evidence": "exact counterexample"
+      },
+      {
+        "from": "score",
+        "to": "v",
+        "sign": null,
+        "evidence": "hypothetical feedback"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta), unestimated; u voluntary input, v external feedback, w disturbances",
+    "measurement": "(y,r)=H(x)+epsilon; toy y=t+n,r=lambda*t+n; epsilon=0 for test",
+    "digital_state": "s in {0,1}; score y-s*r; next s=1 if |r|>=2, 0 if r=0, else retain s"
+  },
+  "control_assessment": {
+    "measurement": "EEG proxy and processing differences supported",
+    "modulation": "task-evoked EEG, not organ control",
+    "causal_effect": "offline processing effect only, no independent biological causal effect",
+    "selective_control": "not established",
+    "bidirectional": "synthetic signed inputs only",
+    "feedback_free_retention": "not tested",
+    "generalization": "task-dependent thresholds, no independent cohort transfer certificate"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0042",
+    "type": "finite-state product replay exact worst-case certificate and counterexample; standard dynamic programming applied to BKM, not new universal theorem",
+    "assumptions": [
+      "deterministic finite state transducer step (P(s,z),T(s,z)); finite allowed suffix alphabet A; matched initial processing state; paired injection covers all affected channels; after pulse both copies receive identical target-null suffix",
+      "true biological response has ended by suffix definition; independent verification required in real experiments"
+    ],
+    "derivation": "D_0(p,q)=0; D_h(p,q)=max over z in A of max(|P(p,z)-P(q,z)|, D_(h-1)(T(p,z),T(q,z))). Induction over first suffix input gives exact worst-case absolute paired residual over length h; if p=q then D_h=0. Reachable initial states, both injection signs, amplitudes and backgrounds must be covered, not reset only. Separate native residual B=max |P(s,z_null)|. If pulse gain error <=delta and native residual <=B, absolute pulse error <=B+a*delta; if paired suffix D_h<=R and native suffix residual <=B then injected suffix absolute output <=B+R. D_h is paired measurement memory, not latent physiological persistence.",
+    "counterexample": "initial s=0, n=1, lambda=1, a=1. Native (y,r)=(1,1) -> score 1,state0; injected (2,2) -> score2,state1. Perfect signed pulse gain. Next identical null (1,1) produces 1 vs 0, false aftereffect -1. Both states reachable via r=0 or r=2. Reset tests always pass pulse gain; deployed states need not. No global smoothness assumed.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "integer exhaustive 80 pulse cases and exact recursive max versus independent leaf enumeration for 4 state pairs and horizons 0..4",
+      "code": "function experiment(){\n const step=(s,y,r)=>[y-s*r,Math.abs(r)>=2?1:Math.abs(r)<=0?0:s];\n const alphabet=[-2,-1,0,1,2];\n let cases=0,resetPass=0,deployedFail=0,immediatePass=0,immediatePassFutureLeak=0,maxLeak=0,nativeMax=0,nativeByState=[0,0],dpChecks=0,dpMismatch=0;\n function worst(p,q,h){if(!h)return 0;return Math.max(...alphabet.map(r=>{const [a,pp]=step(p,r,r),[b,qq]=step(q,r,r);return Math.max(Math.abs(a-b),worst(pp,qq,h-1))}))}\n function brute(p,q,h){let max=0;function visit(p,q,h,m){if(!h){max=Math.max(max,m);return}for(const r of alphabet){const [a,pp]=step(p,r,r),[b,qq]=step(q,r,r);visit(pp,qq,h-1,Math.max(m,Math.abs(a-b)))}}visit(p,q,h,0);return max}\n for(const p of [0,1])for(const q of [0,1])for(let h=0;h<=4;h++){dpChecks++;if(worst(p,q,h)!==brute(p,q,h))dpMismatch++}\n for(const s of [0,1])for(const n of alphabet){nativeByState[s]=Math.max(nativeByState[s],Math.abs(step(s,n,n)[0]));nativeMax=Math.max(nativeMax,nativeByState[s])}\n for(const s of [0,1])for(const n of alphabet)for(const l of [0,1])for(const a of [1,2])for(const sign of [-1,1]){\n const [base,p]=step(s,n,n),[out,q]=step(s,n+sign*a,n+l*sign*a);\n const good=out-base===sign*a;const resetGood=step(0,n+sign*a,n+l*sign*a)[0]-step(0,n,n)[0]===sign*a;\n cases++;if(resetGood)resetPass++;if(resetGood&&!good)deployedFail++;if(good)immediatePass++;\n const leak=worst(p,q,4);if(good&&leak>0)immediatePassFutureLeak++;maxLeak=Math.max(maxLeak,leak);\n }\n return {cases,resetPass,deployedFail,immediatePass,immediatePassFutureLeak,maxLeak,nativeMax,nativeByState,dpChecks,dpMismatch,example:{initial:0,n:1,l:1,a:1,sign:1,base:step(0,1,1),injected:step(0,2,2),nextBase:step(0,1,1),nextInjected:step(1,1,1)}}\n}\nconsole.log(JSON.stringify(experiment()));",
+      "output": {
+        "cases": 80,
+        "resetPass": 80,
+        "deployedFail": 20,
+        "immediatePass": 60,
+        "immediatePassFutureLeak": 10,
+        "maxLeak": 2,
+        "nativeMax": 2,
+        "nativeByState": [
+          2,
+          0
+        ],
+        "dpChecks": 20,
+        "dpMismatch": 0,
+        "example": {
+          "initial": 0,
+          "n": 1,
+          "l": 1,
+          "a": 1,
+          "sign": 1,
+          "base": [
+            1,
+            0
+          ],
+          "injected": [
+            2,
+            1
+          ],
+          "nextBase": [
+            1,
+            0
+          ],
+          "nextInjected": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    "falsification": "On independently held-out participants, preserve chronological state snapshots, inject signed all-channel signatures in paired replays with matched prefix and identical suffix; measure pulse gain, native null residual and suffix paired residual independently. Any out-of-bound value invalidates claimed certificate or transport assumptions.",
+    "limitations": [
+      "finite synthetic alphabet, not ASR implementation",
+      "no empirical bounds or raw EEG analysis",
+      "actual feedback changes subsequent physiology, so identical suffix is an offline replay only",
+      "rest is not a target-null certificate",
+      "finite-state abstraction must be sound to extend to continuous adaptive algorithms"
+    ]
+  },
+  "red_team": [
+    "proxy labels and ERP significance cannot identify neural source truth",
+    "small cohorts and secondary datasets may overlap",
+    "fixed task order and context/arousal confounds",
+    "publication bias unquantified; negative and non-significant results retained without equivalence claim",
+    "no independent target-null and no physiological perturbation",
+    "state-dependent rejection may alter observed denominator; keep all trials",
+    "safe offline simulations only; clinical work requires supervision"
+  ],
+  "negative_null_findings": [
+    "Anders no advantage cutoff below 10 and component count null",
+    "Blum indoor blink topography difference nonsignificant; postblink residual unresolved",
+    "Delorme full-data preprocessing gains limited; fixed-trial resampling can conceal coverage loss",
+    "Robbins preprocessing differences not causal biology",
+    "no raw reanalysis or new selective autonomic control/feedback-free retention"
+  ],
+  "new_frontier": "F03n",
+  "next_question": "Can a sound abstraction of continuous adaptive preprocessing certify finite-horizon residual decay for all reachable histories, or identify persistent observational memory cycles, and can independent target-null waveform data bound the abstraction error?",
+  "decisions": [
+    "selected ASR literature for threshold/state transport",
+    "selected two-state hysteresis counterexample and finite alphabet",
+    "dataset DOI recorded as dataset not counted as new study",
+    "no directory listing supported; canonical scheduled path previously returned 404; no alternate-name exhaustive audit"
+  ]
+}
