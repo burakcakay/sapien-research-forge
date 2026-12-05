@@ -1,0 +1,349 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-033",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-032",
+  "previous_path": "BKM/runs/20261205T111121Z-BKM-032.json",
+  "previous_commit": "e2d55b5362b96bae9d15c6a3376ce72196d1ba0f",
+  "frontier": "F03e",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature publisher indexed pages",
+    "Dryad"
+  ],
+  "source_ledger": [
+    {
+      "id": "BKM-033-S01",
+      "citation": "Busch et al., Nature Neuroscience",
+      "date": "2026-06-09",
+      "issue_date": "2026-10",
+      "doi": "10.1038/s41593-026-02311-2",
+      "pmid": "42265352",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42265352/",
+        "https://www.nature.com/articles/s41593-026-02311-2",
+        "https://doi.org/10.5061/dryad.9cnp5hr0w"
+      ],
+      "access": "PubMed abstract and detailed figure legends; publisher indexed data availability; Dryad README directly read. PMC challenge and publisher direct open failed.",
+      "type": "within-subject controlled human BCI with simulated comparator",
+      "species": "human",
+      "n": 18,
+      "n_calibration": 20,
+      "n_simulated_null": 20,
+      "control": "Within-manifold versus low-variance mapping counterbalanced; initial high-variance condition always first; simulated null",
+      "measurement": "Change in adaptive BrainControl, neural percent explained variance; fMRI TR 2 s",
+      "unit": "BrainControl scale not extracted; neural PEV percent",
+      "effect_size": null,
+      "uncertainty": {
+        "p_IM": 0.0001,
+        "p_WMP": 0.002,
+        "p_OMP": 0.9,
+        "p_WMP_vs_OMP": 0.009,
+        "p_OMP_vs_simulated": 0.4,
+        "CI": "95% bootstrap reported; endpoints not extracted"
+      },
+      "finding": "Learning for high and second-ranked variance components, not for lowest-ranked component of a 20-dimensional embedding in this protocol. Low variance not equivalent to zero support.",
+      "confounders": [
+        "adaptive staircase",
+        "initial condition order",
+        "hemodynamic lag",
+        "short training",
+        "embedding and decoder scaling",
+        "exclusions",
+        "simulated rather than sham human comparator"
+      ],
+      "preprint_doi_not_counted": "10.1101/2025.03.29.646109"
+    },
+    {
+      "id": "BKM-033-S02",
+      "citation": "Sakellaridi et al., Neuron",
+      "date": "2019-03-07",
+      "issue_date": "2019-05-08",
+      "doi": "10.1016/j.neuron.2019.02.012",
+      "pmid": "30853300",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6922088/"
+      ],
+      "access": "PMC author manuscript methods and results directly read",
+      "type": "controlled single-participant intracortical BMI study",
+      "species": "human",
+      "n": 1,
+      "n_sessions_for_nonfeasible_contrast": 6,
+      "control": "pro mapping versus perturbation, feasible and nonfeasible stimuli within participant",
+      "measurement": "successful decoded trials",
+      "unit": "percent",
+      "effect_size": {
+        "feasible_pro": 94.03,
+        "feasible_perturbed": 87.22,
+        "nonfeasible_pro": 88.9,
+        "nonfeasible_perturbed": 50
+      },
+      "uncertainty": {
+        "SEM_percent": [
+          2.65,
+          3.0791,
+          3.93,
+          5.55
+        ],
+        "p_feasible": 0.1324,
+        "p_nonfeasible_upper": 0.001
+      },
+      "finding": "Existing intended-movement strategy supported remapping; novel firing patterns not acquired during tested sessions.",
+      "confounders": [
+        "one participant",
+        "non-independent sessions",
+        "limited neurons and strategy calibration",
+        "roughly one-hour sessions",
+        "no proof of long-term impossibility"
+      ],
+      "data": "available on request"
+    },
+    {
+      "id": "BKM-033-S03",
+      "citation": "Wang et al., Nature Communications",
+      "date": "2026-07-15",
+      "doi": "10.1038/s41467-026-75435-5",
+      "pmid": "42457692",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42457692/",
+        "https://www.nature.com/articles/s41467-026-75435-5"
+      ],
+      "access": "PubMed indexed abstract and publisher indexed methods/results including figure 4 legends; direct publisher open failed",
+      "type": "randomized human BCI training with supplementary independently recruited comparator",
+      "species": "human",
+      "n": 31,
+      "n_additional_control": 8,
+      "n_extended": 21,
+      "n_followup": 16,
+      "control": "joint learning 15, fixed BCI2000 8, tactile 8; separate adaptive EEGNet control 8",
+      "measurement": "continuous online window accuracy, PVC and fPTC trial metrics",
+      "unit": "percent",
+      "effect_size": {
+        "joint_session3_online": 77.5,
+        "joint_session3_PVC": 86,
+        "joint_session4_online": 66.9,
+        "joint_session4_PVC": 77.5,
+        "followup_between_group_r_lower_strict": 0.79
+      },
+      "uncertainty": {
+        "followup_p": 0.004,
+        "followup_joint_n": 6,
+        "followup_control_n": [
+          5,
+          5
+        ],
+        "joint_2D_within_followup_p": 0.7,
+        "CI": null
+      },
+      "finding": "Selected follow-up participants tested more than two months later without tactile stimulation or instructional cues but with online BCI; performance advantage persisted. Not feedback-free retention or equivalence.",
+      "confounders": [
+        "decoder and user coadaptation",
+        "follow-up subset",
+        "feedback remained",
+        "different decoder used in BCI2000 follow-up",
+        "overlapping EEG windows",
+        "metric denominators differ"
+      ]
+    }
+  ],
+  "new_evidence_count": 3,
+  "dataset_access": {
+    "doi": "10.5061/dryad.9cnp5hr0w",
+    "url": "https://datadryad.org/dataset/doi:10.5061/dryad.9cnp5hr0w",
+    "size_GB": 38.82,
+    "README_read": true,
+    "raw_download": false,
+    "reason": "38.82 GB bundled archive; no raw download attempted. Publisher lists separate figure source spreadsheets, not obtained. README session-order list contains unfilled placeholder; session_tracker.csv needed for counterbalance audit.",
+    "analysis_code": "https://github.com/ericabusch/avatarRT_analysis",
+    "code_executed": false,
+    "all_assigned_trials_verified": false
+  },
+  "published_aggregate_reanalysis": {
+    "solvable_loss_pp": 6.810000000000002,
+    "non_solvable_loss_pp": 38.900000000000006,
+    "extra_loss_pp": 32.09,
+    "wang_followup_fraction": 0.5161290322580645,
+    "wang_joint_followup_fraction": 0.4
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intention_or_strategy"
+      },
+      {
+        "id": "k",
+        "type": "latent_learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "neural_state"
+      },
+      {
+        "id": "y",
+        "type": "neural_proxy"
+      },
+      {
+        "id": "d",
+        "type": "external_decoder"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "nuisance"
+      },
+      {
+        "id": "o",
+        "type": "task_output"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "BKM-033-S02"
+        ],
+        "conditions": "attempted movement strategy, selected neurons"
+      },
+      {
+        "from": "k",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": [
+          "BKM-033-S01",
+          "BKM-033-S03"
+        ],
+        "conditions": "BOLD/EEG measurement proxy"
+      },
+      {
+        "from": "y",
+        "to": "d",
+        "sign": "mapping-dependent",
+        "evidence": [
+          "BKM-033-S01",
+          "BKM-033-S03"
+        ],
+        "conditions": "external decoder"
+      },
+      {
+        "from": "d",
+        "to": "o",
+        "sign": "mapping-dependent",
+        "evidence": [
+          "BKM-033-S01",
+          "BKM-033-S03"
+        ],
+        "conditions": "cursor or avatar"
+      },
+      {
+        "from": "o",
+        "to": "v",
+        "sign": "mapping-dependent",
+        "evidence": [
+          "BKM-033-S01",
+          "BKM-033-S03"
+        ],
+        "conditions": "closed loop"
+      },
+      {
+        "from": "v",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-033-S03"
+        ],
+        "conditions": "bundled training; mediation not isolated"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "possible motion, arousal, measurement drift"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "extensions": "dk/dt=G(k,x,u,v,w); o=D_phi(y); phi may adapt by run. Baseline sampling policy pi0(u) and reachable state set R are distinct. No parameters calibrated."
+  },
+  "control_assessment": {
+    "observability": "selected BOLD, EEG, and intracortical firing proxies measurable; full state unobserved",
+    "modulation": "supported in specific BCI settings",
+    "causal_effect": "randomized bundled training effect or decoder mapping effect, not individual pathway mediation",
+    "selective_control": "limited selected neural patterns; independent arbitrary neuronal or organ control not established",
+    "bidirectional_control": "not independently established for physiological outputs",
+    "retention_without_feedback": "not established; Wang delayed no-tactile follow-up uses online BCI",
+    "generalization": "within-manifold remapping and task progression supported, outside-manifold failure at observed training duration; not unrestricted"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0034",
+    "type": "constructed counterexample and elementary probability; no general novelty claim",
+    "assumptions": "Discrete dimensionless latent states, idealized ability to choose any state in the support by an allowed command, baseline policy samples independently; this controllability assumption is separate from covariance and not validated biologically.",
+    "derivation": "A: Z=+/-1 with probabilities 1/2. Q_M: Z=+/-M with probability 1/(2M^2) each, Z=0 otherwise, M>1. B=(1-p)A+p Q_M, 0<p<=1. E_A=E_B=0, Var_A=Var_B=1. Let X be independent +/-1 and y=(X,0.1Z); both have mean zero and covariance diag(1,0.01). For target y2>0.1 and M>1, A cannot reach but B can by support selection. Baseline hit probability q=p/(2M^2). Zero-hit probability (1-q)^N; no uniform finite-N exclusion if q can approach zero. More generally if each independent probe has hit probability at least q_min under reachability, zero hits has probability <=(1-q_min)^N; N>=ceil(log(alpha)/log(1-q_min)). Conditional lower bound per probe given history suffices as well by iterated conditioning. Low variance, rank or zero observed hits alone do not certify inability. A flexible automatic cue-rule mapping f(c,r) can also implement the same mapping as a purported voluntary controller on all tested pairs; novel cues reject a fixed lookup table only if its class is constrained independently.",
+    "falsification": "For calibrated model, compare fixed decoder across pre/post held-out command mappings; estimate independent baseline exploration lower bound or declare unknown; use all assigned trials and subject-level simultaneous inference. A verified target hit falsifies strict A-style impossibility, but cannot by itself prove new reachability; compare independent baseline upper envelope under matched inputs. Reject hypothesized covariance-based impossibility by counterexample, not human physiological claim.",
+    "limitations": "No measurement noise in construction, no physiology calibration, finite support selection assumption, no arbitrary-command biological proof. Lowest component in Busch is not necessarily mathematically orthogonal to all reachable states.",
+    "computation": {
+      "language": "JavaScript integer moment enumeration; floating-point probability and aggregate arithmetic",
+      "code": "()=>{let cases=0,violations=0;for(let d=2;d<=20;d++)for(let a=1;a<=d;a++)for(let M=2;M<=32;M++){const den=2*d*M*M;const atoms=[[-1,(d-a)*M*M],[1,(d-a)*M*M],[-M,a],[M,a],[0,2*a*(M*M-1)]];const sums=[0,1,2].map(k=>atoms.reduce((s,[x,w])=>s+w*x**k,0));cases++;if(sums[0]!==den||sums[1]!==0||sums[2]!==den||atoms.filter(([x])=>x>1).reduce((s,[x,w])=>s+w,0)!==a)violations++}const p=.1,M=10,q=p/(2*M*M),miss=n=>Math.exp(n*Math.log1p(-q));return{cases,violations,example:{p,M,q,miss_1000:miss(1000),min_n_for_95pct_detection:Math.ceil(Math.log(.05)/Math.log1p(-q)),coupling_all_common_1000:Math.pow(1-p,1000)},aggregate:{solvable_loss_pp:94.03-87.22,non_solvable_loss_pp:88.90-50,extra_loss_pp:(88.90-50)-(94.03-87.22),wang_followup_fraction:16/31,wang_joint_followup_fraction:6/15}}}",
+      "output": {
+        "cases": 6479,
+        "violations": 0,
+        "example": {
+          "p": 0.1,
+          "M": 10,
+          "q": 0.0005,
+          "miss_1000": 0.6064548228400615,
+          "min_n_for_95pct_detection": 5990,
+          "coupling_all_common_1000": 1.7478712517226947e-46
+        },
+        "aggregate": {
+          "solvable_loss_pp": 6.810000000000002,
+          "non_solvable_loss_pp": 38.900000000000006,
+          "extra_loss_pp": 32.09,
+          "wang_followup_fraction": 0.5161290322580645,
+          "wang_joint_followup_fraction": 0.4
+        }
+      }
+    }
+  },
+  "red_team": [
+    "BCI output is an external device proxy, not direct organ control.",
+    "Low variance may reflect sampling policy, nonlinear geometry, observation mapping or finite data, not absence of access.",
+    "Wang follow-up selection and decoder coadaptation prevent unqualified retention inference; p=0.7 is not equivalence.",
+    "Sakellaridi one person, six repeated sessions, descriptive difference-in-differences without paired covariance; no population inference.",
+    "Busch simulated control does not match human expectancy; short duration null not proof of impossibility.",
+    "No all-trial logs, no raw signals, no independent arousal calibration, no publication bias quantification or full historical cohort audit.",
+    "No clinical intervention or risky self-experiment."
+  ],
+  "negative_null_findings": [
+    "Busch OMP learning p=0.90 and versus simulated p=0.40; not proof of zero ability.",
+    "Sakellaridi nonfeasible mapping near chance during tested sessions.",
+    "Wang tactile-only 2D no significant post-training improvement; no independent feedback-free delayed result.",
+    "No new selective autonomic or bidirectional organ control trial."
+  ],
+  "new_frontier": "F03f",
+  "next_question": "Can held-out fixed-decoder command probes with independently calibrated exploration coverage and simultaneous subject-level uncertainty distinguish rare pre-existing neural patterns from newly reachable patterns, without treating low baseline variance as zero reachability? First inspect Busch Fig. 3/4 source data and Dryad session_tracker/event completeness; model decoder sensitivity and compare matched feedback-free probes.",
+  "decisions": [
+    "Prioritized neural repertoire geometry and rare-state sampling over repeating synthetic cue contrasts.",
+    "Used exact discrete moment construction, hypothetical coverage parameters, and published aggregate arithmetic; no raw human data.",
+    "Assigned next chronological run path from prior checkpoint; directory listing unsupported, expected path 404 and branch head matched prior checkpoint; alternate filenames not exhaustively audited."
+  ]
+}
