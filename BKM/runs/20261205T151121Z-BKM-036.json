@@ -1,0 +1,564 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-036",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-035",
+  "previous_path": "BKM/runs/20261205T141121Z-BKM-035.json",
+  "previous_commit": "e5ee484b93e4f6cf48a8ff12145b300f9cfe43a6",
+  "frontier": "F03h",
+  "source_platforms": [
+    "PubMed indexed records",
+    "PMC indexed full text",
+    "Frontiers publisher",
+    "Donders DOI attempted; inaccessible"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Piastra et al., 2024, How to assess the accuracy of volume conduction models?",
+      "date": "2024-02-12",
+      "doi": "10.3389/fnhum.2024.1279183",
+      "pmid": "38410258",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2024.1279183/full",
+      "access": "indexed full-text methods/results and PubMed metadata; direct PMC challenge",
+      "type": "human empirical validation of physical forward model",
+      "species": "human",
+      "n": 3,
+      "control": "within-patient measured passive volume-conducted potentials versus 3C/4C/5C FEM",
+      "measurement": "absolute potential mismatch",
+      "unit": "microvolt",
+      "effect_size": {
+        "p80_by_participant": [
+          15,
+          35,
+          5
+        ],
+        "relative_median_upper_percent": [
+          2.8,
+          2.4,
+          1
+        ],
+        "note": "abstract gives <=40 uV in 80% of pairs across models/patients; pair-level descriptive, not universal bound"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "epilepsy clinical sample",
+        "electrode distance",
+        "passive artifact not physiological voluntary source",
+        "pairs nested within patient"
+      ],
+      "finding": "Increasing tissue-model detail only marginally improved agreement; simulation-only validation may overestimate accuracy.",
+      "data_url": "https://doi.org/10.34973/j0jh-9j28"
+    },
+    {
+      "id": "S2",
+      "citation": "Liu et al., 2023, Comparison of EEG Source Localization Using Simplified and Anatomically Accurate Head Models",
+      "date": "2023-06-13",
+      "doi": "10.1109/TNSRE.2023.3281356",
+      "pmid": "37252873",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10336858/",
+      "access": "indexed full-text methods/results and PubMed metadata",
+      "type": "human within-subject model comparison",
+      "species": "human",
+      "n": 36,
+      "n_analysis": 34,
+      "control": "individual MRI-based pipeline 4 as reference, not ground truth",
+      "measurement": "dipole localization discrepancy vs pipeline 4",
+      "unit": "mm",
+      "effect_size": {
+        "median": [
+          19.1,
+          13.1,
+          5.7
+        ],
+        "IQR": [
+          8.1,
+          2.8,
+          2.3
+        ],
+        "skull_conductivity_S_per_m": 0.01,
+        "pipeline_effect_p": "<0.001",
+        "residual_variance_percent": [
+          5.23,
+          5.17
+        ]
+      },
+      "uncertainty": "IQR reported; no CI extracted",
+      "confounders": [
+        "unknown actual source locations",
+        "component selection",
+        "segmentation and conductivity assumptions",
+        "age group not randomized"
+      ],
+      "finding": "Scalp fit discrepancy was small despite material localization differences; digitized electrode positions reduced discrepancy about 6 mm."
+    },
+    {
+      "id": "S3",
+      "citation": "McMenamin et al., 2010, Validation of ICA-based myogenic artifact correction for scalp and source-localized EEG",
+      "date": "2009-10-13",
+      "print_date": "2010-02-01",
+      "doi": "10.1016/j.neuroimage.2009.10.010",
+      "pmid": "19833218",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2818255/",
+      "access": "indexed full-text methods/results and PubMed metadata",
+      "type": "human repeated-measures secondary validation on previously reported dataset",
+      "species": "human",
+      "n": 17,
+      "control": "factorial eye-state and facial muscle-state contrasts",
+      "measurement": "alpha spectral density and LORETA source estimates",
+      "unit": "microvolt squared per Hz (scalp before log transform)",
+      "effect_size": {
+        "source_myogenic_ROI_partial_eta_squared_median_range": [
+          0.47,
+          0.48
+        ],
+        "adequate_or_excellent_all_scalp_metrics_protocols": 2,
+        "total_protocols": 9,
+        "source_space_validity": "poor even for promising scalp protocols"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "same cohort as earlier report, not independent replication of it",
+        "16/17 female",
+        "ROI selection",
+        "PCA dimension reduction",
+        "muscle and neural activity imperfectly separated"
+      ],
+      "finding": "Artifact correction may remove genuine signal or leave false signal; scalp validation did not ensure source-space validity."
+    },
+    {
+      "id": "S4",
+      "citation": "La Marca et al., 2018, Evaluation of artifact-corrected electroencephalographic training: a pilot study",
+      "date": "2018-03-26",
+      "print_date": "2018-07",
+      "doi": "10.1007/s00702-018-1877-1",
+      "pmid": "29582150",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29582150/",
+      "access": "indexed PubMed abstract/metadata only; direct access limited",
+      "type": "double-blind randomized human pilot",
+      "species": "human",
+      "n": 14,
+      "control": "artifact-corrected vs noncorrected neurofeedback, 7 each; 12 sessions",
+      "measurement": "theta/beta power ratio and continuous performance attention measures",
+      "unit": "dimensionless ratio; other units null",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "very small sample",
+        "no sham/no-training group",
+        "absolute source activity not validated",
+        "between-group interaction not established from accessible abstract"
+      ],
+      "finding": "Only corrected group reduced theta/beta ratio; within-group significance difference is not proof of between-group effect."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "independent_primary_human_studies": 3,
+    "secondary_validation": 1,
+    "archive_novel_by_doi_pmid": 4,
+    "cohort_overlap_audit": "McMenamin explicitly reused prior data; full historical overlap not verified"
+  },
+  "dataset_access": {
+    "new": "Donders repository DOI identified from publication; direct access failed",
+    "raw_reanalysis": false,
+    "held_out_decoder_comparison": false
+  },
+  "published_aggregate_reanalysis": {
+    "performed": true,
+    "calculation": "Liu median discrepancy 19.1-13.1=6.0 mm; residual variance difference 5.23-5.17=0.06 percentage points. Different quantities, no inference of source ground truth."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "x",
+        "type": "latent_neural_target"
+      },
+      {
+        "id": "m",
+        "type": "muscle_nuisance"
+      },
+      {
+        "id": "A",
+        "type": "source_domain_calibration_anchors"
+      },
+      {
+        "id": "M",
+        "type": "volume_conduction_and_instrument_map"
+      },
+      {
+        "id": "y",
+        "type": "sensor_readout"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "target task"
+      },
+      {
+        "from": "u",
+        "to": "m",
+        "sign": "context-dependent",
+        "evidence": "S3",
+        "condition": "task can alter EMG"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "S1,S2",
+        "condition": "forward map M"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "S3",
+        "condition": "artifact contamination"
+      },
+      {
+        "from": "A",
+        "to": "M",
+        "sign": "not causal; constrains",
+        "evidence": "mathematical model",
+        "condition": "known source-domain anchors"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "algorithm-dependent",
+        "evidence": "S4",
+        "condition": "feedback signal"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "learning policy"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon=M x+epsilon (local linear model; x includes target and nuisance contrasts)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); not estimated; u=voluntary input, v=external feedback, w=disturbances",
+    "calibration": "B=M A+calibration_error; Mhat=B A^-1; source anchors A known"
+  },
+  "control_assessment": {
+    "measurement": "human evidence of model dependence and artifact",
+    "modulation": "S4 pilot ratio within-group",
+    "causal_effect": "no new isolated target causal effect; S4 randomized bundle",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not established",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0037",
+    "type": "conditional sharp identified extrema; application of known linear algebra, dual norms and polyhedral optimization, no general novelty claim",
+    "assumptions": [
+      "square invertible known source-domain anchor matrix A",
+      "Mhat nominal map; E=(M-Mhat)A has independent entrywise bounds |E_ij|<=delta",
+      "additive sensor noise bounded independently |eps_i|<=eta",
+      "latent contrast x belongs to known compact polytope X",
+      "same map for anchors and target; independent row errors and no other restrictions on M"
+    ],
+    "derivation": "y-Mhat*x=E*(A^-1*x)+eps. Each row independently ranges over exactly [-delta*||A^-1*x||_1-eta,+delta*||A^-1*x||_1+eta], because Minkowski sum of scalar intervals. Thus x feasible iff ||y-Mhat*x||_infty<=delta*||A^-1*x||_1+eta and x in X. Partition by signs of A^-1*x into at most 2^d closed polyhedra; within each sign sector all constraints linear. Min/max of a linear target over their union are exact extrema, though intermediate values need not all be feasible. Empty union flags inconsistent assumptions/data.",
+    "counterexample": {
+      "A_orthogonal": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "A_near_collinear": [
+        [
+          1,
+          "12/13"
+        ],
+        [
+          0,
+          "5/13"
+        ]
+      ],
+      "same_unit_column_norms": true,
+      "Mhat": "I",
+      "delta": "1/4",
+      "eta": "1/4",
+      "X": "[-2,2]^2",
+      "y": [
+        0,
+        1
+      ],
+      "orthogonal_target_extrema": [
+        0.5,
+        2
+      ],
+      "near_collinear_target_extrema": [
+        -2,
+        2
+      ],
+      "explicit_negative_witness": {
+        "x": [
+          2,
+          -2
+        ],
+        "z": [
+          "34/5",
+          "-26/5"
+        ],
+        "E": [
+          [
+            "-1/6",
+            "1/6"
+          ],
+          [
+            "1/4",
+            "-1/4"
+          ]
+        ],
+        "epsilon": [
+          0,
+          0
+        ],
+        "check": "E*z=(-2,3); y=x+E*z=(0,1). All anchor error entries <=1/4."
+      },
+      "rank_deficient_warning": "An anchor e1 alone cannot distinguish I from diag(1,-1); even exact sensor calibration cannot constrain biological mixing if anchors bypass it."
+    },
+    "computation": {
+      "language": "JavaScript",
+      "method": "2D exact integer/rational vertex enumeration; Y=4*y; C=5*A^-1; four sign regions, 10 inequalities per region; integer cross-multiplication for feasibility and extrema; mean widths floating summaries only",
+      "code": "function run(){\n const mats={orthogonal:[[5,0],[0,5]],near_collinear:[[5,-12],[0,13]]};\n const less=(a,b)=>a[0]*b[1]<b[0]*a[1];\n function interval(Y,C){\n  let lo=null,hi=null;\n  for(const s of [-1,1])for(const t of [-1,1]){\n   const p=s*C[0][0]+t*C[1][0],q=s*C[0][1]+t*C[1][1];\n   const H=[[1,0,2],[-1,0,2],[0,1,2],[0,-1,2],[-s*C[0][0],-s*C[0][1],0],[-t*C[1][0],-t*C[1][1],0],[-20-p,-q,5-5*Y[0]],[20-p,-q,5+5*Y[0]],[-p,-20-q,5-5*Y[1]],[-p,20-q,5+5*Y[1]]];\n   for(let i=0;i<H.length;i++)for(let j=i+1;j<H.length;j++){\n    const [a,b,c]=H[i],[d,e,f]=H[j];let D=a*e-b*d,X=c*e-b*f,Z=a*f-c*d;\n    if(!D)continue;if(D<0){D=-D;X=-X;Z=-Z}\n    if(H.some(([g,h,k])=>g*X+h*Z>k*D))continue;\n    const z=[Z,D];if(lo===null||less(z,lo))lo=z;if(hi===null||less(hi,z))hi=z;\n   }\n  }\n  return lo===null?null:[lo,hi];\n }\n let out={grid:625,designs:{},common:0,orthogonal_only_positive:0,near_only_positive:0,examples:[]};\n for(const [name,C] of Object.entries(mats)){let n=0,pos=0,neg=0,amb=0,width=0;for(let i=-12;i<=12;i++)for(let j=-12;j<=12;j++){const I=interval([i,j],C);if(!I)continue;n++;pos+=I[0][0]>0;neg+=I[1][0]<0;amb+=I[0][0]<=0&&I[1][0]>=0;width+=I[1][0]/I[1][1]-I[0][0]/I[0][1];}out.designs[name]={feasible:n,positive:pos,negative:neg,ambiguous:amb,mean_width:width/n}}\n for(let i=-12;i<=12;i++)for(let j=-12;j<=12;j++){const a=interval([i,j],mats.orthogonal),b=interval([i,j],mats.near_collinear);if(!a||!b)continue;out.common++;if(a[0][0]>0&&b[0][0]<=0){out.orthogonal_only_positive++;if(out.examples.length<3)out.examples.push({Y:[i,j],orthogonal:a,near_collinear:b})}if(b[0][0]>0&&a[0][0]<=0)out.near_only_positive++}\n for(const Y of [[0,4],[0,2],[4,4]]){out.examples.push({Y,orthogonal:interval(Y,mats.orthogonal),near_collinear:interval(Y,mats.near_collinear)})}\n return out;\n}\nconsole.log(JSON.stringify(run()));",
+      "output": {
+        "grid": 625,
+        "designs": {
+          "orthogonal": {
+            "feasible": 625,
+            "positive": 243,
+            "negative": 243,
+            "ambiguous": 139,
+            "mean_width": 1.1714
+          },
+          "near_collinear": {
+            "feasible": 625,
+            "positive": 187,
+            "negative": 187,
+            "ambiguous": 251,
+            "mean_width": 2.3513406349206334
+          }
+        },
+        "common": 625,
+        "orthogonal_only_positive": 56,
+        "near_only_positive": 0,
+        "examples": [
+          {
+            "Y": [
+              -12,
+              1
+            ],
+            "orthogonal": [
+              [
+                5,
+                5
+              ],
+              [
+                20,
+                15
+              ]
+            ],
+            "near_collinear": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "Y": [
+              -12,
+              2
+            ],
+            "orthogonal": [
+              [
+                5,
+                5
+              ],
+              [
+                25,
+                15
+              ]
+            ],
+            "near_collinear": [
+              [
+                -30,
+                15
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "Y": [
+              -8,
+              4
+            ],
+            "orthogonal": [
+              [
+                5,
+                25
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "near_collinear": [
+              [
+                -30,
+                15
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "Y": [
+              0,
+              4
+            ],
+            "orthogonal": [
+              [
+                200,
+                400
+              ],
+              [
+                30,
+                15
+              ]
+            ],
+            "near_collinear": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "Y": [
+              0,
+              2
+            ],
+            "orthogonal": [
+              [
+                50,
+                400
+              ],
+              [
+                250,
+                200
+              ]
+            ],
+            "near_collinear": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          },
+          {
+            "Y": [
+              4,
+              4
+            ],
+            "orthogonal": [
+              [
+                100,
+                400
+              ],
+              [
+                2,
+                1
+              ]
+            ],
+            "near_collinear": [
+              [
+                -2,
+                1
+              ],
+              [
+                2,
+                1
+              ]
+            ]
+          }
+        ]
+      }
+    },
+    "test_criteria": "Independent calibration must establish known source-domain A, simultaneous bounds and stable M. A held-out known target outside the feasible extrema falsifies at least one assumption. Compare signed target extrema, not only sensor reconstruction error. For real data use participant/session-level uncertainty; do not tune on evaluation data.",
+    "limitations": [
+      "unit-norm anchor geometry comparison uses chosen 2D synthetic box and grid, no empirical frequency interpretation",
+      "both full rank; no universal superiority claim over every observation or design",
+      "independent box uncertainties may be conservative; nonlinear time-varying mixing not modeled",
+      "for coupled calibration across sessions jointly constrain shared M/E; separate interval subtraction safe outer bound, not generally sharp",
+      "physical sensor anchors alone do not establish source-domain A"
+    ]
+  },
+  "red_team": [
+    "causal attribution requires random assignment and exclusion of shared arousal/EMG; good fit not selective control",
+    "model-based reference is not biological ground truth",
+    "small epilepsy/pilot cohorts and publication bias",
+    "McMenamin historical sample reuse; no independent replication count for reused dataset",
+    "bounded-error assumption not calibrated from descriptive 80th percentile or median",
+    "source-anchor model may be impossible to establish noninvasively; no risk-bearing self experiments or clinical instructions"
+  ],
+  "negative_null_findings": [
+    "S1 little improvement with more model detail",
+    "S2 no true source ground truth and small fit differences despite localization discrepancy",
+    "S3 source-space ICA failure",
+    "S4 uncorrected group's ratio reduction not established; no direct between-group inference from abstract",
+    "no new raw human data reanalysis, no selective autonomic control or delayed feedback-free evidence"
+  ],
+  "new_frontier": "F03i",
+  "next_question": "Can independently observed source-null and source-positive contrasts bound calibration errors jointly in held-out contexts, rather than assume source-domain anchors? Seek accessible paired EEG/EMG or simultaneous multimodal data and estimate the target-direction uncertainty separately from sensor fit; test differential leakage and actual trial-level retention.",
+  "decisions": [
+    "Selected EEG/EMG forward-model validation as independent discipline after scalar reference problem.",
+    "Selected exact 2D anchor geometry benchmark; all parameters synthetic.",
+    "No direct dataset download; no claims of held-out empirical performance.",
+    "Directory listing unsupported; exact canonical slot path absent and branch matched prior checkpoint head earlier."
+  ]
+}
