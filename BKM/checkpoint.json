@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-036",
-  "last_path": "BKM/runs/20261205T151121Z-BKM-036.json",
-  "last_commit": "cebef70a8aa3db0ac0e2694a4c6d8653d24bdbab",
+  "last_run": "BKM-037",
+  "last_path": "BKM/runs/20261205T161121Z-BKM-037.json",
+  "last_commit": "8612ee7d77547e4718c6ea4df1ed738871203af9",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -164,9 +164,13 @@
     "10.3389/fnhum.2024.1279183",
     "10.1109/tnsre.2023.3281356",
     "10.1016/j.neuroimage.2009.10.010",
-    "10.1007/s00702-018-1877-1"
+    "10.1007/s00702-018-1877-1",
+    "10.1016/j.neuroimage.2015.04.020",
+    "10.1007/s00429-025-03053-w",
+    "10.1162/imag_a_00179",
+    "10.1109/TNSRE.2020.3000971"
   ],
-  "next_frontier": "F03i",
+  "next_frontier": "F03j",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -246,7 +250,9 @@
     "F03g: independent two-reference affine proxy calibration gives sharp bounded contrast interval conditional on same gain, stable known reference and joint error bounds; single reference insufficient; anchor drift and changing biological mixing remain unidentifiable.",
     "Preserve Ma cross-session null and metadata 11988/12500 retained; Pun two-participant drift; White ratio denominator, learner selection and navigation null; Lee class-substitution invariance and transfer null. Figshare DNS failed; Dryad/NEMAR metadata only; no new raw reanalysis or autonomic control.",
     "F03h: full rank source-domain anchor matrix alone insufficient with uncertain calibration; exact feasible target extrema via sign-sector polyhedra conditional on known source anchors, stable linear mixing, independent simultaneous error bounds and compact state set. Orthogonal vs near-collinear synthetic counterexample; validate source-domain transport empirically.",
-    "Preserve Piastra marginal model-detail improvement and pair-level 80th percentiles, Liu no ground truth and 36 collected/34 analyzed figure denominators, McMenamin reused cohort and source-space ICA failure, La Marca small pilot within-group ratio only. Donders DOI inaccessible, no raw reanalysis or new selective autonomic control/feedback-free retention."
+    "Preserve Piastra marginal model-detail improvement and pair-level 80th percentiles, Liu no ground truth and 36 collected/34 analyzed figure denominators, McMenamin reused cohort and source-space ICA failure, La Marca small pilot within-group ratio only. Donders DOI inaccessible, no raw reanalysis or new selective autonomic control/feedback-free retention.",
+    "F03i: shared scalar nuisance joint feasibility across calibrated modalities can sharpen target extrema; opposing gain signs synthetic, not empirical. Hidden target-aligned common nuisance remains nonidentifiable; validate independently held-out source-null and positive contrasts, gain transport and time alignment.",
+    "Preserve Zich cross-modal lateralization mismatch, Yakovlev ERD-hemodynamic null and anatomical-channel null, Seedat low-frequency interference and no equivalence claim, Richer phantom amplitude dependence. OSF z6w2t inaccessible; README says preprocessed data; no human raw reanalysis or delayed feedback-free control."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -401,197 +407,58 @@
     "38410258",
     "37252873",
     "19833218",
-    "29582150"
+    "29582150",
+    "25887263",
+    "41417240",
+    "40800346",
+    "32746290"
   ],
-  "next_question": "Can independently observed source-null and source-positive contrasts bound calibration errors jointly in held-out contexts, rather than assume source-domain anchors? Seek accessible paired EEG/EMG or simultaneous multimodal data and estimate the target-direction uncertainty separately from sensor fit; test differential leakage and actual trial-level retention.",
+  "next_question": "Can multiple shared and private nuisance directions be bounded using independently held-out source-null contrasts and cross-modal time-alignment, and what minimum calibration design rules out target-aligned hidden nuisance? Prioritize ground-truth phantom/open data or published source-level contrasts; keep biological transfer unproven.",
   "last_delta": {
     "distinct_publications": 4,
     "primary_human_publications": 3,
-    "secondary_human_publications": 1,
+    "engineering_phantom": 1,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
-    "published_aggregate_reanalysis": true,
+    "published_aggregate_reanalysis": false,
     "math_results": 1,
     "computation": {
       "grid": 625,
       "designs": {
-        "orthogonal": {
+        "opposite": {
           "feasible": 625,
-          "positive": 243,
-          "negative": 243,
-          "ambiguous": 139,
-          "mean_width": 1.1714
+          "pos": 193,
+          "neg": 193,
+          "amb": 239,
+          "relaxPos": 0,
+          "relaxNeg": 0,
+          "witnesses": 8153,
+          "violations": 0,
+          "meanWidth": 1.1909333333333334
         },
-        "near_collinear": {
-          "feasible": 625,
-          "positive": 187,
-          "negative": 187,
-          "ambiguous": 251,
-          "mean_width": 2.3513406349206334
+        "same": {
+          "feasible": 415,
+          "pos": 40,
+          "neg": 40,
+          "amb": 335,
+          "relaxPos": 0,
+          "relaxNeg": 0,
+          "witnesses": 14863,
+          "violations": 0,
+          "meanWidth": 4.279518072289156
         }
       },
-      "common": 625,
-      "orthogonal_only_positive": 56,
-      "near_only_positive": 0,
-      "examples": [
-        {
-          "Y": [
-            -12,
-            1
-          ],
-          "orthogonal": [
-            [
-              5,
-              5
-            ],
-            [
-              20,
-              15
-            ]
-          ],
-          "near_collinear": [
-            [
-              -2,
-              1
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        },
-        {
-          "Y": [
-            -12,
-            2
-          ],
-          "orthogonal": [
-            [
-              5,
-              5
-            ],
-            [
-              25,
-              15
-            ]
-          ],
-          "near_collinear": [
-            [
-              -30,
-              15
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        },
-        {
-          "Y": [
-            -8,
-            4
-          ],
-          "orthogonal": [
-            [
-              5,
-              25
-            ],
-            [
-              2,
-              1
-            ]
-          ],
-          "near_collinear": [
-            [
-              -30,
-              15
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        },
-        {
-          "Y": [
-            0,
-            4
-          ],
-          "orthogonal": [
-            [
-              200,
-              400
-            ],
-            [
-              30,
-              15
-            ]
-          ],
-          "near_collinear": [
-            [
-              -2,
-              1
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        },
-        {
-          "Y": [
-            0,
-            2
-          ],
-          "orthogonal": [
-            [
-              50,
-              400
-            ],
-            [
-              250,
-              200
-            ]
-          ],
-          "near_collinear": [
-            [
-              -2,
-              1
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        },
-        {
-          "Y": [
-            4,
-            4
-          ],
-          "orthogonal": [
-            [
-              100,
-              400
-            ],
-            [
-              2,
-              1
-            ]
-          ],
-          "near_collinear": [
-            [
-              -2,
-              1
-            ],
-            [
-              2,
-              1
-            ]
-          ]
-        }
-      ]
+      "example": {
+        "opposite": [
+          0.75,
+          1.25
+        ],
+        "same": [
+          -3,
+          3
+        ]
+      }
     }
   },
   "seen_other_ids": [
