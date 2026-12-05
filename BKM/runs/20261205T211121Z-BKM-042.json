@@ -1,0 +1,418 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-042",
+  "utc_slot": "2026-12-05T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-041",
+    "path": "BKM/runs/20261205T201121Z-BKM-041.json",
+    "commit": "5e8c7111d7836a1f574bbd4133b427ddc4a81462",
+    "checkpoint_blob": "adae0897fbf4994e5c84a5c4dd614515895cb900",
+    "branch_head": "18676b477a458ea650396f0495fa625ed022f800"
+  },
+  "frontier": "F03n",
+  "question": "Can a sound abstraction of continuous adaptive preprocessing certify finite-horizon residual decay for all reachable histories, or identify persistent observational memory cycles, and can independent target-null waveform data bound the abstraction error?",
+  "source_ledger": {
+    "platforms": [
+      "PubMed indexed records",
+      "PMC indexed methods/results",
+      "Frontiers",
+      "Wiley",
+      "university repositories Glasgow/Stirling/UC",
+      "NEMAR",
+      "OSF attempted"
+    ],
+    "dedup": "5 distinct DOI and PMID pairs absent from checkpoint; 3 or more different underlying study groups plausible, independent cohort count unknown; commentary and secondary analysis not new clinical trials; no historical bibliography audit",
+    "new_dois": [
+      "10.3389/fpsyg.2012.00131",
+      "10.1016/j.jneumeth.2012.06.011",
+      "10.1111/psyp.12437",
+      "10.1016/j.neuroimage.2019.01.026",
+      "10.1111/psyp.14531"
+    ],
+    "new_pmids": [
+      "22586415",
+      "22743800",
+      "25903295",
+      "30639330",
+      "38297978"
+    ]
+  },
+  "new_evidence": [
+    {
+      "author": "Rousselet",
+      "date": "2012-05-04",
+      "doi": "10.3389/fpsyg.2012.00131",
+      "pmid": "22586415",
+      "urls": [
+        "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2012.00131/full",
+        "https://eprints.gla.ac.uk/69584/"
+      ],
+      "access": "publisher methods/results and appendix indexed text",
+      "type": "commentary with original secondary EEG analysis and simulation",
+      "species": "human and synthetic",
+      "n": null,
+      "recordings": 30,
+      "available_sessions": 55,
+      "comparator": "unfiltered data; forward vs bidirectional filters",
+      "measure": "ERP onset timing; filter impulse response; literature survey",
+      "units": "ms, Hz, counts",
+      "effect": {
+        "survey_causal_highpass": 1,
+        "survey_total": 158,
+        "selected_sessions": 30,
+        "available_sessions": 55
+      },
+      "uncertainty": null,
+      "confounders": [
+        "selected highest GLM fit sessions",
+        "single electrode",
+        "large ERP effects; low SNR transfer uncertain"
+      ],
+      "finding": "Forward filters do not anticipate the input; low-pass filtering can delay onset, and phase distortion remains. Noncausal highpass can make apparent onset earlier. Author reports little distortion for tested large effects with some lowpass settings; this is not universal."
+    },
+    {
+      "author": "Acunzo et al.",
+      "date": "2012-06-26",
+      "doi": "10.1016/j.jneumeth.2012.06.011",
+      "pmid": "22743800",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/22743800/",
+        "https://dspace.stir.ac.uk/handle/1893/20191"
+      ],
+      "access": "abstract and repository metadata only",
+      "type": "EEG processing comparison and literature survey",
+      "species": "human",
+      "n": null,
+      "comparator": "different high-pass cutoffs",
+      "measure": "C1 component bias and literature filter settings",
+      "units": "Hz, counts",
+      "effect": {
+        "papers_above_0_1Hz": 80,
+        "papers_total": 185,
+        "proportion": 0.43243243243243246
+      },
+      "uncertainty": null,
+      "confounders": [
+        "survey setting does not prove an erroneous published result",
+        "sample size and quantitative physiological effects not recovered"
+      ],
+      "finding": "Acausal highpass processing biased early ERP estimates. Corrigendum DOI 10.1016/j.jneumeth.2012.08.023 listed; contents not checked, no corrected numerical claim beyond abstract."
+    },
+    {
+      "author": "Tanner et al.",
+      "date": "2015-04-22",
+      "doi": "10.1111/psyp.12437",
+      "pmid": "25903295",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/25903295/",
+        "https://onlinelibrary.wiley.com/doi/10.1111/psyp.12437",
+        "https://escholarship.org/uc/item/1p7352t2"
+      ],
+      "access": "abstract; direct PMC blocked",
+      "type": "human language ERP within-record processing comparison",
+      "species": "human",
+      "n": null,
+      "comparator": "unfiltered semantic and syntactic contrast versus highpass filtered",
+      "measure": "N400/P600/P2 ERP contrast",
+      "units": "Hz; amplitude effect magnitude not recovered",
+      "effect": {
+        "cutoff_artifact_reported_from_Hz": 0.3,
+        "amplitude": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "offline noncausal filtering",
+        "task-specific slow waveform",
+        "sample and exact p not recovered"
+      ],
+      "finding": "Opposite-polarity artifactual peaks reached significance with highpass at 0.3 Hz or greater; preprocessing can change the apparent biological component."
+    },
+    {
+      "author": "Leske and Dalal",
+      "date": "2019-01-11",
+      "doi": "10.1016/j.neuroimage.2019.01.026",
+      "pmid": "30639330",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/30639330/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6456018/"
+      ],
+      "access": "indexed full-text methods/results excerpts",
+      "type": "within-record algorithm comparison with synthetic noise and test waveforms",
+      "species": "human and synthetic",
+      "n": 2,
+      "n_breakdown": {
+        "MEG": 1,
+        "EEG_sleep": 1
+      },
+      "trials": {
+        "MEG": 40,
+        "EEG": 4197
+      },
+      "comparator": "original practically line-noise-free MEG plus notch, DFT, CleanLine, spectrum interpolation; sleep EEG ground truth unknown",
+      "measure": "normalized RMSE against original MEG and ringing",
+      "units": "dimensionless nRMSE",
+      "effect": {
+        "abrupt_noise_original": 0.245,
+        "interpolation": 0.0201,
+        "notch": 0.0221,
+        "DFT": 0.0439,
+        "CleanLine": 0.0454,
+        "synthetic_impulse_RMSE_notch": 0.0038,
+        "synthetic_impulse_RMSE_DFT": 0.0014
+      },
+      "uncertainty": "large DFT and CleanLine variation; numerical confidence interval not recovered",
+      "confounders": [
+        "single participant per modality",
+        "trial-level not person-level inference",
+        "different segment lengths and filter parameters",
+        "line-noise-free recording is proxy, not known neural source truth"
+      ],
+      "finding": "DFT and CleanLine left distortions for abrupt line-noise transitions; interpolation and notch performed better in that test. Continuous FFT can spread distortions across long time intervals; offline result not online guarantee."
+    },
+    {
+      "author": "Zhang et al.",
+      "date": "2024-01-31",
+      "doi": "10.1111/psyp.14531",
+      "pmid": "38297978",
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/38297978/",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC11096084/"
+      ],
+      "access": "indexed full-text methods/results; direct PMC blocked",
+      "type": "secondary ERP CORE comparison and synthetic template",
+      "species": "human and synthetic",
+      "n": 40,
+      "n_note": "source cohort size, exact P3 retained count not verified",
+      "comparator": "candidate offline filters, target-minus-standard wave; simulated P3",
+      "measure": "SNR based on standardized measurement error, artifactual peak percentage (APP)",
+      "units": "Hz, percent",
+      "effect": {
+        "highpass_0_5_lowpass_5_APP_percent": 12.2,
+        "highpass_0_1_lowpass_5_APP_percent": 0.5,
+        "chosen_APP_threshold_percent": 5
+      },
+      "uncertainty": null,
+      "confounders": [
+        "simulated waveform fitted to aggregate data",
+        "task and scoring dependence",
+        "offline noncausal filtering",
+        "companion paper and preprint not independent"
+      ],
+      "finding": "SNR-optimal filter fails chosen waveform distortion criterion. Optimizing the scoring metric alone is unsafe."
+    }
+  ],
+  "published_aggregate_reanalysis": {
+    "Acunzo_fraction": 0.43243243243243246,
+    "Zhang_APP_ratio": 24.4,
+    "Zhang_APP_difference_percentage_points": 11.7,
+    "Leske_nRMSE_difference_notch_minus_interpolation": 0.0020000000000000018,
+    "limits": "published rounded aggregates only; no causal physiological effect or new uncertainty estimate"
+  },
+  "dataset": {
+    "name": "ERP CORE",
+    "url": "https://www.nemar.org/dataset/nm000132",
+    "dataset_doi": "10.82901/nemar.nm000132",
+    "publication_doi": "10.1016/j.neuroimage.2020.117465",
+    "n": 40,
+    "recordings": 240,
+    "archive_zip_GB": 14.1,
+    "reported_dataset_GB": 17.5,
+    "scripts": "https://github.com/lucklab/ERP_CORE",
+    "osf": "https://osf.io/98kqp/",
+    "access": "NEMAR metadata and GitHub README indexed; OSF scripts direct page inaccessible; no download or waveform analysis; dataset paper not separately counted; same underlying Zhang cohort",
+    "limit": "rest and standard trials are not independent target-null ground truth"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "x_target",
+      "w",
+      "raw_y",
+      "algorithm_state_s",
+      "score",
+      "retention_inference"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x_target",
+        "sign": null,
+        "evidence": "hypothesis, not tested"
+      },
+      {
+        "from": "v",
+        "to": "x_target",
+        "sign": null,
+        "evidence": "possible feedback route, not measured"
+      },
+      {
+        "from": "x_target",
+        "to": "raw_y",
+        "sign": null,
+        "evidence": "proxy measurement model"
+      },
+      {
+        "from": "w",
+        "to": "raw_y",
+        "sign": null,
+        "evidence": "Leske nonstationary contamination; synthetic addition to human record"
+      },
+      {
+        "from": "raw_y",
+        "to": "algorithm_state_s",
+        "sign": null,
+        "evidence": "stateful preprocessing model; actual filters vary"
+      },
+      {
+        "from": "algorithm_state_s",
+        "to": "score",
+        "sign": null,
+        "evidence": "exact synthetic counterexample; temporal ringing in empirical processing literature is distinct"
+      },
+      {
+        "from": "raw_y",
+        "to": "score",
+        "sign": null,
+        "evidence": "filter comparison"
+      },
+      {
+        "from": "score",
+        "to": "retention_inference",
+        "sign": null,
+        "evidence": "potential confounding, not evidence of actual clinical error"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta), unestimated; u intentional input, v external feedback, w disturbances",
+    "measurement": "y=H(x)+epsilon; H uncalibrated",
+    "digital": "s_(k+1)=T(s_k,z_k), score=P(s_k,z_k); z is full raw input, not necessarily true target. After matched pulse, replay identical suffix across two state copies."
+  },
+  "control_assessment": {
+    "measurement": "supported for EEG/MEG proxies",
+    "modulation": "task-associated ERP only",
+    "causal_effect": "processing intervention on same recorded data; not biological intervention",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "limited to studied recording contexts; no universal certificate"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0043",
+    "type": "finite-state graph reachability certificate and continuous contraction sufficient bound; standard automata/graph and stability mathematics applied to BKM, not novel general theorem",
+    "assumptions": [
+      "finite deterministic transducer with known transition and output maps; finite suffix alphabet; reachable postpulse state-pair set specified independently",
+      "common suffix after verified true target offset; tolerance epsilon>=0; all allowed suffix words admitted (restricted histories require graph product with admissibility automaton)",
+      "diagonal state pairs absorbing in deterministic identical replay"
+    ],
+    "definition": "Product pair vertex (p,q); edge labeled a maps to (T(p,a),T(q,a)); bad edge if |P(p,a)-P(q,a)|>epsilon. Let R be reachable vertices, K be vertices from which a bad edge can be traversed, including its source. W is least integer such that every suffix at every index k>=W has no bad edge (index starts 0), or infinity.",
+    "result": "W is finite iff induced graph R intersect K has no directed cycle. When finite W is maximum number of edges in a path ending in a bad edge, or 0 if none. Any cycle in R intersect K can be traversed arbitrarily often before following a path to a bad edge. Conversely arbitrarily long bad-ending paths in finite graph must revisit a vertex that lies in R intersect K. DAG longest-path recurrence yields exact W. A cycle need not itself contain a bad edge. Infinitely many violations on one trajectory require reachable cycle containing a bad edge; this is a strictly stronger condition.",
+    "counterexample": "Two states A,B. On wait input both hold state and output 0; on reveal input A outputs 1, B outputs 0, both go to B. Initial pair A,B. wait^n reveal gives discrepancy at arbitrary n, but every infinite trajectory has at most one discrepancy. A quiet washout prefix is not a certificate.",
+    "continuous_extension": "A sound finite abstraction covers every concrete transition and upper-bounds each edge discrepancy (including quantization error). Acyclic reachable co-bad graph proves finite washout; a cycle only means uncertified unless concretely realizable. Alternatively if d(T(p,z),T(q,z))<=rho*d(p,q)+delta for every allowed common z, 0<=rho<1, then d_k<=rho^k*d0+delta*(1-rho^k)/(1-rho). If output discrepancy <=L*d_k+eta, a finite uniform tolerance crossing follows for epsilon>L*delta/(1-rho)+eta; this is sufficient not necessary. For exact incremental contraction delta=0. Approximation floor and initial pair bound must be calibrated.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaust all deterministic 3-state 2-input 2-output Mealy machines and 3 unordered distinct initial pairs; compare graph-cycle/longest-path method against independent exact subset-orbit periodicity and last-violation scan; tolerance zero",
+      "code": "function experiment(){\n const pairs=[[0,1],[0,2],[1,2]], ix=(p,q)=>p===q?-1:pairs.findIndex(([a,b])=>a===Math.min(p,q)&&b===Math.max(p,q));\n let models=0,cases=0,finite=0,unbounded=0,dormantOnly=0,mismatch=0,maxFinite=0,hist=[0,0,0,0],witness=null;\n for(let ti=0;ti<729;ti++){\n  const T=Array.from({length:6},(_,i)=>Math.floor(ti/3**i)%3);\n  const E=pairs.map(([p,q])=>[0,1].map(a=>ix(T[2*p+a],T[2*q+a])));\n  const reach=E.map(es=>Array.from({length:3},(_,j)=>es.includes(j)));\n  for(let k=0;k<3;k++)for(let i=0;i<3;i++)for(let j=0;j<3;j++)reach[i][j] ||= reach[i][k]&&reach[k][j];\n  for(let oi=0;oi<64;oi++){\n   models++;const P=Array.from({length:6},(_,i)=>(oi>>i)&1);\n   const bad=pairs.map(([p,q])=>[0,1].map(a=>P[2*p+a]!==P[2*q+a]));\n   const B=bad.map(bs=>bs.some(Boolean));\n   const can=Array.from({length:3},(_,i)=>B[i]||B.some((b,j)=>b&&reach[i][j]));\n   for(let i=0;i<3;i++){\n    cases++;\n    const reachable=j=>j===i||reach[i][j];\n    const inf=can.some((b,j)=>b&&reachable(j)&&reach[j][j]);\n    let H=0;\n    if(!inf){const memo={};function depth(j){if(j<0||!can[j])return 0;if(j in memo)return memo[j];return memo[j]=Math.max(...E[j].map((v,a)=>Math.max(bad[j][a]?1:0,v>=0&&can[v]?1+depth(v):0)))}H=depth(i);}\n    let s=1<<i,k=0,last=-1;const seen=new Map(),flags=[];\n    while(!seen.has(s)){\n     seen.set(s,k);let next=0,b=false;\n     for(let j=0;j<3;j++)if(s&(1<<j)){b ||= B[j];for(const v of E[j])if(v>=0)next|=1<<v;}\n     flags.push(b);if(b)last=k;s=next;k++;\n    }\n    const independentInf=flags.slice(seen.get(s)).some(Boolean);\n    if(inf!==independentInf||(!inf&&H!==last+1))mismatch++;\n    if(inf){\n     unbounded++;\n     const badOnCycle=bad.some((bs,j)=>reachable(j)&&bs.some((b,a)=>b&&E[j][a]>=0&&(E[j][a]===j||reach[E[j][a]][j])));\n     if(!badOnCycle){dormantOnly++;if(!witness)witness={T,P,initial:pairs[i],E,bad};}\n    }else{finite++;hist[H]++;maxFinite=Math.max(maxFinite,H);}\n   }\n  }\n }\n return {models,cases,finite,unbounded,dormantOnly,mismatch,maxFinite,hist,witness};\n}\nconsole.log(JSON.stringify(experiment()));",
+      "output": {
+        "models": 46656,
+        "cases": 139968,
+        "finite": 37152,
+        "unbounded": 102816,
+        "dormantOnly": 15744,
+        "mismatch": 0,
+        "maxFinite": 2,
+        "hist": [
+          16848,
+          15696,
+          4608,
+          0
+        ],
+        "witness": {
+          "T": [
+            1,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "P": [
+            0,
+            1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "initial": [
+            0,
+            1
+          ],
+          "E": [
+            [
+              0,
+              -1
+            ],
+            [
+              0,
+              -1
+            ],
+            [
+              -1,
+              -1
+            ]
+          ],
+          "bad": [
+            [
+              false,
+              true
+            ],
+            [
+              false,
+              true
+            ],
+            [
+              false,
+              false
+            ]
+          ]
+        }
+      }
+    },
+    "falsification": "On held-out recordings with independently bounded target-null suffix and logged algorithm state, replay matched histories with signed all-channel injections, identical suffix and adversarial context changes. Any residual above certified tolerance after W falsifies certificate or its assumptions. Quantized abstraction must bound actual reachable states and output errors independently. Native residual must be bounded separately.",
+    "limits": [
+      "No biological parameter fitted",
+      "no real algorithm abstraction certified",
+      "finite alphabet and arbitrary initial pair counts are synthetic, not frequencies in people",
+      "abstraction cycle may be spurious",
+      "offline identical suffix does not imply closed-loop physiological equality",
+      "quiet output can hide unobservable state"
+    ]
+  },
+  "red_team": [
+    "causal filter response is not causal biological effect",
+    "common arousal and measurement noise can mimic target and source identity not established",
+    "cohort overlap and selected sessions; no pooled significance",
+    "publication bias unknown; report negative processing results",
+    "no independent target-null waveform, no raw reanalysis, no empirical contraction or abstraction error bound",
+    "no risky interventions; simulation and public literature only; clinical work supervised"
+  ],
+  "negative_null_findings": [
+    "No new selective autonomic or delayed feedback-free control evidence",
+    "Rousselet lowpass effect limited in strong ERP case; not all filters produce same artifact",
+    "Tanner artifactual opposite-polarity significant peaks",
+    "Leske DFT/CleanLine failure under abrupt nonstationary noise; no source truth for sleep EEG",
+    "Zhang SNR optimum fails distortion threshold",
+    "direct PMC and OSF access limitations; no raw data"
+  ],
+  "new_frontier": "F03o",
+  "next_question": "Can independent frozen raw-replay scoring and a certified processing-memory washout separate biological retention from measurement carryover in controlled feedback-removal studies, using matched history and subject-level inference?",
+  "decisions": [
+    "selected temporal filter literature as empirical motivation, not validation of adaptive-state model",
+    "selected finite 3-state binary transducers, all initial distinct pairs and zero tolerance",
+    "selected next frontier to return to controlled biological retention rather than continuing synthetic-only loops",
+    "canonical scheduled path checked 404; search BKM-042 commits empty; directory listing unsupported so alternate-name audit incomplete"
+  ]
+}
