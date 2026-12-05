@@ -1,0 +1,358 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-023",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-022",
+  "previous_path": "BKM/runs/20261205T011121Z-BKM-022.json",
+  "previous_commit": "5cfef2e72676c7ff88f646593e91718df7f01a5e",
+  "frontier": "F02u",
+  "scope": "Negative-control transport bounds and weak first-stage joint feasibility",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC indexed excerpts; direct access blocked",
+    "Oxford Academic",
+    "Springer/BMC",
+    "AEA",
+    "OpenAlex metadata"
+  ],
+  "source_ledger": [
+    {
+      "author": "Sanderson, Macdonald-Wallis, Davey Smith",
+      "date": "2017-09-27 online; 2018-04-01 issue",
+      "doi": "10.1093/ije/dyx213",
+      "pmid": "29088358",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29088358/",
+      "access": "indexed abstract and OpenAlex metadata; direct PubMed blocked",
+      "type": "methodological analysis and Monte Carlo",
+      "species": null,
+      "n": null,
+      "control": "simulated exposure and negative-control exposure with varying measurement error",
+      "measurement": "coefficient bias",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Measurement error in either variable can bias calibration; negative control exposure cannot in general quantify the true exposure effect precisely.",
+      "confounders": [
+        "differential measurement error",
+        "comparability of confounding across exposures"
+      ],
+      "relevance": "Negative-control measurement cannot be assumed to bound an unmeasured physiological path."
+    },
+    {
+      "author": "Hwang, Quiroz, Gallego",
+      "date": "2022-07-27",
+      "doi": "10.1186/s12874-022-01687-6",
+      "pmid": "35896966",
+      "url": "https://doi.org/10.1186/s12874-022-01687-6",
+      "access": "indexed publisher and PMC methods/results excerpts; direct PMC blocked",
+      "type": "simulation methodology",
+      "species": null,
+      "n": null,
+      "synthetic_n_per_iteration": 50000,
+      "iterations_per_scenario": 500,
+      "control": "uncalibrated vs calibrated; suitable and unsuitable negative controls",
+      "measurement": "bias and nominal 95% interval coverage",
+      "units": "coverage probability; effect estimate on model scale",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Calibration generally improved coverage but did not consistently remove point-estimate bias; performance depends on bias similarity.",
+      "confounders": [
+        "synthetic model specification",
+        "positivity",
+        "measurement error",
+        "negative-control comparability"
+      ],
+      "relevance": "Calibration coverage is not a deterministic biological exclusion bound."
+    },
+    {
+      "author": "Dukes, Richardson, Shahn, Robins, Tchetgen Tchetgen",
+      "date": "2024-11-22 online; 2025 issue",
+      "doi": "10.1093/biomet/asae064",
+      "pmid": "40046718",
+      "url": "https://academic.oup.com/biomet/article-abstract/112/1/asae064/7907185",
+      "alternate_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11878522/",
+      "access": "publisher abstract and indexed PMC data analysis excerpt; direct PMC blocked",
+      "type": "methodology with simulation and secondary observational human analysis",
+      "species": "human",
+      "n": 8463,
+      "control": "1787 residents absent from cities at time of bombing, assumed zero prompt exposure",
+      "measurement": "radiation dose and long-term health outcomes",
+      "units": "Gy for dose",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Identification with invalid IV can use a negative-control population/outcome under a parallel-trend-type assumption. Reference population is not automatically exchangeable.",
+      "confounders": [
+        "socioeconomic differences",
+        "transport assumption",
+        "observational selection"
+      ],
+      "relevance": "Separating exclusion violations requires an explicit transport bridge, not an outcome merely named negative control."
+    },
+    {
+      "author": "Danieli, Nevo, Walk, Weinstein, Zeltzer",
+      "date": "2026-04",
+      "doi": "10.1257/aer.20240636",
+      "pmid": null,
+      "url": "https://www.aeaweb.org/articles?id=10.1257%2Faer.20240636",
+      "access": "publisher abstract and replication package listing; not downloaded",
+      "type": "econometric methodology",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "conditional independence falsification tests",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Conventional IV falsification tests can reject even valid designs because functional-form assumptions are tested jointly with independence/exclusion.",
+      "confounders": [
+        "functional form misspecification",
+        "negative control validity"
+      ],
+      "relevance": "A failed feasibility test rejects joint assumptions, not necessarily one causal path."
+    },
+    {
+      "author": "Zhang, Wu, Zhou et al.",
+      "date": "2026-09-26",
+      "doi": "10.1186/s12916-026-05260-6",
+      "pmid": null,
+      "url": "https://link.springer.com/article/10.1186/s12916-026-05260-6",
+      "access": "publisher early accepted article HTML abstract; detailed methods not present in retrieved HTML",
+      "type": "observational human target-trial emulation",
+      "species": "human",
+      "n": 48016,
+      "control": "24008 vaccinated and 24008 matched unvaccinated adolescents/young adults",
+      "measurement": "documented infection hazard ratio; unrelated health events for empirical calibration",
+      "units": "dimensionless HR",
+      "effect_size": {
+        "days_1_14_covid_HR": 0.33,
+        "days_1_14_other_respiratory_HR": 0.3,
+        "day_15_onward_covid_HR": 0.32,
+        "day_15_onward_other_respiratory_HR": 0.68
+      },
+      "uncertainty": {
+        "days_1_14_covid_CI": [
+          0.24,
+          0.47
+        ],
+        "days_1_14_other_CI": [
+          0.14,
+          0.63
+        ],
+        "day_15_onward_covid_CI": [
+          0.27,
+          0.36
+        ],
+        "day_15_onward_other_CI": [
+          0.6,
+          0.77
+        ],
+        "day_15_onward_other_empirical_null_p": 0.142
+      },
+      "finding": "Other respiratory infection associations changed by follow-up window; later association no longer distinct from empirical null. Temporal transport of control bias is questionable.",
+      "confounders": [
+        "healthcare seeking",
+        "behavior",
+        "temporal bias",
+        "residual confounding",
+        "early accepted version"
+      ],
+      "relevance": "Cross-domain example of context-dependent negative-control response; not a physiology control trial."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "methodological": 4,
+    "observational_primary": 1,
+    "physiology_control_trials": 0
+  },
+  "independence": "Five distinct DOI entries, three available PMIDs, none in checkpoint; distinct publications not five independent biological experiments; author/institution and data overlap not fully audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "T assigned goal",
+      "u realized volitional input",
+      "v external feedback",
+      "Z randomized auxiliary input",
+      "M mediator",
+      "A off-target physiology",
+      "N negative control readout",
+      "Y outcome",
+      "W latent background"
+    ],
+    "edges": [
+      {
+        "from": "T",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "compliance unknown"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "feedback policy"
+      },
+      {
+        "from": "u",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "target engagement"
+      },
+      {
+        "from": "u",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "mediator-relative direct effect"
+      },
+      {
+        "from": "Z",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "first stage may be weak"
+      },
+      {
+        "from": "Z",
+        "to": "A",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "exclusion violation"
+      },
+      {
+        "from": "A",
+        "to": "N",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "calibrated proxy"
+      },
+      {
+        "from": "A",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "bounded transport bridge"
+      },
+      {
+        "from": "M",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "constant slope in target context only"
+      },
+      {
+        "from": "W",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "latent confounding"
+      },
+      {
+        "from": "W",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "latent confounding"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon; H(x)=(m,n,q) in calibrated idealization",
+    "dynamics": "dm/dt=-km*(m-a*u-b*z-wM); dn/dt=-kn*(n-h*z-wN); dq/dt=-kq*(q-c*u-d*m-gamma*n-r*z-wY); positive rate constants; v affects u through unspecified policy. n is off-target state, not merely sensor value. At equilibrium with linear constant inputs and ideal measurement, e=gamma*h+r. No physical perturbation specified.",
+    "variables": {
+      "x": [
+        "m",
+        "n",
+        "q"
+      ],
+      "u": "volitional input",
+      "v": "external feedback",
+      "w": "latent disturbances",
+      "theta": "a,b,c,d,h,gamma,r,km,kn,kq",
+      "z": "abstract randomized input"
+    }
+  },
+  "control_assessment": {
+    "measurement": "conditional on proxy validity and independent error calibration",
+    "modulation": "no new physiology evidence",
+    "causal_effect": "randomized assignment total effect distinct from path-specific effect",
+    "selective_control": "not established",
+    "bidirectional": "not established in this round",
+    "feedback_free_retention": "no new evidence",
+    "generalization": "no new evidence; bridge transport must be tested"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0024",
+    "type": "conditional scalar partial-identification derivation and exact enumeration; interval/IV sensitivity principles, no novel general theorem claim",
+    "assumptions": [
+      "In a target context population contrasts obey k=b*d+e; randomized Z with stable linear additive mediator slope d, latent correlated disturbances allowed if independent of Z.",
+      "Independent negative-control calibration supplies e=gamma*n+r, |gamma|<=G and |r|<=R0. This is an assumption about off-target response transport, not transport of mediator slope. Negative-control contrast n need not be zero.",
+      "Simultaneous contrast intervals |b-bhat|<=B, |k-khat|<=K, |n-nhat|<=N; box uncertainty may be conservative when contrasts correlate. Calibration bounds must have joint coverage too."
+    ],
+    "derivation": [
+      "|e|<=G*(|nhat|+N)+R0=:R.",
+      "Triangle inequality yields |khat-bhat*d|<=K+B*|d|+R. This is necessary; for independent scalar box errors and symmetric gamma/r bounds it is also sufficient because each product interval and residual sum spans all values between endpoints.",
+      "For multiple Z with independently varying bridge parameters, intersect such feasible sets; with shared gamma, require common gamma and joint existential feasibility, not independent projections.",
+      "If |bhat|>B, every feasible d obeys |d|<=(|khat|+K+R)/(|bhat|-B). If |bhat|<=B one instrument alone admits an unbounded ray, even if zero is excluded; another instrument or prior bound may resolve it.",
+      "Zero excluded iff |khat|>K+R for scalar constraint; sign need not be identified when first-stage interval crosses zero.",
+      "Given joint confidence region coverage >=1-alpha, projection covers true d with >=1-alpha under bridge/model assumptions; no sampling coverage claimed for arbitrary deterministic bounds.",
+      "For total randomized target effect tau and first stage a, direct c=tau-a*d and indirect p=a*d must be projected jointly over feasible values; retain tau separately."
+    ],
+    "counterexample": {
+      "description": "A null negative control does not bound exclusion violation absent bridge: n=0,k=1,b=1; d arbitrary with e=1-d. Off-target effect can lie in a blind channel.",
+      "weak_stage_example": {
+        "bhat": 1,
+        "B": 1,
+        "khat": 5,
+        "K": 1,
+        "R": 1,
+        "feasible": "d>=1.5",
+        "note": "correct one-sided ray; zero excluded but magnitude unbounded"
+      }
+    },
+    "falsification": "Empty simultaneous feasible set rejects joint bridge/model/error assumptions; test gamma/residual calibration on held-out contexts with predeclared simultaneous coverage. Failure to reject is not validation.",
+    "method": "Exhaustive synthetic integer grid; G=R0=B=K=N=1; no biological data.",
+    "code_js": "function test(){let cases=0,miss=0,naiveFalse=0,zeroFirstStage=0,unbounded=0,sign=0;for(const b of [-2,-1,0,1,2])for(const d of [-3,-2,-1,0,1,2,3])for(const n of [-2,-1,0,1,2])for(const g of [-1,0,1])for(const r of [-1,0,1])for(const eb of [-1,0,1])for(const ek of [-1,0,1])for(const en of [-1,0,1]){const bh=b+eb,kh=b*d+g*n+r+ek,nh=n+en;const R=Math.abs(nh)+2;const feasible=x=>Math.abs(kh-bh*x)<=1+Math.abs(x)+R;cases++;if(!feasible(d))miss++;if(b===0)zeroFirstStage++;if(Math.abs(bh)<=1)unbounded++;if(bh!==0&&Math.sign(kh/bh)!==0&&Math.sign(kh/bh)!==Math.sign(d))naiveFalse++;if(!feasible(0))sign++;}return {cases,miss,naiveFalse,zeroFirstStage,unbounded,zeroExcluded:sign}}",
+    "output": {
+      "cases": 42525,
+      "miss": 0,
+      "naiveFalse": 6636,
+      "zeroFirstStage": 8505,
+      "unbounded": 25515,
+      "zeroExcluded": 6648
+    },
+    "limitations": [
+      "Grid includes zero actual and uncertain first stages; unbounded counts are single-instrument flags, not multi-instrument outcomes.",
+      "Naive false sign counts include a nonzero ratio sign when true slope zero.",
+      "No actual confidence interval construction, only conditional coverage statement."
+    ]
+  },
+  "red_team": [
+    "Negative control may itself respond to target pathway, or be blind to off-target physiology; independent calibration required.",
+    "Common arousal and context changes can violate bridge; control outcomes are proxies.",
+    "Weak first stage, postassignment selection, residual confounding, correlated measurement errors and publication bias remain.",
+    "No new causal physiological trial or raw-data reanalysis; clinical research only under appropriate supervision.",
+    "Nonrejection of a negative control is not evidence of equivalence."
+  ],
+  "negative_null_findings": [
+    "Sanderson measurement error undermines quantitative negative control calibration.",
+    "Hwang bias correction inconsistent despite improved coverage.",
+    "Danieli conventional falsification may reject valid IV when functional form fails.",
+    "Zhang late-window empirical-null result p=0.142; not equivalence.",
+    "No new biological access, bidirectionality, retention or transfer evidence."
+  ],
+  "next_frontier": "F02v",
+  "next_question": "Can independently measured multi-channel negative controls span all relevant off-target directions, with bounded residuals and held-out context transport? Derive a rank/conditioning certificate and return to real synchronized physiology datasets.",
+  "limitations": [
+    "Direct PMC blocked; indexed excerpts and publisher abstracts used. Zhang accepted HTML abstract only; sample effects from reported summaries.",
+    "No clinical registry or raw data analysis; no physical experiments.",
+    "Two PMIDs not verified; left null.",
+    "Canonical slot path checked absent; directory listing unsupported, cannot exhaust alternative names.",
+    "Historical bibliography audit remains open. Synthetic parameters and bridge chosen for research illustration."
+  ]
+}
