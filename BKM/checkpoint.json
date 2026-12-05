@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-023",
-  "last_path": "BKM/runs/20261205T021121Z-BKM-023.json",
-  "last_commit": "e3c2e6a6291cd8ddf8a31b71590fec1ccd8b6230",
+  "last_run": "BKM-024",
+  "last_path": "BKM/runs/20261205T031121Z-BKM-024.json",
+  "last_commit": "767adc10108ae54714770ae168c19903cd30b234",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -114,9 +114,13 @@
     "10.1186/s12874-022-01687-6",
     "10.1093/biomet/asae064",
     "10.1257/aer.20240636",
-    "10.1186/s12916-026-05260-6"
+    "10.1186/s12916-026-05260-6",
+    "10.1145/3242969.3242985",
+    "10.1038/s41597-020-00630-y",
+    "10.1038/s41597-025-05812-0",
+    "10.1037/bul0000128"
   ],
-  "next_frontier": "F02v",
+  "next_frontier": "F02w",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -170,7 +174,9 @@
     "F02t: separate randomized assignment total effect from mediator-relative direct/indirect effect; bounded exclusion IV intersection requires independent off-target bounds, nonzero first stages, common slope and simultaneous uncertainty. No physical intervention or raw human analysis.",
     "Preserve Rhudy NFR facilitation and conditioning-only null; Jung performance association is postassignment, original assignment emotion contrast null; Suminska resting HRV null and retrospective registration. Audit cohort overlap and registry; no new retention.",
     "F02u: negative-control bridge e=gamma*n+r must be independently bounded and transported; zero control does not rule out hidden path. Weak first stage can yield unbounded sets; use simultaneous coverage and common-parameter feasibility.",
-    "Preserve Sanderson measurement error, Hwang inconsistent bias correction, Danieli functional-form falsification, Zhang window dependence. No new physiological intervention or retention evidence; return to synchronized datasets."
+    "Preserve Sanderson measurement error, Hwang inconsistent bias correction, Danieli functional-form falsification, Zhang window dependence. No new physiological intervention or retention evidence; return to synchronized datasets.",
+    "F02v: functional coverage requires l in row(C); dropout robustness needs intersection of retained row spaces, not global full rank; fixed q requires joint context compatibility. Empirical independent C/l and simultaneous calibration remain absent.",
+    "K-EmoCon published missingness audit: at most 21 potentially paired EDA/Polar HR, at most 19 excluding reported partial Polar streams; no raw waveform reanalysis. WESAD and EmpathicSchool candidate datasets, QoL_Stress CSV access blocked; no new control or retention evidence."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -279,21 +285,33 @@
     "27647810",
     "29088358",
     "35896966",
-    "40046718"
+    "40046718",
+    "32901038",
+    "41266443",
+    "29389177"
   ],
-  "next_question": "Can independently measured multi-channel negative controls span all relevant off-target directions, with bounded residuals and held-out context transport? Derive a rank/conditioning certificate and return to real synchronized physiology datasets.",
+  "next_question": "Can a held-out subject/context analysis on an accessible synchronized dataset falsify transport of a predeclared sensor bridge under actual channel dropout and motion, while keeping observational prediction distinct from causal calibration? Prioritize raw open data access and aggregate reproducible results before adding more synthetic certificates.",
   "last_delta": {
-    "distinct_publications": 5,
-    "methodological": 4,
-    "observational_primary": 1,
-    "physiology_trials": 0,
+    "distinct_publications": 4,
+    "primary_human_datasets": 3,
+    "meta_analysis": 1,
+    "new_voluntary_control_trials": 0,
     "math_results": 1,
-    "cases": 42525,
-    "miss": 0,
-    "naiveFalse": 6636,
-    "zeroFirstStage": 8505,
-    "unbounded": 25515,
-    "zeroExcluded": 6648
+    "cases": 511758,
+    "base": 362404,
+    "robust": 22984,
+    "robustRankDeficient": 22984,
+    "baseFullRank": 307008,
+    "robustFullRank": 0,
+    "rankCheckMismatch": 0,
+    "empirical": {
+      "n": 32,
+      "edaMissing": 6,
+      "polarMissing": 7,
+      "overlap": 2,
+      "bothPotential": 21,
+      "bothWithoutReportedPartialPolarAtMost": 19
+    }
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
