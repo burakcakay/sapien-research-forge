@@ -1,0 +1,406 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-030",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T09:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-029",
+  "previous_path": "BKM/runs/20261205T081121Z-BKM-029.json",
+  "previous_commit": "314af2c55ad4dc02add895dadbb289cfb59b70db",
+  "frontier": "F03b",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed and direct",
+    "Springer",
+    "Frontiers",
+    "ResearchGate indexed text",
+    "OSF attempted"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Belinskaia et al., Short-delay neurofeedback facilitates training of the parietal alpha rhythm",
+      "date": "2020-12-16",
+      "doi": "10.1088/1741-2552/abc8d7",
+      "pmid": "33166941",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33166941/",
+      "additional_url": "https://www.researchgate.net/publication/346812409_Short-delay_neurofeedback_facilitates_training_of_the_parietal_alpha_rhythm",
+      "access": "PubMed abstract and indexed full-text Methods/Discussion via ResearchGate",
+      "species": "human",
+      "study_type": "controlled parallel-group proof of concept",
+      "n": 40,
+      "n_analyzed": 35,
+      "control": "yoked mock feedback and extra 250/500 ms delay groups",
+      "measurement": "P4 alpha power, spindle incidence, duration and amplitude",
+      "unit": "ms (latency), spindle rate (numeric scale not extracted)",
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Base end-to-end latency 244 ms; added delay 250 or 500 ms. Post-training alpha change absent at longest latency; spindle incidence more responsive than duration/amplitude.",
+      "confounders": [
+        "5 technical exclusions",
+        "small groups",
+        "automatic learning instructions",
+        "immediate posttest only",
+        "delay can alter credit assignment and contingency"
+      ],
+      "negative": "No sustained alpha change at longest latency; no delayed retention test.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Asai et al., Real-Time Detection and Feedback of Canonical Electroencephalogram Microstates",
+      "date": "2022-02-25",
+      "doi": "10.3389/fnsys.2022.786200",
+      "pmid": "35283737",
+      "url": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2022.786200/full",
+      "access": "publisher full-text Methods/Results and PubMed abstract",
+      "species": "human",
+      "study_type": "within-subject feedback delay experiment",
+      "n": 18,
+      "n_analyzed": 18,
+      "control": "0,1,20 s added delays; no-target/task-general baselines",
+      "measurement": "EEG microstate hits",
+      "unit": "count; baseline-relative ratio",
+      "effect_size": {
+        "raw_total_means": [
+          181.6,
+          169.6,
+          167.3
+        ],
+        "delay_order_s": [
+          0,
+          1,
+          20
+        ],
+        "relative_total_F": [
+          4.86,
+          2,
+          34
+        ],
+        "p": 0.0139
+      },
+      "uncertainty": {
+        "raw_total_sd": [
+          46.96,
+          49.74,
+          54.13
+        ],
+        "BF10_no_delay_total_vs_baseline": 1.52
+      },
+      "findings": "Total relative hits depended on delay, but target specificity was not confirmed under task-general baseline.",
+      "confounders": [
+        "weak Bayes evidence vs baseline",
+        "thresholds vary",
+        "microstate base rates",
+        "task-general arousal",
+        "single day"
+      ],
+      "negative": "No confirmed target-by-detected-state specificity; no delayed retention.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Mathew, Lefèvre and Crevecoeur, Savings in Human Force Field Learning Supported by Feedback Adaptation",
+      "date": "2021-09-21",
+      "doi": "10.1523/eneuro.0088-21.2021",
+      "pmid": "34465612",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34465612/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8457419/",
+      "access": "PubMed abstract and indexed PMC full-text Methods/Results; direct PMC challenge",
+      "species": "human",
+      "study_type": "within-subject motor adaptation, two force directions",
+      "n": 16,
+      "n_analyzed": 16,
+      "control": "first exposure vs unexpected re-exposure after washout; opposite direction groups n=8 each",
+      "measurement": "first movement lateral deviation, terminal force, EMG",
+      "unit": "cm, N, normalized EMG",
+      "effect_size": {
+        "first_lateral_deviation_cm": [
+          7.9,
+          6.3
+        ],
+        "first_terminal_force_N": [
+          2.67,
+          1.58
+        ],
+        "pre_reach_PEC_eta_p2": 0.01,
+        "pre_reach_DELT_eta_p2": 0.04
+      },
+      "uncertainty": {
+        "pre_reach_PEC_p": 0.76,
+        "pre_reach_DELT_p": 0.54,
+        "pre_reach_PEC_BF01": 24.31,
+        "pre_reach_DELT_BF01": 16.91
+      },
+      "findings": "First re-exposure movement improved, but measured pre-reach muscle activity did not differ. Within-movement sensory feedback is available; first trial is not pre-information.",
+      "confounders": [
+        "same-session order",
+        "intrinsic proprioceptive and visual feedback",
+        "dual-pass filtering",
+        "motor result not autonomic control"
+      ],
+      "negative": "No pre-reach EMG difference; cannot exclude other pre-existing state or online correction.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Margraf et al., Effects of augmented feedback delay on neural correlates of feedback processing in motor practice",
+      "date": "2026-08-24",
+      "doi": "10.1007/s00221-026-07365-z",
+      "pmid": "42635839",
+      "url": "https://link.springer.com/article/10.1007/s00221-026-07365-z",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13503455/",
+      "access": "publisher and PMC full-text Methods/Results",
+      "species": "human",
+      "study_type": "preregistered within-subject motor EEG study",
+      "n": 40,
+      "n_analyzed": 33,
+      "control": "alternating 1500 and 7000 ms augmented feedback delays",
+      "measurement": "feedback-related negativity (FRN), error-related negativity (ERN), error positivity (Pe)",
+      "unit": "microvolt, ms",
+      "effect_size": {
+        "FRN_short_long_mean_uV": [
+          -1.29,
+          -0.5
+        ],
+        "interaction_partial_eta2": 0.12,
+        "interaction_p": 0.047,
+        "paired_d": -0.36
+      },
+      "uncertainty": {
+        "FRN_short_long_SD_uV": [
+          1.54,
+          1.74
+        ],
+        "FRN_peak_latency_ms_mean": 237.39,
+        "FRN_peak_latency_ms_SD": 14.63
+      },
+      "findings": "FRN contrast depended on delay; anticipated pre-feedback ERN/Pe components could not be identified, so those hypotheses could not be tested.",
+      "confounders": [
+        "7 exclusions",
+        "single session",
+        "intrinsic feedback remains",
+        "complex movement sequence",
+        "block-wise delays and expectations"
+      ],
+      "negative": "Failure to detect ERN/Pe is missing evidence, not evidence of zero intrinsic processing.",
+      "data": "https://osf.io/swj4c",
+      "preregistration": "AsPredicted #225329 (publisher reported)",
+      "archive_unique": true
+    },
+    {
+      "citation": "Widmann and Schröger, Filter effects and filter artifacts in the analysis of electrophysiological data",
+      "date": "2012-07-09",
+      "doi": "10.3389/fpsyg.2012.00233",
+      "pmid": "22787453",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3391960/",
+      "access": "indexed full-text methodological commentary and PubMed metadata",
+      "species": null,
+      "study_type": "methodological commentary and simulated signal demonstration",
+      "n": null,
+      "n_analyzed": null,
+      "control": "filter design comparisons",
+      "measurement": "response onset estimation",
+      "unit": "ms",
+      "effect_size": {
+        "illustrative_onset_underestimation_ms": [
+          4,
+          12,
+          42
+        ],
+        "causal_filter_overestimation_ms": 4
+      },
+      "uncertainty": null,
+      "findings": "Zero-phase preprocessing can move a later event into an earlier measured interval; causal filtering avoids future samples but introduces delay/shape tradeoffs.",
+      "confounders": [
+        "simulated example",
+        "filter-specific",
+        "onset estimator dependent"
+      ],
+      "negative": "A pre-event filtered deflection is not sufficient evidence of an earlier biological event.",
+      "archive_unique": true
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "primary_human_cohorts": 4,
+    "methodology": 1,
+    "new_selective_control_trials": 0,
+    "delayed_no_booster_retention_trials": 0
+  },
+  "dataset_access": {
+    "osf_swj4c": "publisher reports data; direct access failed; raw data not analyzed",
+    "asai": "available from authors per publisher; not obtained",
+    "raw_reanalysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "instruction/intent"
+      },
+      {
+        "id": "k",
+        "type": "retained policy hypothesis"
+      },
+      {
+        "id": "v",
+        "type": "external feedback information"
+      },
+      {
+        "id": "i",
+        "type": "intrinsic sensory feedback"
+      },
+      {
+        "id": "x",
+        "type": "physiological state"
+      },
+      {
+        "id": "y",
+        "type": "raw sensor"
+      },
+      {
+        "id": "s",
+        "type": "processed score"
+      },
+      {
+        "id": "w",
+        "type": "expectancy/arousal and noise"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": [
+          "10.1088/1741-2552/abc8d7",
+          "10.3389/fnsys.2022.786200"
+        ],
+        "conditions": "training and feedback delay manipulation; no direct selectivity"
+      },
+      {
+        "from": "i",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": [
+          "10.1523/eneuro.0088-21.2021"
+        ],
+        "conditions": "motor correction, not proof of autonomy"
+      },
+      {
+        "from": "k",
+        "to": "x",
+        "sign": "hypothetical",
+        "evidence": [],
+        "conditions": "latent retained policy not uniquely identified"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis; matched cue and assignment required"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "nuisance"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "sensor dependent",
+        "evidence": [],
+        "conditions": "measurement model"
+      },
+      {
+        "from": "y",
+        "to": "s",
+        "sign": "filter dependent",
+        "evidence": [
+          "10.3389/fpsyg.2012.00233"
+        ],
+        "conditions": "acausal processing can include samples after cutoff"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(physiological state, retained policy, sensory state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); intrinsic feedback i=I(x,w)",
+    "measurement": "y=H(x)+epsilon; processed fixed linear contrast S=sum_j a_j*y_j",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbances including expectancy and intrinsic sensory uncertainty"
+    },
+    "calibrated": false
+  },
+  "control_assessment": {
+    "measurability": "EEG/EMG demonstrated; temporal provenance required",
+    "modulation": "feedback-delay dependent modulation supported",
+    "causal_effect": "delay/feedback bundle only",
+    "selective_control": "not newly established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not established; first trial can contain feedback",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0031",
+    "type": "sharp worst-case linear leakage bound; elementary dual norm, no general novelty claim",
+    "estimand": "Pre-information contribution P to a fixed linear contrast score S, not a latent biological storage variable.",
+    "assumptions": "Raw samples are synchronized; earliest possible new information time T_min is independently bounded including cues, equipment, and relevant channels. Coefficients a_j fixed independently of evaluated data; for contrast samples j>=T_min, |y_j|<=M_j (bound on contrast, not single arm). Nonlinear or data-dependent pipelines are outside this formula unless their total influence is independently bounded.",
+    "derivation": "S=P+sum_{j>=T_min}a_j y_j, P=sum_{j<T_min}a_j y_j. Thus |S-P|<=L=sum_{j>=T_min}|a_j|M_j. Sharp over independent box bounds by choosing y_j=M_j sign(a_j), or the negative. Hence |P|>=max(0,|S|-L), and if P>=0, P>=max(0,S-L). For causal score support wholly before T_min, L=0. If nuisance contrast bounded B, then target contribution lower bound max(0,|S|-L-B) assuming additive decomposition and simultaneous coverage. No assumption that absence of external feedback implies absence of intrinsic learning.",
+    "counterexample": "At t=-1, centered three-point mean of raw samples at -2,-1,0 gives A/3 for a signal zero before t=0 and equal to A at t=0. A pre-feedback processed score can be positive with zero pre-feedback biological effect. A second counterexample: first trial can express online correction through intrinsic feedback even with no augmented feedback.",
+    "falsification": "Audit full pipeline with fixed prefix and perturbed suffix; any change in claimed prefix-only score refutes causal prefix independence. A bounded linear pipeline is auditable by coefficient support and independently calibrated contrast bounds. A random future label, concealed before cutoff, can detect systematic leakage but a null association does not prove no leakage. Need independently timed raw data, matched cue, control arm, and participant-level uncertainty; no physical self-experiment.",
+    "computation": {
+      "language": "JavaScript exact small integers",
+      "code": "function scan(){let n=0,violations=0,naiveFalse=0,certFalse=0,certTrue=0,tight=0,causalViolations=0;for(let p=0;p<=3;p++)for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let x=-3;x<=3;x++)for(let y=-3;y<=3;y++){let score=p+a*x+b*y,L=3*(Math.abs(a)+Math.abs(b)),lower=Math.max(0,score-L);n++;if(Math.abs(score-p)>L||lower>p)violations++;if(p===0&&score>0)naiveFalse++;if(p===0&&lower>0)certFalse++;if(p>0&&lower>0)certTrue++;if(Math.abs(score-p)===L)tight++;if(a===0&&b===0&&score!==p)causalViolations++;}return{n,violations,naiveFalse,certFalse,certTrue,tight,causalViolations,example:{past:0,future:[3,3],weights:[1,1],score:6,leak_bound:6,certified_past_lower:0}}}",
+      "output": {
+        "n": 4900,
+        "violations": 0,
+        "naiveFalse": 520,
+        "certFalse": 0,
+        "certTrue": 543,
+        "tight": 772,
+        "causalViolations": 0,
+        "example": {
+          "past": 0,
+          "future": [
+            3,
+            3
+          ],
+          "weights": [
+            1,
+            1
+          ],
+          "score": 6,
+          "leak_bound": 6,
+          "certified_past_lower": 0
+        }
+      },
+      "interpretation": "Grid over nonnegative prefix contribution 0..3, two future weights -2..2, future contrast amplitudes -3..3. Enumerative unit test, not biological data or statistical efficacy."
+    }
+  },
+  "red_team": [
+    "External feedback absent does not mean information-free: proprioception, efference copy, cue meaning and expectation persist.",
+    "First trial advantage can be within-trial reacquisition or retained feedback policy; does not locate storage.",
+    "Causal filters introduce delay and waveform distortion; timestamp jitter, baseline correction, normalization, artifact rejection, feature windows, training leakage and BOLD convolution must be audited end-to-end.",
+    "Small samples, exclusions, publication bias, overlapping trials and no delayed randomized retention; no causal molecular inference.",
+    "No clinical or self-experiment recommendations; only passive offline analysis and supervised research design."
+  ],
+  "negative_null_findings": [
+    "Asai target specificity not confirmed and Bayes factor only 1.52 against baseline.",
+    "Belinskaia longest latency immediate post-training null.",
+    "Mathew pre-reach EMG null despite improved first trial.",
+    "Margraf ERN/Pe not detected; hypothesis untestable.",
+    "Raw dataset not obtained; no new evidence for delayed no-feedback retention or selective voluntary control."
+  ],
+  "new_frontier": "F03c",
+  "next_question": "Can an end-to-end prefix-only EEG/EMG decoder and concealed randomized feedback label distinguish retained pre-command policy from fast intrinsic sensory correction on held-out trial-level data? First verify OSF swj4c timestamps, preprocessing and availability; use independent calibration of earliest informative event and nuisance rather than assume it.",
+  "decisions": [
+    "Prioritize temporal data provenance over additional synthetic success rates; selected linear fixed score to obtain exact bound.",
+    "Use motor adaptation only as a mechanistic analogue, not direct autonomic control.",
+    "Archive indexed full-text extracts as paraphrased numerical findings; no full article text.",
+    "Target path checked 404; directory-wide alternate-name duplicate check unavailable in fetch-file interface."
+  ]
+}
