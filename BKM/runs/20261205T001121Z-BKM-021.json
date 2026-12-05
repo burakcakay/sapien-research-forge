@@ -1,0 +1,293 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-021",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-020",
+  "previous_path": "BKM/runs/20261204T231121Z-BKM-020.json",
+  "previous_commit": "ee9061b7e7be3cf21662cf8e5a7bb94fd2609a9f",
+  "frontier": "F02s",
+  "scope": "Variable lag, bounded initial state and time-varying leakage; causal estimand distinction",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed article sections",
+    "Nature indexed article",
+    "Wiley indexed abstract",
+    "Washington University institutional repository metadata"
+  ],
+  "source_ledger": [
+    {
+      "id": "BKM-021-S1",
+      "citation": "Birn, Smith, Jones & Bandettini, NeuroImage 40(2), 644–654",
+      "date": "2008-04-01",
+      "online_date": "2007-12-15",
+      "doi": "10.1016/j.neuroimage.2007.11.059",
+      "pmid": "18234517",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2533266/",
+      "type": "controlled_human_methodology",
+      "species": "human",
+      "n": null,
+      "comparator": "canonical neuronal HRF and alternative regressors; rest and cued respiration conditions",
+      "measurement": "respiration volume per time and BOLD time course",
+      "unit": "seconds",
+      "effect_size": {
+        "late_undershoot_peak_approx_s": 16,
+        "optimal_voxel_latency_variation_approx_s": "±5 relative to mean"
+      },
+      "uncertainty": null,
+      "access": "indexed full-text results/discussion and PubMed abstract; direct PMC reopen blocked by CAPTCHA",
+      "finding": "A respiratory-specific temporal kernel fit cued changes better than typical activation HRFs; lag varied spatially and resting fit was less reliable without flexible latency.",
+      "confounders": [
+        "vascular heterogeneity",
+        "CO2",
+        "neuronal response to respiration",
+        "individual kernel noise"
+      ],
+      "limitations": "No subject count extracted; no extrapolation to pupil or individual control."
+    },
+    {
+      "id": "BKM-021-S2",
+      "citation": "Özbay et al., Communications Biology 2, 421",
+      "date": "2019-11-18",
+      "doi": "10.1038/s42003-019-0659-0",
+      "pmid": "31754651",
+      "url": "https://www.nature.com/articles/s42003-019-0659-0",
+      "type": "observational",
+      "species": "human",
+      "n": 7,
+      "n_scope": "NREM2 group analysis; total recruited not extracted",
+      "comparator": "within-recording EEG, PPG, respiration, heart rate and fMRI; exploratory NREM3 contrast",
+      "measurement": "lagged cross-correlation, mean Fisher z across subjects",
+      "unit": "dimensionless Fisher z; seconds",
+      "effect_size": {
+        "PPG_amplitude_gray_matter_BOLD_mean_z": 0.62,
+        "respiration_volume_gray_matter_mean_z": -0.44,
+        "heart_rate_gray_matter_mean_z": 0.38,
+        "K_complex_precedes_gray_matter_BOLD_s": "6–12"
+      },
+      "uncertainty": {
+        "PPG_BOLD_SD": 0.08,
+        "RV_BOLD_SD": 0.18,
+        "HR_BOLD_SD": 0.27,
+        "reported_p": "<0.01 for each"
+      },
+      "access": "indexed publisher and PMC results, figures captions, PubMed metadata; direct publisher reopen inaccessible",
+      "finding": "Sleep arousal events preceded peripheral vascular tone and widespread BOLD shifts; sympathetic vascular contribution plausible, not experimentally isolated.",
+      "confounders": [
+        "common subcortical arousal",
+        "respiration and HR coupling",
+        "vascular versus neuronal origin",
+        "sleep stage"
+      ],
+      "limitations": "Small analysis sample; correlations are not direct sympathetic recordings or intervention effects."
+    },
+    {
+      "id": "BKM-021-S3",
+      "citation": "Hoeppli et al., Human Brain Mapping 44(17), 5523–5546",
+      "date": "2023-12-01",
+      "online_date": "2023-09-27",
+      "doi": "10.1002/hbm.26447",
+      "pmid": "37753711",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10619396/",
+      "type": "controlled_human_methodology_reanalysis",
+      "species": "human",
+      "n": 101,
+      "n_training_separate": 34,
+      "comparator": "same fMRI data with standard preprocessing, FIX, ICA-AROMA, aCompCor and tCompCor",
+      "measurement": "single-epoch heat-task maximum within-voxel participant activation/deactivation prevalence",
+      "unit": "percent",
+      "effect_size": {
+        "standard_increased": 97,
+        "standard_decreased": 84,
+        "FIX_increased": 94,
+        "FIX_decreased": 79,
+        "aCompCor_increased": 71,
+        "aCompCor_decreased": 39
+      },
+      "uncertainty": null,
+      "access": "indexed full-text methods/results/table and PubMed; university metadata WUSTL",
+      "finding": "CompCor could attenuate task-associated signal as well as noise; FIX better conserved signal than CompCor in this comparison. No independent neuronal ground truth.",
+      "confounders": [
+        "pipeline assumptions",
+        "white-matter task correlation",
+        "physiological response to task",
+        "threshold dependence",
+        "post-processing exclusions"
+      ],
+      "limitations": "Prevalence is not a causal effect magnitude or verified false-negative rate; no voluntary control training.",
+      "public_code": "https://github.com/coghill-painlab/preproc_comparison",
+      "raw_reanalysis": false
+    }
+  ],
+  "new_evidence_count": 3,
+  "independence": "Three non-overlapping author lists, distinct studies; Birn and Özbay share institutional affiliation (NIH); not independent replications of one control intervention; participant overlap not audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent_or_assigned_task",
+      "v_feedback",
+      "w_background",
+      "respiration",
+      "vascular_tone",
+      "neural_activity",
+      "BOLD",
+      "PPG",
+      "latent_arousal",
+      "preprocessing",
+      "estimated_signal"
+    ],
+    "edges": [
+      {
+        "from": "respiration",
+        "to": "BOLD",
+        "sign": "biphasic/time-dependent",
+        "evidence": [
+          "BKM-021-S1"
+        ],
+        "conditions": "human respiratory-associated MR response; neuronal and vascular components unresolved"
+      },
+      {
+        "from": "latent_arousal",
+        "to": "vascular_tone",
+        "sign": null,
+        "evidence": [
+          "BKM-021-S2"
+        ],
+        "conditions": "hypothesized common drive, not isolated"
+      },
+      {
+        "from": "vascular_tone",
+        "to": "PPG",
+        "sign": "+ for measured pulse amplitude, conditional",
+        "evidence": [
+          "BKM-021-S2"
+        ],
+        "conditions": "proxy not direct sympathetic activity"
+      },
+      {
+        "from": "vascular_tone",
+        "to": "BOLD",
+        "sign": null,
+        "evidence": [
+          "BKM-021-S2"
+        ],
+        "conditions": "proposed vascular path; correlation only"
+      },
+      {
+        "from": "neural_activity",
+        "to": "BOLD",
+        "sign": null,
+        "evidence": [],
+        "conditions": "general measurement model; not separately identified here"
+      },
+      {
+        "from": "u_intent_or_assigned_task",
+        "to": "respiration",
+        "sign": null,
+        "evidence": [],
+        "conditions": "possible mediated path, hypothetical for voluntary command"
+      },
+      {
+        "from": "BOLD",
+        "to": "estimated_signal",
+        "sign": null,
+        "evidence": [
+          "BKM-021-S3"
+        ],
+        "conditions": "algorithm-dependent attenuation"
+      },
+      {
+        "from": "preprocessing",
+        "to": "estimated_signal",
+        "sign": "context-dependent",
+        "evidence": [
+          "BKM-021-S3"
+        ],
+        "conditions": "pipeline comparison, not biological intervention"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta), local illustrative F=A(t)x+B_u(t)u+B_v(t)v+B_w(t)w; x includes neural, vascular and respiratory states plus sensor delay memory",
+    "measurement": "y=H(x)+epsilon, H includes time-varying causal observation kernels",
+    "inputs": {
+      "u": "voluntary intent or assigned task (distinguish from latent implementation)",
+      "v": "external feedback",
+      "w": "background disturbances, arousal, illumination, vascular changes"
+    },
+    "discrete": "y1[t]=beta[t]+a[t-d_t]+e1[t]; y2[t]=a[t]+lambda_t beta[t]+e2[t]; d_t in positive lag set D_t; calibrated lambda bounds at t-d_t; bounded prehistory; no biological parameter fit"
+  },
+  "control_assessment": {
+    "measurement": "proxy and preprocessing sensitivity supported",
+    "modulation": "respiration/task-linked BOLD changes supported; no new voluntary control training",
+    "causal_effect": "pipeline intervention on recorded data supported; biological mediation not identified",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established; context and region matter"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0022",
+    "type": "new BKM-specific set-membership construction applying known interval arithmetic and structural causal model concepts; not a novel general theorem",
+    "assumptions": [
+      "bounded beta prehistory, observed y2 prehistory",
+      "each positive delay d_t in independently calibrated D_t",
+      "lambda_j in calibrated interval L_j; may vary each time",
+      "|e1[t]-e2[t-d]|<=E_t(d) uniformly for allowed d",
+      "additive scalar model; all calibration bounds valid jointly"
+    ],
+    "derivation": "r_t(d)=y1[t]-y2[t-d]. Then beta[t]=r_t(d)+lambda[t-d]*beta[t-d]-(e1[t]-e2[t-d]). Let I_j contain beta[j] for prehistory. Define I_t=hull(union_{d in D_t}(r_t(d)+L_{t-d}*I_{t-d}+[-E_t(d),E_t(d)])); product bounds are four endpoint products. Induction using the actual admissible delay and gain proves coverage. Zero excluded implies sign certified. Hull is outer approximation, not exact feasible set, because common trajectory correlations lost. Positive lag ensures recursion is causal; no contraction or steady-state guarantee. For D={1}, fixed lambda and symmetric errors, recovers previous BKM-020 bound.",
+    "causal_counterexample": "Randomized T independent of background W. M=T+W in both SCMs. A: Y=M (fully mediated). B: Y=T+W (no causal M->Y). Observational joint law of T,M,Y identical; do(M=m) yields Y=m in A versus Y=T+W in B. Both have same total effect E[Y|do(T=1)]-E[Y|do(T=-1)]=2; controlled direct effect at fixed M is 0 vs 2. Subtraction Y-M=0 in both. Thus perfect measured mediator and randomized target do not alone identify direct or indirect pathway. Conditioning on M can also induce T-W association. No clinical intervention proposed.",
+    "falsification": "Held-out calibrated signals outside I_t reject assumed joint envelope. To distinguish causal SCMs need independent mediator perturbation or justified causal identification assumptions, not mere lag fitting. Test synchronized data with preregistered total versus direct estimands.",
+    "computation": {
+      "language": "JavaScript exact small integer arithmetic; exhaustive finite grid",
+      "code": "function test(){\n const seq=(V)=>V.flatMap(a=>V.flatMap(b=>V.flatMap(c=>V.map(d=>[a,b,c,d]))));\n const B=seq([-3,0,3]),A=seq([-2,0,2]),L=seq([0,1]),D=[[1,1],[1,2],[2,1],[2,2]];\n let cases=0,points=0,violations=0,falseCert=0,cert=0,naiveFalse=0,naiveNull=0,ambiguous=0;\n for(const b of B)for(const a of A)for(const l of L)for(const d of D)for(const e of [-1,0,1]){\n  const y2=a.map((z,i)=>z+l[i]*b[i]+e);\n  let I=[[-3,3],[-3,3]];cases++;\n  for(let t=2;t<4;t++){\n   const y1=b[t]+a[t-d[t-2]]-e, E=2*Math.abs(e);\n   const ranges=[1,2].map(j=>{const r=y1-y2[t-j];const [lo,hi]=I[t-j];return [r-E+Math.min(0,lo,hi),r+E+Math.max(0,lo,hi)]});\n   const lo=Math.min(...ranges.map(z=>z[0])),hi=Math.max(...ranges.map(z=>z[1]));\n   I.push([lo,hi]);points++;\n   if(b[t]<lo||b[t]>hi)violations++;\n   if(lo>0||hi<0){cert++;if(b[t]===0||Math.sign(b[t])!==Math.sign(lo+hi))falseCert++}\n   else ambiguous++;\n   if(b[t]===0&&e===0){naiveNull++;if(y1-y2[t-1]!==0)naiveFalse++}\n  }\n }\n let mediationCases=0,observationalMismatch=0,interventionDifferent=0;\n for(const t of [-1,1])for(const w of [-2,-1,0,1,2])for(const m of [-2,-1,0,1,2]){\n   const M=t+w,YA=M,YB=t+w;mediationCases++;\n   if(YA!==YB)observationalMismatch++;\n   if(m!==t+w)interventionDifferent++;\n }\n return {cases,points,violations,falseCert,cert,ambiguous,naiveNull,naiveFalse,mediationCases,observationalMismatch,interventionDifferent};\n}\nconsole.log(test());",
+      "output": {
+        "cases": 1259712,
+        "points": 2519424,
+        "violations": 0,
+        "falseCert": 0,
+        "cert": 75624,
+        "ambiguous": 2443800,
+        "naiveNull": 279936,
+        "naiveFalse": 155520,
+        "mediationCases": 50,
+        "observationalMismatch": 0,
+        "interventionDifferent": 42
+      },
+      "grid_notes": "beta=-3,0,3; nuisance=-2,0,2; four samples including two prehistory samples; time-varying gain 0/1; delays 1/2 per reconstructed step; three correlated noise patterns e2=e, e1=-e with bound 2|e| (oracle per noise level for synthetic test; real calibration must supply bound independently). Fixed-lag naive null comparison includes leakage in prior target; no claim of biological rates."
+    },
+    "limitations": [
+      "bounded model does not identify true latent signal if unmodeled pathways present",
+      "interval hull may be conservative and grow without contraction",
+      "only integer grid checked, analytic induction covers continuous interval model",
+      "noise grid not all possible noise sequences; exact arithmetic not empirical validation"
+    ]
+  },
+  "red_team": [
+    "BOLD is indirect vascular and neural proxy; time ordering is not causality",
+    "small sleep sample and uncertain total N in respiratory study",
+    "preprocessing prevalence depends on threshold, no external neural ground truth",
+    "shared arousal can drive measured mediator and output",
+    "publication bias and cohort overlap not quantified",
+    "independent joint calibration required; envelope not estimated on human data",
+    "no clinical or risky self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "Birn: single fixed temporal response not invariant across voxels; resting fits improve with latency flexibility",
+    "Hoeppli: aggressive CompCor reduced task-associated signal; cannot equate denoised output to ground truth",
+    "SCM counterexample proves mediation unidentifiable in unrestricted model",
+    "no new selective, bidirectional or delayed-retention evidence"
+  ],
+  "next_frontier": "F02t",
+  "next_question": "Can a baseline total-effect certificate and an independent mediator-path certificate coexist under latent common causes, and which safe externally validated observational designs can narrow the direct-effect identified set without assuming a mediator is noise?",
+  "limitations": [
+    "No raw physiological data reanalysis; public code link recorded but not executed",
+    "Birn sample size, several confidence intervals null; direct PMC/publisher reopen blocked, indexed methods/results used",
+    "No OSF/ClinicalTrials.gov search in this focused round; institutional repository metadata checked",
+    "No biological intervention; synthetic model and grid chosen by analyst",
+    "Historical bibliographic audit open; ledger sizes not verified unique-study counts",
+    "Exact expected slot path checked absent; no directory listing endpoint available; alternate filename duplicates not exhaustively checked"
+  ]
+}
