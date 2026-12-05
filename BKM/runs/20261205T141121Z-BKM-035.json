@@ -1,0 +1,405 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizmasi (BKM)",
+  "run_id": "BKM-035",
+  "date": "2026-12-05",
+  "slot_utc": "20261205T141121Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-034",
+  "previous_path": "BKM/runs/20261205T131121Z-BKM-034.json",
+  "previous_commit": "61e877ccc28ddbb5d2ea9306f2274c7c8f3c83d8",
+  "frontier": "F03g",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature publisher",
+    "Frontiers",
+    "Dryad",
+    "NEMAR",
+    "MOABB documentation",
+    "public GitHub landing page"
+  ],
+  "source_ledger": [
+    {
+      "id": "Ma2022",
+      "date": "2022-09-01",
+      "doi": "10.1038/s41597-022-01647-1",
+      "pmid": "36050394",
+      "url": "https://www.nature.com/articles/s41597-022-01647-1",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/36050394/",
+      "access": "publisher methods/results indexed and PubMed abstract; NEMAR/MOABB metadata",
+      "type": "human primary data descriptor and retrospective classifier benchmark",
+      "species": "human",
+      "n": 25,
+      "control": "within-session vs held-out-session vs target-session adaptation; no randomized training/sham comparison",
+      "measurement": "left/right motor imagery EEG classification accuracy",
+      "unit": "percent",
+      "effect": {
+        "within_session_best_average": 68.8,
+        "cross_session": 53.7,
+        "cross_session_adaptation": 78.9,
+        "adaptation_minus_cross_session_percentage_points": 25.2
+      },
+      "uncertainty": {
+        "cross_session_vs_chance": "p>0.05",
+        "other_two_vs_chance": "p<0.001",
+        "ci": null
+      },
+      "confounders": [
+        "target-session data used for adaptation",
+        "preprocessed bad-segment removal",
+        "visual cues",
+        "model choice",
+        "no independent absolute physiological calibration or intervention attribution"
+      ],
+      "finding": "Changing the classifier adaptation can materially change decoding performance on a multi-day corpus, without establishing a change in biological ability."
+    },
+    {
+      "id": "Pun2024",
+      "date": "2024-10-21",
+      "doi": "10.1038/s42003-024-06784-4",
+      "pmid": "39433844",
+      "url": "https://www.nature.com/articles/s42003-024-06784-4",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/39433844/",
+      "access": "publisher results/method context and PubMed abstract; Dryad metadata",
+      "type": "longitudinal human intracortical BCI observational analysis",
+      "species": "human",
+      "n": 2,
+      "control": "within-person fixed-decoder baseline; no parallel sham",
+      "measurement": "neural instability versus closed-loop cursor angle error; task-dependent explained variance (VAF)",
+      "unit": "Pearson r, VAF percent",
+      "effect": {
+        "r": [
+          0.93,
+          0.72
+        ],
+        "followup_days": [
+          142,
+          28
+        ],
+        "sessions": [
+          15,
+          6
+        ],
+        "second_participant_vaf_percent": [
+          42.2,
+          2.9,
+          11.3
+        ]
+      },
+      "uncertainty": {
+        "ci": null,
+        "latent_vaf_kld_p": [
+          "<0.00001",
+          0.0029
+        ]
+      },
+      "confounders": [
+        "electrode recording changes",
+        "two individuals only",
+        "different tasks and decoders",
+        "inferred rather than independently measured intention",
+        "repeated dependent sessions"
+      ],
+      "finding": "Fixed decoder performance can degrade; neural distribution drift correlated with cursor error. This does not identify whether physical sensor, neural state or policy changed."
+    },
+    {
+      "id": "White2014",
+      "date": "2014-10-22",
+      "doi": "10.3389/fnbeh.2014.00373",
+      "pmid": "25374520",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4205806/",
+      "pubmed": "https://pubmed.ncbi.nlm.nih.gov/25374520/",
+      "access": "full text methods/results",
+      "type": "human exploratory EEG neurofeedback feasibility",
+      "species": "human",
+      "n": 4,
+      "n_control": null,
+      "control": "matched no-treatment comparator for navigation outcome; no sham feedback; randomized up/down blocks at end",
+      "measurement": "source peak-theta / total-theta power ratio, navigation slope",
+      "unit": "dimensionless ratio, t statistic",
+      "effect": {
+        "learning_n": 2,
+        "posttraining_up_vs_down_n": 3,
+        "posttraining_up_vs_down_p": [
+          0.0143,
+          0.0143,
+          0.0429
+        ],
+        "navigation_t": -0.27,
+        "navigation_df": 20
+      },
+      "uncertainty": {
+        "navigation_p": ">0.05",
+        "ci": null
+      },
+      "confounders": [
+        "post hoc learner screening",
+        "ratio numerator and denominator may vary independently",
+        "adjacent alpha leakage",
+        "arousal/attention",
+        "small cohort and lack of sham"
+      ],
+      "finding": "Only two of four showed learning trends; three showed higher ratio on up than down blocks with feedback; navigation transfer null. Within-session normalization used that session baseline; across-session normalization used first baseline."
+    },
+    {
+      "id": "Lee2026",
+      "date": "2026-11-24",
+      "doi": "10.1088/1741-2552/aec66d",
+      "pmid": "43077836",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077836/",
+      "access": "PubMed abstract only",
+      "type": "secondary analysis of human public EEG cohorts",
+      "species": "human",
+      "n": 181,
+      "control": "nested leave-one-dataset-out monitoring, source-trained models and labelled-prefix comparators",
+      "measurement": "session failure AUROC, chance-normalized balanced accuracy",
+      "unit": "dimensionless",
+      "effect": {
+        "trials": 38733,
+        "sessions": 190,
+        "cohorts": 5,
+        "auroc": 0.883,
+        "mae": 0.124,
+        "information_only_auroc": 0.877
+      },
+      "uncertainty": {
+        "auroc_95_ci": [
+          0.826,
+          0.93
+        ]
+      },
+      "confounders": [
+        "existing public cohorts may overlap other BKM sources",
+        "cue labels rather than actual private intent",
+        "offline analysis",
+        "classifier dependence"
+      ],
+      "finding": "Output information was unchanged by systematic class substitution; good confidence/failure monitoring does not certify correct target semantics. Riemannian transfer and online validity unestablished; 20-trial prefix noninferiority not established."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_publications": 3,
+    "secondary_human_publications": 1,
+    "selective_autonomic_trials": 0,
+    "delayed_feedback_free_autonomic_trials": 0
+  },
+  "dataset_access": [
+    {
+      "id": "Ma2022",
+      "url": "https://nemar.org/dataexplorer/detail?dataset_id=nm000288",
+      "metadata_url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Ma2022.html",
+      "planned_trials": 12500,
+      "released_trials_reported_by_moabb": 11988,
+      "difference": 512,
+      "limitations": "Metadata reported, not independently counted; 4 s task-only epochs, no prestimulus baseline in released trial data, manual rejection; cannot assess raw all-trial or physical reference calibration.",
+      "raw_reanalysis": false,
+      "download_attempt": "api.figshare.com DNS resolution failed"
+    },
+    {
+      "id": "Pun2024",
+      "url": "https://doi.org/10.5061/dryad.n2z34tn5s",
+      "archive_size_MB": 411.95,
+      "mirror": "https://nemar.org/dataset/nm001016",
+      "mirror_size_MB": 574,
+      "code_url": "https://github.com/ewinapun/MINDFUL",
+      "access": "Dryad README and NEMAR metadata; selected blocks, not all trials; code landing page inspected, no code executed; archive not downloaded",
+      "raw_reanalysis": false
+    }
+  ],
+  "published_aggregate_reanalysis": {
+    "Ma_adaptation_minus_cross_session_pp": 25.2,
+    "Ma_planned_minus_metadata_retained": 512,
+    "Ma_metadata_missing_fraction": 0.04096,
+    "White_learner_fraction": 0.5,
+    "White_up_down_fraction": 0.75,
+    "notes": "Descriptive arithmetic from public summaries only, not participant-level statistics, not comparable controlled effect sizes."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_intention_or_strategy"
+      },
+      {
+        "id": "x",
+        "type": "latent_physiological_state"
+      },
+      {
+        "id": "H",
+        "type": "biological_proxy"
+      },
+      {
+        "id": "w",
+        "type": "arousal_motion_source_mixing"
+      },
+      {
+        "id": "cal",
+        "type": "session_sensor_gain_offset"
+      },
+      {
+        "id": "y",
+        "type": "measured_proxy"
+      },
+      {
+        "id": "v",
+        "type": "decoder_feedback"
+      },
+      {
+        "id": "a",
+        "type": "independent_reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context_dependent",
+        "evidence": [
+          "White2014"
+        ],
+        "conditions": "learned score modulation only; direct pathway not identified"
+      },
+      {
+        "from": "x",
+        "to": "H",
+        "sign": "unknown",
+        "evidence": [
+          "Pun2024"
+        ],
+        "conditions": "neural features are proxy"
+      },
+      {
+        "from": "w",
+        "to": "H",
+        "sign": "unknown",
+        "evidence": [
+          "White2014",
+          "Pun2024"
+        ],
+        "conditions": "possible nuisance, no isolated causal effect"
+      },
+      {
+        "from": "H",
+        "to": "y",
+        "sign": "+ under model",
+        "evidence": [],
+        "conditions": "scalar affine hypothetical sensor"
+      },
+      {
+        "from": "cal",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothetical gain/offset"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "mapping_dependent",
+        "evidence": [
+          "Ma2022",
+          "Lee2026"
+        ],
+        "conditions": "algorithmic map"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "White2014"
+        ],
+        "conditions": "feedback bundle not isolated"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "+ under model",
+        "evidence": [],
+        "conditions": "independent reference shares same calibrated scalar measurement map"
+      }
+    ]
+  },
+  "state_model": {
+    "equation": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "r=H(x)+epsilon; y_s=g_s*r+b_s+eta_s",
+    "inputs": {
+      "u": "voluntary instruction/strategy",
+      "v": "external feedback",
+      "w": "disturbance"
+    },
+    "calibration": "g_s>0, b_s unknown; reference contrasts and command contrasts share same session gain and offset; all error terms bounded at contrast level; not fitted to humans"
+  },
+  "control_assessment": {
+    "measurement": "EEG and intracortical features measurable, latent state not identified",
+    "modulation": "score modulation supported in small White feasibility sample",
+    "causal_effect": "no new training-specific physiological causal estimate",
+    "selective_control": "not established; denominator/mixing and cue effects remain",
+    "bidirectional": "up-vs-down contrast with feedback, not proven independent absolute changes around neutral",
+    "feedback_free_retention": "no new delayed feedback-free evidence",
+    "generalization": "cross-session fixed classifier weak in Ma; White navigation transfer null; Lee class-semantic and decoder transfer limitations"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0036",
+    "type": "elementary affine calibration and interval partial-identification certificate, BKM application not novel general theorem",
+    "assumptions": [
+      "One scalar proxy with session-specific positive gain g_s and offset b_s, constant within paired probes and independent reference probes.",
+      "Two reference levels have independently known true contrast d>0 and share same measurement map; command contrast t_s measured with errors e_s,f_s bounded in magnitude by E_s,F_s.",
+      "No unbounded biological reference drift, changing source mixing or unmeasured target-specific nuisance; otherwise only proxy-level inference."
+    ],
+    "derivation": [
+      "C_s=g_s*t_s+e_s, D_s=g_s*d+f_s; offsets cancel in paired differences.",
+      "Exact calibration gives t_s=d*C_s/D_s. In noisy case D_s>F_s guarantees positive denominator. Evaluate four corners d*(C_s±E_s)/(D_s±F_s); min and max give interval [L_s,U_s]. Continuous map on rectangle with positive denominator attains extrema at corners. This is sharp for independent rectangular contrast errors and unconstrained gain.",
+      "Delta=t_1-t_0 lies in [L_1-U_0,U_1-L_0]. L_1>U_0 certifies positive proxy contrast change, not expansion of whole reachable set or training causal attribution.",
+      "One reference level alone cannot identify gain with free offset: y_ref=gr_ref+b has infinitely many solutions.",
+      "Anchor drift counterexample: t=2 both sessions, g=1, d_0=4, d_1=2; observed C=2 both, D=4 then 2. Assuming invariant d=4 yields apparent t=2 then 4. Instrument calibration does not establish physiological H invariance.",
+      "Spectral ratio counterexample motivated by White: target power decreases from 4 to 3, other power decreases from 6 to 2; ratio rises 0.4 to 0.6 despite target decrease. Not a finding about their actual participants."
+    ],
+    "falsifier": "Independent held-out calibration probes fail interval coverage; anchor drift or command-dependent gain invalidates assumed model. Test absolute target power and fixed measurement pipelines with simultaneous independent error bounds, matched command/time/initial state and sham groups. If intervals overlap, record inconclusive rather than no effect.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){\n const cases=[]; let exact=0,exactViolations=0,coverageViolations=0;\n const cmp=(a,b)=>a[0]*b[1]-b[0]*a[1];\n for(let t=-3;t<=3;t++)for(let g=1;g<=3;g++)for(let e=-1;e<=1;e++)for(let f=-1;f<=1;f++){\n  const C=g*t+e,D=4*g+f;\n  const corners=[];for(const E of [-1,1])for(const F of [-1,1])corners.push([4*(C-E),D-F]);\n  corners.sort(cmp);const lo=corners[0],hi=corners[3];\n  if(cmp(lo,[t,1])>0||cmp(hi,[t,1])<0)coverageViolations++;\n  if(e===0&&f===0){exact++;if(4*C!==t*D)exactViolations++;}\n  cases.push({t,g,e,f,C,D,lo,hi});\n }\n let pairs=0,truePositive=0,naivePositive=0,naiveFalse=0,certPositive=0,certFalse=0,ratioNaiveFalse=0,exactPairs=0,exactSignViolations=0;\n for(const a of cases)for(const b of cases){\n  pairs++;const truth=b.t>a.t; if(truth)truePositive++;\n  if(b.C>a.C){naivePositive++;if(!truth)naiveFalse++;}\n  if(b.C*a.D>a.C*b.D&&!truth)ratioNaiveFalse++;\n  if(cmp(b.lo,a.hi)>0){certPositive++;if(!truth)certFalse++;}\n  if(a.e===0&&a.f===0&&b.e===0&&b.f===0){exactPairs++;if(Math.sign(b.C*a.D-a.C*b.D)!==Math.sign(b.t-a.t))exactSignViolations++;}\n }\n return {singleSessionCases:cases.length,coverageViolations,exact,exactViolations,pairs,truePositive,naivePositive,naiveFalse,ratioNaiveFalse,certPositive,certFalse,exactPairs,exactSignViolations};\n}\nconsole.log(test());",
+      "output": {
+        "singleSessionCases": 189,
+        "coverageViolations": 0,
+        "exact": 21,
+        "exactViolations": 0,
+        "pairs": 35721,
+        "truePositive": 15309,
+        "naivePositive": 16713,
+        "naiveFalse": 2727,
+        "ratioNaiveFalse": 2837,
+        "certPositive": 10471,
+        "certFalse": 0,
+        "exactPairs": 441,
+        "exactSignViolations": 0
+      },
+      "method": "Enumerated all t=-3..3, g=1..3, integer contrast errors e,f=-1..1, d=4 and E=F=1; all ordered pairs. Exact fraction comparisons by integer cross-products. Offset already canceled algebraically. Counts from executed equivalent function, synthetic grid only."
+    },
+    "limitations": "No probability distribution or confidence level implied by deterministic bounds. Model error and correlated nuisance beyond independently validated bounds invalidate certificate. No independent human anchor calibration available. Ratio estimators can be worse than uncorrected when reference noisy."
+  },
+  "red_team": [
+    "Ma benchmark differences may involve differing algorithm selection and target-session adaptation, not randomized biological training; missingness denominators from repository metadata only.",
+    "Pun correlation based on two individuals, sessions not independent; electrode drift, biological adaptation and task context unresolved.",
+    "White learner selection, no sham, theta ratio denominator and adjacent alpha; up-down comparison not necessarily bidirectional relative to neutral; navigation null not proof of no effect.",
+    "Lee reused public cohorts; not independent replication of prior studies; confidence metrics invariant under class substitution.",
+    "Noise bounds require independent simultaneous calibration. Arousal, cue, physiology and electrode mixing can remain correlated with commands. Publication bias not quantified.",
+    "No clinical/self-experiment instructions, no admin-access claim; only model and public evidence."
+  ],
+  "negative_null_findings": [
+    "Ma cross-session classification not significantly above chance in reported analysis.",
+    "White two of four did not demonstrate learning; navigation transfer not significant.",
+    "Lee class substitution leaves output information unchanged; prefix noninferiority and Riemannian transfer not established.",
+    "No new raw human waveform reanalysis, independent anchor measurement or absolute biological reachability evidence."
+  ],
+  "new_frontier": "F03h",
+  "next_question": "Can independently calibrated physical reference anchors transport from instrument calibration to a target-specific physiological measurement without biological anchor drift or changing source mixing? Test multi-channel full-rank calibration, target-leakage bounds and held-out fixed versus adaptive decoder on accessible small trial-level data. Distinguish relative spectral ratio changes from absolute target power; maintain raw/all-trial audit.",
+  "decisions": [
+    "Selected scalar independent-anchor calibration and spectral denominator counterexample; selected synthetic grid without human parameter calibration.",
+    "Used nominal next chronological run slot in file name; actual execution timestamp not asserted.",
+    "Exact expected path checked absent; branch head matched previous checkpoint commit. Alternate-name same-slot directory-wide audit unavailable through fetch_file.",
+    "Historical bibliography audit pending; four new DOI/PMID pairs checked against current ledger, not claimed globally independent cohorts."
+  ]
+}
