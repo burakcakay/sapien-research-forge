@@ -1,0 +1,353 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-027",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T06:11:21Z",
+  "slot_note": "Scheduled sequence label, not measured execution time.",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-026",
+  "previous_path": "BKM/runs/20261205T051121Z-BKM-026.json",
+  "previous_commit": "29a887352fff2e16dac24a83e17b011286a8a43b",
+  "frontier": "F02y",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed text",
+    "Wiley",
+    "eLife indexed text",
+    "Zenodo metadata",
+    "OSF attempted"
+  ],
+  "source_ledger": [
+    {
+      "authors": "Korkmaz et al.",
+      "date": "2025-08-07",
+      "doi": "10.1038/s41598-025-13216-8",
+      "pmid": "40774985",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12332139/",
+      "access": "PubMed abstract plus indexed full-text results/discussion and data statement",
+      "study_type": "counterbalanced repeated measures",
+      "population_type": "human",
+      "n": 26,
+      "control_group": "same route on two separate days, contrasting metabolic contexts",
+      "measurement": "bootstrap median Spearman test-retest correlation of HR, HRV, SCL, SCR count/amplitude and PCA score",
+      "unit": "dimensionless",
+      "effect": {
+        "HR": 0.53,
+        "HRV": 0.5,
+        "SCL": 0.53,
+        "SCR_count": 0.28,
+        "SCR_amplitude": 0.6,
+        "PC1": 0.6,
+        "PC1_variance_fraction_range": [
+          0.39,
+          0.45
+        ]
+      },
+      "effect_uncertainty": null,
+      "confounders": [
+        "small cohort",
+        "activity and environment",
+        "metabolic context",
+        "PCA fitting across sessions; prospective frozen model not tested",
+        "rank correlation is not absolute agreement"
+      ],
+      "finding": "Composite correlation was 0.60, no better than SCR amplitude; count reliability was low. Null metabolic contrasts are not equivalence.",
+      "data_url": "https://osf.io/fesvm/"
+    },
+    {
+      "authors": "Cooper et al.",
+      "date": "2022-12-22",
+      "issue_date": "2023-06",
+      "doi": "10.1111/psyp.14242",
+      "pmid": "36546410",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36546410/",
+      "access": "PubMed abstract and Wiley abstract/data statement; numeric coefficients not independently extracted",
+      "study_type": "repeated measures, 1–2 weeks",
+      "population_type": "human",
+      "n": 46,
+      "control_group": "within-person same contingencies and stimuli across sessions; conditioned safety versus threat cues",
+      "measurement": "SCR and risk rating; generalizability coefficients",
+      "unit": "dimensionless reliability coefficient",
+      "effect": null,
+      "effect_uncertainty": null,
+      "confounders": [
+        "repeat exposure",
+        "state arousal",
+        "specific conditioning protocol",
+        "short interval",
+        "no intentional control assignment"
+      ],
+      "finding": "Conditioning and generalization gradients largely invariant at group level; SCR reliability fair; acquisition risk-rating reliability low.",
+      "data_url": "https://doi.org/10.17605/OSF.IO/ZQFKJ"
+    },
+    {
+      "authors": "Klingelhöfer-Jens et al.",
+      "date": "2022-09-13",
+      "doi": "10.7554/elife.78717",
+      "pmid": "36098500",
+      "url": "https://elifesciences.org/articles/78717",
+      "access": "PubMed abstract, indexed eLife results and figures, Zenodo dataset landing",
+      "study_type": "longitudinal repeated measures, six months",
+      "population_type": "human",
+      "n": 120,
+      "control_group": "within-person repeated conditioning; acquisition and extinction phases",
+      "measurement": "SCR, ratings, BOLD; absolute agreement and consistency ICC across specifications",
+      "unit": "dimensionless ICC",
+      "effect": {
+        "SCR_absolute_ICC_range": [
+          0.03,
+          0.58
+        ],
+        "SCR_consistency_ICC_range": [
+          0.03,
+          0.61
+        ],
+        "fear_rating_absolute_ICC_range": [
+          -0.16,
+          0.7
+        ]
+      },
+      "effect_uncertainty": null,
+      "confounders": [
+        "phase and transformation dependence",
+        "prior exposure",
+        "state variability",
+        "measurement noise",
+        "group reproducibility not individual agreement"
+      ],
+      "finding": "Limited individual longitudinal reliability despite stronger group acquisition and satisfactory internal consistency. More trials generally changed ICC only modestly.",
+      "data_url": "https://doi.org/10.5281/zenodo.7323547"
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 3,
+    "primary_human_cohorts": 3,
+    "new_voluntary_control_trials": 0
+  },
+  "dataset_access": {
+    "zenodo": {
+      "url": "https://zenodo.org/records/7323547",
+      "file": "rankStab_R1.zip",
+      "published_md5": "42d97e27e08a871f01acfed539dd80d1",
+      "metadata_accessed": true,
+      "download": "failed DNS resolution in runtime",
+      "checksum_verified": false
+    },
+    "osf": {
+      "urls": [
+        "https://osf.io/fesvm/",
+        "https://osf.io/zqfkj/"
+      ],
+      "access": "blocked; no data downloaded"
+    },
+    "raw_reanalysis": false,
+    "previous_WESAD_raw_provenance_verified": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary input"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "T",
+        "type": "randomized assigned intention cue"
+      },
+      {
+        "id": "a",
+        "type": "autonomic state"
+      },
+      {
+        "id": "w",
+        "type": "session offset, task, arousal, electrode and environment"
+      },
+      {
+        "id": "y",
+        "type": "EDA or frozen composite measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "Korkmaz, Klingelhöfer-Jens longitudinal measurement variability; causal path not isolated",
+        "conditions": "repeated sessions"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "context dependence"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "proxy model",
+        "conditions": "not a molecular readout"
+      },
+      {
+        "from": "T",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "proposed assignment",
+        "conditions": "compliance not guaranteed"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not tested in sources",
+        "conditions": "hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "not tested",
+        "conditions": "hypothesis"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta), w includes day, order and instrumentation",
+    "measurement": "y=H(x)+epsilon; paired scalar block score Y_ij=mu_i+h_ij+tau_i*T_ij under additive no-carryover model",
+    "status": "illustrative, no fitted human dynamics"
+  },
+  "control_assessment": {
+    "measurement": "repeat-session reliability reported",
+    "modulation": "conditioned/context-dependent responses, not voluntary control",
+    "causal_effect": "new randomized assignment sharp-null test design only; no new causal human result",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "short interval fair SCR reliability; six-month individual reliability limited; no absolute uncertainty envelope verified"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0028",
+    "type": "known paired Fisher randomization/sign test applied to BKM; finite-sample drift counterexample and weak-null limitation; no novelty claim",
+    "assumptions": "Predeclare scalar block outcome; each pair has two fixed potential outcomes under sharp null, independent fair randomized target assignment to one block; no carryover/interference, assignment-dependent censoring, or adaptive selection; no zero differences for binomial count implementation. Scores can differ arbitrarily between sessions. For simulated alternatives assume additive effect fixed within pair.",
+    "derivation": "Let R_i=+1 when block A is assigned target, else -1. D_i=R_i(Y_iA-Y_iB)=tau_i+R_i(h_iA-h_iB). The session offset mu_i cancels. Under sharp null all tau_i=0 and outcomes invariant to assignment, each nonzero D_i sign is independent fair coin conditional on fixed potential outcomes, irrespective of temporal drift or unequal variances. K=count(D_i>0) has Binomial(m,1/2) exactly. Two-sided p=sum_{j:|2j-m|>=|2K-m|} C(m,j)/2^m. For m=12, rejection at alpha=.05 is K<=2 or K>=10, actual null size 158/4096. Unlike exchangeability of historical residuals, this is design-based and does not require stationary outcomes across days. It tests sharp no-assignment-effect null, not zero average effect, direct pathway, compliance or target selectivity. Carryover or label-dependent observation may defeat interpretation. Equal offset cancellation is algebraic; arbitrary fixed within-pair order drift is handled by randomization only under sharp null. Weak-null counterexample: 11 pair effects +1 and one -11 with zero drift yield mean zero yet K=11 for every assignment, p=26/4096.",
+    "falsification": "Verify assignment logs and frozen score before analysis; test carryover and missingness with independently prespecified controls; use independent replication of assignment effect; if direct selectivity claimed require independent nuisance bounds. Ties require conditional randomization or predeclared tie handling. Compare power and uncertainty for different preregistered score statistics, not select after seeing outcomes.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript exact integer enumeration with half-unit scaling",
+      "code": "function simulate(){\n const m=12,N=1<<m,drift=Array.from({length:m},(_,i)=>2*(i+1)),effects=[0,5,13,21,25],out=[];\n // All values are in half-units. Day offsets are arbitrary and independent of assignment.\n const nullCounts=Array(m+1).fill(0);\n for(let mask=0;mask<N;mask++){let k=0;for(let i=0;i<m;i++)k+=(mask>>i)&1;nullCounts[k]++}\n const pnum=k=>nullCounts.reduce((s,n,j)=>s+(Math.abs(2*j-m)>=Math.abs(2*k-m)?n:0),0);\n let invariantViolations=0;\n for(let theta of effects){let reject=0,positive=0;\n for(let mask=0;mask<N;mask++){let k=0;\n for(let i=0;i<m;i++){const R=(mask>>i)&1?1:-1;const base=10000*(i+1)*(i%2?1:-1);const A=base+drift[i]+(R===1?theta:0),B=base+(R===-1?theta:0);const D=R*(A-B);if(D!==theta+R*drift[i])invariantViolations++;k+=D>0?1:0;}\n if(20*pnum(k)<=N){reject++;if(k>m/2)positive++;}\n }\n out.push({effect:theta/2,rejected:reject,positive_rejections:positive,total:N,rate:reject/N});\n }\n // Weak-null counterexample: heterogeneous constant-within-pair effects sum to zero, no drift.\n return {pairs:m,assignments_per_effect:N,assignments_total:effects.length*N,drift_half_units:drift,offset_invariance_violations:invariantViolations,critical_two_sided_k:[0,1,2,10,11,12],results:out,weak_null_counterexample:{effects:[...Array(11).fill(1),-11],mean:0,positive_count:11,p:pnum(11)/N,rejection_probability:1}};\n}",
+      "output": {
+        "pairs": 12,
+        "assignments_per_effect": 4096,
+        "assignments_total": 20480,
+        "drift_half_units": [
+          2,
+          4,
+          6,
+          8,
+          10,
+          12,
+          14,
+          16,
+          18,
+          20,
+          22,
+          24
+        ],
+        "offset_invariance_violations": 0,
+        "critical_two_sided_k": [
+          0,
+          1,
+          2,
+          10,
+          11,
+          12
+        ],
+        "results": [
+          {
+            "effect": 0,
+            "rejected": 158,
+            "positive_rejections": 79,
+            "total": 4096,
+            "rate": 0.03857421875
+          },
+          {
+            "effect": 2.5,
+            "rejected": 228,
+            "positive_rejections": 224,
+            "total": 4096,
+            "rate": 0.0556640625
+          },
+          {
+            "effect": 6.5,
+            "rejected": 1408,
+            "positive_rejections": 1408,
+            "total": 4096,
+            "rate": 0.34375
+          },
+          {
+            "effect": 10.5,
+            "rejected": 4096,
+            "positive_rejections": 4096,
+            "total": 4096,
+            "rate": 1
+          },
+          {
+            "effect": 12.5,
+            "rejected": 4096,
+            "positive_rejections": 4096,
+            "total": 4096,
+            "rate": 1
+          }
+        ],
+        "weak_null_counterexample": {
+          "effects": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            -11
+          ],
+          "mean": 0,
+          "positive_count": 11,
+          "p": 0.00634765625,
+          "rejection_probability": 1
+        }
+      }
+    }
+  },
+  "red_team": [
+    "No intervention performed. Threat conditioning is not voluntary control; repeated task exposure can itself alter response.",
+    "Spearman, ICC, and G coefficients are not comparable as identical estimands, and none supplies a deterministic nuisance bound.",
+    "Composite fit may conceal target effects; require frozen projection and explicit leakage checks.",
+    "The three cohorts are distinct reports, not direct replications of the same physiological control hypothesis; publication bias not estimated.",
+    "No raw data; OSF inaccessible, Zenodo metadata only; no calibrated null context or raw WESAD provenance.",
+    "Randomization can establish assignment effect but semantic/arousal alternatives remain; sharp null rejection is not average causal effect sign or direct biological access.",
+    "Synthetic power chosen from fixed drift grid, not calibrated to physiology; repeated sessions for an individual do not establish population transfer.",
+    "No risky self-experiment or clinical instructions."
+  ],
+  "negative_null_findings": [
+    "Klingelhöfer-Jens six-month individual-level reliability limited despite stronger group-level acquisition.",
+    "Korkmaz SCR count median r=0.28 and null metabolic differences not equivalence.",
+    "Historical envelope and true null calibration remain unresolved; no new selective, bidirectional, or retained control evidence.",
+    "Weak mean-null counterexample rejects sharp null with probability one even though mean effect is zero."
+  ],
+  "new_frontier": "F02z",
+  "next_question": "Can a predeclared matched-pair randomization score plus an independently calibrated negative-control channel distinguish target assignment effect from general arousal, while quantifying average effect rather than merely rejecting a sharp null? Investigate randomization inference under heterogeneous effects and session carryover; retrieve day-separated source data where available.",
+  "decisions": [
+    "Selected paired randomization to bypass unverified across-day exchangeability rather than invent an empirical bound.",
+    "Scheduled path checked and branch diff since previous run contained only checkpoint; directory listing unsupported.",
+    "No individual records copied."
+  ]
+}
