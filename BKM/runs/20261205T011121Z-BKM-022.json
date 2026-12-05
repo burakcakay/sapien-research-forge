@@ -1,0 +1,326 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-022",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-021",
+  "previous_path": "BKM/runs/20261205T001121Z-BKM-021.json",
+  "previous_commit": "8124001e4d934f09a4db058d0bb2f6f73922364e",
+  "frontier": "F02t",
+  "scope": "Bounded exclusion violation in randomized mediator encouragement; total and direct estimands distinct.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "OpenAlex",
+    "ISRCTN attempted blocked",
+    "Nature publisher attempted blocked"
+  ],
+  "source_ledger": [
+    {
+      "author": "Rhudy et al.",
+      "date": "2018-06-04 online; 2018-11 issue",
+      "doi": "10.1016/j.jpain.2018.04.012",
+      "pmid": "29758356",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29758356/",
+      "alternate_url": "https://openalex.org/works/W2805947120",
+      "access": "indexed abstract; direct PubMed blocked",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 133,
+      "control": "natural history, expectation-only, conditioning-only comparators",
+      "measurement": [
+        "pain ratings",
+        "nociceptive flexion reflex (NFR)",
+        "skin conductance",
+        "heart rate acceleration"
+      ],
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Combined expectation and conditioning reduced pain report and skin conductance, but NFR increased in both expectation-containing groups. Conditioning-only null.",
+      "confounders": [
+        "postassignment mediation variables not randomized",
+        "expectation and learned context",
+        "NFR is proxy, not molecular assay"
+      ]
+    },
+    {
+      "author": "Jung et al.",
+      "date": "2024-11-08 online; 2025-03 issue",
+      "doi": "10.1007/s10484-024-09674-x",
+      "pmid": "39516353",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11882736/",
+      "access": "full text methods/results",
+      "type": "secondary mediation analysis of group-randomized HRV-ER trial",
+      "species": "human",
+      "n": 165,
+      "n_recruited": 193,
+      "n_SAI": 156,
+      "control": "active decrease versus increase oscillation feedback",
+      "measurement": [
+        "resting log RMSSD from PPG",
+        "training spectral power",
+        "state anxiety inventory (SAI)"
+      ],
+      "units": "SAI points; RMSSD ms before natural log; regression coefficient scale as reported",
+      "effect_size": {
+        "SAI_total_training_performance_c": 0.0019,
+        "SAI_indirect_ab": -0.007,
+        "SAI_direct_cprime": 0.0089
+      },
+      "uncertainty": {
+        "total_95CI": [
+          -0.0273,
+          0.0311
+        ],
+        "total_p": 0.896,
+        "indirect_bootstrap_95CI": [
+          -0.0528,
+          -0.0013
+        ],
+        "direct_95CI": [
+          -0.0203,
+          0.0381
+        ]
+      },
+      "finding": "Pooled training-performance regression indirect association through resting HRV negative; total and direct associations nonsignificant. Original randomized condition contrast for self-rated emotion changes nonsignificant.",
+      "confounders": [
+        "performance and mediator not randomized",
+        "group allocation, missingness, adherence, age, respiration, baseline mood",
+        "secondary analysis; possible prior cohort overlap"
+      ]
+    },
+    {
+      "author": "Suminska, Rynkiewicz, Szulczewski",
+      "date": "2026-05-19",
+      "doi": "10.1038/s41598-026-53333-6",
+      "pmid": "42156977",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42156977/",
+      "registry": "https://doi.org/10.1186/ISRCTN17808563",
+      "access": "PubMed abstract; publisher unavailable, PMC methods/results not recovered reliably, registry blocked",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 88,
+      "control": "control group; fixed versus individually selected frequency feedback",
+      "measurement": [
+        "resting HRV",
+        "DASS-21 symptom scores"
+      ],
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Both feedback arms improved reported symptoms relative to control without significant resting HRV change or demonstrated advantage of individualized calibration.",
+      "confounders": [
+        "retrospective registration",
+        "expectancy and nonspecific effects",
+        "limited power; not equivalence"
+      ]
+    },
+    {
+      "author": "Goldsmith et al.",
+      "date": "2016-09-19 online; 2018-06 issue",
+      "doi": "10.1177/0962280216666111",
+      "pmid": "27647810",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5958412/",
+      "access": "full text methods discussion and abstract",
+      "type": "methodological secondary analysis of randomized trial",
+      "species": "human",
+      "n": null,
+      "control": "PACE trial; comparator details not extracted",
+      "measurement": [
+        "repeated mediator/outcome measures",
+        "SEM model fit"
+      ],
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Allowing measurement error and residual confounding mattered; contemporaneous effects fit better than lagged effects in this dataset.",
+      "confounders": [
+        "wide measurement spacing",
+        "model dependence",
+        "not an autonomic control experiment"
+      ]
+    }
+  ],
+  "new_evidence_count": {
+    "human_empirical_papers": 3,
+    "methodological_secondary": 1,
+    "animal": 0
+  },
+  "independence": "DOI/PMID checked against checkpoint; not four new independent trials; Jung reuses HRV-ER cohort, overlap with archive not fully audited.",
+  "mechanism_graph": {
+    "nodes": [
+      "T assigned target",
+      "Z auxiliary randomized encouragement",
+      "M physiological mediator",
+      "Y outcome",
+      "U latent common cause",
+      "P measured proxy"
+    ],
+    "edges": [
+      {
+        "from": "T",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "randomized target"
+      },
+      {
+        "from": "T",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "direct relative to M"
+      },
+      {
+        "from": "Z",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "nonzero first stage"
+      },
+      {
+        "from": "Z",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "bounded exclusion violation"
+      },
+      {
+        "from": "U",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "Goldsmith methodology",
+        "conditions": "latent confounding allowed"
+      },
+      {
+        "from": "U",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "Goldsmith methodology",
+        "conditions": "latent confounding allowed"
+      },
+      {
+        "from": "M",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "Jung association only",
+        "conditions": "causal slope unverified"
+      },
+      {
+        "from": "M",
+        "to": "P",
+        "sign": "unknown",
+        "evidence": "HRV proxy",
+        "conditions": "independent calibration"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon; H(x)=(m,q) in ideal case, biological proxies require calibration",
+    "dynamics": "dm/dt=-km*(m-a*u-b1*z1-b2*z2-wM); dq/dt=-kq*(q-c*u-d*m-e1*z1-e2*z2-wY); km,kq>0; constant inputs at equilibrium; v may affect policy u.",
+    "variables": {
+      "x": [
+        "m",
+        "q"
+      ],
+      "u": "assigned goal, not necessarily realized intent",
+      "v": "external feedback",
+      "w": "correlated disturbances",
+      "z": "hypothetical external encouragements, not physical protocol",
+      "theta": "a,b1,b2,c,d,e1,e2,km,kq"
+    }
+  },
+  "control_assessment": {
+    "measurement": "proxy dependent",
+    "modulation": "context effects supported",
+    "causal_effect": "randomized assignment total contrast under trial assumptions",
+    "selective_control": "not established; conditional math only",
+    "bidirectional": "no new evidence",
+    "feedback_free_retention": "no new delayed evidence",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0023",
+    "type": "conditional derivation and synthetic enumeration; standard IV sensitivity/interval arithmetic, not novel general theorem",
+    "assumptions": [
+      "T,Z1,Z2 independently randomized and independent of preassignment disturbances U,V, which may be correlated",
+      "linear additive endpoint model M=a*T+b1*Z1+b2*Z2+U; Y=c*T+d*M+e1*Z1+e2*Z2+V",
+      "nonzero b_j; common d across instruments; externally justified |e_j|<=rho_j",
+      "population unit contrasts, exact measurement and no sampling error in enumeration"
+    ],
+    "derivation": [
+      "a=Delta_T M; tau=Delta_T Y=c+d*a; b_j=Delta_Zj M; k_j=Delta_Zj Y=d*b_j+e_j",
+      "D=intersection_j {d: |k_j-b_j*d|<=rho_j}; sorted endpoints (k_j±rho_j)/b_j",
+      "C={tau-a*d:d in D}; P={a*d:d in D}; joint pairs obey c+p=tau, not independent intervals",
+      "D empty rejects joint model/calibration; excluding zero from C or P certifies corresponding nonzero effect conditional on assumptions, not root access",
+      "Without finite rho any d can be offset by e_j=k_j-b_j*d and c=tau-a*d; residual V redefined by a multiple of U maintains full observational law."
+    ],
+    "example": {
+      "a": 2,
+      "tau": 3,
+      "b": [
+        1,
+        2
+      ],
+      "k": [
+        2,
+        3
+      ],
+      "rho": [
+        1,
+        1
+      ],
+      "D": [
+        1,
+        2
+      ],
+      "C": [
+        -1,
+        1
+      ],
+      "P": [
+        2,
+        4
+      ]
+    },
+    "falsification": "Empty intersection with simultaneous valid contrast bounds rejects joint assumptions. Independently validate proxy, exclusion bounds, first stage, interactions and dynamics. For uncertain contrasts use joint existential feasibility, not point substitution.",
+    "method": "5^3*4^2*3^2 exact cases; doubled endpoints and direct coefficients, division by ±1/±2 exact integers; rho=1 synthetic grid.",
+    "code_js": "function test(){const A=[-2,-1,0,1,2],B=[-2,-1,1,2],E=[-1,0,1];let n=0,viol=0,one=0,two=0,strict=0,naive=0,naiveFalseSign=0,zeroTotalOpposing=0,zeroDirectFalse=0;const sign=(l,h)=>l>0?1:h<0?-1:0;function iv(b,k){return [Math.min(2*(k-1)/b,2*(k+1)/b),Math.max(2*(k-1)/b,2*(k+1)/b)]}\nfor(const a of A)for(const c of A)for(const d of A)for(const b1 of B)for(const b2 of B)for(const e1 of E)for(const e2 of E){const tau=c+a*d,k1=b1*d+e1,k2=b2*d+e2,i=iv(b1,k1),j=iv(b2,k2),l=Math.max(i[0],j[0]),h=Math.min(i[1],j[1]);const direct=(lo,hi)=>[2*tau-Math.max(a*lo,a*hi),2*tau-Math.min(a*lo,a*hi)];const p=direct(...i),q=direct(l,h),nc=2*tau-a*2*k1/b1;n++;if(l>2*d||h<2*d||q[0]>2*c||q[1]<2*c||l>h)viol++;if(sign(...p))one++;if(sign(...q))two++;if(h-l<i[1]-i[0])strict++;if(nc!==2*c)naive++;if(Math.sign(nc)!==0&&Math.sign(nc)!==Math.sign(c))naiveFalseSign++;if(tau===0&&c!==0&&a*d!==0)zeroTotalOpposing++;if(c===0&&sign(...q))zeroDirectFalse++}return {n,viol,one,two,strict,naive,naiveFalseSign,zeroTotalOpposing,zeroDirectFalse}}\nconsole.log(test());",
+    "output": {
+      "n": 18000,
+      "viol": 0,
+      "one": 9120,
+      "two": 11600,
+      "strict": 12500,
+      "naive": 9600,
+      "naiveFalseSign": 2400,
+      "zeroTotalOpposing": 1728,
+      "zeroDirectFalse": 0
+    }
+  },
+  "red_team": [
+    "Assignment is not realized intention or performance; latent mediator-outcome confounding remains.",
+    "Exclusion bounds not generally identifiable from same observations; shared violations possible.",
+    "No physical mediator intervention proposed; clinical supervision required.",
+    "Proxy errors, common arousal, time dependence, missingness, publication bias, cohort overlap not resolved.",
+    "Nonsignificance does not prove zero or full mediation.",
+    "Weak first stages magnify uncertainty; simultaneous inference and external calibration needed."
+  ],
+  "negative_null_findings": [
+    "Rhudy pain and NFR diverge; conditioning-only null.",
+    "Jung total performance association and original assignment emotion contrast null; causal mediation not established.",
+    "Suminska resting HRV change null despite symptom improvements.",
+    "No new direct biological, bidirectional, delayed retention or generalization evidence."
+  ],
+  "next_frontier": "F02u",
+  "next_question": "Can independently calibrated negative-control outcomes bound exclusion violations without assuming transport of mediator slopes? Develop joint feasibility and weak-instrument diagnostics with simultaneous sampling uncertainty.",
+  "limitations": [
+    "No raw human data analysis; two empirical abstract-only, one full-text empirical analysis, one methodological full text.",
+    "Directory listing unsupported; canonical slot path confirmed absent, alternate filenames not exhaustively checked.",
+    "Historical bibliography audit open; ledger entries not unique cohorts.",
+    "Synthetic grid and model chosen by researcher; no calibrated physiological coefficients."
+  ]
+}
