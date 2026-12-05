@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-030",
-  "last_path": "BKM/runs/20261205T091121Z-BKM-030.json",
-  "last_commit": "6bb2b3e33c99c489d36b88dd9d301390438bb048",
+  "last_run": "BKM-031",
+  "last_path": "BKM/runs/20261205T101121Z-BKM-031.json",
+  "last_commit": "7f3b3ffd4f0ac5f5b4086c1652009bb111cb8d95",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -142,9 +142,13 @@
     "10.3389/fnsys.2022.786200",
     "10.1523/eneuro.0088-21.2021",
     "10.1007/s00221-026-07365-z",
-    "10.3389/fpsyg.2012.00233"
+    "10.3389/fpsyg.2012.00233",
+    "10.1016/j.clinph.2010.07.010",
+    "10.3389/fnins.2014.00376",
+    "10.1523/jneurosci.3869-14.2015",
+    "10.1073/pnas.1210467109"
   ],
-  "next_frontier": "F03c",
+  "next_frontier": "F03d",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -212,7 +216,9 @@
     "F03a: training-by-instruction contrast at fixed feedback identifies assignment effect, not latent storage; gated retention and rapid reacquisition can generate identical eight cell means. Independent pre-information bound and matched cue required; absent expression cannot prove storage loss.",
     "Preserve Weiss preregistered/transfer null, Sepulveda between-group transfer null, Auer heterogeneous hemispheric paths and untrained comparator. OSF znrbk access failed; NEMAR ds002336/ds002338 metadata only, not delayed factorial. No new delayed no-booster retention or selective control evidence.",
     "F03b: first trial does not imply pre-information; fixed linear score future-sample leakage bound sharp under independent box limits; audit full preprocessing via prefix/suffix invariance; independently time all information channels and calibrate nuisance.",
-    "Preserve Asai target specificity null, Belinskaia long-delay null, Mathew pre-reach EMG null, Margraf ERN/Pe undetected; OSF swj4c access failed, no raw reanalysis or delayed retention evidence."
+    "Preserve Asai target specificity null, Belinskaia long-delay null, Mathew pre-reach EMG null, Margraf ERN/Pe undetected; OSF swj4c access failed, no raw reanalysis or delayed retention evidence.",
+    "F03c: causal feature computation alone does not guarantee causal trial inclusion. Preserve all assigned trial IDs and pre-label predictions; postselection counterexample and fixed-N exact negative-control null verified. Selection and missingness bounds do not identify retained policy.",
+    "Bai aggregate Table 1 timely predictions 75/96 and coverage 75/235; Bulea acausal preprocessing risk not measured leakage; Haith low-preparation savings null; Schurger stochastic alternative. OSF swj4c still unavailable; raw EEG reanalysis and all-trial provenance pending."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -345,38 +351,50 @@
     "35283737",
     "34465612",
     "42635839",
-    "22787453"
+    "22787453",
+    "20675187",
+    "25505377",
+    "25834038",
+    "22869750"
   ],
-  "next_question": "Can an end-to-end prefix-only EEG/EMG decoder and concealed randomized feedback label distinguish retained pre-command policy from fast intrinsic sensory correction on held-out trial-level data? First verify OSF swj4c timestamps, preprocessing and availability; use independent calibration of earliest informative event and nuisance rather than assume it.",
+  "next_question": "Can a fully enumerated, prospectively logged trial-level decoder distinguish retained target-specific control from generic cue/preparation and selection artifacts under a matched randomized training comparator? Seek accessible synchronized EEG/EMG or neurofeedback event tables with all rejected and accepted trial IDs, and validate full-cohort causal-prefix scoring before interpreting retention.",
   "last_delta": {
-    "distinct_publications": 5,
-    "primary_human_cohorts": 4,
-    "methodology": 1,
+    "distinct_publications": 4,
+    "primary_human_publications": 4,
+    "independent_cohort_overlap_audit": "different author teams; participant overlap not independently audited",
     "new_selective_control_trials": 0,
-    "delayed_no_booster_retention_trials": 0,
+    "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
+    "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "n": 4900,
-      "violations": 0,
-      "naiveFalse": 520,
-      "certFalse": 0,
-      "certTrue": 543,
-      "tight": 772,
-      "causalViolations": 0,
-      "example": {
-        "past": 0,
-        "future": [
-          3,
-          3
-        ],
-        "weights": [
-          1,
-          1
-        ],
-        "score": 6,
-        "leak_bound": 6,
-        "certified_past_lower": 0
+      "n": 12,
+      "assignments": 4096,
+      "retained_nonempty": 4095,
+      "retained_perfect": 4095,
+      "naive_selected_rejections": 3302,
+      "full_rejections": 79,
+      "adaptive_prefix_rejections": 79,
+      "bound_violations": 0,
+      "histogram": [
+        1,
+        12,
+        66,
+        220,
+        495,
+        792,
+        924,
+        792,
+        495,
+        220,
+        66,
+        12,
+        1
+      ],
+      "empirical_table": {
+        "movements": 235,
+        "predictions": 96,
+        "timely_predictions": 75
       }
     }
   },
