@@ -1,0 +1,367 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizmasi",
+  "run_id": "BKM-040",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-039",
+  "previous_path": "BKM/runs/20261205T181121Z-BKM-039.json",
+  "previous_commit": "5a993e58d725326fb0bff5fd11b9483309f8f2c1",
+  "frontier": "F03l",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Frontiers",
+    "IOP indexed full-text",
+    "University of Padova public PDF",
+    "public GitHub README"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Cooper et al., 2012, Front Neurosci",
+      "date": "2012-10-11",
+      "doi": "10.3389/fnins.2012.00147",
+      "pmid": "23087603",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2012.00147/full",
+      "access": "full text methods/results + PubMed",
+      "type": "semi-synthetic comparative methods",
+      "species": "human background + synthetic HRF",
+      "n": null,
+      "n_datasets": 20,
+      "control": "same records uncorrected, trial rejection, PCA, spline, wavelet, Kalman",
+      "measurement": "HRF recovery MSE and CNR",
+      "units": "percent relative change",
+      "effect_size": {
+        "median_MSE_decrease_spline_pct": 55,
+        "median_MSE_decrease_wavelet_pct": 50,
+        "median_pairwise_CNR_increase_wavelet_pct": 39
+      },
+      "uncertainty": {
+        "trial_rejection_vs_no_correction": "not significant",
+        "kalman_R2_change": "p>0.05"
+      },
+      "confounders": [
+        "stroke recordings selected for artifacts",
+        "per-dataset visual adjustment of artifact detector",
+        "synthetic response not real neural target",
+        "patient independence not explicitly verified"
+      ],
+      "negative": "rejecting trials did not improve HRF recovery significantly versus no correction; generalization to other artifact distributions unproven"
+    },
+    {
+      "citation": "Chiarelli et al., 2015, NeuroImage",
+      "date": "2015-03-04",
+      "doi": "10.1016/j.neuroimage.2015.02.057",
+      "pmid": "25747916",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4408240/",
+      "access": "full text methods and results",
+      "type": "semi-synthetic comparative methods",
+      "species": "human background + synthetic HRF",
+      "n": 20,
+      "control": "uncorrected, conventional wavelet, PCA, targeted PCA, spline",
+      "measurement": "optical density HRF recovery MSE and estimated SNR",
+      "units": "percent relative change",
+      "effect_size": {
+        "mean_MSE_decrease_pct": 24,
+        "mean_SNR_increase_pct": 55,
+        "case_MSE_improved_pct": 95
+      },
+      "uncertainty": {
+        "paired_comparisons": "p<0.01; exact CI not extracted"
+      },
+      "confounders": [
+        "canonical HRF distribution assumption",
+        "kurtosis threshold optimized on studied data",
+        "channels and blocks nested within participants",
+        "85±5 channels per participant excluded as low light"
+      ],
+      "negative": "PCA increased mean MSE and decreased SNR; conventional wavelet at high SNR can erase true target; kurtosis-based method cannot remove sufficiently slow artifacts"
+    },
+    {
+      "citation": "Brigadoi et al., 2014, NeuroImage",
+      "date": "2013-04-29 online; 2014-01-15 issue",
+      "doi": "10.1016/j.neuroimage.2013.04.082",
+      "pmid": "23639260",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23639260/",
+      "full_text_url": "https://www.research.unipd.it/bitstream/11577/2694478/1/Brigadoi-Motion%20artifacts%20in%20functional%20near-infrared%20spectroscopy%20A%20comparison%20of%20motion%20correction%20techniques%20applied%20to%20real%20cognitive%20data.pdf",
+      "access": "PubMed abstract + university PDF methods page inspected visually",
+      "type": "comparative real cognitive recordings",
+      "species": "human",
+      "n": 22,
+      "n_analyzed": 18,
+      "control": "same data uncorrected, rejected trials, PCA, spline, wavelet, Kalman, CBSI",
+      "measurement": "area under HRF artifact interval",
+      "units": "percent of cases with reduction",
+      "effect_size": {
+        "wavelet_AUC_reduction_cases_pct": 93
+      },
+      "uncertainty": null,
+      "confounders": [
+        "true HRF unknown",
+        "four participants excluded",
+        "speech jaw movement synchronized with task",
+        "channel-specific artifacts",
+        "shared investigators with Cooper but distinct stated population"
+      ],
+      "negative": "physiologically plausible waveform is not independently observed ground truth"
+    },
+    {
+      "citation": "Zhang et al., 2021, J Neural Eng",
+      "date": "2021-10-14",
+      "doi": "10.1088/1741-2552/ac2bf8",
+      "pmid": "34596046",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34596046/",
+      "full_text_url": "https://doi.org/10.1088/1741-2552/ac2bf8",
+      "access": "PubMed abstract, indexed full text sections, public repository README",
+      "type": "benchmark dataset assembled from source datasets",
+      "species": "human EEG/EOG/EMG segments; synthetic mixtures",
+      "n": null,
+      "control": "four neural architectures evaluated against reference EEG",
+      "measurement": "denoising reconstruction",
+      "units": "segments; standardized amplitude",
+      "effect_size": {
+        "clean_EEG_segments": 4514,
+        "EOG_segments": 3400,
+        "EMG_segments": 5598
+      },
+      "uncertainty": null,
+      "confounders": [
+        "segment count not participant count",
+        "standardization removes absolute units",
+        "expert-selected clean segments not invasive ground truth",
+        "synthetic mixtures not independent human control interventions",
+        "source cohort overlap unverified"
+      ],
+      "negative": "single-channel additive reconstruction cannot establish all-channel physiological target preservation"
+    },
+    {
+      "citation": "Shaikh et al., 2026, J Neural Eng",
+      "date": "2026-10-15 PubMed epublish",
+      "doi": "10.1088/1741-2552/aeb0ce",
+      "pmid": "42838079",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42838079/",
+      "access": "indexed PubMed abstract only; direct browser challenge",
+      "type": "systematic scoping review",
+      "species": "human EEG literature",
+      "n": null,
+      "control": null,
+      "measurement": "method and evaluation counts",
+      "units": "counts and proportions",
+      "effect_size": {
+        "articles": 178,
+        "variants": 199,
+        "learned_variants": 81,
+        "external_dataset_device_or_site": 18,
+        "model_dataset_evaluations": 303,
+        "explicit_three_way_source_separation": 31,
+        "no_measured_deployment_evidence": 122,
+        "clean_input_downstream_non_degradation": 3
+      },
+      "uncertainty": null,
+      "confounders": [
+        "reporting not necessarily actual practice",
+        "method variants and evaluations not independent cohorts",
+        "review overlap with primary publications",
+        "full text not accessed"
+      ],
+      "negative": "only 31/303 learned evaluations explicitly separate test windows, clean sources and artifact sources; only 3/199 variants report clean-input downstream non-degradation"
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "distinct_stated_fNIRS_populations": 3,
+    "independent_cohort_count": null,
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0
+  },
+  "dataset_access": {
+    "candidate": "https://github.com/ncclabsustech/EEGdenoiseNet",
+    "secondary": "https://gin.g-node.org/NCClab/EEGdenoiseNet",
+    "status": "README inspected; no binary EEG downloaded",
+    "attempts": [
+      "PhysioNet public header URL DNS failure in container",
+      "public GitHub NeuroKit data/ecg_3000.csv path returned 404"
+    ],
+    "raw_reanalysis": false
+  },
+  "published_aggregate_reanalysis": {
+    "review_explicit_separation_pct": 10.231023102310232,
+    "review_external_pct": 22.22222222222222,
+    "review_clean_nondegradation_pct": 1.5075376884422111,
+    "brigadoi_excluded_pct": 18.181818181818183,
+    "interpretation": "descriptive denominators, not patient prevalence"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_input"
+      },
+      {
+        "id": "x_t",
+        "type": "physiological_target"
+      },
+      {
+        "id": "w",
+        "type": "nuisance"
+      },
+      {
+        "id": "y",
+        "type": "multichannel_measurement"
+      },
+      {
+        "id": "s",
+        "type": "adaptive_processing_state"
+      },
+      {
+        "id": "p",
+        "type": "score"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x_t",
+        "sign": null,
+        "evidence": "hypothesis; not newly tested"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": null,
+        "evidence": "Brigadoi task-synchronous jaw artifact",
+        "conditions": "speech task, not arbitrary intention"
+      },
+      {
+        "from": "x_t",
+        "to": "y",
+        "sign": null,
+        "evidence": "assumed physical mixing"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": null,
+        "evidence": "Cooper and Chiarelli recorded background artifacts"
+      },
+      {
+        "from": "y",
+        "to": "s",
+        "sign": null,
+        "evidence": "Chiarelli iterative coefficient thresholding"
+      },
+      {
+        "from": "y",
+        "to": "p",
+        "sign": null,
+        "evidence": "measurement pipeline"
+      },
+      {
+        "from": "s",
+        "to": "p",
+        "sign": null,
+        "evidence": "nonlinear state-dependent processing model"
+      },
+      {
+        "from": "p",
+        "to": "v",
+        "sign": null,
+        "evidence": "hypothetical closed-loop BKM"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothesis; no new training experiment"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon; local y=(t+n,lambda*t+k*n)+epsilon; target and nuisance gain mismatch allowed",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); unknown biological F, not fit",
+    "processing": "s_{j+1}=A(s_j,y_j); p_j=P(s_j,y_j); v_j=V(p_j); full deterministic replay map P_total(Y;s0) must include adaptive updates",
+    "definitions": {
+      "u": "volitional input",
+      "v": "external feedback",
+      "w": "disturbances including motion and arousal",
+      "theta": "unknown physiological parameters"
+    }
+  },
+  "control_assessment": {
+    "measurability": "indirect signal measurement supported; native target ground truth unresolved",
+    "modulation": "task-linked effects measured, not new selective training",
+    "causal_effect": "processing effects compared on same recordings; no new physiological causal intervention",
+    "selective_control": "not shown",
+    "bidirectional_control": "not tested",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established; source and context transfer gaps"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0041",
+    "type": "conditional finite-difference curvature and covering certificate; known Taylor/Lipschitz bounds applied to BKM, not novel general theorem",
+    "assumptions": [
+      "scalar score P on full multichannel record with fixed initial adaptive state and deterministic replay; stochastic state must be conditioned or separately bounded",
+      "target signatures g belong to independently calibrated set, backgrounds y and amplitude a>0 covered; all channels injected",
+      "P is C2 on segments for curvature bound, Hessian spectral norm <= H; separately Lipschitz constant K on relevant domain for covering bound",
+      "no inference from injection to actual biological controllability; native residual must be independently bounded"
+    ],
+    "derivation": "G+=(P(y+a*g)-P(y))/a; G-=(P(y)-P(y-a*g))/a; C=(G++G-)/2; D=(G+-G-)/2. Exact min(G+,G-)=C-|D|. If Hessian norm <=H then |D|<=H*a*||g||^2/2 by second finite difference integral (sharp for quadratic along g). Sufficient signed preservation: C-H*a*||g||^2/2>=gamma. For fixed a and sign sigma=±1, G_sigma(y,g)=[P(y+sigma*a*g)-P(y)]/(sigma*a). If P is K-Lipschitz, |G_sigma(y,g)-G_sigma(y0,g0)| <= 2*K*||y-y0||/a+K*||g-g0||. Thus finite covering radii r_y,r_g imply min over continuous set >= min over both signs and covered grid minus 2*K*r_y/a+K*r_g (subtract both terms). This is a conditional certificate, not inferred from observed grid. For variable amplitude a>=amin, compare endpoints with additional term <=2*K*Gmax*|a-a0|/amin. Native output P(y) can be biased arbitrarily even if gains are 1. If independent |P(y_null)|<=B holds on relevant counterfactual baseline and signed gain error |G_sigma-1|<=delta, then |P(y_null+sigma*a*g)-sigma*a|<=B+a*delta. Neither bound implies the other.",
+    "counterexample": "P(y1,y2)=y1+c*y2^2, y=(0,0), g=(1,1), a=1,c=2. P(1,1)=3, P(-1,-1)=1, P(0,0)=0. C=1, G+=3, G-=-1, central test perfect yet negative input is reported positive. P(y)=y1 separately has perfect paired gains but passes native nuisance n unchanged.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer scaling for quadratic score P(y1,y2)=y1-b*y2+c*y2^2, target g=(1,lambda), background y=(n,k*n), six half-integer parameters, gamma=0.5; compare exact two one-sided gains with analytic central/curvature formulas, generic Hessian certificate and native baseline score",
+      "code": "function test(){\nlet settings=0,identityFailures=0,curvatureFailures=0,centralPass=0,oneSidedFailAfterCentralPass=0,nonpositiveAfterCentralPass=0,certificatePass=0,certificateFailures=0,perfectCentral=0,perfectCentralButNonpositive=0,perfectCentralButNativeNonzero=0;\nfor(const n of [-2,-1,0,1,2])for(const k of [1,2,3])for(const l of [0,1,2,3,4])for(const b of [0,1,2])for(const c of [-2,-1,0,1,2])for(const a of [1,2,3]){\n // Parameters n,k,l,b,c,a are divided by 2. Coordinates X,Y are divided by 4.\n const P=(X,Y)=>8*X-4*b*Y+c*Y*Y; // 32 times output\n const X=2*n,Y=k*n,p0=P(X,Y),pp=P(X+2*a,Y+a*l),pm=P(X-2*a,Y-a*l);\n const gp=(pp-p0)/a,gm=(p0-pm)/a,center=(gp+gm)/2; // 16 times gains\n const q=16-4*b*l+2*c*k*n*l,curv=c*a*l*l;\n settings++;\n if(center!==q||gp!==q+curv||gm!==q-curv)identityFailures++;\n if(Math.max(Math.abs(gp-center),Math.abs(gm-center))>Math.abs(c)*a*(4+l*l))curvatureFailures++;\n if(center>=8){centralPass++;if(Math.min(gp,gm)<8)oneSidedFailAfterCentralPass++;if(Math.min(gp,gm)<=0)nonpositiveAfterCentralPass++;}\n if(center-Math.abs(c)*a*(4+l*l)>=8){certificatePass++;if(Math.min(gp,gm)<8)certificateFailures++;}\n if(center===16){perfectCentral++;if(Math.min(gp,gm)<=0)perfectCentralButNonpositive++;if(p0!==0)perfectCentralButNativeNonzero++;}\n}\nreturn {settings,identityFailures,curvatureFailures,centralPass,oneSidedFailAfterCentralPass,nonpositiveAfterCentralPass,certificatePass,certificateFailures,perfectCentral,perfectCentralButNonpositive,perfectCentralButNativeNonzero};\n}\n\nconsole.log(JSON.stringify(test()));",
+      "output": {
+        "settings": 3375,
+        "identityFailures": 0,
+        "curvatureFailures": 0,
+        "centralPass": 2160,
+        "oneSidedFailAfterCentralPass": 534,
+        "nonpositiveAfterCentralPass": 374,
+        "certificatePass": 1030,
+        "certificateFailures": 0,
+        "perfectCentral": 1143,
+        "perfectCentralButNonpositive": 156,
+        "perfectCentralButNativeNonzero": 798
+      }
+    },
+    "falsification": "Independent test of both signs across physically calibrated signature uncertainty, backgrounds, amplitudes, and initial processing states; record any G_sigma<gamma, any native residual outside independently calibrated bound, or any held-out failure of asserted Hessian/Lipschitz or covering assumptions. Threshold discontinuities invalidate smooth certificate; use exact partition or directly verified one-sided responses, not empirical derivative as global guarantee.",
+    "limitations": [
+      "no waveform dataset reanalyzed",
+      "finite grid is not empirical prevalence or proof of global regularity",
+      "chosen quadratic model and normalized half-grid are synthetic",
+      "adaptive reset and deployment replay not experimentally tested",
+      "no human K,H,signature,native residual bounds"
+    ]
+  },
+  "red_team": [
+    "Central difference cancels even nonlinear distortion, hiding sign reversal",
+    "same underlying physiology can create task-linked target and artifact; removing association is not causal identification",
+    "ground truth synthetic, real clean EEG reference imperfect",
+    "channel/block nesting and selection; no pooled independent efficacy",
+    "publication bias and reporting gaps; review does not prove unreported practices absent",
+    "noise and arousal may be aligned with target",
+    "nonlinear or stateful threshold rules may lack certified Lipschitz/Hessian bounds",
+    "no risky self-experiment or clinical intervention; only computational research"
+  ],
+  "negative_null_findings": [
+    "No new selective voluntary autonomic control or delayed feedback-free retention",
+    "No raw human waveform analysis (DNS and path access failure)",
+    "Cooper trial rejection null; Chiarelli PCA deterioration and slow-artifact limitation; Brigadoi true HRF unknown; Shaikh sparse non-degradation and source separation evidence",
+    "No empirical calibration of nuisance gain, target direction or algorithm smoothness"
+  ],
+  "new_frontier": "F03m",
+  "next_question": "Can a truly independent target-null block and a held-out participant-level waveform benchmark jointly bound native residual and signed all-channel target gain under adaptive preprocessing, including threshold discontinuities and state reset/transport?",
+  "decisions": [
+    "selected fNIRS and EEG artifact removal as related domains",
+    "used independently chosen synthetic polynomial and half-grid",
+    "three stated distinct fNIRS populations, cohort overlap with historical archive not fully audited",
+    "directory fetch unsupported; canonical expected path checked 404, branch HEAD checked; no alternative-name exhaustive enumeration",
+    "nominal slot inferred from prior sequential hourly record"
+  ]
+}
