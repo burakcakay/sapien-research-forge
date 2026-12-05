@@ -1,0 +1,428 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-038",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-037",
+  "previous_path": "BKM/runs/20261205T161121Z-BKM-037.json",
+  "previous_commit": "8612ee7d77547e4718c6ea4df1ed738871203af9",
+  "frontier": "F03j",
+  "source_platforms": [
+    "PubMed",
+    "PMC full text and indexed sections",
+    "Frontiers publisher HTML",
+    "NITRC file listing",
+    "openfnirs data catalog"
+  ],
+  "source_ledger": [
+    {
+      "title": "Short separation channel location impacts the performance of short channel regression in NIRS",
+      "date": "2011-09-08",
+      "issue_date": "2012-02-01",
+      "doi": "10.1016/j.neuroimage.2011.08.095",
+      "pmid": "21945793",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21945793/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3254723/",
+      "access": "indexed methods and results plus PubMed abstract",
+      "type": "human measurement and synthetic injection benchmark",
+      "organism": "human",
+      "n": 6,
+      "comparator": "standard GLM without short channels; different relative channel positions; finger tapping",
+      "measurement": "CNR for HbO and HbR recovery",
+      "units": "relative percent CNR; cm",
+      "effect": {
+        "HbO_CNR_improvement_up_to_percent": 50,
+        "HbR_CNR_improvement_up_to_percent": 100,
+        "relative_distance_cm": 1.5,
+        "far_distance_cm": 2
+      },
+      "uncertainty": null,
+      "confounders": [
+        "synthetic HRF",
+        "selected baseline channels",
+        "small cohort",
+        "spatially heterogeneous scalp physiology"
+      ],
+      "negative": "Distant short channels (>2 cm) gave little or negligible improvement; no universal reference."
+    },
+    {
+      "title": "Short-channel functional near-infrared spectroscopy regressions improve when source-detector separation is reduced",
+      "date": "2014-07-15",
+      "doi": "10.1117/1.NPh.1.1.015002",
+      "pmid": "26157972",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4478749/",
+      "access": "full text methods/results",
+      "type": "within-subject human optical measurement",
+      "organism": "human",
+      "n": 9,
+      "comparator": "6 mm vs 13 mm short channels; no regression; visual stimulation",
+      "measurement": "CNR; selected activation-flagged channel correction pairs",
+      "units": "dimensionless CNR; mm",
+      "effect": {
+        "higher_CNR_6mm_vs_13mm": 326,
+        "compared_pairs": 461,
+        "p": "<0.0001",
+        "zero_residual_excluded_pairs": 6
+      },
+      "uncertainty": "reported p, CI not extracted; pairs not independent participants",
+      "confounders": [
+        "activation-based channel selection",
+        "within-person repeated channels",
+        "no independent neural ground truth",
+        "possible cortical leakage into 13 mm reference"
+      ],
+      "negative": "Six pair comparisons excluded because 13 mm correction channel was itself flagged and self-regression gave zero residual; cortical leakage is a proposed explanation, not established."
+    },
+    {
+      "title": "Quantitative comparison of correction techniques for removing systemic physiological signal in functional near-infrared spectroscopy studies",
+      "date": "2020-09-23",
+      "doi": "10.1117/1.NPh.7.3.035009",
+      "pmid": "32995361",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7511246/",
+      "access": "full text methods and Table 2",
+      "type": "human background recordings plus synthetic signal recovery benchmark",
+      "organism": "human",
+      "n": 12,
+      "comparator": "AR-IRLS alone versus short-channel regressors; resting, random and task-locked physiological background",
+      "measurement": "ROC AUC",
+      "units": "dimensionless",
+      "effect": {
+        "rest": [
+          0.66,
+          0.75
+        ],
+        "random": [
+          0.6,
+          0.7
+        ],
+        "locked": [
+          0.56,
+          0.68
+        ],
+        "comparison": "no preprocessing AR-IRLS vs SS-regression + AR-IRLS"
+      },
+      "uncertainty": "Table 2 rounded AUC; reported DeLong comparisons p<0.05; no participant-level CI extracted",
+      "confounders": [
+        "simulated positives",
+        "repeated channel and simulation structure",
+        "background task not independently proven cortical null",
+        "algorithm-specific results"
+      ],
+      "negative": "All methods degraded with stimulus-locked nuisance; OLS serial correlation inflated type-I error; best tested pipeline not perfect."
+    },
+    {
+      "title": "Transformer-based deep learning model for predicting fNIRS short-channel signals",
+      "date": "2025-11-14",
+      "doi": "10.1117/1.NPh.12.4.045008",
+      "pmid": "41245625",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41245625/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12618017/",
+      "access": "PubMed abstract and figures, indexed PMC data availability; direct PMC blocked",
+      "type": "human data model development and external validation",
+      "organism": "human",
+      "n": null,
+      "cohorts": {
+        "training": 69,
+        "holdout": 23,
+        "external": 40,
+        "task": 4
+      },
+      "comparator": "physical short channels versus predictions from long channels; optional coherence rejection",
+      "measurement": "Pearson r, NMSE, residual variance",
+      "units": "dimensionless",
+      "effect": {
+        "median_OD_r": 0.7,
+        "median_OD_NMSE": 0.047,
+        "concentration_r_up_to": 0.67
+      },
+      "uncertainty": null,
+      "confounders": [
+        "predictor shares target measurement",
+        "coherence-based channel rejection",
+        "small task cohort",
+        "dataset overlap with historical archive not audited"
+      ],
+      "negative": "Virtual regressors are functions of long-channel data, not independent observations; human data not publicly available per indexed availability statement."
+    },
+    {
+      "title": "Open Access Multimodal fNIRS Resting State Dataset With and Without Synthetic Hemodynamic Responses",
+      "date": "2020-09-29",
+      "doi": "10.3389/fnins.2020.579353",
+      "pmid": "33132833",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2020.579353/full",
+      "access": "publisher full text metadata and methods; NITRC file list",
+      "type": "human data report with synthetic reference response",
+      "organism": "human",
+      "n": 28,
+      "comparator": "two resting datasets of 14 each; injected vs original signals",
+      "measurement": "fNIRS, PPG, motion, additional physiology; known synthetic HRF",
+      "units": "micromolar; Hz; minutes",
+      "effect": {
+        "peak_HbO_uM": 0.66,
+        "peak_HbR_uM": -0.23,
+        "amplitude_fractions": [
+          0.2,
+          0.5,
+          1
+        ],
+        "sampling_Hz": 50
+      },
+      "uncertainty": null,
+      "confounders": [
+        "synthetic addition not true neural ground truth",
+        "resting background may include real neural activity",
+        "different coverage and auxiliary signals between cohorts"
+      ],
+      "negative": "No trained voluntary control or true source-null ground truth."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 5,
+    "primary_human_measurement_or_injection_benchmark": 3,
+    "model_validation_publications": 1,
+    "data_reports": 1,
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0,
+    "raw_reanalysis": false
+  },
+  "dataset_access": {
+    "url": "https://www.nitrc.org/frs/?group_id=1071",
+    "status": "file listing verified; no download",
+    "files": [
+      {
+        "name": "resting_state_1.zip",
+        "size": "474 MB"
+      },
+      {
+        "name": "resting_state_2",
+        "size": "2 GB"
+      },
+      {
+        "name": "code.zip",
+        "size": "279 KB"
+      }
+    ],
+    "note": "Synthetic HRF is known in augmented data, not ground truth of underlying physiology."
+  },
+  "published_aggregate_reanalysis": {
+    "Santosa_Table2_AUC_differences": [
+      0.09,
+      0.1,
+      0.12
+    ],
+    "conditions": [
+      "rest",
+      "random",
+      "locked"
+    ],
+    "note": "differences of rounded published AUC, not statistical reanalysis or biological effect"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary instruction"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "t",
+        "type": "target cortical hemodynamic contrast"
+      },
+      {
+        "id": "z",
+        "type": "latent nuisance input"
+      },
+      {
+        "id": "s",
+        "type": "superficial hemodynamics"
+      },
+      {
+        "id": "y",
+        "type": "long-channel optical proxy"
+      },
+      {
+        "id": "r",
+        "type": "short-channel proxy"
+      },
+      {
+        "id": "rhat",
+        "type": "virtual reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "t",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2011.08.095",
+          "10.1117/1.NPh.1.1.015002"
+        ],
+        "conditions": "task-associated response not direct command control"
+      },
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": [
+          "10.1117/1.NPh.7.3.035009"
+        ],
+        "conditions": "task-associated systemic physiology; mechanism not isolated"
+      },
+      {
+        "from": "z",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": [
+          "10.1016/j.neuroimage.2011.08.095",
+          "10.1117/1.NPh.7.3.035009"
+        ],
+        "conditions": "spatially heterogeneous physiology"
+      },
+      {
+        "from": "s",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2011.08.095",
+          "10.1117/1.NPh.7.3.035009"
+        ],
+        "conditions": "optical mixing"
+      },
+      {
+        "from": "s",
+        "to": "r",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1117/1.NPh.1.1.015002"
+        ],
+        "conditions": "short separation sensitivity"
+      },
+      {
+        "from": "t",
+        "to": "r",
+        "sign": "unknown",
+        "evidence": [
+          "10.1117/1.NPh.1.1.015002"
+        ],
+        "conditions": "possible cortical leakage, hypothesis"
+      },
+      {
+        "from": "t",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2011.08.095",
+          "10.3389/fnins.2020.579353"
+        ],
+        "conditions": "hemodynamic proxy, not direct neuronal activity"
+      },
+      {
+        "from": "y",
+        "to": "rhat",
+        "sign": "nonlinear",
+        "evidence": [
+          "10.1117/1.NPh.12.4.045008"
+        ],
+        "conditions": "virtual regressor computed from long channels"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis, no feedback intervention tested this round"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "cortical hemodynamic state",
+      "superficial hemodynamics",
+      "systemic physiological state"
+    ],
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "arousal, motion, vascular changes, sensor drift",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unknown, unfitted",
+    "measurement": "y=H(x)+epsilon; local aligned contrast model y=g*t+B*z+e, with r measured or computed reference"
+  },
+  "control_assessment": {
+    "measurability": "optical proxies supported, latent source not independently known",
+    "modulation": "task-associated proxies; synthetic injection performance",
+    "causal_effect": "no isolated voluntary pathway effect",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "limited by geometry, task, cohort and model validation"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0039",
+    "type": "conditional minimax identification and rank-deficient calibration counterexample; known linear algebra and norm geometry applied to BKM",
+    "assumptions": [
+      "linear stable local synchronized mixing y=g*t+B*z+e; g independently known nonzero",
+      "target-null calibration Y=BZ with known nuisance input Z; exact calibration initially",
+      "known calibrated input subspace U=col(Z), S=range(B restricted to U); uncalibrated input norm <=rho and operator norm <=beta on U-perp; noise norm <=eta",
+      "calibrated nuisance component is unrestricted within S; uncalibrated contribution and noise independently selectable Euclidean balls for sharp relaxed model",
+      "no other hidden directions outside model"
+    ],
+    "derivation": "If rank(Z)<r, pick unit q orthogonal to U. B0=0 and B1=g q^T yield identical zero calibration for every Z column. In a task at z=q, t=1 under B0 and t=0 under B1 both give y=g, no noise. Thus even perfectly reproduced null calibration cannot rule out target-aligned unexcited coupling. Uniform exact identification of arbitrary B requires rank(Z)=r (at least r independent nuisance inputs), but this does not ensure t identifiable: g may lie in range(B). With full calibration, target is identifiable without noise for arbitrary nuisance amplitudes iff g not in range(B), requiring m>=rank(B)+1. In partial calibration, let P project orthogonally to S, a=P*g, b=P*y, R=beta*rho+eta. Then ||b-a*t||<=R is necessary; it is sufficient in relaxed single-observation model with arbitrary S amplitude and independently selectable residual ball. If a!=0, center c=(a^T b)/||a||^2, d=||b-a*c||; if d>R empty, else t in [c-sqrt(R^2-d^2)/||a||, c+sqrt(R^2-d^2)/||a||]. If a=0, either all t or none, depending on ||b||<=R. Max error radius <=R/||a||. If a=0 or beta unbounded no finite uniform certificate in general. Multiple observations sharing B can further restrict the set; interval not claimed sharp jointly. An independently calibrated target signature and coverage bound are necessary, not inferred from small residuals.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "Exact integer squared-distance membership tests for grid t=k/10; floating closed-form endpoints with tolerance 1e-9; 16 coordinate subspace calibration designs in R^4",
+      "code": "function test(){\n // Quotient coordinates with g=(3,4), ||g||=5. Known nuisance subspace already projected out.\n // integer observations and radii; exact squared-distance criterion with t=k/10.\n let obs=0,empty=0,certPos=0,certNeg=0,witness=0,violations=0,naiveFalse=0,endpointChecks=0,endpointViolations=0;\n for(let x=-10;x<=10;x++)for(let y=-10;y<=10;y++)for(let R=0;R<=5;R++){\n  obs++;const dot=3*x+4*y, cross=4*x-3*y, D=25*R*R-cross*cross;\n  if(D<0){empty++;continue}\n  const lo=(dot-Math.sqrt(D))/25,hi=(dot+Math.sqrt(D))/25;\n  certPos+=lo>0;certNeg+=hi<0;\n  for(const t of [lo,hi]){endpointChecks++;if(Math.abs((x-3*t)**2+(y-4*t)**2-R*R)>1e-9)endpointViolations++}\n  for(let k=-40;k<=40;k++){\n   const lhs=(10*x-3*k)**2+(10*y-4*k)**2;\n   if(lhs<=100*R*R){witness++;const t=k/10;if(t<lo-1e-10||t>hi+1e-10)violations++;if(dot>0&&t<=0)naiveFalse++}\n  }\n }\n // All coordinate subspaces of nuisance input R^4; B1=g q^T, B0=0. For every omitted coordinate q, calibration responses match.\n let designs=0,deficient=0,indistinguishable=0,full=0;\n for(let mask=0;mask<16;mask++){designs++;if(mask===15){full++;continue}deficient++;\n  const q=[0,1,2,3].find(i=>!(mask&(1<<i)));\n  const g=[3,4];const B=g.map(a=>Array.from({length:4},(_,i)=>i===q?a:0));\n  const nullCal=B.every(row=>row.every((a,i)=>!(mask&(1<<i))||a===0));\n  if(nullCal&&B.every((row,i)=>row[q]===g[i]))indistinguishable++;\n }\n return {obs,empty,certPos,certNeg,witness,violations,naiveFalse,endpointChecks,endpointViolations,designs,deficient,indistinguishable,full};\n}\nconsole.log(JSON.stringify(test()));",
+      "output": {
+        "obs": 2646,
+        "empty": 1856,
+        "certPos": 306,
+        "certNeg": 306,
+        "witness": 8904,
+        "violations": 0,
+        "naiveFalse": 332,
+        "endpointChecks": 1580,
+        "endpointViolations": 0,
+        "designs": 16,
+        "deficient": 15,
+        "indistinguishable": 15,
+        "full": 1
+      },
+      "example": "g=(3,4), b=(3,4), R=1 gives t=[0.8,1.2]; R=5 gives [0,2]."
+    },
+    "falsification": "Independently known target-null and positive reference contrasts spanning nuisance inputs; hold out blocks with novel directions. Any ground-truth t outside predicted set or empty set despite valid conditions falsifies joint bound/model. Check leakage, synchronization, target gain, norm bounds and context transport separately. A virtual regressor deterministic in y adds no new information conditional on y, though may improve estimators with learned priors.",
+    "limitations": [
+      "calibration input dimension and ground truth unknown in humans",
+      "Euclidean bounds not calibrated in any human dataset",
+      "unrestricted S amplitude yields outer bound if physical amplitude limited",
+      "rank deficient witness is worst-case, not proof every deficient design fails",
+      "full calibration identifies B only on modeled inputs; unknown hidden nuisance still possible",
+      "no inference of causal pathway from proxy identification"
+    ]
+  },
+  "red_team": [
+    "Reference can contain target signal and erase true neural response.",
+    "Physiological noise can be task locked; independent recordings and sample-level independence not equivalent.",
+    "Virtual channel predictions do not add independent measurements; coherence rejection may change population of channels.",
+    "Synthetic HRF injection validates reconstruction not actual brain physiology or learned control.",
+    "Repeated channels and simulation replicates are not independent human samples; no publication bias or cohort overlap audit.",
+    "No risky self experiments or clinical instructions; clinical studies require supervision."
+  ],
+  "negative_null_findings": [
+    "Distant reference performance negligible in Gagnon.",
+    "Goodwin six self-regression residuals excluded; 326/461 is conditional on selected comparisons.",
+    "Santosa stimulus-locked AUC lower; no perfect recovery.",
+    "Guglielmini task validation n=4, physical source not independently established; raw data unavailable.",
+    "No new selective autonomic control, bidirectionality, feedback-free retention or raw human reanalysis."
+  ],
+  "new_frontier": "F03k",
+  "next_question": "Can a target-null calibration bound on unprobed nuisance coupling be estimated with simultaneous held-out coverage, while preserving known injected target signals under short-channel leakage? Prioritize NITRC synthetic-HRF dataset or other small accessible benchmark, paired original/injected data, and participant-level splits; separate algorithm validation from physiological ground truth.",
+  "decisions": [
+    "Selected optical neuroimaging because it supplies measured superficial references and synthetic target benchmarks.",
+    "Selected Euclidean quotient model and synthetic grids; did not fit biological parameters.",
+    "No directory listing supported; canonical path and prior-run-to-branch diff checked."
+  ]
+}
