@@ -1,0 +1,382 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-043",
+  "utc_slot": "2026-12-05T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-042",
+    "last_path": "BKM/runs/20261205T211121Z-BKM-042.json",
+    "last_commit": "10266dd97f3d67fa4cf74b43faaa06536725d3cb",
+    "checkpoint_blob": "eeb2c4b1547b6e4b7b3441269f3af6cb5ff03822"
+  },
+  "frontier": "F03o",
+  "question": "Can independent frozen raw-replay scoring and a certified processing-memory washout separate biological retention from measurement carryover in controlled feedback-removal studies, using matched history and subject-level inference?",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Pamplona et al., Brain and Behavior",
+      "date": "2023-08-18",
+      "doi": "10.1002/brb3.3217",
+      "pmid": "37594145",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/brb3.3217",
+      "access": "indexed methods/results and publisher data statement; direct PMC blocked",
+      "type": "longitudinal within-subject follow-up",
+      "species": "human",
+      "n": 15,
+      "control": "within-person pre-training; no concurrent sham in follow-up analysis",
+      "measurement": "differential SAN-DMN BOLD regulation contrast",
+      "unit": "reported standardized effect",
+      "effect": {
+        "t": 1.92,
+        "df": 14,
+        "d": 0.51,
+        "p_one_sided": 0.038,
+        "delay_days_mean": 61,
+        "delay_days_sd": 3,
+        "DMN_t": -1.8,
+        "DMN_d": -0.46,
+        "DMN_p_one_sided": 0.047,
+        "SAN_t": 0.59,
+        "SAN_p_one_sided": 0.28
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small sample",
+        "practice and strategy",
+        "hemodynamic proxy",
+        "no parallel comparator",
+        "one-sided tests",
+        "behavioral gains not retained"
+      ],
+      "finding": "Feedback-free differential activity above pretraining baseline at follow-up under directional test; principally DMN reduction; behavioral improvement returned toward baseline. Does not demonstrate equivalence to immediate post-training or selective independent control."
+    },
+    {
+      "id": "S2",
+      "citation": "Papoutsi et al., Brain Communications",
+      "date": "2020-04-23",
+      "doi": "10.1093/braincomms/fcaa049",
+      "pmid": "32954301",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7425518/",
+      "access": "full text methods and abstract retrieved; later direct find blocked",
+      "type": "randomized single-blind sham-controlled feasibility",
+      "species": "human",
+      "n": 32,
+      "n_recruited": 34,
+      "control": "four groups of eight; activity or connectivity active versus yoked sham",
+      "measurement": "SMA BOLD or SMA-striatal connectivity; feedback-free transfer; cognitive/psychomotor outcomes",
+      "unit": "BOLD contrast or correlation, behavioral composite",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "two replaced active-assigned participants",
+        "small cells powered for very large effects",
+        "disease-specific population",
+        "different target metrics"
+      ],
+      "finding": "Active target regulation improved during training but robust near/far transfer advantage was not demonstrated. Follow-ups within 2, 4–6 and 8–10 weeks; no equivalence claim."
+    },
+    {
+      "id": "S3",
+      "citation": "Yoo et al., International Journal of Imaging Systems and Technology",
+      "date": "2008-06-13",
+      "doi": "10.1002/ima.20139",
+      "pmid": "19526048",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2630170/",
+      "access": "indexed methods/results and PubMed abstract; direct PMC blocked",
+      "type": "matched sham-controlled human study; randomization not verified",
+      "species": "human",
+      "n": 22,
+      "n_recruited": 24,
+      "control": "11 active, 11 matched sham analyzed",
+      "measurement": "motor imagery target BOLD response; online goal attainment",
+      "unit": "percent BOLD change",
+      "effect": {
+        "active_online_goal_reported": 10,
+        "active_n": 11,
+        "sham_goal_occasional": 4,
+        "sham_n": 11,
+        "threshold_percent": 1.5,
+        "threshold_duration_seconds": 5,
+        "followup_days": 14
+      },
+      "uncertainty": null,
+      "confounders": [
+        "daily task practice between training and follow-up",
+        "technical exclusion of matched pair",
+        "online goal counts not comparable delayed outcomes",
+        "BOLD proxy"
+      ],
+      "finding": "Reported maintenance after two weeks of daily practice; cannot distinguish unpracticed storage from continued rehearsal. Exact delayed effect size not extracted."
+    },
+    {
+      "id": "S4",
+      "citation": "Zotev et al., NeuroImage",
+      "date": "2024-03-12",
+      "doi": "10.1016/j.neuroimage.2024.120575",
+      "pmid": "38479461",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11060147/",
+      "access": "full text methods/results",
+      "type": "randomized-order within-subject active/sham training",
+      "species": "human",
+      "n": 18,
+      "control": "two active and two sham runs in same participants",
+      "measurement": "left DLPFC percent BOLD signal change, transfer",
+      "unit": "percent signal change; standardized paired contrast",
+      "effect": {
+        "transfer_vs_last_active_t": 1.92,
+        "df": 17,
+        "p_reported_upper": 0.071,
+        "d": 0.45,
+        "transfer_vs_last_sham_t": 3.38,
+        "p_reported_upper_sham": 0.004,
+        "d_sham": 0.8
+      },
+      "uncertainty": null,
+      "confounders": [
+        "same participants exposed to both conditions",
+        "history carryover",
+        "immediate transfer only",
+        "no equivalence margin"
+      ],
+      "finding": "Single shared transfer run differs from last sham run but not significantly from last active run. This cannot identify treatment-specific delayed retention or prove equality."
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "S1",
+      "classification": "longitudinal within-subject follow-up",
+      "finding": "Feedback-free differential activity above pretraining baseline at follow-up under directional test; principally DMN reduction; behavioral improvement returned toward baseline. Does not demonstrate equivalence to immediate post-training or selective independent control."
+    },
+    {
+      "source": "S2",
+      "classification": "randomized single-blind sham-controlled feasibility",
+      "finding": "Active target regulation improved during training but robust near/far transfer advantage was not demonstrated. Follow-ups within 2, 4–6 and 8–10 weeks; no equivalence claim."
+    },
+    {
+      "source": "S3",
+      "classification": "matched sham-controlled human study; randomization not verified",
+      "finding": "Reported maintenance after two weeks of daily practice; cannot distinguish unpracticed storage from continued rehearsal. Exact delayed effect size not extracted."
+    },
+    {
+      "source": "S4",
+      "classification": "randomized-order within-subject active/sham training",
+      "finding": "Single shared transfer run differs from last sham run but not significantly from last active run. This cannot identify treatment-specific delayed retention or prove equality."
+    }
+  ],
+  "published_aggregate_reanalysis": {
+    "source": "S1",
+    "method": "two-sided sensitivity from rounded published t values, df=14; dz=t/sqrt(15); not a replacement for planned one-sided tests",
+    "results": [
+      {
+        "target": "SAN-DMN",
+        "p_two_sided": 0.07546793599515539,
+        "dz": 0.4957418683145493
+      },
+      {
+        "target": "DMN",
+        "p_two_sided": 0.09344031049455054,
+        "dz": -0.46475800154489
+      },
+      {
+        "target": "SAN",
+        "p_two_sided": 0.5645926038232139,
+        "dz": 0.15233734495082504
+      }
+    ],
+    "note": "No participant-level inference, no equivalence test possible without paired immediate-to-delayed contrast and prespecified margin."
+  },
+  "dataset": {
+    "url": "https://github.com/gustavopamplona/Followup_NF_attention",
+    "status": "publisher data statement verified; web opening failed and connector README returned 404; contents and raw data unverified",
+    "raw_reanalysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "training_assignment",
+      "learned_strategy",
+      "latent_skill",
+      "intent",
+      "neural_target",
+      "vascular_nuisance",
+      "raw_BOLD",
+      "processor_state",
+      "score",
+      "feedback",
+      "behavior"
+    ],
+    "edges": [
+      {
+        "from": "training_assignment",
+        "to": "learned_strategy",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "conditions": "assignment includes expectancy and practice"
+      },
+      {
+        "from": "learned_strategy",
+        "to": "latent_skill",
+        "sign": "hypothesized positive",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "storage vs rehearsal not distinguished"
+      },
+      {
+        "from": "intent",
+        "to": "neural_target",
+        "sign": "target-dependent",
+        "evidence": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "conditions": "task instruction"
+      },
+      {
+        "from": "latent_skill",
+        "to": "neural_target",
+        "sign": "hypothesized",
+        "evidence": [
+          "S1"
+        ],
+        "conditions": "matched cue and context"
+      },
+      {
+        "from": "neural_target",
+        "to": "raw_BOLD",
+        "sign": "context-dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "conditions": "neurovascular proxy"
+      },
+      {
+        "from": "vascular_nuisance",
+        "to": "raw_BOLD",
+        "sign": "unknown",
+        "evidence": "measurement model hypothesis"
+      },
+      {
+        "from": "raw_BOLD",
+        "to": "score",
+        "sign": "algorithm-dependent",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "processor_state",
+        "to": "score",
+        "sign": "unknown",
+        "evidence": "BKM-042 synthetic result"
+      },
+      {
+        "from": "score",
+        "to": "feedback",
+        "sign": "mapping-dependent",
+        "evidence": [
+          "S2",
+          "S4"
+        ],
+        "conditions": "online only"
+      },
+      {
+        "from": "feedback",
+        "to": "learned_strategy",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "conditions": "training"
+      },
+      {
+        "from": "neural_target",
+        "to": "behavior",
+        "sign": "unidentified",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "behavioral null limits inference"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "latent_skill",
+      "neural_target",
+      "vascular_nuisance"
+    ],
+    "u": "voluntary task intent",
+    "v": "external feedback, zero during transfer",
+    "w": "physiological and context disturbances",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), e.g. latent skill rate = learning(u,v,context)-forgetting(skill), not fitted",
+    "measurement": "y=H(x)+epsilon; score=P_fixed(y) for independent replay or P(s,y) for adaptive pipeline",
+    "algorithm_state": "s[k+1]=T(s[k],y[k])",
+    "parameters": null
+  },
+  "control_assessment": {
+    "measurement": "indirect BOLD proxy supported",
+    "modulation": "task-related differential modulation supported",
+    "causal_effect": "active vs sham training effect supported in S2/S4; delayed selective mechanism unproven",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "S1 supportive uncontrolled delayed transfer; S3 rehearsal confounded; S2 negative robust transfer; S4 immediate mixed history",
+    "generalization": "behavioral outcomes not robust; no autonomic generalization"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0044",
+    "type": "conditional sharp linear interval; known box support algebra applied to retention, no general novelty claim",
+    "assumptions": [
+      "I and D are true immediate and delayed active-minus-control command contrasts on common calibrated scale",
+      "observed I_hat=I+c+e0 and D_hat=D+c+e1; c is exactly shared additive contrast-level calibration error, abs(c)<=C; abs(ej)<=Ej; independent rectangular admissibility",
+      "q in [0,1] prespecified, true I positive independently certified if interpreting as retention fraction",
+      "sampling uncertainty separately bounded simultaneously; no feedback booster or matched declared rehearsal; fixed replay and independent bounds required"
+    ],
+    "derivation": "R=D-qI. R_hat-R=(1-q)c+e1-qe0. Thus R in [R_hat-W,R_hat+W], W=(1-q)C+E1+qE0. Endpoints attained by choosing aligned signs. If R_hat>W, R>0. For q=1 shared offset cancels; if offsets differ, replace term by C1+qC0 or independently bound differential drift. For I>0, R>=0 implies retained fraction >=q. This is not a causal estimator by itself.",
+    "test": "Compare delayed active-sham command contrast against q times immediate contrast, not merely pretraining difference; preregister q, target and measurement scale; independently verify shared error and separate time-varying nuisance, collect first delayed no-feedback run before booster; subject-level simultaneous inference.",
+    "falsifier": "A validated error outside bounds or unequal shared offset invalidates certificate; lower bound <=0 is inconclusive, not proof of loss.",
+    "counterexample": "I=4,D=1,q=1/2,c=4,e0=e1=0 yields observed I=8,D=5, apparent margin 1 but true margin -1. With C=4, W=2, no positive certificate.",
+    "computation": {
+      "executed": true,
+      "language": "Python, scipy.stats and fractions",
+      "code": "from scipy.stats import t\nfrom itertools import product\nfrom fractions import Fraction as F\nfor x in (1.92,-1.80,.59):\n print(x,2*t.sf(abs(x),14),x/15**.5,[(x-s*t.ppf(.975,14))/15**.5 for s in (1,-1)])\nN=fail=cert=naivefalse=0\nfor I,D,q,C,E0,E1 in product(range(1,5),range(-2,5),(F(1,4),F(1,2),F(1)),range(3),range(2),range(2)):\n W=(1-q)*C+E1+q*E0\n for c,e0,e1 in product((-C,C),(-E0,E0),(-E1,E1)):\n  obsI=I+c+e0; obsD=D+c+e1; R=obsD-q*obsI\n  lo=R-W; hi=R+W; truth=D-q*I\n  N+=1; fail+=not(lo<=truth<=hi); cert+=lo>0; naivefalse+=(R>0 and truth<=0)\nprint(dict(corner_cases=N,violations=fail,certificates=cert,naive_false=naivefalse))",
+      "output": {
+        "corner_cases": 8064,
+        "violations": 0,
+        "certificates": 2001,
+        "naive_false": 488
+      },
+      "note": "Corners counted with multiplicity when bounds zero; not independent trials or human error rates."
+    }
+  },
+  "red_team": [
+    "Fixed replay does not exclude physiological confounding, cue-dependent retrieval or practice.",
+    "BOLD is indirect; vascular coupling, motion, arousal and respiration may change.",
+    "Shared calibration error is a strong unverified assumption; correlated time-varying errors require separate joint bounds.",
+    "Directional test sensitivity does not invalidate prespecified one-sided analysis; no evidence of equivalence from nonsignificance.",
+    "Small cohorts, active-assigned exclusions, possible historical cohort overlap and publication bias.",
+    "No raw physiological analysis, no clinical or risky self-experiment; clinical work requires expert supervision."
+  ],
+  "negative_null_findings": [
+    "S1 SAN and behavioral follow-up nulls; two-sided sensitivity for differential and DMN crosses conventional 0.05.",
+    "S2 no robust transfer or clinical benefit despite online regulation.",
+    "S4 immediate shared transfer cannot isolate active history; nonsignificance not equivalence.",
+    "No new selective autonomic, bidirectional or independently verified delayed no-booster causal retention evidence."
+  ],
+  "new_frontier": "F03p",
+  "next_question": "Can a delayed first-run randomized active-vs-yoked study with independent frozen scoring, prespecified retention fraction and monitored rehearsal distinguish persistent skill from practice-dependent recall, and bound time-varying measurement drift?",
+  "decisions": [
+    "Selected controlled feedback-removal studies rather than more synthetic filter families.",
+    "Used a simple shared-offset model as conditional contrast certificate, not fitted physiology.",
+    "Four distinct DOI/PMID pairs absent from current ledger; historical cohort independence not fully audited.",
+    "Target path returned 404 and commit search for BKM-043 returned empty; directory-wide alternative path check unavailable."
+  ]
+}
