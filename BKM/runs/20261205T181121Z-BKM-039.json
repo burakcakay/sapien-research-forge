@@ -1,0 +1,346 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-039",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-038",
+  "previous_path": "BKM/runs/20261205T171121Z-BKM-038.json",
+  "previous_commit": "53c9f5a20493baec1026c8e5d76caf8932e1e0f7",
+  "frontier": "F03k",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC accessible Klein full text and indexed Gao sections",
+    "Zenodo metadata",
+    "NITRC file list and download login redirects",
+    "GitHub public dataset tree metadata"
+  ],
+  "source_ledger": [
+    {
+      "authors": "Klein et al.",
+      "date": "2022-10-12",
+      "doi": "10.1117/1.NPh.10.1.013503",
+      "pmid": "36248616",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9555616/",
+      "access": "full text methods and discussion",
+      "type": "secondary comparison of two human datasets, semi-synthetic and task recordings",
+      "population": "human older adults",
+      "n": {
+        "rest_initial": 30,
+        "rest_analyzed": 23,
+        "task_initial": 32,
+        "task_analyzed": 24
+      },
+      "control": "no systemic correction and five alternative pipelines on same data",
+      "measurement": "HbO/HbR concentration changes; sRMSE, correlation, CNR, spatial specificity",
+      "unit": "micromolar for injected concentration, metrics dimensionless as applicable",
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Injections in two regular channels at nominal HbO magnitudes 10 and 5 micromolar. All-channel regression generally performed best; common-average and global removal showed negative activation patterns suggestive of overcorrection in real task data.",
+      "confounders": [
+        "selection after channel pruning",
+        "short rest recordings, five simulated trials",
+        "zero-phase offline filters not causal",
+        "channel selection using all-channel GLM",
+        "injection concentrated in regular channels, physical leakage not necessarily represented"
+      ]
+    },
+    {
+      "authors": "Gao et al.",
+      "date": "2023-05-23",
+      "doi": "10.1117/1.NPh.10.2.025007",
+      "pmid": "37228904",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37228904/",
+      "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10203730/",
+      "access": "PubMed abstract and indexed methods/results; direct PMC blocked",
+      "type": "human measurement with semi-synthetic injection benchmark",
+      "population": "healthy human adults",
+      "n": {
+        "rest": 11,
+        "task": 12
+      },
+      "control": "sequential SS regression and DOT versus simultaneous SS-DOT, noSS and fakeSS variants",
+      "measurement": "contrast-to-background ratio; reconstructed HbO/HbR, lateralization",
+      "unit": "ratio",
+      "effect_size": {
+        "contrast_to_background_improvement_reported_fold": 3
+      },
+      "uncertainty": null,
+      "findings": "Joint model improves image contrast; benefit marginal at small activation. Average short-channel signal with injected target included differs from fakeSS computed before injection; no physical 8 mm channel in that probe.",
+      "confounders": [
+        "fakeSS privileged pre-injection reference unavailable for unknown true target",
+        "simulated forward model not independent physiological ground truth",
+        "small cohort",
+        "no proof of selective voluntary control"
+      ]
+    },
+    {
+      "authors": "Galli et al.",
+      "date": "2021-03-16",
+      "doi": "10.1088/1741-2552/abdb3a",
+      "pmid": "33440365",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33440365/",
+      "access": "indexed PubMed abstract only; direct open blocked",
+      "type": "signal-processing comparison on simulated, semi-simulated and real fNIRS",
+      "population": "human data plus simulation",
+      "n": null,
+      "control": "alternative literature methods",
+      "measurement": "mean HR estimation error after averaging 40 trials",
+      "unit": "percent",
+      "effect_size": {
+        "HbO_error_percent": 34,
+        "HbR_error_percent": 78,
+        "trials": 40
+      },
+      "uncertainty": null,
+      "findings": "Separate waveform dictionaries estimate superficial and target components; considerable residual error, especially HbR, even after averaging 40 trials.",
+      "confounders": [
+        "unknown participant count from accessible abstract",
+        "trial averaging not single-trial validation",
+        "waveform assumptions",
+        "real target ground truth absent"
+      ]
+    },
+    {
+      "authors": "Süzen",
+      "date": "2026-11-03",
+      "doi": "10.1088/1361-6579/aeb8de",
+      "pmid": "42915317",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42915317/",
+      "access": "indexed PubMed abstract only; direct open blocked; Zenodo metadata",
+      "type": "secondary human data algorithm benchmark",
+      "population": "human resting recordings",
+      "n": {
+        "primary": 14,
+        "external": null
+      },
+      "control": "nearest SC, all SC, SC-PCA, adapted tCCA-GLM; nested vs semi-nested and symmetric leave-one-modality-out",
+      "measurement": "null-adjusted delta R2, known-truth nRMSE, paired tests",
+      "unit": "dimensionless; delta R2 reported percent",
+      "effect_size": {
+        "null_adjusted_delta_R2_percent": -1.1,
+        "SC_PCA_nRMSE": 0.037,
+        "tCCA_GLM_nRMSE": 0.121,
+        "LOMO_p_min": 0.3685
+      },
+      "uncertainty": null,
+      "findings": "No method difference detected in symmetric LOMO; SC-PCA lower mean known-truth nRMSE than adapted tCCA-GLM. Nested evaluation and separate target preservation tests matter.",
+      "confounders": [
+        "upstream von Luhmann recordings reused, not independent replication",
+        "method-specific evaluation",
+        "n=14 primary",
+        "no equivalence from nonsignificance"
+      ]
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "independent_new_cohorts": "not established; three comparator publications distinct; Suzen explicitly reuses prior benchmark; other cohort overlap not fully audited",
+    "new_selective_autonomic_control": 0
+  },
+  "dataset_access": {
+    "raw_reanalysis": false,
+    "attempts": [
+      {
+        "url": "https://www.nitrc.org/frs/download.php/11876/resting_state_1.zip",
+        "result": "login required; not bypassed"
+      },
+      {
+        "url": "https://www.nitrc.org/frs/download.php/11879/code.zip",
+        "result": "login required"
+      },
+      {
+        "url": "https://zenodo.org/records/23470584",
+        "doi": "10.5281/zenodo.23470584",
+        "result": "295.1 MB code/results archive metadata, raw recordings not included; direct download environment DNS timeout"
+      },
+      {
+        "url": "https://github.com/rob-luke/BIDS-NIRS-Tapping",
+        "result": "repository tree accessed; five SNIRF binary files listed 8.8–10.8 MB each; no raw decoding; container DNS resolution failed"
+      }
+    ]
+  },
+  "published_aggregate_reanalysis": {
+    "Suzen_nRMSE_ratio": 3.27027027027027,
+    "description": "ratio of reported mean normalized errors, not pooled effect or independent replication"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "t",
+        "type": "target_hemodynamic_contrast"
+      },
+      {
+        "id": "n",
+        "type": "systemic_nuisance"
+      },
+      {
+        "id": "long",
+        "type": "measurement"
+      },
+      {
+        "id": "short",
+        "type": "reference_measurement"
+      },
+      {
+        "id": "score",
+        "type": "algorithm_output"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "t",
+        "sign": "unknown",
+        "evidence": "hypothesis/task modulation, not direct control"
+      },
+      {
+        "from": "u",
+        "to": "n",
+        "sign": "unknown",
+        "evidence": "task-associated systemic physiology; Klein"
+      },
+      {
+        "from": "t",
+        "to": "long",
+        "sign": "+",
+        "evidence": "normalized local measurement model"
+      },
+      {
+        "from": "t",
+        "to": "short",
+        "sign": "nonnegative in synthetic model only",
+        "evidence": "Gao avgSS versus fakeSS design"
+      },
+      {
+        "from": "n",
+        "to": "long",
+        "sign": "+",
+        "evidence": "model assumption"
+      },
+      {
+        "from": "n",
+        "to": "short",
+        "sign": "+",
+        "evidence": "model assumption"
+      },
+      {
+        "from": "long",
+        "to": "score",
+        "sign": "+",
+        "evidence": "defined linear estimator"
+      },
+      {
+        "from": "short",
+        "to": "score",
+        "sign": "-",
+        "evidence": "defined linear estimator"
+      },
+      {
+        "from": "score",
+        "to": "v",
+        "sign": "+",
+        "evidence": "hypothetical feedback mapping"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothetical policy adaptation"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "t",
+      "n",
+      "k"
+    ],
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dt/dtime=-a*t+b*u+c*v+w_t; dn/dtime=-d*n+f*u+w_n; dk/dtime=G(k,u,v,w); no fitted parameters",
+    "measurement": "y=H(x)+epsilon=(t+n+eL, lambda*t+n+eS); local scalar contrast model",
+    "u": "volitional intent/behavior",
+    "v": "external feedback",
+    "w": "unmeasured physiology, motion, drift"
+  },
+  "control_assessment": {
+    "measurability": "proxy only; target and systemic overlap",
+    "modulation": "task-associated hemodynamic contrast in human data",
+    "causal_effect": "no new selective causal evidence",
+    "selective_control": "not established",
+    "bidirectional_control": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "pipeline/dataset dependent, participant holdout and online causal validation absent in this run"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0040",
+    "type": "conditional sharp minimax leakage tradeoff; known absolute-value minimax algebra applied to BKM, not novel general theorem",
+    "assumptions": [
+      "fixed linear subtraction with weight b in [0,1], trained outside evaluation",
+      "common nuisance gain normalized to 1 in both channels; target gain 1 in long channel, lambda in [0,L] in reference",
+      "independent rectangular uncertainty t in [-T,T], n in [-N,N], eL in [-E,E], eS in [-F,F], lambda in [0,L]",
+      "target and nuisance amplitudes dimensionless normalized contrasts; bounds independently calibrated, not estimated here",
+      "minimum retained target gain gamma in [0,1]"
+    ],
+    "derivation": "S_b=yL-b*yS=(1-b*lambda)t+(1-b)n+eL-b*eS. Error S_b-t=-b*lambda*t+(1-b)n+eL-b*eS. Exact worst-case W(b)=(1-b)N+b*L*T+E+b*F; upper bound by triangle inequality, attained by independent signs and lambda=L. True paired injection along (1,lambda) of magnitude a gives S(y+a*g)-S(y)=a(1-b*lambda). Long-only injection always yields a even when paired recovery is zero or sign-reversed. Require 1-b*L>=gamma. Let cap=min(1,(1-gamma)/L) for L>0, else 1. W affine, so optimal b=cap if L*T+F<N; b=0 if L*T+F>N; all feasible weights tie if equal. This solves this restricted estimator family only, not the global minimax estimation problem. For b=1, lambda=1 the target is entirely erased despite perfect long-only injection; lambda>1 reverses sign. Paired +/- injection on frozen pipeline cancels baseline; adaptive pipeline must be separately audited with all fitted stages repeated as deployed. Paired recovery is not a bound on native background nuisance.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaustive rational grid weights b/4, lambda endpoint L/4, gamma G/16, error scaled by 16; test exact corner maxima and grid optimum with tie broken toward smallest weight",
+      "code": "function test(){\nlet settings=0,weights=0,corners=0,boundFailures=0,optFailures=0,strictImprovement=0,noCorrection=0,fullCorrection=0,partial=0,blindCases=0,overcorrection=0;\nfor(let N=0;N<=4;N++)for(let T=1;T<=4;T++)for(let L=0;L<=6;L++)for(const E of [0,1])for(const F of [0,1])for(const G of [0,4,8,12,16]){\n settings++;let best=Infinity,chosen=-1;\n const cap=L===0?4:Math.min(4,Math.floor((16-G)/L));\n const predicted=(L*T+4*F-4*N<0)?cap:0;\n for(let b=0;b<=4;b++){if(16-b*L<G)continue;weights++;\n  const W=4*(4-b)*N+b*L*T+16*E+4*b*F;\n  let observed=0;\n  for(const n of [-N,N])for(const t of [-T,T])for(const l of [0,L])for(const e of [-E,E])for(const f of [-F,F]){\n   corners++;const err=4*(4-b)*n-b*l*t+16*e-4*b*f;\n   observed=Math.max(observed,Math.abs(err));\n  }\n  if(observed!==W)boundFailures++;\n  if(observed<best){best=observed;chosen=b;}\n }\n if(chosen!==predicted)optFailures++;\n if(chosen===0)noCorrection++;else if(chosen===4)fullCorrection++;else partial++;\n if(best<16*(N+E))strictImprovement++;\n}\n// Long-channel-only injection always has unit response for frozen linear subtraction.\n// Physically coupled paired injection has response 1-b*l/16; test all grid pairs.\nfor(let b=0;b<=4;b++)for(let l=0;l<=6;l++){if(16-b*l===0)blindCases++;if(16-b*l<0)overcorrection++;}\nreturn {settings,weights,corners,boundFailures,optFailures,strictImprovement,noCorrection,fullCorrection,partial,blindCases,overcorrection};\n}\\nconsole.log(JSON.stringify(test()));",
+      "output": {
+        "settings": 2800,
+        "weights": 9360,
+        "corners": 299520,
+        "boundFailures": 0,
+        "optFailures": 0,
+        "strictImprovement": 938,
+        "noCorrection": 1862,
+        "fullCorrection": 690,
+        "partial": 248,
+        "blindCases": 1,
+        "overcorrection": 3
+      }
+    },
+    "falsification": "On independent participant-level and session-level data, inject targets into all physically sensitive channels according to independently calibrated target mixing uncertainty; freeze preprocessing and weights before held-out scoring. Check signed recovered amplitude and error under held-out target-null nuisance blocks simultaneously. Any recovery below gamma or error exceeding W under independently valid bounds falsifies implementation/model. If no physical bound on lambda or nuisance magnitude, withhold certificate.",
+    "limitations": [
+      "no real raw data acquired",
+      "model ignores heterogeneous nuisance gains, nonlinear transformations, uncertain target direction, serial dependence and time-varying leakage",
+      "injections verify algorithm response not actual neural controllability",
+      "grid test is not empirical evidence or prevalence estimate",
+      "L,T,N,E,F,gamma chosen synthetically"
+    ]
+  },
+  "red_team": [
+    "Independent studies versus reused datasets separated; cohort overlap not fully known",
+    "fNIRS is hemodynamic proxy, not direct neural state; systemic arousal can be an actual mediator or confounder",
+    "reference can contain true target; long-only injection structurally misses this failure",
+    "zero-phase or global preprocessing may leak test information; held-out partition at participant level and fit every learned stage within training",
+    "correlated noise invalidates sharp independent corner interpretation though outer triangle bound remains if component bounds valid",
+    "small n, exclusions, publication bias and no replication guarantee",
+    "no risky self-experiment or clinical advice"
+  ],
+  "negative_null_findings": [
+    "Gao small activation marginal benefit",
+    "Galli substantial remaining HbR error even after 40 trials",
+    "Süzen symmetric LOMO null and negative null-adjusted delta R2; not equivalence",
+    "Klein apparent overcorrection with spatial filters",
+    "raw NITRC benchmark inaccessible; no new raw human test or empirical error coverage",
+    "no new selective or bidirectional autonomic control or delayed feedback-free retention"
+  ],
+  "new_frontier": "F03l",
+  "next_question": "Can a paired all-channel injection benchmark with uncertain target signature be made robust to nuisance-gain mismatch and nonlinear, adaptive preprocessing? Seek small openly downloadable participant-level fNIRS data or a publicly retrievable physiological waveform dataset, independent calibration, worst-case recovery across signatures, and separately test held-out native residual bounds. Do not use privileged pre-injection references as deployable inputs.",
+  "decisions": [
+    "Selected scalar normalized reference subtraction and rational grid for a tractable sharp tradeoff",
+    "Selected 4 distinct publications, one known dataset reuse; not four independent experiments",
+    "Preserved older bibliographic audit and open questions",
+    "No download login bypass or private data"
+  ]
+}
