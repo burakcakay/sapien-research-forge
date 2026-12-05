@@ -1,0 +1,390 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-037",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-036",
+  "previous_path": "BKM/runs/20261205T151121Z-BKM-036.json",
+  "previous_commit": "cebef70a8aa3db0ac0e2694a4c6d8653d24bdbab",
+  "frontier": "F03i",
+  "source_platforms": [
+    "PubMed indexed records",
+    "PMC indexed text (direct Seedat page blocked)",
+    "Oxford university abstract",
+    "publisher indexed sections",
+    "GitHub public README",
+    "OSF attempted unavailable"
+  ],
+  "source_ledger": [
+    {
+      "title": "Real-time EEG feedback during simultaneous EEG-fMRI identifies the cortical signature of motor imagery",
+      "date": "2015-04-14",
+      "issue_date": "2015-07-01",
+      "doi": "10.1016/j.neuroimage.2015.04.020",
+      "pmid": "25887263",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25887263/",
+      "additional_url": "https://www.bndu.ox.ac.uk/papers/real-time-eeg-feedback-during-simultaneous-eeg-fmri-identifies-cortical-signature-motor",
+      "access": "abstract and indexed publisher sections; full text not independently retrieved",
+      "type": "within-subject controlled human",
+      "organism": "human",
+      "n": 24,
+      "n_analyzed": 22,
+      "comparator": "MI with versus without feedback; inside versus outside scanner; no sham group",
+      "measurement": "contralateral EEG ERD, sensorimotor BOLD",
+      "units": "ERD %; BOLD effect units not extracted",
+      "effect": {
+        "online_corrected_ERD_mean": -18.5,
+        "SD": 15.1,
+        "unit": "percent",
+        "note": "task-related ERD, not feedback-minus-control effect",
+        "feedback_contrast": null,
+        "cross_modal_r": null
+      },
+      "uncertainty": "SD for ERD only; CI not extracted",
+      "finding": "Feedback-related task activity in both modalities; inverse contralateral association; fMRI lateralization did not necessarily entail EEG lateralization.",
+      "confounders": [
+        "scanner gradient and ballistocardiogram",
+        "eye movement exclusion",
+        "shared cue and effort",
+        "no sham"
+      ],
+      "negative": "Cross-modal lateralization not interchangeable."
+    },
+    {
+      "title": "Sensorimotor event-related desynchronization and hemodynamic responses during motor and tactile imagery",
+      "date": "2025-12-19",
+      "doi": "10.1007/s00429-025-03053-w",
+      "pmid": "41417240",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41417240/",
+      "access": "indexed PubMed abstract",
+      "type": "within-subject human task comparison",
+      "organism": "human",
+      "n": 16,
+      "comparator": "motor versus tactile imagery; no training/sham",
+      "measurement": "mu ERD and pre/postcentral fNIRS hemodynamic response",
+      "units": "ERD %, hemodynamic units not extracted; correlation dimensionless",
+      "effect": {
+        "cross_task_ERD_r": 0.84,
+        "p": "<0.001",
+        "tactile_functional_channel_p": 0.003,
+        "tactile_anatomical_channel_p": 0.101,
+        "motor_pre_post_p": 0.433,
+        "hemodynamic_ERD_r": null
+      },
+      "uncertainty": "CI and raw hemodynamic effect size not extracted",
+      "finding": "Similar EEG patterns but different regional hemodynamic signatures; no significant ERD-hemodynamic correlation reported.",
+      "confounders": [
+        "functional channel selection",
+        "small n",
+        "systemic hemodynamic effects",
+        "task strategy"
+      ],
+      "negative": "No significant linear cross-modal association; anatomical channel comparison for tactile imagery nonsignificant."
+    },
+    {
+      "title": "Simultaneous whole-head electrophysiological recordings using EEG and OPM-MEG",
+      "date": "2024-05-20",
+      "doi": "10.1162/imag_a_00179",
+      "pmid": "40800346",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12247592/",
+      "access": "indexed full-text methods/results; direct PMC page blocked",
+      "type": "within-subject human measurement comparison",
+      "organism": "human",
+      "n": 12,
+      "comparator": "EEG-only, OPM-MEG-only, simultaneous; same day pseudorandomized order",
+      "measurement": "beta response SNR, alpha contrast, channel correlation, movement contamination",
+      "units": "dimensionless SNR/contrast; frequency Hz",
+      "effect": {
+        "alpha_contrast_EEG_p": 0.9,
+        "alpha_contrast_MEG_p": 0.98,
+        "MEG_low_frequency_eyes_closed_p": 0.02,
+        "MEG_low_frequency_eyes_open_p": 0.04,
+        "absolute_effect": null
+      },
+      "uncertainty": "p values; equivalence margin and confidence bounds not extracted",
+      "finding": "No significant alpha contrast degradation in concurrent recording, MEG less susceptible to muscle artifact, but low-frequency MEG changed in presence of EEG.",
+      "confounders": [
+        "sensor motion in residual magnetic field",
+        "order restrictions",
+        "channel-level analysis not source ground truth",
+        "different preprocessing/reference"
+      ],
+      "negative": "Nonsignificance is not equivalence; low-frequency interference remains."
+    },
+    {
+      "title": "Motion and Muscle Artifact Removal Validation Using an Electrical Head Phantom, Robotic Motion Platform, and Dual Layer Mobile EEG",
+      "date": "2020-06-09",
+      "issue_date": "2020-08",
+      "doi": "10.1109/TNSRE.2020.3000971",
+      "pmid": "32746290",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32746290/",
+      "access": "PubMed abstract",
+      "type": "controlled engineering phantom experiment",
+      "organism": "nonbiological electrical phantom",
+      "n": null,
+      "comparator": "known artificial sources, different ICA/noise/EMG and preprocessing configurations",
+      "measurement": "source recovery; 4 artificial brain + 4 artificial muscle sources; 128 dual-layer EEG and 8 neck EMG channels",
+      "units": "channel counts; recovery metric not extracted",
+      "effect": {
+        "reduced_noise_channels": 32,
+        "reduced_EMG_channels": 6,
+        "recovery_effect_size": null
+      },
+      "uncertainty": null,
+      "finding": "Noise and EMG channels improved recovery of known artificial sources; reduced channel subset reported similar performance; ASR benefit depended on muscle amplitude.",
+      "confounders": [
+        "phantom lacks living tissue dynamics and behavioral coupling",
+        "algorithm dependence"
+      ],
+      "negative": "Recovery is conditional on artifact amplitude; not a human control experiment."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_publications": 3,
+    "engineering_phantom": 1,
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0,
+    "raw_reanalysis": false
+  },
+  "dataset_access": {
+    "url": "https://osf.io/z6w2t/",
+    "status": "landing page inaccessible",
+    "code_url": "https://github.com/ZSeedat/EEG_OPMMEG_HealthyAdultStudy_YoungEpilepsy",
+    "code_readme_inspected": true,
+    "code_executed": false,
+    "notes": "README says OSF data preprocessed, EEG average referenced, OPM homogeneous field corrected; both detrended and filtered. Raw unprocessed data and independent source-null labels not verified. No data downloaded."
+  },
+  "published_aggregate_reanalysis": false,
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/task"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "t",
+        "type": "latent_target_neural_contrast"
+      },
+      {
+        "id": "n",
+        "type": "shared_nuisance"
+      },
+      {
+        "id": "eeg",
+        "type": "electrical_proxy"
+      },
+      {
+        "id": "hemo",
+        "type": "hemodynamic_proxy"
+      },
+      {
+        "id": "meg",
+        "type": "magnetic_proxy"
+      },
+      {
+        "id": "emg",
+        "type": "muscle_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "t",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2015.04.020",
+          "10.1007/s00429-025-03053-w"
+        ],
+        "conditions": "task contrasts, not selective causal pathway"
+      },
+      {
+        "from": "v",
+        "to": "t",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2015.04.020"
+        ],
+        "conditions": "feedback compared to none, no sham"
+      },
+      {
+        "from": "t",
+        "to": "eeg",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2015.04.020",
+          "10.1007/s00429-025-03053-w"
+        ],
+        "conditions": "sensorimotor ERD proxy"
+      },
+      {
+        "from": "t",
+        "to": "hemo",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2015.04.020",
+          "10.1007/s00429-025-03053-w"
+        ],
+        "conditions": "neurovascular coupling and lag; not fixed gain"
+      },
+      {
+        "from": "t",
+        "to": "meg",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1162/imag_a_00179"
+        ],
+        "conditions": "channel-level response"
+      },
+      {
+        "from": "n",
+        "to": "eeg",
+        "sign": "unknown",
+        "evidence": [
+          "10.1162/imag_a_00179",
+          "10.1109/TNSRE.2020.3000971"
+        ],
+        "conditions": "muscle/motion artifact, source geometry"
+      },
+      {
+        "from": "n",
+        "to": "meg",
+        "sign": "unknown",
+        "evidence": [
+          "10.1162/imag_a_00179"
+        ],
+        "conditions": "movement in magnetic field; lower muscle susceptibility not zero"
+      },
+      {
+        "from": "n",
+        "to": "emg",
+        "sign": "unknown",
+        "evidence": [
+          "10.1109/TNSRE.2020.3000971"
+        ],
+        "conditions": "phantom muscle source; human transport not established"
+      },
+      {
+        "from": "n",
+        "to": "hemo",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis: systemic physiology may affect hemodynamic proxy"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "target neural state",
+      "shared nuisance state",
+      "modality-specific latent states"
+    ],
+    "u": "voluntary instruction/behavior",
+    "v": "external feedback",
+    "w": "arousal, motion, vascular dynamics, unmeasured nuisance",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unknown and not fitted",
+    "measurement": "y=H(x)+epsilon; local synchronized contrast special case y_i=t+a_i*n+e_i after known target gain normalization",
+    "note": "Lagged and nonlinear H generally required for EEG/fNIRS; no assumed empirical opposite gains."
+  },
+  "control_assessment": {
+    "measurability": "supported for modality-specific proxies, not latent ground truth",
+    "modulation": "task/feedback-associated neural proxy modulation supported",
+    "causal_effect": "within-subject feedback comparison does not isolate contingency or pathway",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not established",
+    "generalization": "limited to studied tasks and participants"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0038",
+    "type": "conditional sharp partial identification in a shared scalar nuisance model, known interval/linear programming mathematics applied to BKM",
+    "assumptions": [
+      "known nonzero target gain normalized to +1 in each modality; units matched",
+      "single synchronized nuisance n common to channels, |n|<=N",
+      "channel gain intervals [a_i,b_i] calibrated independently of held-out task, stable within contrast; no extra gain coupling",
+      "independent bounded additive errors |e_i|<=eta_i, jointly valid",
+      "compact target domain |t|<=T; aligned time windows"
+    ],
+    "derivation": "For fixed n>=0, achievable y_i interval is [t+a_i*n-eta_i,t+b_i*n+eta_i]; for n<=0 exchange a_i,b_i. Thus existence of all independent gain/error choices is equivalent to two sign-sector polyhedra in (t,n). Linear target extrema over their union are sharp. Empty feasible set falsifies model or bounds, not evidence for target. Separate per-channel interval relaxations ignore common n, so their intersection is an outer enclosure. When y1=y2=1, opposite gain signs [1,2] and [-2,-1], eta=1/4, t in [-3,3], n in [-2,2], one channel's nuisance is nonnegative and other's nonpositive, implying 3/4<=t<=5/4; n=0 achieves every t there. With same gain intervals [1,2] on both, t in [-3,3] all feasible using a1=a2=2,n=(1-t)/2, e=0. If unobserved additional common nuisance h adds identically to both, t and h are exchangeable via (t,h)->(t+d,h-d), so even opposite nuisance signatures do not identify t absent independent bound.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "Exact integer cross multiplication in 2D vertex enumeration; 625 quarter-unit observation points per design; independent quarter-grid feasible-witness audit; mean widths floating summaries; not human data",
+      "code": "function run(){\n const less=(a,b)=>a[0]*b[1]<b[0]*a[1];\n function fit(Y,gs){\n  let lo=null,hi=null;\n  for(const s of [-1,1]){\n   const H=[[1,0,3],[-1,0,3],[0,s,2],[0,-s,0]];\n   for(let i=0;i<2;i++){\n    const [a,b]=s===1?gs[i]:[gs[i][1],gs[i][0]];\n    H.push([4,4*a,Y[i]+1],[-4,-4*b,1-Y[i]]);\n   }\n   for(let i=0;i<H.length;i++)for(let j=i+1;j<H.length;j++){\n    const [a,b,c]=H[i],[d,e,f]=H[j];let D=a*e-b*d,T=c*e-b*f,N=a*f-c*d;\n    if(!D)continue;if(D<0){D=-D;T=-T;N=-N}\n    if(H.some(([g,h,k])=>g*T+h*N>k*D))continue;\n    const v=[T,D];if(lo===null||less(v,lo))lo=v;if(hi===null||less(hi,v))hi=v;\n   }\n  }\n  return lo===null?null:[lo,hi];\n }\n const out={grid:625,designs:{},example:{}};\n for(const [name,gs] of Object.entries({opposite:[[1,2],[-2,-1]],same:[[1,2],[1,2]]})){\n  let feasible=0,pos=0,neg=0,amb=0,relaxPos=0,relaxNeg=0,violations=0,witnesses=0,width=0;\n  for(let i=-12;i<=12;i++)for(let j=-12;j<=12;j++){\n   const I=fit([i,j],gs);if(!I)continue;feasible++;pos+=I[0][0]>0;neg+=I[1][0]<0;amb+=I[0][0]<=0&&I[1][0]>=0;width+=I[1][0]/I[1][1]-I[0][0]/I[0][1];\n   const L=Math.max(-12,i-17,j-17),U=Math.min(12,i+17,j+17);relaxPos+=L>0;relaxNeg+=U<0;\n   if(4*I[0][0]<L*I[0][1]||4*I[1][0]>U*I[1][1])violations++;\n   for(let T=-12;T<=12;T++)for(let N=-8;N<=8;N++){\n    const valid=gs.every(([a,b],k)=>{const y=k?j:i;return y>=T+Math.min(a*N,b*N)-1&&y<=T+Math.max(a*N,b*N)+1});\n    if(valid){witnesses++;if(T*I[0][1]<4*I[0][0]||T*I[1][1]>4*I[1][0])violations++}\n   }\n  }\n  out.designs[name]={feasible,pos,neg,amb,relaxPos,relaxNeg,witnesses,violations,meanWidth:width/feasible};\n  out.example[name]=fit([4,4],gs).map(([a,b])=>a/b);\n }\n return out;\n}\nconsole.log(JSON.stringify(run()));",
+      "output": {
+        "grid": 625,
+        "designs": {
+          "opposite": {
+            "feasible": 625,
+            "pos": 193,
+            "neg": 193,
+            "amb": 239,
+            "relaxPos": 0,
+            "relaxNeg": 0,
+            "witnesses": 8153,
+            "violations": 0,
+            "meanWidth": 1.1909333333333334
+          },
+          "same": {
+            "feasible": 415,
+            "pos": 40,
+            "neg": 40,
+            "amb": 335,
+            "relaxPos": 0,
+            "relaxNeg": 0,
+            "witnesses": 14863,
+            "violations": 0,
+            "meanWidth": 4.279518072289156
+          }
+        },
+        "example": {
+          "opposite": [
+            0.75,
+            1.25
+          ],
+          "same": [
+            -3,
+            3
+          ]
+        }
+      }
+    },
+    "falsification": "Use held-out independently known target/null contrasts and synchronized channels; target value outside feasible set or empty joint set rejects at least one bound or structural assumption. Estimate gain sign and bounds using source-null controls and target normalization separately; validate on new context without refit. Do not interpret model fit as proof of source control.",
+    "limitations": [
+      "opposite signs are chosen synthetic values, not inferred from ERD-BOLD anticorrelation",
+      "different feasible observation counts prevent direct unconditional performance comparison",
+      "source-null calibration requires independent ground truth; correlated channel gain errors may shrink or change feasible set",
+      "multiple nuisances and dynamic neurovascular coupling not covered by scalar shared nuisance model",
+      "independent errors here mean independently selectable bounded errors, not statistical independence"
+    ]
+  },
+  "red_team": [
+    "Common task cues and arousal may drive both channels; agreement not independent causal replication.",
+    "EEG and hemodynamic proxies reflect different time scales, not interchangeable target gains.",
+    "No equivalence inference from nonsignificant tests; small human samples and selected channels can bias results.",
+    "Phantom known source validation cannot establish human transport or selective control.",
+    "No systematic publication bias estimate or participant overlap audit across historical ledger.",
+    "No risky self-experiment instructions; only research design and simulation, clinical work under expert supervision."
+  ],
+  "negative_null_findings": [
+    "No significant ERD-hemodynamic association in Yakovlev; anatomical-channel tactile contrast p=0.101.",
+    "Zich fMRI lateralization did not always correspond to EEG lateralization.",
+    "Seedat alpha contrasts not significantly changed; low-frequency MEG interference detected.",
+    "Richer artifact recovery depends on muscle amplitude.",
+    "No new selective autonomic control, bidirectionality, delayed feedback-free retention or raw human reanalysis."
+  ],
+  "new_frontier": "F03j",
+  "next_question": "Can multiple shared and private nuisance directions be bounded using independently held-out source-null contrasts and cross-modal time-alignment, and what minimum calibration design rules out target-aligned hidden nuisance? Prioritize ground-truth phantom/open data or published source-level contrasts; keep biological transfer unproven.",
+  "decisions": [
+    "selected multimodal EEG/fMRI/fNIRS/MEG and engineering ground-truth phantom",
+    "chosen synthetic gains, target box, noise and observation grid",
+    "did not count a second Zich paper because cohort overlap not audited",
+    "historical bibliography audit remains open",
+    "checked exact scheduled filename absent and prior HEAD identical; directory-wide alternative-name listing unavailable"
+  ]
+}
