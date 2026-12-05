@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-027",
-  "last_path": "BKM/runs/20261205T061121Z-BKM-027.json",
-  "last_commit": "e0e7f9188e046352492af1405c7c3f592e569443",
+  "last_run": "BKM-028",
+  "last_path": "BKM/runs/20261205T071121Z-BKM-028.json",
+  "last_commit": "7342d6c733b129f5b6ef46e35e990c09ecbbf8b5",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -129,9 +129,14 @@
     "10.1186/s12911-026-03842-1",
     "10.1038/s41598-025-13216-8",
     "10.1111/psyp.14242",
-    "10.7554/elife.78717"
+    "10.7554/elife.78717",
+    "10.1007/s10484-013-9210-0",
+    "10.1152/ajpregu.00079.2020",
+    "10.1007/s10484-026-09816-3",
+    "10.1080/01621459.2021.1883437",
+    "10.1111/biom.13741"
   ],
-  "next_frontier": "F02z",
+  "next_frontier": "F03a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -193,7 +198,9 @@
     "F02x: chronological non-overlapping WESAD personal calibration improves late baseline MAE but local ridge fails stress transfer; historical max envelopes fail held-out coverage. No independent target-null context; do not treat historical max as causal nuisance bound.",
     "F02x: exchangeable whole-block max rank guarantee requires independent comparable calibration scores; actual WESAD temporal exchangeability unverified. Preserve Akkaya chronological null and Doberenz measurement-method disagreement; raw provenance and day-separated null data pending.",
     "F02y: matched-pair randomization permits sharp-null inference despite nonstationary fixed session drift, not average effect sign or pathway identification. Preserve weak-null counterexample and no-carryover/assignment-independent observation requirements.",
-    "F02y: Korkmaz OSF fesvm and Cooper OSF zqfkj unavailable; Zenodo 7323547 rankStab_R1.zip metadata verified, DNS download failed. Independent day-separated null calibration and WESAD provenance still pending."
+    "F02y: Korkmaz OSF fesvm and Cooper OSF zqfkj unavailable; Zenodo 7323547 rankStab_R1.zip metadata verified, DNS download failed. Independent day-separated null calibration and WESAD provenance still pending.",
+    "F02z: AB/BA off-diagonal sequences cannot identify second-period current effect separately from history; independent factorial assignment identifies history-balanced mean score effect conditional on no anticipation/interference and complete observation. Finite-sample Hoeffding bound can be too wide; independently calibrated nuisance and target leakage remain missing.",
+    "Preserve Fonkoue resting and BP/HR reactivity nulls; Prinsloo immediate carryover not delayed retention; Srinivasan bundled adaptive pilot without sham/long follow-up. Zenodo DNS failure persists; no raw reanalysis. Count three randomized intervention-bundle studies, not selective-control experiments."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -314,99 +321,45 @@
     "21320551",
     "40774985",
     "36546410",
-    "36098500"
+    "36098500",
+    "23435801",
+    "32847397",
+    "43076992",
+    "35980014"
   ],
-  "next_question": "Can a predeclared matched-pair randomization score plus an independently calibrated negative-control channel distinguish target assignment effect from general arousal, while quantifying average effect rather than merely rejecting a sharp null? Investigate randomization inference under heterogeneous effects and session carryover; retrieve day-separated source data where available.",
+  "next_question": "Can independently randomized feedback availability and target instruction, with a prespecified bounded target score and negative-control sensitivity bounds, distinguish short-lived expression from retained voluntary capability? Seek open trial-level datasets with all four assignment cells and delayed feedback-free outcomes.",
   "last_delta": {
-    "distinct_publications": 3,
+    "distinct_publications": 5,
     "primary_human_cohorts": 3,
-    "new_voluntary_control_trials": 0,
+    "randomized_intervention_bundle_trials": 3,
+    "new_selective_control_trials": 0,
     "raw_reanalysis": false,
     "math_results": 1,
     "computation": {
-      "pairs": 12,
-      "assignments_per_effect": 4096,
-      "assignments_total": 20480,
-      "drift_half_units": [
+      "sessions": 6,
+      "factorial_assignments": 4096,
+      "off_diagonal_assignments": 64,
+      "true_target_mean": 1.3333333333333333,
+      "factorial_sum_estimator_numerator": 32768,
+      "factorial_mean": 1.3333333333333333,
+      "off_diagonal_sum_estimator_numerator": -448,
+      "off_diagonal_expected_contrast": -1.1666666666666667,
+      "off_diagonal_mean": -1.1666666666666667,
+      "off_diagonal_bias": -2.5,
+      "off_diagonal_world_mismatches": 0,
+      "world_A_current_effect": 1,
+      "world_B_current_effect": 0,
+      "range_bounds": [
+        5,
         2,
-        4,
-        6,
-        8,
-        10,
-        12,
-        14,
-        16,
-        18,
-        20,
-        22,
-        24
-      ],
-      "offset_invariance_violations": 0,
-      "critical_two_sided_k": [
-        0,
-        1,
-        2,
-        10,
         11,
-        12
+        7,
+        3,
+        16
       ],
-      "results": [
-        {
-          "effect": 0,
-          "rejected": 158,
-          "positive_rejections": 79,
-          "total": 4096,
-          "rate": 0.03857421875
-        },
-        {
-          "effect": 2.5,
-          "rejected": 228,
-          "positive_rejections": 224,
-          "total": 4096,
-          "rate": 0.0556640625
-        },
-        {
-          "effect": 6.5,
-          "rejected": 1408,
-          "positive_rejections": 1408,
-          "total": 4096,
-          "rate": 0.34375
-        },
-        {
-          "effect": 10.5,
-          "rejected": 4096,
-          "positive_rejections": 4096,
-          "total": 4096,
-          "rate": 1
-        },
-        {
-          "effect": 12.5,
-          "rejected": 4096,
-          "positive_rejections": 4096,
-          "total": 4096,
-          "rate": 1
-        }
-      ],
-      "weak_null_counterexample": {
-        "effects": [
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          1,
-          -11
-        ],
-        "mean": 0,
-        "positive_count": 11,
-        "p": 0.00634765625,
-        "rejection_probability": 1
-      }
+      "range_violations": 0,
+      "hoeffding_95_radius": 19.502934632219763,
+      "coverage_misses": 0
     }
   },
   "seen_other_ids": [
