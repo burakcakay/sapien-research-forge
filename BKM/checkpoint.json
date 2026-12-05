@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-021",
-  "last_path": "BKM/runs/20261205T001121Z-BKM-021.json",
-  "last_commit": "8124001e4d934f09a4db058d0bb2f6f73922364e",
+  "last_run": "BKM-022",
+  "last_path": "BKM/runs/20261205T011121Z-BKM-022.json",
+  "last_commit": "5cfef2e72676c7ff88f646593e91718df7f01a5e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -105,9 +105,13 @@
     "10.7554/eLife.70510",
     "10.1016/j.neuroimage.2007.11.059",
     "10.1038/s42003-019-0659-0",
-    "10.1002/hbm.26447"
+    "10.1002/hbm.26447",
+    "10.1016/j.jpain.2018.04.012",
+    "10.1007/s10484-024-09674-x",
+    "10.1038/s41598-026-53333-6",
+    "10.1177/0962280216666111"
   ],
-  "next_frontier": "F02t",
+  "next_frontier": "F02u",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -157,7 +161,9 @@
     "Preserve Kinner downregulation/SCR null, Wang evoked GSR null and range-overflow exclusions, Tooley unaware dissociation and post-assignment exclusions; no delayed retention or raw-data analysis.",
     "F02q: bounded leakage/transport drift projection certificate requires independent joint calibration; pupil-respiration coupling varies with context; preserve Stetza spontaneous alignment negative and Schaefer route null. OSF nk7zh access blocked; NEMAR ds003838 and PhysioNet QoL_Stress partial channel datasets only; raw analysis pending.",
     "F02r: causal lag cancellation may preserve transients despite static blindness but unknown baseline at unit leakage is unidentifiable; validate delay and gain transport with independent synchronized data; distinguish mediated and direct estimands; no new retention evidence.",
-    "F02s: variable-lag interval recursion is a sound outer enclosure only under independently joint-calibrated bounds; mediator versus confounder observational equivalence remains; preserve total effect separately; validate on held-out synchronized data; Hoeppli public preprocessing code not executed."
+    "F02s: variable-lag interval recursion is a sound outer enclosure only under independently joint-calibrated bounds; mediator versus confounder observational equivalence remains; preserve total effect separately; validate on held-out synchronized data; Hoeppli public preprocessing code not executed.",
+    "F02t: separate randomized assignment total effect from mediator-relative direct/indirect effect; bounded exclusion IV intersection requires independent off-target bounds, nonzero first stages, common slope and simultaneous uncertainty. No physical intervention or raw human analysis.",
+    "Preserve Rhudy NFR facilitation and conditioning-only null; Jung performance association is postassignment, original assignment emotion contrast null; Suminska resting HRV null and retrospective registration. Audit cohort overlap and registry; no new retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -259,24 +265,27 @@
     "35107419",
     "18234517",
     "31754651",
-    "37753711"
+    "37753711",
+    "29758356",
+    "39516353",
+    "42156977",
+    "27647810"
   ],
-  "next_question": "Can a baseline total-effect certificate and an independent mediator-path certificate coexist under latent common causes, and which safe externally validated observational designs can narrow the direct-effect identified set without assuming a mediator is noise?",
+  "next_question": "Can independently calibrated negative-control outcomes bound exclusion violations without assuming transport of mediator slopes? Develop joint feasibility and weak-instrument diagnostics with simultaneous sampling uncertainty.",
   "last_delta": {
     "human_papers": 3,
+    "methodological_papers": 1,
     "animal_papers": 0,
-    "math_results": 2,
-    "cases": 1259712,
-    "points": 2519424,
-    "violations": 0,
-    "falseCert": 0,
-    "cert": 75624,
-    "ambiguous": 2443800,
-    "naiveNull": 279936,
-    "naiveFalse": 155520,
-    "mediationCases": 50,
-    "observationalMismatch": 0,
-    "interventionDifferent": 42
+    "math_results": 1,
+    "n": 18000,
+    "viol": 0,
+    "one": 9120,
+    "two": 11600,
+    "strict": 12500,
+    "naive": 9600,
+    "naiveFalseSign": 2400,
+    "zeroTotalOpposing": 1728,
+    "zeroDirectFalse": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
