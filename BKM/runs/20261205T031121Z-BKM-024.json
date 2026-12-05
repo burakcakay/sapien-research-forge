@@ -1,0 +1,373 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-024",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T03:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-023",
+  "previous_path": "BKM/runs/20261205T021121Z-BKM-023.json",
+  "previous_commit": "e3c2e6a6291cd8ddf8a31b71590fec1ccd8b6230",
+  "frontier": "F02v",
+  "scope": "Target-functional sensor coverage, dropout robustness, independent context transport, empirical feasibility audit",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed sections",
+    "Scientific Data indexed publisher sections",
+    "ACM ICMI proceedings",
+    "UCI",
+    "University of Siegen",
+    "PhysioNet",
+    "Zenodo metadata"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Schmidt et al., Introducing WESAD, ICMI 2018",
+      "date": "2018-10-16/2018-10-20 (conference)",
+      "doi": "10.1145/3242969.3242985",
+      "pmid": null,
+      "url": "https://icmi.acm.org/2018/index.php?id=proceedings_main",
+      "secondary_url": "https://archive.ics.uci.edu/dataset/465/wesad%2Bwearable%2Bstress%2Band%2Baffect%2Bdetetection",
+      "access": "conference abstract and university/UCI dataset metadata; full PDF retrieval failed",
+      "type": "primary human within-subject affect dataset and classification benchmark",
+      "organism": "human",
+      "n": 15,
+      "control": "within-person neutral baseline; stress and amusement conditions; no randomized voluntary-control sham",
+      "measurement": "ECG, EDA, respiration, BVP, EMG, temperature, acceleration; task classification",
+      "unit": "classification accuracy percent",
+      "effect_size": {
+        "best_three_class_accuracy_percent_rounded": 80,
+        "best_binary_accuracy_percent_rounded": 93
+      },
+      "uncertainty": null,
+      "confounders": [
+        "task identity and behavior",
+        "speech/motion",
+        "small subject sample",
+        "classification not latent causal rank"
+      ],
+      "finding": "Available multimodal recordings allow context and channel ablation analysis but do not identify all off-target biological pathways."
+    },
+    {
+      "id": "S2",
+      "citation": "Park et al., K-EmoCon, Scientific Data 7:293",
+      "date": "2020-09-08",
+      "doi": "10.1038/s41597-020-00630-y",
+      "pmid": "32901038",
+      "url": "https://www.nature.com/articles/s41597-020-00630-y",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7479607/",
+      "data_url": "https://doi.org/10.5281/zenodo.3931963",
+      "access": "indexed publisher/PMC methods, data records, missing-data section; raw archive requires request",
+      "type": "primary human naturalistic synchronized dataset",
+      "organism": "human",
+      "n": 32,
+      "control": "within-person initial neutral baseline; 16 dyadic conversations; no target-control randomization",
+      "measurement": "EDA (4 Hz, microsiemens), Polar ECG-derived HR, PPG, temperature, acceleration, EEG",
+      "unit": "participant counts; EDA microsiemens; HR bpm",
+      "effect_size": null,
+      "uncertainty": null,
+      "reported_missingness": {
+        "all_wristband_excluded": 4,
+        "additional_eda_missing": 2,
+        "polar_hr_missing": 7,
+        "additional_partial_polar_hr": 2,
+        "overlap_eda_and_polar_missing": 2
+      },
+      "confounders": [
+        "dyad dependence",
+        "speech and movement",
+        "poor skin contact and device failure",
+        "informative missingness possible",
+        "perspective-dependent emotion labels"
+      ],
+      "finding": "Published channel failures reduce potentially usable joint EDA and ECG-derived HR cohort; no claim of causal rank or full synchrony."
+    },
+    {
+      "id": "S3",
+      "citation": "Hosseini et al., EmpathicSchool, Scientific Data 12:1844",
+      "date": "2025-11-20",
+      "doi": "10.1038/s41597-025-05812-0",
+      "pmid": "41266443",
+      "url": "https://www.nature.com/articles/s41597-025-05812-0",
+      "secondary_url": "https://pubmed.ncbi.nlm.nih.gov/41266443/",
+      "access": "indexed publisher methods and abstract; direct reopen failed; no raw data accessed",
+      "type": "primary human multimodal task dataset",
+      "organism": "human",
+      "n": 30,
+      "control": "within-person low-arousal reading and other task conditions; no independent nuisance intervention",
+      "measurement": "timestamp-aligned EDA, BVP, acceleration, HR, skin temperature, facial features",
+      "unit": "EDA microsiemens; HR bpm; temperature Celsius",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "speech, cognitive load, movement and social evaluation co-vary",
+        "HR derived from BVP, not independent sensor",
+        "EDA contact and artifacts",
+        "no pupil or respiratory measurement listed in primary stream"
+      ],
+      "finding": "Derived HR is not independent of its originating BVP sensor; multiple features do not guarantee independent physiological directions."
+    },
+    {
+      "id": "S4",
+      "citation": "Siegel et al., Emotion fingerprints or emotion populations?, Psychological Bulletin",
+      "date": "2018-02-01 online; 2018-04 issue",
+      "doi": "10.1037/bul0000128",
+      "pmid": "29389177",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29389177/",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5876074/",
+      "access": "PubMed abstract and indexed PMC abstract; direct PMC access blocked by CAPTCHA",
+      "type": "multilevel meta-analysis of adult nonclinical laboratory emotion inductions",
+      "organism": "human",
+      "n": null,
+      "n_studies": 202,
+      "control": "heterogeneous study-specific comparators; not a single randomized trial",
+      "measurement": "autonomic response effect-size patterns, heterogeneity and classification",
+      "unit": "percent of analyzed variables/effect sizes; I-squared percent",
+      "effect_size": {
+        "mean_increases_percent_of_ANS_variables": 59.4,
+        "effect_sizes_with_I2_at_least_30_percent": 54
+      },
+      "uncertainty": null,
+      "confounders": [
+        "study heterogeneity",
+        "publication bias",
+        "different induction and measurement protocols",
+        "potential cohort overlap with other literature not audited"
+      ],
+      "finding": "Autonomic effect patterns did not clearly separate emotion categories; correction for publication bias further reduced estimated effects. This is evidence against assuming fixed universal autonomic signatures, not proof of no selective control."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_datasets": 3,
+    "meta_analysis": 1,
+    "new_voluntary_control_trials": 0
+  },
+  "independence": "Three distinct collection groups; not replications of the same control trial. Meta-analysis may overlap prior source cohorts; no pooling.",
+  "dataset_access": [
+    {
+      "name": "QoL_Stress 1.1.0",
+      "doi": "10.13026/77d1-qx05",
+      "url": "https://www.physionet.org/content/qol-stress/1.1.0/",
+      "n": 66,
+      "role": "previously identified candidate, not counted as a new paper",
+      "status": "metadata only; curl DNS failure; web CSV retrieval and container download failed",
+      "limits": "ECG/EDA separate scans of differing durations; phase pairing does not establish sample-level synchrony; fixed phase order; no pupil or respiration listed"
+    },
+    {
+      "name": "WESAD",
+      "url": "https://www.eti.uni-siegen.de/ubicomp/home/datasets/icmi18/",
+      "status": "metadata only, original zip ~2.5 GB; no raw download",
+      "limits": "no pupil; target-specific nuisance intervention absent"
+    },
+    {
+      "name": "K-EmoCon",
+      "url": "https://doi.org/10.5281/zenodo.3931963",
+      "status": "publisher reports request-based access, no request made; aggregate missingness computed from paper, not raw waveforms"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "context",
+        "type": "task_context"
+      },
+      {
+        "id": "z",
+        "type": "latent_off_target_physiology"
+      },
+      {
+        "id": "beta",
+        "type": "target_component"
+      },
+      {
+        "id": "eda",
+        "type": "sensor"
+      },
+      {
+        "id": "bvp",
+        "type": "sensor"
+      },
+      {
+        "id": "hr",
+        "type": "derived_sensor_feature"
+      },
+      {
+        "id": "y",
+        "type": "target_output"
+      },
+      {
+        "id": "missing",
+        "type": "measurement_availability"
+      }
+    ],
+    "edges": [
+      {
+        "from": "context",
+        "to": "z",
+        "sign": "context-dependent",
+        "evidence": [
+          "S1",
+          "S3",
+          "S4"
+        ],
+        "conditions": "task-induced association, not isolated volition"
+      },
+      {
+        "from": "z",
+        "to": "eda",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "conditions": "proxy; coupling must be calibrated"
+      },
+      {
+        "from": "z",
+        "to": "bvp",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "conditions": "proxy"
+      },
+      {
+        "from": "bvp",
+        "to": "hr",
+        "sign": "not scalar monotone",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "conditions": "algorithmic derivation"
+      },
+      {
+        "from": "missing",
+        "to": "eda",
+        "sign": "negative coverage",
+        "evidence": [
+          "S2"
+        ],
+        "conditions": "device failure and contact loss"
+      },
+      {
+        "from": "u",
+        "to": "beta",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis only"
+      },
+      {
+        "from": "v",
+        "to": "beta",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis only"
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "mathematical nuisance model"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(beta,z); local context-specific model",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), not estimated; u voluntary input, v external feedback, w disturbances",
+    "measurement": "y=H(x)+epsilon; local contrasts y_target=beta+l^T z+epsilon_y, n=Cz+epsilon_n; require target exclusion or independently bounded leakage",
+    "units": "dimensionless mathematical contrasts, no physiological calibration"
+  },
+  "control_assessment": {
+    "measurability": "multimodal proxies measured; missingness demonstrated",
+    "modulation": "task-associated autonomic change; not isolated volition",
+    "causal_effect": "no new randomized intentional control estimate",
+    "selective_control": "not established",
+    "bidirectional_control": "no new evidence",
+    "feedback_free_retention": "no new evidence",
+    "generalization": "context heterogeneity; no validated causal calibration transport"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0025",
+    "type": "standard linear algebra duality applied to target-functional nuisance coverage; new BKM-specific design consequence, no general novelty claim",
+    "assumptions": [
+      "z is an unconstrained real nuisance contrast for exact criterion, target exclusion from controls; calibrated C and l; e=l^T z, n=Cz; target beta separate",
+      "for robust bound, independent norm bounds ||z||_2<=A, ||DeltaC||_2<=delta, ||Deltal||_2<=gamma, ||eps||_2<=eta; C0,l0 nominal; bounds must hold jointly in deployment context",
+      "dropout known, remaining calibrated rows usable; no imputation; q may depend on available sensors"
+    ],
+    "derivation": [
+      "e determined by n for all z iff l in row(C), equivalently ker(C) subset ker(l^T), equivalently rank([C;l^T])=rank(C). If l=C^T q then e=q^T n. Otherwise there exists h in ker(C) with l^T h!=0; z+t h gives same n and arbitrary e, so finite bound impossible without state prior.",
+      "Target coverage after any one sensor dropout iff l lies in intersection of the row spaces of all retained-row matrices. Full latent-state observability is not necessary. With exactly 3 linearly independent rows in 3D, the intersection of the three two-row spans is {0}; no nonzero functional survives every single-row dropout. Duplicate target-sensitive rows can preserve one functional at the expense of full-state rank.",
+      "For noisy nominal model n=(C0+DeltaC)z+eps and e=(l0+Deltal)^T z, |e-q^T n|<= A*(||l0-C0^T q||_2+gamma)+||q||_2*(A*delta+eta). Add target sensor error when subtracting from y_target. Minimize the convex upper bound over q with independently validated A,delta,gamma,eta. No numerical optimization performed.",
+      "For exact transport across contexts with fixed q, require C_c^T q=l_c for every c (stacked linear constraints). Per-context rank condition alone does not imply common q: C1=[1,0], C2=[2,0], l1=l2=[1,0] require q=1 and q=1/2 simultaneously."
+    ],
+    "counterexample": {
+      "full_rank": "C=I3, l=(1,0,0): removing row 1 loses target coverage even with two perfectly functioning sensors.",
+      "rank_deficient_redundant": "C rows (1,0,0),(1,0,0),(0,1,0), l=(1,0,0): rank 2, target remains identifiable after any one row loss.",
+      "context_transport": "Full rank in each context does not ensure constant readout weights."
+    },
+    "falsification": "Reject assumed coverage if held-out independently labeled off-target contrasts violate predicted sensor-to-target bridge beyond joint bound; test each channel-dropout pattern and predeclared context. Without independent l and causal calibration no positive coverage claim from data covariance alone.",
+    "method": "Exact integer arithmetic over 3x3 matrices and nonzero targets with entries -1,0,1; integer cross and dot products give rank; this is a finite synthetic census, not biological validation. Aggregate missingness from Park published methods calculated separately.",
+    "code_js": "function audit(){\nconst V=[];for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++)V.push([a,b,c]);\nconst nz=x=>x.some(t=>t!==0), dot=(a,b)=>a.reduce((s,t,i)=>s+t*b[i],0), cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];\nfunction rank(R){const a=R.find(nz);if(!a)return 0;for(const b of R){const n=cross(a,b);if(nz(n))return R.some(c=>dot(n,c)!==0)?3:2;}return 1;}\nlet cases=0,base=0,robust=0,robustRankDeficient=0,baseFullRank=0,robustFullRank=0,rankCheckMismatch=0;\nconst targets=V.filter(nz);\nfor(const a of V)for(const b of V)for(const c of V){const R=[a,b,c],r=rank(R),pairs=[[a,b],[a,c],[b,c]],rs=pairs.map(rank);for(const l of targets){cases++;const ok=rank([...R,l])===r;const keep=pairs.every((p,i)=>rank([...p,l])===rs[i]);if(ok)base++;if(r===3)baseFullRank++;if(keep){robust++;if(r<3)robustRankDeficient++;else robustFullRank++;}if(keep&&!ok)rankCheckMismatch++;}}\nreturn {cases,base,robust,robustRankDeficient,baseFullRank,robustFullRank,rankCheckMismatch,empirical:{n:32,edaMissing:6,polarMissing:7,overlap:2,bothPotential:32-(6+7-2),bothWithoutReportedPartialPolarAtMost:32-(6+7-2)-2}};\n}",
+    "output": {
+      "cases": 511758,
+      "base": 362404,
+      "robust": 22984,
+      "robustRankDeficient": 22984,
+      "baseFullRank": 307008,
+      "robustFullRank": 0,
+      "rankCheckMismatch": 0,
+      "empirical": {
+        "n": 32,
+        "edaMissing": 6,
+        "polarMissing": 7,
+        "overlap": 2,
+        "bothPotential": 21,
+        "bothWithoutReportedPartialPolarAtMost": 19
+      }
+    },
+    "empirical_audit": {
+      "source": "S2 published missing-data section",
+      "derivation": "32 - (6 EDA missing + 7 Polar HR missing - 2 overlap) = 21 potentially paired participants. Removing the two additional reported partial Polar streams gives at most 19 without reported partial Polar data; remaining streams may still be incomplete. No individual identifiers are retained here.",
+      "limitations": "Not timepoint-level overlap, no raw waveform or causal rank analysis; no claim 19 fully usable cases."
+    }
+  },
+  "red_team": [
+    "Sample covariance rank reflects excitation, noise and preprocessing, not causal sensor coverage; independent calibration of latent directions remains necessary.",
+    "Zero negative control is not proof of no target-external pathway; hidden directions can align with target.",
+    "Derived features of one sensor are not independently calibrated physiological channels; temporal dynamics can add information but need a different observability model.",
+    "Selection by complete cases can bias estimates; cluster by participant/dyad; fixed-order tasks and movement confound.",
+    "Meta-analysis heterogeneity and publication bias prevent universal signature inference; no formal independent replication audit.",
+    "No clinical or personal intervention; no risky self-experiment instructions; only abstract and public aggregate data."
+  ],
+  "negative_null_findings": [
+    "No new evidence of selective voluntary control, bidirectional access, retention, or generalization.",
+    "K-EmoCon at most 21 potentially paired EDA/Polar HR participants of 32; at most 19 after excluding two reported partial Polar streams, not a complete-case guarantee.",
+    "Siegel meta-analysis does not support unique autonomic emotion fingerprints.",
+    "QoL_Stress raw download failed; no biological waveforms reanalyzed. No empirical C/l or causal rank estimated.",
+    "Full rank is neither necessary for one functional nor sufficient for robustness to loss of one sensor."
+  ],
+  "next_frontier": "F02w",
+  "next_question": "Can a held-out subject/context analysis on an accessible synchronized dataset falsify transport of a predeclared sensor bridge under actual channel dropout and motion, while keeping observational prediction distinct from causal calibration? Prioritize raw open data access and aggregate reproducible results before adding more synthetic certificates.",
+  "limitations": [
+    "Exact grid chosen by investigator, no biological performance interpretation.",
+    "3 new primary dataset papers plus 1 meta-analysis; no new intervention trial. One WESAD DOI verified via proceedings/DBLP, PMID unknown; all missing uncertainty values null.",
+    "Publisher and PMC snippets used when direct opens failed; no independent source cohort audit.",
+    "Directory listing unavailable; exact slot path returned 404 and branch comparison against previous run showed checkpoint-only change. No historical scan for alternative filenames across all prior commits.",
+    "Raw retrieval blocked by DNS/web access. No private data, article full texts or raw individual identifiers copied."
+  ]
+}
