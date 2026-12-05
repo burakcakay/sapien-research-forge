@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-039",
-  "last_path": "BKM/runs/20261205T181121Z-BKM-039.json",
-  "last_commit": "5a993e58d725326fb0bff5fd11b9483309f8f2c1",
+  "last_run": "BKM-040",
+  "last_path": "BKM/runs/20261205T191121Z-BKM-040.json",
+  "last_commit": "06301a857ef92a0ec686d02fb8597bedcb0dd990",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -177,9 +177,14 @@
     "10.1117/1.nph.10.1.013503",
     "10.1117/1.nph.10.2.025007",
     "10.1088/1741-2552/abdb3a",
-    "10.1088/1361-6579/aeb8de"
+    "10.1088/1361-6579/aeb8de",
+    "10.3389/fnins.2012.00147",
+    "10.1016/j.neuroimage.2015.02.057",
+    "10.1016/j.neuroimage.2013.04.082",
+    "10.1088/1741-2552/ac2bf8",
+    "10.1088/1741-2552/aeb0ce"
   ],
-  "next_frontier": "F03l",
+  "next_frontier": "F03m",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -265,7 +270,9 @@
     "F03j: exact target-null calibration only identifies B on span(Z); unexcited q can map to target signature g. Full input rank is necessary for uniform B recovery, not sufficient for target identifiability. Quotient-ball interval conditional on independent nuisance bound and target signature. No empirical norm bounds established.",
     "Preserve Gagnon distant-reference null, Goodwin six self-regression exclusions and selected-channel denominator, Santosa stimulus-locked AUC degradation and serial noise false positives, Guglielmini virtual reference dependence/coherence selection and n=4 task cohort. NITRC file list verified, no raw download or analysis; synthetic HRF not true physiological ground truth.",
     "F03k: paired injections must include target signature in reference channels; frozen linear subtraction minimax error and preservation constraint exact only under known normalized gains and independent rectangular bounds. Long-only injection may pass while target erased. Validate full pipeline with independent native nuisance bounds and held-out participants.",
-    "Preserve Klein overcorrection and 23/30,24/32 denominators; Gao fakeSS privileged reference and marginal small-target effect; Galli high HbR error; Suzen reuse and symmetric LOMO null. NITRC login required, Zenodo metadata only, public SNIRF tree only, no raw reanalysis."
+    "Preserve Klein overcorrection and 23/30,24/32 denominators; Gao fakeSS privileged reference and marginal small-target effect; Galli high HbR error; Suzen reuse and symmetric LOMO null. NITRC login required, Zenodo metadata only, public SNIRF tree only, no raw reanalysis.",
+    "F03l: central difference can hide even nonlinear distortion and sign reversal; use both signed one-sided gains, independently certified curvature/Lipschitz bounds and full replay state. Paired preservation and native residual are distinct; no real waveform or physical bounds established.",
+    "Preserve Cooper trial rejection null, Chiarelli PCA deterioration/slow-artifact limit, Brigadoi 18/22 and no true HRF, Zhang segment provenance, Shaikh 31/303 source separation and 3/199 non-degradation. PhysioNet DNS failed; public NeuroKit path 404; no raw analysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -433,11 +440,16 @@
     "36248616",
     "37228904",
     "33440365",
-    "42915317"
+    "42915317",
+    "23087603",
+    "25747916",
+    "23639260",
+    "34596046",
+    "42838079"
   ],
-  "next_question": "Can a paired all-channel injection benchmark with uncertain target signature be made robust to nuisance-gain mismatch and nonlinear, adaptive preprocessing? Seek small openly downloadable participant-level fNIRS data or a publicly retrievable physiological waveform dataset, independent calibration, worst-case recovery across signatures, and separately test held-out native residual bounds. Do not use privileged pre-injection references as deployable inputs.",
+  "next_question": "Can a truly independent target-null block and a held-out participant-level waveform benchmark jointly bound native residual and signed all-channel target gain under adaptive preprocessing, including threshold discontinuities and state reset/transport?",
   "last_delta": {
-    "distinct_publications": 4,
+    "distinct_publications": 5,
     "independent_cohort_count": null,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
@@ -445,17 +457,17 @@
     "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "settings": 2800,
-      "weights": 9360,
-      "corners": 299520,
-      "boundFailures": 0,
-      "optFailures": 0,
-      "strictImprovement": 938,
-      "noCorrection": 1862,
-      "fullCorrection": 690,
-      "partial": 248,
-      "blindCases": 1,
-      "overcorrection": 3
+      "settings": 3375,
+      "identityFailures": 0,
+      "curvatureFailures": 0,
+      "centralPass": 2160,
+      "oneSidedFailAfterCentralPass": 534,
+      "nonpositiveAfterCentralPass": 374,
+      "certificatePass": 1030,
+      "certificateFailures": 0,
+      "perfectCentral": 1143,
+      "perfectCentralButNonpositive": 156,
+      "perfectCentralButNativeNonzero": 798
     }
   },
   "seen_other_ids": [
