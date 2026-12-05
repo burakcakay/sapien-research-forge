@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-034",
-  "last_path": "BKM/runs/20261205T131121Z-BKM-034.json",
-  "last_commit": "61e877ccc28ddbb5d2ea9306f2274c7c8f3c83d8",
+  "last_run": "BKM-035",
+  "last_path": "BKM/runs/20261205T141121Z-BKM-035.json",
+  "last_commit": "e5ee484b93e4f6cf48a8ff12145b300f9cfe43a6",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -156,9 +156,13 @@
     "10.1038/s41467-026-75435-5",
     "10.1523/eneuro.0145-22.2022",
     "10.1073/pnas.2410445121",
-    "10.1073/pnas.2601546123"
+    "10.1073/pnas.2601546123",
+    "10.1038/s41597-022-01647-1",
+    "10.1038/s42003-024-06784-4",
+    "10.3389/fnbeh.2014.00373",
+    "10.1088/1741-2552/aec66d"
   ],
-  "next_frontier": "F03g",
+  "next_frontier": "F03h",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -234,7 +238,9 @@
     "F03e: equal baseline covariance does not imply equal reachable support; rare-state exclusion requires independently calibrated conditional hit lower bound; flexible automatic rule remains observationally equivalent.",
     "Busch OMP null and Dryad 38.82 GB metadata only; session-order README placeholder; source spreadsheets and all-trial audit pending. Sakellaridi single participant nonfeasible mapping null; Wang follow-up n=16/31 with online feedback, no feedback-free retention; keep separate metric denominators.",
     "F03f: frozen encoder is not frozen end-to-end raw proxy map when running normalization changes; affine invariance and unchanged raw support counterexample. Compare held-out fixed vs running preprocessing and archive calibration states. No inference of Busch artifact; null simulations reported.",
-    "Busch Fig 3/4 XLSX and actual session tracker/events unavailable; README schema inspected and source aggregate CIs retained. Iwama de novo performance and adaptive geometry nulls; Iordan selected 10/25 and four negative individuals; Mohseni day-by-epoch null. No raw reanalysis or new autonomic retention evidence."
+    "Busch Fig 3/4 XLSX and actual session tracker/events unavailable; README schema inspected and source aggregate CIs retained. Iwama de novo performance and adaptive geometry nulls; Iordan selected 10/25 and four negative individuals; Mohseni day-by-epoch null. No raw reanalysis or new autonomic retention evidence.",
+    "F03g: independent two-reference affine proxy calibration gives sharp bounded contrast interval conditional on same gain, stable known reference and joint error bounds; single reference insufficient; anchor drift and changing biological mixing remain unidentifiable.",
+    "Preserve Ma cross-session null and metadata 11988/12500 retained; Pun two-participant drift; White ratio denominator, learner selection and navigation null; Lee class-substitution invariance and transfer null. Figshare DNS failed; Dryad/NEMAR metadata only; no new raw reanalysis or autonomic control."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -381,31 +387,36 @@
     "42457692",
     "36376067",
     "39625982",
-    "42201954"
+    "42201954",
+    "36050394",
+    "39433844",
+    "25374520",
+    "43077836"
   ],
-  "next_question": "Can a fixed end-to-end calibrated physiological proxy, with matched baseline and post-training command probes and independent calibration logs, show a reproducible increase in target-specific response beyond normalization drift? Prioritize smaller accessible trial-level datasets and compare frozen vs running normalization under identical held-out trials; audit Busch source spreadsheets if available.",
+  "next_question": "Can independently calibrated physical reference anchors transport from instrument calibration to a target-specific physiological measurement without biological anchor drift or changing source mixing? Test multi-channel full-rank calibration, target-leakage bounds and held-out fixed versus adaptive decoder on accessible small trial-level data. Distinguish relative spectral ratio changes from absolute target power; maintain raw/all-trial audit.",
   "last_delta": {
-    "distinct_publications": 3,
+    "distinct_publications": 4,
     "primary_human_publications": 3,
+    "secondary_human_publications": 1,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
     "published_aggregate_reanalysis": true,
     "math_results": 1,
     "computation": {
-      "histories": 1022,
-      "cases": 2044,
-      "apparent": 770,
-      "rawViolations": 0,
-      "widthExpanded": 770,
-      "affineCases": 40880,
-      "affineViolations": 0,
-      "example": {
-        "balanced_z": 1,
-        "rare_positive_z": 3,
-        "balanced_width": 2,
-        "rare_positive_width": 3.3333333333333335
-      }
+      "singleSessionCases": 189,
+      "coverageViolations": 0,
+      "exact": 21,
+      "exactViolations": 0,
+      "pairs": 35721,
+      "truePositive": 15309,
+      "naivePositive": 16713,
+      "naiveFalse": 2727,
+      "ratioNaiveFalse": 2837,
+      "certPositive": 10471,
+      "certFalse": 0,
+      "exactPairs": 441,
+      "exactSignViolations": 0
     }
   },
   "seen_other_ids": [
