@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-025",
-  "last_path": "BKM/runs/20261205T041121Z-BKM-025.json",
-  "last_commit": "419365e77ecc03dd9b81fef3fc90d85805519f5b",
+  "last_run": "BKM-026",
+  "last_path": "BKM/runs/20261205T051121Z-BKM-026.json",
+  "last_commit": "29a887352fff2e16dac24a83e17b011286a8a43b",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -122,9 +122,13 @@
     "10.1038/s41746-018-0074-9",
     "10.1371/journal.pone.0229942",
     "10.1080/03091902.2020.1759707",
-    "10.1145/3678957.3685738"
+    "10.1145/3678957.3685738",
+    "10.1016/0301-0511(79)90019-x",
+    "10.1017/s0048577202010193",
+    "10.1016/j.ijpsycho.2011.02.002",
+    "10.1186/s12911-026-03842-1"
   ],
-  "next_frontier": "F02x",
+  "next_frontier": "F02y",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -182,7 +186,9 @@
     "F02v: functional coverage requires l in row(C); dropout robustness needs intersection of retained row spaces, not global full rank; fixed q requires joint context compatibility. Empirical independent C/l and simultaneous calibration remain absent.",
     "K-EmoCon published missingness audit: at most 21 potentially paired EDA/Polar HR, at most 19 excluding reported partial Polar streams; no raw waveform reanalysis. WESAD and EmpathicSchool candidate datasets, QoL_Stress CSV access blocked; no new control or retention evidence.",
     "F02w: Processed WESAD LOSO baseline-only bridge did not outperform intercept-only in either context; task residual shift is not an independently calibrated causal nuisance bound. Validate raw provenance, actual dropout and independent negative-control context; no direct access or retention evidence.",
-    "F02w: 1765 overlapping adjacent window pairs, use subject/block level inference; feature ablation is simulated sensor loss; Smets selected 568/1002 complete cases, preserve low F1 and heterogeneity."
+    "F02w: 1765 overlapping adjacent window pairs, use subject/block level inference; feature ablation is simulated sensor loss; Smets selected 568/1002 complete cases, preserve low F1 and heterogeneity.",
+    "F02x: chronological non-overlapping WESAD personal calibration improves late baseline MAE but local ridge fails stress transfer; historical max envelopes fail held-out coverage. No independent target-null context; do not treat historical max as causal nuisance bound.",
+    "F02x: exchangeable whole-block max rank guarantee requires independent comparable calibration scores; actual WESAD temporal exchangeability unverified. Preserve Akkaya chronological null and Doberenz measurement-method disagreement; raw provenance and day-separated null data pending."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -297,9 +303,12 @@
     "29389177",
     "31304344",
     "32210441",
-    "32589065"
+    "32589065",
+    "534667",
+    "12212661",
+    "21320551"
   ],
-  "next_question": "Can individual baseline-only calibration on non-overlapping time blocks beat population intercept and estimate a held-out nuisance envelope in a genuine negative-control context? Use separate baseline calibration and validation, block-level or subject-level uncertainty; verify raw source provenance and distinguish task response from drift.",
+  "next_question": "Can a predeclared subject-block uncertainty score calibrated on independent sessions provide useful coverage under independently verified null contexts, while retaining sensitivity to intentional effects? Test raw-source provenance and day-separated data; compare local median against ridge, restrict to matched context and abstain on shift.",
   "last_delta": {
     "distinct_publications": 4,
     "primary_human_cohorts": 3,
@@ -307,88 +316,112 @@
     "new_voluntary_control_trials": 0,
     "processed_data": {
       "participants": 15,
-      "windows": 1795,
+      "original": 1795,
+      "removed": 888,
+      "counts": {
+        "train": 191,
+        "cal": 191,
+        "test": 199,
+        "stress": 326
+      },
       "models": {
-        "constant": {
-          "baseline": {
-            "macro_mae": 1.418597913833006,
-            "macro_bias": 8.089825106101973e-15,
-            "median_mae": 1.1115636422164412,
-            "worse_than_constant": 0
+        "population": {
+          "median_cal_max": 1.5924477330357143,
+          "test": {
+            "macro_mae": 1.537908633757631,
+            "macro_bias": -0.7783929111721613,
+            "macro_coverage": 0.6128205128205129,
+            "all_covered_subjects": 6,
+            "better_than_population": 0,
+            "better_than_local": 3
           },
           "stress": {
-            "macro_mae": 2.5272307404309413,
-            "macro_bias": 2.127177360530998,
-            "median_mae": 1.0606285685963115,
-            "worse_than_constant": 0
+            "macro_mae": 2.4696125420260215,
+            "macro_bias": 1.6733814652242671,
+            "macro_coverage": 0.6106782106782107,
+            "all_covered_subjects": 8,
+            "better_than_population": 0,
+            "better_than_local": 6
           }
         },
-        "all": {
-          "baseline": {
-            "macro_mae": 1.4478281664357542,
-            "macro_bias": -0.025892043168502746,
-            "median_mae": 1.1420495944186067,
-            "worse_than_constant": 9
+        "local": {
+          "median_cal_max": 0.20614443333333343,
+          "test": {
+            "macro_mae": 0.7935391473260075,
+            "macro_bias": -0.7783929111721613,
+            "macro_coverage": 0.3820512820512821,
+            "all_covered_subjects": 1,
+            "better_than_population": 12,
+            "better_than_local": 0
           },
           "stress": {
-            "macro_mae": 2.5962604795179103,
-            "macro_bias": 1.9340138180359772,
-            "median_mae": 1.298130028163944,
-            "worse_than_constant": 11
+            "macro_mae": 1.991337449099327,
+            "macro_bias": 1.673381465224267,
+            "macro_coverage": 0.16926406926406926,
+            "all_covered_subjects": 1,
+            "better_than_population": 9,
+            "better_than_local": 0
           }
         },
-        "no_pulse": {
-          "baseline": {
-            "macro_mae": 1.4053953667821015,
-            "macro_bias": -0.006190904617913478,
-            "median_mae": 1.1376619403458188,
-            "worse_than_constant": 9
+        "pop_ridge": {
+          "median_cal_max": 1.9452214184050347,
+          "test": {
+            "macro_mae": 1.598812743391274,
+            "macro_bias": -0.931019926985433,
+            "macro_coverage": 0.9256410256410258,
+            "all_covered_subjects": 9,
+            "better_than_population": 8,
+            "better_than_local": 3
           },
           "stress": {
-            "macro_mae": 2.629324019118387,
-            "macro_bias": 2.013104006706411,
-            "median_mae": 1.3329149481791422,
-            "worse_than_constant": 11
+            "macro_mae": 2.54487426604989,
+            "macro_bias": 1.2437829479411666,
+            "macro_coverage": 0.6329725829725829,
+            "all_covered_subjects": 5,
+            "better_than_population": 7,
+            "better_than_local": 6
           }
         },
-        "no_temp": {
-          "baseline": {
-            "macro_mae": 1.492577649893543,
-            "macro_bias": -0.0025194737774063614,
-            "median_mae": 1.1733001821757503,
-            "worse_than_constant": 9
+        "offset": {
+          "median_cal_max": 0.77724965155857,
+          "test": {
+            "macro_mae": 0.9869563118003918,
+            "macro_bias": -0.9491854191103949,
+            "macro_coverage": 0.8384615384615386,
+            "all_covered_subjects": 7,
+            "better_than_population": 11,
+            "better_than_local": 1
           },
           "stress": {
-            "macro_mae": 2.548675165966259,
-            "macro_bias": 1.7030906283735285,
-            "median_mae": 1.4508658382938986,
-            "worse_than_constant": 7
+            "macro_mae": 2.134439670354334,
+            "macro_bias": 1.2256174558162052,
+            "macro_coverage": 0.30543290043290044,
+            "all_covered_subjects": 0,
+            "better_than_population": 4,
+            "better_than_local": 7
           }
         },
-        "no_motion": {
-          "baseline": {
-            "macro_mae": 1.4262748549546704,
-            "macro_bias": -0.035752545440773574,
-            "median_mae": 1.1718806217930222,
-            "worse_than_constant": 8
+        "local_ridge": {
+          "median_cal_max": 0.23853349020068743,
+          "test": {
+            "macro_mae": 0.5651005364183123,
+            "macro_bias": -0.285086095506483,
+            "macro_coverage": 0.4868131868131868,
+            "all_covered_subjects": 3,
+            "better_than_population": 12,
+            "better_than_local": 8
           },
           "stress": {
-            "macro_mae": 2.5543403032586642,
-            "macro_bias": 2.04943119780067,
-            "median_mae": 1.097889822228698,
-            "worse_than_constant": 10
+            "macro_mae": 2.900884860743491,
+            "macro_bias": -0.10586669908429998,
+            "macro_coverage": 0.15021645021645022,
+            "all_covered_subjects": 0,
+            "better_than_population": 5,
+            "better_than_local": 6
           }
         }
       },
-      "diagnostic": {
-        "stress_mae_gt_baseline": 11,
-        "same_subject_residual_shift": 1.95990586120448,
-        "abs_subject_residual_shift": 2.1854873014368734,
-        "window_duration_values": [
-          30
-        ],
-        "within_subject_overlapping_adjacent_pairs": 1765
-      }
+      "compare": {}
     },
     "math_results": 1
   },
