@@ -1,0 +1,408 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-032",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-031",
+  "previous_path": "BKM/runs/20261205T101121Z-BKM-031.json",
+  "previous_commit": "7f3b3ffd4f0ac5f5b4086c1652009bb111cb8d95",
+  "frontier": "F03d",
+  "source_platforms": [
+    "PubMed indexed",
+    "PMC indexed; direct challenge",
+    "Frontiers",
+    "Springer Nature",
+    "Dalhousie University bibliography",
+    "public GitHub code README"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Trocellier et al., Visual cues in MI-BCI induce biases in EEG classification models with deep learning but not with standard machine learning",
+      "date": "2026-09-28",
+      "doi": "10.3389/fnrgo.2026.1804143",
+      "pmid": "42866011",
+      "url": "https://www.frontiersin.org/journals/neuroergonomics/articles/10.3389/fnrgo.2026.1804143/full",
+      "access": "publisher methods/results and indexed PMC; direct PMC challenge",
+      "species": "human",
+      "study_type": "secondary analysis of two open EEG cohorts, not new intervention",
+      "n": 139,
+      "n_detail": {
+        "Dreyer_original": 87,
+        "Dreyer_used": 85,
+        "Lee_used": 54
+      },
+      "control": "equal-duration windows shifted 0.5 s, CSP+LDA versus DeepConvNet and REVE, LOSO",
+      "measurement": "motor imagery classification accuracy, attribution maps, cue-locked ERP",
+      "unit": "reported percentage accuracy improvement; ms",
+      "effect_size": {
+        "DeepConvNet_Dreyer": 12.6,
+        "DeepConvNet_Lee": 5.4,
+        "REVE_Dreyer": 8.9,
+        "REVE_Lee": 5.3
+      },
+      "uncertainty": {
+        "p": [
+          7e-17,
+          3.5e-7,
+          1e-12,
+          0.0000019
+        ],
+        "ci": null
+      },
+      "findings": "Early visual-cue features can improve decoding without specifically tracking intended motor imagery. CSP+LDA showed little within-person change.",
+      "confounders": [
+        "window shift changes both start and end",
+        "attribution is not causal source localization",
+        "two Dreyer subjects excluded for missing trials",
+        "Lee test-run labels unavailable",
+        "cue and intended target aligned"
+      ],
+      "negative": "Accuracy does not establish motor pathway specificity.",
+      "data_urls": [
+        "https://www.nature.com/articles/s41597-023-02445-z",
+        "https://academic.oup.com/gigascience/article/8/5/giz002/5304369",
+        "https://github.com/dtrocellier/MI_bci_epoch_window_influence"
+      ],
+      "archive_unique": true
+    },
+    {
+      "citation": "Power et al., Efficacy of low-cost wireless neurofeedback to modulate brain activity during motor imagery",
+      "date": "2020-04-15",
+      "doi": "10.1088/2057-1976/ab872c",
+      "pmid": "33438669",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33438669/",
+      "additional_url": "https://www.dal.ca/sites/biosignal-lab/publications.html",
+      "access": "indexed PubMed abstract; university bibliographic listing; full text not analyzed",
+      "species": "human",
+      "study_type": "double-blind real versus yoked sham controlled study",
+      "n": 28,
+      "control": "other-person EEG feedback",
+      "measurement": "15–30 Hz task-related beta amplitude across sessions and lateralization",
+      "unit": "Hz for band, amplitude effect unit not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Real-feedback beta trajectory positive, sham negative; no increasing lateralization trend.",
+      "confounders": [
+        "small sample",
+        "wireless EEG signal quality",
+        "feedback contingent versus noncontingent not direct mechanism isolation"
+      ],
+      "negative": "Lateralization not demonstrated to improve; longitudinal effect described as marginal.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Butet et al., EEG-fMRI neurofeedback versus motor imagery after stroke, a randomized controlled trial",
+      "date": "2025-03-25",
+      "doi": "10.1186/s12984-025-01598-9",
+      "pmid": "40134017",
+      "url": "https://doi.org/10.1186/s12984-025-01598-9",
+      "access": "publisher full text methods/results; PubMed identifiers",
+      "species": "human",
+      "study_type": "randomized chronic stroke intervention comparison",
+      "n": 32,
+      "n_detail": {
+        "randomized_per_arm": 16,
+        "completed_per_arm": 15,
+        "one_month_per_arm": 14
+      },
+      "control": "motor imagery without feedback; not matched sham",
+      "measurement": "FMA-UE score, BOLD ROI, EEG laterality",
+      "unit": "FMA-UE points; laterality index dimensionless",
+      "effect_size": {
+        "responders_NF": 8,
+        "responders_MI": 3,
+        "response_threshold_points": 4,
+        "EEG_LI_t": -3.56
+      },
+      "uncertainty": {
+        "p_primary_between": 0.048,
+        "p_EEG_LI": 0.0004,
+        "p_M1": 0.16,
+        "p_SMA": 0.4,
+        "p_one_month_within_NF": 0.029,
+        "ci": null
+      },
+      "findings": "Clinical response difference and EEG laterality group difference reported; no significant session effect for unimodal EEG LI; no between-group ROI change significance.",
+      "confounders": [
+        "two randomized withdrawals",
+        "different feedback exposure and effort",
+        "clinical outcome not latent selective control",
+        "one-month within-arm comparison not between-arm retention proof"
+      ],
+      "negative": "No significant BOLD ROI changes between arms or MRI LI advantage.",
+      "archive_unique": true
+    },
+    {
+      "citation": "Marcos-Martínez et al., Motor imagery-based neurofeedback in older adults: neural signatures and feasibility in a randomized controlled trial targeting age-related cognitive decline",
+      "date": "2026-02-25",
+      "doi": "10.1186/s12984-026-01912-z",
+      "pmid": "41742172",
+      "url": "https://doi.org/10.1186/s12984-026-01912-z",
+      "access": "publisher full text methods/results; indexed PubMed",
+      "species": "human",
+      "study_type": "randomized double-blind three-arm study",
+      "n": 92,
+      "n_detail": {
+        "assigned": [
+          31,
+          31,
+          30
+        ],
+        "dropout_reported": [
+          2,
+          5,
+          1
+        ],
+        "TG_cluster": [
+          15,
+          14
+        ],
+        "PG_cluster": [
+          7,
+          20
+        ]
+      },
+      "control": "noncontingent prerecorded EEG and classical cognitive stimulation; all arms received group exercise",
+      "measurement": "MI classification, neuropsychological tests, spectral and network measures",
+      "unit": "accuracy percent; test-specific scores",
+      "effect_size": {
+        "TG_cluster_responder": 15,
+        "PG_cluster_responder": 7
+      },
+      "uncertainty": null,
+      "findings": "No significant training-specific cognitive gains; responder phenotypes observed in both contingent and noncontingent groups.",
+      "confounders": [
+        "postassignment clustering",
+        "complete-case analysis",
+        "baseline network associations not causal",
+        "reported placebo group denominator inconsistency"
+      ],
+      "negative": "PG assignment 31 minus 5 dropouts gives 26, but reported clusters sum to 27. Do not calculate a definitive PG response rate or ITT difference until reconciled. No cognitive superiority.",
+      "data_access": "restricted by author request, ethics approval and agreement",
+      "archive_unique": true
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 4,
+    "primary_human_publications": 3,
+    "secondary_human_publications": 1,
+    "independent_cohort_overlap_audit": "different teams; historical cohort overlap not fully audited",
+    "new_selective_autonomic_control_trials": 0,
+    "delayed_autonomic_retention_trials": 0
+  },
+  "dataset_access": {
+    "code_repository": "https://github.com/dtrocellier/MI_bci_epoch_window_influence",
+    "access": "README inspected; raw and processed data and classification results gitignored; not executed",
+    "older_adults": "restricted",
+    "raw_reanalysis": false,
+    "all_trial_log_obtained": false,
+    "published_aggregate_reanalysis": true
+  },
+  "published_aggregate_reanalysis": {
+    "source": "10.1186/s12984-025-01598-9",
+    "estimand": "descriptive assigned-arm difference in four-point clinical response rate, missing outcomes bounded 0 or 1",
+    "assigned_per_arm": 16,
+    "observed_responders": [
+      8,
+      3
+    ],
+    "missing_per_arm": 1,
+    "complete_case_RD": 0.3333333333333333,
+    "assigned_arm_RD_interval": [
+      0.25,
+      0.375
+    ],
+    "uncertainty": "sharp missingness bounds, not sampling confidence interval; not proof of mechanistic control"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "g",
+        "type": "randomized training assignment"
+      },
+      {
+        "id": "c",
+        "type": "physical cue"
+      },
+      {
+        "id": "u",
+        "type": "intended target instruction/voluntary action"
+      },
+      {
+        "id": "k",
+        "type": "retained neural policy hypothesis"
+      },
+      {
+        "id": "a",
+        "type": "shared arousal/attention"
+      },
+      {
+        "id": "x",
+        "type": "neural/peripheral state"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "y",
+        "type": "sensor measurement"
+      },
+      {
+        "id": "s",
+        "type": "frozen prefix score"
+      },
+      {
+        "id": "m",
+        "type": "missingness/selection"
+      }
+    ],
+    "edges": [
+      {
+        "from": "c",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.3389/fnrgo.2026.1804143"
+        ],
+        "conditions": "visual ERP; not necessarily artifact"
+      },
+      {
+        "from": "g",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "latent learning hypothesis"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1088/2057-1976/ab872c",
+          "10.1186/s12984-025-01598-9"
+        ],
+        "conditions": "motor imagery proxy; actual intent not randomized directly"
+      },
+      {
+        "from": "k",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1088/2057-1976/ab872c"
+        ],
+        "conditions": "feedback bundle"
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "nuisance"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "sensor-dependent",
+        "evidence": [
+          "10.3389/fnrgo.2026.1804143"
+        ],
+        "conditions": "EEG/BOLD proxies"
+      },
+      {
+        "from": "y",
+        "to": "s",
+        "sign": "algorithm-dependent",
+        "evidence": [
+          "10.3389/fnrgo.2026.1804143"
+        ],
+        "conditions": "fixed prefix-only score required"
+      },
+      {
+        "from": "s",
+        "to": "m",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "possible postselection, not established in cited papers"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(target neural activity, cue response, arousal, latent skill, peripheral state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); w includes cue c, artifacts, intrinsic feedback and context; training assignment g may modify theta",
+    "measurement": "y=H(x)+epsilon; S=f(y_{<=cutoff}) in [0,1], frozen prior to labels and test data; availability indicator M",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "cue, arousal, noise, intrinsic feedback"
+    },
+    "calibrated": false
+  },
+  "control_assessment": {
+    "measurability": "EEG classification and ROI proxies measured; target specificity uncertain",
+    "modulation": "beta modulation reported with real feedback",
+    "causal_effect": "randomized training-bundle effects on clinical or EEG scores, not direct intent mechanism",
+    "selective_control": "not established; cue leakage and laterality nulls",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "one-month clinical within-arm result not delayed neural or autonomic retention",
+    "generalization": "not established; older-adult cognitive transfer null"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0033",
+    "type": "sharp missing-outcome bounds on worst-cue training-by-target contrast; elementary partial identification, not claimed novel theorem",
+    "assumptions": "Fixed prespecified [0,1] score, independent crossed target t and physical cue c with positivity, randomized training g, held-out prefix-only fixed evaluation, no interference/carryover or explicitly modeled history; fixed nonempty planned cell denominators N; missing outcomes unconstrained independently across disjoint cell records. Causal estimands require proper assignment/inference; score is not biological state.",
+    "derivation": "Let cell mean mu_gct have bounds L=sum_observed/N, U=(sum_observed+m)/N. Define D_c=mu_1c1-mu_1c0-mu_0c1+mu_0c0. Then l_c=L_1c1-U_1c0-U_0c1+L_0c0 and u_c=U_1c1-L_1c0-L_0c1+U_0c0. For worst-cue contrast W=min_c D_c, sharp identified interval [min_c l_c,min_c u_c] follows from monotonicity and independent attainable cell endpoints. General score range can be affinely rescaled. Positive l in every cue excludes a zero training-by-target score interaction in each tested cue under these assumptions; does not establish absolute target performance, individual response, mechanistic selectivity or retention. Add simultaneous sampling uncertainty and independently calibrated nuisance bounds before causal pathway claims.",
+    "counterexample": "D_0=2,D_1=-1 is feasible on binary cell means; average 0.5 positive but worst cue -1. Even D_c>0 for all tested c can result from automatic rule-conditioned cue processing rather than retained voluntary actuator.",
+    "falsification": "Prespecify complete assigned IDs, frozen score and cue/target crossed evaluation with held-out novel mappings and matched sham; if worst-cue lower bound fails positive threshold, cannot certify uniform improvement. Independently calibrate target signature, EMG/ERP/arousal and cue-only controls. If constraints link missing cells the box bound remains outer but sharpness may fail.",
+    "computation": {
+      "language": "JavaScript exact integer enumeration",
+      "code": "()=>{let partial=0,completions=0,violations=0,sharpFailures=0,robust=0,meanOnly=0,fullMeanPositive=0,fullMeanNotUniform=0;const contrast=(a,c)=>a[4+2*c+1]-a[4+2*c]-a[2*c+1]+a[2*c];for(let z=0;z<6561;z++){let v=z,a=[],missing=[];for(let j=0;j<8;j++){let t=v%3;v=Math.floor(v/3);a.push(t===2?null:t);if(t===2)missing.push(j)}let lo=[0,0],hi=[0,0];for(let j=0;j<8;j++){let g=j>>2,c=(j>>1)&1,t=j&1,w=(g?1:-1)*(t?1:-1);if(a[j]===null){lo[c]+=Math.min(0,w);hi[c]+=Math.max(0,w)}else{lo[c]+=w*a[j];hi[c]+=w*a[j]}}let L=Math.min(...lo),U=Math.min(...hi),mn=Infinity,mx=-Infinity;partial++;if(L>0)robust++;if(lo[0]+lo[1]>0&&L<=0)meanOnly++;for(let b=0;b<2**missing.length;b++){let x=a.slice();missing.forEach((j,k)=>x[j]=(b>>k)&1);let d=[contrast(x,0),contrast(x,1)],m=Math.min(...d);completions++;if(m<L||m>U)violations++;mn=Math.min(mn,m);mx=Math.max(mx,m);if(!missing.length&&d[0]+d[1]>0){fullMeanPositive++;if(m<=0)fullMeanNotUniform++}}if(mn!==L||mx!==U)sharpFailures++}return{partial,completions,violations,sharpFailures,robust,meanOnly,fullMeanPositive,fullMeanNotUniform,clinical_bounds:{complete_case_RD:8/15-3/15,lower:(8-4)/16,upper:(9-3)/16}}}",
+      "output": {
+        "partial": 6561,
+        "completions": 65536,
+        "violations": 0,
+        "sharpFailures": 0,
+        "robust": 81,
+        "meanOnly": 496,
+        "fullMeanPositive": 93,
+        "fullMeanNotUniform": 68,
+        "clinical_bounds": {
+          "complete_case_RD": 0.3333333333333333,
+          "lower": 0.25,
+          "upper": 0.375
+        }
+      },
+      "interpretation": "One binary score per eight g,c,t cells; all 3^8 partial patterns (0/1/missing) and all compatible completions 4^8. Mean-only count uses positive worst-case average with nonpositive worst-cue lower bound. Full mean positive count is complete patterns only. Not human data."
+    }
+  },
+  "red_team": [
+    "Cue-related ERP is biological activity, not necessarily noise; high accuracy can reward attention instead of target modulation.",
+    "Shifted windows are not identical except cue; attribution does not identify causal pathways.",
+    "Butet clinical responder missingness interval is not a confidence interval and the comparator is not sham; EEG laterality group difference lacks session trend.",
+    "Marcos placebo denominator discrepancy requires source audit; responder classification postassignment, not causal mediator.",
+    "No raw signals or all-trial logs; sample/participant clustering, publication bias, common arousal and independent target calibration remain unresolved.",
+    "No clinical intervention or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Power lateralization trend absent.",
+    "Butet M1/SMA between-group ROI null and EEG session trend null.",
+    "Marcos no training-specific cognitive improvement; placebo cluster counts inconsistent.",
+    "No new selective or bidirectional autonomic access or delayed feedback-free physiological retention evidence."
+  ],
+  "new_frontier": "F03e",
+  "next_question": "Can an independently calibrated multisensor target score, evaluated in novel held-out cue mappings and delayed feedback-free sessions, distinguish target-dependent voluntary modulation from automatic learned cue-rule interactions? Prioritize publicly available cue-independent event tables with all assigned trial IDs; use subject-cluster uncertainty and simultaneous nuisance bounds.",
+  "decisions": [
+    "Chose cue-stratified worst-case score contrast rather than repeating aggregate accuracy.",
+    "Used binary synthetic cell grid and clinical published aggregate bounds; no raw human data.",
+    "Directory fetch unsupported; expected path 404 and branch head matched previous checkpoint commit; alternative names cannot be exhaustively enumerated."
+  ]
+}
