@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-024",
-  "last_path": "BKM/runs/20261205T031121Z-BKM-024.json",
-  "last_commit": "767adc10108ae54714770ae168c19903cd30b234",
+  "last_run": "BKM-025",
+  "last_path": "BKM/runs/20261205T041121Z-BKM-025.json",
+  "last_commit": "419365e77ecc03dd9b81fef3fc90d85805519f5b",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -118,9 +118,13 @@
     "10.1145/3242969.3242985",
     "10.1038/s41597-020-00630-y",
     "10.1038/s41597-025-05812-0",
-    "10.1037/bul0000128"
+    "10.1037/bul0000128",
+    "10.1038/s41746-018-0074-9",
+    "10.1371/journal.pone.0229942",
+    "10.1080/03091902.2020.1759707",
+    "10.1145/3678957.3685738"
   ],
-  "next_frontier": "F02w",
+  "next_frontier": "F02x",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -176,7 +180,9 @@
     "F02u: negative-control bridge e=gamma*n+r must be independently bounded and transported; zero control does not rule out hidden path. Weak first stage can yield unbounded sets; use simultaneous coverage and common-parameter feasibility.",
     "Preserve Sanderson measurement error, Hwang inconsistent bias correction, Danieli functional-form falsification, Zhang window dependence. No new physiological intervention or retention evidence; return to synchronized datasets.",
     "F02v: functional coverage requires l in row(C); dropout robustness needs intersection of retained row spaces, not global full rank; fixed q requires joint context compatibility. Empirical independent C/l and simultaneous calibration remain absent.",
-    "K-EmoCon published missingness audit: at most 21 potentially paired EDA/Polar HR, at most 19 excluding reported partial Polar streams; no raw waveform reanalysis. WESAD and EmpathicSchool candidate datasets, QoL_Stress CSV access blocked; no new control or retention evidence."
+    "K-EmoCon published missingness audit: at most 21 potentially paired EDA/Polar HR, at most 19 excluding reported partial Polar streams; no raw waveform reanalysis. WESAD and EmpathicSchool candidate datasets, QoL_Stress CSV access blocked; no new control or retention evidence.",
+    "F02w: Processed WESAD LOSO baseline-only bridge did not outperform intercept-only in either context; task residual shift is not an independently calibrated causal nuisance bound. Validate raw provenance, actual dropout and independent negative-control context; no direct access or retention evidence.",
+    "F02w: 1765 overlapping adjacent window pairs, use subject/block level inference; feature ablation is simulated sensor loss; Smets selected 568/1002 complete cases, preserve low F1 and heterogeneity."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -288,30 +294,103 @@
     "40046718",
     "32901038",
     "41266443",
-    "29389177"
+    "29389177",
+    "31304344",
+    "32210441",
+    "32589065"
   ],
-  "next_question": "Can a held-out subject/context analysis on an accessible synchronized dataset falsify transport of a predeclared sensor bridge under actual channel dropout and motion, while keeping observational prediction distinct from causal calibration? Prioritize raw open data access and aggregate reproducible results before adding more synthetic certificates.",
+  "next_question": "Can individual baseline-only calibration on non-overlapping time blocks beat population intercept and estimate a held-out nuisance envelope in a genuine negative-control context? Use separate baseline calibration and validation, block-level or subject-level uncertainty; verify raw source provenance and distinguish task response from drift.",
   "last_delta": {
     "distinct_publications": 4,
-    "primary_human_datasets": 3,
-    "meta_analysis": 1,
+    "primary_human_cohorts": 3,
+    "secondary_cross_dataset": 1,
     "new_voluntary_control_trials": 0,
-    "math_results": 1,
-    "cases": 511758,
-    "base": 362404,
-    "robust": 22984,
-    "robustRankDeficient": 22984,
-    "baseFullRank": 307008,
-    "robustFullRank": 0,
-    "rankCheckMismatch": 0,
-    "empirical": {
-      "n": 32,
-      "edaMissing": 6,
-      "polarMissing": 7,
-      "overlap": 2,
-      "bothPotential": 21,
-      "bothWithoutReportedPartialPolarAtMost": 19
-    }
+    "processed_data": {
+      "participants": 15,
+      "windows": 1795,
+      "models": {
+        "constant": {
+          "baseline": {
+            "macro_mae": 1.418597913833006,
+            "macro_bias": 8.089825106101973e-15,
+            "median_mae": 1.1115636422164412,
+            "worse_than_constant": 0
+          },
+          "stress": {
+            "macro_mae": 2.5272307404309413,
+            "macro_bias": 2.127177360530998,
+            "median_mae": 1.0606285685963115,
+            "worse_than_constant": 0
+          }
+        },
+        "all": {
+          "baseline": {
+            "macro_mae": 1.4478281664357542,
+            "macro_bias": -0.025892043168502746,
+            "median_mae": 1.1420495944186067,
+            "worse_than_constant": 9
+          },
+          "stress": {
+            "macro_mae": 2.5962604795179103,
+            "macro_bias": 1.9340138180359772,
+            "median_mae": 1.298130028163944,
+            "worse_than_constant": 11
+          }
+        },
+        "no_pulse": {
+          "baseline": {
+            "macro_mae": 1.4053953667821015,
+            "macro_bias": -0.006190904617913478,
+            "median_mae": 1.1376619403458188,
+            "worse_than_constant": 9
+          },
+          "stress": {
+            "macro_mae": 2.629324019118387,
+            "macro_bias": 2.013104006706411,
+            "median_mae": 1.3329149481791422,
+            "worse_than_constant": 11
+          }
+        },
+        "no_temp": {
+          "baseline": {
+            "macro_mae": 1.492577649893543,
+            "macro_bias": -0.0025194737774063614,
+            "median_mae": 1.1733001821757503,
+            "worse_than_constant": 9
+          },
+          "stress": {
+            "macro_mae": 2.548675165966259,
+            "macro_bias": 1.7030906283735285,
+            "median_mae": 1.4508658382938986,
+            "worse_than_constant": 7
+          }
+        },
+        "no_motion": {
+          "baseline": {
+            "macro_mae": 1.4262748549546704,
+            "macro_bias": -0.035752545440773574,
+            "median_mae": 1.1718806217930222,
+            "worse_than_constant": 8
+          },
+          "stress": {
+            "macro_mae": 2.5543403032586642,
+            "macro_bias": 2.04943119780067,
+            "median_mae": 1.097889822228698,
+            "worse_than_constant": 10
+          }
+        }
+      },
+      "diagnostic": {
+        "stress_mae_gt_baseline": 11,
+        "same_subject_residual_shift": 1.95990586120448,
+        "abs_subject_residual_shift": 2.1854873014368734,
+        "window_duration_values": [
+          30
+        ],
+        "within_subject_overlapping_adjacent_pairs": 1765
+      }
+    },
+    "math_results": 1
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
