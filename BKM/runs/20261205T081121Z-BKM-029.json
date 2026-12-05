@@ -1,0 +1,358 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-029",
+  "date": "2026-12-05",
+  "slot_utc": "2026-12-05T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_run": "BKM-028",
+  "previous_path": "BKM/runs/20261205T071121Z-BKM-028.json",
+  "previous_commit": "7342d6c733b129f5b6ef46e35e990c09ecbbf8b5",
+  "frontier": "F03a",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Frontiers",
+    "Scientific Reports",
+    "NEMAR",
+    "OSF attempted but inaccessible"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Auer, Schweizer & Frahm",
+      "date": "2015-10-09",
+      "doi": "10.3389/fnhum.2015.00547",
+      "pmid": "26500521",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00547/full",
+      "access": "publisher methods and results; PubMed metadata",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 32,
+      "groups": {
+        "training_analyzed": 16,
+        "matched_untrained": 16
+      },
+      "measurement": "contralateral minus ipsilateral SMC BOLD percent signal change, imagery without feedback before/after four-week training",
+      "unit": "percentage points of BOLD signal change",
+      "effect": {
+        "group_time_F": 23.5,
+        "df": [
+          1,
+          30
+        ],
+        "p_upper": 0.001,
+        "derived_partial_eta_squared": 0.4392523364485981,
+        "both_hands_responders": 11,
+        "one_hand_responders": 2,
+        "neither": 3
+      },
+      "uncertainty": {
+        "effect_CI": null
+      },
+      "confounders": [
+        "untrained rather than matched imagery/sham comparator",
+        "one completer excluded for overt movement",
+        "post-training transfer is not prolonged no-booster retention",
+        "BOLD is indirect; two subjects primarily used ipsilateral deactivation"
+      ],
+      "finding": "Feedback-free post-training differential score improved versus untrained controls; heterogeneous hemispheric mechanisms and individual outcomes."
+    },
+    {
+      "citation": "Sepulveda et al.",
+      "date": "2016-06-06",
+      "doi": "10.1002/hbm.23228",
+      "pmid": "27272616",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27272616/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6867497/",
+      "access": "PubMed abstract and indexed PMC methods/results; direct PMC open challenged",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 20,
+      "groups": {
+        "feedback_only": 5,
+        "feedback_imagery": 5,
+        "feedback_reward": 5,
+        "feedback_imagery_reward": 5
+      },
+      "measurement": "SMA BOLD regulation ratio r_SMA in same-day feedback-free runs",
+      "unit": "reported r_SMA ratio",
+      "effect": {
+        "day2_transfer_medians": [
+          0.269,
+          0.234,
+          0.1,
+          0.15
+        ],
+        "between_group_H": 2.109,
+        "between_group_df": 3,
+        "p": "not significant"
+      },
+      "uncertainty": {
+        "CI": null
+      },
+      "confounders": [
+        "all groups received contingent feedback",
+        "very small cells",
+        "no reward in transfer",
+        "training and transfer not independently randomized",
+        "no delayed feedback-free follow-up"
+      ],
+      "finding": "All groups showed positive day-two transfer versus zero; no between-group transfer difference, and no evidence that monetary reward advantage survived transfer. Nonsignificance is not equivalence."
+    },
+    {
+      "citation": "Weiss et al.",
+      "date": "2022-01-31",
+      "doi": "10.1038/s41598-022-05675-0",
+      "pmid": "35102203",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8803939/",
+      "publisher_url": "https://www.nature.com/articles/s41598-022-05675-0",
+      "access": "full PMC methods and results plus publisher data availability",
+      "type": "controlled_human_randomized_with_initial_allocation_exception",
+      "species": "human",
+      "n": 40,
+      "groups": {
+        "real": 20,
+        "yoked": 20
+      },
+      "measurement": "baseline-normalized DLPFC-striatum Fisher-z functional connectivity",
+      "unit": "Fisher z; Hedges g standardized",
+      "effect": {
+        "last_feedback": {
+          "g": 0.5206,
+          "t": 1.5469,
+          "df": 33,
+          "p_one_sided": 0.0657
+        },
+        "day3_transfer": {
+          "g": 0.4199,
+          "t": 1.2275,
+          "df": 32,
+          "p_one_sided": 0.1143
+        }
+      },
+      "uncertainty": {
+        "numerical_CI": null,
+        "reported_CI_level": 0.9
+      },
+      "confounders": [
+        "first three assigned deliberately to real arm",
+        "motion-related missing runs",
+        "online respiration associations despite correction",
+        "limited power",
+        "fixed run order; immediate transfer"
+      ],
+      "finding": "Preregistered group contrasts did not reach criterion; day-three transfer likewise did not. Null does not prove no learning."
+    }
+  ],
+  "new_evidence_count": {
+    "distinct_publications": 3,
+    "primary_human_cohorts": 3,
+    "new_selective_control_trials": 0,
+    "delayed_no_booster_retention_trials": 0
+  },
+  "dataset_access": [
+    {
+      "url": "https://osf.io/znrbk/",
+      "status": "publisher reports available; direct access failed"
+    },
+    {
+      "url": "https://www.nemar.org/dataset/on002336",
+      "id": "OpenNeuro ds002336",
+      "n": 10,
+      "status": "metadata only",
+      "limitations": "same-day pre/post; three feedback modalities; not full randomized delayed factorial"
+    },
+    {
+      "url": "https://www.nemar.org/dataset/on002338",
+      "id": "OpenNeuro ds002338",
+      "n": 16,
+      "status": "metadata only",
+      "limitations": "randomized display dimensions; no established delayed no-feedback factorial"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "T",
+        "type": "prior training assignment"
+      },
+      {
+        "id": "u",
+        "type": "instruction/intent"
+      },
+      {
+        "id": "v",
+        "type": "external feedback availability and information"
+      },
+      {
+        "id": "k",
+        "type": "latent retained ability hypothesis"
+      },
+      {
+        "id": "g",
+        "type": "expression gain hypothesis"
+      },
+      {
+        "id": "l",
+        "type": "online acquisition hypothesis"
+      },
+      {
+        "id": "w",
+        "type": "nuisance/arousal/vascular"
+      },
+      {
+        "id": "y",
+        "type": "BOLD target score"
+      }
+    ],
+    "edges": [
+      {
+        "from": "T",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": "hypothesis; Auer training bundle supports expression not latent storage",
+        "conditions": "matched prior training controls required"
+      },
+      {
+        "from": "u",
+        "to": "y",
+        "sign": "positive target score",
+        "evidence": "Sepulveda transfer contrasts",
+        "conditions": "imagery, no display; no feedback-naive comparison"
+      },
+      {
+        "from": "v",
+        "to": "g",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "k",
+        "to": "y",
+        "sign": "nonnegative by model assumption",
+        "evidence": "mathematical"
+      },
+      {
+        "from": "g",
+        "to": "y",
+        "sign": "nonnegative by model assumption",
+        "evidence": "mathematical"
+      },
+      {
+        "from": "l",
+        "to": "y",
+        "sign": "nonnegative by model assumption",
+        "evidence": "mathematical"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "Weiss physiological artifact analysis",
+        "conditions": "BOLD connectivity"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(k,ell,g,p), retained component, online acquisition, expression gain, physiological state",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dk/dt=-lambda*k, dell/dt=f(v,u,p,w), dg/dt=f_g(v,u,p,w), dp/dt=f_p(x,u,v,w)",
+    "measurement": "y=H(x,u,v)+epsilon; generic H includes nuisance; for fixed randomized cells score contrast r=g*k+ell+b",
+    "parameters": "not fitted; nonnegative k and g, g<=1, bounded additive b and online increment are assumptions"
+  },
+  "control_assessment": {
+    "measurability": "BOLD proxy measured; direct neural mechanism not measured",
+    "modulation": "supported contextually",
+    "causal_effect": "Auer training-bundle comparison limited; Weiss preregistered null; Sepulveda randomized instruction/reward but all feedback",
+    "selective_control": "not established independently of imagery/vascular effects",
+    "bidirectional": "not established; switching hand targets is not independent bidirectional absolute control",
+    "retention_without_feedback": "immediate transfer only; delayed no-booster null evidence",
+    "generalization": "unresolved"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0030",
+    "type": "conditional identifiability bound and constructed counterexample; elementary inequalities, no novelty claim",
+    "estimand": "For prior training T, current instruction U and feedback V, let r_v=[E(Y|T=1,U=1,V=v)-E(Y|T=1,U=0,V=v)]-[E(Y|T=0,U=1,V=v)-E(Y|T=0,U=0,V=v)]. Under independent assignment, complete observations, no interference, matched cue and fixed score, this is the training-by-instruction contrast at fixed feedback. It is not automatically a neural storage measure.",
+    "assumptions": "Scalar decomposition r_v=g_v*k+ell_v+b_v, k>=0, 0<=g_v<=1; |b_v|<=B_v, 0<=ell_v<=L_v, with L_0=0 only if no online acquisition is independently justified. Bounds apply to the contrast, not individual sensor noise. A pre-information probe has L_pre=0 only if no informative feedback or other new learning can occur; cue/expectancy nuisance still bounded independently.",
+    "derivation": "r_v<=k+L_v+B_v implies k>=max(0,max_v(r_v-L_v-B_v)). If g_v>=gmin>0 and ell_v>=0, r_v>=gmin*k-B_v implies k<=(r_v+B_v)/gmin. With unconstrained gate zero, no finite upper bound follows. With independent joint confidence intervals replace observed r by lower/upper endpoints and propagate simultaneous coverage.",
+    "counterexample": "For any instruction U, let sham baseline score be 0; trained score r0=0 without feedback and r1=1 with feedback for U=1; U=0 gives 0. World A k=1,g0=0,g1=1,ell=0; world B k=0,ell0=0,ell1=1. All eight factorial cell means identical, latent stored component differs. First pre-informative response with unchanged gate and nuisance separates these ideal worlds, but a zero probe cannot distinguish absent storage from closed gate. A positive probe certifies prior-training-dependent expression only conditional on independent nuisance and acquisition bounds, not specific storage substrate.",
+    "falsification": "Independently pre-specified bounds contradicted by held-out matched-cue/negative-control measurements or an empty joint interval reject model/calibration. Need delayed, randomized matched training arms, feedback/instruction factorial, no-booster probe before new informative feedback; do not treat nonsignificant transfer as storage loss.",
+    "computation": {
+      "language": "JavaScript integer grid",
+      "code": "function scan(){let n=0,lateViolation=0,earlyViolation=0,latePositive=0,earlyPositive=0,earlyOnly=0,lateZeroEarlyPositive=0;const witnesses=new Map();for(let k=0;k<=4;k++)for(let g0=0;g0<=4;g0++)for(let g1=0;g1<=4;g1++)for(let l=0;l<=4;l++)for(let e0=-1;e0<=1;e0++)for(let e1=-1;e1<=1;e1++){const r0=g0*k+e0,r1=g1*k+l+e1,pre=g1*k+e1;const late=Math.max(0,r0-1,r1-5),early=Math.max(late,pre-1);n++;if(late>4*k)lateViolation++;if(early>4*k)earlyViolation++;if(late>0)latePositive++;if(early>0)earlyPositive++;if(early>0&&late===0)earlyOnly++;if(r0===0&&r1===4&&e0===0&&e1===0&&!witnesses.has(k))witnesses.set(k,{k,g0,g1,l,pre});}return {n,lateViolation,earlyViolation,latePositive,earlyPositive,earlyOnly,observationally_equivalent_witnesses:[...witnesses.values()],scaling:\"all readouts in quarters; k integer; gates g/4; online increment l/4; nuisance +/-1/4\"}}",
+      "output": {
+        "n": 5625,
+        "lateViolation": 0,
+        "earlyViolation": 0,
+        "latePositive": 3890,
+        "earlyPositive": 4150,
+        "earlyOnly": 260,
+        "observationally_equivalent_witnesses": [
+          {
+            "k": 0,
+            "g0": 0,
+            "g1": 0,
+            "l": 4,
+            "pre": 0
+          },
+          {
+            "k": 1,
+            "g0": 0,
+            "g1": 0,
+            "l": 4,
+            "pre": 0
+          },
+          {
+            "k": 2,
+            "g0": 0,
+            "g1": 0,
+            "l": 4,
+            "pre": 0
+          },
+          {
+            "k": 3,
+            "g0": 0,
+            "g1": 0,
+            "l": 4,
+            "pre": 0
+          },
+          {
+            "k": 4,
+            "g0": 0,
+            "g1": 0,
+            "l": 4,
+            "pre": 0
+          }
+        ],
+        "scaling": "all readouts in quarters; k integer; gates g/4; online increment l/4; nuisance +/-1/4"
+      }
+    }
+  },
+  "red_team": [
+    "No new human experiment or raw waveform analysis; metadata only for datasets.",
+    "Auer untrained comparator cannot separate imagery rehearsal and feedback-specific learning; postassignment exclusion.",
+    "Sepulveda n=5/cell; training-only feedback, no feedback-naive arm, and no independent delayed test.",
+    "Weiss initial assignment exception, respiratory artifacts, and missing runs; null not equivalence.",
+    "Common arousal and cue expectancy can create positive factorial contrasts; no independent physiological nuisance/gate bounds.",
+    "BOLD hemodynamic lag can mix pre/post information; use only independently justified temporal measurement windows in future data analysis.",
+    "Publication bias not quantified; historical DOI/PMID pairing audit remains open. No personal data or copyrighted full text copied. Clinical research requires expert supervision."
+  ],
+  "negative_null_findings": [
+    "No new delayed no-booster randomized retention evidence.",
+    "Weiss preregistered and transfer contrasts not significant.",
+    "Sepulveda group transfer advantage not demonstrated; cannot infer equivalence.",
+    "Even full factorial endpoint means cannot distinguish gated retained skill from new feedback-mediated acquisition without additional restrictions."
+  ],
+  "new_frontier": "F03b",
+  "next_question": "Can information-free matched cue probes and first-response timing isolate prior-training-dependent expression from online acquisition in delayed no-feedback designs, given BOLD delay and expectancy confounding? Search EEG trial-level feedback onset and randomized cue reactivation datasets.",
+  "decisions": [
+    "Prioritized three distinct neurofeedback cohorts, immediate transfer positive and null rather than more generic sensor simulation.",
+    "Used scalar nonnegative retained contribution and synthetic quarter-grid; this is not a physiological calibration.",
+    "Target scheduled-slot path checked absent; directory listing unsupported; branch comparison since prior research commit showed only checkpoint. Alternative named duplicate cannot be ruled out."
+  ]
+}
