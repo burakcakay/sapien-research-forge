@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-051",
-  "last_path": "BKM/runs/20261206T061121Z-BKM-051.json",
-  "last_commit": "20be1e48acaa94e88b7d547a6c47840cdac9b333",
+  "last_run": "BKM-052",
+  "last_path": "BKM/runs/20261206T071121Z-BKM-052.json",
+  "last_commit": "ecc6cb55b25a11b319a8ebf18384996f30b3bcb6",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -233,9 +233,14 @@
     "10.1109/TNSRE.2018.2836859",
     "10.1113/JP287913",
     "10.1088/1741-2560/13/2/026027",
-    "10.1093/biomtc/ujad028"
+    "10.1093/biomtc/ujad028",
+    "10.1152/jn.00103.2016",
+    "10.1152/jn.90920.2008",
+    "10.1038/s41592-024-02440-1",
+    "10.7554/eLife.61834",
+    "10.7554/eLife.55167"
   ],
-  "next_frontier": "F03x",
+  "next_frontier": "F03y",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -344,7 +349,9 @@
     "F03v: interval-valued latent full-path scores imply p_L<=p_true<=p_U; reject only upper p, with joint containment error added to nominal alpha. Shared blind spots and unknown roster can make bounds vacuous. No empirical score containment calibrated.",
     "Preserve Kleine low-force completeness, Holobar conditional matched agreement, Yavuz high-force iEMG limit, Hug same-decomposition reliability and reused recordings; Arteaga shared benchmark 106/135 matched, 96 high agreement, reported 30 misses versus implied 29; 47 extra not false positives by default. Farina/Enoka critique not empirical study. Figshare 13695937 metadata only; direct access failed. No new selective autonomic control or raw human analysis.",
     "F03w: given globally consistent true-positive roster identities, pairwise overlaps bound triple overlap exactly. A finite population cap or independently certified conditional rescue lower bound is needed for all-zero mass; nested third detector adds no rescue. Pairwise identities may be inconsistent; carry joint matching constraints forward.",
-    "Preserve Chen 22/84 selected, 34/171 conditional reference fraction, no third-only detections under consistent matching; Grison pilot1 n=2 and RoA p=.08; Negro matched-only abstract; Aleshin identifying-assumption warning. NEMAR nm000165 tree metadata and EDF pointer files only, manifest inaccessible; no paired raw analysis or physiological rescue bound."
+    "Preserve Chen 22/84 selected, 34/171 conditional reference fraction, no third-only detections under consistent matching; Grison pilot1 n=2 and RoA p=.08; Negro matched-only abstract; Aleshin identifying-assumption warning. NEMAR nm000165 tree metadata and EDF pointer files only, manifest inaccessible; no paired raw analysis or physiological rescue bound.",
+    "F03x: exact global identity cover bounds conditional on jointly valid candidate groups, one detection per list and no false positives; independent pairwise optimum sum can be infeasible. Carry all feasible partitions, calibrate false merges/misses, handle splits and shared blind spots.",
+    "Preserve Neto 11 rats/23 cells and correction pending; Dickey 3 macaques/39% day15 continuity; van Beest 25 mice/1350 sessions, 25.2% quality-selected, 42% consecutive-day match, acute 1.9% not absolute ground truth; Buccino 33/2031 six-way agreement; Magland reused Neto and unmatched-unit omission. DANDI asset API and Figshare access failed; no raw analysis or new human control evidence."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -567,17 +574,22 @@
     "29877840",
     "40096591",
     "26924829",
-    "38456546"
+    "38456546",
+    "27306671",
+    "19535480",
+    "39333269",
+    "33170122",
+    "32427564"
   ],
-  "next_question": "Can a globally consistent multi-list identity assignment be certified from spike-time and waveform intervals, with independently bounded false-positive and missed-detection rates? Prioritize small downloadable paired datasets and compare exact hypergraph matching bounds against pairwise greedy matching; when no true roster exists, separately calibrate conditional rescue via independent reference sampling rather than assuming positive rescue for nested detectors.",
+  "next_question": "Can independent paired labels and held-out acquisition blocks calibrate joint identity-candidate coverage and false-merge budgets without conditioning on successful matches? Propagate all feasible identity partitions into BKM path and rescue bounds, compare unique certificates with ambiguity, and seek downloadable human motor-unit spike labels rather than extrapolating animal accuracy.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "mathematical_id": "BKM-M0052",
-    "tables": 12870,
-    "margin_configs": 6105,
-    "mismatches": 0,
-    "raw_human_analysis": false
+    "new_dois": 5,
+    "new_pmids": 5,
+    "mathematical_id": "BKM-M0053",
+    "synthetic_graphs": 4096,
+    "independent_solver_mismatches": 0,
+    "raw_human_analysis": false,
+    "raw_animal_analysis": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
