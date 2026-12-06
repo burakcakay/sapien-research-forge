@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-049",
-  "last_path": "BKM/runs/20261206T041121Z-BKM-049.json",
-  "last_commit": "a145a0107f3736667a21b5ed25296155693243cf",
+  "last_run": "BKM-050",
+  "last_path": "BKM/runs/20261206T051121Z-BKM-050.json",
+  "last_commit": "918445112c3171139d6b8f1e4adc751882c5a4db",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -223,9 +223,15 @@
     "10.1016/j.jelekin.2026.103231",
     "10.3390/sports14070305",
     "10.1038/s41597-023-02114-1",
-    "10.1016/j.jmva.2021.104879"
+    "10.1016/j.jmva.2021.104879",
+    "10.1016/j.jelekin.2007.01.010",
+    "10.1109/TNSRE.2010.2041593",
+    "10.1113/JP270635",
+    "10.1016/j.jelekin.2021.102548",
+    "10.3390/s26175539",
+    "10.1152/jn.00855.2010"
   ],
-  "next_frontier": "F03v",
+  "next_frontier": "F03w",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -330,7 +336,9 @@
     "F03t: time-expanded threshold drift is exact difference-constraint feasibility only with calibrated positive margins and finite latent completion budgets. 00->10->01 needs d>=m+g/2 without hidden steps; fixed-threshold hidden 11 can restore feasibility. No independent physiological d,g,m,E,J yet.",
     "Preserve Gorassini short-interval proxy change and longer-interval null; Romaiguere fluctuating thresholds; Holobar spike-level not path-level accuracy; Beausejour high-force selection sensitivity; Darendeli context dependence, 54/60 blocks and MVC normalization/smoothing confounds. Figshare 32509461 link only; no raw analysis or new selective autonomic retention.",
     "F03u: use frozen nested reachability score with all-assigned subject-level exchangeable reference blocks; rank rejection is reference atypicality, not physical actuator proof. Missing calibration infinity is conservative, test missing abstains; avoid within-subject pseudoreplication and independently calibrate physical budgets.",
-    "Preserve Marcos-Frutos 66–78% tracking loss, 17 enrolled/one without units, higher-yield trial selection and lower unit-level reliability; Sahinis ~30% tracked; Martinez-Valdes 16–21% across three sessions. Bradford OSF 9S3U6 inaccessible; NEMAR one-subject metadata only. No raw analysis or independent physiological bounds."
+    "Preserve Marcos-Frutos 66–78% tracking loss, 17 enrolled/one without units, higher-yield trial selection and lower unit-level reliability; Sahinis ~30% tracked; Martinez-Valdes 16–21% across three sessions. Bradford OSF 9S3U6 inaccessible; NEMAR one-subject metadata only. No raw analysis or independent physiological bounds.",
+    "F03v: interval-valued latent full-path scores imply p_L<=p_true<=p_U; reject only upper p, with joint containment error added to nominal alpha. Shared blind spots and unknown roster can make bounds vacuous. No empirical score containment calibrated.",
+    "Preserve Kleine low-force completeness, Holobar conditional matched agreement, Yavuz high-force iEMG limit, Hug same-decomposition reliability and reused recordings; Arteaga shared benchmark 106/135 matched, 96 high agreement, reported 30 misses versus implied 29; 47 extra not false positives by default. Farina/Enoka critique not empirical study. Figshare 13695937 metadata only; direct access failed. No new selective autonomic control or raw human analysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -543,16 +551,23 @@
     "28032343",
     "43085280",
     "42506848",
-    "37414829"
+    "37414829",
+    "17363274",
+    "20144921",
+    "26115007",
+    "33838590",
+    "42740158",
+    "21304161"
   ],
-  "next_question": "Can partially verified identity and time-aligned intramuscular/surface motor-unit recordings produce a conservative full-path error score including missing and untracked units, and can independent matched subjects validate transport to novel tasks? If no reference labels are available, derive partial-identification bounds on null scores rather than imputing a single true path.",
+  "next_question": "Can independently validated physical reference channels and a bounded roster construct admissible identity/time matchings without postselecting jointly detected units? Prioritize an accessible paired spike-train dataset, report matching ambiguity and worst-case path score using assignment optimization; if inaccessible, test identifiability with three detectors and explicitly bounded shared blindness.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 4,
-    "mathematical_id": "BKM-M0050",
-    "synthetic_rank_labels": 20,
-    "pseudoreplication_ranks": 6,
-    "raw_human_analysis": false
+    "new_dois": 6,
+    "new_pmids": 6,
+    "mathematical_id": "BKM-M0051",
+    "interval_configurations": 1296,
+    "score_completions": 10000,
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
