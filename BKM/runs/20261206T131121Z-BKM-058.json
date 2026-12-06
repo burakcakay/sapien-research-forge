@@ -1,0 +1,458 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-058",
+  "utc_slot": "2026-12-06T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-057",
+    "path": "BKM/runs/20261206T121121Z-BKM-057.json",
+    "commit": "2ffce2a3fe95e103e54da1eaa3d545eafb3c426f"
+  },
+  "frontier": "F04a",
+  "question": "Can the observed plasma joint decrease and common-mode contrast survive a calendar-wave and randomization-cluster-aware analysis of the assay-eligible population, with independent assay and plasma-volume calibration, neutral comparator and an explicit missingness policy? Seek protocol and cluster identifiers, independent replication of biochemical outcomes, and delayed assessments; if unavailable retain partial identification and null.",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "Wiley",
+    "Springer Nature",
+    "JAMA Network",
+    "PMC",
+    "GitHub OpenNeuro mirror",
+    "ClinicalTrials.gov landing page only"
+  ],
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.dadm.2019.02.002",
+      "pmid": "30984815",
+      "date": "2019-04-02",
+      "author": "Rozga et al.",
+      "url": "https://alz-journals.onlinelibrary.wiley.com/doi/10.1016/j.dadm.2019.02.002",
+      "type": "human specimen handling experiment",
+      "species": "human ex vivo plasma",
+      "access": "publisher methods/results and PubMed abstract; supplement not read",
+      "n": null,
+      "comparator": "same specimen under alternative processing conditions; 30-minute reference for whole-blood delay",
+      "measurement": "Elecsys Aβ40/Aβ42/tTau",
+      "unit": "percent recovery change",
+      "effect": {
+        "ab_delay_2h_percent": [
+          -5,
+          -4
+        ],
+        "ab_delay_6h_percent": [
+          -10,
+          -8
+        ],
+        "half_filled_ttau_percent": [
+          -14,
+          -12
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "assay platform specific",
+        "manufacturer-funded",
+        "descriptive, no formal testing",
+        "per-experiment n not recovered"
+      ],
+      "negative": "Tube material and up to three freeze-thaw cycles had no marked Aβ effect in this setup; ratio can remain relatively stable even when absolute levels change."
+    },
+    {
+      "doi": "10.1186/s13195-024-01503-x",
+      "pmid": "38909218",
+      "date": "2024-06-22",
+      "author": "Orduna Dolado et al.",
+      "url": "https://link.springer.com/article/10.1186/s13195-024-01503-x",
+      "type": "paired human sampling study",
+      "species": "human",
+      "access": "publisher full text methods/results; PubMed abstract",
+      "n": 38,
+      "comparator": "morning vs evening within individual; 18 amyloid positive,20 negative",
+      "measurement": "plasma Aβ42/Aβ40, pTau variants, NfL, GFAP and CSF biomarkers",
+      "unit": "percent",
+      "effect": {
+        "plasma_ab42": 4.8,
+        "plasma_ab40": 4.2,
+        "plasma_ratio": 0.7
+      },
+      "uncertainty": {
+        "plasma_ab42_ci95": [
+          2.7,
+          6.7
+        ],
+        "plasma_ab40_ci95": [
+          2.2,
+          6.3
+        ],
+        "plasma_ratio_ci95": [
+          -0.7,
+          1.1
+        ],
+        "ratio_adjusted_p": 1
+      },
+      "confounders": [
+        "time of day not an isolated causal mechanism",
+        "mostly cognitively unimpaired older sample",
+        "different assay/context from Min"
+      ],
+      "negative": "No significant plasma ratio, pTau, NfL or GFAP morning-evening differences; cannot assert stable invariant controls."
+    },
+    {
+      "doi": "10.1001/archneurol.2012.18107",
+      "pmid": "23229043",
+      "date": "2012-12",
+      "author": "Huang et al.",
+      "url": "https://jamanetwork.com/journals/jamaneurology/fullarticle/1475602",
+      "type": "repeated human sampling",
+      "species": "human",
+      "access": "publisher methods/results and abstract",
+      "n": 30,
+      "comparator": "10 younger controls,8 older amyloid negative,12 older amyloid positive",
+      "measurement": "paired plasma and CSF Aβ40/Aβ42, Luminex",
+      "unit": "percent and correlation",
+      "effect": {
+        "older_vs_younger_plasma_percent": "greater than 30",
+        "age_ab40_r": 0.71,
+        "age_ab42_r": 0.4
+      },
+      "uncertainty": {
+        "older_vs_younger_p": "<0.01",
+        "age_ab40_p": "<0.01",
+        "age_ab42_p": 0.03,
+        "duplicate_cv_ab40_percent": 5.8,
+        "duplicate_cv_ab42_percent": 3.8
+      },
+      "confounders": [
+        "small observational groups",
+        "amyloid classification mixed PET and CSF",
+        "age/genotype",
+        "serial sampling context"
+      ],
+      "negative": "No significant plasma-CSF Aβ correlation; lack of correlation is not equivalence or proof of no transport."
+    }
+  ],
+  "new_evidence_count": 3,
+  "independence": "Three distinct primary studies from separate groups/settings; participant overlap not independently audited. None replicates HRV biofeedback intervention. Min and Yoo protocol revisited, not new sources.",
+  "dataset_access": {
+    "dataset": "ds003823",
+    "url": "https://github.com/OpenNeuroDatasets/ds003823/tree/f88b2678e5944df96bb34aa19f967ce38b44b2f3",
+    "files": [
+      {
+        "path": "participants.tsv",
+        "sha": "3e0c7ac2c6d7f6ef5ac1c15cb82c835acedae2ad"
+      },
+      {
+        "path": "phenotype/plasma_ab_tau_summary.tsv",
+        "sha": "4c63b22b4d79b181acd64a7792f7098d9189b764"
+      },
+      {
+        "path": "phenotype/Demographics.tsv",
+        "sha": "5694c668439c6535569455c7eb070507ba3ab3b3"
+      }
+    ],
+    "type": "public processed human assays; reused same cohort, aggregate output only",
+    "limitations": "No allocation cluster/wave, independent eligibility, plasma volume, assay replicates, or processing timestamps in inspected summary headers. ClinicalTrials.gov page did not expose protocol details. Yoo 2023 describes group assignment within waves with balancing across waves: small groups of 3-6, waves ~20, age-specific; individual permutation invalid. Min reports duplicate mean CV 6.33/4.55/8.81/6.01% for Aβ42/Aβ40/tTau/pTau181 respectively, not deterministic error bounds. Original Min ratio and age-specific tau results already reported, this is distinct log-contrast reanalysis.",
+    "protocol_urls": [
+      "https://doi.org/10.1038/s41597-023-02396-5",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998394/",
+      "https://clinicaltrials.gov/study/NCT03458910"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "assigned training",
+      "voluntary policy u",
+      "feedback v",
+      "autonomic activity",
+      "protein production",
+      "peripheral clearance",
+      "brain transport",
+      "plasma volume",
+      "plasma protein mass",
+      "assay recovery",
+      "observed concentration",
+      "calendar and handling"
+    ],
+    "edges": [
+      {
+        "from": "assigned training",
+        "to": "voluntary policy u",
+        "sign": "context dependent",
+        "evidence": "Min intervention bundle"
+      },
+      {
+        "from": "voluntary policy u",
+        "to": "autonomic activity",
+        "sign": "context dependent",
+        "evidence": "Min HRV proxy"
+      },
+      {
+        "from": "autonomic activity",
+        "to": "protein production",
+        "sign": null,
+        "evidence": "hypothesis; mediator not identified"
+      },
+      {
+        "from": "protein production",
+        "to": "plasma protein mass",
+        "sign": "+",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "peripheral clearance",
+        "to": "plasma protein mass",
+        "sign": "-",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "brain transport",
+        "to": "plasma protein mass",
+        "sign": null,
+        "evidence": "net direction unknown"
+      },
+      {
+        "from": "plasma protein mass",
+        "to": "observed concentration",
+        "sign": "+",
+        "evidence": "definition conditional on volume"
+      },
+      {
+        "from": "plasma volume",
+        "to": "observed concentration",
+        "sign": "-",
+        "evidence": "definition conditional on mass"
+      },
+      {
+        "from": "calendar and handling",
+        "to": "assay recovery",
+        "sign": null,
+        "evidence": "Rozga; time-of-day also biological"
+      },
+      {
+        "from": "assay recovery",
+        "to": "observed concentration",
+        "sign": "+",
+        "evidence": "multiplicative model"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dM_j/dt=P_j(x,u,v,w;theta)+J_j(x,u,v,w;theta)-k_j(x,u,v,w;theta) M_j; dV/dt=F_V(x,u,v,w;theta); x=(M,V,latent physiology)",
+    "measurement": "y_j=a_j(t) M_j/V+epsilon_j",
+    "variables": {
+      "u": "voluntary behavior",
+      "v": "external feedback",
+      "w": "disturbance including time, handling, arousal",
+      "theta": "unknown mechanism parameters"
+    },
+    "units": "M mass, V volume, y concentration; k inverse time; J net transport"
+  },
+  "control_assessment": {
+    "measurability": "paired plasma concentrations; not mass/flux",
+    "modulation": "prior Min randomized bundle; new descriptive analyte contrast",
+    "causal_effect": "no new cluster-corrected estimate",
+    "selectivity": "not identified",
+    "bidirectionality": "not isolated from distinct assigned behavior bundles",
+    "retention_without_feedback": "not measured",
+    "generalization": "both age strata descriptively similar Aβ direction; no independent replication"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0059",
+    "type": "standard minimax interval geometry applied to four-analyte real data; no novel theorem claim",
+    "assumptions": [
+      "positive concentrations, same complete cases per analyte within each age/arm",
+      "common multiplicative shift identical across analytes in log coordinates; residual includes all analyte-specific biological and measurement effects",
+      "descriptive contrast, no inference or independent error bound"
+    ],
+    "derivation": "Let d_j = difference between arm mean log(post/pre) for analyte j, d_j=c+r_j. For any real c, max_j |d_j-c| >= (max d-min d)/2 by triangle inequality on extremes. Midrange c=(max d+min d)/2 attains equality. Thus if a jointly calibrated uniform bound B on non-common effects plus sampling uncertainty is smaller than half-range, pure common-scale-plus-bounded-error is incompatible. Without B no causal rejection. If each residual is in [-B_j,B_j], admissible c is intersection of [d_j-B_j,d_j+B_j]. Tau cannot serve as inert anchor: it may itself respond. Mass balance: for any positive trajectory M and chosen k, P+J=dM/dt+kM; endpoints cannot separate production, clearance, transport or volume.",
+    "falsification": "Predeclare matched cohort and contrast, independently bound joint analyte-specific handling/assay deviations and sampling uncertainty with cluster-aware design, obtain volume/turnover markers; reject common-only explanation only if intervals do not intersect. Distinguish this from rejecting shared biological mechanisms.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript float64",
+      "method": "pinned data join; four positive paired assays; within-age and pooled contrasts, equal age standardization, analytic minimax residual floor; no p-value or participant-level exports",
+      "code": "function analyze(roster,plasma){\n const parse=s=>{let [h,...l]=s.trimEnd().split(/\\r?\\n/);h=h.split(\"\\t\");return l.map(x=>{let v=x.split(\"\\t\");if(v.length!==h.length)throw Error(\"width\");return Object.fromEntries(h.map((k,i)=>[k,v[i]]))})};\n const r=parse(roster),p=parse(plasma),lookup=new Map(r.map(x=>[x.participant_id,x])),mean=a=>a.reduce((s,x)=>s+x,0)/a.length;\n if(lookup.size!==r.length||new Set(p.map(x=>x.participant_id)).size!==p.length)throw Error(\"duplicate\");\n for(const x of p){const z=lookup.get(x.participant_id);if(!z||z.age_group.toLowerCase()!==x.age_group.toLowerCase()||z.condition!==({\"1\":\"increase_HRV\",\"2\":\"decrease_HRV\"})[x.group]||z.BloodPlasma!==\"1\")throw Error(\"join\");}\n let out={roster:r.length,paired:p.length,age:{}};\n for(const age of [\"ya\",\"oa\",\"all\"]){let g=[];for(const group of [\"1\",\"2\"]){let a=p.filter(x=>x.group===group&&(age===\"all\"||x.age_group.toLowerCase()===age));if(!a.every(x=>[\"ab42\",\"ab40\",\"tau\",\"ptau\"].every(k=>[\"pre_\",\"post_\"].every(t=>Number.isFinite(+x[t+k])&&+x[t+k]>0))))throw Error(\"missing or nonpositive\");\n let rows=a.map(x=>{let l=k=>Math.log(+x[\"post_\"+k]/+x[\"pre_\"+k]);let A=(l(\"ab42\")+l(\"ab40\"))/2,T=l(\"tau\"),P=l(\"ptau\");return {ab42:l(\"ab42\"),ab40:l(\"ab40\"),A,T,P,AT:A-T,AP:A-P,ATP:A-(T+P)/2}});\n g.push({n:a.length,joint:a.filter(x=>+x.post_ab42<+x.pre_ab42&&+x.post_ab40<+x.pre_ab40).length,means:Object.fromEntries(Object.keys(rows[0]).map(k=>[k,mean(rows.map(x=>x[k]))]))});}\n let d=Object.fromEntries(Object.keys(g[0].means).map(k=>[k,g[0].means[k]-g[1].means[k]]));let v=[d.ab42,d.ab40,d.T,d.P],lo=Math.min(...v),hi=Math.max(...v);\n out.age[age]={groups:g,contrast:d,joint_diff:g[0].joint/g[0].n-g[1].joint/g[1].n,uniform_residual_floor:(hi-lo)/2,best_common_shift:(hi+lo)/2,exp_floor:Math.exp((hi-lo)/2)};}\n let d=Object.fromEntries(Object.keys(out.age.ya.contrast).map(k=>[k,(out.age.ya.contrast[k]+out.age.oa.contrast[k])/2]));out.equal_age_weight={contrast:d,joint_diff:(out.age.ya.joint_diff+out.age.oa.joint_diff)/2,uniform_residual_floor:(Math.max(d.ab42,d.ab40,d.T,d.P)-Math.min(d.ab42,d.ab40,d.T,d.P))/2};\n return out;\n}",
+      "results": {
+        "roster": 193,
+        "paired": 108,
+        "age": {
+          "ya": {
+            "groups": [
+              {
+                "n": 30,
+                "joint": 19,
+                "means": {
+                  "ab42": -0.10748604572972353,
+                  "ab40": -0.10562250439435368,
+                  "A": -0.10655427506203861,
+                  "T": -0.1238871258233482,
+                  "P": 0.03859131610739729,
+                  "AT": 0.01733285076130959,
+                  "AP": -0.1451455911694359,
+                  "ATP": -0.06390637020406317
+                }
+              },
+              {
+                "n": 24,
+                "joint": 7,
+                "means": {
+                  "ab42": 0.12195627395191881,
+                  "ab40": 0.11292515479776473,
+                  "A": 0.11744071437484181,
+                  "T": 0.17284835708806767,
+                  "P": 0.0553225325838456,
+                  "AT": -0.05540764271322594,
+                  "AP": 0.06211818179099617,
+                  "ATP": 0.0033552695388851667
+                }
+              }
+            ],
+            "contrast": {
+              "ab42": -0.22944231968164236,
+              "ab40": -0.2185476591921184,
+              "A": -0.22399498943688043,
+              "T": -0.2967354829114159,
+              "P": -0.016731216476448305,
+              "AT": 0.07274049347453553,
+              "AP": -0.20726377296043208,
+              "ATP": -0.06726163974294834
+            },
+            "joint_diff": 0.3416666666666666,
+            "uniform_residual_floor": 0.14000213321748378,
+            "best_common_shift": -0.1567333496939321,
+            "exp_floor": 1.1502762526440233
+          },
+          "oa": {
+            "groups": [
+              {
+                "n": 27,
+                "joint": 15,
+                "means": {
+                  "ab42": -0.043658458552559835,
+                  "ab40": -0.06745029655904623,
+                  "A": -0.055554377555803024,
+                  "T": 0.05711691683075785,
+                  "P": 0.12069534127964009,
+                  "AT": -0.11267129438656089,
+                  "AP": -0.1762497188354432,
+                  "ATP": -0.14446050661100204
+                }
+              },
+              {
+                "n": 27,
+                "joint": 7,
+                "means": {
+                  "ab42": 0.08859130090518377,
+                  "ab40": 0.10360788397095856,
+                  "A": 0.09609959243807119,
+                  "T": 0.08138178560123509,
+                  "P": -0.15217761927636386,
+                  "AT": 0.014717806836836104,
+                  "AP": 0.24827721171443495,
+                  "ATP": 0.13149750927563555
+                }
+              }
+            ],
+            "contrast": {
+              "ab42": -0.13224975945774362,
+              "ab40": -0.1710581805300048,
+              "A": -0.1516539699938742,
+              "T": -0.02426486877047724,
+              "P": 0.27287296055600396,
+              "AT": -0.127389101223397,
+              "AP": -0.4245269305498781,
+              "ATP": -0.2759580158866376
+            },
+            "joint_diff": 0.29629629629629634,
+            "uniform_residual_floor": 0.22196557054300436,
+            "best_common_shift": 0.050907390012999584,
+            "exp_floor": 1.2485283909697353
+          },
+          "all": {
+            "groups": [
+              {
+                "n": 57,
+                "joint": 34,
+                "means": {
+                  "ab42": -0.07725192548790916,
+                  "ab40": -0.08754093226183964,
+                  "A": -0.08239642887487439,
+                  "T": -0.03814836877666637,
+                  "P": 0.07748269645214387,
+                  "AT": -0.04424806009820799,
+                  "AP": -0.15987912532701826,
+                  "ATP": -0.1020635927126131
+                }
+              },
+              {
+                "n": 51,
+                "joint": 14,
+                "means": {
+                  "ab42": 0.10429246469188261,
+                  "ab40": 0.10799248200710267,
+                  "A": 0.10614247334949264,
+                  "T": 0.1244248780656269,
+                  "P": -0.054530488989206455,
+                  "AT": -0.018282404716134272,
+                  "AP": 0.16067296233869907,
+                  "ATP": 0.07119527881128244
+                }
+              }
+            ],
+            "contrast": {
+              "ab42": -0.18154439017979176,
+              "ab40": -0.1955334142689423,
+              "A": -0.18853890222436703,
+              "T": -0.16257324684229327,
+              "P": 0.13201318544135032,
+              "AT": -0.025965655382073717,
+              "AP": -0.3205520876657173,
+              "ATP": -0.17325887152389555
+            },
+            "joint_diff": 0.32198142414860675,
+            "uniform_residual_floor": 0.16377329985514633,
+            "best_common_shift": -0.03176011441379599,
+            "exp_floor": 1.1779472440104923
+          }
+        },
+        "equal_age_weight": {
+          "contrast": {
+            "ab42": -0.18084603956969297,
+            "ab40": -0.1948029198610616,
+            "A": -0.1878244797153773,
+            "T": -0.16050017584094656,
+            "P": 0.12807087203977782,
+            "AT": -0.027324303874430737,
+            "AP": -0.3158953517551551,
+            "ATP": -0.17160982781479298
+          },
+          "joint_diff": 0.3189814814814815,
+          "uniform_residual_floor": 0.1614368959504197
+        }
+      }
+    }
+  },
+  "red_team": [
+    "post hoc analyte and age analysis; no independent cohort",
+    "selected paired samples not necessarily preassignment eligible",
+    "public BloodPlasma flag equals available rows, cannot define prospective eligibility",
+    "small-group randomization and balancing across waves; no cluster ID, do not permute people",
+    "common scaling insufficient as exact point model but analyte-specific assay effects, biological drift and sampling noise remain",
+    "pTau and tTau are not negative-control outcomes",
+    "no direct brain clearance or health benefit inference",
+    "no risky personal interventions"
+  ],
+  "negative_null_findings": [
+    "No new independent intervention replication or delayed feedback-free outcome.",
+    "Aβ contrast remains negative in both age strata descriptively, but Aβ minus tTau changes sign across age; anchor dependence invalidates simple correction.",
+    "Published Min overall Aβ ratio not significant; tTau/pTau age effects and ambiguous ratio mechanism already reported.",
+    "Rozga processing effects and Orduna time effects are not transferable numerical bounds.",
+    "Huang plasma-CSF correlation null; no direct central access inference.",
+    "No raw assay replicate reanalysis or cluster-valid confidence interval."
+  ],
+  "new_frontier": "F04b",
+  "next_question": "Can an independently calibrated blood-volume or assay reference (not tau assumed inert), plus simultaneous concentration and turnover measurements, separate changes in production, peripheral clearance and brain transport? Seek independent controlled human biochemical outcomes, assay-eligible calendar/cluster metadata and negative controls; if unavailable state nonidentifiability.",
+  "decisions": [
+    "Reused existing public processed cohort to test cross-analyte common-scale falsifier rather than another synthetic sweep.",
+    "Three new independent-study candidates address calibration, not intervention replication.",
+    "Preserve prior pending items and bibliography audit; no clinical advice."
+  ]
+}
