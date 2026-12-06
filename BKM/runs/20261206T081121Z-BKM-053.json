@@ -1,0 +1,418 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-053",
+  "utc_slot": "2026-12-06T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-052",
+    "path": "BKM/runs/20261206T071121Z-BKM-052.json",
+    "commit": "ecc6cb55b25a11b319a8ebf18384996f30b3bcb6"
+  },
+  "frontier": "F03y",
+  "question": "Can independent paired labels and held-out acquisition blocks calibrate joint identity-candidate coverage and false-merge budgets without conditioning on successful matches? Propagate all feasible identity partitions into BKM path and rescue bounds, compare unique certificates with ambiguity, and seek downloadable human motor-unit spike labels rather than extrapolating animal accuracy.",
+  "source_platforms": [
+    "PubMed",
+    "APS publisher indexed excerpts",
+    "ResearchGate author-posted article text",
+    "OpenAlex metadata",
+    "public GitHub repository directory",
+    "NLM dataset catalog",
+    "MUnitQuest website"
+  ],
+  "source_ledger": [
+    {
+      "id": "BKM-053-S1",
+      "authors": "Goodlich, Del Vecchio, Kavanagh",
+      "date": "2023-07-06",
+      "doi": "10.1152/japplphysiol.00271.2023",
+      "pmid": "37410901",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37410901/",
+      "additional_urls": [
+        "https://doi.org/10.1152/japplphysiol.00271.2023"
+      ],
+      "access": "PubMed abstract plus indexed publisher methods/results excerpts; not full-text audit",
+      "type": "controlled_human randomized counterbalanced crossover and measurement comparison",
+      "population": "healthy adults",
+      "n_enrolled": 11,
+      "n_analyzed": null,
+      "comparator": "placebo and pharmacological research condition; random pairings; within-session filter versus between-session waveform, confounded by timescale",
+      "measurement": "motor unit discharge reliability; ICC",
+      "unit": "dimensionless",
+      "effect_size": {
+        "physiological_ICC_10_70_percent_MVC": {
+          "filter": [
+            0.76,
+            0.86
+          ],
+          "waveform": [
+            0.78,
+            0.91
+          ]
+        },
+        "intervention_ICC_10_70_percent_MVC": {
+          "filter": [
+            0.73,
+            0.75
+          ],
+          "waveform": [
+            0.84,
+            0.85
+          ]
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "conditional on detected and accepted units",
+        "different time horizons for tracking methods",
+        "drug intervention changes biology but not independent identity ground truth",
+        "high intensity variability"
+      ],
+      "negative": "No clear tracking performance difference across methods in abstract; weakest reliability generally at higher intensity. ICC is not identity error or all-frame coverage."
+    },
+    {
+      "id": "BKM-053-S2",
+      "authors": "Yin, Chen, Meng, Zhu",
+      "date": "2025-05-20",
+      "doi": "10.1016/j.compbiomed.2025.110325",
+      "pmid": "40398264",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40398264/",
+      "access": "abstract only",
+      "type": "human paired multimodal measurement study",
+      "population": "able-bodied adults",
+      "n_enrolled": 10,
+      "n_analyzed": null,
+      "comparator": "electrical action-potential and ultrasound twitch-area tracking criteria across six isometric hand movement tasks; no sham required for measurement question",
+      "measurement": "detected/tracked motor units per reported aggregate",
+      "unit": "motor unit count",
+      "effect_size": {
+        "detected": {
+          "mean": 37,
+          "plus_minus": 17
+        },
+        "electrical": {
+          "mean": 20,
+          "plus_minus": 16
+        },
+        "mechanical": {
+          "mean": 2,
+          "plus_minus": 2
+        },
+        "both": {
+          "mean": 2,
+          "plus_minus": 1
+        }
+      },
+      "uncertainty": "abstract reports ± but does not specify dispersion definition; CIs and individual denominators unavailable",
+      "confounders": [
+        "ultrasound response visibility and field of view",
+        "mechanical output may overlap across units",
+        "shared EMG-derived timing/selection and separation vectors",
+        "aggregate counts do not establish identity errors"
+      ],
+      "negative": "Joint evidence available for much fewer units than electrical criterion alone; lack of mechanical confirmation not proof of incorrect electrical match."
+    },
+    {
+      "id": "BKM-053-S3",
+      "authors": "McManus, Liegey, Lowery",
+      "date": "2026-04-16",
+      "doi": "10.1088/1741-2552/ae5b26",
+      "pmid": "41927003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41927003/",
+      "additional_urls": [
+        "https://www.researchgate.net/publication/403472427_Multi-dimensional_characterization_and_tracking_of_motor_unit_action_potentials",
+        "https://openalex.org/works/W7148405245"
+      ],
+      "access": "abstract and author-posted HTML text of paper, selected methods/results/discussion/data availability inspected",
+      "type": "human-derived waveform benchmark and anatomically based simulation",
+      "population": "11 human volunteers; simulations based on anatomical MRI from two participants (overlap unknown)",
+      "n_enrolled": 11,
+      "n_analyzed": null,
+      "comparator": "multidimensional representation versus cross-correlation thresholds 0.7,0.8,0.9",
+      "measurement": "matching performance and F1",
+      "unit": "percent or dimensionless F1",
+      "effect_size": {
+        "reported_abstract_MD": {
+          "mean_percent": 89.8,
+          "plus_minus": 18.4
+        },
+        "reported_abstract_CC": {
+          "mean_percent": 73.3,
+          "plus_minus": 21
+        },
+        "relative_false_positive_rate_reduction_percent": 49.6,
+        "rotation_20deg_F1_MD": {
+          "mean": 0.84,
+          "plus_minus": 0.13
+        },
+        "rotation_20deg_F1_CC_07": {
+          "mean": 0.52,
+          "plus_minus": 0.15
+        },
+        "rotation_20deg_F1_CC_08": {
+          "mean": 0.42,
+          "plus_minus": 0.28
+        }
+      },
+      "uncertainty": "abstract p<0.001 comparisons; ± as reported; no independent subject-level coverage estimate. Abstract describes matching percentage, conclusion labels 89.8% F1; preserve metric wording ambiguity.",
+      "confounders": [
+        "highest-yield trials selected",
+        "trials with >10 units for duplicate benchmark",
+        "experimental benchmark partly constructed by duplication rather than independent physiological labels",
+        "actual cross-force identity ground truth absent",
+        "electrode displacement changes waveform"
+      ],
+      "negative": "Both methods degrade under simulated electrode displacement. Real longitudinal identification not independently verified."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 3,
+    "new_pmids": 3,
+    "empirical_human_including_benchmark": 3,
+    "independent_cohorts_verified": null,
+    "biological_claim": "Independent physical identity evidence is much sparser than electrical matching; matching metrics do not calibrate joint trajectory identity coverage."
+  },
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "candidates": [
+      {
+        "url": "https://github.com/simonavrillon/MUedit",
+        "status": "public repository directory fetched; code and manual listed, no paired ground truth spike file in root"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.24640944.v1",
+        "status": "MUdict README links data; actual file not accessed; identity labels from tracking not independent ground truth"
+      },
+      {
+        "url": "https://munitquest.github.io/data-challenge/",
+        "status": "challenge description accessed; future/open labeled datasets described; no dataset bytes accessed"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.21269130.v2",
+        "status": "NLM catalog metadata; processed paired spike trains, not independent physical identity labels; no file retrieved"
+      },
+      {
+        "url": "https://github.com/UCD-Neuromuscular-Systems-Research",
+        "status": "McManus paper data available upon request, model code repository indicated; no raw data acquired"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_motor_input"
+      },
+      {
+        "id": "x",
+        "type": "latent_motor_unit_activity"
+      },
+      {
+        "id": "theta",
+        "type": "relay_thresholds"
+      },
+      {
+        "id": "e",
+        "type": "electrical_proxy"
+      },
+      {
+        "id": "m",
+        "type": "mechanical_proxy"
+      },
+      {
+        "id": "g",
+        "type": "electrode_geometry"
+      },
+      {
+        "id": "pi",
+        "type": "identity_assignment"
+      },
+      {
+        "id": "o",
+        "type": "observed_path"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context_dependent",
+        "evidence": "S1,S2; skeletal motor task"
+      },
+      {
+        "from": "theta",
+        "to": "x",
+        "sign": "threshold_dependent",
+        "evidence": "model assumption inherited M0048"
+      },
+      {
+        "from": "x",
+        "to": "e",
+        "sign": "mixed",
+        "evidence": "S1-S3"
+      },
+      {
+        "from": "x",
+        "to": "m",
+        "sign": "context_dependent",
+        "evidence": "S2"
+      },
+      {
+        "from": "g",
+        "to": "e",
+        "sign": "mixed",
+        "evidence": "S3 simulated displacement"
+      },
+      {
+        "from": "e",
+        "to": "pi",
+        "sign": "not_monotone",
+        "evidence": "S1-S3"
+      },
+      {
+        "from": "m",
+        "to": "pi",
+        "sign": "not_monotone",
+        "evidence": "S2 conditional physical cross-check"
+      },
+      {
+        "from": "pi",
+        "to": "o",
+        "sign": "permutation",
+        "evidence": "mathematical model"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary input, v external feedback, w disturbances; relay discretization x_k=R_theta(x_{k-1},u_k)",
+    "measurement": "y=H(x)+epsilon; for labeled discrete output O_k=P_k x_k, P_k unknown allowed permutation; continuous EMG/ultrasound maps not assumed invertible",
+    "units": "synthetic binary states, threshold units arbitrary",
+    "limitations": "No physiology fit; no new intervention."
+  },
+  "control_assessment": {
+    "measurability": "partial, label uncertainty",
+    "modulation": "existing voluntary skeletal muscle evidence only",
+    "causal_effect": "no new control evidence; pharmacological comparator not voluntary intervention",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "unestablished across muscles/contexts"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0054",
+    "type": "conditional identity-robust relay feasibility and dynamic programming; known optimization principles applied to BKM, no novelty claim",
+    "assumptions": [
+      "two observed binary elements per frame, known reset 00, first post-reset frame anchored",
+      "fixed unknown strict thresholds alpha_i<beta_i; common scalar drive per transition, no amplitude/slew limits",
+      "no missed frames, false positive units, split units, or state bit errors; only whole-frame swap ambiguity",
+      "independent calibration must bound number K of frames whose observed binary vector changes under true identity assignment, not number of wrong pairs or spike errors",
+      "all per-frame swap combinations allowed after anchor (outer relaxation; true joint identity restrictions may be narrower)"
+    ],
+    "derivation": "For latent path x, define C(x,O)=sum_{k>=2}1[x_k != O_k], with x_k in {O_k,swap(O_k)} and first frame fixed. Let S_id(O)=min C over all paths realizable by one fixed-threshold scalar-drive relay. Reject specified null only if S_id>K. For each of 6 total orders of 4 thresholds satisfying alpha_i<beta_i, let T_order(a,b) hold iff every on threshold from prior state a precedes every off threshold. Set D_0(00)=0 and other states infinity; D_k(b)=1[b!=O_k]+min_{a:T_order(a,b)}D_{k-1}(a) for admissible b. Min over final states and orders equals S_id by induction and order feasibility. Ties between thresholds need not be modeled separately because any feasible finite strict comparison graph permits a strict total-order refinement. General robust rejection is forall admissible identity partitions, no compatible physiological path. A feasible relaxation only prevents rejection, not confirmation. If joint identity containment fails with probability <=delta and latent null rank test at alpha is valid, robust upper-p rejection has size <=alpha+delta (union bound; inherited M0051). For M0052 rescue bound with common independently valid s>0, true observed roster and third-only q both depend on partition P: N<=max_P [Nobs(P)+floor((1-s)*q(P)/s)] for all candidate partitions containing true P, treating q=h=0 as empty residual; do not use a single best-scoring P. No finite bound without rescue/cap.",
+    "falsification": "Use independently labeled held-out blocks, preserve unmatched detections and estimate probability of candidate exclusion/changed-frame budget violation jointly; reject proposed calibration if held-out violations exceed predeclared tolerance. Test whether anchor and full binary path capture are physically justified. Failure of simplified null not evidence of extra actuator.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function experiment(){\n const swap=b=>((b&1)<<1)|((b&2)>>1);\n const orders=[];function perm(a,p=[]){if(!a.length){if(p.indexOf(0)<p.indexOf(1)&&p.indexOf(2)<p.indexOf(3))orders.push(p);return;}for(let i=0;i<a.length;i++)perm(a.filter((_,j)=>j!==i),[...p,a[i]])}perm([0,1,2,3]);\n function allowed(order,a,b){let t=[(a&1)?0:1,(a&2)?2:3];return ![0,1].some(i=>[0,1].some(j=>(b>>i&1)&&!(b>>j&1)&&order.indexOf(t[i])>=order.indexOf(t[j])))}\n function graph(path){let edge=[[0,1],[2,3]],a=0;for(let b of path){let t=[(a&1)?0:1,(a&2)?2:3];for(let i=0;i<2;i++)for(let j=0;j<2;j++)if((b>>i&1)&&!(b>>j&1))edge.push([t[i],t[j]]);a=b}let seen=new Set();while(seen.size<4){let next=[0,1,2,3].find(v=>!seen.has(v)&&edge.every(([a,b])=>b!==v||seen.has(a)));if(next===undefined)return false;seen.add(next)}return true}\n function brute(path){let best=Infinity;for(let mask=0;mask<2**(path.length-1);mask++){let cost=0,lat=path.map((b,i)=>{if(i>0&&(mask>>(i-1)&1)&&swap(b)!==b){cost++;return swap(b)}return b});if(cost<best&&graph(lat))best=cost}return best}\n function dp(path){let best=Infinity;for(let order of orders){let d=[0,Infinity,Infinity,Infinity];for(let k=0;k<path.length;k++){let b=path[k],e=[Infinity,Infinity,Infinity,Infinity];for(let a=0;a<4;a++)for(let c of k===0?[b]:[b,swap(b)])if(allowed(order,a,c))e[c]=Math.min(e[c],d[a]+Number(c!==b));d=e}best=Math.min(best,...d)}return best}\n let rows=[];for(let h of [2,3,4,5,6]){let hist=Array(h+1).fill(0),mismatch=0;for(let i=0;i<4**h;i++){let p=Array.from({length:h},(_,k)=>(i>>(2*k))&3);let b=brute(p),d=dp(p);if(b!==d)mismatch++;if(!Number.isFinite(d))throw Error(\"unexpected infeasible\");hist[d]++}rows.push({h,paths:4**h,min_swap_hist:hist,mismatch})}return {orders:orders.length,rows,witness:{nominal:[0,1,2],min_swapped_frames:dp([1,2])}}}\nconsole.log(experiment());",
+      "method": "DP over six fixed threshold orders versus exhaustive swap masks plus independent acyclicity solver, all 4^h observed paths, h=2..6",
+      "results": {
+        "orders": 6,
+        "rows": [
+          {
+            "h": 2,
+            "paths": 16,
+            "min_swap_hist": [
+              14,
+              2,
+              0
+            ],
+            "mismatch": 0
+          },
+          {
+            "h": 3,
+            "paths": 64,
+            "min_swap_hist": [
+              48,
+              14,
+              2,
+              0
+            ],
+            "mismatch": 0
+          },
+          {
+            "h": 4,
+            "paths": 256,
+            "min_swap_hist": [
+              162,
+              78,
+              14,
+              2,
+              0
+            ],
+            "mismatch": 0
+          },
+          {
+            "h": 5,
+            "paths": 1024,
+            "min_swap_hist": [
+              538,
+              378,
+              88,
+              18,
+              2,
+              0
+            ],
+            "mismatch": 0
+          },
+          {
+            "h": 6,
+            "paths": 4096,
+            "min_swap_hist": [
+              1760,
+              1676,
+              522,
+              114,
+              22,
+              2,
+              0
+            ],
+            "mismatch": 0
+          }
+        ],
+        "witness": {
+          "nominal": [
+            0,
+            1,
+            2
+          ],
+          "min_swapped_frames": 1
+        }
+      },
+      "total_paths": 5456,
+      "raw_human_analysis": false
+    }
+  },
+  "red_team": [
+    "Common arousal and muscle mechanics can change both modalities; independent sensing not statistical independence.",
+    "High ICC or F1 among selected units cannot justify a deterministic whole-path swap budget.",
+    "Publication bias and cohort overlap not fully audited; no pooled estimates.",
+    "Frame swaps counted only when state differs; silent identity errors in equal-state frames unobserved; K cannot be estimated from these synthetic results.",
+    "Per-frame relaxation may allow impossible longitudinal identity permutations; conservative only for rejection when containment holds.",
+    "No physiological drift, hidden excursions or bit errors in this round's implemented solver; extensions must combine rather than assume away.",
+    "No clinical advice or risky self-experiment; literature, mathematical model and public metadata only."
+  ],
+  "negative_null_findings": [
+    "No independently labeled raw human trajectory acquired or analyzed.",
+    "No calibrated identity candidate coverage or changed-frame budget.",
+    "Yin low joint electrical/mechanical confirmation; not a false match rate.",
+    "McManus selected waveform benchmark and missing cross-force ground truth; both methods degrade with movement.",
+    "Goodlich lower high-intensity reliability; ICC not identity accuracy.",
+    "No new selective autonomic control, bidirectionality or feedback-free retention."
+  ],
+  "new_frontier": "F03z",
+  "next_question": "Can a prospective independent label challenge estimate joint candidate-set coverage and changed-frame budget across complete acquisition blocks, including silent swaps and missing/split units, rather than conditional matching F1? Seek actual small EMG-BIDS paired events.tsv files or independently labeled simulated benchmark; extend solver with explicit unassigned/split states only after obtaining an empirical validation target.",
+  "decisions": [
+    "Chose human multimodal validation and frame-swap sensitivity as a conservative finite relaxation.",
+    "No raw-data access; prioritized exact counterexample rather than assuming empirical rates.",
+    "Did not alter historical DOI/PMID audit flags."
+  ]
+}
