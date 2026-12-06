@@ -1,0 +1,393 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-060",
+  "utc_slot": "2026-12-06T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-059",
+    "last_path": "BKM/runs/20261206T141121Z-BKM-059.json",
+    "last_commit": "677fdb61079dfbbae53a6eae4244a3c3d7dc1cab",
+    "checkpoint_blob": "ac2ccc8e9c0b1d1f22a902536a83f4643a004fbd"
+  },
+  "frontier": "F04c",
+  "question": "Can source-specific molecular enrichment or independently measured net cerebral efflux, with simultaneous flow and compartment concentrations, resolve the transport ambiguity in actual behavioral-modulation studies? Search for existing controlled human datasets with time-resolved orthogonal measures and test parameter rank under noisy observations; do not assume invasive measures are appropriate outside supervised studies.",
+  "source_platforms": [
+    "PubMed",
+    "Wiley Journal of Physiology indexed excerpts",
+    "APS Journal of Neurophysiology indexed full text",
+    "Duke Scholars"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Rasmussen et al., Experimental Physiology",
+      "date": "2009-08-07",
+      "doi": "10.1113/expphysiol.2009.048512",
+      "pmid": "19666694",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19666694/",
+      "access": "abstract",
+      "type": "within-subject human + mouse experiment",
+      "species": [
+        "human",
+        "mouse"
+      ],
+      "n": 8,
+      "n_mouse": null,
+      "control": "rest and recovery within human participants; separate mouse experiment",
+      "measurement": "arterial and internal jugular BDNF; mouse BDNF mRNA",
+      "unit": "fold change; percent",
+      "effect": {
+        "human_release_fold": [
+          2,
+          3
+        ],
+        "attributed_fraction_percent": [
+          70,
+          80
+        ],
+        "mouse_mRNA_fold": [
+          3,
+          5
+        ]
+      },
+      "uncertainty": {
+        "human_release_p": "<0.05",
+        "CI": null
+      },
+      "confounders": [
+        "platelet release and blood compartment assumptions",
+        "prolonged exercise versus brief exercise",
+        "mouse mRNA is not human protein flux"
+      ],
+      "interpretation": "Historical cerebral release estimate, not cell-source-resolved."
+    },
+    {
+      "citation": "Tarassova et al., Journal of Physiology",
+      "date": "2025-04-13",
+      "doi": "10.1113/JP288409",
+      "pmid": "40221889",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40221889/",
+      "publisher_url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP288409",
+      "access": "abstract and indexed publisher excerpt",
+      "type": "within-subject human physiology",
+      "species": [
+        "human"
+      ],
+      "n": 16,
+      "control": "rest and varying exercise intensity",
+      "measurement": "arterial, jugular, femoral and peripheral venous mBDNF/proBDNF; flow-related measurements; platelets",
+      "unit": null,
+      "effect": {
+        "brain_exchange_detected": false,
+        "serum_mBDNF": "increased",
+        "plasma_mBDNF": "no intensity-related increase",
+        "muscle_proBDNF": "release detected"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "assay and blood flow estimation",
+        "fit adults",
+        "sampling timing",
+        "platelet count"
+      ],
+      "interpretation": "Negative cerebral exchange finding despite peripheral serum rise; null not equivalence."
+    },
+    {
+      "citation": "Thomas et al., Journal of Physiology",
+      "date": "2025-11-03",
+      "issue_date": "2026-01",
+      "doi": "10.1113/JP289261",
+      "pmid": "41185418",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41185418/",
+      "publisher_url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP289261",
+      "access": "abstract, indexed publisher data availability; Duke university metadata",
+      "type": "repeated-measures human crossover",
+      "species": [
+        "human"
+      ],
+      "n": 12,
+      "control": "within-person comparison of environmental conditions and rest",
+      "measurement": "arterial/jugular free BDNF, platelets, PF4",
+      "unit": "fold; correlation coefficient",
+      "effect": {
+        "sea_level_free_BDNF_fold": 2,
+        "PF4_BDNF_r": 0.61
+      },
+      "uncertainty": {
+        "sea_level_arterial_venous_p": 0.849,
+        "PF4_correlation_p": "<0.001",
+        "CI": null
+      },
+      "confounders": [
+        "platelet activation",
+        "environment and acclimatization",
+        "common arousal",
+        "correlation does not isolate source"
+      ],
+      "interpretation": "Platelet release can contribute to apparent cerebral free BDNF gradient; not proof of tissue secretion.",
+      "raw_data": "on reasonable request"
+    },
+    {
+      "citation": "Carr et al., Journal of Neurophysiology",
+      "date": "2026-06-11",
+      "issue_date": "2026-07",
+      "doi": "10.1152/jn.00068.2026",
+      "pmid": "42274457",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42274457/",
+      "publisher_url": "https://journals.physiology.org/doi/full/10.1152/jn.00068.2026",
+      "access": "indexed full-text methods/results/discussion, direct open failed",
+      "type": "single-arm within-subject human pre/post",
+      "species": [
+        "human"
+      ],
+      "n": 13,
+      "control": "pre-exercise baseline; no separate resting control reported",
+      "measurement": "CSF BDNF; arterial/jugular free and total BDNF; concentration difference not absolute flux",
+      "unit": "pg/mL",
+      "effect": {
+        "CSF_change_mean": 0.22,
+        "CSF_change_reported_spread": 0.36,
+        "CSF_increase_n": 9,
+        "CSF_decrease_n": 4,
+        "free_gradient_pre": 488,
+        "free_gradient_post": 1142,
+        "free_gradient_pre_reported_spread": 611,
+        "free_gradient_post_reported_spread": 1753
+      },
+      "uncertainty": {
+        "CSF_p": 0.008,
+        "CSF_test_direction": "one-sided tests described; specific reported result as published",
+        "free_gradient_change_p": 0.119,
+        "total_time_effect_p": 0.128,
+        "below_quantification_points": 5,
+        "CI": null
+      },
+      "confounders": [
+        "no independent rest control",
+        "two timepoints",
+        "below quantification values",
+        "platelet activation",
+        "genotype and menstrual phase unmeasured",
+        "CSF not parenchymal synthesis",
+        "no CSF-blood correlation detected"
+      ],
+      "raw_data": "on reasonable request",
+      "interpretation": "CSF rise does not establish production, and gradient change not statistically significant."
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four distinct reports, at least three separate research lineages (Rasmussen, Tarassova, Thomas/Carr); shared authors Thomas/Carr; participant overlap not independently audited. None is a replication of voluntary molecular biofeedback.",
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "Thomas_Carr": "data by request; no request made",
+    "other_raw": null
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_behavior"
+      },
+      {
+        "id": "w",
+        "type": "systemic_arousal_and_flow"
+      },
+      {
+        "id": "T",
+        "type": "nonvascular_tissue_net_exchange"
+      },
+      {
+        "id": "F",
+        "type": "vascular_free_BDNF"
+      },
+      {
+        "id": "P",
+        "type": "vascular_platelet_bound_BDNF"
+      },
+      {
+        "id": "CSF",
+        "type": "central_fluid_BDNF"
+      },
+      {
+        "id": "Y",
+        "type": "assay_measurement"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "contextual",
+        "evidence": [
+          "10.1113/JP288409",
+          "10.1113/JP289261"
+        ],
+        "condition": "exercise, not isolated intention"
+      },
+      {
+        "from": "w",
+        "to": "P",
+        "sign": "contextual",
+        "evidence": [
+          "10.1113/JP289261"
+        ],
+        "condition": "platelet activation/count"
+      },
+      {
+        "from": "P",
+        "to": "F",
+        "sign": "+",
+        "evidence": [
+          "10.1113/JP289261"
+        ],
+        "condition": "release; reverse binding also possible"
+      },
+      {
+        "from": "T",
+        "to": "F",
+        "sign": "unknown net",
+        "evidence": [
+          "10.1113/expphysiol.2009.048512",
+          "10.1113/JP288409"
+        ],
+        "condition": "source not identified from free gradient alone"
+      },
+      {
+        "from": "u",
+        "to": "CSF",
+        "sign": "+ group mean",
+        "evidence": [
+          "10.1152/jn.00068.2026"
+        ],
+        "condition": "single-arm pre/post association, not direct intentional control"
+      },
+      {
+        "from": "F",
+        "to": "Y",
+        "sign": "+",
+        "evidence": [
+          "10.1152/jn.00068.2026"
+        ],
+        "condition": "platelet-poor plasma assay"
+      },
+      {
+        "from": "P",
+        "to": "Y",
+        "sign": "+",
+        "evidence": [
+          "10.1152/jn.00068.2026"
+        ],
+        "condition": "total assay; matrix calibration required"
+      }
+    ]
+  },
+  "state_model": {
+    "x": "vascular free mass F, vascular bound mass P, CSF mass C",
+    "u": "voluntary behavior; intent not separately randomized",
+    "v": "external feedback absent in these studies",
+    "w": "flow, systemic arousal, platelet activation, sampling and assay effects",
+    "theta": "transport, binding and clearance parameters",
+    "dynamics": [
+      "dF/dt=Q*(cFa-cFv)+J+R",
+      "dP/dt=Q*(cPa-cPv)-R",
+      "dC/dt=P_C+J_in-J_out-k_C*C"
+    ],
+    "measurement": "y=H(x,w;theta)+epsilon (condition-specific calibrated arterial/venous free and bound concentrations, CSF concentration; y_C=C/V_C+epsilon)",
+    "units": "Q volume/time, c mass/volume on same whole-blood basis, J and R mass/time",
+    "caveat": "No independent platelet deposition, extravascular platelet transfer or degradation in P equation; J is net exchange with nonvascular tissue including endothelium, not gross neuronal secretion."
+  },
+  "control_assessment": {
+    "measurability": "partial: CSF and free/total blood assays; flux needs flow, common volume basis and accumulation",
+    "modulation": "human behavioral exercise association; not isolated intent",
+    "causal_effect": "limited intervention pre/post, no specific molecular pathway identified",
+    "selective_control": "not shown",
+    "bidirectional": "not shown",
+    "retention_without_feedback": "not measured",
+    "generalization": "small fit cohorts; conflicting sampling durations; no clinical claim"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0061",
+    "type": "conditional mass-balance derivation and counterexample; known linear algebra, no novelty claim",
+    "assumptions": [
+      "steady vascular control volume, matched inflow/outflow Q, simultaneous measurements corrected to same whole-blood volume basis",
+      "bound pool changes only via reversible transfer R into free pool; no platelet deposition or external bound source",
+      "J is signed net nonvascular free exchange"
+    ],
+    "derivation": [
+      "zF=Q(cFv-cFa)=J+R; zP=Q(cPv-cPa)=-R",
+      "free-only matrix [1,1] rank 1; combined matrix [[1,1],[0,-1]] rank 2",
+      "J=zF+zP; R=-zP",
+      "If measured flux errors bounded by eF,eP then |Jhat-J|<=eF+eP; sign certified iff interval excludes zero",
+      "Without steady state J=zF+zP+d(F+P)/dt; any extra bound source/loss or other tissue exchange changes attribution"
+    ],
+    "counterexample": {
+      "same_free_flux": 5,
+      "world_A": {
+        "J": 5,
+        "R": 0,
+        "zP": 0
+      },
+      "world_B": {
+        "J": 0,
+        "R": 5,
+        "zP": -5
+      },
+      "world_C": {
+        "J": -2,
+        "R": 7,
+        "zP": -7
+      }
+    },
+    "falsification": "With independently calibrated flow, compatible blood basis, storage and platelet terms, check whether joint flux is consistent with zero and whether inferred R agrees with independent platelet marker; mismatch rejects restricted model, not proof of neuronal production.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function audit(){\nlet free=new Map(), both=new Map(), n=0, violations=0, noiseTests=0, uncert=0;\nfor(let J=-10;J<=10;J++)for(let R=-10;R<=10;R++){\n n++;const f=J+R,b=-R;\n for(const [map,key] of [[free,String(f)],[both,f+\",\"+b]]){if(!map.has(key))map.set(key,new Set());map.get(key).add(J);}\n for(let ef=-1;ef<=1;ef++)for(let eb=-1;eb<=1;eb++){noiseTests++;let z=f+ef+b+eb;if(Math.abs(z-J)>2)violations++;if(Math.abs(z)<=2)uncert++;}\n}\nlet tail=0;for(let k=9;k<=13;k++){let c=1;for(let i=1;i<=k;i++)c=c*(14-i)/i;tail+=c/8192;}\nreturn {configurations:n,free_observation_classes:free.size,free_ambiguous:[...free.values()].filter(s=>s.size>1).length,both_observation_classes:both.size,both_ambiguous:[...both.values()].filter(s=>s.size>1).length,noise_tests:noiseTests,violations,uncertain_sign_cases:uncert,CSF_sign_test_one_sided:tail,CSF_sign_test_two_sided:2*tail};\n}\\naudit();",
+      "results": {
+        "configurations": 441,
+        "free_observation_classes": 41,
+        "free_ambiguous": 39,
+        "both_observation_classes": 441,
+        "both_ambiguous": 0,
+        "noise_tests": 3969,
+        "violations": 0,
+        "uncertain_sign_cases": 945,
+        "CSF_sign_test_one_sided": 0.1334228515625,
+        "CSF_sign_test_two_sided": 0.266845703125
+      },
+      "method": "Exhaustive integer J,R in [-10,10], perturb each measured flux by integer error -1..1; count observation equivalence classes and bound failures. Exact binomial sign test from Carr reported 9/13 increases, no ties assumed; not reanalysis of individual magnitudes."
+    },
+    "limitations": [
+      "finite integer simulation is illustrative, not empirical validation",
+      "error bounds are hypothetical",
+      "serum total and platelet-poor plasma are not directly additive without matched matrix/hematocrit calibration",
+      "gross secretion and uptake remain unidentifiable even if net J is known",
+      "sign test differs from paired magnitude test and does not contradict it"
+    ]
+  },
+  "red_team": [
+    "Serum BDNF increase can arise from platelet mobilization or ex vivo clotting; assay-specific confounding.",
+    "Cerebral venous difference is not tissue-specific: vascular platelet release and endothelium remain alternatives.",
+    "Duration, sampling and cohort differences prohibit simple pooled effect; null results do not prove equivalence.",
+    "Carr 5 CSF data points below quantification, n=13, no separate resting control; p=0.008 for concentration does not establish synthesis; gradient p=0.119.",
+    "Thomas/Carr shared authors; independent participant cohorts unverified; publication bias unassessed.",
+    "No safe self-experiment proposed; invasive and environmental interventions only discussed as published research, not instructions."
+  ],
+  "negative_null_findings": [
+    "Tarassova: no brain BDNF exchange detected across tested conditions despite serum rise.",
+    "Thomas: no sea-level arterial/venous difference despite systemic doubling; PF4 correlation is non-causal.",
+    "Carr: no significant pre/post free gradient change, no total time effect or CSF-blood correlation; no raw data available.",
+    "No new voluntary selective, bidirectional or retained molecular control evidence.",
+    "Previous Ovod erratum content still not verified."
+  ],
+  "new_frontier": "F04d",
+  "next_question": "Can a supervised human behavioral-modulation study with matched whole-blood BDNF mass, platelet-specific content, hematocrit, blood flow and repeated timing estimate net nonvascular exchange independently of platelet release, and can a separate source marker distinguish endothelial from neuronal exchange? Prefer existing open data or published aggregate uncertainty; if unavailable record null.",
+  "decisions": [
+    "Extend Aβ flux question to BDNF exercise literature because paired regional measurements and platelet confounding directly test source attribution.",
+    "Use signed net flux and conservative absolute error model, not a protocol for inducing physiological changes.",
+    "Use scheduled file path after absence check; no other branch changes."
+  ]
+}
