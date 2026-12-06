@@ -1,0 +1,395 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-048",
+  "utc_slot": "2026-12-06T03:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-047",
+    "last_path": "BKM/runs/20261206T021121Z-BKM-047.json",
+    "last_commit": "69d507643fad9063f0b8e6b105075cc9f553db56",
+    "checkpoint_blob": "79cda9540c2680cae51b25019981184990a97e76"
+  },
+  "frontier": "F03t",
+  "question": "Can independently bounded time-varying thresholds, missing motor-unit transitions, and calibrated measurement error be incorporated into a sound common-drive path rejection certificate without incorrectly claiming independent neural actuators?",
+  "source_ledger": [
+    {
+      "author": "Romaiguère et al.",
+      "date": "1993",
+      "doi": "10.1007/BF00227145",
+      "pmid": "8224078",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8224078/",
+      "access": "indexed abstract",
+      "type": "comparative human physiology",
+      "species": "human",
+      "n": null,
+      "comparator": "repeated stereotyped wrist contractions and relaxations",
+      "measurement": "force thresholds",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Both recruitment and derecruitment thresholds fluctuated with approximately normal distributions; mean derecruitment threshold lower in extensor carpi radialis.",
+      "confounders": [
+        "force is indirect drive proxy",
+        "distribution not a deterministic drift bound"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "author": "Gorassini et al.",
+      "date": "2002-04",
+      "doi": "10.1152/jn.00025.2001",
+      "pmid": "11929907",
+      "url": "https://doi.org/10.1152/jn.00025.2001",
+      "access": "publisher methods and results",
+      "type": "within-person controlled repeated contractions",
+      "species": "human",
+      "n": 10,
+      "comparator": "first vs repeated recruitment, varied interval",
+      "measurement": "lower-threshold unit discharge frequency at higher unit recruitment",
+      "unit": "Hz",
+      "effect_size": {
+        "change": -3.9,
+        "relative_percent": -64,
+        "reported_time_constant_s": 4.8
+      },
+      "uncertainty": {
+        "ci": null,
+        "fit_r2": 0.75,
+        "fit_unit_pairs": 7
+      },
+      "finding": "15 unit pairs; short interval reduced estimated drive required for recruitment; longer than 6 s no significant facilitation; occasional order reversal.",
+      "confounders": [
+        "proxy for synaptic drive",
+        "PIC not directly measured",
+        "nested unit pairs",
+        "history and contraction speed"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "author": "Holobar et al.",
+      "date": "2014-02",
+      "doi": "10.1088/1741-2560/11/1/016008",
+      "pmid": "24654270",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24654270/",
+      "access": "indexed abstract and University of Maribor DEMUSE methods page",
+      "type": "EMG measurement validation",
+      "species": "human and synthetic",
+      "n": null,
+      "comparator": "experimental and synthetic signals, decomposition quality",
+      "measurement": "pulse-to-noise ratio, discharge sensitivity and false alarm rate",
+      "unit": "dB and percent",
+      "effect_size": {
+        "pnr_threshold_db": 30,
+        "sensitivity_reported_gt_percent": 90,
+        "false_alarm_reported_lt_percent": 2
+      },
+      "uncertainty": null,
+      "finding": "Practically all selected units above PNR 30 dB had sensitivity above 90% and false alarms below 2%; not an absolute bound on missing state transitions.",
+      "confounders": [
+        "algorithm-specific selection",
+        "spike-level metric not path-level guarantee",
+        "signal noise and anatomy"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "author": "Beausejour et al.",
+      "date": "2023-09-14",
+      "doi": "10.1007/s00221-023-06694-7",
+      "pmid": "37707570",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37707570/",
+      "access": "indexed abstract",
+      "type": "within-recording human methodological comparison",
+      "species": "human",
+      "n": 13,
+      "comparator": "eight decomposition inclusion schemes with and without STA",
+      "measurement": "motor unit firing rate versus recruitment threshold regression slope",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": {
+        "p_91_vs_0_at_80_percent_MVC": 0.01,
+        "p_92_vs_0_at_80_percent_MVC": 0.03
+      },
+      "finding": "STA had minimal influence; stringent reconstruct-and-test thresholds changed slopes at high force; no universal improvement established.",
+      "confounders": [
+        "selection of units",
+        "PDIII specific",
+        "young male sample",
+        "high-force large action potentials"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "author": "Darendeli et al.",
+      "date": "2026-08-29",
+      "doi": "10.1113/EP094031",
+      "pmid": "42667666",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/EP094031",
+      "access": "publisher methods and results; PubMed metadata; PMC captcha",
+      "type": "within-person human task comparison",
+      "species": "human",
+      "n": 10,
+      "comparator": "matched and differing force profiles and muscle lengths",
+      "measurement": "recruitment threshold in percent MVC, motor unit rate in pulses/s, displacement and ICC",
+      "unit": "%MVC, pps, dimensionless",
+      "effect_size": {
+        "threshold_length_cohen_d": 1.37,
+        "rate_at_recruitment_d": 0.32,
+        "max_rate_d": 0.75,
+        "within_profile_displacement_lt_2_pps_percent": 94.2,
+        "within_profile_pair_count": 2752,
+        "mode1_shared_variance_percent": 86.1
+      },
+      "uncertainty": {
+        "short_ICC": 0.77,
+        "short_CI": [
+          0.56,
+          0.87
+        ],
+        "long_ICC": 0.83,
+        "long_CI": [
+          0.75,
+          0.89
+        ],
+        "threshold_p_lt": 0.0001
+      },
+      "finding": "54/60 blocks yielded units; 83 tracked across lengths and profiles; 9/10 included in factor analysis. Same-profile paths mostly monotonic; displacement increased with changed profiles and length. Recruitment threshold lower at short length.",
+      "confounders": [
+        "MVC normalization at long length only",
+        "1 s Hann smoothing and bidirectional force filter",
+        "nested pairs",
+        "surface-selected units",
+        "changing afference and intrinsic properties; no direct synaptic current"
+      ],
+      "data": {
+        "url": "https://doi.org/10.6084/m9.figshare.32509461",
+        "status": "paper links dataset; direct DOI access failed; not downloaded"
+      },
+      "new_to_checkpoint": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1007/BF00227145",
+      "pmid": "8224078",
+      "type": "comparative human physiology"
+    },
+    {
+      "doi": "10.1152/jn.00025.2001",
+      "pmid": "11929907",
+      "type": "within-person controlled repeated contractions"
+    },
+    {
+      "doi": "10.1088/1741-2560/11/1/016008",
+      "pmid": "24654270",
+      "type": "EMG measurement validation"
+    },
+    {
+      "doi": "10.1007/s00221-023-06694-7",
+      "pmid": "37707570",
+      "type": "within-recording human methodological comparison"
+    },
+    {
+      "doi": "10.1113/EP094031",
+      "pmid": "42667666",
+      "type": "within-person human task comparison"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "common_drive",
+      "history",
+      "thresholds",
+      "muscle_length_force_context",
+      "motor_unit_state",
+      "EMG_observation",
+      "decomposition"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "common_drive",
+        "sign": "+/-",
+        "evidence": "Gorassini and Darendeli task modulation; drive latent"
+      },
+      {
+        "from": "history",
+        "to": "thresholds",
+        "sign": "- (recruitment under short interval)",
+        "evidence": "Gorassini and Romaiguere; proxy not direct threshold"
+      },
+      {
+        "from": "muscle_length_force_context",
+        "to": "thresholds",
+        "sign": "context dependent",
+        "evidence": "Darendeli; MVC scaling confound"
+      },
+      {
+        "from": "common_drive",
+        "to": "motor_unit_state",
+        "sign": "+",
+        "condition": "ideal relay hypothesis"
+      },
+      {
+        "from": "thresholds",
+        "to": "motor_unit_state",
+        "sign": "-",
+        "condition": "ideal relay hypothesis"
+      },
+      {
+        "from": "motor_unit_state",
+        "to": "EMG_observation",
+        "sign": "+/-",
+        "evidence": "Holobar"
+      },
+      {
+        "from": "EMG_observation",
+        "to": "decomposition",
+        "sign": "unknown error",
+        "evidence": "Beausejour and Holobar"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "context dependent",
+        "condition": "task feedback; not isolated causally"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous_scaffold": "dx/dt=F(x,u,v,w;theta), x=(membrane state, intrinsic excitability, latent common drive, thresholds); no human parameters fitted",
+    "measurement": "y=H(x)+epsilon; z_k=Q(y history) binary decoded motor-unit states with bounded Hamming corruption only as a hypothesis",
+    "discrete_model": "a_i(k) latent relay state; theta_i(k)=(alpha_i(k),beta_i(k)); input d_k=G(u_k,v_k,w_k); a_i(k)=1 iff d_k lies above active threshold with margin, otherwise 0 below threshold with margin; no within-step excursions unless inserted explicitly",
+    "disturbance": "w includes sensory input, arousal, fatigue, electrode and decoding changes",
+    "units": "synthetic normalized scalar drive; not Hz or %MVC"
+  },
+  "control_assessment": {
+    "measurability": "EMG proxy supported, exact state not guaranteed",
+    "modulation": "skeletal motor units supported",
+    "causal_effect": "within-subject context contrasts, not selective actuator intervention",
+    "selectivity": "not established",
+    "bidirectionality": "not established independent of common drive",
+    "feedback_free_retention": "no new evidence",
+    "generalization": "task and muscle length dependent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0049",
+    "type": "proved conditional difference-constraints extension of BKM-M0048; standard negative-cycle theorem, no novelty claim",
+    "assumptions": [
+      "binary latent relay path starts in known reset",
+      "each transition has single common scalar drive, except explicitly bounded inserted substeps",
+      "alpha_i(k)+g<=beta_i(k), g>0 independently certified",
+      "each active decision has independent drive separation eta>0 so pair margin m=2eta",
+      "per-transition threshold displacement <=d for both thresholds, common units and time grid",
+      "observed path has at most E bit errors and at most J inserted latent transitions; both must be independently calibrated",
+      "no absolute amplitude/slew limit; rejection of enlarged model sound only if true common-drive process lies inside it"
+    ],
+    "derivation": "For latent path, t_i(k)=alpha_i(k) if previous state on else beta_i(k). Desired on/off implies t_i(k)+m<=t_j(k) for each on i, off j. Include alpha-beta gap and two-sided drift inequalities. All have form x_v-x_u<=w; encode u->v with weight w. Feasible iff no negative-weight directed cycle, by shortest-path potentials from a zero super-source. A common input exists between max(on thresholds+eta) and min(off thresholds-eta); empty set yields unbounded side. For bounded noise and missing transitions, enumerate all admissible latent completions; reject iff every completion has negative cycle. This is exact for finite model, not for arbitrary hidden continuous excursions. Feasibility monotone in d and error budgets. For path 00->10->01, beta1(1)+m<=beta2(1), beta2(2)+m<=alpha1(2), alpha1(2)+g<=beta1(2). Summation plus drift implies 2d>=2m+g. Sharp: choose beta1(1)=0,beta2(1)=m,beta1(2)=d,beta2(2)=m-d, alpha1(2)=d-g, alpha1(1)=-g, alpha2(k)=beta2(k)-g, with d=m+g/2. Hidden substep 00->10->11->01 is feasible with fixed alpha1=2,beta1=3,alpha2=0,beta2=5 and drives 4,6,1 (eta=0.5).",
+    "falsification": "Independent thresholds and margins, temporal completeness, and joint state-error bounds must be established before held-out rejection. A feasible completion does not validate physiology; rejection only excludes specified class, not proof of new actuator.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function experiment(){\nfunction feasible(path,d,g=1,m=1){\n let h=path.length-1,N=4*h,E=[];\n for(let k=0;k<h;k++){let off=4*k,a=path[k],b=path[k+1];\n for(let i=0;i<2;i++){E.push([off+2*i+1,off+2*i,-g]);if(k)for(let j=0;j<2;j++){let v=off+2*i+j;E.push([v-4,v,d],[v,v-4,d]);}}\n for(let i=0;i<2;i++)if(b>>i&1)for(let j=0;j<2;j++)if(!(b>>j&1))E.push([off+2*j+((a>>j&1)?0:1),off+2*i+((a>>i&1)?0:1),-m]);\n }\n let z=Array(N).fill(0);\n for(let i=0;i<N;i++){let changed=false;for(let [u,v,w] of E)if(z[v]>z[u]+w){z[v]=z[u]+w;changed=true;}if(!changed)return true;}\n return false;\n}\nfunction paths(h){return Array.from({length:4**h},(_,i)=>[0,...Array.from({length:h},(_,k)=>i>>(2*(h-1-k))&3)]);}\nfunction allows(t,a,b){for(let i=0;i<2;i++)if(b>>i&1)for(let j=0;j<2;j++)if(!(b>>j&1))if(t[2*i+((a>>i&1)?0:1)]+1>t[2*j+((a>>j&1)?0:1)])return false;return true;}\nlet tuples=[];for(let a=0;a<8;a++)for(let b=a+1;b<8;b++)for(let c=0;c<8;c++)for(let e=c+1;e<8;e++)tuples.push([a,b,c,e]);\nlet rows=[];\nfor(let d of [0,1,2,3]){\n let p2=paths(2),p3=paths(3), count2=0,count3=0, bruteCount=0,mismatch=0;\n for(let p of p2){let f=feasible(p,d),brute=false;\n let A=tuples.filter(t=>allows(t,p[0],p[1])),B=tuples.filter(t=>allows(t,p[1],p[2]));\n outer:for(let t of A)for(let s of B)if(t.every((v,i)=>Math.abs(v-s[i])<=d)){brute=true;break outer;}\n count2+=+f;bruteCount+=+brute;mismatch+=+(f!==brute);}\n for(let p of p3)count3+=+feasible(p,d);\n rows.push({d,paths2:p2.length,feasible2:count2,independent2:bruteCount,mismatch,paths3:p3.length,feasible3:count3});\n}\nlet latent={paths:64,fixed_exact:0,one_bit:0,one_hidden:0,either:0};\nfor(let p of paths(3)){\n let f=feasible(p,0), bit=f, hid=f;\n for(let i=1;i<p.length;i++)for(let j=0;j<2;j++){let q=p.slice();q[i]^=1<<j;bit ||= feasible(q,0);}\n for(let i=1;i<p.length;i++)for(let b=0;b<4;b++)hid ||= feasible([...p.slice(0,i),b,...p.slice(i)],0);\n latent.fixed_exact+=+f;latent.one_bit+=+bit;latent.one_hidden+=+hid;latent.either+=+(bit||hid);\n}\nlet witness=[0,1,2], boundary=[0,1,2,3,4].map(d=>({d:d/2,feasible:feasible(witness,d,2,2)}));\nreturn {rows,latent,boundary,independent_threshold_tuples:tuples.length,independent_path_checks:64,graph_path_checks:320,raw_human_analysis:false};\n}\nconsole.log(experiment());",
+      "results": {
+        "rows": [
+          {
+            "d": 0,
+            "paths2": 16,
+            "feasible2": 14,
+            "independent2": 14,
+            "mismatch": 0,
+            "paths3": 64,
+            "feasible3": 48
+          },
+          {
+            "d": 1,
+            "paths2": 16,
+            "feasible2": 14,
+            "independent2": 14,
+            "mismatch": 0,
+            "paths3": 64,
+            "feasible3": 52
+          },
+          {
+            "d": 2,
+            "paths2": 16,
+            "feasible2": 16,
+            "independent2": 16,
+            "mismatch": 0,
+            "paths3": 64,
+            "feasible3": 64
+          },
+          {
+            "d": 3,
+            "paths2": 16,
+            "feasible2": 16,
+            "independent2": 16,
+            "mismatch": 0,
+            "paths3": 64,
+            "feasible3": 64
+          }
+        ],
+        "latent": {
+          "paths": 64,
+          "fixed_exact": 48,
+          "one_bit": 64,
+          "one_hidden": 62,
+          "either": 64
+        },
+        "boundary": [
+          {
+            "d": 0,
+            "feasible": false
+          },
+          {
+            "d": 0.5,
+            "feasible": false
+          },
+          {
+            "d": 1,
+            "feasible": false
+          },
+          {
+            "d": 1.5,
+            "feasible": true
+          },
+          {
+            "d": 2,
+            "feasible": true
+          }
+        ],
+        "independent_threshold_tuples": 784,
+        "independent_path_checks": 64,
+        "graph_path_checks": 320,
+        "raw_human_analysis": false
+      },
+      "method": "Bellman-Ford on time-expanded graph, independent integer threshold enumeration for all two-step paths with g=m=1 and integer drift 0..3. Integral difference constraints have integer potentials; shortest paths contain at most 7 edges and each negative edge is -1, giving translated domain 0..7. Three-step paths graph-only; one-bit and one-hidden alternatives tested separately (union, not combined).",
+      "limitations": "small two-unit synthetic model; no physiological calibration, no real raw analysis; continuous boundary checked by scaling integers by 2"
+    }
+  },
+  "red_team": [
+    "Arousal and sensory feedback may change common drive or thresholds; no direct measurement of synaptic currents.",
+    "Force threshold and discharge rate proxy are not interchangeable with latent drive; ICC is not a worst-case bound.",
+    "Spike sensitivity is not state-path error rate; correlated burst misses may violate joint error budget.",
+    "Positive margin g or eta cannot be assumed from observed paths; if no independent lower bound on either, rejection with positive margins may be invalid.",
+    "Small male samples and nested pairs, selective decomposition and publication bias; cohort independence beyond distinct papers not audited.",
+    "No risky self-experiments; only mathematical and supervised research design."
+  ],
+  "negative_null_findings": [
+    "Gorassini no significant facilitation beyond 6 s; not proof of exact zero.",
+    "Darendeli within-profile restriction, 6/60 blocks without identified units, MVC normalization confound, no calibrated absolute drift.",
+    "Beausejour STA minimal effect; algorithmic selection changes slope.",
+    "No new independent selective autonomic control or feedback-free retention; no raw human analysis."
+  ],
+  "new_frontier": "F03u",
+  "next_question": "Can independent held-out synchronized motor-unit recordings establish simultaneous time-local upper bounds for threshold drift, decoding path corruption and missing excursions in a common-drive coordinate, rather than using pooled ICC or spike sensitivity as deterministic bounds? If not, develop a probabilistic rejection with subject/block-level coverage.",
+  "decisions": [
+    "Selected time-expanded difference constraints and finite latent completion budgets; synthetic g=m=1 not physiological.",
+    "Used 5 distinct publications, not necessarily independent cohorts; ledger dedup against current checkpoint only.",
+    "Directory listing unsupported; exact path 404 and BKM-048 commit search empty before write.",
+    "Public Figshare DOI inaccessible; no raw analysis.",
+    "Research and checkpoint commits separate; no branch or release/merge changes."
+  ]
+}
