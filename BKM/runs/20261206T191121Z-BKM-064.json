@@ -1,0 +1,398 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-064",
+  "utc_slot": "2026-12-06T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261206T181121Z-BKM-063.json",
+    "last_commit": "1c334fb537d41fff768328e02a1c37b15d84280a",
+    "checkpoint_blob": "58968782a4ba94a12202223f9ae7a7299a936806"
+  },
+  "frontier": "F04g",
+  "question": "Can paired lineage-defined EV capture and flow-through, orthogonal cargo assay and independently calibrated cargo-conditioned capture odds distinguish a real learned change from selection drift? Seek quantitative recovery on reference mixtures, then return to controlled human learning studies rather than indefinitely refining synthetic models.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature indexed text"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Geeurickx et al. (2019)",
+      "date": "2019-07-23",
+      "doi": "10.1038/s41467-019-11182-0",
+      "pmid": "31337761",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6650486/",
+      "access": "indexed full-text methods/results and PubMed abstract; publisher open failed",
+      "type": "primary analytical spike-in experiments",
+      "species": "human biofluids and recombinant cell-derived EVs; ex vivo",
+      "n": null,
+      "n_recovery_technical": 3,
+      "n_induced_user_variation": 6,
+      "control": "matched input spike, alternative separation methods, matrix comparisons",
+      "measurement": "fluorescent nanoparticle tracking and anti-p24 ELISA; recovery percent of input",
+      "effect": {
+        "SEC_approx_pct": 100,
+        "ODG_approx_pct": 30,
+        "dUC_approx_pct": 10,
+        "ODG_with_pelleting_pct": 5,
+        "CV_pct": [
+          5.7,
+          9.2,
+          18
+        ],
+        "induced_user_CV_before_pct": 17.5,
+        "after_pct": 5.9
+      },
+      "uncertainty": "CV values are repeatability, not bounds on native cargo-specific recovery",
+      "confounders": [
+        "protein corona shifts density of spike in plasma",
+        "SEC co-isolates contaminants",
+        "reference commutability not demonstrated for every native neuronal cargo class"
+      ]
+    },
+    {
+      "id": "S2",
+      "citation": "Fortunato et al. (2022)",
+      "date": "2022-08-07",
+      "doi": "10.1186/s40364-022-00404-1",
+      "pmid": "35933395",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357340/",
+      "access": "full-text methods/results sections and PubMed",
+      "type": "primary analytical immunocapture and exploratory clinical sample study",
+      "species": "human plasma and human cell-line EVs ex vivo",
+      "n": 28,
+      "n_donor_comparison": 3,
+      "control": "buffer vs plasma, antibody negative controls, direct bead vs indirect flow-through fluorescence; clinical 14 healthy vs 14 NSCLC",
+      "measurement": "fluorescence recovery, signal/noise, ddPCR, RNA profiling",
+      "effect": {
+        "NIR_input_recovery_pct": 20,
+        "CD9_positive_spike_pct": 20,
+        "HT29_signal_buffer_vs_plasma_pct_higher": 52,
+        "HT29_signal_donor7_vs5_fold": 3,
+        "HEK293_signal_donor7_vs5": "similar"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "different cell-line surface phenotypes",
+        "plasma autofluorescence",
+        "donor-dependent co-capture",
+        "negative-control specificity and cargo-conditioned recovery are not identical",
+        "commercial affiliations"
+      ]
+    },
+    {
+      "id": "S3",
+      "citation": "Nouvel et al. (2024)",
+      "date": "2024-10-23",
+      "doi": "10.1002/jev2.70008",
+      "pmid": "39441012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11497763/",
+      "access": "full-text methods/results, Table 1 and PubMed",
+      "type": "primary separation-method validation",
+      "species": "human serum and human cell-line EVs ex vivo",
+      "n": null,
+      "n_table1": 2,
+      "n_fig5_healthy": 4,
+      "n_fig5_cancer": 3,
+      "control": "particle load, liposomes, alternative SEC, scatter vs fluorescence NTA",
+      "measurement": "NTA recovery %; input particle count",
+      "effect": {
+        "table1_S6_scatter": [
+          {
+            "input": 10000000000,
+            "pct": 7.3,
+            "sd": 0.2
+          },
+          {
+            "input": 46000000000,
+            "pct": 12.5,
+            "sd": null
+          },
+          {
+            "input": 110000000000,
+            "pct": 36,
+            "sd": 5.2
+          }
+        ],
+        "table1_fluorescence_pct": 3.2,
+        "table1_fluorescence_sd": 0.7,
+        "prose_fluorescence_pct": 3.6,
+        "prose_fluorescence_sd": 0.7,
+        "serum_spike_pct": 7.3,
+        "serum_spike_sd": 1.2
+      },
+      "uncertainty": "n=2 Table 1; SD not CI; prose/table discrepancy 3.6 vs 3.2 and prose rounds highest input",
+      "confounders": [
+        "particle concentration dependent loss",
+        "scatter contamination",
+        "fluorescent subset detection",
+        "small technical replication",
+        "cell-derived spike not native CNS lineage"
+      ]
+    }
+  ],
+  "new_evidence_count": 3,
+  "independence": "three distinct analytical studies by different teams; zero independent voluntary intervention replications",
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "raw_files_downloaded": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "w_arousal_matrix",
+      "P_cargo_positive",
+      "N_cargo_negative",
+      "capture",
+      "flow_through",
+      "unobserved_loss",
+      "readout"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "P_cargo_positive",
+        "sign": "unknown",
+        "evidence": "hypothesis only",
+        "conditions": "controlled learning not studied in S1-S3"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "unknown",
+        "evidence": "model hypothesis",
+        "conditions": "learning"
+      },
+      {
+        "from": "w_arousal_matrix",
+        "to": "capture",
+        "sign": "context-dependent",
+        "evidence": "S2 matrix interaction; arousal itself untested",
+        "conditions": "cell-line spike in plasma"
+      },
+      {
+        "from": "P_cargo_positive",
+        "to": "capture",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "nonnegative capture probability"
+      },
+      {
+        "from": "N_cargo_negative",
+        "to": "capture",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "nonnegative capture probability"
+      },
+      {
+        "from": "capture",
+        "to": "flow_through",
+        "sign": "-",
+        "evidence": "mass partition",
+        "conditions": "fixed input and loss"
+      },
+      {
+        "from": "unobserved_loss",
+        "to": "readout",
+        "sign": "-",
+        "evidence": "S1 S3",
+        "conditions": "recovery loss"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "P",
+      "N"
+    ],
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dP/dt=sP(u,v,w)-kP(w)*P; dN/dt=sN(u,v,w)-kN(w)*N; unfit",
+    "measurement": "y=H(x;matrix,assay)+epsilon; C_pos=rP*P/gC; F_pos=(1-rP-lP)*P/gF; C_neg=rN*N/gC; F_neg=(1-rN-lN)*N/gF; r,l>=0,r+l<=1",
+    "units": "counts or continuous expected count equivalents; gains counts/signal",
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "disturbances incl shared arousal and sample composition",
+    "epsilon": "not empirically calibrated"
+  },
+  "control_assessment": {
+    "measurability": "partial; orthogonal readouts and matrix-specific calibration demonstrated in spike models",
+    "modulation": "no new voluntary modulation",
+    "causal_effect": "technical recovery manipulated, not human biological intent",
+    "selectivity": "unproven",
+    "bidirectionality": "unproven",
+    "feedback_free_retention": "unmeasured",
+    "generalization": "no CNS cargo-specific transfer established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0065",
+    "type": "conditional sharp partial identification via linear programming, standard math applied to BKM",
+    "assumptions": [
+      "known independently measured lineage-specific input total N_i>0",
+      "disjoint capture and flow-through, no false lineage or cargo labels",
+      "within-fraction positive and total signals share a common positive inverse gain gC or gF, fixed across occasions",
+      "loss cap L_i independently certified on native lineage; unknown loss cargo composition",
+      "continuous count equivalents, exact signals; measurement noise must be included separately",
+      "nonempty feasible gain polytope; zero gain boundaries are limiting only if strict positivity not ensured"
+    ],
+    "derivation": [
+      "Let A_i,B_i be total signals, a_i,b_i positive signals (0<=a<=A,0<=b<=B). Define R_i=A_i*gC+B_i*gF, Z_i=a_i*gC+b_i*gF.",
+      "Feasible G: gC,gF>0, N_i-L_i<=R_i<=N_i. Lost count M_i=N_i-R_i. True prevalence p_i=(Z_i+h_i)/N_i where 0<=h_i<=M_i.",
+      "Sharp delta inf=min_G[Z1/N1-(Z0+M0)/N0]; sup=max_G[(Z1+M1)/N1-Z0/N0]. For each g, endpoints attained by allocating all missing cargo to one occasion or the other; no independence of gains across time assumed.",
+      "If no loss and two total rows linearly independent, shared gains uniquely solved; if gains change across conditions, this inference fails."
+    ],
+    "test": "Freeze input and gain calibration independently; certify positive change only if lower bound >0 with simultaneous calibration/measurement uncertainty.",
+    "falsification": "Independent lineage-defined mixtures outside feasible gain constraints or known true contrast outside interval invalidate assumptions; no claim about control from positive contrast alone.",
+    "synthetic_input": {
+      "N": [
+        100,
+        100
+      ],
+      "A": [
+        60,
+        30
+      ],
+      "B": [
+        30,
+        70
+      ],
+      "a": [
+        12,
+        18
+      ],
+      "b": [
+        18,
+        21
+      ],
+      "L_grid": [
+        0,
+        5,
+        10,
+        20
+      ]
+    },
+    "executed_code": "function solve(L) {\n const rows=[[60,30,100],[30,70,100],[-60,-30,L-100],[-30,-70,L-100],[-1,0,0],[0,-1,0]];\n const v=[];\n for(let i=0;i<rows.length;i++)for(let j=i+1;j<rows.length;j++){\n const [a,b,c]=rows[i],[d,e,f]=rows[j],det=a*e-b*d;\n if(!det)continue;\n const x=(c*e-b*f)/det,y=(a*f-c*d)/det;\n if(rows.every(([a,b,c])=>a*x+b*y<=c+1e-9))v.push([x,y]);\n }\n return {L,vertices:v,lo:Math.min(...v.map(([x,y])=>(66*x+33*y-100)/100)),hi:Math.max(...v.map(([x,y])=>(100-24*x-67*y)/100))};\n}\nconsole.log([0,5,10,20].map(solve));",
+    "output": [
+      {
+        "L": 0,
+        "vertices": [
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ]
+        ],
+        "lo": 0.1,
+        "hi": 0.1
+      },
+      {
+        "L": 5,
+        "vertices": [
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.2575757575757576,
+            0.8181818181818182
+          ],
+          [
+            1.106060606060606,
+            0.9545454545454546
+          ],
+          [
+            1.1515151515151516,
+            0.8636363636363636
+          ]
+        ],
+        "lo": 0.045,
+        "hi": 0.14999999999999994
+      },
+      {
+        "L": 10,
+        "vertices": [
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.303030303030303,
+            0.7272727272727273
+          ],
+          [
+            1,
+            1
+          ],
+          [
+            1.0909090909090908,
+            0.8181818181818182
+          ]
+        ],
+        "lo": -0.01,
+        "hi": 0.19999999999999993
+      },
+      {
+        "L": 20,
+        "vertices": [
+          [
+            1.2121212121212122,
+            0.9090909090909091
+          ],
+          [
+            1.393939393939394,
+            0.5454545454545454
+          ],
+          [
+            0.7878787878787878,
+            1.0909090909090908
+          ],
+          [
+            0.9696969696969697,
+            0.7272727272727273
+          ]
+        ],
+        "lo": -0.12,
+        "hi": 0.30000000000000004
+      }
+    ],
+    "aggregate_calculation": {
+      "S3_recovery_ratio": 4.931506849315069,
+      "S3_input_ratio": 11,
+      "S3_recovered_particle_ratio": 54.24657534246575,
+      "S2_HT29_to_HEK_relative_recovery_drift_approx": 3,
+      "interpretation": "descriptive ratios of reported technical means/signals, not physiological estimates or hard bounds"
+    }
+  },
+  "red_team": [
+    "No randomized learning or causal intent evidence; technical manipulations only.",
+    "Spike commutability is not proven for native lineage/cargo; total loss cannot be taken from unrelated studies.",
+    "Flow-through indirect depletion can include adsorption or destruction; use direct independently calibrated measurements of both fractions.",
+    "Same gains assumption can fail with matrix, assay nonlinearity and concentration; joint uncertainty required.",
+    "S3 n=2 and prose/table mismatch; S2 three donor signal comparison is small; no publication-bias estimate.",
+    "No independent arousal control, no clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "S2 identical HEK293 signal across donors 5/7 but HT29 tripled, incompatible with a universally shared matrix multiplier for these signals.",
+    "S3 recovery load-dependent and fluorescent recovery differs from scatter; Table 1 3.2% versus prose 3.6% at lowest input; no adjudication.",
+    "No lineage-defined paired native CNS cargo assay with calibrated loss/gain or new voluntary molecular control/retention found."
+  ],
+  "new_frontier": "F05a",
+  "next_question": "Return to controlled human learning: is a predeclared independent physiological outcome changed after feedback withdrawal with an active comparator, and can attrition or common arousal explain the contrast? Seek independent measurements and held-out retention data rather than another synthetic EV loop.",
+  "decisions": [
+    "Use paired fraction mass closure and shared-gain feasibility rather than assume spike recovery transfers.",
+    "Use reported Table 1 values for descriptive calculation; no raw data or new inference test.",
+    "Switch next frontier to human learning; retain EV calibration as unresolved."
+  ]
+}
