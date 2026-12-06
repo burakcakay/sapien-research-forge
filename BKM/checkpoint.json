@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-061",
-  "last_path": "BKM/runs/20261206T161121Z-BKM-061.json",
-  "last_commit": "c2fa24c43d22b4f824f45beec2e0ac66455e3833",
+  "last_run": "BKM-062",
+  "last_path": "BKM/runs/20261206T171121Z-BKM-062.json",
+  "last_commit": "083de314e6e6ebc355249b0b67f1a6f4169e6d28",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -272,9 +272,13 @@
     "10.1006/cyto.2002.0892",
     "10.1074/jbc.M116.720029",
     "10.3389/fimmu.2020.575607",
-    "10.1093/function/zqae005"
+    "10.1093/function/zqae005",
+    "10.1038/s41598-025-22278-7",
+    "10.1038/s41592-021-01174-8",
+    "10.1002/jev2.12459",
+    "10.1007/s12035-025-04909-2"
   ],
-  "next_frontier": "F04e",
+  "next_frontier": "F04f",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -403,7 +407,9 @@
     "F04c: Free BDNF net gradient confounds tissue exchange J with platelet release R. Joint same-basis free/bound flux identifies signed net exchange only under steady, conserved two-pool model; errors add, storage and platelet losses require independent bounds. 441 synthetic signed configurations, 3969 perturbations; no real calibration.",
     "Preserve Rasmussen n8 estimate vs Tarassova n16 cerebral null, Thomas n12 sea-level gradient null despite doubled free BDNF and PF4 association, Carr n13 CSF mean +0.22 pg/mL but gradient p=.119 and 5 below quantification; exact sign test from 9/13 p=.26685 two-sided. No raw data; shared authors/cohort uncertainty; no learned molecular selectivity or retention.",
     "F04d: isoform-resolved corrected gross source/cleavage model gives sharp C interval [max(0,-z_p),z_m] under nonnegative sources and one-to-one mature-domain molar accounting; signed uptake unbounded without independent constraints. Same isoform does not distinguish neuronal vs endothelial origin. 861 synthetic observation pairs, 651 feasible, 6391 completions, 0 mismatch. No empirical calibration.",
-    "Preserve Bayas endothelial culture expression and opposite HUVEC direction; Chacon-Fernandez human/rat megakaryocyte vs mouse null; Le Blanc n10+20 precursor release null, no sequencing, 50-fold pool ratio contrast not lineage marker; Edman n16 exercise and assay disagreement, no source tracing, supplement unprocessed. F04c joint whole-blood/flow question still open; no new learned selectivity or retention."
+    "Preserve Bayas endothelial culture expression and opposite HUVEC direction; Chacon-Fernandez human/rat megakaryocyte vs mouse null; Le Blanc n10+20 precursor release null, no sequencing, 50-fold pool ratio contrast not lineage marker; Edman n16 exercise and assay disagreement, no source tracing, supplement unprocessed. F04c joint whole-blood/flow question still open; no new learned selectivity or retention.",
+    "F04e: S1 BDNF serum recombinant cross-response 1.3%/9.4% as point estimates only; conditional inversion and sign reversal counterexample. Matrix-matched calibration and orthogonal mass spectrometry required.",
+    "Preserve S2/S4 L1CAM bulk non-enrichment vs S3 rare single-EV co-detection; no independent CNS lineage ground truth, no joint human flux calibration, no learned selectivity/retention. NfL ratios from single experiment only."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -664,21 +670,24 @@
     "12182839",
     "27006395",
     "33324399",
-    "38706964"
+    "38706964",
+    "41131273",
+    "34092791",
+    "38868956",
+    "40210837"
   ],
-  "next_question": "Can published human isoform-specific kinetic or source-marker data jointly bound gross secretion, cleavage and uptake, and does any marker have independently validated specificity for neuronal vs endothelial source? Prioritize empirical calibration over further synthetic enumeration; consider assay validation and tissue-specific proteomics.",
+  "next_question": "Can orthogonal targeted mass spectrometry (mature neo-terminus vs pro-domain), validated source markers with peripheral lineage controls, and paired free/EV fractions establish a joint measurement matrix with bounded off-target response before a learned intervention is interpreted? Prioritize public calibration data or a null result.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "distinct_primary_reports": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0062",
-    "synthetic_observation_pairs": 861,
-    "synthetic_feasible_pairs": 651,
-    "synthetic_completions": 6391,
-    "processed_human_analysis": false,
-    "aggregate_reanalysis": true,
-    "raw_human_analysis": false
+    "mathematical_id": "BKM-M0063",
+    "synthetic_cases": 40401,
+    "synthetic_sign_reversals": 852,
+    "synthetic_inverse_mismatches": 0,
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
