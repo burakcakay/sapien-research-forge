@@ -1,0 +1,508 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-046",
+  "utc_slot": "2026-12-06T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-045",
+    "path": "BKM/runs/20261206T001121Z-BKM-045.json",
+    "commit": "88358e85203e5bbfb99525986006e58b9c29f30c",
+    "checkpoint_blob": "6e8bb8f836f4b8c6544e0752501e26b264d54643"
+  },
+  "frontier": "F03r",
+  "question": "Can a predeclared randomized novel-target challenge, first-trial outcome and independently calibrated baseline outer envelope distinguish flexible policy recombination from genuine biological reachable-set expansion, while bounding detector false negatives across context?",
+  "source_ledger": [
+    {
+      "author": "Bräcklein et al.",
+      "date": "2022-06-07",
+      "doi": "10.7554/eLife.72871",
+      "pmid": "35670561",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9208758/",
+      "access": "full text methods/results",
+      "species": "human",
+      "design": "within-subject repeated neurofeedback, 14 days; selected motor unit pairs",
+      "n": 7,
+      "comparator": "initial recruitment ramps and different target/feedback conditions; no parallel sham",
+      "measurement": "surface EMG decomposed discharge, force, target/angle hits",
+      "units": [
+        "% MVC",
+        "pulses/s",
+        "% successful attempts"
+      ],
+      "effect": {
+        "direct_low_threshold_pct": [
+          76,
+          78,
+          94
+        ],
+        "direct_high_threshold_pct": [
+          7,
+          2,
+          1
+        ],
+        "denominator": "successful attempts, at least angle hit, last five days, conditions I/II/III",
+        "high_threshold_direct_prior_high_activation_pct": 91.67,
+        "low_only_hit_small_vs_large_threshold_difference": [
+          0.61,
+          0.9
+        ],
+        "p": 0.016
+      },
+      "uncertainty": {
+        "low_only_hit_reported_plusminus": [
+          0.16,
+          0.05
+        ],
+        "type": null
+      },
+      "confounders": [
+        "history-dependent excitability",
+        "force proxy not synaptic input",
+        "selection of pairs",
+        "rare direct movements",
+        "no sham",
+        "small sample"
+      ]
+    },
+    {
+      "author": "Radhakrishnan et al.",
+      "date": "2008-07-30",
+      "doi": "10.1152/jn.90614.2008",
+      "pmid": "18667540",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2576223/",
+      "access": "full text methods/results",
+      "species": "human",
+      "design": "within-subject myoelectric mapping experiments",
+      "n": 22,
+      "comparator": "experiment A 10 intuitive/nonintuitive mappings; experiment B 12 sensory perturbation comparison",
+      "measurement": "cursor movement time; surface EMG coupling and crosstalk",
+      "units": [
+        "s",
+        "normalized EMG",
+        "R squared"
+      ],
+      "effect": {
+        "arm_crosstalk_R2": 0.0015,
+        "hand_crosstalk_R2": 0.014,
+        "p": 0.002,
+        "qualitative": "distal opposing muscle coupling reduced; proximal opposing pairs did not decouple within 192 trials"
+      },
+      "uncertainty": {
+        "reported_plusminus_R2": [
+          0.0005,
+          0.004
+        ],
+        "type": null
+      },
+      "confounders": [
+        "EMG cross talk",
+        "muscle selection",
+        "task mapping",
+        "finite training",
+        "no exhaustive baseline"
+      ]
+    },
+    {
+      "author": "Park and Caldwell",
+      "date": "2022-03-22",
+      "doi": "10.1016/j.humov.2022.102946",
+      "pmid": "35334208",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35334208/",
+      "access": "abstract",
+      "species": "human",
+      "design": "pre/post skill learning, secondary synergy analysis",
+      "n": null,
+      "comparator": "before vs after learning, parallel control not verified",
+      "measurement": "nonnegative matrix factorization of ten leg muscles and pedal force direction",
+      "units": [
+        "factor count"
+      ],
+      "effect": {
+        "factor_count_pre": 4,
+        "factor_count_post": 4,
+        "structure_changed": 1,
+        "amplitude_changed": 3
+      },
+      "uncertainty": null,
+      "confounders": [
+        "factor threshold",
+        "biomechanical task constraints",
+        "no causal actuator rank inference",
+        "possible prior cohort reuse"
+      ]
+    },
+    {
+      "author": "Gigli et al.",
+      "date": "2023-11-24",
+      "doi": "10.1088/1741-2552/ad0754",
+      "pmid": "37883969",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37883969/",
+      "additional_urls": [
+        "https://research.aalto.fi/en/publications/progressive-unsupervised-control-of-myoelectric-upper-limbs/",
+        "https://elib.dlr.de/202042/"
+      ],
+      "access": "abstract and institutional metadata",
+      "species": "human",
+      "design": "multi-session coadaptive virtual prosthesis comparison",
+      "n": 12,
+      "comparator": "2 congenital limb-difference PUM; 10 nondisabled PUM or nonprogressive alternative",
+      "measurement": "number of virtual functions learned, task success and movement quality",
+      "units": [
+        "function count"
+      ],
+      "effect": {
+        "limb_difference_functions": 3,
+        "nondisabled_available_functions": 4,
+        "qualitative": "nondisabled performance comparable across methods; limb-difference participants had more difficulty internalizing skills"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "decoder coadaptation",
+        "small clinical subgroup",
+        "pre-existing synergy vs new skill not distinguished",
+        "allocation details not verified"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.7554/eLife.72871",
+      "claim": "Apparent selective endpoint can be generated predominantly by common input and recruitment history; rare direct high-threshold activation not ruled out."
+    },
+    {
+      "source": "10.1152/jn.90614.2008",
+      "claim": "Learning novel mappings and distal decoupling does not imply novel physiological actuator; proximal limitation observed."
+    },
+    {
+      "source": "10.1016/j.humov.2022.102946",
+      "claim": "Performance improved without a change in extracted synergy count; count is a model-dependent statistic."
+    },
+    {
+      "source": "10.1088/1741-2552/ad0754",
+      "claim": "New virtual functions in a coadaptive interface do not isolate change in underlying biological reachable set."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "policy",
+      "common_drive",
+      "history_state",
+      "motor_unit_state",
+      "EMG_proxy",
+      "decoder",
+      "feedback_v",
+      "disturbance_w"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "policy",
+        "sign": null,
+        "evidence": "task instruction",
+        "condition": "trained task"
+      },
+      {
+        "from": "policy",
+        "to": "common_drive",
+        "sign": null,
+        "evidence": "10.7554/eLife.72871",
+        "condition": "inferred, not directly measured"
+      },
+      {
+        "from": "common_drive",
+        "to": "motor_unit_state",
+        "sign": "+",
+        "evidence": "10.7554/eLife.72871",
+        "condition": "recruitment phase; proxy force"
+      },
+      {
+        "from": "history_state",
+        "to": "motor_unit_state",
+        "sign": null,
+        "evidence": "10.7554/eLife.72871",
+        "condition": "hypothesized excitability dependence"
+      },
+      {
+        "from": "motor_unit_state",
+        "to": "EMG_proxy",
+        "sign": null,
+        "evidence": "10.7554/eLife.72871",
+        "condition": "decomposition error"
+      },
+      {
+        "from": "EMG_proxy",
+        "to": "decoder",
+        "sign": null,
+        "evidence": "10.1088/1741-2552/ad0754",
+        "condition": "interface"
+      },
+      {
+        "from": "decoder",
+        "to": "feedback_v",
+        "sign": null,
+        "evidence": "10.1088/1741-2552/ad0754",
+        "condition": "online feedback"
+      },
+      {
+        "from": "feedback_v",
+        "to": "policy",
+        "sign": null,
+        "evidence": "10.1088/1741-2552/ad0754",
+        "condition": "coadaptation"
+      },
+      {
+        "from": "disturbance_w",
+        "to": "EMG_proxy",
+        "sign": null,
+        "evidence": "10.1152/jn.90614.2008",
+        "condition": "cross talk and noise"
+      }
+    ]
+  },
+  "state_model": {
+    "measurement": "y=H(x)+epsilon; H includes EMG and frozen scoring; decoder output separate",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), x=(common drive, excitability/history, muscle state); hybrid relay abstraction below; not fitted",
+    "u": "intent",
+    "v": "external feedback",
+    "w": "arousal, fatigue, motion, drift",
+    "theta": "thresholds, gains, excitability parameters, unknown"
+  },
+  "control_assessment": {
+    "measurability": "EMG proxy supported; synaptic input not directly measured",
+    "modulation": "supported in selected skeletal motor tasks",
+    "causal_effect": "task and training effects supported within task; no selective autonomic causal effect",
+    "selectivity": "endpoint selectivity possible; independent input not established",
+    "bidirectional": "switching observed in selected motor tasks; independent input not established",
+    "feedback_free_retention": "not established by this round",
+    "generalization": "interface and task dependent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0047",
+    "type": "proved conditional combinatorial model, originality not established",
+    "assumptions": [
+      "n binary hysteretic relays initially all off; fixed symmetric nested thresholds +/-i; one scalar input chosen at each discrete step; action +/-k overwrites bits 1..k with 1 or 0; no noise, no biological calibration; unconstrained choice of abstract actions; matched reset and horizon"
+    ],
+    "claim": "Minimum number of scalar prefix-overwrite actions to reach target b is D(b)=sum_{i=1}^n |b_i-b_{i+1}|, b_{n+1}=0. Exactly sum_{j=0}^{min(h,n)} binomial(n,j) endpoint states reachable within h actions. All 2^n endpoints reachable by n actions despite one input dimension.",
+    "derivation": "Each overwrite deletes all boundaries internal to prefix and can change only boundary at k, hence raises D by at most 1. Starting all zero, D is a lower bound. For upper bound, take the boundary indices of target in strictly decreasing order, assign prefix at each boundary to its desired bit value; this writes target exactly in D actions. Boundary indicator vector is bijective with bit vector via backward XOR, giving binomial count.",
+    "counterexample": "n=2: scalar input reaches 00,10,11 and 01 (11 then overwrite first bit off). Independent endpoint pattern does not require independent simultaneous actuator channels. First recruitment of unit 2 without unit 1 from a verified all-off state is forbidden by the ideal strictly nested model; rare empirical deviations require evaluation, not ignored.",
+    "falsification": "Under independently verified reset, threshold ordering, full time-resolved observation and matched action bounds, an endpoint with D>h or first activation of higher-threshold relay without lower contradicts this particular model; it does not prove a new physical input channel. Empirical history state reset cannot be assumed. A longer horizon or different policy expands observed endpoints without changing plant.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "BFS of actual bitmask transitions versus independent popcount of adjacent XOR",
+      "code": "function test(n){const N=2**n,d=new Int32Array(N).fill(-1),q=[0];d[0]=0;for(let i=0;i<q.length;i++){let x=q[i];for(let k=1;k<=n;k++){let m=(1<<k)-1;for(let y of [x|m,x&~m])if(d[y]<0){d[y]=d[x]+1;q.push(y)}}}let bad=0,h=Array(n+1).fill(0);for(let x=0;x<N;x++){let z=x^(x>>1),c=0;while(z){c+=z&1;z>>=1}if(d[x]!==c)bad++;h[d[x]]++}return {n,states:q.length,violations:bad,histogram:h,max:Math.max(...d)}}",
+      "results": [
+        {
+          "n": 1,
+          "states": 2,
+          "violations": 0,
+          "histogram": [
+            1,
+            1
+          ],
+          "max": 1
+        },
+        {
+          "n": 2,
+          "states": 4,
+          "violations": 0,
+          "histogram": [
+            1,
+            2,
+            1
+          ],
+          "max": 2
+        },
+        {
+          "n": 3,
+          "states": 8,
+          "violations": 0,
+          "histogram": [
+            1,
+            3,
+            3,
+            1
+          ],
+          "max": 3
+        },
+        {
+          "n": 4,
+          "states": 16,
+          "violations": 0,
+          "histogram": [
+            1,
+            4,
+            6,
+            4,
+            1
+          ],
+          "max": 4
+        },
+        {
+          "n": 5,
+          "states": 32,
+          "violations": 0,
+          "histogram": [
+            1,
+            5,
+            10,
+            10,
+            5,
+            1
+          ],
+          "max": 5
+        },
+        {
+          "n": 6,
+          "states": 64,
+          "violations": 0,
+          "histogram": [
+            1,
+            6,
+            15,
+            20,
+            15,
+            6,
+            1
+          ],
+          "max": 6
+        },
+        {
+          "n": 7,
+          "states": 128,
+          "violations": 0,
+          "histogram": [
+            1,
+            7,
+            21,
+            35,
+            35,
+            21,
+            7,
+            1
+          ],
+          "max": 7
+        },
+        {
+          "n": 8,
+          "states": 256,
+          "violations": 0,
+          "histogram": [
+            1,
+            8,
+            28,
+            56,
+            70,
+            56,
+            28,
+            8,
+            1
+          ],
+          "max": 8
+        },
+        {
+          "n": 9,
+          "states": 512,
+          "violations": 0,
+          "histogram": [
+            1,
+            9,
+            36,
+            84,
+            126,
+            126,
+            84,
+            36,
+            9,
+            1
+          ],
+          "max": 9
+        },
+        {
+          "n": 10,
+          "states": 1024,
+          "violations": 0,
+          "histogram": [
+            1,
+            10,
+            45,
+            120,
+            210,
+            252,
+            210,
+            120,
+            45,
+            10,
+            1
+          ],
+          "max": 10
+        },
+        {
+          "n": 11,
+          "states": 2048,
+          "violations": 0,
+          "histogram": [
+            1,
+            11,
+            55,
+            165,
+            330,
+            462,
+            462,
+            330,
+            165,
+            55,
+            11,
+            1
+          ],
+          "max": 11
+        },
+        {
+          "n": 12,
+          "states": 4096,
+          "violations": 0,
+          "histogram": [
+            1,
+            12,
+            66,
+            220,
+            495,
+            792,
+            924,
+            792,
+            495,
+            220,
+            66,
+            12,
+            1
+          ],
+          "max": 12
+        }
+      ],
+      "total_states": 8190,
+      "violations": 0,
+      "raw_human_analysis": false
+    }
+  },
+  "red_team": [
+    "Endpoint success vs input selectivity and structural change distinct.",
+    "Common drive is inferred from force and EMG; history and unobserved inputs not eliminated.",
+    "Fixed thresholds and exact reset are idealized; true firing rates continuous, thresholds variable, effort/energy/time and safety constraints not represented.",
+    "Finite samples and decoder selection; no direct causal attribution or validated baseline outer bound; random novel target by itself cannot exclude policy recombination.",
+    "No clinical or self-experiment instructions; purely abstract dimensionless computation.",
+    "Publication bias and historic cohort/DOI audit remain open."
+  ],
+  "negative_null_findings": [
+    "Bräcklein high-only direct hits rare; no robust independent recruitment inference, nonzero rare deviations preserved.",
+    "Radhakrishnan proximal decoupling absent in studied window; vibration impaired performance but learning rate not detectably changed.",
+    "Park synergy count unchanged; Gigli nondisabled comparator comparable; not equivalence test.",
+    "No new selective autonomic trial, delayed retention, or raw human reanalysis."
+  ],
+  "new_frontier": "F03s",
+  "next_question": "Can independently calibrated history/reset and full trajectories, rather than endpoint successes, falsify a shared-drive hysteresis envelope using matched horizon and held-out novel targets? How robust is the combinatorial bound to uncertain threshold order and missed intermediate events?",
+  "decisions": [
+    "Selected motor unit physiology, myoelectric robotics and hybrid hysteresis control rather than repeat endpoint statistics.",
+    "PubMed, PMC, Aalto and DLR metadata accessed; Park/Gigli abstract only; no raw data downloaded; source cohort independence unverified.",
+    "No directory listing action exposed; exact slot filename and commit search checked, alternate filename coverage incomplete."
+  ]
+}
