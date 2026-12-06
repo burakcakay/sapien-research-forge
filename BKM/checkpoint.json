@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-055",
-  "last_path": "BKM/runs/20261206T101121Z-BKM-055.json",
-  "last_commit": "7d8421435156106301b5c2cd8526d78094ee7a08",
+  "last_run": "BKM-056",
+  "last_path": "BKM/runs/20261206T111121Z-BKM-056.json",
+  "last_commit": "af522d0cea1d67b98367c33a6eb8c170c707bf14",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -248,9 +248,13 @@
     "10.1088/1741-2560/11/2/026007",
     "10.7554/eLife.34518",
     "10.1523/ENEURO.0105-22.2022",
-    "10.1038/s41592-024-02232-7"
+    "10.1038/s41592-024-02232-7",
+    "10.3389/fnhum.2017.00119",
+    "10.1016/j.clinph.2004.07.004",
+    "10.3389/fnins.2021.591006",
+    "10.1111/j.1469-8986.1977.tb01171.x"
   ],
-  "next_frontier": "F03z3",
+  "next_frontier": "F03z4",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -367,7 +371,9 @@
     "F03z: event tolerance F1=1 does not constrain occupancy frame error to zero; bound K<=|affected-frame union|<=2C+U with matched identities and calibrated timing. Frozen grid, reference uncertainty and physiological recruitment mapping required. Preserve F03z joint candidate-set and split/missing problem.",
     "MUnitQuest tutorial pinned 10 synthetic TSVs (8 nonempty,3387 events); 1-sample boundary perturbation changes 672/39 distinct frames summed per recording for 20/205-sample grids. Not observed decoder error. Preserve Kline 6 humans and synthesized accuracy, Skarabot removed one-third simulated evoked spikes for matching, sensitivity context dependence, MUniverse abstract only. No paired human/hybrid decoder data, no new selective control or retention.",
     "F03z2: phase-averaged joint event edit bound U+2I+2/W sum min(W,delta) and reference triangle exact outer bound for fixed common identity coordinates, no clipping and known correspondences. Mean is not worst case; independent reference error and collision-stratified block bounds pending.",
-    "Preserve Hu 119/1143 common units, Yger 4.8/15.2% in vitro and 14.8/67.8% in vivo selected groups, reused Neto, Garcia collision recall degradation and Kilosort best-match limits. Zenodo/Figshare DNS failures. Reused external synthetic fixture, 3387 events, no real paired decoder analysis or selective autonomic retention."
+    "Preserve Hu 119/1143 common units, Yger 4.8/15.2% in vitro and 14.8/67.8% in vivo selected groups, reused Neto, Garcia collision recall degradation and Kilosort best-match limits. Zenodo/Figshare DNS failures. Reused external synthetic fixture, 3387 events, no real paired decoder analysis or selective autonomic retention.",
+    "F03z3: paired binary online/audit agreement and discordance error budgets give sharp latent target count bounds only if externally certified arm-specific simultaneous caps; hidden audit can share nuisance. No real paired calibration, keep motor-unit occupancy/collision and reference error open.",
+    "Preserve Paluch 7/14 vs 1/18 post hoc classified muscle, sham case not systematic; McFarland selected 7 users; Ide-Walters early EEG interaction but pain group-by-session null, imputation and investigator unblinded; DeGood asymmetric alpha/EMG and vasoconstriction. No new selective autonomic retention or raw reanalysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -604,15 +610,19 @@
     "24556614",
     "29557782",
     "36171060",
-    "38589517"
+    "38589517",
+    "28373836",
+    "15589184",
+    "34381326",
+    "854555"
   ],
-  "next_question": "Can a frozen occupancy score with explicit collision-stratum and reference-error upper bounds be calibrated on independently paired real recordings, including low-amplitude and unmatched units? If raw paired files remain inaccessible, use published condition-specific denominators to derive partial bounds or record null; return to causal control experiments rather than indefinite synthetic refinements.",
+  "next_question": "Can a preregistered feedback-contingency comparison with a frozen, hidden, independently calibrated physiological audit (including agreement strata and excluded/low-quality trials) establish a positive target effect despite learned peripheral shortcuts? Seek public all-trial simultaneous EEG/EMG or independent physiological outcome datasets and compare real vs sham by assignment. If no calibration, report partial/null rather than another synthetic expansion.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
-    "mathematical_id": "BKM-M0056",
-    "external_synthetic_events": 3387,
-    "phase_comparisons": 6750,
+    "mathematical_id": "BKM-M0057",
+    "synthetic_configurations": 4096,
+    "latent_completions": 90000,
     "raw_human_analysis": false
   },
   "seen_other_ids": [
