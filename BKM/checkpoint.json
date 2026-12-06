@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-048",
-  "last_path": "BKM/runs/20261206T031121Z-BKM-048.json",
-  "last_commit": "570a59134589b6beba493b91a530bcc0aa990fe6",
+  "last_run": "BKM-049",
+  "last_path": "BKM/runs/20261206T041121Z-BKM-049.json",
+  "last_commit": "a145a0107f3736667a21b5ed25296155693243cf",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -218,9 +218,14 @@
     "10.1152/jn.00025.2001",
     "10.1088/1741-2560/11/1/016008",
     "10.1007/s00221-023-06694-7",
-    "10.1113/EP094031"
+    "10.1113/EP094031",
+    "10.1113/JP273662",
+    "10.1016/j.jelekin.2026.103231",
+    "10.3390/sports14070305",
+    "10.1038/s41597-023-02114-1",
+    "10.1016/j.jmva.2021.104879"
   ],
-  "next_frontier": "F03u",
+  "next_frontier": "F03v",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -323,7 +328,9 @@
     "F03s: fixed unknown relay thresholds allow exact global trajectory feasibility via acyclic strict order graph; hidden intra-step excursions and threshold drift can invalidate rejection. Calibrate temporal resolution, drift and EMG errors independently; no actuator inference.",
     "Preserve Beauchamp torque CV degradation and trial exclusion; Orssatto gastrocnemius high contrast null; Hassan pair timing/clustered units; Revill delta-F nonuniqueness. Data on request only; no raw human reanalysis or retention evidence.",
     "F03t: time-expanded threshold drift is exact difference-constraint feasibility only with calibrated positive margins and finite latent completion budgets. 00->10->01 needs d>=m+g/2 without hidden steps; fixed-threshold hidden 11 can restore feasibility. No independent physiological d,g,m,E,J yet.",
-    "Preserve Gorassini short-interval proxy change and longer-interval null; Romaiguere fluctuating thresholds; Holobar spike-level not path-level accuracy; Beausejour high-force selection sensitivity; Darendeli context dependence, 54/60 blocks and MVC normalization/smoothing confounds. Figshare 32509461 link only; no raw analysis or new selective autonomic retention."
+    "Preserve Gorassini short-interval proxy change and longer-interval null; Romaiguere fluctuating thresholds; Holobar spike-level not path-level accuracy; Beausejour high-force selection sensitivity; Darendeli context dependence, 54/60 blocks and MVC normalization/smoothing confounds. Figshare 32509461 link only; no raw analysis or new selective autonomic retention.",
+    "F03u: use frozen nested reachability score with all-assigned subject-level exchangeable reference blocks; rank rejection is reference atypicality, not physical actuator proof. Missing calibration infinity is conservative, test missing abstains; avoid within-subject pseudoreplication and independently calibrate physical budgets.",
+    "Preserve Marcos-Frutos 66–78% tracking loss, 17 enrolled/one without units, higher-yield trial selection and lower unit-level reliability; Sahinis ~30% tracked; Martinez-Valdes 16–21% across three sessions. Bradford OSF 9S3U6 inaccessible; NEMAR one-subject metadata only. No raw analysis or independent physiological bounds."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -532,15 +539,19 @@
     "11929907",
     "24654270",
     "37707570",
-    "42667666"
+    "42667666",
+    "28032343",
+    "43085280",
+    "42506848",
+    "37414829"
   ],
-  "next_question": "Can independent held-out synchronized motor-unit recordings establish simultaneous time-local upper bounds for threshold drift, decoding path corruption and missing excursions in a common-drive coordinate, rather than using pooled ICC or spike sensitivity as deterministic bounds? If not, develop a probabilistic rejection with subject/block-level coverage.",
+  "next_question": "Can partially verified identity and time-aligned intramuscular/surface motor-unit recordings produce a conservative full-path error score including missing and untracked units, and can independent matched subjects validate transport to novel tasks? If no reference labels are available, derive partial-identification bounds on null scores rather than imputing a single true path.",
   "last_delta": {
     "new_dois": 5,
-    "new_pmids": 5,
-    "mathematical_id": "BKM-M0049",
-    "graph_path_checks": 320,
-    "independent_path_checks": 64,
+    "new_pmids": 4,
+    "mathematical_id": "BKM-M0050",
+    "synthetic_rank_labels": 20,
+    "pseudoreplication_ranks": 6,
     "raw_human_analysis": false
   },
   "seen_other_ids": [
