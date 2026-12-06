@@ -1,0 +1,372 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-062",
+  "utc_slot": "2026-12-06T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-061",
+    "last_path": "BKM/runs/20261206T161121Z-BKM-061.json",
+    "last_commit": "c2fa24c43d22b4f824f45beec2e0ac66455e3833",
+    "checkpoint_blob": "30329290dc60316f05d56f5798f2b1a67d44cfa6"
+  },
+  "frontier": "F04e",
+  "question": "Can published human isoform-specific kinetic or source-marker data jointly bound gross secretion, cleavage and uptake, and does any marker have independently validated specificity for neuronal vs endothelial source? Prioritize empirical calibration over further synthetic enumeration; consider assay validation and tissue-specific proteomics.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature publisher",
+    "Wiley publisher",
+    "Springer publisher"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Fernandez et al., Scientific Reports 15, 37150 (2025)",
+      "date": "2025",
+      "doi": "10.1038/s41598-025-22278-7",
+      "pmid": "41131273",
+      "url": "https://www.nature.com/articles/s41598-025-22278-7",
+      "access": "indexed full-text methods/results/discussion and PubMed abstract; direct re-open blocked",
+      "type": "primary comparative analytical validation",
+      "population": "human serum and recombinant controls",
+      "n": 23,
+      "control": "recombinant pro/mature standards, immunoblot, duplicate assays, total-minus-pro comparison",
+      "measurement": "ELISA cross-reactivity and serum concentration",
+      "unit": "percent cross-reactivity",
+      "effect": {
+        "pro_kit_DY3175_mature_cross_percent": 1.3,
+        "mature_kit_DBD00_pro_cross_percent": 9.4,
+        "other_pro_kits_percent": [
+          1.5,
+          1.7
+        ],
+        "direct_vs_subtraction_variation_percent": 15
+      },
+      "uncertainty": null,
+      "confounders": [
+        "matrix/dilution effects",
+        "kit-dependent specificity",
+        "recombinant response need not equal endogenous response",
+        "serum not plasma"
+      ],
+      "finding": "None of tested mature assays was fully isoform-specific; coefficients are analytical point estimates, not error bounds."
+    },
+    {
+      "id": "S2",
+      "citation": "Norman et al., Nature Methods 18, 631–634 (2021)",
+      "date": "2021-06-03",
+      "doi": "10.1038/s41592-021-01174-8",
+      "pmid": "34092791",
+      "url": "https://www.nature.com/articles/s41592-021-01174-8",
+      "access": "publisher and PubMed abstracts; PMC direct access blocked",
+      "type": "primary analytical validation",
+      "population": "human plasma and CSF",
+      "n": null,
+      "control": null,
+      "measurement": "single-molecule immunoassays and EV association",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "bulk fractionation can miss rare EV subpopulation",
+        "method-specific sensitivity"
+      ],
+      "finding": "Authors advise against L1CAM as a neuronal EV isolation marker after failure to establish association in tested biofluids."
+    },
+    {
+      "id": "S3",
+      "citation": "Nogueras-Ortiz et al., Journal of Extracellular Vesicles 13, e12459 (2024)",
+      "date": "2024-06-13",
+      "doi": "10.1002/jev2.12459",
+      "pmid": "38868956",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11170079/",
+      "access": "PMC full-text selected methods/results and abstract",
+      "type": "primary analytical validation",
+      "population": "human plasma, human iPSC neurons and rat neuronal culture",
+      "n": null,
+      "n_detail": "Figure 2 a–f,h averages 3 subjects; additional donors mentioned; no total extracted",
+      "control": "L1CAM-negative EVs, detergent, EV-depleted plasma, culture vehicle",
+      "measurement": "single-EV marker co-detection",
+      "unit": "percent of respective EV populations",
+      "effect": {
+        "L1CAM_positive_neuronal_marker_range": [
+          30,
+          63
+        ],
+        "L1CAM_negative_neuronal_marker_range": [
+          0.8,
+          3.9
+        ]
+      },
+      "uncertainty": "ranges across markers, not confidence intervals",
+      "confounders": [
+        "neuronal markers not independent lineage ground truth",
+        "peripheral expression of L1CAM",
+        "method and threshold effects",
+        "industry affiliations"
+      ],
+      "finding": "Co-detection supports enrichment of a subpopulation, not pure CNS lineage or BDNF production flux."
+    },
+    {
+      "id": "S4",
+      "citation": "Kadam et al., Molecular Neurobiology 62, 10427–10442 (2025)",
+      "date": "2025-04-10",
+      "doi": "10.1007/s12035-025-04909-2",
+      "pmid": "40210837",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12289729/",
+      "access": "PMC full-text selected methods/results and abstract",
+      "type": "primary analytical validation",
+      "population": "human biofluids and iPSC-derived neurons/hematopoietic cells",
+      "n": null,
+      "n_detail": "SEC particle profiles: plasma n=5, CSF n=3, neuronal conditioned medium n=3; neuronal cell lines for NfL n=4, hematopoietic control n=1; unique human donor total not extracted",
+      "control": "Calnexin immunocapture, EV/non-EV fractions, hematopoietic cell EV comparator",
+      "measurement": "EV enrichment, NTA, proteomics, NfL",
+      "unit": "pg/mL per mL starting biofluid as reported",
+      "effect": {
+        "CSF_EV_NfL": 9.68,
+        "CSF_nonEV_NfL": 488.51,
+        "plasma_EV_NfL": 0.72,
+        "plasma_nonEV_NfL": 19.54
+      },
+      "uncertainty": "NTA profiles mean ± SEM; NfL concentrations here from one experiment, CI not extracted",
+      "confounders": [
+        "pooled samples",
+        "rare EVs could be missed",
+        "isolation and antibody method dependence",
+        "NfL detection not exclusive CNS lineage"
+      ],
+      "finding": "No reliable L1CAM EV enrichment across tested sources; neuronal-associated NfL detected in EV fraction."
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four distinct primary publications, distinct lead research groups; donor independence not fully verified. Zero learned intervention replications.",
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "notes": "No raw or supplementary datasets downloaded. Published analytical coefficients and aggregate NfL measurements used; no physiological experiment."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_behavior"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "N",
+        "type": "neuronal_source"
+      },
+      {
+        "id": "E",
+        "type": "endothelial_peripheral_source"
+      },
+      {
+        "id": "P",
+        "type": "precursor_pool"
+      },
+      {
+        "id": "M",
+        "type": "mature_pool"
+      },
+      {
+        "id": "EV",
+        "type": "vesicle_fraction"
+      },
+      {
+        "id": "L",
+        "type": "soluble_L1CAM"
+      },
+      {
+        "id": "yp",
+        "type": "assay"
+      },
+      {
+        "id": "ym",
+        "type": "assay"
+      },
+      {
+        "id": "q",
+        "type": "marker_measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "context_dependent",
+        "evidence": "hypothesis/model"
+      },
+      {
+        "from": "u",
+        "to": "N",
+        "sign": "unknown",
+        "evidence": "not established in these studies"
+      },
+      {
+        "from": "u",
+        "to": "E",
+        "sign": "unknown",
+        "evidence": "not established"
+      },
+      {
+        "from": "w",
+        "to": "P",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "N",
+        "to": "P",
+        "sign": "+",
+        "evidence": "prior biological model; source flux not measured"
+      },
+      {
+        "from": "E",
+        "to": "P",
+        "sign": "+",
+        "evidence": "prior model; source flux not measured"
+      },
+      {
+        "from": "P",
+        "to": "M",
+        "sign": "+",
+        "evidence": "prior precursor conversion model"
+      },
+      {
+        "from": "P",
+        "to": "ym",
+        "sign": "+",
+        "evidence": "S1 recombinant cross-reactivity; local linear approximation"
+      },
+      {
+        "from": "M",
+        "to": "yp",
+        "sign": "+",
+        "evidence": "S1 recombinant cross-reactivity; local linear approximation"
+      },
+      {
+        "from": "P",
+        "to": "yp",
+        "sign": "+",
+        "evidence": "S1"
+      },
+      {
+        "from": "M",
+        "to": "ym",
+        "sign": "+",
+        "evidence": "S1"
+      },
+      {
+        "from": "N",
+        "to": "EV",
+        "sign": "+",
+        "evidence": "S3/S4 cultured neuronal EV"
+      },
+      {
+        "from": "E",
+        "to": "EV",
+        "sign": "+",
+        "evidence": "hypothetical peripheral contribution, not calibrated"
+      },
+      {
+        "from": "EV",
+        "to": "q",
+        "sign": "+",
+        "evidence": "S3 co-detection; S2/S4 disagree on enrichment"
+      },
+      {
+        "from": "L",
+        "to": "q",
+        "sign": "assay_dependent",
+        "evidence": "S2/S4 soluble L1CAM; interference hypothesized"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "P",
+      "M",
+      "EV_N",
+      "EV_other",
+      "L"
+    ],
+    "F": "dP/dt=S_p(u,v,w;theta)-C(P;theta)-k_p P; dM/dt=S_m(u,v,w;theta)+C(P;theta)-k_m M; dEV_i/dt=r_i(u,v,w;theta)-d_i EV_i; dL/dt=r_L-d_L L",
+    "H": "y_p=P+alpha M+eps_p; y_m=M+beta P+eps_m; q=h_N EV_N+h_other EV_other+h_L L+eps_q",
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "disturbances incl sampling and arousal",
+    "units": "normalized assay response units; rates consistent within each pool; not a calibrated molar balance",
+    "limitations": "assay mixing of concentration response distinct from biochemical conversion and EV source attribution"
+  },
+  "control_assessment": {
+    "measurability": "partial analytical validation",
+    "modulation": "no new learned intervention evidence",
+    "causal_effect": "assay cross-response verified on standards; no voluntary physiological causality tested",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not measured",
+    "generalization": "matrix and protocol dependent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0063",
+    "type": "conditional linear inverse and counterexample, known linear algebra application",
+    "assumptions": [
+      "same calibrated response scale; local linear additive cross-reactivity",
+      "constant alpha=0.013 and beta=0.094 used as illustrative point values from S1, not proven bounds",
+      "same assay coefficients before and after",
+      "no noise for exact synthetic check"
+    ],
+    "derivation": "Delta y_p=Delta P+alpha Delta M; Delta y_m=beta Delta P+Delta M. If 1-alpha beta>0, Delta M=(Delta y_m-beta Delta y_p)/(1-alpha beta). A true increase can appear negative when Delta P< -Delta M/beta. With independently justified beta in [bL,bU], sign is robust only if min/max of Delta y_m-beta Delta y_p over endpoints (plus measurement error bounds) excludes zero; alpha must keep determinant positive. In source mixture q=h_N EV_N+h_other EV_other+h_L L, isoform invertibility does not identify tissue lineage.",
+    "noise_extension": "For fixed coefficients and observed change errors bounded by ep,em, |error in reconstructed Delta M| <= (em+abs(beta)*ep)/abs(1-alpha beta). If coefficient changes between times, additional terms from baseline concentrations appear; no transfer of serum coefficients to plasma.",
+    "falsification": "Independent matrix-matched dilution/spike recovery and orthogonal targeted mass spectrometry disagree with predicted mixture within calibrated tolerance, or coefficient drift invalidates fixed matrix. Source specificity requires independently labeled lineage negatives and positives.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact scaled integer enumeration on signed change grid -100..100 for both variables; plus descriptive aggregate ratios",
+      "code": "let cases=0,reversals=0,mismatches=0;const a=13,b=94,S=1000,det=S*S-a*b;\nfor(let p=-100;p<=100;p++)for(let m=-100;m<=100;m++){\n const yp=S*p+a*m,ym=S*m+b*p;\n const pn=S*yp-a*ym,mn=S*ym-b*yp;\n cases++;if(pn!==det*p||mn!==det*m)mismatches++;\n if(m!==0&&ym!==0&&Math.sign(m)!==Math.sign(ym))reversals++;\n}\nconst p=-100,m=5,yp=(S*p+a*m)/S,ym=(S*m+b*p)/S;\nreturn {cases,reversals,mismatches,determinant:det/(S*S),example:{p,m,yp,ym},sign_flip_threshold_pro_to_mature: S/b,CSF_EV_share_percent:100*9.68/(9.68+488.51),plasma_EV_share_percent:100*.72/(.72+19.54)};",
+      "results": {
+        "cases": 40401,
+        "reversals": 852,
+        "mismatches": 0,
+        "determinant": 0.998778,
+        "example": {
+          "p": -100,
+          "m": 5,
+          "yp": -99.935,
+          "ym": -4.4
+        },
+        "sign_flip_threshold_pro_to_mature": 10.638297872340425,
+        "CSF_EV_share_percent": 1.9430337822918966,
+        "plasma_EV_share_percent": 3.553800592300099
+      }
+    },
+    "novelty": "No claim of novel general theorem; BKM-specific assay sign inversion and source-versus-form distinction."
+  },
+  "red_team": [
+    "Cross-reactivity percentage may not be a universal linear coefficient; recombinant standards, mass/molar basis and endogenous matrices differ.",
+    "Published range of marker co-detection is neither PPV for neuronal lineage nor sensitivity/specificity; cannot use it as mixing coefficient.",
+    "Bulk non-enrichment and rare single-vesicle co-detection may coexist; do not declare either paper refuted solely by differing method.",
+    "NfL fractions are descriptive ratios from one experiment, not recovery efficiency or neuronal EV fraction.",
+    "Selection, small method-specific n, commercial affiliations, publication bias and absent raw data limit generalization.",
+    "No clinical intervention or self-experiment; no causal control inference from assay validation."
+  ],
+  "negative_null_findings": [
+    "No tested mature BDNF kit demonstrated complete specificity (S1).",
+    "L1CAM source specificity remains contested: S2/S4 negative, S3 positive enrichment; no calibrated CNS-vs-endothelial specificity matrix.",
+    "No joint human isotope/cleavage/uptake measurement identified; no independent voluntary molecular selectivity or retention.",
+    "No new independent human intervention replication; raw datasets not processed."
+  ],
+  "new_frontier": "F04f",
+  "next_question": "Can orthogonal targeted mass spectrometry (mature neo-terminus vs pro-domain), validated source markers with peripheral lineage controls, and paired free/EV fractions establish a joint measurement matrix with bounded off-target response before a learned intervention is interpreted? Prioritize public calibration data or a null result.",
+  "decisions": [
+    "Prioritized assay validation and lineage marker conflict over further flux enumeration.",
+    "Used exact integer arithmetic and published point coefficients only as illustrative local response model.",
+    "Preserved all existing pending questions."
+  ]
+}
