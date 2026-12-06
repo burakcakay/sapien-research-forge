@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-050",
-  "last_path": "BKM/runs/20261206T051121Z-BKM-050.json",
-  "last_commit": "918445112c3171139d6b8f1e4adc751882c5a4db",
+  "last_run": "BKM-051",
+  "last_path": "BKM/runs/20261206T061121Z-BKM-051.json",
+  "last_commit": "20be1e48acaa94e88b7d547a6c47840cdac9b333",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -229,9 +229,13 @@
     "10.1113/JP270635",
     "10.1016/j.jelekin.2021.102548",
     "10.3390/s26175539",
-    "10.1152/jn.00855.2010"
+    "10.1152/jn.00855.2010",
+    "10.1109/TNSRE.2018.2836859",
+    "10.1113/JP287913",
+    "10.1088/1741-2560/13/2/026027",
+    "10.1093/biomtc/ujad028"
   ],
-  "next_frontier": "F03w",
+  "next_frontier": "F03x",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -338,7 +342,9 @@
     "F03u: use frozen nested reachability score with all-assigned subject-level exchangeable reference blocks; rank rejection is reference atypicality, not physical actuator proof. Missing calibration infinity is conservative, test missing abstains; avoid within-subject pseudoreplication and independently calibrate physical budgets.",
     "Preserve Marcos-Frutos 66–78% tracking loss, 17 enrolled/one without units, higher-yield trial selection and lower unit-level reliability; Sahinis ~30% tracked; Martinez-Valdes 16–21% across three sessions. Bradford OSF 9S3U6 inaccessible; NEMAR one-subject metadata only. No raw analysis or independent physiological bounds.",
     "F03v: interval-valued latent full-path scores imply p_L<=p_true<=p_U; reject only upper p, with joint containment error added to nominal alpha. Shared blind spots and unknown roster can make bounds vacuous. No empirical score containment calibrated.",
-    "Preserve Kleine low-force completeness, Holobar conditional matched agreement, Yavuz high-force iEMG limit, Hug same-decomposition reliability and reused recordings; Arteaga shared benchmark 106/135 matched, 96 high agreement, reported 30 misses versus implied 29; 47 extra not false positives by default. Farina/Enoka critique not empirical study. Figshare 13695937 metadata only; direct access failed. No new selective autonomic control or raw human analysis."
+    "Preserve Kleine low-force completeness, Holobar conditional matched agreement, Yavuz high-force iEMG limit, Hug same-decomposition reliability and reused recordings; Arteaga shared benchmark 106/135 matched, 96 high agreement, reported 30 misses versus implied 29; 47 extra not false positives by default. Farina/Enoka critique not empirical study. Figshare 13695937 metadata only; direct access failed. No new selective autonomic control or raw human analysis.",
+    "F03w: given globally consistent true-positive roster identities, pairwise overlaps bound triple overlap exactly. A finite population cap or independently certified conditional rescue lower bound is needed for all-zero mass; nested third detector adds no rescue. Pairwise identities may be inconsistent; carry joint matching constraints forward.",
+    "Preserve Chen 22/84 selected, 34/171 conditional reference fraction, no third-only detections under consistent matching; Grison pilot1 n=2 and RoA p=.08; Negro matched-only abstract; Aleshin identifying-assumption warning. NEMAR nm000165 tree metadata and EDF pointer files only, manifest inaccessible; no paired raw analysis or physiological rescue bound."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -557,17 +563,21 @@
     "26115007",
     "33838590",
     "42740158",
-    "21304161"
+    "21304161",
+    "29877840",
+    "40096591",
+    "26924829",
+    "38456546"
   ],
-  "next_question": "Can independently validated physical reference channels and a bounded roster construct admissible identity/time matchings without postselecting jointly detected units? Prioritize an accessible paired spike-train dataset, report matching ambiguity and worst-case path score using assignment optimization; if inaccessible, test identifiability with three detectors and explicitly bounded shared blindness.",
+  "next_question": "Can a globally consistent multi-list identity assignment be certified from spike-time and waveform intervals, with independently bounded false-positive and missed-detection rates? Prioritize small downloadable paired datasets and compare exact hypergraph matching bounds against pairwise greedy matching; when no true roster exists, separately calibrate conditional rescue via independent reference sampling rather than assuming positive rescue for nested detectors.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "mathematical_id": "BKM-M0051",
-    "interval_configurations": 1296,
-    "score_completions": 10000,
-    "raw_human_analysis": false,
-    "aggregate_reanalysis": true
+    "new_dois": 4,
+    "new_pmids": 4,
+    "mathematical_id": "BKM-M0052",
+    "tables": 12870,
+    "margin_configs": 6105,
+    "mismatches": 0,
+    "raw_human_analysis": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
