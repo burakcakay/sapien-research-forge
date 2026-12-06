@@ -1,0 +1,473 @@
+{
+  "status": "FINITE_PASS_NOT_FORMAL",
+  "refs": [
+    {
+      "family": "Hamming",
+      "m": 2,
+      "n": 3,
+      "r": 2,
+      "weights": [
+        2,
+        3
+      ],
+      "numerator": 10,
+      "denominator": 4,
+      "lower": 10,
+      "subsets": 8,
+      "literal": {
+        "numerator": 20,
+        "denominator": 8,
+        "nonterminal_states": 13
+      }
+    },
+    {
+      "family": "Hamming",
+      "m": 3,
+      "n": 7,
+      "r": 3,
+      "weights": [
+        4,
+        6,
+        7
+      ],
+      "numerator": 42,
+      "denominator": 8,
+      "lower": 42,
+      "subsets": 128,
+      "literal": {
+        "numerator": 672,
+        "denominator": 128,
+        "nonterminal_states": 1331
+      }
+    },
+    {
+      "family": "Hamming",
+      "m": 4,
+      "n": 15,
+      "r": 4,
+      "weights": [
+        8,
+        12,
+        14,
+        15
+      ],
+      "numerator": 170,
+      "denominator": 16,
+      "lower": 170,
+      "subsets": 32768,
+      "literal": null
+    },
+    {
+      "family": "extended Hamming",
+      "m": 2,
+      "n": 4,
+      "r": 3,
+      "weights": [
+        2,
+        3,
+        4
+      ],
+      "numerator": 22,
+      "denominator": 8,
+      "lower": 22,
+      "subsets": 16,
+      "literal": {
+        "numerator": 44,
+        "denominator": 16,
+        "nonterminal_states": 29
+      }
+    },
+    {
+      "family": "extended Hamming",
+      "m": 3,
+      "n": 8,
+      "r": 4,
+      "weights": [
+        4,
+        6,
+        7,
+        8
+      ],
+      "numerator": 86,
+      "denominator": 16,
+      "lower": 86,
+      "subsets": 256,
+      "literal": {
+        "numerator": 1376,
+        "denominator": 256,
+        "nonterminal_states": 3057
+      }
+    },
+    {
+      "family": "extended Hamming",
+      "m": 4,
+      "n": 16,
+      "r": 5,
+      "weights": [
+        8,
+        12,
+        14,
+        15,
+        16
+      ],
+      "numerator": 342,
+      "denominator": 32,
+      "lower": 342,
+      "subsets": 65536,
+      "literal": null
+    },
+    {
+      "family": "three repetition blocks",
+      "n": 9,
+      "r": 3,
+      "weights": [
+        3,
+        6,
+        9
+      ],
+      "numerator": 42,
+      "denominator": 8,
+      "lower": 42,
+      "subsets": 512,
+      "literal": {
+        "numerator": 2688,
+        "denominator": 512,
+        "nonterminal_states": 12103
+      },
+      "permutation": {
+        "numerator": 42,
+        "denominator": 8,
+        "orders": 362880
+      }
+    },
+    {
+      "family": "repetition plus duplicated simplex",
+      "n": 9,
+      "r": 3,
+      "weights": [
+        3,
+        6,
+        9
+      ],
+      "numerator": 44,
+      "denominator": 8,
+      "lower": 42,
+      "subsets": 512,
+      "literal": {
+        "numerator": 2816,
+        "denominator": 512,
+        "nonterminal_states": 12839
+      },
+      "permutation": {
+        "numerator": 44,
+        "denominator": 8,
+        "orders": 362880
+      }
+    }
+  ],
+  "large": [
+    {
+      "family": "Hamming",
+      "m": 3,
+      "n": 7,
+      "numerator": 42,
+      "denominator": 8,
+      "expected_reads": 5.25,
+      "certificate_ascii_bytes": 56,
+      "model_ascii_bytes": 15,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "Hamming",
+      "m": 4,
+      "n": 15,
+      "numerator": 170,
+      "denominator": 16,
+      "expected_reads": 10.625,
+      "certificate_ascii_bytes": 79,
+      "model_ascii_bytes": 37,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "Hamming",
+      "m": 6,
+      "n": 63,
+      "numerator": 2730,
+      "denominator": 64,
+      "expected_reads": 42.65625,
+      "certificate_ascii_bytes": 224,
+      "model_ascii_bytes": 181,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "Hamming",
+      "m": 8,
+      "n": 255,
+      "numerator": 43690,
+      "denominator": 256,
+      "expected_reads": 170.6640625,
+      "certificate_ascii_bytes": 957,
+      "model_ascii_bytes": 913,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ]
+    },
+    {
+      "family": "Hamming",
+      "m": 10,
+      "n": 1023,
+      "numerator": 699050,
+      "denominator": 1024,
+      "expected_reads": 682.666015625,
+      "certificate_ascii_bytes": 4054,
+      "model_ascii_bytes": 4009,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      "verify_ms": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "family": "Hamming",
+      "m": 12,
+      "n": 4095,
+      "numerator": 11184810,
+      "denominator": 4096,
+      "expected_reads": 2730.66650390625,
+      "certificate_ascii_bytes": 19416,
+      "model_ascii_bytes": 19369,
+      "producer_ms": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "verify_ms": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 3,
+      "n": 8,
+      "numerator": 86,
+      "denominator": 16,
+      "expected_reads": 5.375,
+      "certificate_ascii_bytes": 59,
+      "model_ascii_bytes": 23,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 4,
+      "n": 16,
+      "numerator": 342,
+      "denominator": 32,
+      "expected_reads": 10.6875,
+      "certificate_ascii_bytes": 82,
+      "model_ascii_bytes": 49,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 6,
+      "n": 64,
+      "numerator": 5462,
+      "denominator": 128,
+      "expected_reads": 42.671875,
+      "certificate_ascii_bytes": 228,
+      "model_ascii_bytes": 221,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 8,
+      "n": 256,
+      "numerator": 87382,
+      "denominator": 512,
+      "expected_reads": 170.66796875,
+      "certificate_ascii_bytes": 961,
+      "model_ascii_bytes": 1025,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 10,
+      "n": 1024,
+      "numerator": 1398102,
+      "denominator": 2048,
+      "expected_reads": 682.6669921875,
+      "certificate_ascii_bytes": 4060,
+      "model_ascii_bytes": 5121,
+      "producer_ms": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_ms": [
+        1,
+        1,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "family": "extended Hamming",
+      "m": 12,
+      "n": 4096,
+      "numerator": 22369622,
+      "denominator": 8192,
+      "expected_reads": 2730.666748046875,
+      "certificate_ascii_bytes": 19421,
+      "model_ascii_bytes": 20481,
+      "producer_ms": [
+        0,
+        1,
+        0,
+        1,
+        1
+      ],
+      "verify_ms": [
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  ],
+  "counts": {
+    "reference_profiles": 8,
+    "subset_states": 99736,
+    "literal_nonterminal_states": 29372,
+    "complete_permutations": 725760,
+    "large_family_profiles": 12,
+    "family_certificate_checks": 66,
+    "rejected_mutations": 60
+  },
+  "limitations": "Date.now integer milliseconds; no strongest-equivalent optimized timing, peak RAM, energy, actual hardware reads, Corsa or formal proof.",
+  "provenance": {
+    "kind": "transcribed actual V8 execution output",
+    "code_commit": "97aec0df36f1accf9e1593255860a070b3d16116",
+    "code_blob": "06bf3a5463043cb80519bef0ba9b258552db29ba"
+  }
+}

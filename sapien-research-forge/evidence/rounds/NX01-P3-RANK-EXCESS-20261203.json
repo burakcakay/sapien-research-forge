@@ -1,0 +1,200 @@
+{
+  "status": "PASS",
+  "seed_initial": 20261203,
+  "distinct_inputs": 240,
+  "counts": {
+    "matrices": 240,
+    "cap_checks": 960,
+    "verified": 960,
+    "infeasible": 395,
+    "negative": 3221,
+    "candidate_rows": 4543,
+    "bnb_matches": 960
+  },
+  "weighted_rank_cap_counterexample": [
+    10,
+    2
+  ],
+  "set_cover_reduction_checks": 381,
+  "bench": [
+    {
+      "p": 4,
+      "k": 1,
+      "m": 18,
+      "n": 8,
+      "opt": 31,
+      "quotient_rows": 9,
+      "bnb_calls": 693,
+      "setup_ms": 0,
+      "produce_ms": 0,
+      "verify_ms": 0,
+      "bnb_ms": 12,
+      "certificate_bytes": 336,
+      "samples": {
+        "setup": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "produce": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "verify": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "bnb": [
+          10,
+          12,
+          13,
+          12,
+          13
+        ]
+      }
+    },
+    {
+      "p": 5,
+      "k": 1,
+      "m": 22,
+      "n": 9,
+      "opt": 48,
+      "quotient_rows": 11,
+      "bnb_calls": 1165,
+      "setup_ms": 0,
+      "produce_ms": 0,
+      "verify_ms": 0,
+      "bnb_ms": 25,
+      "certificate_bytes": 408,
+      "samples": {
+        "setup": [
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        "produce": [
+          0,
+          0,
+          1,
+          0,
+          0
+        ],
+        "verify": [
+          1,
+          0,
+          0,
+          0,
+          1
+        ],
+        "bnb": [
+          24,
+          21,
+          25,
+          25,
+          28
+        ]
+      }
+    },
+    {
+      "p": 5,
+      "k": 2,
+      "m": 22,
+      "n": 9,
+      "opt": 57,
+      "quotient_rows": 43,
+      "bnb_calls": 5872,
+      "setup_ms": 0,
+      "produce_ms": 1,
+      "verify_ms": 2,
+      "bnb_ms": 122,
+      "certificate_bytes": 1668,
+      "samples": {
+        "setup": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "produce": [
+          1,
+          1,
+          1,
+          0,
+          0
+        ],
+        "verify": [
+          2,
+          2,
+          1,
+          2,
+          2
+        ],
+        "bnb": [
+          126,
+          136,
+          122,
+          122,
+          120
+        ]
+      }
+    },
+    {
+      "p": 7,
+      "k": 1,
+      "m": 26,
+      "n": 11,
+      "opt": 81,
+      "quotient_rows": 11,
+      "bnb_calls": 1146,
+      "setup_ms": 0,
+      "produce_ms": 0,
+      "verify_ms": 0,
+      "bnb_ms": 30,
+      "certificate_bytes": 424,
+      "samples": {
+        "setup": [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "produce": [
+          1,
+          0,
+          0,
+          0,
+          0
+        ],
+        "verify": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "bnb": [
+          29,
+          30,
+          29,
+          39,
+          39
+        ]
+      }
+    }
+  ],
+  "scope": "GF(2), positive integer installation costs; finite V8 tests; Date.now coarse integer milliseconds; no actual Corsa or formal proof",
+  "parent": "34baaa83333139c5c1b2364697bd34cf10bc7a1c",
+  "main": "9af0a9bf576cb29ac30a8d037caf255628a4bfe9"
+}
