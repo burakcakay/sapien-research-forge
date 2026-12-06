@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-062",
-  "last_path": "BKM/runs/20261206T171121Z-BKM-062.json",
-  "last_commit": "083de314e6e6ebc355249b0b67f1a6f4169e6d28",
+  "last_run": "BKM-063",
+  "last_path": "BKM/runs/20261206T181121Z-BKM-063.json",
+  "last_commit": "1c334fb537d41fff768328e02a1c37b15d84280a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -276,9 +276,12 @@
     "10.1038/s41598-025-22278-7",
     "10.1038/s41592-021-01174-8",
     "10.1002/jev2.12459",
-    "10.1007/s12035-025-04909-2"
+    "10.1007/s12035-025-04909-2",
+    "10.1126/sciadv.adi3647",
+    "10.1126/sciadv.ado6894",
+    "10.1038/s41593-026-02466-y"
   ],
-  "next_frontier": "F04f",
+  "next_frontier": "F04g",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -409,7 +412,9 @@
     "F04d: isoform-resolved corrected gross source/cleavage model gives sharp C interval [max(0,-z_p),z_m] under nonnegative sources and one-to-one mature-domain molar accounting; signed uptake unbounded without independent constraints. Same isoform does not distinguish neuronal vs endothelial origin. 861 synthetic observation pairs, 651 feasible, 6391 completions, 0 mismatch. No empirical calibration.",
     "Preserve Bayas endothelial culture expression and opposite HUVEC direction; Chacon-Fernandez human/rat megakaryocyte vs mouse null; Le Blanc n10+20 precursor release null, no sequencing, 50-fold pool ratio contrast not lineage marker; Edman n16 exercise and assay disagreement, no source tracing, supplement unprocessed. F04c joint whole-blood/flow question still open; no new learned selectivity or retention.",
     "F04e: S1 BDNF serum recombinant cross-response 1.3%/9.4% as point estimates only; conditional inversion and sign reversal counterexample. Matrix-matched calibration and orthogonal mass spectrometry required.",
-    "Preserve S2/S4 L1CAM bulk non-enrichment vs S3 rare single-EV co-detection; no independent CNS lineage ground truth, no joint human flux calibration, no learned selectivity/retention. NfL ratios from single experiment only."
+    "Preserve S2/S4 L1CAM bulk non-enrichment vs S3 rare single-EV co-detection; no independent CNS lineage ground truth, no joint human flux calibration, no learned selectivity/retention. NfL ratios from single experiment only.",
+    "F04f: Even perfect source specificity and known equal total recovery do not identify cargo prevalence; sharp recovery bounds and capture-odds fold threshold conditional on independent calibration. No empirical cargo-conditioned recovery estimates.",
+    "Preserve You ATP1A3 heart expression and CSF n3/group null, Choi APLP1 glial origin and protein overlap not PPV, Ter-Ovanesyan NRXN3 soluble isoforms and ATP1A3/APLP1 comparison nulls. PXD082732 MassIVE 403-file metadata only; no mature BDNF MS validation found or learned selectivity/retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -674,18 +679,21 @@
     "41131273",
     "34092791",
     "38868956",
-    "40210837"
+    "40210837",
+    "37713494",
+    "39742488",
+    "42919911"
   ],
-  "next_question": "Can orthogonal targeted mass spectrometry (mature neo-terminus vs pro-domain), validated source markers with peripheral lineage controls, and paired free/EV fractions establish a joint measurement matrix with bounded off-target response before a learned intervention is interpreted? Prioritize public calibration data or a null result.",
+  "next_question": "Can paired lineage-defined EV capture and flow-through, orthogonal cargo assay and independently calibrated cargo-conditioned capture odds distinguish a real learned change from selection drift? Seek quantitative recovery on reference mixtures, then return to controlled human learning studies rather than indefinitely refining synthetic models.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "distinct_primary_reports": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "distinct_primary_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0063",
-    "synthetic_cases": 40401,
-    "synthetic_sign_reversals": 852,
-    "synthetic_inverse_mismatches": 0,
+    "mathematical_id": "BKM-M0064",
+    "synthetic_cases": 1750,
+    "synthetic_interval_mismatches": 0,
+    "synthetic_odds_mismatches": 0,
     "raw_human_analysis": false,
     "aggregate_reanalysis": true
   },
