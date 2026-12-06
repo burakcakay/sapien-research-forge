@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-045",
-  "last_path": "BKM/runs/20261206T001121Z-BKM-045.json",
-  "last_commit": "88358e85203e5bbfb99525986006e58b9c29f30c",
+  "last_run": "BKM-046",
+  "last_path": "BKM/runs/20261206T011121Z-BKM-046.json",
+  "last_commit": "98d129db9419a2a6c42e2eddeae8e364d429bac0",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -205,9 +205,13 @@
     "10.1186/s12916-025-03846-0",
     "10.1056/NEJMoa2400645",
     "10.1038/s41598-024-59445-1",
-    "10.1038/s41467-018-07941-0"
+    "10.1038/s41467-018-07941-0",
+    "10.7554/eLife.72871",
+    "10.1152/jn.90614.2008",
+    "10.1016/j.humov.2022.102946",
+    "10.1088/1741-2552/ad0754"
   ],
-  "next_frontier": "F03r",
+  "next_frontier": "F03s",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -304,7 +308,9 @@
     "F03p: controlled no-interval-rehearsal contrast is partially identified by [m1-m0-r0,m1+r1-m0] under randomized assignment, accurate rehearsal status, bounded complete outcome and consistency. Equal rehearsal rates or complete-case superiority insufficient; ITT remains total effect. Need independently validated monitoring, simultaneous uncertainty, standardized rehearsal versions and novel mapping probes.",
     "Preserve Huberdeau short-preparation cached-policy alternative and implicit rate null; Yin clamp savings/gradual no-report null and post-hoc subgroup; Song context-mismatch negative; Zhang load alters implicit and explicit learning; Lee feedback-vs-repetition immediate proxy only. No new delayed no-rehearsal autonomic trial or raw analysis.",
     "F03q: sharp binary no-rehearsal contrast under bounded undetected participant mass; continuous score formula only outer bound. Independent arm/context calibration of detector sensitivity needed; AUC and selected classifier success insufficient. Novel mapping transfer still compatible with unchanged actuator.",
-    "Preserve Fló 38 enrolled/35 analyzed/15 selected, BMN null and selected AUC; Bodien 69/112 discordance not true rehearsal sensitivity; Gastrock 48/63 followup with feedback, no mirror aftereffects; McDougle abstract only. OSF 786nf inaccessible; no raw reanalysis or new selective autonomic retention."
+    "Preserve Fló 38 enrolled/35 analyzed/15 selected, BMN null and selected AUC; Bodien 69/112 discordance not true rehearsal sensitivity; Gastrock 48/63 followup with feedback, no mirror aftereffects; McDougle abstract only. OSF 786nf inaccessible; no raw reanalysis or new selective autonomic retention.",
+    "F03r: fixed single-input nested hysteresis relays can realize all 2^n endpoint patterns; exact minimal prefix commands equal adjacent boundary count. Matched horizon, reset, and full path needed; endpoint diversity does not establish independent actuators. Model not physiologically calibrated.",
+    "Preserve Bräcklein rare high-only direct hits 7/2/1% of successful attempts and prior-trial dependence; Radhakrishnan proximal decoupling null; Park unchanged extracted synergy count; Gigli decoder coadaptation and comparator null. No raw reanalysis or selective autonomic retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -500,27 +506,28 @@
     "39915775",
     "39141852",
     "38632252",
-    "30604759"
+    "30604759",
+    "35670561",
+    "18667540",
+    "35334208",
+    "37883969"
   ],
-  "next_question": "Can a predeclared randomized novel-target challenge, first-trial outcome and independently calibrated baseline outer envelope distinguish flexible policy recombination from genuine biological reachable-set expansion, while bounding detector false negatives across context?",
+  "next_question": "Can independently calibrated history/reset and full trajectories, rather than endpoint successes, falsify a shared-drive hysteresis envelope using matched horizon and held-out novel targets? How robust is the combinatorial bound to uncertain threshold order and missed intermediate events?",
   "last_delta": {
     "distinct_publications": 4,
     "independent_cohort_count": null,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
     "raw_reanalysis": false,
-    "published_aggregate_reanalysis": true,
+    "published_aggregate_reanalysis": false,
     "math_results": 1,
     "computation": {
-      "n": 4,
-      "armConfigurations": 105,
-      "completions": 1760,
-      "violations": 0,
-      "endpointMismatch": 0,
-      "pairs": 11025,
-      "naive": 1416,
-      "robust": 165,
-      "lost": 1251
+      "n_range": [
+        1,
+        12
+      ],
+      "states": 8190,
+      "violations": 0
     }
   },
   "seen_other_ids": [
