@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-046",
-  "last_path": "BKM/runs/20261206T011121Z-BKM-046.json",
-  "last_commit": "98d129db9419a2a6c42e2eddeae8e364d429bac0",
+  "last_run": "BKM-047",
+  "last_path": "BKM/runs/20261206T021121Z-BKM-047.json",
+  "last_commit": "69d507643fad9063f0b8e6b105075cc9f553db56",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -209,9 +209,13 @@
     "10.7554/eLife.72871",
     "10.1152/jn.90614.2008",
     "10.1016/j.humov.2022.102946",
-    "10.1088/1741-2552/ad0754"
+    "10.1088/1741-2552/ad0754",
+    "10.1113/JP287446",
+    "10.1152/jn.00697.2020",
+    "10.1088/1741-2552/ab5eda",
+    "10.1152/jn.00419.2011"
   ],
-  "next_frontier": "F03s",
+  "next_frontier": "F03t",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -310,7 +314,9 @@
     "F03q: sharp binary no-rehearsal contrast under bounded undetected participant mass; continuous score formula only outer bound. Independent arm/context calibration of detector sensitivity needed; AUC and selected classifier success insufficient. Novel mapping transfer still compatible with unchanged actuator.",
     "Preserve Fló 38 enrolled/35 analyzed/15 selected, BMN null and selected AUC; Bodien 69/112 discordance not true rehearsal sensitivity; Gastrock 48/63 followup with feedback, no mirror aftereffects; McDougle abstract only. OSF 786nf inaccessible; no raw reanalysis or new selective autonomic retention.",
     "F03r: fixed single-input nested hysteresis relays can realize all 2^n endpoint patterns; exact minimal prefix commands equal adjacent boundary count. Matched horizon, reset, and full path needed; endpoint diversity does not establish independent actuators. Model not physiologically calibrated.",
-    "Preserve Bräcklein rare high-only direct hits 7/2/1% of successful attempts and prior-trial dependence; Radhakrishnan proximal decoupling null; Park unchanged extracted synergy count; Gigli decoder coadaptation and comparator null. No raw reanalysis or selective autonomic retention."
+    "Preserve Bräcklein rare high-only direct hits 7/2/1% of successful attempts and prior-trial dependence; Radhakrishnan proximal decoupling null; Park unchanged extracted synergy count; Gigli decoder coadaptation and comparator null. No raw reanalysis or selective autonomic retention.",
+    "F03s: fixed unknown relay thresholds allow exact global trajectory feasibility via acyclic strict order graph; hidden intra-step excursions and threshold drift can invalidate rejection. Calibrate temporal resolution, drift and EMG errors independently; no actuator inference.",
+    "Preserve Beauchamp torque CV degradation and trial exclusion; Orssatto gastrocnemius high contrast null; Hassan pair timing/clustered units; Revill delta-F nonuniqueness. Data on request only; no raw human reanalysis or retention evidence."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -510,25 +516,19 @@
     "35670561",
     "18667540",
     "35334208",
-    "37883969"
+    "37883969",
+    "40153847",
+    "33788617",
+    "31801123",
+    "21697447"
   ],
-  "next_question": "Can independently calibrated history/reset and full trajectories, rather than endpoint successes, falsify a shared-drive hysteresis envelope using matched horizon and held-out novel targets? How robust is the combinatorial bound to uncertain threshold order and missed intermediate events?",
+  "next_question": "Can independently bounded time-varying thresholds, missing motor-unit transitions, and calibrated measurement error be incorporated into a sound common-drive path rejection certificate without incorrectly claiming independent neural actuators?",
   "last_delta": {
-    "distinct_publications": 4,
-    "independent_cohort_count": null,
-    "new_selective_autonomic_control_trials": 0,
-    "delayed_autonomic_retention_trials": 0,
-    "raw_reanalysis": false,
-    "published_aggregate_reanalysis": false,
-    "math_results": 1,
-    "computation": {
-      "n_range": [
-        1,
-        12
-      ],
-      "states": 8190,
-      "violations": 0
-    }
+    "new_dois": 4,
+    "new_pmids": 4,
+    "mathematical_id": "BKM-M0048",
+    "paths": 37120,
+    "raw_human_analysis": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
