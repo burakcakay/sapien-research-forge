@@ -1,0 +1,373 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-051",
+  "utc_slot": "2026-12-06T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-050",
+    "path": "BKM/runs/20261206T051121Z-BKM-050.json",
+    "commit": "918445112c3171139d6b8f1e4adc751882c5a4db",
+    "checkpoint_blob": "fdbc9e5de2cca62b4e7caacfd0feea022f39f79b"
+  },
+  "frontier": "F03w",
+  "question": "Can independently validated physical reference channels and a bounded roster construct admissible identity/time matchings without postselecting jointly detected units? Prioritize an accessible paired spike-train dataset, report matching ambiguity and worst-case path score using assignment optimization; if inaccessible, test identifiability with three detectors and explicitly bounded shared blindness.",
+  "source_platforms": [
+    "PMC",
+    "PubMed",
+    "Wiley",
+    "IOP",
+    "NEMAR",
+    "GitHub public dataset metadata"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Chen, Zhang, Zhou (2018), A Novel Validation Approach for High Density Surface EMG Decomposition in Motor Neuron Disease",
+      "date": "2018-06",
+      "doi": "10.1109/TNSRE.2018.2836859",
+      "pmid": "29877840",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317993/",
+      "access": "full text methods/results/discussion",
+      "type": "within-recording observational method comparison",
+      "organism": "human",
+      "n": 9,
+      "population": "ALS",
+      "comparator": "whole-array APFP versus interference-channel APFP versus visually resolved sparse channels",
+      "measurement": "motor-unit occurrence counts and paired discharge matching rate (Dice, ±1 ms matching)",
+      "units": [
+        "unit-trial occurrences",
+        "percent"
+      ],
+      "effect": {
+        "all_trials": 84,
+        "selected_trials": 22,
+        "all_array": 159,
+        "interference": 136,
+        "sparse": 34,
+        "all_interference_overlap": 124,
+        "interference_sparse_overlap": 34,
+        "all_sparse_overlap": null,
+        "all_interference_matching_mean_pct": 99.32,
+        "all_interference_matching_sd_pct": 1.76,
+        "interference_sparse_matching_mean_pct": 99.18,
+        "interference_sparse_matching_sd_pct": 1.11,
+        "conditional_fnr_mean_pct": 0.75,
+        "conditional_fnr_sd_pct": 1.25,
+        "conditional_fdr_mean_pct": 0.85,
+        "conditional_fdr_sd_pct": 1.28
+      },
+      "uncertainty": "Reported dispersions; independent participant-level CI not extracted.",
+      "confounders": [
+        "22/84 selected for suitable sparse channels",
+        "same electrode array; whole-array and interference share channels and algorithm",
+        "large-amplitude units favored in sparse reference",
+        "ALS-specific reinnervation",
+        "no independent complete unit roster",
+        "pairwise matches may not be globally consistent"
+      ],
+      "negative": "Authors acknowledge direct validation only for a small subset of extracted units; no comprehensive gold standard."
+    },
+    {
+      "id": "S2",
+      "citation": "Grison et al. (2025), Unlocking the full potential of high-density surface EMG: novel non-invasive high-yield motor unit decomposition",
+      "date": "2025-03-17",
+      "doi": "10.1113/JP287913",
+      "pmid": "40096591",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP287913",
+      "access": "full text methods/results/discussion",
+      "type": "simulation and small human pilot method comparison",
+      "organism": "human and simulation",
+      "n": 2,
+      "n_scope": "pilot 1 concurrent invasive/surface recording; separate pilots not pooled",
+      "comparator": "SCD vs cBSS, intramuscular comparison for shared matched units",
+      "measurement": "motor-unit count and Jaccard rate of agreement (not Chen Dice)",
+      "units": [
+        "units",
+        "percent"
+      ],
+      "effect": {
+        "SCD_counts_mean": [
+          41.6,
+          12
+        ],
+        "SCD_counts_sd": [
+          12.1,
+          5.3
+        ],
+        "cBSS_counts_mean": [
+          13.7,
+          2.1
+        ],
+        "cBSS_counts_sd": [
+          3.1,
+          0.7
+        ],
+        "count_p": "<0.001",
+        "matched_RoA_pct": [
+          97.3,
+          95
+        ],
+        "matched_RoA_sd_pct": [
+          3.6,
+          4.4
+        ],
+        "RoA_p": 0.08
+      },
+      "uncertainty": "Reported mean ± dispersion across conditions; participant-level CI unavailable.",
+      "confounders": [
+        "two pilot-1 participants",
+        "two algorithms use same surface signal",
+        "agreement restricted to triple-matched units",
+        "force and tissue geometry",
+        "no full ground truth in humans"
+      ],
+      "negative": "RoA superiority not statistically significant at 0.05; increased yield does not establish full coverage."
+    },
+    {
+      "id": "S3",
+      "citation": "Negro et al. (2016), Multi-channel intramuscular and surface EMG decomposition by convolutive blind source separation",
+      "date": "2016-02-29",
+      "doi": "10.1088/1741-2560/13/2/026027",
+      "pmid": "26924829",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26924829/",
+      "access": "PubMed and IOP abstract",
+      "type": "experimental method validation",
+      "organism": "human",
+      "n": null,
+      "comparator": "manual intramuscular decomposition and two-source surface/intramuscular comparisons",
+      "measurement": "common sources and discharge agreement",
+      "units": [
+        "units",
+        "percent"
+      ],
+      "effect": {
+        "common_sources_mean": 14,
+        "common_sources_dispersion": 7,
+        "agreement_mean_pct": 92.8,
+        "agreement_dispersion_pct": 3.2
+      },
+      "uncertainty": "Abstract reports ± values; dispersion type not independently confirmed.",
+      "confounders": [
+        "averages across trials, subjects and comparisons",
+        "conditional on common sources",
+        "participant denominator unavailable in abstract",
+        "cohort overlap with other literature unverified"
+      ],
+      "negative": "Agreement for common sources cannot establish total roster completeness."
+    },
+    {
+      "id": "S4",
+      "citation": "Aleshin-Guendel, Sadinle, Wakefield (2024), The central role of the identifying assumption in population size estimation",
+      "date": "2024-01-29",
+      "doi": "10.1093/biomtc/ujad028",
+      "pmid": "38456546",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38456546/",
+      "access": "PubMed abstract",
+      "type": "statistical methodology and case study",
+      "organism": "not physiological; human population case study",
+      "n": null,
+      "comparator": null,
+      "measurement": "unobserved population identification from incomplete lists",
+      "units": "counts",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "untestable identifying assumption",
+        "model fit to observed histories does not determine all-zero history"
+      ],
+      "negative": "Population estimates may differ arbitrarily despite identical fits to observed data; no estimate justified without suitable identifying assumption."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "human_empirical_publications": 3,
+    "methodological_publications": 1,
+    "independent_cohorts": null,
+    "distinct_papers_verified_against_checkpoint": true
+  },
+  "dataset_access": {
+    "dataset": "NEMAR nm000165 Grison",
+    "url": "https://www.nemar.org/dataset/nm000165",
+    "repository": "https://github.com/nemarDatasets/nm000165",
+    "manifest": "https://data.nemar.org/nm000165/v1.0.1/manifest.json",
+    "result": "Public repository tree read: 10 EDF files represented by 103–104-byte pointer entries; no standalone spike-train TSV found. Manifest inaccessible through web. No paired spike-train download, no raw waveform reanalysis. Chen published aggregate counts reanalyzed only.",
+    "n": 1
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary motor intent"
+      },
+      {
+        "id": "x",
+        "type": "latent motor-unit firing"
+      },
+      {
+        "id": "w",
+        "type": "geometry, amplitude, noise, recruitment, shared arousal"
+      },
+      {
+        "id": "a",
+        "type": "whole array detector"
+      },
+      {
+        "id": "b",
+        "type": "interference subset detector"
+      },
+      {
+        "id": "c",
+        "type": "sparse reference detector"
+      },
+      {
+        "id": "h",
+        "type": "joint missed units"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "S1-S3 indirect task association",
+        "conditions": "voluntary skeletal motor tasks, not organ selectivity"
+      },
+      {
+        "from": "x",
+        "to": "a",
+        "sign": "positive detection propensity",
+        "evidence": "S1",
+        "conditions": "amplitude and overlap dependent"
+      },
+      {
+        "from": "x",
+        "to": "b",
+        "sign": "positive detection propensity",
+        "evidence": "S1",
+        "conditions": "subset channels"
+      },
+      {
+        "from": "x",
+        "to": "c",
+        "sign": "positive detection propensity",
+        "evidence": "S1",
+        "conditions": "selected sparse large-unit recordings"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": null,
+        "evidence": "S1,S2",
+        "conditions": "shared signal and algorithm"
+      },
+      {
+        "from": "w",
+        "to": "b",
+        "sign": null,
+        "evidence": "S1,S2",
+        "conditions": "shared signal and algorithm"
+      },
+      {
+        "from": "w",
+        "to": "c",
+        "sign": null,
+        "evidence": "S1",
+        "conditions": "selection depends on signal sparsity"
+      },
+      {
+        "from": "w",
+        "to": "h",
+        "sign": null,
+        "evidence": "hypothesis",
+        "conditions": "joint misses not measured"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "model only",
+        "conditions": "feedback influence not isolated"
+      }
+    ]
+  },
+  "state_model": {
+    "continuous": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y_j=H_j(x,w;phi_j)+epsilon_j; detector D_j(y_j) maps latent roster to observed event/identity sets",
+    "parameters": "x firing dynamics; u voluntary input; v external feedback; w physiological and measurement nuisance; h unobserved joint-miss count",
+    "calibrated": false
+  },
+  "control_assessment": {
+    "measurability": "partial, conditional on matches",
+    "modulation": "no new causal evidence; skeletal motor tasks only",
+    "causal_effect": "not estimated",
+    "selective_control": "not shown",
+    "bidirectional_control": "not shown",
+    "feedback_free_retention": "not studied",
+    "generalizability": "limited by ALS selection, force and tiny pilot"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0052",
+    "type": "exact finite set partial-identification construction; inclusion-exclusion and bounded coverage, not a novel general theorem",
+    "assumptions": [
+      "closed finite target roster within a defined block",
+      "each observed identity is a true unique member; all pair matches globally consistent; no duplicates or false positives",
+      "a,b,c and pAB,pAC,pBC are exact set cardinalities; no claim this holds physiologically",
+      "optional independent bound N<=K on true roster",
+      "optional conditional rescue bound s_j>0 for third detector among items missed by the other two, expressed as deterministic finite-roster proportion; no empirical calibration"
+    ],
+    "derivation": "Let t=|A∩B∩C|, h=n000, B0=a+b+c-pAB-pAC-pBC. Seven visible cells are t, pAB-t, pAC-t, pBC-t, a-pAB-pAC+t, b-pAB-pBC+t, c-pAC-pBC+t. Nonnegativity gives L=max(0,pAB+pAC-a,pAB+pBC-b,pAC+pBC-c) <= t <= U=min(pAB,pAC,pBC). Union=B0+t and N=B0+t+h. Without extra assumptions h arbitrary, even all seven visible cells known. With K, t<=K-B0 and h<=K-B0-t. For third detector j, singleton q_j(t) among misses by other two, rescue fraction q_j/(q_j+h)>=s_j implies h<=floor((1-s_j)q_j/s_j); define constraint as inequality even if denominator zero. With several valid independent bounds take min, include roster cap if present; integer t in feasible interval and 0<=h<=H(t). These bounds are sharp by constructing disjoint cells. For Chen aggregates assume common identities across matching comparisons within each trial and no false positives: a=159,b=136,c=34,pAB=124,pBC=34, C subset B; union=171, t between 22 and 34, pAC=t. Third-only cell zero; any positive deterministic rescue lower bound for C among A,B misses would force h=0, but is not supported and must not be assumed. The 34/171 is reference subset relative to observed union of unit-trial occurrences, not physiological sensitivity.",
+    "falsification": "Find globally inconsistent identities, false positives, changing roster or nontransportable rescue bounds; then the set model is invalid, not evidence of actuator. Validate on independently sampled ground-truth roster, stratify signal quality and avoid postselection.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "Exhaustive nonnegative 8-cell contingency tables with sum<=8, independent enumeration filtered by h<=min(singleton cells) (s=1/2 for all detectors), grouped by six observed margins. Compare exact extrema of N,h,t to formula; plus published aggregate arithmetic.",
+      "code": "function experiment(){\nconst cap=8, M=new Map();let tables=0,admissible=0;\nfunction rec(a,left){if(a.length===8){tables++;let [h,c,b,bc,A,ac,ab,t]=a;if(h>Math.min(A,b,c))return;admissible++;let x=[A+ac+ab+t,b+bc+ab+t,c+bc+ac+t,ab+t,ac+t,bc+t];let key=x.join(\",\"),n=a.reduce((s,v)=>s+v,0),r=M.get(key)||{nlo:Infinity,nhi:-1,hhi:-1,tlo:Infinity,thi:-1};r.nlo=Math.min(r.nlo,n);r.nhi=Math.max(r.nhi,n);r.hhi=Math.max(r.hhi,h);r.tlo=Math.min(r.tlo,t);r.thi=Math.max(r.thi,t);M.set(key,r);return;}for(let i=0;i<=left;i++)rec([...a,i],left-i)}\nrec([],cap);let mismatches=0,ambiguous=0,hiddenPossible=0;\nfor(let [key,r] of M){let [A,B,C,AB,AC,BC]=key.split(\",\").map(Number),base=A+B+C-AB-AC-BC,L=Math.max(0,AB+AC-A,AB+BC-B,AC+BC-C),U=Math.min(AB,AC,BC,cap-base),nlo=base+L,nhi=-1,hhi=-1;\nfor(let t=L;t<=U;t++){let h=Math.min(cap-base-t,A-AB-AC+t,B-AB-BC+t,C-AC-BC+t);nhi=Math.max(nhi,base+t+h);hhi=Math.max(hhi,h)}\nif(nlo!==r.nlo||nhi!==r.nhi||hhi!==r.hhi||L!==r.tlo||U!==r.thi)mismatches++;\nif(nhi>nlo)ambiguous++;if(hhi>0)hiddenPossible++}\nreturn {cap,tables,admissible,margin_configs:M.size,mismatches,ambiguous,hiddenPossible,Chen:{observed_union:159+136-124,triple_min:Math.max(0,124+34-136),triple_max:34,third_unique:0,reference_fraction:34/171,selected_trial_fraction:22/84}}\n}\nconsole.log(experiment());",
+      "results": {
+        "cap": 8,
+        "tables": 12870,
+        "admissible": 6766,
+        "margin_configs": 6105,
+        "mismatches": 0,
+        "ambiguous": 532,
+        "hiddenPossible": 329,
+        "Chen": {
+          "observed_union": 171,
+          "triple_min": 22,
+          "triple_max": 34,
+          "third_unique": 0,
+          "reference_fraction": 0.19883040935672514,
+          "selected_trial_fraction": 0.2619047619047619
+        }
+      },
+      "raw_human_analysis": false
+    }
+  },
+  "red_team": [
+    "Conditional matched accuracy not sensitivity for all units; MR (Dice) versus RoA (Jaccard) not interchangeable.",
+    "Pairwise identities may be nontransitive; model assumes perfect matching and specificity.",
+    "Third detector is not independent when sharing physical channels or source characteristics; independence of algorithms is not independence of misses.",
+    "No causal control intervention or target-specific mechanism identified; shared arousal and force remain confounders.",
+    "No independent full roster or rescue calibration; arbitrary hidden population compatible with reported aggregates.",
+    "Selection of 22 trials favors easy references; repeated units/trials are not independent participants.",
+    "Publication bias and cross-study cohort overlap not audited; no new replication claim.",
+    "Only public aggregate data, no clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "No new selective autonomic control or feedback-free retention.",
+    "No paired raw data obtained; identity optimization on actual spikes not executed.",
+    "Chen sparse reference adds zero detected identities to interference list under globally consistent matching; high agreement does not bound shared misses.",
+    "Grison matched RoA p=.08; tiny pilot not evidence of equivalence or population accuracy.",
+    "No justified positive conditional rescue bound; unrestricted hidden population nonidentifiable."
+  ],
+  "new_frontier": "F03x",
+  "next_question": "Can a globally consistent multi-list identity assignment be certified from spike-time and waveform intervals, with independently bounded false-positive and missed-detection rates? Prioritize small downloadable paired datasets and compare exact hypergraph matching bounds against pairwise greedy matching; when no true roster exists, separately calibrate conditional rescue via independent reference sampling rather than assuming positive rescue for nested detectors.",
+  "decisions": [
+    "Use cross-disciplinary capture-recapture identification instead of treating multiple sensors as independent.",
+    "Reanalyze published aggregate counts and verify finite-cell model exactly; no fabricated physiological calibration."
+  ]
+}
