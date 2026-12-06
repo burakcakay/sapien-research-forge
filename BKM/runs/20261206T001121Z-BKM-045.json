@@ -1,0 +1,363 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-045",
+  "utc_slot": "2026-12-06T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-044",
+    "path": "BKM/runs/20261205T231121Z-BKM-044.json",
+    "commit": "988f33335b83c8874fb181259e385e93a5e74c88",
+    "checkpoint_blob": "17a038ba25634b7fba658f63a82af79d6d9a6ccf"
+  },
+  "frontier": "F03q",
+  "question": "Can independently validated rehearsal monitoring and novel mapping probes separate cached policy retrieval, implicit recalibration and practice-dependent recall without treating cognitive load as a selective intervention? Quantify false-negative rehearsal bounds and context-dependent target expression.",
+  "source_ledger": [
+    {
+      "id": "BKM-045-E1",
+      "doi": "10.1186/s12916-025-03846-0",
+      "pmid": "39915775",
+      "url": "https://link.springer.com/article/10.1186/s12916-025-03846-0",
+      "access": "publisher full text methods/results",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "BKM-045-E2",
+      "doi": "10.1056/NEJMoa2400645",
+      "pmid": "39141852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39141852/",
+      "access": "PubMed and publisher abstract; indexed manuscript abstract",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "BKM-045-E3",
+      "doi": "10.1038/s41598-024-59445-1",
+      "pmid": "38632252",
+      "url": "https://www.nature.com/articles/s41598-024-59445-1",
+      "access": "indexed methods/results and PubMed figures; direct publisher open failed",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "BKM-045-E4",
+      "doi": "10.1038/s41467-018-07941-0",
+      "pmid": "30604759",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30604759/",
+      "access": "abstract and Princeton institutional metadata only",
+      "new_to_checkpoint": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "BKM-045-E1",
+      "citation": "Fló, Fraiman & Sitt, BMC Medicine",
+      "date": "2025-02-06",
+      "doi": "10.1186/s12916-025-03846-0",
+      "pmid": "39915775",
+      "url": "https://link.springer.com/article/10.1186/s12916-025-03846-0",
+      "access": "publisher full text methods/results",
+      "type": "registered report, within-person instructed task comparison",
+      "species": "human",
+      "n": 38,
+      "n_analyzed": 35,
+      "n_selected": 15,
+      "control": "instructed resting state and actual movement",
+      "measurement": "EEG CSP/LDA and random forest EEG/ECG/EMG feature ablation",
+      "unit": "AUC dimensionless",
+      "effect_size": {
+        "initial_auc": 0.54,
+        "initial_above_chance": 15,
+        "initial_denominator": 35,
+        "selected_full_auc": 0.63,
+        "selected_full_above_chance": 15,
+        "selected_full_denominator": 15,
+        "without_bmn_auc": 0.64,
+        "without_hrv_auc": 0.6,
+        "bmn_only_auc": 0.5,
+        "bmn_only_above_chance": 1
+      },
+      "uncertainty": {
+        "initial_auc_reported_plusminus": 0.11,
+        "selected_full_auc_reported_plusminus": 0.07,
+        "without_hrv_reported_plusminus": 0.09,
+        "without_hrv_p": 0.005,
+        "without_bmn_p": 0.019
+      },
+      "confounders": [
+        "selected 15 of 35 using initial EEG classification, three excluded from 38",
+        "instructed imagery not independent ground truth of actual imagery",
+        "subepochs from same trial, full-trial HRV features; group-by-trial held-out audit needed",
+        "unknown onset/offset, generic arousal, no free-living detector calibration"
+      ],
+      "finding": "Multimodal features discriminated imagery from rest in preselected subset; brain-muscle network features did not help. Do not interpret 15/15 as cohort-wide sensitivity."
+    },
+    {
+      "id": "BKM-045-E2",
+      "citation": "Bodien et al., NEJM",
+      "date": "2024-08-14",
+      "issue_date": "2024-08-15",
+      "doi": "10.1056/NEJMoa2400645",
+      "pmid": "39141852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39141852/",
+      "access": "PubMed and publisher abstract; indexed manuscript abstract",
+      "type": "prospective convenience cohort six centers",
+      "species": "human",
+      "n": 353,
+      "control": "behaviorally observable command response group, not randomized",
+      "measurement": "task-based fMRI/EEG positive response and CRS-R behavioral assessment",
+      "unit": "participant fraction",
+      "effect_size": {
+        "behavioral_negative_detected": 60,
+        "behavioral_negative_n": 241,
+        "behavioral_positive_detected": 43,
+        "behavioral_positive_n": 112,
+        "behavioral_positive_not_detected": 69
+      },
+      "uncertainty": null,
+      "confounders": [
+        "heterogeneous injury and chronicity",
+        "modalities not available uniformly",
+        "behavioral response not perfect ground truth of imagery at recording time",
+        "selection and center-specific protocols"
+      ],
+      "finding": "Discordance both ways; 69/112 with observable response lacked detected task response. Not an estimate of healthy-person rehearsal false-negative rate."
+    },
+    {
+      "id": "BKM-045-E3",
+      "citation": "Gastrock, 't Hart & Henriques, Scientific Reports",
+      "date": "2024-04-17",
+      "doi": "10.1038/s41598-024-59445-1",
+      "pmid": "38632252",
+      "url": "https://www.nature.com/articles/s41598-024-59445-1",
+      "access": "indexed methods/results and PubMed figures; direct publisher open failed",
+      "type": "two human behavioral experiments; within-subject counterbalanced perturbations and online retention/transfer",
+      "species": "human",
+      "n": 95,
+      "n_by_study": [
+        32,
+        63
+      ],
+      "followup_n": 48,
+      "control": "aligned cursor, rotation versus mirror, instruction versus no instruction; no sham neurofeedback",
+      "measurement": "angular compensation, reaction time, completion time, path length",
+      "unit": "degrees, normalized percent compensation, time and path length",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "15/63 not in second session",
+        "retention block includes 21 trials with feedback, potential rapid reacquisition",
+        "ceiling in compensation",
+        "fixed order of transfer probes and top-up trials"
+      ],
+      "finding": "Aftereffects observed for rotation only; mirror task retained behavioral performance after at least three days and transferred across targets/hand. No perturbation order or learning rate difference detected; null is not equivalence."
+    },
+    {
+      "id": "BKM-045-E4",
+      "citation": "McDougle & Taylor, Nature Communications",
+      "date": "2019-01-03",
+      "doi": "10.1038/s41467-018-07941-0",
+      "pmid": "30604759",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30604759/",
+      "access": "abstract and Princeton institutional metadata only",
+      "type": "human sensorimotor behavioral experiments",
+      "species": "human",
+      "n": null,
+      "control": "task complexity, pressured preparation and generalization comparisons",
+      "measurement": "reaction times, movement errors, generalization",
+      "unit": "time and angular error",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "strategies inferred from behavioral signatures",
+        "model alternatives and cohort overlap not audited",
+        "no direct measurement of latent actuator"
+      ],
+      "finding": "Cached associations and parametric computation predict different generalization profiles; both can use unchanged physical motor repertoire."
+    }
+  ],
+  "dataset": {
+    "url": "https://doi.org/10.17605/OSF.IO/786NF",
+    "source": "Gastrock paper data availability and OpenAIRE linked DOI",
+    "access": "OSF landing inaccessible",
+    "raw_reanalysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "training_A",
+      "stored_policy",
+      "rehearsal_R",
+      "context",
+      "voluntary_input_u",
+      "neural_state_x",
+      "motor_output",
+      "arousal",
+      "EEG_ECG_EMG",
+      "detector_D",
+      "external_feedback_v"
+    ],
+    "edges": [
+      {
+        "from": "voluntary_input_u",
+        "to": "neural_state_x",
+        "sign": "context dependent",
+        "evidence": [
+          "BKM-045-E1"
+        ],
+        "condition": "instructed imagery vs rest"
+      },
+      {
+        "from": "neural_state_x",
+        "to": "EEG_ECG_EMG",
+        "sign": "mixed",
+        "evidence": [
+          "BKM-045-E1"
+        ],
+        "condition": "proxy association"
+      },
+      {
+        "from": "EEG_ECG_EMG",
+        "to": "detector_D",
+        "sign": "classifier dependent",
+        "evidence": [
+          "BKM-045-E1",
+          "BKM-045-E2"
+        ],
+        "condition": "task-dependent detection"
+      },
+      {
+        "from": "training_A",
+        "to": "stored_policy",
+        "sign": "hypothesized positive",
+        "evidence": [
+          "BKM-045-E3",
+          "BKM-045-E4"
+        ],
+        "condition": "behavioral inference, not direct storage observation"
+      },
+      {
+        "from": "context",
+        "to": "motor_output",
+        "sign": "mixed",
+        "evidence": [
+          "BKM-045-E3",
+          "BKM-045-E4"
+        ],
+        "condition": "novel mapping"
+      },
+      {
+        "from": "arousal",
+        "to": "EEG_ECG_EMG",
+        "sign": "mixed",
+        "evidence": [],
+        "condition": "plausible nuisance, not quantified here"
+      },
+      {
+        "from": "rehearsal_R",
+        "to": "stored_policy",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis"
+      },
+      {
+        "from": "external_feedback_v",
+        "to": "voluntary_input_u",
+        "sign": "policy dependent",
+        "evidence": [
+          "BKM-045-E3"
+        ],
+        "condition": "online cursor feedback"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "latent policy memory",
+      "neural activity",
+      "motor state",
+      "arousal"
+    ],
+    "u": "intent/strategy",
+    "v": "external feedback",
+    "w": "context, spontaneous fluctuations, rehearsal opportunity and nuisance",
+    "theta": "unknown",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; D=classifier(y_history); Y=frozen bounded first-delayed score",
+    "calibration": "none established for free-living rehearsal"
+  },
+  "control_assessment": {
+    "measurability": "task-specific proxy evidence; negative detector not proof of no rehearsal",
+    "modulation": "instructed imagery and motor behavior supported",
+    "causal_effect": "behavioral task contrasts; no selective causal autonomic actuator estimate",
+    "selective_control": "not established",
+    "bidirectional_control": "not established for biological organ",
+    "retention_without_feedback": "not established here; motor followup uses feedback",
+    "generalizability": "behavioral transfer documented under specific mappings, not physiological reachability"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0046",
+    "type": "sharp partial identification extension of BKM-M0045; known bounded potential-outcome reasoning, not new general theorem",
+    "estimand": "Delta0=E[Y(1,0)]-E[Y(0,0)]",
+    "assumptions": [
+      "randomized A, consistency, no interference, standardized R=0 interval, complete outcome Y in [0,1], frozen score",
+      "D indicates detector observed any interval rehearsal; independently validated arm-specific upper bound k_a on unconditional mass P(R=1,D=0|A=a)",
+      "no restrictions on false positive mass or its relation to outcome; population not finite-sample confidence"
+    ],
+    "definitions": "s_a=E[Y 1(D=0)|A=a], f_a=E[(1-Y)1(D=0)|A=a]. For binary Y these are missed-detector success/failure masses, not actual rehearsal status.",
+    "derivation": "For nonrehearsers, consistency fixes Y(a,0)=Y. At most k_a of D=0 can be actual rehearsers, so E[Y(a,0)]>=max(0,s_a-k_a) and <=1-max(0,f_a-k_a). D=1 may all be rehearsers. Endpoints attained by choosing missed rehearsal preferentially among successes or failures and assigning their counterfactual outcomes 0 or 1. Sharp for binary Y; for continuous Y these are sound outer bounds, not generally sharp because within-negative distribution may tighten them. Delta bounds subtract opposite arm endpoints.",
+    "formula": "L_a=max(0,s_a-k_a); U_a=1-max(0,f_a-k_a); Delta0 in [L1-U0,U1-L0]. If independently validated participant-level sensitivity sigma>0 transfers to each arm, k_a<=min(P(D=0|a), (1-sigma)/sigma * P(D=1|a)); population relation, not sample guarantee. AUC does not determine sigma at chosen threshold.",
+    "counterexample": {
+      "active": {
+        "s": 0.75,
+        "f": 0.25,
+        "k": 0.25
+      },
+      "control": {
+        "s": 0.25,
+        "f": 0.75,
+        "k": 0.25
+      },
+      "naive_delta": 0.5,
+      "robust_interval": [
+        0,
+        1
+      ],
+      "note": "Both arms detector-negative. Assign active missed rehearsers among successes with no-rehearsal outcome 0, control among failures with outcome 1. True no-rehearsal difference can be zero. Absolute missed mass cap not a sensitivity-derived cap in this example."
+    },
+    "computation": {
+      "language": "JavaScript",
+      "method": "enumerate all four observed D,Y category compositions with n=4; all missed-rehearsal caps and compatible latent R assignments (including arbitrary false positives) and counterfactual binary success counts. Compare exact endpoints and all arm pairs; each configuration equally weighted, not empirical frequency.",
+      "code": "function audit(n=4){\n const rows=[];let completions=0,violations=0,endpointMismatch=0;\n for(let s=0;s<=n;s++)for(let f=0;f<=n-s;f++)for(let ds=0;ds<=n-s-f;ds++){let df=n-s-f-ds;for(let k=0;k<=s+f;k++){\n let lo=Math.max(0,s-k),hi=n-Math.max(0,f-k),mn=n+1,mx=-1;\n for(let i=0;i<=s;i++)for(let j=0;j<=f;j++)if(i+j<=k)for(let l=0;l<=ds;l++)for(let m=0;m<=df;m++){\n let fixed=s-i+ds-l, r=i+j+l+m;\n for(let z=0;z<=r;z++){let v=fixed+z;completions++;if(v<lo||v>hi)violations++;mn=Math.min(mn,v);mx=Math.max(mx,v)}\n }\n if(mn!==lo||mx!==hi)endpointMismatch++;rows.push({s,f,ds,df,k,lo,hi})\n }}\n let naive=0,robust=0,lost=0,pairs=0;for(let a of rows)for(let b of rows){pairs++;let naivePass=a.s+b.f>n,robustPass=a.lo>b.hi;if(naivePass)naive++;if(robustPass)robust++;if(naivePass&&!robustPass)lost++}\n return {n,armConfigurations:rows.length,completions,violations,endpointMismatch,pairs,naive,robust,lost}\n}\nconsole.log(audit());",
+      "output": {
+        "n": 4,
+        "armConfigurations": 105,
+        "completions": 1760,
+        "violations": 0,
+        "endpointMismatch": 0,
+        "pairs": 11025,
+        "naive": 1416,
+        "robust": 165,
+        "lost": 1251
+      }
+    },
+    "falsification": "A compatible binary configuration outside calculated bounds falsifies arithmetic. Empirical use requires independent validation against a credible rehearsal reference across contexts and simultaneous sampling bounds. Failure of validation invalidates application; does not falsify algebra. Novel target success can arise from flexible existing policy; not proof of access expansion."
+  },
+  "red_team": [
+    "Detector selection on EEG response and task label is not ground truth; cannot equate AUC with participant-level sensitivity.",
+    "Clinical command-response discordance not transportable to healthy interval rehearsal.",
+    "No direct organ actuator, common arousal not isolated, proxy drift and context effects remain.",
+    "Novel target transfer can arise from rule recombination on fixed actuator; baseline observed inner hull not outer envelope.",
+    "Publication bias, cohort overlap and historical DOI/PMID audit remain open.",
+    "No risky intervention or clinical instruction; offline analysis only."
+  ],
+  "negative_null_findings": [
+    "Fló BMN-only weak and BMN ablation did not harm performance; initial 15/35 above chance.",
+    "Bodien 69/112 behaviorally responsive lacked positive task detection.",
+    "Gastrock no order effect, no rate/asymptote difference detected, mirror aftereffects absent; followup attrition and feedback.",
+    "No new selective autonomic control trial, no delayed no-rehearsal feedback-free autonomic retention, no raw data analysis."
+  ],
+  "new_frontier": "F03r",
+  "next_question": "Can a predeclared randomized novel-target challenge, first-trial outcome and independently calibrated baseline outer envelope distinguish flexible policy recombination from genuine biological reachable-set expansion, while bounding detector false negatives across context?",
+  "decisions": [
+    "Focused on detector false-negative robustness in previous checkpoint's open question; chose binary normalized outcome for exact sharpness and a small exhaustive arithmetic audit.",
+    "Four publications distinct by DOI/PMID against current ledger; independent cohort count not established across historical archive.",
+    "No personal information or article full text stored. Nominal slot follows previous hourly record; no actual execution timestamp asserted."
+  ]
+}
