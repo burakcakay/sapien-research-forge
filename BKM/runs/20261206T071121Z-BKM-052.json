@@ -1,0 +1,400 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-052",
+  "utc_slot": "2026-12-06T07:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-051",
+    "path": "BKM/runs/20261206T061121Z-BKM-051.json",
+    "commit": "20be1e48acaa94e88b7d547a6c47840cdac9b333",
+    "checkpoint_blob": "6118ad63a3c4a070dc7509fad5d2fc65f12bf6bd"
+  },
+  "frontier": "F03x",
+  "question": "Can a globally consistent multi-list identity assignment be certified from spike-time and waveform intervals, with independently bounded false-positive and missed-detection rates? Prioritize small downloadable paired datasets and compare exact hypergraph matching bounds against pairwise greedy matching; when no true roster exists, separately calibrate conditional rescue via independent reference sampling rather than assuming positive rescue for nested detectors.",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed full text",
+    "APS journal publisher",
+    "eLife indexed text",
+    "Nature Methods indexed text",
+    "DANDI API attempted",
+    "Figshare DOI attempted"
+  ],
+  "source_ledger": [
+    {
+      "author": "Neto et al.",
+      "date": "2016-06-15",
+      "doi": "10.1152/jn.00103.2016",
+      "pmid": "27306671",
+      "url": "https://journals.physiology.org/doi/10.1152/jn.00103.2016",
+      "access": "publisher indexed methods/results and PubMed abstract; PMC direct blocked; correction notice visible, correction contents not verified",
+      "type": "paired empirical animal recording",
+      "population": "anesthetized rat cortex",
+      "n": 11,
+      "units": 23,
+      "control": "simultaneous juxtacellular reference vs extracellular probe; not randomized",
+      "measurement": "paired neuronal waveform and physical probe alignment",
+      "unit": "micrometers",
+      "effect": {
+        "alignment_error_before": 31.6,
+        "alignment_error_after": 10.5,
+        "paired_distance_upper_exclusive": 200
+      },
+      "uncertainty": null,
+      "confounders": [
+        "partial single-neuron reference",
+        "geometry, distance, anesthesia",
+        "correction pending inspection"
+      ],
+      "finding": "Paired reference establishes timing for selected cells, not an exhaustive roster."
+    },
+    {
+      "author": "Dickey et al.",
+      "date": "2009-06-17",
+      "doi": "10.1152/jn.90920.2008",
+      "pmid": "19535480",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2724357/",
+      "access": "indexed full-text abstract and publisher sections",
+      "type": "longitudinal empirical animal recording",
+      "population": "rhesus macaques",
+      "n": 3,
+      "control": "waveform-only vs combined waveform and ISI criterion; no independent longitudinal identity ground truth established here",
+      "measurement": "fraction of initial units meeting stability criterion",
+      "unit": "percent",
+      "effect": {
+        "day7": 57,
+        "day10": 43,
+        "day15": 39
+      },
+      "uncertainty": null,
+      "confounders": [
+        "selected stable units",
+        "functional firing patterns may change during learning",
+        "repeated recordings not independent animals"
+      ],
+      "finding": "Algorithmic continuity falls over time; lack of match does not establish cell disappearance."
+    },
+    {
+      "author": "van Beest et al.",
+      "date": "2024-09-27",
+      "doi": "10.1038/s41592-024-02440-1",
+      "pmid": "39333269",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11978519/",
+      "access": "indexed full-text methods/results and data availability",
+      "type": "longitudinal empirical animal benchmark",
+      "population": "mice",
+      "n": 25,
+      "control": "within-day split, acute reinsertion and concatenated-sort comparisons",
+      "measurement": "quality selection and waveform identity matching",
+      "unit": "percent",
+      "effect": {
+        "sessions": 1350,
+        "well_isolated_mean": 25.2,
+        "well_isolated_sd": 10.2,
+        "consecutive_day_matches_median": 42,
+        "consecutive_day_matches_mad": 19,
+        "day_pairs": 339,
+        "acute_match_median": 1.9,
+        "acute_match_mad": 3.7,
+        "acute_day_pairs": 21,
+        "within_day_unexpected_matches_median": 0.2,
+        "within_day_unexpected_nonmatches_median": 4.2
+      },
+      "uncertainty": {
+        "acute_vs_chronic_p": "<1e-11",
+        "unexpected_matches_mad": 0.1,
+        "unexpected_nonmatches_mad": 0.8
+      },
+      "confounders": [
+        "Kilosort reference not independently verified identity",
+        "quality selection",
+        "session clustering",
+        "acute reinsertion not absolute ground truth"
+      ],
+      "finding": "High conditional within-day agreement does not imply complete longitudinal identity tracking."
+    },
+    {
+      "author": "Buccino et al.",
+      "date": "2020-11-30",
+      "doi": "10.7554/eLife.61834",
+      "pmid": "33170122",
+      "url": "https://elifesciences.org/articles/61834",
+      "access": "indexed full-text methods/results; direct DOI challenge",
+      "type": "algorithm benchmark on real animal and synthetic recordings",
+      "population": "nonhuman electrophysiology plus simulation",
+      "n": null,
+      "control": "six sorters on same real recording; synthetic ground truth comparison",
+      "measurement": "reported units agreed by sorters at 50% match with 0.4 ms window",
+      "unit": "reported unit counts",
+      "effect": {
+        "total_detected_reported": 2031,
+        "all_six_agree": 33,
+        "at_least_two_agree": 263
+      },
+      "uncertainty": null,
+      "confounders": [
+        "total output count not known biological roster",
+        "shared input and algorithms",
+        "consensus can miss difficult units"
+      ],
+      "finding": "Large inter-sorter disagreement; matched spike agreement is not complete coverage."
+    },
+    {
+      "author": "Magland et al.",
+      "date": "2020-05-19",
+      "doi": "10.7554/eLife.55167",
+      "pmid": "32427564",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7237210/",
+      "access": "indexed full-text methods/results and PubMed",
+      "type": "multi-dataset benchmark",
+      "population": "paired nonhuman recordings, simulations and curated data",
+      "n": null,
+      "control": "ten algorithms across thirteen study sets",
+      "measurement": "recording-level and matched-unit accuracy/recall/precision",
+      "unit": "recordings and ground-truth units",
+      "effect": {
+        "recordings": 650,
+        "approx_reference_units": 35000,
+        "paired_recordings": 145,
+        "contributing_labs": 11
+      },
+      "uncertainty": null,
+      "confounders": [
+        "reuses Neto and other recordings",
+        "some failed runs imputed",
+        "main matched-unit summaries do not count unmatched false-positive units",
+        "manual dataset lacks exhaustive ground truth"
+      ],
+      "finding": "No one sorter dominated all conditions; unit-level false positives outside matched reference omitted from main summaries."
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 5,
+    "unique_pmids": 5,
+    "independent_primary_animal_studies": 3,
+    "benchmark_publications": 2,
+    "independent_human_studies": 0,
+    "overlap": "Magland explicitly reuses Neto recordings; shared methodological teams/data possible between benchmarks; do not count all five as independent cohorts."
+  },
+  "dataset_access": {
+    "dandi": {
+      "url": "https://gui.dandiarchive.org/#/dandiset/000034",
+      "status": "dataset accession verified in paper; asset API not accessible"
+    },
+    "figshare": {
+      "url": "https://doi.org/10.6084/m9.figshare.24305758.v1",
+      "status": "data availability verified in article; DOI open failed"
+    },
+    "raw_human_analysis": false,
+    "raw_animal_analysis": false,
+    "aggregate_reanalysis": {
+      "all_six_share": 0.01624815361890694,
+      "at_least_two_share": 0.1294928606597735,
+      "denominator": "reported detected units, not true cells or sensitivity"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "latent_cell_identity",
+      "cell_state",
+      "voluntary_input",
+      "external_feedback",
+      "arousal",
+      "waveform",
+      "spike_times",
+      "electrode_geometry",
+      "sorter",
+      "candidate_edges",
+      "global_partition",
+      "control_score"
+    ],
+    "edges": [
+      {
+        "from": "voluntary_input",
+        "to": "cell_state",
+        "sign": null,
+        "evidence": "hypothesis only",
+        "conditions": "not tested this round"
+      },
+      {
+        "from": "arousal",
+        "to": "cell_state",
+        "sign": null,
+        "evidence": "possible confound",
+        "conditions": "task dependent"
+      },
+      {
+        "from": "cell_state",
+        "to": "spike_times",
+        "sign": null,
+        "evidence": "measurement mechanism",
+        "conditions": "recordable activity"
+      },
+      {
+        "from": "latent_cell_identity",
+        "to": "waveform",
+        "sign": null,
+        "evidence": "van Beest; Neto",
+        "conditions": "geometry and drift matter"
+      },
+      {
+        "from": "electrode_geometry",
+        "to": "waveform",
+        "sign": null,
+        "evidence": "Neto",
+        "conditions": "distance and alignment"
+      },
+      {
+        "from": "waveform",
+        "to": "sorter",
+        "sign": null,
+        "evidence": "Buccino",
+        "conditions": "algorithm dependent"
+      },
+      {
+        "from": "spike_times",
+        "to": "candidate_edges",
+        "sign": null,
+        "evidence": "Buccino",
+        "conditions": "timing tolerance"
+      },
+      {
+        "from": "sorter",
+        "to": "candidate_edges",
+        "sign": null,
+        "evidence": "Buccino",
+        "conditions": "shared errors possible"
+      },
+      {
+        "from": "candidate_edges",
+        "to": "global_partition",
+        "sign": null,
+        "evidence": "BKM-M0053",
+        "conditions": "finite compatible groups"
+      },
+      {
+        "from": "global_partition",
+        "to": "control_score",
+        "sign": null,
+        "evidence": "hypothesis",
+        "conditions": "identity uncertainty propagated"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "observation": "y_l=H_l(x,z,g_l)+epsilon_l; candidates C_l=sort_l(y_l); z is latent identity, g_l electrode geometry",
+    "variables": {
+      "x": "physiological state",
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbances including arousal",
+      "z": "latent identity",
+      "epsilon": "measurement noise"
+    },
+    "status": "conceptual; no fitted physiological model"
+  },
+  "control_assessment": {
+    "measurability": "partial, selected and geometry-dependent",
+    "modulation": "not tested",
+    "causal_effect": "not established",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "animal measurement findings not validated for human autonomic control"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0053",
+    "type": "conditional exact-cover formulation and synthetic counterexample; standard combinatorial optimization, no novelty claim",
+    "assumptions": [
+      "finite observed detections, known list membership",
+      "at most one detection per list per identity (no splits)",
+      "all detections true positive for observed roster calculation",
+      "jointly calibrated pair candidate graph contains every true within-identity pair; absent edges prohibit matches",
+      "clique feasibility only a model, not sufficient physical identity evidence; optional joint waveform constraints can prune candidate hyperedges",
+      "no bound on all-missed identities"
+    ],
+    "derivation": "For every compatible group e (singleton, pair, triple), introduce binary z_e. Require sum_{e contains i} z_e=1 for every observed detection i. Feasible partitions exactly correspond to these covers; observed identity count Nobs=sum_e z_e, triple overlap T=sum_{|e|=3} z_e. For any candidate set containing the true groups, minimizing/maximizing these linear statistics over all covers gives valid sharp model-relative bounds. With weights w(e)=binom(|e|,2), global maximum W is bounded above by sum of three separate bipartite maximum cardinality matchings because each partition induces disjoint pair matches. Strict gap is possible: A0-B1,A0-C1,A1-B0,A1-C0,B0-C1,B1-C0 forms a chordless six-cycle; each pair admits a perfect matching (sum 6), but no triple clique, so at most three pair matches, attainable. Pairwise maxima cannot all describe the same identity map. DP recurrence D(S)=max_{e subset S, min(S) in e} [w(e)+D(S\\e)], D(empty)=0, follows by unique group containing first remaining vertex. Score-optimal covers are not a confidence set; all admissible partitions needed unless independent error budget certifies exclusion. False positives can be modeled as discard variables with independently calibrated budget, and splits/merges require expanded group model; neither calibrated nor implemented here. Unknown all-missed population remains unbounded without independent rescue or roster cap.",
+    "falsification": "Test frozen candidate graph against independently labeled held-out paired recordings including misses/unmatched units; any true group excluded falsifies containment. Compare all feasible identity-statistic bounds with reference and report subject/block-level simultaneous coverage; score agreement alone not calibration.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "Enumerate all 2^12 binary tripartite graphs with two detections per list; compare exact partition enumeration against subset DP, plus sum of independent pair optima and fixed lexicographic feasible merge heuristic.",
+      "code": "function experiment(){\nconst pairs=[];for(let i=0;i<6;i++)for(let j=i+1;j<6;j++)if((i>>1)!==(j>>1))pairs.push([i,j]);\nconst parts=[];function gen(i,p){if(i===6){parts.push(p.map(a=>a.slice()));return;}for(let a of p)if(a.every(j=>(j>>1)!==(i>>1))){a.push(i);gen(i+1,p);a.pop();}p.push([i]);gen(i+1,p);p.pop();}gen(0,[]);\nconst stats={graphs:4096,partitions:parts.length,dp_mismatch:0,pairwise_bound_strict:0,greedy_suboptimal:0,ambiguous_optimal_roster:0,max_pairwise_gap:0,max_greedy_gap:0};let witness=null;\nfor(let g=0;g<4096;g++){const edge=(i,j)=>{if(i>j)[i,j]=[j,i];let k=pairs.findIndex(p=>p[0]===i&&p[1]===j);return k>=0&&!!(g&(1<<k));};const valid=a=>a.every((i,k)=>a.slice(k+1).every(j=>edge(i,j)));const weight=a=>a.length*(a.length-1)/2;\nlet opt=-1,minN=6,maxN=0,minT=6,maxT=0;for(let p of parts)if(p.every(valid)){let w=p.reduce((s,a)=>s+weight(a),0),t=p.filter(a=>a.length===3).length;if(w>opt){opt=w;minN=maxN=p.length;minT=maxT=t;}else if(w===opt){minN=Math.min(minN,p.length);maxN=Math.max(maxN,p.length);minT=Math.min(minT,t);maxT=Math.max(maxT,t);}}\nconst groups=[];for(let b=1;b<64;b++){let a=Array.from({length:6},(_,i)=>i).filter(i=>b>>i&1);if(valid(a))groups.push([b,weight(a)]);}\nconst dp=[0];for(let b=1;b<64;b++){let low=b&-b;dp[b]=Math.max(...groups.filter(([k])=>(k&low)&&(k&b)===k).map(([k,w])=>w+dp[b^k]));}\nstats.dp_mismatch+=+(dp[63]!==opt);let ub=0;for(let a=0;a<3;a++)for(let b=a+1;b<3;b++){let i=2*a,j=2*b;ub+=Math.max(+edge(i,j)+ +edge(i+1,j+1),+edge(i,j+1)+ +edge(i+1,j));}\nlet gp=Array.from({length:6},(_,i)=>[i]);for(let [i,j] of pairs)if(edge(i,j)){let a=gp.findIndex(x=>x.includes(i)),b=gp.findIndex(x=>x.includes(j));if(a!==b&&valid([...gp[a],...gp[b]])){gp[a].push(...gp[b]);gp.splice(b,1);}}\nlet gw=gp.reduce((s,a)=>s+weight(a),0);stats.pairwise_bound_strict+=+(ub>opt);stats.greedy_suboptimal+=+(gw<opt);stats.ambiguous_optimal_roster+=+(minN!==maxN);stats.max_pairwise_gap=Math.max(stats.max_pairwise_gap,ub-opt);stats.max_greedy_gap=Math.max(stats.max_greedy_gap,opt-gw);\nif(ub===6&&opt===3&&!witness)witness={edges:pairs.filter(([i,j])=>edge(i,j)),pairwise:ub,global:opt,greedy:gw,optimal_roster:[minN,maxN],optimal_triples:[minT,maxT]};\n}return {stats,witness};}\nconsole.log(experiment());",
+      "results": {
+        "stats": {
+          "graphs": 4096,
+          "partitions": 87,
+          "dp_mismatch": 0,
+          "pairwise_bound_strict": 2619,
+          "greedy_suboptimal": 898,
+          "ambiguous_optimal_roster": 16,
+          "max_pairwise_gap": 3,
+          "max_greedy_gap": 4
+        },
+        "witness": {
+          "edges": [
+            [
+              0,
+              3
+            ],
+            [
+              0,
+              5
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              1,
+              4
+            ],
+            [
+              2,
+              5
+            ],
+            [
+              3,
+              4
+            ]
+          ],
+          "pairwise": 6,
+          "global": 3,
+          "greedy": 2,
+          "optimal_roster": [
+            3,
+            3
+          ],
+          "optimal_triples": [
+            0,
+            0
+          ]
+        }
+      },
+      "scope": "synthetic graphs, not physiological error rates"
+    }
+  },
+  "red_team": [
+    "Pairwise similarity can be nontransitive and multiple optimal partitions can disagree on roster size.",
+    "Common-mode sensor errors and shared sorter inputs not independent evidence.",
+    "Feature selection using learned functional response can erase evidence of actual plasticity.",
+    "Animal subjects and pooled repeated sessions not human physiological causal experiments.",
+    "No full roster ground truth, no false-positive/miss calibration; exact-cover feasibility is conditional not proof of biological identity.",
+    "Publication bias and correction of Neto not fully audited; benchmark reuse explicitly retained.",
+    "No risky physiological interventions proposed."
+  ],
+  "negative_null_findings": [
+    "No new human intervention, selective autonomic control, bidirectionality or feedback-free retention evidence.",
+    "No real paired spike file obtained or analyzed; aggregate results only.",
+    "No proof that third sensor rescues common blind spots.",
+    "Buccino low consensus, van Beest partial quality selection and day tracking, Magland unmatched unit exclusion preserved."
+  ],
+  "new_frontier": "F03y",
+  "next_question": "Can independent paired labels and held-out acquisition blocks calibrate joint identity-candidate coverage and false-merge budgets without conditioning on successful matches? Propagate all feasible identity partitions into BKM path and rescue bounds, compare unique certificates with ambiguity, and seek downloadable human motor-unit spike labels rather than extrapolating animal accuracy.",
+  "decisions": [
+    "Shift to animal electrophysiology and identity optimization because prior EMG downloads blocked.",
+    "Unweighted clique-cover objective and deterministic greedy baseline chosen for transparent counterexample; not calibrated match probability.",
+    "DANDI and Figshare access unsuccessful; raw analysis deferred."
+  ]
+}
