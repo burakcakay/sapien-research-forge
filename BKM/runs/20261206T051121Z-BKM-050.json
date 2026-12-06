@@ -1,0 +1,396 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-050",
+  "utc_slot": "2026-12-06T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-049",
+    "path": "BKM/runs/20261206T041121Z-BKM-049.json",
+    "commit": "a145a0107f3736667a21b5ed25296155693243cf",
+    "checkpoint_blob": "be90b57aa1a53aa3a59e11d2a6d3b12daebc9fdf"
+  },
+  "frontier": "F03v",
+  "question": "Can partially verified identity and time-aligned intramuscular/surface motor-unit recordings produce a conservative full-path error score including missing and untracked units, and can independent matched subjects validate transport to novel tasks? If no reference labels are available, derive partial-identification bounds on null scores rather than imputing a single true path.",
+  "source_platforms": [
+    "PubMed",
+    "IEEE abstract",
+    "Wiley/PMC indexed abstract",
+    "MDPI publisher HTML",
+    "Politecnico di Torino archive",
+    "Padua archive",
+    "ResearchGate indexed preprint",
+    "CiNii dataset metadata",
+    "APS publisher"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "authors": "Kleine et al.",
+      "date": "2007-03-23 online; 2008-08 issue",
+      "doi": "10.1016/j.jelekin.2007.01.010",
+      "pmid": "17363274",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17363274/",
+      "access": "abstract",
+      "type": "human observational method comparison",
+      "n": 11,
+      "comparator": "two operators on same recordings",
+      "measurement": "EMG motor-unit decomposition; amplitude limits of agreement",
+      "units": "microvolt",
+      "effect": {
+        "monopolar_mean": 115,
+        "monopolar_SD": 74,
+        "full_agreement_within": 3,
+        "partial_agreement_within": 26,
+        "bipolar_mean": 54,
+        "bipolar_SD": 49
+      },
+      "uncertainty": "reported SD; confidence intervals not extracted",
+      "confounders": [
+        "shared recording and algorithm",
+        "complete decomposition only reported below 5% MVC",
+        "not independent truth"
+      ]
+    },
+    {
+      "id": "S2",
+      "authors": "Holobar et al.",
+      "date": "2010-02-08 online; 2010-06 issue",
+      "doi": "10.1109/TNSRE.2010.2041593",
+      "pmid": "20144921",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20144921/",
+      "additional_url": "https://iris.polito.it/handle/11583/2363810",
+      "access": "abstract",
+      "type": "human concurrent two-source validation",
+      "n": 12,
+      "comparator": "surface versus intramuscular EMG independently decomposed",
+      "measurement": "agreement of discharge times of mutually detected units",
+      "units": "percent",
+      "effect": {
+        "tibialis_anterior": [
+          84,
+          87
+        ],
+        "biceps_brachii": [
+          84,
+          86
+        ],
+        "abductor_digiti_minimi": [
+          87,
+          92
+        ]
+      },
+      "uncertainty": "ranges over force conditions, not confidence intervals",
+      "confounders": [
+        "matched units only",
+        "restricted isometric tasks",
+        "jointly missed spikes unobserved"
+      ]
+    },
+    {
+      "id": "S3",
+      "authors": "Yavuz et al.",
+      "date": "2015-08-02 online; 2015-10-01 issue",
+      "doi": "10.1113/JP270635",
+      "pmid": "26115007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26115007/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594244/",
+      "access": "abstract and indexed PMC excerpt; direct PMC CAPTCHA",
+      "type": "human concurrent method validation under externally elicited reflexes",
+      "n": 9,
+      "comparator": "surface vs intramuscular EMG; within subject",
+      "measurement": "binwise reflex spike disagreement for mutually identified units",
+      "units": "percent",
+      "effect": {
+        "surface_units": 416,
+        "intramuscular_units": 84,
+        "inhibition": [
+          8.2,
+          6.8,
+          7.5
+        ],
+        "excitation": [
+          6.5,
+          12,
+          13.9
+        ],
+        "force_levels_pct_MVC": [
+          5,
+          10,
+          20
+        ]
+      },
+      "uncertainty": {
+        "reported_plus_minus_inhibition": [
+          2.2,
+          1,
+          2.2
+        ],
+        "reported_plus_minus_excitation": [
+          4.1,
+          1.8,
+          2.4
+        ],
+        "dispersion_type": null
+      },
+      "confounders": [
+        "mutually identifiable subset",
+        "counts differ and not a common truth denominator",
+        "high force intramuscular decomposition failed in tested subset",
+        "reflex external stimulation not volitional selectivity"
+      ]
+    },
+    {
+      "id": "S4",
+      "authors": "Hug et al.",
+      "date": "2021-03-30 online; 2021-06 issue",
+      "doi": "10.1016/j.jelekin.2021.102548",
+      "pmid": "33838590",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33838590/",
+      "additional_url": "https://www.research.unipd.it/handle/11577/3390891",
+      "preprint_url": "https://doi.org/10.1101/2021.02.19.431376",
+      "access": "published abstract and indexed preprint methods/discussion; preprint not counted separately",
+      "type": "human data reanalysis, operator reliability",
+      "n": null,
+      "n_operators": 8,
+      "n_contractions_muscles": 11,
+      "comparator": "eight operators given same automatic decomposition",
+      "measurement": "pairwise rate of agreement",
+      "units": "percent",
+      "effect": {
+        "median_RoA": 99.6,
+        "comparisons": 3380,
+        "retained_units_mean": 126,
+        "retained_units_plus_minus": 5,
+        "ICC_gt": 0.99
+      },
+      "uncertainty": "3380 comparisons nested, not independent; CI not extracted",
+      "confounders": [
+        "previously acquired recordings",
+        "same starting decomposition",
+        "authors explicitly distinguish reliability from accuracy",
+        "reused by S5 benchmark"
+      ]
+    },
+    {
+      "id": "S5",
+      "authors": "Arteaga et al.",
+      "date": "2026-08-31",
+      "doi": "10.3390/s26175539",
+      "pmid": "42740158",
+      "url": "https://www.mdpi.com/1424-8220/26/17/5539",
+      "access": "publisher HTML methods/results table 2/3 and discussion/data availability",
+      "type": "human method validation, shared public benchmark and new volunteer cohort",
+      "n": 9,
+      "n_benchmark_operators": 8,
+      "n_signals_new_cohort": 276,
+      "comparator": "manual spike trains from S4 dataset, plus separate within-session repeatability",
+      "measurement": "matched reference unit counts and conditional spike agreement",
+      "units": "counts and unitless RoA",
+      "effect": {
+        "reported_reference": 135,
+        "matched": 106,
+        "reported_missed": 30,
+        "extra_automatic": 47,
+        "automatic_total": 153,
+        "median_RoA_matched": 0.98,
+        "matched_above_0_9": 96
+      },
+      "uncertainty": "Table 2 reports maximum manual total 135 but matched + missed = 136; retain both, do not silently reconcile; no population confidence interval",
+      "confounders": [
+        "S4 benchmark reuse, not independent replication",
+        "conditional on matching",
+        "manual reference not physiological ground truth",
+        "new-cohort repeatability not accuracy",
+        "new clinical records not public"
+      ]
+    },
+    {
+      "id": "S6",
+      "authors": "Farina and Enoka",
+      "date": "2011-02",
+      "doi": "10.1152/jn.00855.2010",
+      "pmid": "21304161",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00855.2010",
+      "additional_url": "https://pubmed.ncbi.nlm.nih.gov/21304161/",
+      "access": "publisher letter text",
+      "type": "methodological critique/comment, not independent empirical study",
+      "n": null,
+      "comparator": "reconstruct-and-test versus physically different signals",
+      "measurement": "common omissions and circular validation",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "methodological critique, not a measured error rate"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "empirical_publications": 5,
+    "methodological_comments": 1,
+    "independent_cohorts": null,
+    "dependency": "S4 reuses earlier recordings, S5 reuses S4 benchmark plus 9 new volunteers; S2/S3 author overlap, historical cohort overlap unverified"
+  },
+  "dataset_access": {
+    "doi": "10.6084/m9.figshare.13695937",
+    "url": "https://doi.org/10.6084/m9.figshare.13695937",
+    "metadata": "https://cir.nii.ac.jp/crid/1880583643316386560",
+    "status": "metadata lists raw and edited spike trains; DOI and API direct access failed; no downloads or waveform analysis",
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "common_drive",
+      "motor_unit_state",
+      "surface_signal",
+      "intramuscular_signal",
+      "decomposition_prior",
+      "match_selection",
+      "reported_agreement",
+      "latent_shared_omission"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "common_drive",
+        "sign": "context_dependent",
+        "evidence": "background model, no new selective control"
+      },
+      {
+        "from": "common_drive",
+        "to": "motor_unit_state",
+        "sign": "context_dependent",
+        "evidence": "model"
+      },
+      {
+        "from": "motor_unit_state",
+        "to": "surface_signal",
+        "sign": "mixed",
+        "evidence": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "from": "motor_unit_state",
+        "to": "intramuscular_signal",
+        "sign": "mixed",
+        "evidence": [
+          "S2",
+          "S3"
+        ]
+      },
+      {
+        "from": "decomposition_prior",
+        "to": "match_selection",
+        "sign": "context_dependent",
+        "evidence": [
+          "S4",
+          "S5",
+          "S6"
+        ]
+      },
+      {
+        "from": "match_selection",
+        "to": "reported_agreement",
+        "sign": "unknown",
+        "evidence": [
+          "S5"
+        ],
+        "conditions": "only matched units"
+      },
+      {
+        "from": "latent_shared_omission",
+        "to": "reported_agreement",
+        "sign": "not_identifiable",
+        "evidence": "mathematical counterexample"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary intent, v external feedback, w disturbances; not fitted",
+    "measurement": "y_j=H_j(x)+epsilon_j; O_j=D_j(y_j,s_j); selection M depends on both observed streams and matching rule; uncertain identity and event timing represented by set C_i of admissible true paths",
+    "units": "scores dimensionless; EMG signals physical voltages"
+  },
+  "control_assessment": {
+    "measurability": "partial, conditional matching; not population census",
+    "modulation": "no new intentional modulation evidence beyond motor-task context",
+    "causal_effect": "not identified by validation comparisons",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "feedback_free_retention": "not assessed",
+    "generalization": "limited to tasks and sampled muscles, cross-task transport unvalidated"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0051",
+    "type": "conditional partial-identification bound for conformal rank; standard order monotonicity applied to BKM, no general novelty claim",
+    "assumptions": [
+      "fixed full-path score S from prior round; one score per independent comparable subject block",
+      "latent complete scores exchangeable under reference null",
+      "every admissible set C contains the true path/identity, jointly across calibration and test, or simultaneous failure probability <= delta independently established",
+      "interval endpoints enclose scores; no need for independent intervals for validity, independent attainable endpoints required for sharpness",
+      "ties count >=, missing interval [0,infinity] for nonnegative score; abstain if test fully uninformative"
+    ],
+    "derivation": "For C_i define L_i=inf S(C_i), U_i=sup S(C_i). For test *, p_true=(1+sum 1[S_i>=S_*])/(m+1). Since indicators increase with calibration score and decrease with test score, p_L=(1+sum 1[L_i>=U_*])/(m+1) <= p_true <= p_U=(1+sum 1[U_i>=L_*])/(m+1). Endpoints sharp for independently attainable score extrema; otherwise outer bounds. Reject only p_U<=alpha; under exchangeable complete scores and simultaneous containment failure <=delta, P(false rejection)<=alpha+delta by union bound; use alpha-delta if justified. If no independent bound on number/identity of missed units, upper full-path error may be unbounded; agreement of detectors alone cannot certify containment. Example: both report same 10 of 100 events, observed agreement 1 but each true recall 0.1. No claim this occurs in S4/S5. General identity uncertainty: construct C using all matchings consistent with independently validated timing, waveform and identity constraints; do not choose best match after observing outcomes. For a fixed finite roster N, if K verified units have score e_i in [0,1] and the rest are completely unknown, full mean lies [sum e_i/N,(sum e_i+N-K)/N]; unknown N removes informative uniform bound unless further assumptions. A conditional matched median does not supply a mean for this formula.",
+    "falsification": "Predeclare roster or upper bound, reference assignment and timing tolerances; use independent physical reference and matched held-out subjects to test simultaneous path containment; report coverage and interval width, abstentions and all assigned blocks. If reference null shifts or containment fails, no structural interpretation. Validate error and score separately; no safety or physiological parameter calibration yet.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "exhaustive discrete interval score arrays of length four over {0,1,2}; independent enumeration of all score completions, comparison to endpoint formula, midpoint diagnostic; arithmetic on published aggregate table and synthetic shared omission",
+      "code": "function experiment(){\n const I=[];for(let l=0;l<=2;l++)for(let u=l;u<=2;u++)I.push([l,u]);\n let configurations=0,completions=0,mismatch=0,robust_reject=0,mid_reject=0,mid_unsafe=0,nonidentified=0;\n const vals=([l,u])=>Array.from({length:u-l+1},(_,i)=>l+i);\n for(const a of I)for(const b of I)for(const c of I)for(const t of I){\n  const cal=[a,b,c],lo=1+cal.filter(x=>x[0]>=t[1]).length,hi=1+cal.filter(x=>x[1]>=t[0]).length;\n  let min=4,max=1;\n  for(const x of vals(a))for(const y of vals(b))for(const z of vals(c))for(const q of vals(t)){\n   const p=1+[x,y,z].filter(v=>v>=q).length;min=Math.min(min,p);max=Math.max(max,p);completions++;\n  }\n  configurations++;mismatch+=+(lo!==min||hi!==max);nonidentified+=+(lo!==hi);\n  const mid=1+cal.filter(x=>x[0]+x[1]>=t[0]+t[1]).length;\n  robust_reject+=+(hi===1);mid_reject+=+(mid===1);mid_unsafe+=+(mid===1&&hi>1);\n }\n const table={reported_reference:135,matched:106,missed_reported:30,extra:47,automatic:153,matched_above_0_9:96};\n return {configurations,completions,mismatch,nonidentified,robust_reject,mid_reject,mid_unsafe,alpha:0.25,table_audit:{...table,matched_fraction:106/135,high_agreement_fraction_of_reported_reference:96/135,high_agreement_fraction_of_matched:96/106,reference_count_difference:106+30-135,automatic_count_difference:106+47-153},shared_blind_example:{true_events:100,detected_by_both:10,agreement_between_detectors:1,true_recall_each:0.1}};\n}\nconsole.log(experiment());",
+      "results": {
+        "configurations": 1296,
+        "completions": 10000,
+        "mismatch": 0,
+        "nonidentified": 916,
+        "robust_reject": 29,
+        "mid_reject": 206,
+        "mid_unsafe": 177,
+        "alpha": 0.25,
+        "table_audit": {
+          "reported_reference": 135,
+          "matched": 106,
+          "missed_reported": 30,
+          "extra": 47,
+          "automatic": 153,
+          "matched_above_0_9": 96,
+          "matched_fraction": 0.7851851851851852,
+          "high_agreement_fraction_of_reported_reference": 0.7111111111111111,
+          "high_agreement_fraction_of_matched": 0.9056603773584906,
+          "reference_count_difference": 1,
+          "automatic_count_difference": 0
+        },
+        "shared_blind_example": {
+          "true_events": 100,
+          "detected_by_both": 10,
+          "agreement_between_detectors": 1,
+          "true_recall_each": 0.1
+        }
+      }
+    }
+  },
+  "red_team": [
+    "conditional spike agreement is not recall over entire motor pool",
+    "shared decomposition and sensor errors may correlate; physical independence not automatic",
+    "S4/S5 benchmark dependency, clustered units and operators, do not pool as replication",
+    "publication selection and task-dependent yield; all-assigned design and abstention",
+    "common arousal and mechanical/task drive not controlled by measurement studies",
+    "intervals may be vacuous if missingness or identity unconstrained; no imputation justified",
+    "no risky intervention, clinical research only"
+  ],
+  "negative_null_findings": [
+    "S5 106/135 matched, 96/106 conditional above 0.9; 30 missed reported conflicts with subtraction 29; 47 extra not automatically false positives.",
+    "S1 full decomposition restricted to low-force conditions; S3 high-force iEMG decomposition limited; S4 authors do not claim accuracy.",
+    "S6 describes circular validation that can reproduce missing events as omissions.",
+    "No raw human analysis, independently verified full path or new selective autonomic control/retention."
+  ],
+  "new_frontier": "F03w",
+  "next_question": "Can independently validated physical reference channels and a bounded roster construct admissible identity/time matchings without postselecting jointly detected units? Prioritize an accessible paired spike-train dataset, report matching ambiguity and worst-case path score using assignment optimization; if inaccessible, test identifiability with three detectors and explicitly bounded shared blindness.",
+  "decisions": [
+    "Chose two-source measurement validity and interval ranks instead of repeating tracking summaries; selected nonrandomized rank test and discrete synthetic grid for verification. No empirical calibration."
+  ]
+}
