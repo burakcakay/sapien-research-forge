@@ -1,0 +1,303 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-063",
+  "utc_slot": "2026-12-06T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-062",
+    "last_path": "BKM/runs/20261206T171121Z-BKM-062.json",
+    "last_commit": "083de314e6e6ebc355249b0b67f1a6f4169e6d28",
+    "checkpoint_blob_sha": "9e9426c311065a810f2dc53a0a1357c6948a5115"
+  },
+  "frontier": "F04f",
+  "question": "Can orthogonal targeted mass spectrometry (mature neo-terminus vs pro-domain), validated source markers with peripheral lineage controls, and paired free/EV fractions establish a joint measurement matrix with bounded off-target response before a learned intervention is interpreted? Prioritize public calibration data or a null result.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature indexed publisher text",
+    "Broad Institute",
+    "ProteomeXchange",
+    "MassIVE"
+  ],
+  "source_ledger": [
+    {
+      "citation": "You et al., Science Advances",
+      "date": "2023-09-15",
+      "doi": "10.1126/sciadv.adi3647",
+      "pmid": "37713494",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10881047/",
+      "access": "full text methods/results and figure captions; supplements not processed",
+      "type": "primary observational and assay validation",
+      "species": [
+        "human",
+        "mouse",
+        "human iPSC neurons"
+      ],
+      "n": null,
+      "subsamples": {
+        "brain_ip": 3,
+        "brain_exoview": 2,
+        "csf_exoview": 2,
+        "csf_AD": 3,
+        "csf_control": 3,
+        "plasma_control": 10,
+        "plasma_MCI": 10,
+        "plasma_AD": 10
+      },
+      "comparator": "NCAM1, L1CAM, control/MCI/AD, total EV",
+      "measurement": "EV marker enrichment by mass spectrometry, immunoblot, single particle fluorescence, Simoa",
+      "unit": "fraction or concentration depending on assay",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "ATP1A3 enrichment in brain-derived EV immunoprecipitation relative to other markers; human plasma disease subgroup marker associations. CSF AD biomarker comparisons did not show a significant difference with n=3 per group.",
+      "confounders": [
+        "ATP1A3 also expressed in heart muscle per paper",
+        "small cohorts",
+        "postmortem tissue and isolation protocol",
+        "selected captured EVs are not a census of neuronal EVs"
+      ],
+      "control_status": "measurement only"
+    },
+    {
+      "citation": "Choi et al., Science Advances",
+      "date": "2025-01-01",
+      "doi": "10.1126/sciadv.ado6894",
+      "pmid": "39742488",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11691634/",
+      "access": "full text methods/results; no raw files",
+      "type": "primary experimental marker validation and exploratory observational study",
+      "species": [
+        "human",
+        "mouse",
+        "human brain organoid"
+      ],
+      "n": null,
+      "subsamples": {
+        "GBM": 3,
+        "healthy_GBM_comparator": 3,
+        "mouse_experiments_at_least": 3
+      },
+      "comparator": "organoid EV, residual EV, WT versus Thy1-GFP mice, disease versus control",
+      "measurement": "APLP1 immunocapture, co-labeling, proteomics",
+      "unit": "protein identifications; not particle fractions",
+      "effect_size": {
+        "shared_proteins": 285,
+        "organoid_only": 239,
+        "APLP1_only": 127,
+        "derived_Jaccard": 0.4377880184331797
+      },
+      "uncertainty": null,
+      "finding": "Mouse lineage co-labeling supports some brain-derived EVs; human captured EVs share proteins with organoid EVs, but APLP1 is expressed in oligodendrocytes and neurons. Protein overlap is not lineage PPV.",
+      "confounders": [
+        "pooled mouse plasma",
+        "human co-markers are not independent lineage truth",
+        "protein detection thresholds",
+        "culture-to-human transport",
+        "small disease samples"
+      ],
+      "control_status": "measurement only"
+    },
+    {
+      "citation": "Ter-Ovanesyan et al., Nature Neuroscience",
+      "date": "2026-10-23",
+      "doi": "10.1038/s41593-026-02466-y",
+      "pmid": "42919911",
+      "url": "https://www.nature.com/articles/s41593-026-02466-y",
+      "additional_url": "https://pubmed.ncbi.nlm.nih.gov/42919911/",
+      "access": "PubMed abstract plus indexed publisher methods/results/discussion; direct publisher open failed; supplements not processed",
+      "type": "primary computational and assay validation",
+      "species": [
+        "human",
+        "human induced neurons"
+      ],
+      "n": null,
+      "subsamples": {
+        "matched_imaging_individuals": 18,
+        "technical_replicates_per_sample": 2
+      },
+      "comparator": "isotype and anti-GFP controls; ATP1A3, APLP1, L1CAM, NRXN3; size and density fractions",
+      "measurement": "Simoa, single EV imaging, mass spectrometry, immunocapture",
+      "unit": "counts per field and assay concentration",
+      "effect_size": null,
+      "uncertainty": "Figure 3 reports SD; numeric values not extracted",
+      "finding": "NRXN3 detected on CSF and plasma EVs and immunoisolated; ATP1A3 not detected in plasma EV SEC/DGC fractions by Simoa; APLP1 in EV and non-EV fractions; only NRXN3 above isotype background in head-to-head imaging.",
+      "confounders": [
+        "soluble NRXN3 isoforms",
+        "pooled material",
+        "antibody epitope, detection limits",
+        "financial interests and IP disclosed",
+        "no human cell-of-origin ground truth or cargo-conditioned capture calibration"
+      ],
+      "control_status": "measurement only"
+    }
+  ],
+  "new_evidence_count": 3,
+  "independence": "Three distinct primary reports and research lines, no established independent intervention replication; no pooling or guaranteed disjoint cohorts.",
+  "dataset_access": {
+    "id": "PXD082732 / MSV000102882",
+    "url": "https://proteomecentral.proteomexchange.org/ui?pxid=PXD082732-1",
+    "file_listing": "https://massive.ucsd.edu/ProteoSAFe/dataset_files.jsp?task=ccc3bed7e19041a78ea594a73086e037",
+    "metadata": "MassIVE lists 403 files; ProteomeCentral summary lists 0 files, but links to host. No raw files downloaded or processed; no validated mature neo-terminus BDNF plasma assay identified in this search.",
+    "raw_human_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "w",
+      "E_positive",
+      "E_negative",
+      "marker_accessibility",
+      "capture_positive",
+      "capture_negative",
+      "soluble_marker",
+      "observed_cargo_fraction"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "E_positive",
+        "sign": "unknown",
+        "evidence": "hypothesis only"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "generic feedback model"
+      },
+      {
+        "from": "w",
+        "to": "marker_accessibility",
+        "sign": "unknown",
+        "evidence": "hypothesis; assay/context differences in S1-S3"
+      },
+      {
+        "from": "marker_accessibility",
+        "to": "capture_positive",
+        "sign": "unknown",
+        "evidence": "conditional selection model"
+      },
+      {
+        "from": "marker_accessibility",
+        "to": "capture_negative",
+        "sign": "unknown",
+        "evidence": "conditional selection model"
+      },
+      {
+        "from": "E_positive",
+        "to": "observed_cargo_fraction",
+        "sign": "+",
+        "conditions": "fixed positive capture rates, E_negative>0"
+      },
+      {
+        "from": "E_negative",
+        "to": "observed_cargo_fraction",
+        "sign": "-",
+        "conditions": "fixed positive capture rates, E_positive>0"
+      },
+      {
+        "from": "soluble_marker",
+        "to": "observed_cargo_fraction",
+        "sign": "unknown",
+        "evidence": "S3 possible soluble isoforms; excluded from ideal math"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "E_positive",
+      "E_negative"
+    ],
+    "dynamics": "dE_i/dt=S_i(u,v,w;theta)-k_i(u,w;theta) E_i; positive and negative cargo-defined EV populations in sampled compartment; optional interconversion omitted",
+    "measurement": "y=H(x,rho)+epsilon; H=r_plus E_positive/(r_plus E_positive+r_minus E_negative); r_plus,r_minus are capture probabilities, not physiological clearance. Separate measured total capture fraction h=(r_plus E_positive+r_minus E_negative)/(E_positive+E_negative).",
+    "inputs": {
+      "u": "voluntary intent/behavior",
+      "v": "external feedback",
+      "w": "arousal, sample processing, marker accessibility, clearance, other disturbances"
+    },
+    "parameters": "unknown; no physiological fit"
+  },
+  "control_assessment": {
+    "observability": "partial even under perfect lineage",
+    "modulation": "no new learned evidence",
+    "causality": "assay characterization only",
+    "selective_control": "not demonstrated",
+    "bidirectional": "not demonstrated",
+    "retention_without_feedback": "not measured",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0064",
+    "type": "conditional exact selection-bias identity and sharp partial-identification bound; Bayes odds algebra, not novel general theorem",
+    "assumptions": [
+      "all captured particles have correct source lineage; binary cargo classification error zero; no soluble or peripheral false positives",
+      "positive capture probabilities r+,r-; may depend on condition and cargo",
+      "p,q in (0,1) for odds form; h known only in ideal recovery bound"
+    ],
+    "derivation": [
+      "p=E+/(E++E-); q=r+ p/(r+ p+r- (1-p)); rho=r+/r-",
+      "odds(q)=rho odds(p); p=q/(q+rho(1-q))",
+      "if rho_t in [L_t,U_t] with independent rectangular feasible bounds, true odds fold is in observed_odds_fold*[L0/U1,U0/L1]; positive direction guaranteed iff observed_odds_fold>U1/L0",
+      "Even if total capture fraction h is known, p in [hq,1-h(1-q)] sharply: captured positive fraction hq fixed, missing mass 1-h can be all negative or all positive. For endpoints allow zero capture probabilities; interior approximates endpoints where needed.",
+      "Counterexample N=100 before 60 cargo+ and 40 cargo-, capture 12 and 32; after 40 cargo+ and 60 cargo-, capture 32 and 12. Both have 44% total recovery, perfect lineage and exact cargo detection. True p drops .60 to .40 while q rises 12/44 to 32/44."
+    ],
+    "falsification": "If independently measured source-specific capture odds and cargo fractions violate the odds identity beyond simultaneous calibrated error, model missing contamination, misclassification or inconsistent populations. If observed fold lies below threshold, abstain rather than infer sign. Validate on independent held-out paired capture/flow-through with lineage/cargo ground truth and matrix-matched spike recovery, no clinical self-experiment.",
+    "limitations": "No empirical rho or h of true source population; total marker recovery is not source population recovery; tissue secretion and clearance remain unresolved. Bound refers to vesicle prevalence not intracellular molecular synthesis or flux.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){\nconst N=20,g=new Map(),byTotal=new Map();let configurations=0,oddsChecks=0,oddsFailures=0;\nfor(let k=0;k<=N;k++)for(let a=0;a<=k;a++)for(let b=0;b<=N-k;b++){\nif(a+b===0)continue;\nconfigurations++;\nconst key=`${a},${b}`;let r=g.get(key)||{a,b,lo:k,hi:k};r.lo=Math.min(r.lo,k);r.hi=Math.max(r.hi,k);g.set(key,r);\nif(a&&b){oddsChecks++;const rho=(a/k)/(b/(N-k)),q=a/(a+b),p=q/(q+rho*(1-q));if(Math.abs(p-k/N)>1e-12)oddsFailures++;\nconst z=byTotal.get(a+b)||[];z.push({k,a,b});byTotal.set(a+b,z)}\n}\nlet intervalFailures=0,ambiguous=0;\nfor(const r of g.values()){if(r.lo!==r.a||r.hi!==N-r.b)intervalFailures++;if(r.lo!==r.hi)ambiguous++}\nlet equalRecoveryPairs=0,reversedPairs=0,thresholdFailures=0;\nfor(const z of byTotal.values())for(const x of z)for(const y of z){\nif(y.a<=x.a)continue;equalRecoveryPairs++;\nif(y.k<x.k)reversedPairs++;\nconst observedOR=(y.a*x.b)/(y.b*x.a);\nconst r0=x.a*(N-x.k)/(x.b*x.k),r1=y.a*(N-y.k)/(y.b*y.k);\nif((observedOR>r1/r0+1e-12)!==(y.k>x.k))thresholdFailures++;\n}\nreturn {N,configurations,observation_classes:g.size,ambiguous,intervalFailures,oddsChecks,oddsFailures,equalRecoveryPairs,reversedPairs,thresholdFailures,example:{N:100,before:{k:60,a:12,b:32},after:{k:40,a:32,b:12},q_before:12/44,q_after:32/44,observed_odds_ratio:64/9,true_odds_ratio:4/9,capture_ratio_change:16},aplp1_proteomic_jaccard:285/(239+127+285)};\n}",
+      "output": {
+        "N": 20,
+        "configurations": 1750,
+        "observation_classes": 230,
+        "ambiguous": 209,
+        "intervalFailures": 0,
+        "oddsChecks": 1330,
+        "oddsFailures": 0,
+        "equalRecoveryPairs": 46683,
+        "reversedPairs": 8832,
+        "thresholdFailures": 0,
+        "example": {
+          "N": 100,
+          "before": {
+            "k": 60,
+            "a": 12,
+            "b": 32
+          },
+          "after": {
+            "k": 40,
+            "a": 32,
+            "b": 12
+          },
+          "q_before": 0.2727272727272727,
+          "q_after": 0.7272727272727273,
+          "observed_odds_ratio": 7.111111111111111,
+          "true_odds_ratio": 0.4444444444444444,
+          "capture_ratio_change": 16
+        },
+        "aplp1_proteomic_jaccard": 0.4377880184331797
+      },
+      "method": "Exhaustive finite population count enumeration; ordered pairs with equal capture count and increasing observed positive fraction; odds checks floating tolerance 1e-12; finite enumeration is illustration, not proof or empirical frequency."
+    }
+  },
+  "red_team": [
+    "Disease-marker association is not learned physiological control; no causal intervention here.",
+    "Enrichment, particle counts and protein-set overlap are different quantities; no proof of source purity or all-source recall.",
+    "Different fractionation, antibodies, detection limits, soluble isoforms and cohorts may explain discordant ATP1A3/APLP1 results; nondetection not absence.",
+    "Small sample sizes, shared technology, publication selection, financial interests, and unquantified measurement noise limit inference.",
+    "Arousal or sample handling could affect EV release/marker accessibility; not established.",
+    "No risky self-experiment or personal data; clinical research only under qualified supervision."
+  ],
+  "negative_null_findings": [
+    "No mature-specific BDNF targeted LC-MS assay with matrix-matched human validation found in this search; not proof none exists.",
+    "S3 ATP1A3 plasma EV nondetection and APLP1 non-EV fraction; S1 small CSF group null.",
+    "No independent true source-specific capture odds calibration or raw spectral analysis; no new selective voluntary molecular control or delayed retention."
+  ],
+  "new_frontier": "F04g",
+  "next_question": "Can paired lineage-defined EV capture and flow-through, orthogonal cargo assay and independently calibrated cargo-conditioned capture odds distinguish a real learned change from selection drift? Seek quantitative recovery on reference mixtures, then return to controlled human learning studies rather than indefinitely refining synthetic models.",
+  "decisions": [
+    "Prioritize EV selection bias as distinct from prior isoform assay cross-reactivity; no new human intervention evidence.",
+    "Use finite count benchmark plus exact conditional bounds, not a biological performance estimate."
+  ]
+}
