@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-063",
-  "last_path": "BKM/runs/20261206T181121Z-BKM-063.json",
-  "last_commit": "1c334fb537d41fff768328e02a1c37b15d84280a",
+  "last_run": "BKM-064",
+  "last_path": "BKM/runs/20261206T191121Z-BKM-064.json",
+  "last_commit": "ddb1b31f3b3f997a275a2f35984e17c4ad75d9ea",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -279,9 +279,12 @@
     "10.1007/s12035-025-04909-2",
     "10.1126/sciadv.adi3647",
     "10.1126/sciadv.ado6894",
-    "10.1038/s41593-026-02466-y"
+    "10.1038/s41593-026-02466-y",
+    "10.1038/s41467-019-11182-0",
+    "10.1186/s40364-022-00404-1",
+    "10.1002/jev2.70008"
   ],
-  "next_frontier": "F04g",
+  "next_frontier": "F05a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -414,7 +417,9 @@
     "F04e: S1 BDNF serum recombinant cross-response 1.3%/9.4% as point estimates only; conditional inversion and sign reversal counterexample. Matrix-matched calibration and orthogonal mass spectrometry required.",
     "Preserve S2/S4 L1CAM bulk non-enrichment vs S3 rare single-EV co-detection; no independent CNS lineage ground truth, no joint human flux calibration, no learned selectivity/retention. NfL ratios from single experiment only.",
     "F04f: Even perfect source specificity and known equal total recovery do not identify cargo prevalence; sharp recovery bounds and capture-odds fold threshold conditional on independent calibration. No empirical cargo-conditioned recovery estimates.",
-    "Preserve You ATP1A3 heart expression and CSF n3/group null, Choi APLP1 glial origin and protein overlap not PPV, Ter-Ovanesyan NRXN3 soluble isoforms and ATP1A3/APLP1 comparison nulls. PXD082732 MassIVE 403-file metadata only; no mature BDNF MS validation found or learned selectivity/retention."
+    "Preserve You ATP1A3 heart expression and CSF n3/group null, Choi APLP1 glial origin and protein overlap not PPV, Ter-Ovanesyan NRXN3 soluble isoforms and ATP1A3/APLP1 comparison nulls. PXD082732 MassIVE 403-file metadata only; no mature BDNF MS validation found or learned selectivity/retention.",
+    "F04g: paired capture and flow-through mass closure with independently known lineage total and stable shared inverse gains yields sharp LP interval for prevalence contrast under bounded losses; need independently certified native loss/gain, no false labels and simultaneous assay uncertainty. No actual lineage calibration.",
+    "Preserve Geeurickx spike density shift and method-dependent recovery; Fortunato HT29 vs HEK293 donor-dependent signal and autofluorescence; Nouvel n=2 load dependence and prose/table 3.6 vs 3.2 fluorescence discrepancy. No raw human data, no independent intervention replication or selective retention. Return to controlled human learning F05a."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -682,18 +687,19 @@
     "40210837",
     "37713494",
     "39742488",
-    "42919911"
+    "42919911",
+    "31337761",
+    "35933395",
+    "39441012"
   ],
-  "next_question": "Can paired lineage-defined EV capture and flow-through, orthogonal cargo assay and independently calibrated cargo-conditioned capture odds distinguish a real learned change from selection drift? Seek quantitative recovery on reference mixtures, then return to controlled human learning studies rather than indefinitely refining synthetic models.",
+  "next_question": "Return to controlled human learning: is a predeclared independent physiological outcome changed after feedback withdrawal with an active comparator, and can attrition or common arousal explain the contrast? Seek independent measurements and held-out retention data rather than another synthetic EV loop.",
   "last_delta": {
     "new_dois": 3,
     "new_pmids": 3,
     "distinct_primary_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0064",
-    "synthetic_cases": 1750,
-    "synthetic_interval_mismatches": 0,
-    "synthetic_odds_mismatches": 0,
+    "mathematical_id": "BKM-M0065",
+    "synthetic_lp_scenarios": 4,
     "raw_human_analysis": false,
     "aggregate_reanalysis": true
   },
