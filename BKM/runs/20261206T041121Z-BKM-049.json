@@ -1,0 +1,422 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-049",
+  "utc_slot": "2026-12-06T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-048",
+    "path": "BKM/runs/20261206T031121Z-BKM-048.json",
+    "commit": "570a59134589b6beba493b91a530bcc0aa990fe6",
+    "checkpoint_blob": "fa7c63fdaf178ccbc9b48af3a842942bfc98dbd8"
+  },
+  "frontier": "F03u",
+  "question": "Can independent held-out synchronized motor-unit recordings establish simultaneous time-local upper bounds for threshold drift, decoding path corruption and missing excursions in a common-drive coordinate, rather than using pooled ICC or spike sensitivity as deterministic bounds? If not, develop a probabilistic rejection with subject/block-level coverage.",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed text (direct captcha)",
+    "MDPI publisher HTML",
+    "Nature indexed text",
+    "Politecnico di Milano repository",
+    "arXiv abstract",
+    "OSF attempted"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Martínez-Valdés et al., J Physiol 2017",
+      "date": "2017-03-01",
+      "doi": "10.1113/JP273662",
+      "pmid": "28032343",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28032343/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5330923/",
+      "access": "abstract and indexed methods/results; direct PMC open captcha",
+      "type": "human repeated-session reliability and training sensitivity",
+      "population": "human",
+      "n": 17,
+      "n_detail": "10 reliability, 7 training experiment; overlap between experiments not verified",
+      "control": "same-person repeated sessions; comparator tracked vs all identified units",
+      "measurement": "recruitment and derecruitment torque, discharge rate, conduction velocity, longitudinal matching",
+      "units": [
+        "Nm",
+        "pps",
+        "m/s",
+        "%",
+        "ICC"
+      ],
+      "effect": {
+        "tracked_two_sessions_percent": [
+          38.3,
+          40.1
+        ],
+        "tracked_three_sessions_percent": [
+          21,
+          16.3
+        ],
+        "tracked_icc_range": [
+          0.63,
+          0.99
+        ],
+        "all_icc_range": [
+          0.39,
+          0.95
+        ],
+        "training_conduction_velocity_effect_size_tracked": 2.1,
+        "all": 1.5
+      },
+      "uncertainty": {
+        "three_session_tracking_SD_percent": [
+          4.9,
+          8.9
+        ],
+        "other": null
+      },
+      "confounders": [
+        "tracking selects stable waveform signatures",
+        "same-person clustered units",
+        "no direct latent common-drive measurement",
+        "possible historical cohort overlap"
+      ]
+    },
+    {
+      "id": "S2",
+      "citation": "Sahinis et al., J Electromyogr Kinesiol",
+      "date": "2026-11-17",
+      "doi": "10.1016/j.jelekin.2026.103231",
+      "pmid": "43085280",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43085280/",
+      "access": "abstract",
+      "type": "human repeated-session reliability",
+      "population": "human",
+      "n": 10,
+      "control": "two sessions seven days apart; tracked versus unmatched motor units",
+      "measurement": "hamstring discharge rate, interspike interval CV, filtered cumulative spike train SD",
+      "units": [
+        "ICC",
+        "SEM %",
+        "% tracked"
+      ],
+      "effect": {
+        "tracked_percent_approx": 30,
+        "tracked_ICC": [
+          0.9,
+          0.96
+        ],
+        "unmatched_ICC": [
+          0.76,
+          0.92
+        ]
+      },
+      "uncertainty": {
+        "tracked_SEM_percent": [
+          0.9,
+          4.4
+        ],
+        "unmatched_SEM_percent": [
+          1.3,
+          6.2
+        ],
+        "confidence_intervals": null
+      },
+      "confounders": [
+        "selective tracking",
+        "waveform similarity not independent identity truth",
+        "different muscle and torque conditions",
+        "aggregate reliability not time-local path error"
+      ]
+    },
+    {
+      "id": "S3",
+      "citation": "Marcos-Frutos et al., Sports",
+      "date": "2026-07-17",
+      "doi": "10.3390/sports14070305",
+      "pmid": "42506848",
+      "url": "https://www.mdpi.com/2075-4663/14/7/305",
+      "access": "publisher full HTML methods/results",
+      "type": "human repeated-session analytical comparison",
+      "population": "human resistance-trained",
+      "n": 17,
+      "n_analyzed_max": 16,
+      "control": "identical repeated sessions; three within-cohort analysis methods",
+      "measurement": "motor unit discharge rate and recruitment torque",
+      "units": [
+        "pps",
+        "Nm",
+        "%MVT",
+        "CV %",
+        "ICC"
+      ],
+      "effect": {
+        "all_subject_average_CV": 11.7,
+        "all_subject_average_ICC": 0.73,
+        "tracked_subject_average_CV": 13.7,
+        "tracked_subject_average_ICC": 0.68,
+        "tracked_unit_CV": 16.6,
+        "tracked_unit_ICC": 0.58,
+        "tracking_loss_percent": [
+          66,
+          78
+        ]
+      },
+      "uncertainty": {
+        "all_unit_subject_average_SEM_recruitment_Nm": [
+          5.5,
+          21
+        ],
+        "all_unit_subject_average_SEM_recruitment_percent_MVT": [
+          1.9,
+          6.7
+        ],
+        "CI": null
+      },
+      "confounders": [
+        "one participant no identified units",
+        "only one of two trials retained by higher decomposition yield",
+        "manual editing",
+        "mostly male",
+        "no descending ramp",
+        "no independent latent drive or exact identity reference"
+      ],
+      "negative": "tracking did not improve summary reliability relative to averaging all units per subject; individual-unit analysis lower reliability; not a formal equivalence finding"
+    },
+    {
+      "id": "S4",
+      "citation": "Bradford, Tweedell and Leahy, Scientific Data",
+      "date": "2023-07-06",
+      "doi": "10.1038/s41597-023-02114-1",
+      "pmid": "37414829",
+      "url": "https://www.nature.com/articles/s41597-023-02114-1",
+      "additional_url": "https://pubmed.ncbi.nlm.nih.gov/37414829/",
+      "access": "indexed full-text data records and methods plus abstract; direct reopen unavailable",
+      "type": "human dataset descriptor",
+      "population": "human",
+      "n": 7,
+      "control": "paired concurrent surface and intramuscular measurements plus torque and position; no treatment comparator",
+      "measurement": "126 electrode surface EMG, four fine-wire recordings, joint dynamics",
+      "units": [
+        "EMG voltage",
+        "Nm",
+        "%MVIC",
+        "degrees",
+        "degrees/s"
+      ],
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "intramuscular recordings also susceptible to motion and electrical noise",
+        "not all task types have fine-wire data",
+        "no true synaptic drive reference",
+        "seven subjects insufficient alone for 5% deterministic rank threshold"
+      ],
+      "dataset": "https://doi.org/10.17605/OSF.IO/9S3U6"
+    },
+    {
+      "id": "S5",
+      "citation": "Diquigiovanni, Fontana and Vantini, Journal of Multivariate Analysis",
+      "date": "2022",
+      "doi": "10.1016/j.jmva.2021.104879",
+      "pmid": null,
+      "url": "https://re.public.polimi.it/handle/11311/1205183",
+      "additional_url": "https://arxiv.org/abs/2106.01792",
+      "access": "university repository abstract and preprint abstract",
+      "type": "statistical methodology, simulations and urban mobility application",
+      "population": "not physiological",
+      "n": null,
+      "control": null,
+      "measurement": "simultaneous functional prediction bands under exchangeability",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "exchangeability required",
+        "not a validation of physiological null or clinical endpoints"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 5,
+    "new_pmids": 4,
+    "human_reports": 4,
+    "methodology": 1,
+    "independent_cohort_count": null,
+    "independence_note": "Distinct author teams/publications; historical participant overlap not fully audited. No new intervention proving selective control."
+  },
+  "dataset_access": {
+    "candidate": "Bradford OSF 9S3U6",
+    "url": "https://osf.io/9s3u6/",
+    "status": "direct OSF and DOI retrieval failed; source metadata available",
+    "raw_human_analysis": false,
+    "additional_candidate": {
+      "url": "https://nemar.org/dataset/nm000165",
+      "status": "metadata only",
+      "n": 1,
+      "note": "single-person invasive-derived labels not independent population validation"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "common_drive",
+      "history_thresholds",
+      "motor_unit_latent_path",
+      "surface_signal",
+      "intramuscular_proxy",
+      "tracking_selection",
+      "decoded_path",
+      "block_score"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "common_drive",
+        "sign": "context dependent",
+        "evidence": "model hypothesis"
+      },
+      {
+        "from": "history_thresholds",
+        "to": "motor_unit_latent_path",
+        "sign": "state dependent",
+        "evidence": "BKM-048"
+      },
+      {
+        "from": "common_drive",
+        "to": "motor_unit_latent_path",
+        "sign": "model dependent",
+        "evidence": "BKM-048"
+      },
+      {
+        "from": "motor_unit_latent_path",
+        "to": "surface_signal",
+        "sign": "mixed",
+        "evidence": "S4"
+      },
+      {
+        "from": "motor_unit_latent_path",
+        "to": "intramuscular_proxy",
+        "sign": "mixed",
+        "evidence": "S4"
+      },
+      {
+        "from": "surface_signal",
+        "to": "decoded_path",
+        "sign": "algorithm dependent",
+        "evidence": "S1-S4"
+      },
+      {
+        "from": "tracking_selection",
+        "to": "decoded_path",
+        "sign": "sample-dependent",
+        "evidence": "S1-S3"
+      },
+      {
+        "from": "decoded_path",
+        "to": "block_score",
+        "sign": "model dependent",
+        "evidence": "mathematical proposal"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta(t)); x includes common drive, thresholds and latent firing state; hybrid relay discretization only",
+    "measurement": "y=H(x;phi)+epsilon; observed decoded path O=P(y,s); s includes tracking, preprocessing and editing history",
+    "u": "voluntary intent or task",
+    "v": "external feedback",
+    "w": "arousal, movement, noise, context, missing units",
+    "parameters_calibrated": false
+  },
+  "control_assessment": {
+    "measurability": "partial, selected units and proxy measures",
+    "modulation": "skeletal motor task evidence",
+    "causality": "no new selective causal effect",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not established",
+    "generalization": "task, muscle and participant dependent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0050",
+    "type": "known exchangeable rank inference applied to nested reachability models, with selection and pseudoreplication counterexamples; no novelty claim",
+    "assumptions": [
+      "Freeze scoring rule, positive scaling constants and all selection/abstention policies before calibration.",
+      "Reference null and future null subject blocks jointly exchangeable conditional on independent fitting; no assumption of independent units within a subject.",
+      "Finite admissible latent completion model of BKM-M0049; nested budgets; fixed minimum margins only if independently justified.",
+      "Reference null interpretation independently supported; atypicality alone is not structural rejection."
+    ],
+    "derivation": "For an observed block O, define nested model sets M(r) permitting drift <= r*d0, <= floor(r*E0) bit errors and <= floor(r*J0) hidden transitions (positive fixed scale constants), with common scalar drive and independently justified margins. Define S(O)=inf{r>=0: O in M(r)}; use a prespecified finite budget grid in an implementation, infinity if none fits. For whole subject take max over prespecified comparable blocks, including every assigned block. Null p=(1+sum_i 1[S_i>=S_new])/(m+1) is superuniform by exchangeable rank, ties conservative. Missing/unscorable calibration scores may be replaced with infinity (pointwise increases p relative to the full latent score), and unscorable test abstains. This yields a marginal reference-null atypicality test; it is not a deterministic bound on true d,E,J or proof of independent actuator. For structural rejection, separately validate simultaneous bounds on actual nuisance vector and margins; on coverage event true null must have a feasible completion. Using a joint max normalized nuisance score yields a simultaneous envelope, whereas individual 95% envelopes need not provide joint 95% coverage. Separate coordinate minima over different completions do not imply a jointly feasible completion. Calibration ranks require 19 independent exchangeable subject blocks for minimum nonrandomized p<=0.05. Nested repeated units do not increase this count.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript float64; exhaustive rank enumeration and binomial sum",
+      "code": "function experiment(){\n const rows=Array.from({length:20},(_,i)=>[0,1,2].map(j=>i===j?1:0));\n let separate=0,joint=0;\n for(let i=0;i<20;i++){const cal=rows.filter((_,j)=>j!==i),x=rows[i];separate+=+x.some((v,k)=>v>Math.max(...cal.map(a=>a[k])));joint+=+(Math.max(...x)>Math.max(...cal.map(a=>Math.max(...a))));}\n const pseudo=[];for(let r=0;r<6;r++){let cal=Array.from({length:6},(_,i)=>i).filter(i=>i!==r);let repeated=cal.flatMap(x=>[x,x,x,x]);pseudo.push({test_rank:r,subject_p:(1+cal.filter(x=>x>=r).length)/6,naive_p:(1+repeated.filter(x=>x>=r).length)/21});}\n let failAll=0,failSelected=0,empty=0;const comb=(n,k)=>{let p=1;for(let i=1;i<=k;i++)p=p*(n-i+1)/i;return p};\n for(let h=0;h<=19;h++){let w=comb(19,h)*.2**h*.8**(19-h);if(h===0)failAll+=w*.2;if(h===19)empty+=w;else failSelected+=w*.2;}\n return {labels:20,separate_rejections:separate,joint_rejections:joint,pseudo,naive_rejections:pseudo.filter(x=>x.naive_p<=.05).length,subject_rejections:pseudo.filter(x=>x.subject_p<=.05).length,selection:{calibration_n:19,high_probability:.2,all_max_false_reject:failAll,drop_high_fixed_nominal_threshold_false_reject:failSelected,empty_calibration:empty}};\n}\nconsole.log(experiment());",
+      "results": {
+        "labels": 20,
+        "separate_rejections": 3,
+        "joint_rejections": 0,
+        "pseudo": [
+          {
+            "test_rank": 0,
+            "subject_p": 1,
+            "naive_p": 1
+          },
+          {
+            "test_rank": 1,
+            "subject_p": 0.8333333333333334,
+            "naive_p": 0.8095238095238095
+          },
+          {
+            "test_rank": 2,
+            "subject_p": 0.6666666666666666,
+            "naive_p": 0.6190476190476191
+          },
+          {
+            "test_rank": 3,
+            "subject_p": 0.5,
+            "naive_p": 0.42857142857142855
+          },
+          {
+            "test_rank": 4,
+            "subject_p": 0.3333333333333333,
+            "naive_p": 0.23809523809523808
+          },
+          {
+            "test_rank": 5,
+            "subject_p": 0.16666666666666666,
+            "naive_p": 0.047619047619047616
+          }
+        ],
+        "naive_rejections": 1,
+        "subject_rejections": 0,
+        "selection": {
+          "calibration_n": 19,
+          "high_probability": 0.2,
+          "all_max_false_reject": 0.0028823037615171208,
+          "drop_high_fixed_nominal_threshold_false_reject": 0.1999999999999897,
+          "empty_calibration": 5.2428800000000056e-14
+        }
+      },
+      "scope": "synthetic statistical counterexamples only; nested graph score proposed, not executed on actual physiology"
+    },
+    "falsification": "Predeclare subject-level all-block score, use independent reference blocks, test held-out coverage, report abstentions and width; compare selected vs all-assigned and subject vs unit rank. If exchangeability or physical null not credible, abstain from structural claim. Test reference label errors with synchronized channels."
+  },
+  "red_team": [
+    "No physical calibration of d,g,m,E,J or common-drive coordinate; ICC/SEM and spike-level reliability are not deterministic path guarantees.",
+    "Selection on waveform similarity and decomposition yield can hide hard cases; no equivalence claim from comparable means.",
+    "Pseudoreplication of units or trials; repeated blocks within person not independent subject ranks.",
+    "Distribution shift, adaptive score tuning, testing multiple targets and context-specific error can invalidate nominal interpretation; include all selected targets in score or adjust multiplicity.",
+    "Common arousal and sensory feedback may explain apparent selectivity; intramuscular proxy not direct synaptic current.",
+    "Small samples and publication bias; independent cohort audit incomplete.",
+    "No risky self-experiment or clinical instructions."
+  ],
+  "negative_null_findings": [
+    "S3: 66–78% loss on tracking; individual motor-unit statistical unit lower summary reliability; one participant with no units.",
+    "S1 and S2: majority of motor units not tracked; selected reliability does not imply population coverage.",
+    "S4: paired signals available in principle, OSF retrieval failed; no raw data analysis.",
+    "Synthetic nominal 5% separate-component tests can reject 3/20 jointly exchangeable held-out labels (15%); repeating five subject scores four times yields 1/6 rather than 5% false rejection in the example.",
+    "No new physiological drift bound, independent selective autonomic control, or feedback-free retention."
+  ],
+  "new_frontier": "F03v",
+  "next_question": "Can partially verified identity and time-aligned intramuscular/surface motor-unit recordings produce a conservative full-path error score including missing and untracked units, and can independent matched subjects validate transport to novel tasks? If no reference labels are available, derive partial-identification bounds on null scores rather than imputing a single true path.",
+  "decisions": [
+    "Focus on longitudinal identity selection and statistical calibration, rather than assume hard physiological error limits.",
+    "Joint score scale must be determined independently; no calibrated value invented.",
+    "Bibliography correction backlog retained without modifying historical entries."
+  ]
+}
