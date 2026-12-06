@@ -1,0 +1,416 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-059",
+  "utc_slot": "2026-12-06T14:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-058",
+    "last_path": "BKM/runs/20261206T131121Z-BKM-058.json",
+    "last_commit": "f51cf1507652c4bfda9dc7b74f0b0259437ec33e",
+    "checkpoint_blob": "8b34d6e82d8deaab816c5abe5fb458f3a133b544",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F04b",
+  "question": "Can an independently calibrated blood-volume or assay reference (not tau assumed inert), plus simultaneous concentration and turnover measurements, separate changes in production, peripheral clearance and brain transport? Seek independent controlled human biochemical outcomes, assay-eligible calendar/cluster metadata and negative controls; if unavailable state nonidentifiability.",
+  "source_platforms": [
+    "PubMed",
+    "PMC indexed HTML",
+    "Wiley indexed abstract",
+    "Springer Nature indexed HTML"
+  ],
+  "source_ledger": [
+    {
+      "author": "Roberts et al.",
+      "date": "2014-10-24",
+      "doi": "10.1002/ana.24270",
+      "pmid": "25205593",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4355962/",
+      "access": "indexed full-text methods/results and PubMed abstract; direct PMC open captcha",
+      "species": "human",
+      "type": "paired clinical observational physiology",
+      "n": 10,
+      "enrolled": 14,
+      "comparator": "paired radial arterial and peripheral femoral venous blood",
+      "measurement": "Aβ by three assays; central venous/arterial concentration",
+      "effect": {
+        "central_venous_relative_percent": 7.5,
+        "p": "<0.0001",
+        "peripheral_difference": "not significant",
+        "model_BBB_share_percent": 25,
+        "model_CSF_share_percent": 25
+      },
+      "uncertainty": {
+        "CI": null
+      },
+      "confounders": [
+        "pituitary evaluation cohort",
+        "sedation",
+        "flow and CSF reabsorption estimates",
+        "net efflux not gross unidirectional transport"
+      ]
+    },
+    {
+      "author": "Ovod et al.",
+      "date": "2017-07-19",
+      "doi": "10.1016/j.jalz.2017.06.2266",
+      "pmid": "28734653",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5567785/",
+      "access": "indexed full-text methods/discussion and PubMed abstract; direct PMC open captcha",
+      "species": "human",
+      "type": "prospective observational isotope kinetics",
+      "n": 41,
+      "comparator": "23 amyloid negative, 18 amyloid positive",
+      "measurement": "plasma Aβ38/40/42 SILK and mass spectrometry",
+      "effect": {
+        "approx_plasma_half_life_h": 3,
+        "relative_Aβ42_turnover": "faster vs Aβ40 in amyloid-positive group",
+        "Aβ42_Aβ40_ratio": "lower in amyloid-positive group"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "older selected cohort",
+        "brain and peripheral sources mixed",
+        "amyloid status assessment predates blood testing",
+        "erratum PMID 29029683 located but contents not audited"
+      ]
+    },
+    {
+      "author": "Liu et al.",
+      "date": "2023-01-25",
+      "doi": "10.1002/alz.12930",
+      "pmid": "36695437",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10366339/",
+      "access": "indexed full-text methods/discussion plus publisher abstract",
+      "species": "human",
+      "type": "controlled crossover, secondary analysis of previously reported participants",
+      "n": 5,
+      "comparator": "normal sleep within same participants",
+      "measurement": "paired CSF and plasma Aβ and tau by IP LC-MS, albumin ELISA",
+      "effect": {
+        "CSF_change_percent_range": [
+          35,
+          55
+        ],
+        "plasma_change_percent_range": [
+          -15,
+          -5
+        ],
+        "Aβ42_40_ratio": "stable",
+        "CSF_plasma_albumin_ratio": "decreased"
+      },
+      "uncertainty": {
+        "CI": null,
+        "range_is": "across reported analytes, not confidence interval"
+      },
+      "confounders": [
+        "small sample",
+        "CSF sampling-associated flow",
+        "sleep changes production as well as transport",
+        "CSF not brain tissue",
+        "same cohort as earlier sleep kinetics research"
+      ]
+    },
+    {
+      "author": "Lyckenvik et al.",
+      "date": "2025-08-19",
+      "doi": "10.1186/s12987-025-00698-x",
+      "pmid": "40830882",
+      "url": "https://link.springer.com/article/10.1186/s12987-025-00698-x",
+      "access": "indexed full-text results/discussion and PubMed abstract",
+      "species": "human",
+      "type": "randomized crossover",
+      "n": 12,
+      "comparator": "sleep morning vs sleep afternoon and sleep-deprived morning",
+      "measurement": "CSF Aβ/tau/NfL/GFAP/albumin/osmolality, serum albumin",
+      "effect": {
+        "Aβ_tau": "lower following sleep",
+        "NfL_GFAP": "no significant change",
+        "CSF_albumin": "higher following sleep",
+        "serum_albumin": "stable",
+        "numeric_effect": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small young cohort",
+        "sampling time",
+        "concentrations not flux",
+        "some measurements previously published in Forsberg 2021"
+      ]
+    },
+    {
+      "author": "Dagum et al.",
+      "date": "2026-01-27",
+      "doi": "10.1038/s41467-026-68374-8",
+      "pmid": "41593094",
+      "url": "https://www.nature.com/articles/s41467-026-68374-8",
+      "access": "indexed publisher full-text methods/results and PubMed abstract; direct find unavailable",
+      "species": "human",
+      "type": "multisite randomized crossover plus multicompartment model",
+      "n": 39,
+      "comparator": "normal sleep vs sleep deprivation",
+      "measurement": "plasma Aβ/tau, EEG, impedance-derived parenchymal resistance and pulse transit time",
+      "effect": {
+        "plasma_biomarkers": "higher after normal sleep",
+        "absolute_concentration_difference": null,
+        "model_additional_residual_variance_explained_percent": {
+          "amyloid_positive": ">50",
+          "amyloid_negative": ">90"
+        },
+        "sleep_stage_only_Aβ_amyloid_negative": "did not outperform null model"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "artifact/QC exclusions",
+        "device proxies rather than direct molecular flux",
+        "model parameter assumptions",
+        "financial and stock-option interests",
+        "38 participants in biomarker status subset reported; denominator varies"
+      ]
+    }
+  ],
+  "new_evidence_count": 5,
+  "independence": {
+    "unique_doi": 5,
+    "unique_pmid": 5,
+    "primary_reports": 5,
+    "independent_HRV_intervention_replications": 0,
+    "cohort_independence": "different experimental designs and cohorts described, overlap not exhaustively verified; Liu explicitly reuses prior sleep cohort; Lyckenvik reports some previously published measurements; shared investigators across Roberts/Ovod/Liu/Dagum"
+  },
+  "dataset_access": {
+    "raw_human_data_analyzed": false,
+    "processed_human_data_analyzed": false,
+    "aggregate_published_results_only": true,
+    "independent_volume_or_assay_calibration": null,
+    "cluster_calendar_metadata": null
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "w_sleep_arousal",
+      "Pb_brain_production",
+      "B_brain_soluble_mass",
+      "J_net_outflow",
+      "local_brain_loss",
+      "Pp_peripheral_production",
+      "M_plasma_mass",
+      "peripheral_loss",
+      "V_plasma_volume",
+      "y_plasma",
+      "y_CSF_proxy",
+      "L_plasma_label_mass"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "J_net_outflow",
+        "sign": null,
+        "evidence": "hypothesis only; not isolated in biofeedback"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": null,
+        "evidence": "hypothesis; learning loop"
+      },
+      {
+        "from": "w_sleep_arousal",
+        "to": "J_net_outflow",
+        "sign": null,
+        "evidence": [
+          "Liu",
+          "Dagum"
+        ],
+        "conditions": "sleep comparisons, transport inferred rather than independently randomized mediator"
+      },
+      {
+        "from": "Pb_brain_production",
+        "to": "B_brain_soluble_mass",
+        "sign": "+",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "B_brain_soluble_mass",
+        "to": "J_net_outflow",
+        "sign": "+",
+        "evidence": "assumed first-order unidirectional transfer"
+      },
+      {
+        "from": "J_net_outflow",
+        "to": "B_brain_soluble_mass",
+        "sign": "-",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "J_net_outflow",
+        "to": "M_plasma_mass",
+        "sign": "+",
+        "evidence": [
+          "Roberts"
+        ],
+        "conditions": "net cerebral efflux observed; reduced model assumes one-way transfer"
+      },
+      {
+        "from": "local_brain_loss",
+        "to": "B_brain_soluble_mass",
+        "sign": "-",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "Pp_peripheral_production",
+        "to": "M_plasma_mass",
+        "sign": "+",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "peripheral_loss",
+        "to": "M_plasma_mass",
+        "sign": "-",
+        "evidence": "mass balance"
+      },
+      {
+        "from": "M_plasma_mass",
+        "to": "y_plasma",
+        "sign": "+",
+        "evidence": "measurement model",
+        "conditions": "fixed assay factor and volume"
+      },
+      {
+        "from": "V_plasma_volume",
+        "to": "y_plasma",
+        "sign": "-",
+        "evidence": "measurement model",
+        "conditions": "fixed mass and assay factor"
+      },
+      {
+        "from": "B_brain_soluble_mass",
+        "to": "y_CSF_proxy",
+        "sign": null,
+        "evidence": "proxy not calibrated; CSF is separate compartment"
+      },
+      {
+        "from": "J_net_outflow",
+        "to": "L_plasma_label_mass",
+        "sign": "+",
+        "evidence": "label mass balance",
+        "conditions": "known positive enrichment of transported species"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "B",
+      "M",
+      "L"
+    ],
+    "u": "voluntary intent/behavior; no assumed direct molecular actuator",
+    "v": "external feedback",
+    "w": "sleep, arousal, circadian timing, volume, assay and other disturbances",
+    "theta": "Pb,Pp,kb,kp,t and input-dependence unspecified",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); Bdot=Pb-(kb+t)B; Mdot=Pp+tB-kp M; Ldot=ep Pp+eb tB-kp L",
+    "measurement": "y=H(x)+epsilon; yP=a M/V+epsilon; yL=L/M+epsilonL; yCSF=H_CSF(x,additional states)+epsilonCSF; CSF not assumed equal to B",
+    "units": "B,M,L mass; Pb,Pp,J mass/time; k,t inverse time; e fractions; V volume"
+  },
+  "control_assessment": {
+    "measurability": "plasma and CSF concentrations, isotope turnover and net gradients observable in clinical settings",
+    "modulation": "controlled sleep-state effects; no new voluntary training evidence",
+    "causal_effect": "sleep condition effect supported, transport mediator not independently randomized",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not measured",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0060",
+    "type": "conditional structural nonidentifiability counterexample and two-source mass-balance inversion; standard algebra, no general novelty claim",
+    "assumptions": [
+      "positive compartment masses; steady state for sharp flux interval",
+      "nonnegative production, loss and one-way transfer",
+      "known total fractional brain loss lambdaB=kb+t and plasma loss lambdaP=kp; idealized stronger measurement than current evidence",
+      "no isotope-dependent loss; known distinct enrichment of actual transported input eb and peripheral input ep, not merely administered precursor",
+      "no return flow or additional compartments; plasma mass/label calibrated"
+    ],
+    "derivation": "Steady state: Pb=lambdaB B=R, Pp+J=lambdaP M=Q, J=t B, local loss=R-J. Every J in [0,min(R,Q)] is feasible by t=J/B,kb=(R-J)/B,Pp=Q-J. Thus even exact B,M and total loss rates cannot identify transport. At label steady state f=L/M=(ep*(Q-J)+eb*J)/Q, so J=Q*(f-ep)/(eb-ep) if eb!=ep. If equal, f=ep for all J. Dynamic generalization when kp known: Q(t)=Mdot+kp M=Pp+J; Z(t)=Ldot+kp L=ep Pp+eb J; J=(Z-ep Q)/(eb-ep). Error in Z or Q amplified by inverse source enrichment contrast; derivative estimation is noise-sensitive. For fixed Q,ep,eb, label fraction error <=eta implies |Jhat-J|<=Q eta/|eb-ep|; intersect interval with physical bounds. If enrichment uncertain, this bound does not suffice. Separate example B0=100,M0=50,lambdaB=.1,lambdaP=.2,J0=4,Pb0=10,Pp0=6,kb0=.06; after M=40 with fixed rates and J=4, B may be 80 or 120 with positive production and loss. Same 20% plasma fall, opposite brain mass changes.",
+    "falsification": "Test model on independently measured compartment and net flux data; a negative inferred flux or flux outside steady-state bounds, beyond joint uncertainty, falsifies this reduced model/calibration. A source contrast bounded away from zero and adequate signal/noise are required. For BKM causality, randomized safe behavior intervention, independent outcome and delayed follow-up, assess target flux not just proxy concentration. No practical invasive protocol proposed.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript integer enumeration; floating point illustrative examples",
+      "method": "enumerate B,M=1..10, lambdaB,lambdaP=1..5; all integer J between 0 and min(R,Q); exact scaled isotope influx 4Z=(Q-J)+3J; recover J",
+      "code": "()=>{let count=0,amb=0,ident=0,viol=0;for(let B=1;B<=10;B++)for(let M=1;M<=10;M++)for(let lb=1;lb<=5;lb++)for(let lp=1;lp<=5;lp++){let Q=lp*M,R=lb*B,Jmax=Math.min(Q,R);count++;if(Jmax>0)amb++;for(let J=0;J<=Jmax;J++){let Z4=(Q-J)+3*J;let recovered=(Z4-Q)/2;ident++;if(recovered!==J||J<0||J>Jmax)viol++;}}return {configurations:count,ambiguous_without_source_label:amb,integer_flux_completions:ident,violations:viol,example:[2,8].map(J=>({B:100,M:50,lambdaB:.1,lambdaP:.2,J,Pb:10,Pp:10-J,kLocal:(10-J)/100,plasmaLabelFraction:(10-J)*.25/10+J*.75/10})),opposite_brain_examples:[80,120].map(B=>({B,M:40,lambdaB:.1,lambdaP:.2,J:4,Pb:.1*B,Pp:4,kLocal:.1-4/B}))}}",
+      "results": {
+        "configurations": 2500,
+        "ambiguous_without_source_label": 2500,
+        "integer_flux_completions": 26821,
+        "violations": 0,
+        "example": [
+          {
+            "B": 100,
+            "M": 50,
+            "lambdaB": 0.1,
+            "lambdaP": 0.2,
+            "J": 2,
+            "Pb": 10,
+            "Pp": 8,
+            "kLocal": 0.08,
+            "plasmaLabelFraction": 0.35
+          },
+          {
+            "B": 100,
+            "M": 50,
+            "lambdaB": 0.1,
+            "lambdaP": 0.2,
+            "J": 8,
+            "Pb": 10,
+            "Pp": 2,
+            "kLocal": 0.02,
+            "plasmaLabelFraction": 0.65
+          }
+        ],
+        "opposite_brain_examples": [
+          {
+            "B": 80,
+            "M": 40,
+            "lambdaB": 0.1,
+            "lambdaP": 0.2,
+            "J": 4,
+            "Pb": 8,
+            "Pp": 4,
+            "kLocal": 0.05
+          },
+          {
+            "B": 120,
+            "M": 40,
+            "lambdaB": 0.1,
+            "lambdaP": 0.2,
+            "J": 4,
+            "Pb": 12,
+            "Pp": 4,
+            "kLocal": 0.06666666666666668
+          }
+        ]
+      }
+    }
+  },
+  "red_team": [
+    "sleep is not evidence for conscious admin access; avoid any sleep deprivation self-experiment",
+    "paired CSF and plasma opposite signs are measured fluid concentrations, not direct tissue mass or plaque",
+    "small studies, cohort reuse and publication bias; no meta-analysis or independent behavioral replication",
+    "plasma volume/assay scaling, time of day, sampling effects, common arousal and production changes remain alternatives",
+    "total turnover is not a specific transport rate; systemic tracer alone may not distinguish sources; real kinetics multi-compartment and nonstationary",
+    "model predictions and proxy device association are not independent direct measurements of flux; conflicting interests and QC exclusions noted"
+  ],
+  "negative_null_findings": [
+    "Liu: opposite CSF/plasma change signs refute universal same-sign fluid proxy assumption in that context",
+    "Roberts: peripheral venous gradient null",
+    "Lyckenvik: NfL/GFAP unchanged despite Aβ/tau and albumin differences",
+    "Dagum: sleep-stage-only predictor did not improve Aβ variance explanation in amyloid-negative participants",
+    "no new independent HRV or voluntary molecular control replication, no raw data analysis, no independent volume calibration, no selective control, no retention"
+  ],
+  "new_frontier": "F04c",
+  "next_question": "Can source-specific molecular enrichment or independently measured net cerebral efflux, with simultaneous flow and compartment concentrations, resolve the transport ambiguity in actual behavioral-modulation studies? Search for existing controlled human datasets with time-resolved orthogonal measures and test parameter rank under noisy observations; do not assume invasive measures are appropriate outside supervised studies.",
+  "decisions": [
+    "pivot to flux identifiability and orthogonal clinical measurements rather than reuse same HRV dataset",
+    "use idealized steady-state two-compartment model as upper-information counterexample; source-specific tracer is hypothetical unless verified",
+    "all public aggregate summaries; no participant-level records"
+  ]
+}
