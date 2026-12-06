@@ -1,0 +1,507 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-057",
+  "utc_slot": "2026-12-06T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-056",
+    "path": "BKM/runs/20261206T111121Z-BKM-056.json",
+    "commit": "af522d0cea1d67b98367c33a6eb8c170c707bf14"
+  },
+  "frontier": "F03z4",
+  "question": "Can a preregistered feedback-contingency comparison with a frozen, hidden, independently calibrated physiological audit (including agreement strata and excluded/low-quality trials) establish a positive target effect despite learned peripheral shortcuts? Seek public all-trial simultaneous EEG/EMG or independent physiological outcome datasets and compare real vs sham by assignment. If no calibration, report partial/null rather than another synthetic expansion.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature indexed publisher",
+    "OpenNeuro GitHub mirror"
+  ],
+  "source_ledger": [
+    {
+      "author": "Min et al.",
+      "date": "2023-03-09",
+      "doi": "10.1038/s41598-023-30167-0",
+      "pmid": "36894565",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9998394/",
+      "access": "full_text_methods_results",
+      "type": "group-randomized active comparator, exploratory assay subset",
+      "population": "human",
+      "n_enrolled_parent": 193,
+      "n_analyzed": 108,
+      "control": "opposite-goal HRV feedback with different behavioral strategies; no neutral or sham",
+      "measurements": [
+        "plasma Aβ42, Aβ40, tTau, pTau181 pg/mL",
+        "gene expression"
+      ],
+      "effect": {
+        "ab42": {
+          "F": 16.62,
+          "df": [
+            1,
+            106
+          ],
+          "adjusted_p": 0.0005,
+          "partial_eta2": 0.14
+        },
+        "ab40": {
+          "F": 14.01,
+          "df": [
+            1,
+            106
+          ],
+          "adjusted_p": 0.001,
+          "partial_eta2": 0.12
+        },
+        "ratio": {
+          "F": 0.55,
+          "adjusted_p": 0.26,
+          "partial_eta2": 0.01
+        }
+      },
+      "uncertainty": {
+        "assay_duplicate_CV_percent": {
+          "ab42": 6.33,
+          "ab40": 4.55,
+          "tTau": 8.81,
+          "pTau181": 6.01
+        },
+        "effect_CI": null
+      },
+      "confounders": [
+        "group allocation by small scheduling clusters; cluster IDs not analyzed",
+        "blood sampling introduced halfway through younger cohort",
+        "different behavioral strategies, no neutral control",
+        "plasma not brain concentration, production vs clearance unresolved",
+        "sleep/circadian, volume and assay factors",
+        "no delayed retention"
+      ],
+      "trial": "NCT03458910"
+    },
+    {
+      "author": "Yoo et al.",
+      "date": "2023-07-29",
+      "doi": "10.1038/s41597-023-02396-5",
+      "pmid": "37516756",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37516756/",
+      "access": "abstract and indexed publisher sections, public data dictionary and TSVs",
+      "type": "data descriptor, same HRV-ER parent cohort as Min",
+      "population": "human",
+      "n": 193,
+      "control": "opposite-goal biofeedback",
+      "measurements": [
+        "MRI, cardiorespiratory measures, questionnaires, plasma biomarkers"
+      ],
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "same cohort not independent",
+        "descriptor says plasma subset 104; Min and current public table have 108; preserve discrepancy, do not infer reason"
+      ],
+      "dataset": "https://openneuro.org/datasets/ds003823"
+    },
+    {
+      "author": "Cha et al.",
+      "date": "2025-05-28",
+      "doi": "10.1186/s12984-025-01653-5",
+      "pmid": "40437579",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12117778/",
+      "access": "full_text_methods_results",
+      "type": "randomized crossover",
+      "population": "human subacute stroke",
+      "n_enrolled": 20,
+      "n_analyzed": 15,
+      "control": "replayed EEG sham, first participant fixed real-first, at least 3-day washout",
+      "measurements": [
+        "8–12 Hz EEG log power ratio in grasp tasks",
+        "punch count and seconds"
+      ],
+      "effect": {
+        "task_comparison_p_lt": 0.001,
+        "post_grasp_ipsilesional_and_parietal_p_lt": 0.05,
+        "contralesional_effect": "not detected",
+        "punches_means": [
+          13,
+          15.8,
+          15.7
+        ]
+      },
+      "uncertainty": {
+        "punches_95CI": [
+          [
+            9.5,
+            16.5
+          ],
+          [
+            12.3,
+            19.3
+          ],
+          [
+            13.2,
+            18.1
+          ]
+        ],
+        "EEG_effect_size": null
+      },
+      "confounders": [
+        "5 exclusions/dropouts",
+        "same EEG modality, no independently calibrated EMG audit found",
+        "epoch amplitude exclusion, retention not delayed",
+        "no sham-belief interview",
+        "carryover and recovery"
+      ]
+    },
+    {
+      "author": "Nojima et al.",
+      "date": "2026-02-12",
+      "doi": "10.1038/s41598-026-38064-y",
+      "pmid": "41680405",
+      "url": "https://www.nature.com/articles/s41598-026-38064-y",
+      "access": "publisher indexed methods/results and PubMed",
+      "type": "randomized sham-controlled",
+      "population": "human healthy",
+      "n_enrolled": 24,
+      "n_analyzed": 22,
+      "control": "pseudo-EMG feedback, n=11 each",
+      "measurements": [
+        "15–35 Hz intramuscular coherence area",
+        "torque task",
+        "subjective controllability"
+      ],
+      "units": "coherence dimensionless; integrated area units not confirmed",
+      "effect": {
+        "reported_group_time_F": 2.135,
+        "df": [
+          1,
+          20
+        ],
+        "reported_p": 0.045,
+        "standard_F_tail_recomputed": 0.15950431605028542,
+        "within_real_F": 4.56,
+        "within_real_p": 0.045,
+        "force_performance": "no significant improvement",
+        "subjective_controllability": "no significant association"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "published F and p inconsistent under standard F test; original model output needed",
+        "2 acquisition exclusions",
+        "small n",
+        "no equivalence tests of other bands",
+        "immediate posttest within 30 min; no delayed followup",
+        "coherence not unique central source"
+      ]
+    }
+  ],
+  "new_evidence_count": {
+    "unique_dois": 4,
+    "unique_pmids": 4,
+    "distinct_primary_studies": 3,
+    "data_descriptor": 1
+  },
+  "independence": "Min and Yoo same parent trial; Cha and Nojima separate studies, not replications of Min. La Marca 2018 and Haruki 2025 already in DOI ledger, not counted.",
+  "dataset_access": {
+    "dataset": "ds003823",
+    "url": "https://github.com/OpenNeuroDatasets/ds003823/tree/f88b2678e5944df96bb34aa19f967ce38b44b2f3",
+    "ref": "f88b2678e5944df96bb34aa19f967ce38b44b2f3",
+    "files": [
+      {
+        "path": "participants.tsv",
+        "sha": "3e0c7ac2c6d7f6ef5ac1c15cb82c835acedae2ad"
+      },
+      {
+        "path": "phenotype/plasma_ab_tau_summary.tsv",
+        "sha": "4c63b22b4d79b181acd64a7792f7098d9189b764"
+      },
+      {
+        "path": "phenotype/plasma_ab_tau_summary.json",
+        "sha": "de31b597fed7fe2261dbc3afba959d9f9c10558b"
+      }
+    ],
+    "data_type": "public real human processed assay values and assignment roster; no raw assay replicates, individual rows or identifiers copied into output",
+    "analysis": "aggregate only; no raw waveforms"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "Z",
+        "type": "assigned intervention bundle"
+      },
+      {
+        "id": "u",
+        "type": "voluntary strategy"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "h",
+        "type": "HR oscillation"
+      },
+      {
+        "id": "b",
+        "type": "plasma analyte concentrations"
+      },
+      {
+        "id": "c",
+        "type": "brain amyloid, unmeasured"
+      },
+      {
+        "id": "w",
+        "type": "arousal, sleep, volume, sampling context"
+      },
+      {
+        "id": "y",
+        "type": "laboratory readout"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Z",
+        "to": "u",
+        "sign": "context",
+        "evidence": "Min randomized bundle"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "training design"
+      },
+      {
+        "from": "u",
+        "to": "h",
+        "sign": "goal dependent",
+        "evidence": "Min protocol, not isolated mediator"
+      },
+      {
+        "from": "Z",
+        "to": "b",
+        "sign": "opposing arm changes",
+        "evidence": "Min assay contrast"
+      },
+      {
+        "from": "h",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "mechanistic hypothesis; not identified"
+      },
+      {
+        "from": "w",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "possible confounding/alternative paths"
+      },
+      {
+        "from": "b",
+        "to": "y",
+        "sign": "+",
+        "evidence": "assay measurement"
+      },
+      {
+        "from": "c",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "unresolved compartment exchange"
+      }
+    ]
+  },
+  "state_model": {
+    "equations": [
+      "dx/dt=F(x,u,v,w;theta)",
+      "y=H(x;phi)+epsilon",
+      "dB_j/dt=P_j(x,u,w)-C_j(x,u,w)*B_j+exchange_j",
+      "y_j=a(t)*B_j+epsilon_j"
+    ],
+    "scope": "illustrative compartment model, not fitted; a(t) common measurement/dilution scale hypothesis only"
+  },
+  "control_assessment": {
+    "measurement": "paired independent physical assay available for 108/193, not calibrated individual latent control",
+    "modulation": "opposite intervention bundle plasma contrast supported; EMG and EEG proxies separate",
+    "causal_effect": "randomized bundle, subset and cluster caveats; mediation not identified",
+    "selective_control": "not established; ratio and other outcomes null or uncertain",
+    "bidirectional": "opposite group-level mean changes, not same-person bidirectional control",
+    "feedback_free_retention": "not established",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0058",
+    "type": "real data exploratory reanalysis plus standard missing-outcome bounds and log contrast invariance; no novel general theorem",
+    "assumptions": [
+      "positive paired concentrations; binary exploratory endpoint strict decline in both Aβ42 and Aβ40 (not clinically validated)",
+      "193-person public roster treated as descriptive target; missing outcomes unrestricted",
+      "no claim of individual change beyond assay noise, no randomization inference without cluster design",
+      "common multiplicative factor model only for ratio invariance"
+    ],
+    "derivation": "For each arm with N roster, m complete and k joint decreases, true recorded-or-unrecorded binary endpoint proportion lies in [k/N,(k+N-m)/N]; sharp by assigning all unobserved outcomes 0 or 1. Difference bounds subtract opposing endpoints. With L_j=log(post_j/pre_j), common c=(L42+L40)/2 and differential r=L42-L40. Under y_j(t)=a(t)b_j(t), positive shared a and negligible additive error, r cancels log(a_post/a_pre), while c retains it. Equal fractional biological changes also cancel: ratio null cannot identify dilution or biological common pathway. Observed paired data show mainly common-mode contrast, not proof of mechanism. No extrapolation of complete cases.",
+    "falsification": "Obtain assay-eligible cohort calendar and allocation clusters; test independent assay replicates and sample-volume markers, predeclare thresholds and outcome; neutral arm and delayed assessment needed. If common-mode shift survives calibrated scale correction it weakens pure shared scaling explanation, not proof of molecular selectivity.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript float64; Python SciPy F survival function separately",
+      "method": "join public roster and paired assays by ID internally; output aggregates only, no identifiers. Strict positive values, mean and sample SD, joint decrease and increase counts, worst-case roster bounds; no p-values for exploratory cohort comparisons. Standard F survival recalculation for Nojima.",
+      "code": "function analyze(roster,plasma){\n const parse=s=>{let [header,...lines]=s.trim().split(/\\r?\\n/);let h=header.split(\"\\t\");return lines.map(l=>{let a=l.split(\"\\t\");if(a.length!==h.length)throw Error(\"width\");return Object.fromEntries(h.map((k,i)=>[k,a[i]]))})};\n const r=parse(roster),p=parse(plasma),lookup=new Map(r.map(x=>[x.participant_id,x]));\n if(lookup.size!==r.length||new Set(p.map(x=>x.participant_id)).size!==p.length)throw Error(\"duplicate\");\n const mean=a=>a.reduce((s,x)=>s+x,0)/a.length,sd=a=>Math.sqrt(a.reduce((s,x)=>s+(x-mean(a))**2,0)/(a.length-1)),summary=a=>({n:a.length,mean:mean(a),sd:sd(a)}),num=s=>s!==undefined&&s.trim()!==\"\"&&Number.isFinite(+s)?+s:NaN;\n const groups=[\"increase_HRV\",\"decrease_HRV\"];let result={roster:r.length,plasma_rows:p.length,unmatched:0,assignment_mismatch:0,age_mismatch:0,groups:{},contrast:{}};\n for(const x of p){let y=lookup.get(x.participant_id);if(!y){result.unmatched++;continue;}if(y.condition!==groups[+x.group-1])result.assignment_mismatch++;if(y.age_group.toLowerCase()!==x.age_group.toLowerCase())result.age_mismatch++;}\n if(result.unmatched||result.assignment_mismatch||result.age_mismatch)throw Error(JSON.stringify(result));\n for(const g of groups){let rr=r.filter(x=>x.condition===g),pp=p.filter(x=>lookup.get(x.participant_id).condition===g),a=pp.filter(x=>[\"pre_ab42\",\"post_ab42\",\"pre_ab40\",\"post_ab40\"].every(k=>num(x[k])>0));let d=a.map(x=>{let A=num(x.post_ab42)-num(x.pre_ab42),B=num(x.post_ab40)-num(x.pre_ab40),lA=Math.log(num(x.post_ab42)/num(x.pre_ab42)),lB=Math.log(num(x.post_ab40)/num(x.pre_ab40));return {A,B,lA,lB,common:(lA+lB)/2,ratio:lA-lB}});\n let k=d.filter(x=>x.A<0&&x.B<0).length,n=rr.length,m=d.length;result.groups[g]={roster:n,flag_plasma:rr.filter(x=>x.BloodPlasma===\"1\").length,rows:pp.length,paired:m,joint_decrease:k,joint_increase:d.filter(x=>x.A>0&&x.B>0).length,observed_rate:k/m,roster_bounds:[k/n,(k+n-m)/n],stats:Object.fromEntries([\"A\",\"B\",\"lA\",\"lB\",\"common\",\"ratio\"].map(k=>[k,summary(d.map(x=>x[k]))])),age_counts:Object.fromEntries([\"YA\",\"OA\"].map(age=>[age,{roster:rr.filter(x=>x.age_group===age).length,paired:a.filter(x=>lookup.get(x.participant_id).age_group===age).length}]))};}\n let a=result.groups[groups[0]],b=result.groups[groups[1]];result.contrast={joint_complete:a.observed_rate-b.observed_rate,joint_roster_bounds:[a.roster_bounds[0]-b.roster_bounds[1],a.roster_bounds[1]-b.roster_bounds[0]],stats:Object.fromEntries(Object.keys(a.stats).map(k=>[k,a.stats[k].mean-b.stats[k].mean]))};return result;\n}",
+      "additional_code": "from scipy.stats import f\nprint(f.sf(2.135,1,20), f.sf(4.56,1,20))",
+      "additional_output": [
+        0.15950431605028542,
+        0.04528183637520695
+      ],
+      "results": {
+        "roster": 193,
+        "plasma_rows": 108,
+        "unmatched": 0,
+        "assignment_mismatch": 0,
+        "age_mismatch": 0,
+        "groups": {
+          "increase_HRV": {
+            "roster": 100,
+            "flag_plasma": 57,
+            "rows": 57,
+            "paired": 57,
+            "joint_decrease": 34,
+            "joint_increase": 18,
+            "observed_rate": 0.5964912280701754,
+            "roster_bounds": [
+              0.34,
+              0.77
+            ],
+            "stats": {
+              "A": {
+                "n": 57,
+                "mean": -0.59468062145614,
+                "sd": 2.306267120463301
+              },
+              "B": {
+                "n": 57,
+                "mean": -12.61819762333333,
+                "sd": 41.55590774484088
+              },
+              "lA": {
+                "n": 57,
+                "mean": -0.07725192548790916,
+                "sd": 0.2462779667973946
+              },
+              "lB": {
+                "n": 57,
+                "mean": -0.08754093226183964,
+                "sd": 0.27236915199454836
+              },
+              "common": {
+                "n": 57,
+                "mean": -0.08239642887487439,
+                "sd": 0.25356534322568813
+              },
+              "ratio": {
+                "n": 57,
+                "mean": 0.010289006773930479,
+                "sd": 0.11177678934166871
+              }
+            },
+            "age_counts": {
+              "YA": {
+                "roster": 63,
+                "paired": 30
+              },
+              "OA": {
+                "roster": 37,
+                "paired": 27
+              }
+            }
+          },
+          "decrease_HRV": {
+            "roster": 93,
+            "flag_plasma": 51,
+            "rows": 51,
+            "paired": 51,
+            "joint_decrease": 14,
+            "joint_increase": 31,
+            "observed_rate": 0.27450980392156865,
+            "roster_bounds": [
+              0.15053763440860216,
+              0.6021505376344086
+            ],
+            "stats": {
+              "A": {
+                "n": 51,
+                "mean": 1.1990740547450984,
+                "sd": 2.2566889406547537
+              },
+              "B": {
+                "n": 51,
+                "mean": 18.199400128823534,
+                "sd": 43.973722291468626
+              },
+              "lA": {
+                "n": 51,
+                "mean": 0.10429246469188261,
+                "sd": 0.2166512088196445
+              },
+              "lB": {
+                "n": 51,
+                "mean": 0.10799248200710267,
+                "sd": 0.2577095632270364
+              },
+              "common": {
+                "n": 51,
+                "mean": 0.10614247334949264,
+                "sd": 0.23224547781211538
+              },
+              "ratio": {
+                "n": 51,
+                "mean": -0.0037000173152200422,
+                "sd": 0.10465219857535286
+              }
+            },
+            "age_counts": {
+              "YA": {
+                "roster": 58,
+                "paired": 24
+              },
+              "OA": {
+                "roster": 35,
+                "paired": 27
+              }
+            }
+          }
+        },
+        "contrast": {
+          "joint_complete": 0.32198142414860675,
+          "joint_roster_bounds": [
+            -0.2621505376344086,
+            0.6194623655913979
+          ],
+          "stats": {
+            "A": -1.7937546762012384,
+            "B": -30.817597752156864,
+            "lA": -0.18154439017979176,
+            "lB": -0.1955334142689423,
+            "common": -0.18853890222436703,
+            "ratio": 0.013989024089150521
+          }
+        }
+      }
+    }
+  },
+  "red_team": [
+    "No independently validated binary true-state audit, no EEG/EMG paired all-trial sham dataset in this run.",
+    "Distinct assay from feedback, but intervention bundle differs in strategy and target; not a feedback-only randomized contrast.",
+    "No cluster labels, inferential standard errors or calendar-wave analysis; descriptive SD not CI.",
+    "Unmeasured participants include those outside assay collection window; roster bounds address different estimand than assay-eligible subset.",
+    "Potential common arousal and physiological pathway coupling, plasma concentration not brain pathology; ratio null not equivalence.",
+    "Assay CV cannot certify individual direction; no clinical interpretation or intervention protocol.",
+    "Selective reporting, small samples, incomplete follow-up and Nojima reported F/p inconsistency retained."
+  ],
+  "negative_null_findings": [
+    "Full-roster joint-decrease difference includes zero and both signs under unrestricted missingness.",
+    "Min plasma Aβ42/Aβ40 interaction adjusted p=0.26, not equivalence.",
+    "Nojima force performance null and subjective control association null; interaction F/p audit discrepancy.",
+    "Cha contralesional grasp effect not detected; 15/20 analyzed; same EEG proxy.",
+    "No new selective autonomous molecular control, same-person bidirectionality, or delayed feedback-free retention."
+  ],
+  "new_frontier": "F04a",
+  "next_question": "Can the observed plasma joint decrease and common-mode contrast survive a calendar-wave and randomization-cluster-aware analysis of the assay-eligible population, with independent assay and plasma-volume calibration, neutral comparator and an explicit missingness policy? Seek protocol and cluster identifiers, independent replication of biochemical outcomes, and delayed assessments; if unavailable retain partial identification and null.",
+  "decisions": [
+    "Prioritize actual public biochemical assay data rather than synthetic expansion; exploratory strict joint decrease and log coordinates selected after seeing available data.",
+    "Nominal next hourly slot path follows existing naming; execution occurred early relative to slot.",
+    "No individual source records or private data committed. Only aggregate outputs and reproducible analysis code."
+  ]
+}
