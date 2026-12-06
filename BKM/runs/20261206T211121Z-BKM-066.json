@@ -1,0 +1,437 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-066",
+  "utc_slot": "2026-12-06T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-065",
+    "path": "BKM/runs/20261206T201121Z-BKM-065.json",
+    "commit": "682fade405d9b03fdcfbbdc0d3814de3761a9a87",
+    "checkpoint_blob": "03ab0c3ec39532f87709051b66fd73683a27ede0"
+  },
+  "frontier": "F05b",
+  "question": "Can a preregistered, independently measured physiological cue-response contrast survive first delayed no-feedback testing with matched strategy/rehearsal and active control? Prioritize paired data and covariance, avoid post-only vs baseline significance inference; seek actual autonomic endpoint beyond cerebral hemodynamic proxies.",
+  "source_platforms": [
+    "PubMed",
+    "Springer Nature",
+    "Duke institutional index",
+    "MDPI",
+    "ISRCTN registry PDF",
+    "PMC indexed results"
+  ],
+  "source_ledger": [
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Keefe, 1978",
+      "date": "1978-12",
+      "doi": "10.1007/BF00846694",
+      "pmid": "755867",
+      "n": 60,
+      "design": "randomized human, six groups",
+      "control": "instruction type crossed with feedback presence",
+      "measurement": "finger skin temperature",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "abstract only, Springer and PubMed; Duke institutional record",
+      "finding": "Three instruction/feedback combinations showed warming and retention at one and two weeks; thermal suggestion without feedback was one. Test feedback condition and between-arm contrast not specified in abstract.",
+      "confounders": [
+        "feedback during follow-up not established",
+        "practice and expectancy",
+        "temperature proxy, ambient conditions",
+        "female sample"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/755867/",
+        "https://scholars.duke.edu/publication/659272",
+        "https://link.springer.com/article/10.1007/BF00846694"
+      ]
+    },
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Stoffer et al., 1979",
+      "date": "1979-03",
+      "doi": "10.1007/BF00998949",
+      "pmid": "465579",
+      "n": 48,
+      "design": "controlled human, allocation details unavailable",
+      "control": "yoked sham and no feedback",
+      "measurement": "finger temperature in immediate transfer; stress response",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "abstract only, Springer and PubMed",
+      "finding": "Temperature control reported after contingent training but not yoked feedback; no attenuation of thermal pain stress response. No delayed transfer.",
+      "confounders": [
+        "separate significance not group interaction",
+        "expectancy",
+        "male sample",
+        "no independent vascular measurement"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/465579/",
+        "https://link.springer.com/article/10.1007/BF00998949"
+      ]
+    },
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Okouchi, 1991",
+      "date": "1991-11",
+      "doi": "10.1111/j.1469-8986.1991.tb01013.x",
+      "pmid": "1816595",
+      "n": 16,
+      "design": "controlled human",
+      "control": "no feedback",
+      "measurement": "right index finger skin temperature",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract only",
+      "finding": "Cue-concordant temperature during training in feedback arm but no transfer after removal.",
+      "confounders": [
+        "small male student sample",
+        "thermal inertia and strategy",
+        "no effect size or delayed test"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/1816595/"
+      ]
+    },
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Sakakibara et al., 2013",
+      "date": "2013-12",
+      "doi": "10.1007/s10484-013-9232-7",
+      "pmid": "23959190",
+      "n": 45,
+      "design": "randomized human, three arms",
+      "control": "autogenic training and usual activity",
+      "measurement": "sleep HF pulse rate variability from optical wrist sensor",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract only",
+      "finding": "HF amplitude rose during sleep after pre-bed feedback, unchanged in other groups. Each intervention night included new exposure; no delayed retention or instructed control while asleep.",
+      "confounders": [
+        "pulse interval rather than ECG",
+        "sleep stage and respiration",
+        "acute carryover",
+        "group interaction not extracted"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/23959190/"
+      ]
+    },
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Dolgilevica et al., 2025",
+      "date": "2025-03-04",
+      "doi": "10.3390/curroncol32030150",
+      "pmid": "40136354",
+      "n": 60,
+      "design": "prospectively registered three-arm randomized human",
+      "control": "active feedback with different respiratory pace and waitlist",
+      "measurement": "resting pulse-derived HRV, HR",
+      "unit": "RMSSD ms; ln LF/HF log power; HR bpm",
+      "effect": {
+        "ln_LF": {
+          "F": 2.862,
+          "df": [
+            4,
+            103.89
+          ],
+          "p": 0.027,
+          "d_reported": 0.33
+        },
+        "RMSSD": {
+          "F": 2.176,
+          "df": [
+            4,
+            115.3
+          ],
+          "p": 0.076,
+          "d_reported": 0.27
+        },
+        "ln_HF": {
+          "F": 2.161,
+          "df": [
+            4,
+            116.65
+          ],
+          "p": 0.078,
+          "d_reported": 0.29
+        },
+        "HR": {
+          "F": 1.919,
+          "df": [
+            4,
+            114.99
+          ],
+          "p": 0.112,
+          "d_reported": 0.28
+        }
+      },
+      "uncertainty": "Omnibus interaction p values; pairwise delayed between-arm CI not extracted; table denominators vary.",
+      "access": "publisher indexed methods/results and table 3; registry PDF pages 1 and 4 visually inspected; PMC direct CAPTCHA",
+      "finding": "Resting ln LF interaction and linear trend in intervention arm; RMSSD, ln HF and HR interactions not significant. Resting adaptation, not signed cue response. Registry specifically named RMSSD and HR as expected endpoints; no claim of switching or misconduct.",
+      "confounders": [
+        "breathing pace differs between arms",
+        "resting respiration not independently calibrated here",
+        "PPG not ECG",
+        "winsorization at each time point",
+        "BMI adjustment",
+        "clinical population and medication",
+        "continued practice not ruled out",
+        "unequal observed denominators"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/40136354/",
+        "https://www.mdpi.com/1718-7729/32/3/150",
+        "https://www.isrctn.com/pdf/ISRCTN95964384"
+      ],
+      "registry": {
+        "id": "ISRCTN95964384",
+        "registered": "2022-07-18",
+        "recruitment_start_paper": "2022-07-22",
+        "specified_hypothesis": "resting HR decrease and RMSSD increase versus controls at post and six months",
+        "not_new_study": true
+      }
+    },
+    {
+      "type": "primary_study",
+      "species": "human",
+      "citation": "Allen et al., 2026",
+      "date": "2026-08-07",
+      "doi": "10.1007/s10484-026-09803-8",
+      "pmid": "42565919",
+      "n": 53,
+      "design": "randomized sham-controlled human older adults",
+      "control": "sham HRV biofeedback",
+      "measurement": "HRV at rest and stress recovery",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed and Springer abstract",
+      "finding": "No resting HRV between-group difference; active arm LF increased during recovery; both arms improved several measures; no specific emotional or cognitive advantage. No delayed no-booster test.",
+      "confounders": [
+        "LF not direct sympathetic or vagal readout",
+        "unknown comparator interaction for recovery",
+        "respiration",
+        "no delayed cue test"
+      ],
+      "urls": [
+        "https://pubmed.ncbi.nlm.nih.gov/42565919/",
+        "https://link.springer.com/article/10.1007/s10484-026-09803-8"
+      ]
+    }
+  ],
+  "new_evidence_count": 6,
+  "independence": "Six distinct DOI/PMID and author groups, all absent in current ledger; cohort independence not independently audited; not six replications of same endpoint. Registry and mirrors not counted.",
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "prior_OSF_3SU9W_and_Hamburg": "not downloaded this round; remain open",
+    "registry_IPD": "not marked available on registry front page"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "strategy",
+      "respiration",
+      "autonomic_state",
+      "cutaneous_perfusion",
+      "skin_temperature",
+      "pulse_interval",
+      "resting_adaptation",
+      "cue_response",
+      "feedback_v",
+      "carryover",
+      "ambient_arousal",
+      "audit_y"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "strategy",
+        "sign": "contextual",
+        "evidence": "controlled task instructions S1-S3"
+      },
+      {
+        "from": "feedback_v",
+        "to": "strategy",
+        "sign": "contextual",
+        "evidence": "S1-S3 mixed"
+      },
+      {
+        "from": "strategy",
+        "to": "respiration",
+        "sign": "contextual",
+        "evidence": "S4-S6 behavioral intervention"
+      },
+      {
+        "from": "respiration",
+        "to": "pulse_interval",
+        "sign": "contextual",
+        "evidence": "S4-S6 indirect"
+      },
+      {
+        "from": "autonomic_state",
+        "to": "cutaneous_perfusion",
+        "sign": "contextual",
+        "evidence": "physiological candidate not directly measured S1-S3"
+      },
+      {
+        "from": "cutaneous_perfusion",
+        "to": "skin_temperature",
+        "sign": "positive conditional",
+        "evidence": "hypothesis, environmental confounding"
+      },
+      {
+        "from": "ambient_arousal",
+        "to": "skin_temperature",
+        "sign": "contextual",
+        "evidence": "nuisance candidate"
+      },
+      {
+        "from": "carryover",
+        "to": "audit_y",
+        "sign": "unknown",
+        "evidence": "mathematical counterexample only"
+      },
+      {
+        "from": "resting_adaptation",
+        "to": "audit_y",
+        "sign": "unknown",
+        "evidence": "S4-S6 context dependent"
+      },
+      {
+        "from": "cue_response",
+        "to": "audit_y",
+        "sign": "unknown",
+        "evidence": "target parameter in model"
+      }
+    ]
+  },
+  "state_model": {
+    "state": "x=(autonomic_state,perfusion,temperature,cardiorespiratory_state,learned_policy,carryover)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local illustrative discrete observation at two cue blocks y1=b1+s*c1+eps1; y2=b2+s*c2+k*c1+eps2",
+    "measurement": "y=H(x)+epsilon; independent audit channel desirable, skin temperature and pulse intervals are proxies",
+    "u": "randomly assigned signed instruction, not direct actuator",
+    "v": "feedback off at delayed assessment",
+    "w": "ambient conditions, respiration, movement, arousal, baseline drift, rehearsal and context"
+  },
+  "control_assessment": {
+    "measurability": "skin temperature and pulse-derived HRV measured; latent autonomic source unresolved",
+    "modulation": "context-specific positive and negative human findings",
+    "causal_effect": "randomized package contrasts in S1/S4/S5/S6; exact feedback-specific effect not isolated where respiratory strategy differs",
+    "selectivity": "not established",
+    "bidirectionality": "not established as retained independent capability",
+    "feedback_free_retention": "S2 immediate positive, S3 immediate negative, S1 delayed but feedback status unresolved; S5 six-month resting changes not cue control",
+    "generalization": "limited; stress response null S2, clinical cohort S5, older cohort S6"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0067",
+    "type": "conditional algebraic derivation and counterexample, not novel general theorem",
+    "assumptions": [
+      "balanced randomized first cue c1 in {-1,+1}, c2=-c1",
+      "b1,b2 cue-independent arm-specific population means",
+      "same direct cue coefficient s across periods, additive first-order carryover k, mean-zero error",
+      "no feedback and no pre-cue exposure at first test; no inference to direct actuator"
+    ],
+    "derivation": "First period randomized contrast C1=2s. Second period current-cue contrast C2=2s-2k. Pooled contrast C=(C1+C2)/2=2s-k. Hence group difference ΔC=2Δs-Δk. If |Δk|≤K independently certified, Δs lies in [(ΔC-K)/2,(ΔC+K)/2]; sharp by choosing k at endpoints. Without bound, pooled contrast cannot identify immediate cue response. First-period contrast identifies immediate signed response under assumptions, not delayed response or direct control. Resting measurement at c=0 gives no information about s.",
+    "counterexample": "s=1,k=0 and s=0,k=-2 both produce C=2; first-period contrasts 2 versus 0. Second model still has delayed cue-linked response; not evidence of no cue effect at any horizon.",
+    "test": "pre-register first delayed no-feedback cue test, randomized training and independently randomized first cue, compare training x cue interaction on concealed audit; separately report rest, latency, and second-period contrast; match rehearsal and strategy, record respiration and ambient conditions; no human experimental instructions here.",
+    "falsifier": "population C1 differs from 2s or C2 from 2s-2k in calibrated model; period-dependent gain/nonlinear histories invalidate simplified model, requiring sequence-specific estimands. Positive first-period interaction falsifies zero signed response contrast under randomization, not zero direct neural actuator.",
+    "limitations": "No physiological k or K, no raw paired human data, no causal mechanism inferred from cue response alone. First-period between-person variance and differential attrition matter.",
+    "code_language": "JavaScript",
+    "code": "function run(){const table={RMSSD_ms:[[35.66,54.41,52.72],[50.71,55.47,44.43],[53.57,43.91,55.76]],ln_LF:[[5.78,6.57,6.76],[6.20,6.10,6.17],[6.39,6.23,6.55]],ln_HF:[[5.39,6.13,5.99],[6.01,6.09,5.67],[6.29,6.11,6.47]],HR_bpm:[[77.92,78.81,74.19],[73.93,77.77,77.63],[68.25,68.65,67.40]]};const round=x=>Math.round(x*1e8)/1e8;const contrasts=Object.fromEntries(Object.entries(table).map(([key,g])=>[key,[1,2].map(t=>({active:round(g[0][t]-g[0][0]-(g[1][t]-g[1][0])),waitlist:round(g[0][t]-g[0][0]-(g[2][t]-g[2][0]))}))]));let n=0,bad=0,reversal=0;for(let s=-4;s<=4;s++)for(let k=-8;k<=8;k++)for(let b1=-2;b1<=2;b1++)for(let b2=-2;b2<=2;b2++){const first=(b1+s)-(b1-s);const second=(b2+s-k)-(b2-s+k);const pooled=(first+second)/2;n++;if(first!==2*s||pooled!==2*s-k)bad++;if(s>0&&pooled<0||s<0&&pooled>0)reversal++;}return {contrasts,n,bad,reversal,example:[{s:1,k:0,first:2,pooled:2},{s:0,k:-2,first:0,pooled:2}]};}\nconsole.log(JSON.stringify(run()));",
+    "computed_output": {
+      "contrasts": {
+        "RMSSD_ms": [
+          {
+            "active": 13.99,
+            "waitlist": 28.41
+          },
+          {
+            "active": 23.34,
+            "waitlist": 14.87
+          }
+        ],
+        "ln_LF": [
+          {
+            "active": 0.89,
+            "waitlist": 0.95
+          },
+          {
+            "active": 1.01,
+            "waitlist": 0.82
+          }
+        ],
+        "ln_HF": [
+          {
+            "active": 0.66,
+            "waitlist": 0.92
+          },
+          {
+            "active": 0.94,
+            "waitlist": 0.42
+          }
+        ],
+        "HR_bpm": [
+          {
+            "active": -2.95,
+            "waitlist": 0.49
+          },
+          {
+            "active": -7.43,
+            "waitlist": -2.88
+          }
+        ]
+      },
+      "n": 3825,
+      "bad": 0,
+      "reversal": 600,
+      "example": [
+        {
+          "s": 1,
+          "k": 0,
+          "first": 2,
+          "pooled": 2
+        },
+        {
+          "s": 0,
+          "k": -2,
+          "first": 0,
+          "pooled": 2
+        }
+      ]
+    },
+    "aggregate_input": "Dolgilevica Table 3 means (intervention, active control, waitlist; baseline/post/6mo), rounded published means; changing denominators and unadjusted contrasts; no new inference or p values."
+  },
+  "red_team": [
+    "Do not infer superiority from significant within-arm versus nonsignificant comparator.",
+    "LF HRV is not selective autonomic pathway proof; respiration, posture and pulse transit can alter proxy.",
+    "Resting change, immediate cue transfer, delayed cue retention and functional generalization are separate estimands.",
+    "Registry names RMSSD and HR; omnibus tests nonsignificant; LF positive cannot establish prespecified RMSSD success. Registry updated after study, no version history audit.",
+    "Abstract-only five studies; no effect size imputation, no pooled estimate; publication bias and sample differences unresolved.",
+    "No self-experiment or clinical protocol; supervised research only."
+  ],
+  "negative_null_findings": [
+    "Okouchi immediate transfer null; Stoffer stress generalization null.",
+    "Allen resting HRV between-group null.",
+    "Dolgilevica RMSSD p=.076, ln HF p=.078, HR p=.112; no cue-specific retention endpoint.",
+    "No independently calibrated delayed autonomic signed control evidence satisfying all criteria found this round."
+  ],
+  "new_frontier": "F05c",
+  "next_question": "Can delayed no-feedback first-cue contrasts be extracted from real individual-level autonomic or neural data with independently randomized cue order, matched active control and recorded rehearsal? Separate latency-resolved impulse response from carryover and resting baseline; seek public paired data and prespecified outcomes.",
+  "decisions": [
+    "Prioritize autonomic skin-temperature and HRV trials over another molecular simulation.",
+    "Use registered longitudinal study as anchor; report unadjusted table contrasts and explicit nulls, not significance claims.",
+    "Use exact algebra for carryover; finite check is implementation verification only."
+  ]
+}
