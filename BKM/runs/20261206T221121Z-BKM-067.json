@@ -1,0 +1,359 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-067",
+  "scheduled_slot_utc": "2026-12-06T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261206T211121Z-BKM-066.json",
+    "last_commit": "5feb0046812fdf04913b9e241ae9c358ab8820fe",
+    "checkpoint_blob": "03a1b13295b859b6a68a83a403a5e2cdce041315"
+  },
+  "frontier": "F05c",
+  "source_ledger": [
+    {
+      "author": "Iwama et al.",
+      "date": "2026-04-10",
+      "doi": "10.1073/pnas.2525769123",
+      "pmid": "41961852",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13079985/",
+      "access": "indexed full-text methods/results; direct PMC CAPTCHA; PubMed abstract",
+      "type": "double-blind parallel yoked-sham controlled human EEG/BCI study; allocation pseudorandom based on baseline IAF",
+      "species": "human",
+      "n": 41,
+      "groups": {
+        "real": 19,
+        "yoked": 22
+      },
+      "comparator": "yoked EEG feedback",
+      "measurement": "EEG HMM state occupancy; EMG onset/offset reaction time",
+      "unit": "partial eta squared (dimensionless); absolute reaction time change not extracted",
+      "effect": {
+        "open_loop_day_group_F": 4.48,
+        "df": [
+          1,
+          39
+        ],
+        "p": 0.041,
+        "partial_eta2": 0.1,
+        "real_day_change_d": 0.79,
+        "motor_onset_interaction_F": 5.05,
+        "motor_offset_interaction_F": 4.46
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "fixed 5-second alternating cue sequence",
+        "imagery versus relaxation strategies",
+        "HMM states are inferred",
+        "multimodal proprioceptive/electrical feedback during training",
+        "short two-day schedule; later evaluation follows additional training",
+        "group allocation based on resting IAF"
+      ],
+      "finding": "Feedback-free evaluation showed training-associated enhancement of state transition dynamics; independent EMG outcome in motor task also changed. Not a delayed first-cue certificate.",
+      "data_access": "paper and SI; no raw data downloaded"
+    },
+    {
+      "author": "Zhao et al.",
+      "date": "2019-01-30",
+      "doi": "10.1159/000496057",
+      "pmid": "30699438",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30699438/",
+      "access": "PubMed abstract and publisher abstract only for recorded evidence",
+      "type": "randomized crossover sham-controlled",
+      "species": "human",
+      "n": 26,
+      "groups": null,
+      "comparator": "control pathway feedback",
+      "measurement": "amygdala-vlPFC functional connectivity and anxiety",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "BOLD proxy",
+        "threat task and learned strategy",
+        "crossover carryover",
+        "rehearsal not independently audited"
+      ],
+      "finding": "Reports maintenance of target-pathway regulation without feedback on day 3; no magnitude extracted; no first unpredictable signed cue contrast established."
+    },
+    {
+      "author": "He et al.",
+      "date": "2020-04-13",
+      "doi": "10.1523/JNEUROSCI.0208-20.2020",
+      "pmid": "32284339",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7219286/",
+      "access": "indexed full-text methods/results and PubMed abstract",
+      "type": "double-blind sham-controlled human experiment",
+      "species": "human",
+      "n": 20,
+      "groups": {
+        "real": 10,
+        "sham": 10,
+        "hemispheres_total": 40
+      },
+      "comparator": "sham feedback; training versus no-training trials",
+      "measurement": "EEG beta burst duration and EMG/motor reaction time",
+      "unit": "seconds",
+      "effect": {
+        "real_training_mean": 0.319,
+        "real_no_training_mean": 0.349,
+        "sham_training_mean": 0.328,
+        "sham_no_training_mean": 0.336,
+        "interaction_F": 6.06,
+        "df": [
+          1,
+          38
+        ],
+        "p": 0.018,
+        "pre_go_burst_duration_interaction_F": 4.92,
+        "pre_go_p": 0.033
+      },
+      "uncertainty": {
+        "reported_SEM": [
+          0.009,
+          0.01,
+          0.013,
+          0.012
+        ],
+        "ci": null
+      },
+      "confounders": [
+        "both hemispheres within each participant; df suggest hemisphere-level analysis",
+        "brief carryover after feedback, not delayed autonomous control",
+        "motor preparation and attention"
+      ],
+      "finding": "Beta burst timing rather than mean beta power associated with reaction time; immediate no-feedback pre-cue carryover, not delayed independent skill.",
+      "dataset": {
+        "doi": "10.5287/bodleian:9gM209oXo",
+        "url": "https://data.mrc.ox.ac.uk/data-set/eegs-healthy-motor-control-during-neurofeedback-training",
+        "status": "metadata only; login required"
+      }
+    },
+    {
+      "author": "Baecke et al.",
+      "date": "2026-01-30",
+      "doi": "10.3390/brainsci16020166",
+      "pmid": "41750167",
+      "url": "https://www.mdpi.com/2076-3425/16/2/166",
+      "access": "indexed full-text results and PubMed abstract",
+      "type": "within-subject single-session feasibility study",
+      "species": "human",
+      "n": 9,
+      "groups": {
+        "scanner_3T": 6,
+        "scanner_7T": 3
+      },
+      "comparator": "continuous vs affect-based vs no feedback",
+      "measurement": "target-level regulation success",
+      "unit": "percentage points",
+      "effect": {
+        "no_feedback_success_percent": 42.6,
+        "no_feedback_change_pp": -3.7,
+        "p": 0.531,
+        "d_z": -0.25
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "confounders": [
+        "small sample",
+        "scanner field strength",
+        "single session",
+        "no parallel sham group"
+      ],
+      "finding": "No evidence of improvement in no-feedback condition; null does not establish equivalence or retention."
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "doi": "10.3389/fnhum.2016.00183",
+      "reason": "already in ledger; up-down contrast does not imply both directions relative to rest"
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2026.122269",
+      "reason": "already in ledger; immediate transfer null"
+    },
+    {
+      "doi": "10.1002/brb3.3217",
+      "reason": "already in ledger; two-month follow-up no control group"
+    }
+  ],
+  "new_evidence": {
+    "distinct_primary_reports": 4,
+    "independent_exact_replications": 0,
+    "raw_human_data_analyzed": false,
+    "aggregate_reanalysis": true,
+    "main": "EEG state switching and motor EMG transfer are distinct outputs; fixed alternating neural cues leave lag effects aliased. Brief carryover is not long-term first-cue retention.",
+    "data_inventory": {
+      "url": "https://github.com/gustavopamplona/Followup_NF_attention",
+      "access": "public directory metadata read; binary RAR files not processed"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_strategy"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "l",
+        "type": "learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "latent_sensorimotor_state"
+      },
+      {
+        "id": "w",
+        "type": "disturbance_and_arousal"
+      },
+      {
+        "id": "y",
+        "type": "EEG_proxy"
+      },
+      {
+        "id": "z",
+        "type": "EMG_motor_outcome"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "conditional_positive",
+        "evidence": "Iwama controlled group-by-day",
+        "conditions": "multimodal training package"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context_dependent",
+        "evidence": "Iwama cue-associated EEG",
+        "conditions": "imagery/relaxation"
+      },
+      {
+        "from": "l",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesized mediator"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "EEG observation model"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "hypothesized",
+        "evidence": "He association and Iwama behavioral transfer; mediation unproven"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "possible nuisance"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "possible artifact"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent neural state, learned policy, physiological memory)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; z=G(x,u,w)+eta",
+    "local_discrete_model": "y_t=b+s*c_t+k*c_(t-1)+e_t; c_t in {-1,+1}, v=0 during transfer"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0068",
+    "type": "conditional derivation and design-rank audit; known linear regression/cluster methods applied to BKM",
+    "assumptions": [
+      "additive first-lag model, constant coefficients, balanced cues, no nonlinear interaction or longer memory for rank claim",
+      "cluster sensitivity assumes exchangeable equal-variance hemisphere-level contrast, 2 hemispheres per person, 20 independent persons and reported unclustered F treated as t squared"
+    ],
+    "derivation": "After the first cue, deterministic alternation forces c_(t-1)=-c_t; hence only s-k is identified from interior trials. The columns [1,c_t,c_(t-1)] have rank 2. Balanced four transition types yield Gram 4I and rank 3, allowing s and k to be separately estimated in this restricted model. For first-cue isolation randomize cue independently of history, use matched controls and pre-cue baseline; no claim this removes cue-induced artifacts. For He, design effect 1+rho for two equal cluster members implies approximate t=sqrt(6.06/(1+rho)), df=18 sensitivity; not a corrected test without individual data.",
+    "computed": {
+      "He_difference_in_differences_ms": -22,
+      "He_cluster_sensitivity_p": [
+        {
+          "rho": 0,
+          "p": 0.02415180030716424
+        },
+        {
+          "rho": 0.25,
+          "p": 0.040959951767026846
+        },
+        {
+          "rho": 0.5,
+          "p": 0.059664919509708925
+        },
+        {
+          "rho": 0.75,
+          "p": 0.07917755835317634
+        },
+        {
+          "rho": 1,
+          "p": 0.09880453927832361
+        }
+      ],
+      "He_rho_threshold_approx": 0.3729437671864104,
+      "Iwama_open_loop_p_recomputed": 0.0407276049056606,
+      "Iwama_partial_eta2": 0.10303587856485741,
+      "Iwama_motor_onset_p": 0.030357806122856774,
+      "Iwama_motor_offset_p": 0.04115566488676064,
+      "Iwama_training_F_5_195_p_recomputed": 0.0002681394521854567,
+      "Iwama_training_reported_p": 0.032,
+      "Iwama_training_eta2_recomputed": 0.11282984531392175,
+      "rank_alternating": 2,
+      "rank_balanced_four": 3
+    },
+    "execution": {
+      "language": "Python scipy numpy",
+      "code": "from scipy.stats import t,f\nimport math,numpy as np\nfrom itertools import product\nF=6.06\nprint(1000*((.319-.349)-(.328-.336)))\nprint(F/t.ppf(.975,18)**2-1)\nprint([(r,2*t.sf(math.sqrt(F/(1+r)),18)) for r in [0,.25,.5,.75,1]])\nprint(f.sf(4.48,1,39),4.48/(4.48+39))\nprint(f.sf(5.05,1,39),f.sf(4.46,1,39))\nprint(f.sf(4.96,5,195),5*4.96/(5*4.96+195))\nprint(np.linalg.matrix_rank([[1,1,-1],[1,-1,1]]),np.linalg.matrix_rank([[1,c,p] for c,p in product([-1,1],repeat=2)]))",
+      "status": "executed"
+    },
+    "falsification": "With independent cues and adequate history coverage, estimate lag terms in held-out blocks; residual systematic history dependence falsifies first-order model. Use participant-level clustered analysis for He; actual rho and raw covariance unavailable. Iwama F/p mismatch could reflect unreported correction or typo; request original model output, do not treat as disproven result."
+  },
+  "control_axes": {
+    "measurability": "EEG and EMG supported, latent neural state proxy",
+    "modulation": "positive context-specific neural evidence",
+    "causal_effect": "controlled training package, mediation not established",
+    "selectivity": "regional signal, not independent cell control",
+    "bidirectionality": "imagery/relaxation contrast; no neutral-relative independent signed effects certified",
+    "retention_without_feedback": "short transfer supported; Zhao day-3 reported, long-term first randomized cue not established",
+    "generalizability": "motor task transfer reported, no autonomous organ generalization"
+  },
+  "red_team": [
+    "small samples, no publication-bias quantification",
+    "Iwama fixed alternating cue aliasing and short observation",
+    "Iwama F(5,195)=4.96 reported p=.032 inconsistent with uncorrected standard F; correction/reporting ambiguity",
+    "He hemispheres nested; sensitivity is not empirical corrected inference",
+    "BOLD and EEG are proxies, shared arousal and strategy effects not eliminated",
+    "No personal records, no clinical or self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "Baecke no-feedback improvement null",
+    "no individual-level delayed first-cue dataset processed",
+    "no independent autonomic/molecular target-control certificate",
+    "no new exact intervention replication"
+  ],
+  "next_frontier": "F05d",
+  "next_question": "Find openly accessible trial-level data with randomized nonalternating cue histories, delayed no-feedback block before refresher training, and participant-level clustered analysis. Test direction relative to neutral and cross-target specificity; seek registered cue timing and independent physiological outcome.",
+  "decisions": [
+    "motor EEG/EMG transfer as an orthogonal outcome",
+    "include older crossover evidence",
+    "cluster sensitivity rather than re-estimate individual effects"
+  ],
+  "sync_scope": "only BKM branch and append-only run; checkpoint separately updated"
+}
