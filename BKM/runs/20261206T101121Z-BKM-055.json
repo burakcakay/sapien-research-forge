@@ -1,0 +1,709 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-055",
+  "utc_slot": "2026-12-06T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-054",
+    "path": "BKM/runs/20261206T091121Z-BKM-054.json",
+    "commit": "c9c47ec0d17aa06cb2d865a12c5c2c693f3783b5",
+    "branch_head": "3724b9a53aec41a5b6d9434fe81cea554994d83f"
+  },
+  "frontier": "F03z2",
+  "question": "Can an independent paired real or hybrid label benchmark bound joint frame corruption under time jitter, unit identity and missing spikes, including uncertainty in the reference itself? Test multiple frozen grid phases and event-to-frame outer envelopes on held-out complete blocks; do not equate event occupancy with relay recruitment.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Nature Methods indexed methods",
+    "eNeuro indexed results",
+    "GitHub public tutorial",
+    "Zenodo metadata",
+    "Kilosort documentation"
+  ],
+  "source_ledger": [
+    {
+      "citation": "Hu, Rymer, Suresh 2014",
+      "date": "2014-02-21",
+      "doi": "10.1088/1741-2560/11/2/026007",
+      "pmid": "24556614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24556614/",
+      "access": "abstract; related paper describes denominator https://pmc.ncbi.nlm.nih.gov/articles/PMC4160994/",
+      "type": "paired human EMG validation",
+      "population": "human",
+      "n": null,
+      "comparator": "intramuscular EMG independently decomposed vs surface EMG",
+      "measurement": "agreement among matched motor units",
+      "unit": "percent",
+      "effect": {
+        "matched_units": 119,
+        "approx_agreement": 95,
+        "surface_units": 1143,
+        "matched_fraction": 0.10411198600174978
+      },
+      "uncertainty": null,
+      "confounders": [
+        "selected common units only",
+        "low force",
+        "SNR and waveform stability predict accuracy",
+        "reference itself imperfect"
+      ],
+      "finding": "High conditional agreement does not validate unpaired units."
+    },
+    {
+      "citation": "Yger et al. 2018",
+      "date": "2018-03-20",
+      "doi": "10.7554/eLife.34518",
+      "pmid": "29557782",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5897014/",
+      "access": "full text methods/results",
+      "type": "paired loose patch and extracellular plus hybrid benchmark",
+      "population": "rodent in vitro/in vivo and hybrid",
+      "n": null,
+      "comparator": "patch spikes and supervised ellipsoidal classifier; hybrid injected spikes",
+      "measurement": "mean FP and FN rates",
+      "unit": "percent",
+      "effect": {
+        "in_vitro_high_waveform_cells": 37,
+        "in_vitro_high_error": 4.8,
+        "in_vitro_low_waveform_cells": 22,
+        "in_vitro_low_error": 15.2,
+        "in_vivo_high_cells": 2,
+        "in_vivo_high_error": 14.8,
+        "in_vivo_low_cells": 24,
+        "in_vivo_low_error": 67.8,
+        "correlation_in_vitro": 0.89,
+        "p_in_vitro_upper": 0.00001
+      },
+      "uncertainty": "group means; CI not extracted",
+      "confounders": [
+        "in vivo reused Neto dataset already in BKM",
+        "ground-truth guided template merges in some comparisons",
+        "short stationary recordings",
+        "BEER comparator not rigorous optimal error bound"
+      ],
+      "finding": "Weak waveform cells are much harder to recover; selected hybrid tests showed no correlation underestimation, not a universal guarantee."
+    },
+    {
+      "citation": "Garcia, Buccino, Yger 2022",
+      "date": "2022-09-28",
+      "doi": "10.1523/ENEURO.0105-22.2022",
+      "pmid": "36171060",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36171060/",
+      "access": "abstract and PMC indexed results excerpt https://pmc.ncbi.nlm.nih.gov/articles/PMC9532018/; direct full text blocked",
+      "type": "synthetic ground-truth sorter benchmark",
+      "population": "in silico",
+      "n": null,
+      "comparator": "multiple spike sorters and controlled template similarity/lag",
+      "measurement": "collision recall vs lag and similarity",
+      "unit": "fraction; lag ms",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "simulated waveforms and correlation structure",
+        "algorithm versions",
+        "not human EMG",
+        "overlapping authors with Yger"
+      ],
+      "finding": "All tested methods missed some synchronous events for similar extracellular signals; average firing rate performance did not remove collision-dependent error."
+    },
+    {
+      "citation": "Pachitariu et al. 2024",
+      "date": "2024-04-08",
+      "doi": "10.1038/s41592-024-02232-7",
+      "pmid": "38589517",
+      "url": "https://www.nature.com/articles/s41592-024-02232-7",
+      "access": "publisher indexed methods excerpt plus PubMed abstract; direct full text blocked",
+      "type": "hybrid/biophysical/drift simulation benchmark",
+      "population": "neural recordings and simulation",
+      "n": null,
+      "comparator": "alternative spike sorters",
+      "measurement": "best-match 1-FP-FN, tolerance 0.2 ms",
+      "unit": "dimensionless",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "best match among nearest 40 candidate units per ground-truth unit",
+        "not a global identity certificate",
+        "injected templates not exhaustive natural ground truth"
+      ],
+      "finding": "Modern sorter benchmarking includes drift and hybrid data; score does not establish complete latent frame correctness."
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four unique publications, distinct analyses, not four independent biological cohorts; Yger reuses prior Neto in vivo data and Garcia shares authors; human participant n not extracted.",
+  "dataset_access": {
+    "paired_real_or_hybrid": null,
+    "attempts": [
+      "Zenodo 1205233 metadata accessible, API DNS failed",
+      "Figshare Kilosort 25298815 API DNS failed",
+      "SpikeConsensus/SpikeConsensus guessed repo returned 404; no conclusion about organization",
+      "MouseLand/Kilosort tree inspected, benchmark notebook only, no paired labels obtained"
+    ],
+    "external_fixture": {
+      "repo": "MUnitQuest/MUnitQuest_tutorials",
+      "commit": "d503b79bd7e28d017b7e5fdc3e8551c847e24f2d",
+      "classification": "external synthetic training data, same fixture as BKM-054, not independent biological calibration"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "voluntary_drive",
+      "latent_recruitment",
+      "spike_events",
+      "waveform_overlap",
+      "sensor_waveform",
+      "reference_labels",
+      "decoder_labels",
+      "occupancy_grid",
+      "control_certificate"
+    ],
+    "edges": [
+      {
+        "from": "voluntary_drive",
+        "to": "latent_recruitment",
+        "sign": "context dependent",
+        "evidence": "prior BKM, not new causal finding",
+        "conditions": "motor tasks"
+      },
+      {
+        "from": "latent_recruitment",
+        "to": "spike_events",
+        "sign": "+ conditional",
+        "evidence": "model",
+        "conditions": "recruitment not equivalent to frame occupancy"
+      },
+      {
+        "from": "spike_events",
+        "to": "waveform_overlap",
+        "sign": "+ conditional",
+        "evidence": "Garcia 2022",
+        "conditions": "temporal proximity and similar templates"
+      },
+      {
+        "from": "waveform_overlap",
+        "to": "decoder_labels",
+        "sign": "negative on recall",
+        "evidence": "Garcia 2022",
+        "conditions": "tested simulations"
+      },
+      {
+        "from": "spike_events",
+        "to": "sensor_waveform",
+        "sign": "mixed",
+        "evidence": "Yger 2018",
+        "conditions": "amplitude and geometry"
+      },
+      {
+        "from": "sensor_waveform",
+        "to": "decoder_labels",
+        "sign": "conditional",
+        "evidence": "Hu 2014; Pachitariu 2024",
+        "conditions": "selection and drift"
+      },
+      {
+        "from": "spike_events",
+        "to": "reference_labels",
+        "sign": "uncertain",
+        "evidence": "Yger 2018",
+        "conditions": "partial patch coverage"
+      },
+      {
+        "from": "decoder_labels",
+        "to": "occupancy_grid",
+        "sign": "nonlinear",
+        "evidence": "BKM-M0056",
+        "conditions": "fixed phase and roster"
+      },
+      {
+        "from": "occupancy_grid",
+        "to": "control_certificate",
+        "sign": "conditional",
+        "evidence": "hypothesis",
+        "conditions": "independently calibrated observation map required"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta); x includes recruitment, spike generation, sensor geometry; u voluntary input, v external feedback, w disturbances",
+    "measurement": "y=H(x;phi)+epsilon; labels R,D are outputs of reference and decoder; G_phi(labels) maps to binary unit-frame occupancy",
+    "units": "sample indices; cell counts; no fitted physiological parameters"
+  },
+  "control_assessment": {
+    "measurability": "conditional on amplitude, identity and collisions",
+    "modulation": "no new evidence",
+    "causal_effect": "no new causal intervention evidence",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "feedback_free_retention": "not assessed",
+    "generalization": "not established, simulation and rodent results not human autonomic evidence"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0056",
+    "type": "conditional phase-averaged event-edit outer bound plus reference triangle; known counting and metric arguments applied to BKM",
+    "assumptions": [
+      "integer sample indices; fixed common unit vocabulary including false labels; no clipping of frames at boundaries; uniform phase over W integer offsets; known one-to-one event correspondences with unmatched events; occupancy not recruitment",
+      "reference uncertainty bound must be independent to use on physiology"
+    ],
+    "derivation": "Let G_p(A) be set of occupied (unit, floor((t-p)/W)) cells. D_p(A,B)=|G_p(A) symmetric_difference G_p(B)|. Per matched pair contributes <=2 if cells differ, unmatched contributes <=1. Union cancellation cannot increase count. For equal unit labels, exactly min(W,|t-s|) of W grid phases separate two integer times. For unequal labels all phases differ. Thus mean_p D_p <= U+2I+(2/W)sum_equal_label min(W,|t-s|), where U unmatched and I unequal-label matched pairs. Bound holds for every admissible correspondence, so minimum over them also bounds if true sets known. For imperfect reference R, D_p(T,D)<=D_p(T,R)+D_p(R,D) by symmetric-difference triangle; same for phase means or max bounds. A single event crossing boundary yields 2 errors at one phase even if phase mean 2/W; no per-phase guarantee from mean. Identity error contributes two cells irrespective of phase. Bound on cells also bounds count of changed frames. This is not a claim that event matching or biological identity is identified.",
+    "falsification": "Freeze phase family and labels; paired real reference with independently calibrated error must cover held-out complete blocks; violation of pointwise envelope falsifies assumptions/implementation. Stratify collision, amplitude, reference missingness; no average-to-max substitution.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "Re-fetched all 10 pinned synthetic TSVs, checked blob SHAs; deterministic reference corruption then dependent decoder corruption including jitter, relabel, deletion and extra events; exact enumeration of all 20 and 205 phases, pair-level formula and phase-sum triangle checked. Negative frame indices allowed to avoid clipping. Not empirical independent decoder errors.",
+      "code": "function analyze(tsv){let [head,...lines]=tsv.trim().split(/\\r?\\n/),h=head.split(\"\\t\"),si=h.indexOf(\"sample\"),ui=h.indexOf(\"unit_id\");if(si<0||ui<0)throw Error(\"schema\");let T=lines.filter(Boolean).map(l=>{let a=l.split(\"\\t\");return [Number(a[si]),a[ui]]});if(T.some(([t,u])=>!Number.isSafeInteger(t)||t<0||!u))throw Error(\"bad\");let R=T.map(([t,u],i)=>i%31===0?null:[Math.max(0,t+(i%3)-1),i%23===0?\"ref_other\":u]);let D=R.map((r,i)=>!r||i%17===0?null:[Math.max(0,r[0]+(i%5)-2),i%19===0?\"dec_other\":r[1]]);let extra=T.filter((r,i)=>i%37===0).map(([t,u])=>[t+3,\"dec_extra\"]);let pairs=(A,B)=>A.map((a,i)=>[a,B[i]]).concat(B.slice(A.length).map(b=>[null,b]));function compare(A,B,W){let sums=[0,0,0,0],max=0;let pp=pairs(A,B);let predicted=0;for(let [a,b] of pp){if(!a&&!b)continue;if(!a||!b)predicted+=W;else if(a[1]!==b[1])predicted+=2*W;else predicted+=2*Math.min(W,Math.abs(a[0]-b[0]));}for(let phase=0;phase<W;phase++){let key=r=>JSON.stringify([r[1],Math.floor((r[0]-phase)/W)]),set=L=>new Set(L.filter(Boolean).map(key)),x=set(A),y=set(B);let k=[...x].filter(z=>!y.has(z)).length+[...y].filter(z=>!x.has(z)).length;let bound=pp.reduce((s,[a,b])=>s+(!a&&!b?0:!a||!b?1:key(a)===key(b)?0:2),0);if(k>bound)throw Error(\"bound\");sums[0]+=k;sums[1]+=bound;max=Math.max(max,k);}if(sums[1]!==predicted)throw Error(\"phase identity\");return {sum_changed_cells:sums[0],sum_bound:sums[1],max_changed_cells:max};}let out={events:T.length};for(let W of [20,205]){let d=D.concat(extra),a=compare(T,R,W),b=compare(R.concat(extra.map(()=>null)),d,W),c=compare(T.concat(extra.map(()=>null)),d,W);if(c.sum_changed_cells>a.sum_changed_cells+b.sum_changed_cells)throw Error(\"triangle\");out[W]={TR:a,RD:b,TD:c};}return out;}",
+      "results": {
+        "20": {
+          "TR": {
+            "sum_changed_cells": 12154,
+            "sum_bound": 12154,
+            "sum_block_max": 719
+          },
+          "RD": {
+            "sum_changed_cells": 19552,
+            "sum_bound": 19552,
+            "sum_block_max": 1130
+          },
+          "TD": {
+            "sum_changed_cells": 27572,
+            "sum_bound": 27572,
+            "sum_block_max": 1545
+          }
+        },
+        "205": {
+          "TR": {
+            "sum_changed_cells": 77829,
+            "sum_bound": 85969,
+            "sum_block_max": 440
+          },
+          "RD": {
+            "sum_changed_cells": 124939,
+            "sum_bound": 135732,
+            "sum_block_max": 673
+          },
+          "TD": {
+            "sum_changed_cells": 195506,
+            "sum_bound": 213867,
+            "sum_block_max": 1029
+          }
+        },
+        "records": 10,
+        "events": 3387
+      },
+      "per_record": [
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 866,
+              "sum_bound": 866,
+              "max_changed_cells": 50
+            },
+            "RD": {
+              "sum_changed_cells": 1454,
+              "sum_bound": 1454,
+              "max_changed_cells": 93
+            },
+            "TD": {
+              "sum_changed_cells": 2050,
+              "sum_bound": 2050,
+              "max_changed_cells": 117
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 5469,
+              "sum_bound": 6046,
+              "max_changed_cells": 33
+            },
+            "RD": {
+              "sum_changed_cells": 9031,
+              "sum_bound": 10149,
+              "max_changed_cells": 49
+            },
+            "TD": {
+              "sum_changed_cells": 14278,
+              "sum_bound": 15925,
+              "max_changed_cells": 76
+            }
+          },
+          "sha": "c195e92f5f02593b3f405ed58b3964a404e0955b",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-01/emg/sub-01_task-isometric30percentMVC_run-01_desc-decomposition_events.tsv",
+          "events": 248
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 936,
+              "sum_bound": 936,
+              "max_changed_cells": 59
+            },
+            "RD": {
+              "sum_changed_cells": 1492,
+              "sum_bound": 1492,
+              "max_changed_cells": 88
+            },
+            "TD": {
+              "sum_changed_cells": 2146,
+              "sum_bound": 2146,
+              "max_changed_cells": 121
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 6269,
+              "sum_bound": 6671,
+              "max_changed_cells": 36
+            },
+            "RD": {
+              "sum_changed_cells": 9595,
+              "sum_bound": 10372,
+              "max_changed_cells": 55
+            },
+            "TD": {
+              "sum_changed_cells": 15632,
+              "sum_bound": 16761,
+              "max_changed_cells": 82
+            }
+          },
+          "sha": "7db59a971cf57ae42d173a7c5a9162f72bff2b7c",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-01/emg/sub-01_task-isometric50percentMVC_run-01_desc-decomposition_events.tsv",
+          "events": 257
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 888,
+              "sum_bound": 888,
+              "max_changed_cells": 57
+            },
+            "RD": {
+              "sum_changed_cells": 1462,
+              "sum_bound": 1462,
+              "max_changed_cells": 95
+            },
+            "TD": {
+              "sum_changed_cells": 2076,
+              "sum_bound": 2076,
+              "max_changed_cells": 128
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 5717,
+              "sum_bound": 6253,
+              "max_changed_cells": 34
+            },
+            "RD": {
+              "sum_changed_cells": 9225,
+              "sum_bound": 10157,
+              "max_changed_cells": 52
+            },
+            "TD": {
+              "sum_changed_cells": 14716,
+              "sum_bound": 16136,
+              "max_changed_cells": 78
+            }
+          },
+          "sha": "4593a2a8c53d32ab770ec0b82488a2b737a86a97",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-01/emg/sub-01_task-isometric50percentMVC_run-02_desc-decomposition_events.tsv",
+          "events": 251
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "RD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "TD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "RD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "TD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            }
+          },
+          "sha": "4587cffbb61641e7f821e987ab0f252f866b051c",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-01/emg/sub-01_task-rest_run-01_desc-decomposition_events.tsv",
+          "events": 0
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 1936,
+              "sum_bound": 1936,
+              "max_changed_cells": 120
+            },
+            "RD": {
+              "sum_changed_cells": 3080,
+              "sum_bound": 3080,
+              "max_changed_cells": 167
+            },
+            "TD": {
+              "sum_changed_cells": 4346,
+              "sum_bound": 4346,
+              "max_changed_cells": 241
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 12248,
+              "sum_bound": 13776,
+              "max_changed_cells": 69
+            },
+            "RD": {
+              "sum_changed_cells": 19972,
+              "sum_bound": 21395,
+              "max_changed_cells": 106
+            },
+            "TD": {
+              "sum_changed_cells": 30898,
+              "sum_bound": 33761,
+              "max_changed_cells": 161
+            }
+          },
+          "sha": "92024a0d4d201060999cb90b0b70f73b3a43977b",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-01/emg/sub-02_ses-01_task-isometric30percentMVC_run-01_desc-decomposition_events.tsv",
+          "events": 533
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 1868,
+              "sum_bound": 1868,
+              "max_changed_cells": 107
+            },
+            "RD": {
+              "sum_changed_cells": 3022,
+              "sum_bound": 3022,
+              "max_changed_cells": 167
+            },
+            "TD": {
+              "sum_changed_cells": 4232,
+              "sum_bound": 4232,
+              "max_changed_cells": 220
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 12011,
+              "sum_bound": 13153,
+              "max_changed_cells": 66
+            },
+            "RD": {
+              "sum_changed_cells": 19274,
+              "sum_bound": 20967,
+              "max_changed_cells": 102
+            },
+            "TD": {
+              "sum_changed_cells": 29967,
+              "sum_bound": 32722,
+              "max_changed_cells": 159
+            }
+          },
+          "sha": "c847a11c7df0ab27b2f13a7cbeaed14724e2a8d4",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-01/emg/sub-02_ses-01_task-isometric30percentMVC_run-02_desc-decomposition_events.tsv",
+          "events": 525
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "RD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "TD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "RD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            },
+            "TD": {
+              "sum_changed_cells": 0,
+              "sum_bound": 0,
+              "max_changed_cells": 0
+            }
+          },
+          "sha": "4587cffbb61641e7f821e987ab0f252f866b051c",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-01/emg/sub-02_ses-01_task-rest_run-01_desc-decomposition_events.tsv",
+          "events": 0
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 1944,
+              "sum_bound": 1944,
+              "max_changed_cells": 116
+            },
+            "RD": {
+              "sum_changed_cells": 3092,
+              "sum_bound": 3092,
+              "max_changed_cells": 185
+            },
+            "TD": {
+              "sum_changed_cells": 4358,
+              "sum_bound": 4358,
+              "max_changed_cells": 243
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 12286,
+              "sum_bound": 13784,
+              "max_changed_cells": 69
+            },
+            "RD": {
+              "sum_changed_cells": 19931,
+              "sum_bound": 21407,
+              "max_changed_cells": 105
+            },
+            "TD": {
+              "sum_changed_cells": 30891,
+              "sum_bound": 33773,
+              "max_changed_cells": 162
+            }
+          },
+          "sha": "fbfbcf8a13fbf78a8700b1aa42196167e93c1bd3",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-02/emg/sub-02_ses-02_task-isometric30percentMVC_run-01_desc-decomposition_events.tsv",
+          "events": 538
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 1864,
+              "sum_bound": 1864,
+              "max_changed_cells": 107
+            },
+            "RD": {
+              "sum_changed_cells": 3016,
+              "sum_bound": 3016,
+              "max_changed_cells": 171
+            },
+            "TD": {
+              "sum_changed_cells": 4222,
+              "sum_bound": 4222,
+              "max_changed_cells": 252
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 11736,
+              "sum_bound": 13149,
+              "max_changed_cells": 66
+            },
+            "RD": {
+              "sum_changed_cells": 19520,
+              "sum_bound": 20961,
+              "max_changed_cells": 104
+            },
+            "TD": {
+              "sum_changed_cells": 29946,
+              "sum_bound": 32712,
+              "max_changed_cells": 155
+            }
+          },
+          "sha": "9e668e363b729da1cbe3bc30c759be077b3564eb",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-02/emg/sub-02_ses-02_task-isometric30percentMVC_run-02_desc-decomposition_events.tsv",
+          "events": 522
+        },
+        {
+          "20": {
+            "TR": {
+              "sum_changed_cells": 1852,
+              "sum_bound": 1852,
+              "max_changed_cells": 103
+            },
+            "RD": {
+              "sum_changed_cells": 2934,
+              "sum_bound": 2934,
+              "max_changed_cells": 164
+            },
+            "TD": {
+              "sum_changed_cells": 4142,
+              "sum_bound": 4142,
+              "max_changed_cells": 223
+            }
+          },
+          "205": {
+            "TR": {
+              "sum_changed_cells": 12093,
+              "sum_bound": 13137,
+              "max_changed_cells": 67
+            },
+            "RD": {
+              "sum_changed_cells": 18391,
+              "sum_bound": 20324,
+              "max_changed_cells": 100
+            },
+            "TD": {
+              "sum_changed_cells": 29178,
+              "sum_bound": 32077,
+              "max_changed_cells": 156
+            }
+          },
+          "sha": "7392da138e16f832ca9233f7d0a440750c5c1868",
+          "path": "emg_bids_tutorial1/MUnitQuest_BIDS_Tutorial/derivatives/motor-unit-decomposition/sub-02/ses-02/emg/sub-02_ses-02_task-isometric30percentMVC_run-03_desc-decomposition_events.tsv",
+          "events": 513
+        }
+      ],
+      "comparisons": 6750,
+      "violations": 0
+    }
+  },
+  "red_team": [
+    "Hu conditional agreement among 119/1143, not sensitivity of all units",
+    "Yger low-amplitude errors and ground-truth-guided merge, reused animal data; Garcia collision losses contradict blanket synchrony robustness but conditions differ",
+    "Kilosort best match not global identity; selection and publication bias",
+    "common arousal may alter firing/collisions and thus measurement errors; no causal disentangling",
+    "reference and decoder errors may correlate, triangle bound remains deterministic if independently bounded",
+    "no physiological safety or self-experiment protocols; clinical work requires oversight",
+    "synthetic perturbation indexed by file row, not random, not independent blocks; phase mean not worst-case guarantee"
+  ],
+  "negative_null_findings": [
+    "No new paired real/hybrid decoder output accessible; empirical error bound null.",
+    "No new selective autonomic, bidirectional or feedback-free retention evidence.",
+    "Coarse grid reduces timing contribution but identity/missing-event contribution remains; reference is not truth.",
+    "Bibliographic audit remains open."
+  ],
+  "new_frontier": "F03z3",
+  "next_question": "Can a frozen occupancy score with explicit collision-stratum and reference-error upper bounds be calibrated on independently paired real recordings, including low-amplitude and unmatched units? If raw paired files remain inaccessible, use published condition-specific denominators to derive partial bounds or record null; return to causal control experiments rather than indefinite synthetic refinements.",
+  "decisions": [
+    "Used all phases, fixed widths inherited from BKM-054, deterministic corruption on reused external fixture; no clinical inference.",
+    "Added four distinct DOI records, not claimed independent cohorts."
+  ]
+}
