@@ -1,0 +1,419 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-068",
+  "scheduled_slot_utc": "2026-12-06T23:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-067",
+    "path": "BKM/runs/20261206T221121Z-BKM-067.json",
+    "commit": "8860da6885a89fad072ae1d8c52948f134da36c8"
+  },
+  "frontier": "F05d",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Anil et al., European Journal of Neuroscience",
+      "date": "2026-09-10",
+      "doi": "10.1111/ejn.70681",
+      "pmid": "42717838",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.70681",
+      "access": "indexed full-text methods/results; PubMed and university metadata",
+      "type": "double-blind randomized-order within-person sham-controlled exploratory human",
+      "species": "human",
+      "n": 15,
+      "n_recruited": 17,
+      "comparator": "replayed calibration EEG; real/sham order randomized; direction blocks counterbalanced",
+      "measurement": "individual C3 beta-band modulation relative to baseline; participant responder counts",
+      "unit": "participants; percentage beta power change",
+      "effect": {
+        "down": 13,
+        "up": 3,
+        "both": 2,
+        "real_vs_sham_when_sham_first": {
+          "z": 3.8,
+          "p": "<0.001"
+        },
+        "real_first": {
+          "z": 1.19,
+          "p": 0.233
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small convenience sample",
+        "direction blocked rather than trial-randomized",
+        "fatigue/strategy",
+        "carryover",
+        "responder definition",
+        "no delayed feedback-free cue test"
+      ],
+      "dataset": {
+        "doi": "10.24382/6d84d8a3-b91c-4bf3-bf76-af3cd293ac23",
+        "url": "https://researchportal.plymouth.ac.uk/en/datasets/dataset-neurofeedback-learning-mechanisms/",
+        "file": "EEG_cleaned_v2.mat",
+        "size": "7.88 GB",
+        "access": "metadata verified only; not downloaded or processed",
+        "license": "CC BY"
+      }
+    },
+    {
+      "id": "S2",
+      "citation": "Wang et al., Communications Biology",
+      "date": "2025-05-21",
+      "doi": "10.1038/s42003-025-08176-8",
+      "pmid": "40399603",
+      "url": "https://www.nature.com/articles/s42003-025-08176-8",
+      "access": "indexed methods/results and abstract; direct publisher open failed",
+      "type": "double-blind randomized crossover human",
+      "species": "human",
+      "n": 19,
+      "comparator": "opposite direction neurofeedback; no neutral sham",
+      "measurement": "MEG estimated right insula current standardized to baseline; resting RMS; pain threshold",
+      "unit": "standardized training activity; physical pain threshold unit not extracted",
+      "effect": {
+        "training_up_vs_down": {
+          "t": 2.168,
+          "p": 0.044
+        },
+        "rest_down_vs_up_change": {
+          "t": 2.191,
+          "p": 0.042
+        },
+        "pain_change_difference": {
+          "t": -0.474,
+          "p": 0.641
+        },
+        "pain_down_within": {
+          "t": -3.103,
+          "p": 0.006
+        },
+        "whole_brain_FDR": "not significant"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "deep-source reconstruction",
+        "same intentional instruction but different feedback mapping",
+        "habituation",
+        "resting adaptation not on-demand control",
+        "multiple comparisons"
+      ],
+      "data": "Numerical graph source data in supplementary Data 1; raw research data by request; not downloaded"
+    },
+    {
+      "id": "S3",
+      "citation": "Cortese et al., NeuroImage",
+      "date": "2017-04-01",
+      "doi": "10.1016/j.neuroimage.2017.01.069",
+      "pmid": "28163140",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5755700/",
+      "access": "indexed methods/results and PubMed",
+      "type": "counterbalanced direction decoded fMRI within-person human reanalysis",
+      "species": "human",
+      "n": 10,
+      "n_recruited": 18,
+      "comparator": "opposite training order; participants unaware of target",
+      "measurement": "perceptual confidence rating and decoded BOLD patterns",
+      "unit": "rating scale; dimensionless fitted retention/interference coefficients",
+      "effect": {
+        "expected_down": 7,
+        "expected_up": 9,
+        "retention_alpha": 0.83,
+        "interference_gamma": 0.19
+      },
+      "uncertainty": {
+        "alpha_95CI": [
+          0.53,
+          1.13
+        ],
+        "gamma_95CI": [
+          -0.16,
+          0.54
+        ]
+      },
+      "confounders": [
+        "selected completers",
+        "model-dependent parameters",
+        "not conscious signed cue control",
+        "no independent cohort relative to companion 2016 article"
+      ],
+      "companion": {
+        "doi": "10.1038/ncomms13669",
+        "pmid": "27976739",
+        "note": "same experimental data explicitly reported; not counted separately"
+      }
+    },
+    {
+      "id": "S4",
+      "citation": "Berman et al., Frontiers in Human Neuroscience",
+      "date": "2013-10-10",
+      "doi": "10.3389/fnhum.2013.00638",
+      "pmid": "24133436",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2013.00638/full",
+      "access": "PubMed abstract and indexed publisher metadata",
+      "type": "within-person pre/post human, no parallel sham identified",
+      "species": "human",
+      "n": 14,
+      "comparator": "pre-training control and post-training transfer without feedback",
+      "measurement": "functionally localized right anterior insula BOLD",
+      "unit": "BOLD signal; numeric effect not extracted",
+      "effect": {
+        "significant_target_training_runs": 1,
+        "total_training_runs": 4,
+        "lateralization": "not demonstrated"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "emotional imagery",
+        "pre-existing modulation",
+        "no parallel comparator",
+        "hemodynamic proxy"
+      ]
+    }
+  ],
+  "excluded_duplicates": [
+    {
+      "doi": "10.3389/fnhum.2016.00183",
+      "reason": "already seen; reference only: up>down despite both active conditions below rest in this study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4844623/"
+    },
+    {
+      "pmid": "42833463",
+      "reason": "already seen"
+    },
+    {
+      "doi": "10.3389/fpsyg.2026.1743425",
+      "reason": "already seen"
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "E1",
+      "source": "S1",
+      "finding": "Direction-specific response is asymmetric; 11 down only, 1 up only, 2 both, 1 neither. Real-to-sham order may confound transfer."
+    },
+    {
+      "id": "E2",
+      "source": "S2",
+      "finding": "MEG direction contrast and short resting-state change, but pain-change interaction null and whole-brain FDR specificity not established."
+    },
+    {
+      "id": "E3",
+      "source": "S3",
+      "finding": "Prior training strongly modifies later effect; behavioral retention is distinct from intentionally addressable control."
+    },
+    {
+      "id": "E4",
+      "source": "S4",
+      "finding": "Target modulation significant in only one of four feedback runs; no lateralization."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/cue"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "a",
+        "type": "common effort/arousal"
+      },
+      {
+        "id": "h",
+        "type": "prior training and physiological history"
+      },
+      {
+        "id": "x",
+        "type": "target neural state"
+      },
+      {
+        "id": "y",
+        "type": "EEG/MEG/BOLD proxy"
+      },
+      {
+        "id": "p",
+        "type": "independent behavioral/pain endpoint"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "feedback present; measured proxy"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [
+          "S1"
+        ],
+        "conditions": "adaptive strategy"
+      },
+      {
+        "from": "h",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "order/carryover"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S4"
+        ],
+        "conditions": "confounding hypothesis"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement-dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "conditions": "source estimates or hemodynamic coupling"
+      },
+      {
+        "from": "x",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "conditions": "pain mediation not established; confidence separate context"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural activity, nuisance arousal, learned policy, history)",
+    "input": "u=assigned signed cue plus voluntary strategy",
+    "external_feedback": "v; zero for transfer",
+    "disturbances": "w=motion, respiration, fatigue, drift, history, noise",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local discrete observation model below",
+    "measurement": "y=H(x)+epsilon; independent endpoint p=G(x)+eta",
+    "local": "y_t=b+s*c_t+a*(c_t^2-2/3)+k*c_(t-1)+h*(c_(t-1)^2-2/3)+epsilon_t, c in {-1,0,1}"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0069",
+    "type": "known contrast algebra and de Bruijn design applied to BKM; not general novel theorem",
+    "assumptions": [
+      "additive first-lag, stable coefficients, mean-zero noise; orthogonality efficiency assumes iid equal variance",
+      "neutral cue is a defined reference, not necessarily absence of arousal",
+      "participant-level analysis and randomized sequence/order required for causal population inference"
+    ],
+    "derivation": "Holding previous cue fixed, up-neutral=a+s; down-neutral=a-s. Strict signed control relative to neutral iff s>|a| for intended orientation. Up-down=2s alone is insufficient. Example s=1,a=2 gives +3 and +1; both increase. Each ordered ternary pair once gives orthogonal centered signed and active indicators at current and lag; X'X=diag(9,6,2,6,2). Each transition requires one edge, so minimum 9 transitions for complete pair coverage (10 cue positions in linear realization). Full 9-cell interaction model also identifiable in noiseless saturated design but no residual degrees of freedom at one repeat.",
+    "test": "Prespecify positive margins for up-neutral and neutral-down, simultaneous participant-level confidence bounds, assess history interaction and off-target equivalence with meaningful bounds; delayed no-feedback first block before refresh; independent physiological channel.",
+    "falsification": "Both direction contrasts on same side of neutral, either bound failing, strong history interactions, or failure to replicate at delay invalidates a signed-control certificate in tested context; does not prove universal impossibility.",
+    "code_language": "Python NumPy/SciPy",
+    "executed_code": "import numpy as np\nfrom scipy.stats import binomtest\nfrom itertools import product\nprint({k:tuple(binomtest(k,15).proportion_ci(.95)) for k in [2,3,13]})\nprint(binomtest(1,12,.5).pvalue)\nprint([x/np.sqrt(19) for x in [2.168,2.191,.474]])\ndef design(seq):\n    a=np.array(seq[:-1]); b=np.array(seq[1:])\n    return np.column_stack([np.ones(len(a)),b,b*b-2/3,a,a*a-2/3])\nvalid=[]\nfor tail in product((-1,0,1),repeat=8):\n    seq=(-1,)+tail+(-1,)\n    if len(set(zip(seq[:-1],seq[1:])))==9: valid.append(seq)\nX=design(valid[0])\nprint(len(valid),valid[0],X.T@X,np.linalg.matrix_rank(X))\nprint(np.linalg.matrix_rank(design([-1,1]*5)))\nprint(max(0,13+3-15),min(13,3))",
+    "output": {
+      "anil_exact_binomial_95CI": {
+        "both": [
+          0.01657591344008363,
+          0.4046026966033722
+        ],
+        "up": [
+          0.04331200510583602,
+          0.48089113380685317
+        ],
+        "down": [
+          0.5953973033966279,
+          0.9834240865599164
+        ]
+      },
+      "anil_exploratory_exact_mcnemar_p": 0.00634765625,
+      "anil_overlap_bounds_from_marginals": [
+        1,
+        3
+      ],
+      "wang_paired_dz_magnitude": {
+        "training": 0.4973733110313779,
+        "rest": 0.5026498729104008,
+        "pain": 0.10874305785464626
+      },
+      "ternary_sequences_checked": 6561,
+      "valid_sequences": 72,
+      "example": [
+        -1,
+        -1,
+        0,
+        -1,
+        1,
+        0,
+        0,
+        1,
+        1,
+        -1
+      ],
+      "gram_diagonal": [
+        9,
+        6,
+        2,
+        6,
+        2
+      ],
+      "rank": 5,
+      "alternating_rank": 2
+    },
+    "limitations": [
+      "exact CI and McNemar exploratory; responder definition not independently validated; no trial-level human data",
+      "design is mathematical, no clinical implementation",
+      "neutral baseline and lag assumptions require empirical verification; higher-order memory and correlated error may break efficiency",
+      "Wang dz derived from paired t and n, not adjusted clinical effect"
+    ]
+  },
+  "control_axes": {
+    "measurement": "proxy-level support",
+    "modulation": "positive but asymmetric",
+    "causal_effect": "feedback mapping intervention level only",
+    "selective_control": "not certified; MEG whole-brain FDR null",
+    "bidirectional_control": "2/15 according to exploratory study criteria; independent neutral and delayed certificate absent",
+    "retention_without_feedback": "no new delayed signed cue proof; order effects and resting changes",
+    "generalization": "unknown outside tested tasks"
+  },
+  "red_team": [
+    "small samples and exploratory thresholds; publication bias unresolved",
+    "within-arm significance is not a between-arm interaction",
+    "sham order can be contaminated by learning; nonsignificance does not prove carryover",
+    "BOLD and MEG proxy ambiguities; common arousal and movement",
+    "no clinical or self-experiment protocol"
+  ],
+  "negative_null_findings": [
+    "no pain threshold difference across direction trainings in Wang p=.641",
+    "whole-brain specificity not significant after FDR",
+    "Anil no durable session-wide change; only two bidirectional responders",
+    "no accessible trial-level analysis completed; Plymouth dataset metadata only",
+    "no independent delayed autonomic or molecular signed control replication"
+  ],
+  "next_frontier": "F05e",
+  "next_question": "Can public trial-level cue, baseline and independent outcome data distinguish signed control from common effort and history, with participant-level simultaneous margins? Prioritize accessible reduced derivatives of Anil dataset or another smaller trial-level corpus, and first delayed no-feedback block before refresher.",
+  "decisions": [
+    "selected neutral-referenced asymmetric control and ternary balanced transitions; used published aggregate responder counts instead of downloading 7.88 GB raw dataset; counted four distinct papers, not four replications; Cortese companion same cohort"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
