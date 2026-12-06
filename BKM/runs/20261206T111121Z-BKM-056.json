@@ -1,0 +1,392 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-056",
+  "utc_slot": "2026-12-06T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-055",
+    "path": "BKM/runs/20261206T101121Z-BKM-055.json",
+    "commit": "7d8421435156106301b5c2cd8526d78094ee7a08",
+    "checkpoint_blob": "6fe0945f95c40f09ab598e5fef0a551bbb91562d"
+  },
+  "frontier": "F03z3",
+  "question": "Can a frozen occupancy score with explicit collision-stratum and reference-error upper bounds be calibrated on independently paired real recordings, including low-amplitude and unmatched units? If raw paired files remain inaccessible, use published condition-specific denominators to derive partial bounds or record null; return to causal control experiments rather than indefinite synthetic refinements.",
+  "source_platforms": [
+    "PubMed",
+    "PMC",
+    "Frontiers publisher HTML",
+    "National Center for Adaptive Neurotechnologies institutional publication abstract",
+    "OpenAlex abstract"
+  ],
+  "source_ledger": [
+    {
+      "doi": "10.3389/fnhum.2017.00119",
+      "pmid": "28373836",
+      "citation": "Paluch et al., 2017",
+      "date": "2017-03-20",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00119/full",
+      "access": "full text methods and results",
+      "study_type": "randomized controlled human neurofeedback with exploratory post hoc artifact classification",
+      "species": "human",
+      "n": 32,
+      "groups": {
+        "beta_up": 14,
+        "beta_down": 6,
+        "sham": 12
+      },
+      "measurement": "EEG beta1 amplitude 15–22 Hz; broadband spectral EMG-pattern classification",
+      "unit": "participants; standardized amplitude",
+      "effect": {
+        "beta_up_classified_muscle": 7,
+        "pooled_comparator_classified_muscle": 1,
+        "pooled_comparator_n": 18,
+        "systematic_increase_in_sham_case": false,
+        "within_session_posthoc_group_band_block_partial_eta_squared": 0.226,
+        "p": 0.001
+      },
+      "uncertainty": {
+        "classification_agreement": "31/32 across approaches",
+        "ci": null
+      },
+      "negative": "No detected beta1 training-specific increase in the non-muscle subgroup. No proof that cortical contributions were absent in muscle-classified subjects.",
+      "confounders": [
+        "post-treatment grouping",
+        "pooled beta-down and sham comparators",
+        "classification relies on same scalp signal, not independent EMG truth",
+        "reward threshold manually adjusted",
+        "3.05% data removed; missing values substituted",
+        "all male students"
+      ]
+    },
+    {
+      "doi": "10.1016/j.clinph.2004.07.004",
+      "pmid": "15589184",
+      "citation": "McFarland et al., 2005",
+      "date": "2005-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15589184/",
+      "secondary_url": "https://www.neurotechcenter.org/publications/2005/brain-computer-interface-bci-operation-signal-and-noise-during-early",
+      "access": "PubMed and institutional abstract only",
+      "study_type": "selected descriptive human BCI training series",
+      "species": "human",
+      "n": 7,
+      "groups": {
+        "external_control": null
+      },
+      "measurement": "cursor target hits and EEG/EMG spectral-topographic assessment over first ten sessions",
+      "unit": "participants",
+      "effect": {
+        "acquired_eeg_control": 5,
+        "no_detected_emg_among_learners": 3,
+        "early_emg_among_learners": 2,
+        "no_eeg_control_with_persistent_emg": 2
+      },
+      "uncertainty": null,
+      "negative": "Two selected users did not acquire EEG control although initial muscle activity could move cursor toward target; for two learners early EMG instead associated with errors.",
+      "confounders": [
+        "seven selected to illustrate variation; not prevalence estimate",
+        "no randomized comparator",
+        "spectral attribution not independent ground truth"
+      ]
+    },
+    {
+      "doi": "10.3389/fnins.2021.591006",
+      "pmid": "34381326",
+      "citation": "Ide-Walters and Thompson, 2021",
+      "date": "2021-07-26",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8350778/",
+      "secondary_url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2021.591006/full",
+      "access": "full text methods and results tables 2–3",
+      "study_type": "participant-blinded randomized sham-controlled human study",
+      "species": "human",
+      "n": 24,
+      "groups": {
+        "real": 12,
+        "sham": 12
+      },
+      "measurement": "target EEG amplitude deviation and pain rating",
+      "unit": "EEG amplitude in microvolts; pain scale 0–10; partial eta squared dimensionless",
+      "effect": {
+        "eeg_group_by_within_session": {
+          "F": 10.31,
+          "df": [
+            1,
+            22
+          ],
+          "partial_eta_squared": 0.319,
+          "p": 0.004
+        },
+        "eeg_group_by_across_sessions": {
+          "partial_eta_squared": 0.071,
+          "p": 0.135
+        },
+        "pain_group_by_across_sessions": {
+          "partial_eta_squared": 0.019,
+          "p": 0.919
+        },
+        "pain_group": {
+          "partial_eta_squared": 0.01,
+          "p": 0.637
+        },
+        "pain_across_sessions_linear_trend_p": 0.015
+      },
+      "uncertainty": {
+        "ci": null,
+        "missing_eeg_sessions": 5,
+        "total_eeg_sessions": 240
+      },
+      "negative": "Early within-session EEG group difference did not persist at late time point; pain did not differ significantly by group; neither group achieved >30% mean pain reduction.",
+      "confounders": [
+        "investigator unblinded",
+        "small sample and demographic imbalance",
+        "individualized mixed alpha/theta targets",
+        "imputed missing and outlier data",
+        "EMG inhibit and offline cleaning not calibrated independent ground truth",
+        "acute experimental context not clinical pain"
+      ],
+      "data_availability": "Authors offer raw data; no file downloaded."
+    },
+    {
+      "doi": "10.1111/j.1469-8986.1977.tb01171.x",
+      "pmid": "854555",
+      "citation": "DeGood and Chisholm, 1977",
+      "date": "1977-05",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/854555/",
+      "secondary_url": "https://openalex.org/W2078779572",
+      "access": "PubMed metadata and OpenAlex abstract only",
+      "study_type": "two comparative human biofeedback experiments",
+      "species": "human",
+      "n": null,
+      "experiment_n": [
+        20,
+        8
+      ],
+      "groups": {
+        "study1": "alpha enhancement versus frontalis EMG suppression, 10 each",
+        "study2": "within-subject four feedback contingencies"
+      },
+      "measurement": "parietal alpha, frontalis EMG, heart and respiratory rate, fingertip vasoconstriction",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "negative": "EMG suppression accompanied alpha increase, while alpha enhancement did not show corresponding EMG reduction; fingertip vasoconstriction across all four contingencies complicates generalized relaxation interpretation.",
+      "confounders": [
+        "short exposure",
+        "cohort overlap unknown",
+        "effect sizes and uncertainty unavailable in abstract",
+        "shared arousal and measurement coupling not separated"
+      ]
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": "Four distinct DOI/PMID pairs absent from ledger; separate reports and research teams, participant overlap not audited. La Marca 2018 and Bräcklein 2022 already in ledger, not new.",
+  "dataset_access": {
+    "paired_raw_motor_unit_data": null,
+    "paired_raw_eeg_emg_data": null,
+    "notes": "No raw files acquired; Ide-Walters data availability statement offers data through authors. Published participant-level aggregate counts only. No independently calibrated occupancy/collision or reference error bounds established."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "x_target_neural",
+      "a_peripheral_activity",
+      "w_arousal",
+      "y_online_proxy",
+      "v_feedback",
+      "pi_policy",
+      "q_hidden_audit",
+      "b_functional_outcome"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "x_target_neural",
+        "sign": "context dependent",
+        "evidence": "McFarland selected learner observations; mechanism not isolated"
+      },
+      {
+        "from": "u_intent",
+        "to": "a_peripheral_activity",
+        "sign": "context dependent",
+        "evidence": "Paluch post hoc muscle pattern, McFarland"
+      },
+      {
+        "from": "a_peripheral_activity",
+        "to": "y_online_proxy",
+        "sign": "can be positive or negative",
+        "evidence": "Paluch, McFarland"
+      },
+      {
+        "from": "x_target_neural",
+        "to": "y_online_proxy",
+        "sign": "target dependent",
+        "evidence": "measurement model hypothesis"
+      },
+      {
+        "from": "y_online_proxy",
+        "to": "v_feedback",
+        "sign": "protocol dependent",
+        "evidence": "contingent feedback arms"
+      },
+      {
+        "from": "v_feedback",
+        "to": "pi_policy",
+        "sign": "unknown",
+        "evidence": "operant learning hypothesis; sham comparator required"
+      },
+      {
+        "from": "pi_policy",
+        "to": "u_intent",
+        "sign": "unknown",
+        "evidence": "model hypothesis"
+      },
+      {
+        "from": "w_arousal",
+        "to": "x_target_neural",
+        "sign": "unknown",
+        "evidence": "potential common cause"
+      },
+      {
+        "from": "w_arousal",
+        "to": "a_peripheral_activity",
+        "sign": "unknown",
+        "evidence": "DeGood contextual coupling"
+      },
+      {
+        "from": "x_target_neural",
+        "to": "q_hidden_audit",
+        "sign": "calibration dependent",
+        "evidence": "proposed independent audit, not empirically validated"
+      },
+      {
+        "from": "x_target_neural",
+        "to": "b_functional_outcome",
+        "sign": "unknown",
+        "evidence": "Ide-Walters pain null does not establish pathway"
+      }
+    ]
+  },
+  "state_model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta), x=(target,peripheral,arousal,policy_state)",
+    "measurement": "y=H(x)+epsilon, P=1{online score meets frozen criterion}, Q=1{hidden audit meets target criterion}, T=latent binary target success. Errors may depend on arm, activity and P,Q agreement. Q not assumed truth.",
+    "inputs": {
+      "u": "voluntary policy input",
+      "v": "external feedback",
+      "w": "disturbance and common arousal"
+    }
+  },
+  "control_assessment": {
+    "measurability": "proxy susceptible to peripheral contamination; independent calibration null",
+    "modulation": "selected EEG-BCI learners and peripheral feedback changes reported",
+    "causal_effect": "randomized assignment effects on measured proxies and experimental pain; no isolated biological pathway",
+    "selective_control": "not established",
+    "bidirectional_control": "not established; opposite group instructions not within-person selective control",
+    "feedback_free_retention": "not assessed",
+    "generalization": "not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0057",
+    "type": "conditional sharp finite-table partial-identification bound; elementary counting, no general novelty claim",
+    "assumptions": [
+      "Fixed cohort and all assigned evaluation units counted, frozen binary target definition T and paired online P, hidden audit Q on same unit.",
+      "In each arm, externally certified maximum numbers A and D of wrong audit labels Q!=T among agreement P=Q and disagreement P!=Q respectively; upper bounds simultaneous and arm-specific. They cannot be learned from pairwise agreement alone.",
+      "No other restrictions on latent labels; independent feasible completions across disjoint arms. Population causal inference additionally requires randomization, consistency, no interference and uncertainty analysis."
+    ],
+    "derivation": "Let (a,b,c,d)=(n00,n01,n10,n11) for (P,Q), n=sum. If e_j is number of audit errors in cell j, true success count t=b+d+e00-e01+e10-e11. Constraints e00+e11<=A, e01+e10<=D, 0<=e_j<=cell. Sharp lower tL=b+d-min(A,d)-min(D,b); upper tU=b+d+min(A,a)+min(D,c). Extremes realized by allocating errors only to appropriate sign cells. In two disjoint arms contrast belongs to [tL1/n1-tU0/n0,tU1/n1-tL0/n0], sharp for the realized cohorts. Online-minus-true contrast is online difference minus this interval. Complete P=Q agreement does not establish audit accuracy; without independent caps any true success count 0..n is compatible. Hidden audit prevents direct feedback on audit score, not shared nuisance or indirect optimization.",
+    "falsification": "Independent reference audit on prespecified held-out evaluation units, including agreement and disagreement, must validate simultaneous caps under both arms and all activity strata. If caps fail or excluded trials lack bounds, abstain. Estimate participant-level randomization uncertainty separately; synthetic thresholds not physiological estimates.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "Exhaustive enumeration of every integer 4-cell table with each cell 0..3, all agreement/disagreement error budgets, and every allowable latent error allocation; independent direct bound formula comparison. Descriptive calculation on Paluch published counts, no new significance test.",
+      "code": "function experiment(){\n const bounds=(a,b,c,d,A,D)=>[b+d-Math.min(A,d)-Math.min(D,b),b+d+Math.min(A,a)+Math.min(D,c)];\n let configs=0,completions=0,mismatch=0;\n for(let a=0;a<=3;a++)for(let b=0;b<=3;b++)for(let c=0;c<=3;c++)for(let d=0;d<=3;d++)for(let A=0;A<=a+d;A++)for(let D=0;D<=b+c;D++){\n  let lo=Infinity,hi=-Infinity;configs++;\n  for(let e0=0;e0<=a;e0++)for(let e1=0;e1<=b;e1++)for(let e2=0;e2<=c;e2++)for(let e3=0;e3<=d;e3++)if(e0+e3<=A&&e1+e2<=D){\n   let t=b+d+e0-e1+e2-e3;lo=Math.min(lo,t);hi=Math.max(hi,t);completions++;\n  }\n  const x=bounds(a,b,c,d,A,D);if(lo!==x[0]||hi!==x[1])mismatch++;\n }\n const a0=[6,6,2,6],a1=[3,2,9,6],n=20;\n const example=[0,1,2].map(k=>{const A=1,D=k,l0=bounds(...a0,A,D),l1=bounds(...a1,A,D);return {agreement_error_cap:A,discordance_error_cap:D,arm0:l0,arm1:l1,true_contrast:[(l1[0]-l0[1])/n,(l1[1]-l0[0])/n],online_contrast:7/n,audit_contrast:-4/n}});\n return {configs,completions,mismatch,example,published_descriptive:{up_classified:7/14,pooled_comparator_classified:1/18,risk_difference:7/14-1/18,risk_ratio:(7/14)/(1/18),not_systematic_sham_case:true}};\n}",
+      "results": {
+        "configs": 4096,
+        "completions": 90000,
+        "mismatch": 0,
+        "example": [
+          {
+            "agreement_error_cap": 1,
+            "discordance_error_cap": 0,
+            "arm0": [
+              11,
+              13
+            ],
+            "arm1": [
+              7,
+              9
+            ],
+            "true_contrast": [
+              -0.3,
+              -0.1
+            ],
+            "online_contrast": 0.35,
+            "audit_contrast": -0.2
+          },
+          {
+            "agreement_error_cap": 1,
+            "discordance_error_cap": 1,
+            "arm0": [
+              10,
+              14
+            ],
+            "arm1": [
+              6,
+              10
+            ],
+            "true_contrast": [
+              -0.4,
+              0
+            ],
+            "online_contrast": 0.35,
+            "audit_contrast": -0.2
+          },
+          {
+            "agreement_error_cap": 1,
+            "discordance_error_cap": 2,
+            "arm0": [
+              9,
+              15
+            ],
+            "arm1": [
+              5,
+              11
+            ],
+            "true_contrast": [
+              -0.5,
+              0.1
+            ],
+            "online_contrast": 0.35,
+            "audit_contrast": -0.2
+          }
+        ],
+        "published_descriptive": {
+          "up_classified": 0.5,
+          "pooled_comparator_classified": 0.05555555555555555,
+          "risk_difference": 0.4444444444444444,
+          "risk_ratio": 9,
+          "not_systematic_sham_case": true
+        }
+      },
+      "raw_human_analysis": false
+    }
+  },
+  "red_team": [
+    "Paluch post hoc groups and classifier share EEG signal; not independent measurement of muscle truth or evidence of deliberate strategy. Pooled comparison includes one sham participant without systematic increase; descriptive risk difference is classification contrast not causal estimate.",
+    "McFarland purposively selected seven, no population rate.",
+    "Ide-Walters randomized assignment not blinded investigator; EEG early effect may reflect initial response rather than learning; pain null not equivalence. Article methods vs discussion reverse sex imbalance direction; preserve methods counts without adjudicating.",
+    "DeGood abstract only; group effects and shared arousal may coexist; no independent pathway isolation.",
+    "Publication bias and small samples; no raw paired data or physiological reference caps. Hidden audit can share artifact and be indirectly optimized. Paired cells cannot certify cap themselves; repeated trials are not independent people.",
+    "Safe computational/literature research only; no instructions for physiological manipulation."
+  ],
+  "negative_null_findings": [
+    "No independent real paired motor-unit occupancy, collision-stratum or reference error calibration obtained; prior F03z3 question remains open.",
+    "No new selective autonomic, independent bidirectional or feedback-free retention evidence.",
+    "No significant pain group-by-session effect in sham-controlled study; not proof of zero effect.",
+    "La Marca 2018 already in ledger; not counted. Historical bibliography audit remains open."
+  ],
+  "new_frontier": "F03z4",
+  "next_question": "Can a preregistered feedback-contingency comparison with a frozen, hidden, independently calibrated physiological audit (including agreement strata and excluded/low-quality trials) establish a positive target effect despite learned peripheral shortcuts? Seek public all-trial simultaneous EEG/EMG or independent physiological outcome datasets and compare real vs sham by assignment. If no calibration, report partial/null rather than another synthetic expansion.",
+  "decisions": [
+    "Pivoted from repeated synthetic motor-unit perturbation to human causal neurofeedback and peripheral shortcut evidence, as parent requested if raw pairs inaccessible.",
+    "Used binary paired audit with separate agreement/discordance budgets; simulation is mathematical not physiology. No risk-inducing intervention design."
+  ]
+}
