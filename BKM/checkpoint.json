@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-053",
-  "last_path": "BKM/runs/20261206T081121Z-BKM-053.json",
-  "last_commit": "56a9feef71be401689cbbd1c2545131a1675c211",
+  "last_run": "BKM-054",
+  "last_path": "BKM/runs/20261206T091121Z-BKM-054.json",
+  "last_commit": "c9c47ec0d17aa06cb2d865a12c5c2c693f3783b5",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -241,9 +241,12 @@
     "10.7554/eLife.55167",
     "10.1152/japplphysiol.00271.2023",
     "10.1016/j.compbiomed.2025.110325",
-    "10.1088/1741-2552/ae5b26"
+    "10.1088/1741-2552/ae5b26",
+    "10.1152/jn.00724.2013",
+    "10.1113/JP284043",
+    "10.52202/085713-5020"
   ],
-  "next_frontier": "F03z",
+  "next_frontier": "F03z2",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -356,7 +359,9 @@
     "F03x: exact global identity cover bounds conditional on jointly valid candidate groups, one detection per list and no false positives; independent pairwise optimum sum can be infeasible. Carry all feasible partitions, calibrate false merges/misses, handle splits and shared blind spots.",
     "Preserve Neto 11 rats/23 cells and correction pending; Dickey 3 macaques/39% day15 continuity; van Beest 25 mice/1350 sessions, 25.2% quality-selected, 42% consecutive-day match, acute 1.9% not absolute ground truth; Buccino 33/2031 six-way agreement; Magland reused Neto and unmatched-unit omission. DANDI asset API and Figshare access failed; no raw analysis or new human control evidence.",
     "F03y: robust identity-path rejection iff minimum changed binary frame count over feasible fixed-order relay paths exceeds independently calibrated K, with anchored first frame and no missing/false/split units; per-frame swaps outer relaxation; no empirical K. Carry joint roster/rescue extrema over same partition, not best score. Extend to missing/split/bit errors with joint containment.",
-    "Preserve Yin n=10 and electrical/mechanical/both 20±16/2±2/2±1; not false-match rates; Goodlich n=11 enrolled, high-force reliability limit and time-horizon confound; McManus n=11, selected duplicated waveform benchmark and absent cross-force ground truth, movement degradation. MUedit root/code metadata and MUnitQuest/NLM catalog only, no raw paired labels. No new selective autonomic control or retention."
+    "Preserve Yin n=10 and electrical/mechanical/both 20±16/2±2/2±1; not false-match rates; Goodlich n=11 enrolled, high-force reliability limit and time-horizon confound; McManus n=11, selected duplicated waveform benchmark and absent cross-force ground truth, movement degradation. MUedit root/code metadata and MUnitQuest/NLM catalog only, no raw paired labels. No new selective autonomic control or retention.",
+    "F03z: event tolerance F1=1 does not constrain occupancy frame error to zero; bound K<=|affected-frame union|<=2C+U with matched identities and calibrated timing. Frozen grid, reference uncertainty and physiological recruitment mapping required. Preserve F03z joint candidate-set and split/missing problem.",
+    "MUnitQuest tutorial pinned 10 synthetic TSVs (8 nonempty,3387 events); 1-sample boundary perturbation changes 672/39 distinct frames summed per recording for 20/205-sample grids. Not observed decoder error. Preserve Kline 6 humans and synthesized accuracy, Skarabot removed one-third simulated evoked spikes for matching, sensitivity context dependence, MUniverse abstract only. No paired human/hybrid decoder data, no new selective control or retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -587,15 +592,16 @@
     "32427564",
     "37410901",
     "40398264",
-    "41927003"
+    "41927003",
+    "25210159",
+    "36946417"
   ],
-  "next_question": "Can a prospective independent label challenge estimate joint candidate-set coverage and changed-frame budget across complete acquisition blocks, including silent swaps and missing/split units, rather than conditional matching F1? Seek actual small EMG-BIDS paired events.tsv files or independently labeled simulated benchmark; extend solver with explicit unassigned/split states only after obtaining an empirical validation target.",
+  "next_question": "Can an independent paired real or hybrid label benchmark bound joint frame corruption under time jitter, unit identity and missing spikes, including uncertainty in the reference itself? Test multiple frozen grid phases and event-to-frame outer envelopes on held-out complete blocks; do not equate event occupancy with relay recruitment.",
   "last_delta": {
     "new_dois": 3,
-    "new_pmids": 3,
-    "mathematical_id": "BKM-M0054",
-    "path_checks": 5456,
-    "independent_solver_mismatch": 0,
+    "new_pmids": 2,
+    "mathematical_id": "BKM-M0055",
+    "external_synthetic_label_events": 3387,
     "raw_human_analysis": false
   },
   "seen_other_ids": [
