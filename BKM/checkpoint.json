@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-044",
-  "last_path": "BKM/runs/20261205T231121Z-BKM-044.json",
-  "last_commit": "988f33335b83c8874fb181259e385e93a5e74c88",
+  "last_run": "BKM-045",
+  "last_path": "BKM/runs/20261206T001121Z-BKM-045.json",
+  "last_commit": "88358e85203e5bbfb99525986006e58b9c29f30c",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -201,9 +201,13 @@
     "10.1152/jn.00830.2018",
     "10.1152/jn.00524.2019",
     "10.1177/0956797614557868",
-    "10.1152/jn.00262.2025"
+    "10.1152/jn.00262.2025",
+    "10.1186/s12916-025-03846-0",
+    "10.1056/NEJMoa2400645",
+    "10.1038/s41598-024-59445-1",
+    "10.1038/s41467-018-07941-0"
   ],
-  "next_frontier": "F03q",
+  "next_frontier": "F03r",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -298,7 +302,9 @@
     "Preserve Rousselet selected 30/55 and lowpass context limit; Acunzo abstract and corrigendum pending; Tanner opposite polarity; Leske one person per modality and DFT/CleanLine failure; Zhang 12.2% vs 0.5% APP from simulated template, not physiological effect. ERP CORE metadata only; OSF unavailable; no raw analysis, new selective control or delayed retention. Return to controlled feedback-removal studies.",
     "F03o: delayed pretraining difference is not retained fraction; sharp shared-offset margin D-qI conditional on common scale, positive I, independent simultaneous error bounds; first delayed no-booster run and parallel sham needed. Pamplona directional findings sensitive to two-sided tests; behavioral and SAN null; Papoutsi weak transfer and active exclusions; Yoo daily rehearsal; Zotev common transfer history. Public analysis repository README 404; no raw reanalysis or new causal selective autonomic retention.",
     "F03p: controlled no-interval-rehearsal contrast is partially identified by [m1-m0-r0,m1+r1-m0] under randomized assignment, accurate rehearsal status, bounded complete outcome and consistency. Equal rehearsal rates or complete-case superiority insufficient; ITT remains total effect. Need independently validated monitoring, simultaneous uncertainty, standardized rehearsal versions and novel mapping probes.",
-    "Preserve Huberdeau short-preparation cached-policy alternative and implicit rate null; Yin clamp savings/gradual no-report null and post-hoc subgroup; Song context-mismatch negative; Zhang load alters implicit and explicit learning; Lee feedback-vs-repetition immediate proxy only. No new delayed no-rehearsal autonomic trial or raw analysis."
+    "Preserve Huberdeau short-preparation cached-policy alternative and implicit rate null; Yin clamp savings/gradual no-report null and post-hoc subgroup; Song context-mismatch negative; Zhang load alters implicit and explicit learning; Lee feedback-vs-repetition immediate proxy only. No new delayed no-rehearsal autonomic trial or raw analysis.",
+    "F03q: sharp binary no-rehearsal contrast under bounded undetected participant mass; continuous score formula only outer bound. Independent arm/context calibration of detector sensitivity needed; AUC and selected classifier success insufficient. Novel mapping transfer still compatible with unchanged actuator.",
+    "Preserve Fló 38 enrolled/35 analyzed/15 selected, BMN null and selected AUC; Bodien 69/112 discordance not true rehearsal sensitivity; Gastrock 48/63 followup with feedback, no mirror aftereffects; McDougle abstract only. OSF 786nf inaccessible; no raw reanalysis or new selective autonomic retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -490,11 +496,15 @@
     "31389741",
     "32101495",
     "25501806",
-    "40924717"
+    "40924717",
+    "39915775",
+    "39141852",
+    "38632252",
+    "30604759"
   ],
-  "next_question": "Can independently validated rehearsal monitoring and novel mapping probes separate cached policy retrieval, implicit recalibration and practice-dependent recall without treating cognitive load as a selective intervention? Quantify false-negative rehearsal bounds and context-dependent target expression.",
+  "next_question": "Can a predeclared randomized novel-target challenge, first-trial outcome and independently calibrated baseline outer envelope distinguish flexible policy recombination from genuine biological reachable-set expansion, while bounding detector false negatives across context?",
   "last_delta": {
-    "distinct_publications": 5,
+    "distinct_publications": 4,
     "independent_cohort_count": null,
     "new_selective_autonomic_control_trials": 0,
     "delayed_autonomic_retention_trials": 0,
@@ -503,18 +513,14 @@
     "math_results": 1,
     "computation": {
       "n": 4,
-      "rows": 35,
-      "pairs": 1225,
-      "completions": 11025,
+      "armConfigurations": 105,
+      "completions": 1760,
       "violations": 0,
       "endpointMismatch": 0,
-      "ittPositive": 483,
-      "ittNotCertified": 399,
-      "certified": 84,
-      "completeCasePositive": 337,
-      "completeCaseNotCertified": 253,
-      "equalRateTrap": 55,
-      "verifiedLabelsGain": 600
+      "pairs": 11025,
+      "naive": 1416,
+      "robust": 165,
+      "lost": 1251
     }
   },
   "seen_other_ids": [
