@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-058",
-  "last_path": "BKM/runs/20261206T131121Z-BKM-058.json",
-  "last_commit": "f51cf1507652c4bfda9dc7b74f0b0259437ec33e",
+  "last_run": "BKM-059",
+  "last_path": "BKM/runs/20261206T141121Z-BKM-059.json",
+  "last_commit": "677fdb61079dfbbae53a6eae4244a3c3d7dc1cab",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -259,9 +259,14 @@
     "10.1038/s41598-026-38064-y",
     "10.1016/j.dadm.2019.02.002",
     "10.1186/s13195-024-01503-x",
-    "10.1001/archneurol.2012.18107"
+    "10.1001/archneurol.2012.18107",
+    "10.1002/ana.24270",
+    "10.1016/j.jalz.2017.06.2266",
+    "10.1002/alz.12930",
+    "10.1186/s12987-025-00698-x",
+    "10.1038/s41467-026-68374-8"
   ],
-  "next_frontier": "F04b",
+  "next_frontier": "F04c",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -384,7 +389,9 @@
     "F03z4: ds003823 public processed plasma and roster analyzed, 108 paired/193 listed, 34/57 vs 14/51 joint decreases; complete-case contrast +0.322, unrestricted roster bounds [-0.26215,0.61946]. Common log mode -0.18854 vs differential +0.01399; no independent scale or assay-error calibration, cluster/calendar inference or selective control. Preserve missingness and shared-scaling alternative.",
     "Preserve Min/Yoo shared cohort and 104 vs 108 discrepancy; no neutral arm or delayed feedback-free endpoint; Cha 15/20 and contralesional null, Nojima 22/24 force and subjective null plus F(1,20)=2.135 reported p=.045 vs standard p=.15950. Obtain original model output. No new direct autonomic or molecular selectivity.",
     "F04a: pinned ds003823 same 108 processed samples, age strata Aβ joint decline contrast +0.34167/+0.29630; Aβ minus tTau log contrast +0.07274/-0.12739, anchor not inert. Four-analyte minimax common-shift residual floor pooled 0.16377, descriptive not statistical rejection; independent assay/volume calibration and cluster uncertainty absent.",
-    "Preserve Rozga platform-specific handling effect; Orduna n38 time-of-day Aβ rise with ratio/pTau null; Huang n30 plasma-CSF correlation null. Yoo group randomization 3-6 per group, waves ~20 balanced across waves; no cluster/eligibility identifiers in inspected summaries. Min duplicate CV not hard cap. No independent intervention replication or delayed retention. F04b mass/volume/flux identification."
+    "Preserve Rozga platform-specific handling effect; Orduna n38 time-of-day Aβ rise with ratio/pTau null; Huang n30 plasma-CSF correlation null. Yoo group randomization 3-6 per group, waves ~20 balanced across waves; no cluster/eligibility identifiers in inspected summaries. Min duplicate CV not hard cap. No independent intervention replication or delayed retention. F04b mass/volume/flux identification.",
+    "F04b: known exact B,M and total fractional loss rates at steady state still permit any J in [0,min(lambdaB B,lambdaP M)]. Source-specific enrichment inversion J=Q(f-ep)/(eb-ep) requires known distinct inflow enrichments and calibrated mass; no direct biological calibration or source-specific tracer experiment. 2500 synthetic configs, 26821 integer completions, zero algebraic mismatches.",
+    "Preserve Liu n5 opposite CSF/plasma signs, prior cohort reuse, Roberts n10 gradient but model-based pathway shares, Ovod n41 plasma half-life ~3h (erratum PMID 29029683 not yet audited), Lyckenvik n12 albumin/NfL/GFAP dissociation, Dagum n39 reported and subset denominators/QC/financial interests, sleep-stage Aβ null in amyloid-negative. No new voluntary molecular intervention replication, no raw data or volume calibration; cluster/calendar question remains."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -632,19 +639,24 @@
     "41680405",
     "30984815",
     "38909218",
-    "23229043"
+    "23229043",
+    "25205593",
+    "28734653",
+    "36695437",
+    "40830882",
+    "41593094"
   ],
-  "next_question": "Can an independently calibrated blood-volume or assay reference (not tau assumed inert), plus simultaneous concentration and turnover measurements, separate changes in production, peripheral clearance and brain transport? Seek independent controlled human biochemical outcomes, assay-eligible calendar/cluster metadata and negative controls; if unavailable state nonidentifiability.",
+  "next_question": "Can source-specific molecular enrichment or independently measured net cerebral efflux, with simultaneous flow and compartment concentrations, resolve the transport ambiguity in actual behavioral-modulation studies? Search for existing controlled human datasets with time-resolved orthogonal measures and test parameter rank under noisy observations; do not assume invasive measures are appropriate outside supervised studies.",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
-    "distinct_primary_studies": 3,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 5,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0059",
-    "paired_assays": 108,
-    "processed_human_analysis": true,
-    "raw_human_analysis": false,
-    "cluster_inference": false
+    "mathematical_id": "BKM-M0060",
+    "synthetic_configurations": 2500,
+    "synthetic_flux_completions": 26821,
+    "processed_human_analysis": false,
+    "raw_human_analysis": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
