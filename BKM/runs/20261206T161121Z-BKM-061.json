@@ -1,0 +1,397 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-061",
+  "utc_slot": "2026-12-06T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261206T151121Z-BKM-060.json",
+    "commit": "a7deb5851c2048beaba89485079c6ff0e6f8d5e3",
+    "checkpoint_blob": "bfd2b6e943f3a0a8855af64ee2a3b6db83699624"
+  },
+  "frontier": "F04d",
+  "question": "Does isoform-resolved BDNF exchange identify cellular source when extracellular processing and platelet storage are possible?",
+  "source_platforms": [
+    "PubMed indexed abstracts",
+    "PMC full text/indexed results",
+    "Frontiers publisher",
+    "Cardiff ORCA landing page"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Bayas et al., Cytokine",
+      "date": "2002-07-21",
+      "doi": "10.1006/cyto.2002.0892",
+      "pmid": "12182839",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12182839/",
+      "access": "indexed abstract; direct page CAPTCHA",
+      "type": "controlled cell culture",
+      "species": "human cells in vitro",
+      "n": null,
+      "comparator": "baseline and umbilical vein endothelial cells",
+      "measurement": "BDNF mRNA and protein; motor neuron survival assay",
+      "unit": "percent relative change",
+      "effect": {
+        "cerebral_endothelial_protein_change_percent": 69,
+        "reported_plus_minus": 33,
+        "time_h": 72,
+        "p": "<0.01",
+        "umbilical_direction": "decrease"
+      },
+      "uncertainty": "± convention not specified in accessible abstract",
+      "confounders": [
+        "culture conditions",
+        "vascular bed heterogeneity",
+        "not in vivo flux"
+      ],
+      "finding": "Cerebral endothelial cells can express biologically active BDNF; expression does not establish neuronal origin or net release into blood."
+    },
+    {
+      "id": "S2",
+      "citation": "Chacón-Fernández et al., J Biol Chem",
+      "date": "2016-05-06",
+      "doi": "10.1074/jbc.M116.720029",
+      "pmid": "27006395",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27006395/",
+      "additional_url": "https://orca.cardiff.ac.uk/id/eprint/88711/",
+      "access": "abstract and indexed PMC discussion; university archive landing page; direct PMC CAPTCHA",
+      "type": "primary culture and molecular localization",
+      "species": "human, rat, mouse cells",
+      "n": null,
+      "comparator": "species and cell conditions",
+      "measurement": "BDNF transcripts, protein, granule localization",
+      "unit": "percent of BDNF granules also containing PF4 (reported wording)",
+      "effect": {
+        "colocalization_percent_lower": 80,
+        "mouse_megakaryocyte_BDNF": "undetectable"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "species difference",
+        "detection limit",
+        "culture conditions",
+        "platelet uptake not quantified"
+      ],
+      "finding": "Megakaryocytes are a plausible biosynthetic source of platelet BDNF; mouse results cannot be directly generalized to humans."
+    },
+    {
+      "id": "S3",
+      "citation": "Le Blanc et al., Front Immunol",
+      "date": "2020-11-25",
+      "doi": "10.3389/fimmu.2020.575607",
+      "pmid": "33324399",
+      "url": "https://www.frontiersin.org/journals/immunology/articles/10.3389/fimmu.2020.575607/full",
+      "access": "publisher full text and PubMed abstract",
+      "type": "ex vivo comparative platelet activation and localization",
+      "species": "human",
+      "n": {
+        "localization": 10,
+        "independent_activation": 20
+      },
+      "comparator": "resting vs activated platelets",
+      "measurement": "ELISA, immunoblotting, localization; precursor and mature forms",
+      "unit": "fmol per 250 million platelets; molar ratios",
+      "effect": {
+        "platelet_proBDNF_mean": 21,
+        "reported_plus_minus": 13,
+        "platelet_pro_to_mature_ratio": 0.2,
+        "plasma_pro_to_mature_ratio": 10,
+        "activation_proBDNF": "no detected change",
+        "activation_mature": "release"
+      },
+      "uncertainty": "± convention not verified; no quantitative hard bound on precursor release",
+      "confounders": [
+        "immunoassay specificity",
+        "ex vivo activation",
+        "no mass spectrometric sequencing",
+        "declared industry relationships"
+      ],
+      "finding": "Precursor presence does not imply secretion; activation changes mature BDNF preferentially under tested conditions."
+    },
+    {
+      "id": "S4",
+      "citation": "Edman et al., Function",
+      "date": "2024-01-27",
+      "doi": "10.1093/function/zqae005",
+      "pmid": "38706964",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11065112/",
+      "access": "PMC full text methods/results; supplemental DOCX listed but not processed",
+      "type": "human exercise study and biopsy characterization, secondary samples from three projects",
+      "species": "human",
+      "n": {
+        "project1": 16,
+        "project2": 19,
+        "project3": 4,
+        "exercise_comparison": 16
+      },
+      "comparator": "exercise with saline vs lactate under supervised research; fiber type comparison",
+      "measurement": "isoform-specific ELISA, immunoblot, IHC, qPCR",
+      "unit": "pg/mg dry muscle; percent change; fold",
+      "effect": {
+        "muscle_proBDNF_range_pg_mg": [
+          40,
+          250
+        ],
+        "type_I_vs_II_fold_approx": 4,
+        "plasma_mature_change_percent_saline": 55,
+        "plasma_mature_change_percent_lactate": 115,
+        "between_trial_level_difference_percent": 35,
+        "plasma_pro_change_percent_range": [
+          18,
+          25
+        ],
+        "muscle_mature": "not detected by ELISA",
+        "muscle_pro_ELISA_change_percent_90min_approx": 20,
+        "muscle_pro_immunoblot": "no change detected",
+        "muscle_mRNA": "no change detected"
+      },
+      "uncertainty": "figure 4 means ± SEM n=16, no numerical SEM extracted; P<0.05 for mature contrast",
+      "confounders": [
+        "different assays disagree on temporal muscle change",
+        "secondary samples",
+        "source cleavage not traced",
+        "no independent feedback-free retention"
+      ],
+      "finding": "Muscle precursor expression is detectable, but mature protein was not detected in muscle; conversion into circulating mature protein is a hypothesis, not a measured pathway fraction."
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": {
+    "distinct_primary_reports": 4,
+    "independent_intervention_replications": 0,
+    "cohort_overlap": "not fully audited; separate laboratory groups; Edman uses secondary samples"
+  },
+  "dataset_access": {
+    "raw_human_analysis": false,
+    "processed_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "edman": "main text and listed supplement; individual source-resolved flux data not obtained",
+    "joint_whole_blood_flux": "not found in inspected reports"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "feedback_v",
+      "behavior",
+      "arousal_w",
+      "neuronal_source",
+      "endothelial_source",
+      "muscle_precursor",
+      "megakaryocyte",
+      "platelet_store",
+      "free_precursor",
+      "free_mature",
+      "cleavage",
+      "assay"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "behavior",
+        "sign": "+",
+        "evidence": "behavioral input, not molecular command",
+        "conditions": "task dependent"
+      },
+      {
+        "from": "behavior",
+        "to": "muscle_precursor",
+        "sign": "+",
+        "evidence": "S4 ELISA, immunoblot null",
+        "conditions": "exercise context"
+      },
+      {
+        "from": "endothelial_source",
+        "to": "free_mature",
+        "sign": "unknown",
+        "evidence": "S1 expression only",
+        "conditions": "net in vivo release unmeasured"
+      },
+      {
+        "from": "megakaryocyte",
+        "to": "platelet_store",
+        "sign": "+",
+        "evidence": "S2",
+        "conditions": "human and rat cultures; mouse negative"
+      },
+      {
+        "from": "platelet_store",
+        "to": "free_mature",
+        "sign": "+",
+        "evidence": "S3",
+        "conditions": "tested ex vivo activation"
+      },
+      {
+        "from": "platelet_store",
+        "to": "free_precursor",
+        "sign": "unknown",
+        "evidence": "S3 no detected release",
+        "conditions": "not universal zero"
+      },
+      {
+        "from": "muscle_precursor",
+        "to": "free_precursor",
+        "sign": "hypothesized positive",
+        "evidence": "S4",
+        "conditions": "source fraction not traced"
+      },
+      {
+        "from": "free_precursor",
+        "to": "cleavage",
+        "sign": "+",
+        "evidence": "known proteolysis, S4 background",
+        "conditions": "rate unknown"
+      },
+      {
+        "from": "cleavage",
+        "to": "free_mature",
+        "sign": "+",
+        "evidence": "stoichiometric model",
+        "conditions": "one mature-domain equivalent per precursor"
+      },
+      {
+        "from": "arousal_w",
+        "to": "behavior",
+        "sign": "unknown",
+        "evidence": "potential confounder",
+        "conditions": "not measured jointly"
+      },
+      {
+        "from": "free_mature",
+        "to": "assay",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "specificity and calibration required"
+      },
+      {
+        "from": "free_precursor",
+        "to": "assay",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "cross-reactivity possible"
+      }
+    ]
+  },
+  "state_model": {
+    "state": [
+      "p_free",
+      "m_free",
+      "platelet_bound_p",
+      "platelet_bound_m"
+    ],
+    "u": "voluntary behavior or intent; no established direct molecular actuation",
+    "v": "external feedback; not tested by sources",
+    "w": "arousal, platelet activation, hemodynamics, handling, clearance",
+    "theta": "source and loss kinetics, proteolysis, assay matrix",
+    "F": "dp/dt=S_p(u,v,w;theta)-C(p,w;theta)+R_p-L_p; dm/dt=S_m(u,v,w;theta)+C(p,w;theta)+R_m-L_m; dB_i/dt=I_i-R_i-D_i",
+    "H": "y=A(w;theta) x/V + epsilon; independently calibrated isoform molar quantities required",
+    "units": "mature-domain monomer equivalents/time for flux; never add raw pg values of unequal molecular masses"
+  },
+  "control_assessment": {
+    "observability": "isoform and matrix dependent",
+    "modulation": "behavior-mediated plasma changes in S4; not learned selective control",
+    "causal_effect": "lactate-vs-saline trial contrast, not direct cellular source attribution",
+    "selectivity": "unproven",
+    "bidirectionality": "unproven",
+    "retention_without_feedback": "not assessed",
+    "generalization": "limited by assay, species, samples and context"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0062",
+    "type": "conditional exact partial identification; application of elementary stoichiometric linear algebra, novelty not claimed",
+    "assumptions": [
+      "integrated or instantaneous flux corrected independently for storage, clearance, platelet exchange and all other pathways",
+      "S_p,S_m>=0 are gross external contributions; no unknown signed uptake",
+      "C>=0 unidirectional one-to-one cleavage in mature-domain molar equivalents",
+      "exact calibrated z_p,z_m"
+    ],
+    "equations": [
+      "z_p=S_p-C",
+      "z_m=S_m+C",
+      "S_p+S_m=z_p+z_m",
+      "max(0,-z_p)<=C<=z_m",
+      "S_m in [0,z_m-max(0,-z_p)]"
+    ],
+    "proof": "Substitute S_p=z_p+C and S_m=z_m-C. Nonnegativity is necessary and sufficient. Every real C in interval realizes the observations. Feasible iff z_m>=max(0,-z_p). Kernel direction (1,-1,1) preserves observations. If signed uptake is admitted without bounds, C may be arbitrarily large. Tissue source decomposition S_m=N+E is independently nonidentifiable if signatures coincide.",
+    "counterexample": {
+      "z_p": 2,
+      "z_m": 8,
+      "world_A": {
+        "S_p": 2,
+        "S_m": 8,
+        "C": 0
+      },
+      "world_B": {
+        "S_p": 10,
+        "S_m": 0,
+        "C": 8
+      },
+      "interpretation": "Identical corrected observations with all mature influx direct vs all mature influx from precursor conversion; neither world identifies neuron vs endothelium."
+    },
+    "aggregate_calculation": {
+      "platelet_vs_plasma_pro_mature_ratio_fold": 50,
+      "formula": "10/(1/5)",
+      "interpretation": "different pools, not a cellular lineage marker; approximate from S3 reported ratios"
+    },
+    "falsification": "Independently calibrated source-resolved tracer or orthogonal precursor-processing readout can exclude a feasible world; corrected flux outside nonnegative cone falsifies model assumptions. Validate simultaneous errors and distinguish uptake from production.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaustive integer observations p=-20..20,m=0..20; enumerate cleavage c=0..m and implied sources; compare analytical interval endpoints and cardinality",
+      "code": "const hist={};let feasible=0, completions=0, mismatch=0, unique=0, markerMismatch=0;for(let p=-20;p<=20;p++)for(let m=0;m<=20;m++){let cs=[];for(let c=0;c<=m;c++){let sp=p+c,sm=m-c;if(sp>=0&&sm>=0){cs.push(c);completions++;if(sp+sm!==p+m)markerMismatch++;}}let lo=Math.max(0,-p),hi=m;if(!cs.length){if(lo<=hi)mismatch++;continue;}feasible++;if(cs.length===1)unique++;if(cs[0]!==lo||cs.at(-1)!==hi||cs.length!==hi-lo+1)mismatch++;hist[cs.length]=(hist[cs.length]||0)+1;}return {feasible,completions,mismatch,unique,markerMismatch,hist};",
+      "result": {
+        "feasible": 651,
+        "completions": 6391,
+        "mismatch": 0,
+        "unique": 41,
+        "markerMismatch": 0,
+        "hist": {
+          "1": 41,
+          "2": 40,
+          "3": 39,
+          "4": 38,
+          "5": 37,
+          "6": 36,
+          "7": 35,
+          "8": 34,
+          "9": 33,
+          "10": 32,
+          "11": 31,
+          "12": 30,
+          "13": 29,
+          "14": 28,
+          "15": 27,
+          "16": 26,
+          "17": 25,
+          "18": 24,
+          "19": 23,
+          "20": 22,
+          "21": 21
+        }
+      },
+      "total_observation_pairs": 861,
+      "ambiguous_feasible": 610,
+      "interpretation": "synthetic exact integer test only, not independent proof or biological error rate"
+    }
+  },
+  "red_team": [
+    "Distinct cell types can synthesize identical protein; isoform or receptor response not lineage marker.",
+    "Net venous gradient mixes uptake, release, transport and storage; prior platelet subtraction only valid with matching bases and calibrated flow.",
+    "No simultaneous human molecular source marker, all fluxes and voluntary-control measurement.",
+    "Ex vivo effects cannot establish intact organism voluntary access.",
+    "Non-detection is not zero; assay cross-reactivity, study selection and publication bias unresolved.",
+    "No clinical protocol, no self-experiment; clinical interventions require expert supervision."
+  ],
+  "negative_null_findings": [
+    "S3 precursor release not detected despite mature release; no universal zero established.",
+    "S4 muscle mBDNF not detected, muscle mRNA and immunoblot time change null despite ELISA rise.",
+    "S2 mouse megakaryocyte BDNF not detected; species transfer unsafe.",
+    "No new independent learned molecular selectivity or feedback-free retention; no raw data.",
+    "F04d original whole-blood and endothelial-vs-neuronal joint calibration remains open."
+  ],
+  "new_frontier": "F04e",
+  "next_question": "Can published human isoform-specific kinetic or source-marker data jointly bound gross secretion, cleavage and uptake, and does any marker have independently validated specificity for neuronal vs endothelial source? Prioritize empirical calibration over further synthetic enumeration; consider assay validation and tissue-specific proteomics.",
+  "decisions": [
+    "Selected precursor processing as a distinct latent mechanism, extending F04c without claiming physiological identification.",
+    "Used nonnegative gross sources in restricted model; signed exchange separately flagged.",
+    "Preserved all earlier unresolved audit items."
+  ]
+}
