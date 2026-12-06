@@ -1,0 +1,351 @@
+{
+  "schema": "bkm.research.v1",
+  "run_id": "BKM-065",
+  "utc_slot": "2026-12-06T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-064",
+    "path": "BKM/runs/20261206T191121Z-BKM-064.json",
+    "commit": "ddb1b31f3b3f997a275a2f35984e17c4ad75d9ea",
+    "checkpoint_blob": "f96c5b6bd243a6cecb92495257c67fec184d961e"
+  },
+  "frontier": "F05a",
+  "question": "Return to controlled human learning: is a predeclared independent physiological outcome changed after feedback withdrawal with an active comparator, and can attrition or common arousal explain the contrast? Seek independent measurements and held-out retention data rather than another synthetic EV loop.",
+  "source_platforms": [
+    "PubMed",
+    "Wiley full text",
+    "Frontiers full text",
+    "University of Hamburg repository",
+    "OSF",
+    "ClinicalTrials.gov shell and registry mirrors"
+  ],
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Zhang et al., NeuroImage",
+      "date": "2023-11-10",
+      "doi": "10.1016/j.neuroimage.2023.120455",
+      "pmid": "37952779",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37952779/",
+      "access": "abstract",
+      "type": "randomized_human_double_blind",
+      "organism": "human",
+      "n_enrolled": 66,
+      "n_analyzed": 57,
+      "control": "feedback from control region, same interoceptive strategy",
+      "measurement": "left anterior insula BOLD, interoception and empathy measures",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Greater target activation versus control, no significant increase over training sessions; reported maintenance in a no-feedback transfer session. Association with interoceptive accuracy, not evidence of cardiac actuation.",
+      "confounders": [
+        "9 excluded from final analysis",
+        "hemodynamic proxy",
+        "transfer duration and group contrast details not extracted",
+        "strategy, expectation and arousal"
+      ],
+      "registration": {
+        "id": "NCT05260749",
+        "url": "https://clinicaltrials.gov/study/NCT05260749",
+        "access": "official page shell only; registry mirror https://ichgcp.net/clinical-trials-registry/NCT05260749 reports 3 arms, 99 actual in other registry mirror; paper 66 randomized, relationship unresolved; no assumption of missing 33 in paper"
+      }
+    },
+    {
+      "id": "S2",
+      "citation": "Grössinger et al., European Journal of Neuroscience",
+      "date": "2024-08-28",
+      "doi": "10.1111/ejn.16502",
+      "pmid": "39193617",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/ejn.16502",
+      "access": "full text methods/results",
+      "type": "double_blind_sham_controlled_human",
+      "organism": "human",
+      "n_enrolled": 41,
+      "n_analyzed": 39,
+      "groups": {
+        "explicit": 18,
+        "implicit": 11,
+        "sham": 10
+      },
+      "control": "sham feedback; additional real feedback group without explicit instruction",
+      "measurement": "ASL regional cerebral blood flow, localizer and three feedback runs",
+      "unit": "mL/(100 g min)",
+      "effect_size": {
+        "training_explicit_vs_sham_MD": 12.16,
+        "SE": 5.28,
+        "CI95": [
+          1.29,
+          23.02
+        ],
+        "p": 0.03,
+        "d": 0.91,
+        "localizer_explicit_vs_sham_means": [
+          71.4,
+          64.6
+        ],
+        "localizer_p": 0.24,
+        "training_means": [
+          73.7,
+          61.5
+        ],
+        "training_SD": [
+          14.9,
+          9.81
+        ],
+        "localizer_SD": [
+          14.8,
+          13
+        ],
+        "responders": [
+          11,
+          6,
+          3
+        ]
+      },
+      "uncertainty": "No paired covariance extracted; responder performance group contrasts null. No post-training transfer run in design.",
+      "confounders": [
+        "ASL arterial transit time",
+        "partial volume",
+        "baseline shifts",
+        "instruction and strategy",
+        "two magnetic labeling exclusions",
+        "Siemens employee coauthor"
+      ],
+      "dataset": "https://osf.io/3su9w/"
+    },
+    {
+      "id": "S3",
+      "citation": "Klöbl et al., Frontiers in Psychology",
+      "date": "2026-07-02",
+      "doi": "10.3389/fpsyg.2026.1743425",
+      "pmid": "42466050",
+      "url": "https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2026.1743425/full",
+      "access": "full text methods/results, some equations unavailable in rendering",
+      "type": "randomized_within_subject_single_blind_human",
+      "organism": "human",
+      "n_enrolled": 27,
+      "n_analyzed": 25,
+      "n_completed": 20,
+      "control": "within-subject opposite-direction combined amygdala/sgACC upregulation condition, not independent sham",
+      "measurement": "offline fMRI activation, online feedback, subjective success, POMS mood, immediate transfer",
+      "unit": "reported mediation model scale; not molecular or physiological units",
+      "effect_size": {
+        "sgACC_downregulation_mood_depression_indirect_estimate": -0.83,
+        "CI95": [
+          -1.5,
+          -0.28
+        ],
+        "p": 0.0016
+      },
+      "uncertainty": "No robust group-level brain activation/training change; transfer analysis did not reproduce main activation findings; mediation exploratory, not causal identification",
+      "confounders": [
+        "no independent parallel sham",
+        "expectation",
+        "common arousal",
+        "partial records",
+        "multiple testing",
+        "offline BOLD not ground truth"
+      ],
+      "dataset": "on request"
+    },
+    {
+      "id": "S4",
+      "citation": "van de Langenberg et al., Current Biology",
+      "date": "2026-10-01",
+      "issue_date": "2026-11-02",
+      "doi": "10.1016/j.cub.2026.09.015",
+      "pmid": "42822456",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42822456/",
+      "access": "indexed abstract and university dataset metadata; direct PubMed open CAPTCHA",
+      "type": "controlled_human_two_studies",
+      "organism": "human",
+      "n_total": 141,
+      "n_by_arm": null,
+      "control": "yoked non-contingent feedback in comparator group",
+      "measurement": "hippocampal fMRI activity, subfields, entorhinal comparison, movie-viewing event-boundary patterns",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "findings": "Greater hippocampal upregulation capacity with contingent feedback, not observed in entorhinal cortex; later regulation associated with movie-viewing pattern changes. Delayed no-feedback directed control not established by abstract.",
+      "confounders": [
+        "shared network coactivation",
+        "hemodynamic signal",
+        "different target sensitivity",
+        "correlational movie-viewing transfer",
+        "arm denominators not extracted"
+      ],
+      "dataset": "https://www.fdr.uni-hamburg.de/record/19238"
+    }
+  ],
+  "new_evidence_count": 4,
+  "independence": {
+    "distinct_reports": 4,
+    "cohort_overlap_not_fully_audited": true,
+    "independent_delayed_autonomic_replications": 0
+  },
+  "dataset_access": [
+    {
+      "id": "10.17605/OSF.IO/3SU9W",
+      "url": "https://osf.io/3su9w/",
+      "status": "public project metadata 1.4 GB, files not downloaded"
+    },
+    {
+      "id": "10.25592/uhhfdm.19238",
+      "url": "https://www.fdr.uni-hamburg.de/record/19238",
+      "status": "file inventory 1.3 TB, Analysis.zip 11.3 MB, not downloaded; access not tested for file contents"
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "u_intention",
+      "policy",
+      "neural_activity",
+      "arousal",
+      "regional_perfusion",
+      "measurement",
+      "v_feedback",
+      "subjective_success",
+      "mood"
+    ],
+    "edges": [
+      {
+        "from": "u_intention",
+        "to": "policy",
+        "sign": "contextual",
+        "evidence": "S1,S4",
+        "condition": "mental strategy"
+      },
+      {
+        "from": "policy",
+        "to": "neural_activity",
+        "sign": "contextual",
+        "evidence": "S1,S4",
+        "condition": "hemodynamic proxy only"
+      },
+      {
+        "from": "neural_activity",
+        "to": "regional_perfusion",
+        "sign": "contextual",
+        "evidence": "S2",
+        "condition": "neurovascular coupling hypothesis; not independent neural ground truth"
+      },
+      {
+        "from": "arousal",
+        "to": "regional_perfusion",
+        "sign": "unknown",
+        "evidence": "nuisance hypothesis",
+        "condition": "requires independent measurement"
+      },
+      {
+        "from": "regional_perfusion",
+        "to": "measurement",
+        "sign": "+",
+        "evidence": "S2",
+        "condition": "ASL calibration assumptions"
+      },
+      {
+        "from": "measurement",
+        "to": "v_feedback",
+        "sign": "+",
+        "evidence": "S1,S2,S4",
+        "condition": "contingent arm"
+      },
+      {
+        "from": "v_feedback",
+        "to": "policy",
+        "sign": "contextual",
+        "evidence": "S4",
+        "condition": "learning hypothesis, not new actuator"
+      },
+      {
+        "from": "v_feedback",
+        "to": "subjective_success",
+        "sign": "+",
+        "evidence": "S3",
+        "condition": "association"
+      },
+      {
+        "from": "subjective_success",
+        "to": "mood",
+        "sign": "contextual",
+        "evidence": "S3",
+        "condition": "mediation association, not causal"
+      }
+    ]
+  },
+  "state_model": {
+    "x": [
+      "neural target",
+      "regional perfusion",
+      "arousal",
+      "learned policy"
+    ],
+    "u": "voluntary intent/strategy",
+    "v": "external feedback; zero in transfer",
+    "w": "disturbances including arousal, motion, vascular state, time",
+    "theta": "unknown neurovascular and policy parameters",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local schematic: dn/dt=f(n,policy(u),w); dC/dt=-lambda*(C-C0)+k*n+h*w; dpolicy/dt=L(u,v,w)",
+    "measurement": "y=H(x)+epsilon; ASL y=C+epsilon_ASL; BOLD y=H_BOLD(n,C,w)+epsilon_BOLD; mood separately measured",
+    "status": "conceptual not fitted"
+  },
+  "control_assessment": {
+    "observability": "partial hemodynamic proxy; ASL absolute perfusion conditional",
+    "modulation": "controlled regional signal differences in S1 S2 S4",
+    "causal_effect": "limited to assigned feedback protocol where randomized; no proof of direct physiological actuator",
+    "selectivity": "S4 regional negative comparison not independent cellular control",
+    "bidirectionality": "not established; S3 no robust neural training",
+    "retention_without_feedback": "S1 same-session transfer reported; delayed independent physiological retention not established",
+    "generalization": "S4 movie viewing association; no causal generalization to autonomic or molecular endpoints"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0066",
+    "type": "aggregate_reanalysis_and_conditional_covariance_bound_known_math_application",
+    "assumptions": [
+      "same participants at localizer and training within each arm",
+      "independent arms",
+      "reported rounded means/SD treated as fixed marginal sample moments",
+      "no additional constraints on correlations; extremal covariance configurations need not fit other published summaries"
+    ],
+    "derivation": "D=(post1-pre1)-(post0-pre0). Var(Dhat)=sum_g (s_pre,g^2+s_post,g^2-2*r_g*s_pre,g*s_post,g)/n_g. Cauchy-Schwarz gives lower sum (s_post-s_pre)^2/n and upper sum (s_post+s_pre)^2/n, attained in marginal-moment-only model by affine paired samples with correlations ±1. Different significance in localizer and training is not an interaction test. Rounded D differs slightly from exact unpublished means.",
+    "calculation": {
+      "language": "JavaScript",
+      "code": "function audit(){const n=[18,10], pre=[71.4,64.6], post=[73.7,61.5], s0=[14.8,13], s1=[14.9,9.81];\nconst d=(post[0]-pre[0])-(post[1]-pre[1]);\nconst se=(r0,r1)=>Math.sqrt(n.reduce((sum,N,i)=>sum+(s0[i]**2+s1[i]**2-2*[r0,r1][i]*s0[i]*s1[i])/N,0));\nconst C=(n,k)=>{if(k<0||k>n)return 0;let x=1;for(let i=1;i<=k;i++)x=x*(n-i+1)/i;return x};\nconst prob=k=>C(14,k)*C(14,18-k)/C(28,18);\nconst fisher=Array.from({length:15},(_,k)=>prob(k)).filter(p=>p<=prob(11)+1e-12).reduce((a,b)=>a+b,0);\nreturn {delta_rounded:d,se_min:se(1,1),se_max:se(-1,-1),se_zero:se(0,0),ratio_min:d/se(-1,-1),ratio_max:d/se(1,1),fisher_two_sided:fisher,responder_difference:11/18-3/10};}",
+      "output": {
+        "delta_rounded": 5.3999999999999915,
+        "se_min": 1.0090418998017674,
+        "se_max": 10.051597385490528,
+        "se_zero": 7.143275703609499,
+        "ratio_min": 0.5372280437530145,
+        "ratio_max": 5.351611267144462,
+        "fisher_two_sided": 0.23646071700991608,
+        "responder_difference": 0.31111111111111117
+      },
+      "method": "direct calculation from published means/SDs and exact conditional hypergeometric two-sided probability for responder counts; exploratory, not raw participant reanalysis"
+    },
+    "falsification": "Obtain paired data, reproduce arm-specific changes and estimate covariance under actual design; test predeclared assignment-by-time contrast with appropriate model. If measured covariance and marginal moments are incompatible, audit units and sample membership.",
+    "limits": "No CI or p-value for change contrast claimed. Fisher test post hoc for binary responder definition; not a retained endpoint. ASL contrast is during feedback, not transfer. No clinical interpretation."
+  },
+  "red_team": [
+    "Neural BOLD and ASL hemodynamic proxies can share common arousal/vascular causes.",
+    "A positive during-feedback group contrast and nonsignificant baseline do not establish learning interaction.",
+    "Within-group significance or subjective benefit does not establish between-group physiological efficacy.",
+    "Missing outcomes/selection and multiple testing may distort effects; no equivalence claim from null.",
+    "Registry three-arm count differs from two-arm paper scope; reconciliation required.",
+    "No risky self-experiment; clinical protocols supervised only."
+  ],
+  "negative_null_findings": [
+    "S2 PSC group contrasts null; no post-training transfer run.",
+    "S3 no robust neural learning and transfer findings not replicated; mood association not causal.",
+    "S1 no significant across-session activation increase; 9/66 missing from final analysis.",
+    "S4 entorhinal comparison null; does not prove independent hippocampal selectivity.",
+    "No delayed independent autonomic endpoint or raw human analysis in this run."
+  ],
+  "new_frontier": "F05b",
+  "next_question": "Can a preregistered, independently measured physiological cue-response contrast survive first delayed no-feedback testing with matched strategy/rehearsal and active control? Prioritize paired data and covariance, avoid post-only vs baseline significance inference; seek actual autonomic endpoint beyond cerebral hemodynamic proxies.",
+  "decisions": [
+    "Return from EV measurement to controlled human learning; prioritize absolute perfusion and feedback-free transfer.",
+    "Use published aggregates for paired covariance sensitivity rather than arbitrary synthetic grid.",
+    "Do not count already archived Pamplona 2023 or dlPFC 2026 trials again.",
+    "No private data or full article text included."
+  ]
+}
