@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-060",
-  "last_path": "BKM/runs/20261206T151121Z-BKM-060.json",
-  "last_commit": "a7deb5851c2048beaba89485079c6ff0e6f8d5e3",
+  "last_run": "BKM-061",
+  "last_path": "BKM/runs/20261206T161121Z-BKM-061.json",
+  "last_commit": "c2fa24c43d22b4f824f45beec2e0ac66455e3833",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -268,9 +268,13 @@
     "10.1113/expphysiol.2009.048512",
     "10.1113/JP288409",
     "10.1113/JP289261",
-    "10.1152/jn.00068.2026"
+    "10.1152/jn.00068.2026",
+    "10.1006/cyto.2002.0892",
+    "10.1074/jbc.M116.720029",
+    "10.3389/fimmu.2020.575607",
+    "10.1093/function/zqae005"
   ],
-  "next_frontier": "F04d",
+  "next_frontier": "F04e",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -397,7 +401,9 @@
     "F04b: known exact B,M and total fractional loss rates at steady state still permit any J in [0,min(lambdaB B,lambdaP M)]. Source-specific enrichment inversion J=Q(f-ep)/(eb-ep) requires known distinct inflow enrichments and calibrated mass; no direct biological calibration or source-specific tracer experiment. 2500 synthetic configs, 26821 integer completions, zero algebraic mismatches.",
     "Preserve Liu n5 opposite CSF/plasma signs, prior cohort reuse, Roberts n10 gradient but model-based pathway shares, Ovod n41 plasma half-life ~3h (erratum PMID 29029683 not yet audited), Lyckenvik n12 albumin/NfL/GFAP dissociation, Dagum n39 reported and subset denominators/QC/financial interests, sleep-stage Aβ null in amyloid-negative. No new voluntary molecular intervention replication, no raw data or volume calibration; cluster/calendar question remains.",
     "F04c: Free BDNF net gradient confounds tissue exchange J with platelet release R. Joint same-basis free/bound flux identifies signed net exchange only under steady, conserved two-pool model; errors add, storage and platelet losses require independent bounds. 441 synthetic signed configurations, 3969 perturbations; no real calibration.",
-    "Preserve Rasmussen n8 estimate vs Tarassova n16 cerebral null, Thomas n12 sea-level gradient null despite doubled free BDNF and PF4 association, Carr n13 CSF mean +0.22 pg/mL but gradient p=.119 and 5 below quantification; exact sign test from 9/13 p=.26685 two-sided. No raw data; shared authors/cohort uncertainty; no learned molecular selectivity or retention."
+    "Preserve Rasmussen n8 estimate vs Tarassova n16 cerebral null, Thomas n12 sea-level gradient null despite doubled free BDNF and PF4 association, Carr n13 CSF mean +0.22 pg/mL but gradient p=.119 and 5 below quantification; exact sign test from 9/13 p=.26685 two-sided. No raw data; shared authors/cohort uncertainty; no learned molecular selectivity or retention.",
+    "F04d: isoform-resolved corrected gross source/cleavage model gives sharp C interval [max(0,-z_p),z_m] under nonnegative sources and one-to-one mature-domain molar accounting; signed uptake unbounded without independent constraints. Same isoform does not distinguish neuronal vs endothelial origin. 861 synthetic observation pairs, 651 feasible, 6391 completions, 0 mismatch. No empirical calibration.",
+    "Preserve Bayas endothelial culture expression and opposite HUVEC direction; Chacon-Fernandez human/rat megakaryocyte vs mouse null; Le Blanc n10+20 precursor release null, no sequencing, 50-fold pool ratio contrast not lineage marker; Edman n16 exercise and assay disagreement, no source tracing, supplement unprocessed. F04c joint whole-blood/flow question still open; no new learned selectivity or retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -654,17 +660,22 @@
     "19666694",
     "40221889",
     "41185418",
-    "42274457"
+    "42274457",
+    "12182839",
+    "27006395",
+    "33324399",
+    "38706964"
   ],
-  "next_question": "Can a supervised human behavioral-modulation study with matched whole-blood BDNF mass, platelet-specific content, hematocrit, blood flow and repeated timing estimate net nonvascular exchange independently of platelet release, and can a separate source marker distinguish endothelial from neuronal exchange? Prefer existing open data or published aggregate uncertainty; if unavailable record null.",
+  "next_question": "Can published human isoform-specific kinetic or source-marker data jointly bound gross secretion, cleavage and uptake, and does any marker have independently validated specificity for neuronal vs endothelial source? Prioritize empirical calibration over further synthetic enumeration; consider assay validation and tissue-specific proteomics.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "distinct_primary_reports": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0061",
-    "synthetic_configurations": 441,
-    "synthetic_noise_tests": 3969,
+    "mathematical_id": "BKM-M0062",
+    "synthetic_observation_pairs": 861,
+    "synthetic_feasible_pairs": 651,
+    "synthetic_completions": 6391,
     "processed_human_analysis": false,
     "aggregate_reanalysis": true,
     "raw_human_analysis": false
