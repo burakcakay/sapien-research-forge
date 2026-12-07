@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-069",
-  "last_path": "BKM/runs/20261207T001121Z-BKM-069.json",
-  "last_commit": "0caf884fbdeb7401cfa29a702b0925087118da1e",
+  "last_run": "BKM-070",
+  "last_path": "BKM/runs/20261207T011121Z-BKM-070.json",
+  "last_commit": "f537f04c011c3fc532d0e45d3b0248194c7bc105",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -303,9 +303,12 @@
     "10.3389/fnhum.2013.00638",
     "10.1111/psyp.14115",
     "10.1016/j.celrep.2021.109890",
-    "10.1002/hbm.70127"
+    "10.1002/hbm.70127",
+    "10.1038/s41598-017-04012-0",
+    "10.1038/s44271-026-00431-w",
+    "10.7554/eLife.29086"
   ],
-  "next_frontier": "F05f",
+  "next_frontier": "F05g",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -450,7 +453,9 @@
     "F05d: ternary signed/neutral cue model separates common effort and first lag; s>|a| necessary and sufficient for signed control in additive model. Nine ordered pairs in ten cue positions, rank 5, no physiological calibration; require participant-level joint bounds and delayed independent measures.",
     "Preserve Anil n15 responder overlap 2, exact exploratory McNemar p=.00635; order-dependent sham and no durable within-session change; Plymouth 7.88 GB dataset metadata only. Wang n19 training t2.168, pain contrast p=.641 and whole-brain FDR null. Cortese 2017 same data as 2016 companion; retention not intentional cue access. Berman target 1/4 runs. No raw human data.",
     "F05e: fixed 2A/2S six-order crossover yields pooled D=beta-k/4-lambda/2 under additive lag and cumulative history; transfer all exposed to both, no separate cumulative attribution. Use first-run and randomized dose/parallel transfer comparisons; no calibrated k/lambda.",
-    "Preserve Enz n44 beta/38 alpha, 11.2pp aggregate interaction contrast, tonic/burst and behavior null; Sampaio-Baptista 20/28, FA nonspecific and no data sharing consent; Zotev n18 F3/FTA positive, mixed-exposure transfer, differing practice task, OSF 3rnq4 inaccessible. No raw human data or delayed autonomic control proof."
+    "Preserve Enz n44 beta/38 alpha, 11.2pp aggregate interaction contrast, tonic/burst and behavior null; Sampaio-Baptista 20/28, FA nonspecific and no data sharing consent; Zotev n18 F3/FTA positive, mixed-exposure transfer, differing practice task, OSF 3rnq4 inaccessible. No raw human data or delayed autonomic control proof.",
+    "F05f: stationary two-state event incidence r=a(1-p)=bp is not onset hazard; incidence can increase while onset decreases. Preserve at-risk exposure and distinct onset/offset counts; conditional rectangular bounds; no calibrated event labels or human hazards.",
+    "Preserve Ossadtchi n18, rate trend p=.00016, duration/amplitude trend null, theta denominator, text/Fig8 p=.00203 vs .0203 discrepancy; Maaz n60 randomized plus external n32, nonspecific alpha/theta/SMR increase, OSF wevtz access failed; Shin count-matched timing p=.01, retained 52.4±1.5% and timing-matched count p=.075 in humans, association not intervention. No raw data or delayed selective control."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -742,17 +747,21 @@
     "24133436",
     "35652562",
     "34706229",
-    "39780508"
+    "39780508",
+    "28630468",
+    "41820645",
+    "29106374"
   ],
-  "next_question": "Can a public trial-level dataset with randomized feedback dose or parallel sham-only exposure, neutral cue and delayed no-feedback block provide a participant-level signed control certificate independent of carryover? Prioritize small tabular derivatives and separate tonic power from event dynamics.",
+  "next_question": "Can event-age-conditioned onset and offset hazards be estimated from trial-level public EEG/MEG with frozen threshold and exposure denominators, and separated from common time-on-task changes under randomized feedback and a delayed neutral-referenced no-feedback block?",
   "last_delta": {
     "new_dois": 3,
     "new_pmids": 3,
     "distinct_primary_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0070",
+    "mathematical_id": "BKM-M0071",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": true
+    "aggregate_reanalysis": false,
+    "synthetic_computation": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
