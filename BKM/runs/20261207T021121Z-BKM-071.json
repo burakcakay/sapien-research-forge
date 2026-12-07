@@ -1,0 +1,432 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-071",
+  "scheduled_slot_utc": "2026-12-07T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261207T011121Z-BKM-070.json",
+    "last_commit": "f537f04c011c3fc532d0e45d3b0248194c7bc105",
+    "checkpoint_blob": "19dbdce9bcb5a0581aa985ec95c425fdc3ba2d9b"
+  },
+  "frontier": "F05g",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "authors": "Bichsel et al.",
+      "date": "2021-04-12",
+      "doi": "10.1038/s41598-021-87031-2",
+      "pmid": "33846456",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8041890/",
+      "access": "indexed full-text results and PubMed metadata",
+      "type": "within-subject human intervention",
+      "species": "human, Parkinson disease",
+      "cohort": "C1",
+      "n": 8,
+      "n_enrolled": 10,
+      "comparator": "preceding rest and pre-training; independent sham not established in inspected sections",
+      "measurement": "subthalamic beta LFP relative power and motor pronosupination",
+      "unit": "relative percent; motor cycles",
+      "effect": {
+        "beta_model_change_percent_per_2min": -5.2,
+        "transfer_vs_pre_p": 0.0156,
+        "day2_motor_p": 0.0156
+      },
+      "uncertainty": {
+        "confidence_interval": null
+      },
+      "confounders": [
+        "two artifact exclusions",
+        "strategy and practice",
+        "small disease-specific cohort",
+        "day 2 motor endpoint not direct LFP retention"
+      ]
+    },
+    {
+      "id": "S2",
+      "authors": "Bichsel et al.",
+      "date": "2025-12-04",
+      "issue_date": "2026-02",
+      "doi": "10.1016/j.neucli.2025.103122",
+      "pmid": "41349333",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41349333/",
+      "access": "abstract",
+      "type": "secondary analysis of previous human cohort",
+      "species": "human, Parkinson disease",
+      "cohort": "C1",
+      "n": 8,
+      "comparator": "rest, downregulation, upregulation",
+      "measurement": "subthalamic LFP beta bursts >100 ms: duration, amplitude, prevalence",
+      "unit": "seconds; amplitude unit not extracted",
+      "effect": {
+        "direction": "shorter, lower amplitude, less prevalent during downregulation",
+        "numeric": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "same cohort as earlier report, not replication",
+        "duration threshold",
+        "amplitude-dependent detection",
+        "no age-specific randomized offset intervention"
+      ]
+    },
+    {
+      "id": "S3",
+      "authors": "Karvat et al.",
+      "date": "2020-02-14",
+      "doi": "10.1038/s42003-020-0801-z",
+      "pmid": "32060396",
+      "url": "https://www.nature.com/articles/s42003-020-0801-z",
+      "access": "indexed full-text methods/results/data availability and PubMed metadata",
+      "type": "animal controlled neurofeedback",
+      "species": "rat",
+      "cohort": "C2",
+      "n": 5,
+      "comparator": {
+        "trained": 3,
+        "replayed_reward": 2
+      },
+      "measurement": "motor cortex LFP beta power and rewarded burst count",
+      "unit": "count/session and relative power",
+      "effect": {
+        "reported_rho": 0.89,
+        "p": 5.9e-10,
+        "minimum_duration_ms": 70
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small animal n",
+        "repeated sessions not independent animals",
+        "movement strategy",
+        "98th percentile threshold updated over preceding 15 s",
+        "correlation not treatment effect"
+      ]
+    },
+    {
+      "id": "S4",
+      "authors": "Tinkhauser et al.",
+      "date": "2020-02-12",
+      "doi": "10.1523/JNEUROSCI.1975-19.2019",
+      "pmid": "31919131",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7044725/",
+      "access": "indexed full-text methods and results; direct PMC open CAPTCHA",
+      "type": "human within-subject event-conditioned motor task",
+      "species": "human, Parkinson disease",
+      "cohort": "C3",
+      "n": 15,
+      "comparator": "cue unrelated to recent bursts; median split within reference trials",
+      "measurement": "STN beta LFP burst rate and joystick peak velocity",
+      "unit": "bursts/s; subject-normalized peak velocity",
+      "effect": {
+        "low_rate_mean": 0.84,
+        "high_rate_mean": 2.09,
+        "rate_association_p": 0.002,
+        "peak_timing_near_s": 0.29,
+        "peak_timing_far_s": 0.88,
+        "peak_timing_p": 0.72,
+        "offset_timing_p": 0.25
+      },
+      "uncertainty": {
+        "low_rate_reported_plusminus": 0.054,
+        "high_rate_reported_plusminus": 0.051,
+        "dispersion_type": null,
+        "velocity_effect_size": null
+      },
+      "confounders": [
+        "median split",
+        "selected trials",
+        "100 ms minimum duration",
+        "not randomized manipulation of bursts",
+        "clinical population"
+      ]
+    },
+    {
+      "id": "S5",
+      "authors": "Cho and Choi",
+      "date": "2023-07-14",
+      "doi": "10.1088/1741-2552/acdffd",
+      "pmid": "37339619",
+      "url": "https://doi.org/10.1088/1741-2552/acdffd",
+      "access": "indexed publisher full-text methods/results and PubMed metadata",
+      "type": "synthetic detector benchmark and secondary animal LFP validation",
+      "species": "simulation and male mice",
+      "cohort": "C4",
+      "n": 8,
+      "comparator": "five detection algorithms; four human annotators using common criteria",
+      "measurement": "classification and temporal accuracy under changing SNR and event duration",
+      "unit": "algorithm-specific scores",
+      "effect": {
+        "direction": "classification depends on duration; temporal precision sensitive to noise",
+        "numeric": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "prior mouse recordings reused",
+        "human annotations not independent physiological ground truth",
+        "algorithm-specific thresholds",
+        "simulation dependence"
+      ]
+    },
+    {
+      "id": "S6",
+      "authors": "Chen et al.",
+      "date": "2023-04-21",
+      "issue_date": "2023-05-01",
+      "doi": "10.1016/j.jneumeth.2023.109865",
+      "pmid": "37086753",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10175206/",
+      "access": "indexed full-text methods/results and PubMed metadata",
+      "type": "detector simulation calibrated from in vivo rodent LFP",
+      "species": "rodent and simulation",
+      "cohort": "C5",
+      "n": null,
+      "comparator": "fixed 2 z versus individualized Youden threshold",
+      "measurement": "gamma burst detection ROC in surrogate data",
+      "unit": "percent and z score",
+      "effect": {
+        "fixed_threshold_z": 2,
+        "true_positive_range_percent": [
+          20,
+          80
+        ],
+        "individualized_threshold_z": [
+          0.61,
+          1.75
+        ],
+        "individualized_false_positive_range_percent": [
+          9,
+          25
+        ],
+        "individualized_true_positive_lower_percent": 65
+      },
+      "uncertainty": null,
+      "confounders": [
+        "synthetic truth derived from model",
+        "not actual human detector sensitivity",
+        "threshold selection and validation independence not established"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_unique_dois": 6,
+    "new_unique_pmids": 6,
+    "distinct_report_families": 5,
+    "independent_intervention_replications": 0,
+    "notes": "Five separate report families, with one known reused human cohort; animal validation data may be reused from external experiments. No claim of five independent human experiments.",
+    "public_data": [
+      {
+        "url": "https://github.com/jeelabKIST/Cho2022_BurstDetection",
+        "status": "repository listing inspected, no raw analysis"
+      },
+      {
+        "url": "https://gin.g-node.org/optophysiology/Neurofeedback",
+        "status": "publisher data availability link, not independently downloaded"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_strategy"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "z",
+        "type": "latent_event_state"
+      },
+      {
+        "id": "a",
+        "type": "event_age"
+      },
+      {
+        "id": "q",
+        "type": "latent_event_type"
+      },
+      {
+        "id": "m",
+        "type": "measured_amplitude"
+      },
+      {
+        "id": "d",
+        "type": "detector"
+      },
+      {
+        "id": "y",
+        "type": "reported_duration"
+      },
+      {
+        "id": "b",
+        "type": "motor_output"
+      },
+      {
+        "id": "w",
+        "type": "nuisance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "context_dependent",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "learning task"
+      },
+      {
+        "from": "u",
+        "to": "m",
+        "sign": "context_dependent",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "STN task; not isolated actuator"
+      },
+      {
+        "from": "q",
+        "to": "z",
+        "sign": "hypothetical",
+        "evidence": [],
+        "conditions": "synthetic mixture"
+      },
+      {
+        "from": "a",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "age-specific offset hypothesis"
+      },
+      {
+        "from": "m",
+        "to": "d",
+        "sign": "positive conditional",
+        "evidence": [
+          "S3",
+          "S5",
+          "S6"
+        ],
+        "conditions": "threshold detector"
+      },
+      {
+        "from": "d",
+        "to": "y",
+        "sign": "context_dependent",
+        "evidence": [
+          "S5",
+          "S6"
+        ],
+        "conditions": "classification and timing error"
+      },
+      {
+        "from": "z",
+        "to": "b",
+        "sign": "negative association",
+        "evidence": [
+          "S4"
+        ],
+        "conditions": "STN burst history and velocity; not causal edge verified"
+      },
+      {
+        "from": "w",
+        "to": "m",
+        "sign": "unknown",
+        "evidence": [
+          "S5",
+          "S6"
+        ],
+        "conditions": "noise, movement, arousal"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(p_j(a,t), m(t), learning state l(t))",
+    "measurement": "y=H(x)+epsilon; H includes frozen amplitude threshold, minimum observed duration and timestamp error; observed duration is not necessarily latent duration",
+    "dynamics": "partial_t p_j+partial_a p_j=-h_j(a,u,v,w;theta)p_j; boundary inflow p_j(0,t)=J_j(t,u,v,w); dm/dt=F_m(x,u,v,w;theta); dl/dt=F_l(x,u,v,w;theta)",
+    "u": "voluntary command or behavioral strategy",
+    "v": "external feedback",
+    "w": "movement, arousal, noise, latent type and context disturbances",
+    "units": "age seconds, hazards s^-1; mathematical witness uses per-interval probabilities"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0072",
+    "type": "conditional algebraic counterexample; known survivor selection and mixture arithmetic applied to BKM, not novel general theorem",
+    "assumptions": "Two latent event classes fast/slow; discrete follow-up interval; pre-landmark exposure changes class-specific survival; same within-class offset probability improvement delta; event classification perfect in witness.",
+    "derivation": "Let pi_g=P(fast|alive at landmark,g). Control class offset probabilities f,s with f>s. Intervention class probabilities f+delta,s+delta. Observed landmark risk contrast D=delta+(pi_1-pi_0)(f-s). Sign reverses iff (pi_0-pi_1)(f-s)>delta. At common landmark with assignment after eligibility, shared prehistory and randomized cue, class mixture equal in expectation, so initial short-horizon risk contrast identifies effect of that cue assignment in eligible events, not a pure physiological actuator. Later conditional hazards may reintroduce survivor selection.",
+    "witness": {
+      "result": [
+        {
+          "name": "control",
+          "survivors": [
+            80,
+            20
+          ],
+          "endings": [
+            64,
+            4
+          ],
+          "risk": 0.68
+        },
+        {
+          "name": "intervention",
+          "survivors": [
+            20,
+            80
+          ],
+          "endings": [
+            18,
+            24
+          ],
+          "risk": 0.42
+        }
+      ],
+      "contrast": -0.26000000000000006,
+      "landmark_randomized_contrast": 0.1,
+      "tested": 4356,
+      "reversals": 867,
+      "violations": 0
+    },
+    "code_language": "JavaScript",
+    "code": "function run(){\nconst arms=[{name:\"control\",survivors:[80,20],hazard:[.8,.2]},{name:\"intervention\",survivors:[20,80],hazard:[.9,.3]}];\nconst result=arms.map(a=>({name:a.name,survivors:a.survivors,endings:a.survivors.map((n,i)=>Math.round(n*a.hazard[i])),risk:a.survivors.reduce((s,n,i)=>s+n*a.hazard[i],0)/100}));\nlet tested=0,reversals=0,violations=0;\n// integer arithmetic: proportions and baseline hazards in tenths, uniform improvement 1/10.\nfor(let f=1;f<=8;f++)for(let s=0;s<f;s++)for(let m0=0;m0<=10;m0++)for(let m1=0;m1<=10;m1++){\n const d=(m1-m0)*(f-s)+10;\n const direct=m1*(f+1)+(10-m1)*(s+1)-m0*f-(10-m0)*s;\n tested++;if(d!==direct)violations++;if(d<0)reversals++;\n}\nreturn {result,contrast:result[1].risk-result[0].risk,landmark_randomized_contrast:.1,tested,reversals,violations};\n}",
+    "additional_measurement_limit": "With perfect labels for durations T>=d only, observed survival S_obs(a)=S(a)/S(d) for a>=d; arbitrary hidden mass below d yields same detected duration distribution. True incidence cannot be recovered without independent detection probability. If amplitude changes threshold crossings, even tail identification can fail.",
+    "test": "Pre-specify a common eligibility landmark and frozen independently calibrated detector, then randomize neutral vs termination cue after landmark in supervised research; compare fixed-horizon termination risk by assigned cue, participant-level clustered inference; delayed no-feedback replication and matched cue/effort control.",
+    "falsification": "Empirical equality of class mixture or independently bounded mixture imbalance below delta/(f-s) rules out this specific sign reversal mechanism; no detected assignment effect on audited fixed-horizon risk fails the prespecified control criterion; negative result does not prove impossibility.",
+    "limits": "No human raw data processed, latent types/hazards uncalibrated; no guarantee of assignment fidelity, detector validity, cue specificity or future generalization."
+  },
+  "control_axes": {
+    "measurability": "partial; algorithm and signal dependence",
+    "modulation": "human beta downregulation and animal learning supported",
+    "causal_effect": "task-level evidence; age-specific offset not identified",
+    "selective_control": "not established",
+    "bidirectional_control": "up/down difference reported, neutral-referenced independent bidirectionality not demonstrated",
+    "retention_without_feedback": "S1 immediate beta transfer, day-2 behavioral outcome only",
+    "generalization": "limited to clinical motor task; no general autonomic or molecular access"
+  },
+  "red_team": [
+    "Same Bichsel cohort counted once as cohort family; no replication claim",
+    "Animal studies and synthetic ROC cannot certify human physiology",
+    "Movement/arousal can alter amplitudes and event visibility; fixed threshold alone does not solve this",
+    "At-risk composition is affected by prior treatment; randomizing only before onset is insufficient for direct within-event effect",
+    "Small samples, correlated repeated measures, selective reporting and publication bias remain",
+    "No self-experiment, no clinical recommendations"
+  ],
+  "negative_null_findings": [
+    "Tinkhauser peak and end proximity contrasts p=.72 and .25; not equivalence",
+    "No new independently randomized age-conditioned offset control or delayed physiological retention",
+    "No raw public human EEG/MEG data processed; prior open-data questions remain",
+    "Fixed detector sensitivity cannot be presumed invariant from surrogate ROC"
+  ],
+  "next_frontier": "F05h",
+  "next_question": "Can an externally audited, frozen detector and randomized landmark cue identify a short-horizon offset effect among already active events, with missing short events and amplitude-only changes separately bounded, and can this effect transfer to delayed no-feedback tests?",
+  "decisions": [
+    "Prioritized survivor composition and detector calibration over more uncalibrated duration models",
+    "Included methodological animal sources as distinct reports but not human evidence; grouped known repeated cohort",
+    "Used exact finite arithmetic and constructive counterexample, not an estimate of biological effect"
+  ],
+  "sync_scope": "Only this append-only run and checkpoint on bkm-research-20261204; no main, release, merge or other project modification"
+}
