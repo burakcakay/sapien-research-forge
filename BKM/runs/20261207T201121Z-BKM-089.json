@@ -1,0 +1,306 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-089",
+  "scheduled_slot_utc": "2026-12-07T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-088",
+    "last_path": "BKM/runs/20261207T191121Z-BKM-088.json",
+    "last_commit": "67a7e8369546aab8092d46d601f5fd36ff45896e",
+    "checkpoint_blob": "2edf06a7961a41bdf9a03c4e2ec12368d071178d"
+  },
+  "frontier": "F05y",
+  "source_ledger": [
+    {
+      "doi": "10.1186/1744-9081-3-35",
+      "pmid": "17655749",
+      "date": "2007-07-26",
+      "authors": "Drechsler et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1988816/",
+      "access": "full text methods/results",
+      "type": "controlled_human_incomplete_randomization",
+      "species": "human",
+      "n": 30,
+      "control": "17 SCP training, 13 group therapy; incomplete allocation randomization",
+      "measurement": "SCP positive-negative differentiation",
+      "unit": "microvolt",
+      "effect": {
+        "posthoc_good_n": 8,
+        "mean_difference_good": 5.72,
+        "sd_good": 2.5,
+        "posthoc_poor_n": 9,
+        "mean_difference_poor": 0.034,
+        "sd_poor": 1.9
+      },
+      "uncertainty": null,
+      "confounders": [
+        "median split post hoc",
+        "allocation preferences",
+        "parent support",
+        "no independent neutral cue"
+      ],
+      "finding": "Negative modulation improved overall, but full-group differentiation did not improve; good-performer split is descriptive."
+    },
+    {
+      "doi": "10.3389/fnhum.2017.00135",
+      "pmid": "28408873",
+      "date": "2017-03-31",
+      "authors": "Strehl et al.",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2017.00135/full",
+      "access": "full text methods/results",
+      "type": "multicenter_randomized_human",
+      "species": "human",
+      "n": 150,
+      "control": "active EMG feedback; mITT 75 SCP and 69 EMG, completed all assessments 60 and 51",
+      "measurement": "SCP amplitude and polarity, feedback and transfer blocks",
+      "unit": "microvolt; eta squared",
+      "effect": {
+        "polarity_by_group_p_upper": 0.0001,
+        "eta_squared": 0.18,
+        "transfer_learner_percent_SCP": 53.7,
+        "transfer_learner_percent_EMG": 73.7,
+        "transfer_group_by_session": "not significant"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "terminal success reward in transfer block",
+        "learner defined by regression slope not signed ability",
+        "artifact exclusion",
+        "participants aware of intervention modality",
+        "no neutral randomized cue"
+      ],
+      "finding": "Correct group mean signs in feedback; transfer polarity and group contrasts not significant. No significant clinical correlation with regulation."
+    },
+    {
+      "doi": "10.1007/s10802-021-00858-1",
+      "pmid": "34478006",
+      "date": "2022-04",
+      "online": "2021-09-03",
+      "authors": "Hasslinger et al.",
+      "url": "https://link.springer.com/article/10.1007/s10802-021-00858-1",
+      "access": "full text methods/results; supplement link located, contents not extracted",
+      "type": "four_arm_randomized_human",
+      "species": "human",
+      "n": 202,
+      "control": "SCP, live Z-score, working memory training, treatment as usual",
+      "measurement": "SCP polarity relative to trial baseline during late transfer trials",
+      "unit": "microvolt; participant counts",
+      "effect": {
+        "scp_classification_denominator": 49,
+        "differentiated": 32,
+        "signed_learner": 13
+      },
+      "uncertainty": null,
+      "confounders": [
+        "terminal reward remained",
+        "first block excluded",
+        "possible muscle artifacts and sleepiness",
+        "no randomized neutral cue",
+        "no delayed signed physiological endpoint"
+      ],
+      "finding": "32 differentiated conditions, only 13 met both signs relative to baseline. No neurofeedback protocol outperformed working memory training on clinical outcomes."
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1186/1744-9081-3-35",
+      "claim": "Negative modulation improved overall, but full-group differentiation did not improve; good-performer split is descriptive."
+    },
+    {
+      "source": "10.3389/fnhum.2017.00135",
+      "claim": "Correct group mean signs in feedback; transfer polarity and group contrasts not significant. No significant clinical correlation with regulation."
+    },
+    {
+      "source": "10.1007/s10802-021-00858-1",
+      "claim": "32 differentiated conditions, only 13 met both signs relative to baseline. No neurofeedback protocol outperformed working memory training on clinical outcomes."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers",
+      "Springer Nature",
+      "BCI Competition II"
+    ],
+    "raw_human_analysis": false,
+    "published_aggregate_reanalysis": true,
+    "independent_repertoire_dataset": null,
+    "candidate": {
+      "url": "https://www.bbci.de/competition/ii/#datasetIa",
+      "status": "catalog only; Ia/Ib binary cue classification, no verified signed neutral delayed reward-free outcome; download terms not accepted",
+      "prior_candidate": "NEMAR nm000549 condition-day mapping unresolved; no new mapping obtained"
+    },
+    "hasslinger_raw": "restricted; available on request; no request sent"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_signed_cue"
+      },
+      {
+        "id": "v",
+        "type": "continuous_feedback"
+      },
+      {
+        "id": "r",
+        "type": "terminal_reward"
+      },
+      {
+        "id": "x",
+        "type": "cortical_state"
+      },
+      {
+        "id": "w",
+        "type": "arousal_EMG_EOG"
+      },
+      {
+        "id": "y",
+        "type": "SCP_proxy"
+      },
+      {
+        "id": "b",
+        "type": "shared_reference_offset"
+      },
+      {
+        "id": "L",
+        "type": "signed_label"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "task dependent",
+        "evidence": "group polarity contrast in Strehl feedback",
+        "condition": "not isolated at neuronal level"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": "Strehl feedback vs transfer results",
+        "condition": "not randomized independently"
+      },
+      {
+        "from": "r",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "terminal reward retained in transfer",
+        "condition": "possible subsequent-trial policy updating"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "Hasslinger artifact warning",
+        "condition": "not independently calibrated"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "EEG proxy",
+        "condition": "measurement model"
+      },
+      {
+        "from": "b",
+        "to": "L",
+        "sign": "threshold dependent",
+        "evidence": "mathematical model",
+        "condition": "shared offset assumed"
+      },
+      {
+        "from": "y",
+        "to": "L",
+        "sign": "threshold dependent",
+        "evidence": "Hasslinger signed classification",
+        "condition": "trial baseline not randomized neutral"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(cortical activation, learned policy, shared physiological drive)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); terminal reward is part of v for later trials",
+    "measurement": "y=H(x)+epsilon; observed signed condition means p_i,m_i relative to independently calibrated neutral offset b",
+    "u": "assigned signed/neutral cue distinct from actual mental action",
+    "v": "continuous and terminal feedback distinguished",
+    "w": "arousal, movement, EMG/EOG, reference drift",
+    "parameter_fit": null
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0090",
+    "type": "exact empirical signed-classification contrast range under a single shared bounded neutral offset; elementary interval arrangement, no originality claim",
+    "assumptions": "Fixed observed positive-cue means p_i and negative-cue means m_i, expressed on a common calibrated scale; unknown common neutral correction b in closed finite [l,h] shared by both arms and all individuals; margin t>0 fixed; no other error, or already accounted for in jointly calibrated deterministic means. Not a population CI, causal gain, or independently measured physiological neutral.",
+    "derivation": "Both signs at margin t require p_i-b>=t and b-m_i>=t, equivalently b in I_i=[m_i+t,p_i-t]; empty intervals never qualify. Let C_z(b)=sum_i 1{b in I_i}/n_z. Sharp range of empirical group contrast is min/max over b in [l,h] of C_1(b)-C_0(b). It is constant on each open cell between interval endpoints and may take a different value at closed endpoints. Evaluating all in-domain endpoints and one midpoint per consecutive pair is exact; sorting and grouped start/end sweep gives O(N log N) time. Every tested b is feasible under stated assumptions. Separate per-arm extrema can combine incompatible b and give looser bounds.",
+    "counterexample": "Control intervals [0,.5],[0,.5]; trained [0,.5],[0,2]; domain [0,2]. Shared contrast range [0,.5], while separate extrema give [-.5,1]. Also p=5,m=2 and p=1.5,m=-1.5 both have separation 3 but only latter has both signs at neutral b=0 with margin 1. These are synthetic examples.",
+    "falsification": "Independent reference calibration must support a shared offset across subjects and arms; separate or drifting offsets invalidate this shared bound. Add randomized neutral cue and repeated measures, preserve all assigned trials; independently audit EOG/EMG and terminal feedback. Do not infer latent target ability from signs alone.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "()=>{const range=(a,b,lo,hi)=>{const t=[...new Set([lo,hi,...a.flat(),...b.flat()].filter(x=>x>=lo&&x<=hi))].sort((x,y)=>x-y);const pts=t.concat(t.slice(1).map((x,i)=>(x+t[i])/2));const f=(arr,x)=>arr.filter(([l,r])=>l<=x&&x<=r).length/arr.length;const vals=pts.map(x=>f(b,x)-f(a,x));return [Math.min(...vals),Math.max(...vals)]};const intervals=[];for(let l=-2;l<=2;l++)for(let r=l;r<=2;r++)intervals.push([l,r]);let n=0,wrong=0;for(const a of intervals)for(const b of intervals)for(const c of intervals)for(const d of intervals){const A=[a,b],B=[c,d];const fast=range(A,B,-2,2);const slow=[];for(let j=-4;j<=4;j++){const x=j/2;slow.push((B.filter(([l,r])=>l<=x&&x<=r).length-A.filter(([l,r])=>l<=x&&x<=r).length)/2)}if(fast[0]!==Math.min(...slow)||fast[1]!==Math.max(...slow))wrong++;n++}const wilson=(k,n)=>{const z=1.95996398454,p=k/n,d=1+z*z/n,m=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return [m-h,m+h]};return {configs:n,mismatches:wrong,shared_example:range([[0,.5],[0,.5]],[[0,.5],[0,2]],0,2),hasslinger:{differentiated:32/49,signed:13/49,differentiation_not_signed:19/49,conditional_signed:13/32,wilson_signed: wilson(13,49),wilson_difference_only:wilson(19,49)}}}",
+      "output": {
+        "configs": 50625,
+        "mismatches": 0,
+        "shared_example": [
+          0,
+          0.5
+        ],
+        "hasslinger": {
+          "differentiated": 0.6530612244897959,
+          "signed": 0.2653061224489796,
+          "differentiation_not_signed": 0.3877551020408163,
+          "conditional_signed": 0.40625,
+          "wilson_signed": [
+            0.1621128213495764,
+            0.4026228897131039
+          ],
+          "wilson_difference_only": [
+            0.2642901171173597,
+            0.5275400055647916
+          ]
+        }
+      },
+      "method": "Exact endpoints and midpoints compared with independent half-integer grid for 50,625 four-interval configurations on integer endpoints; descriptive proportions and Wilson intervals calculated from published counts. Wilson intervals are nominal iid binomial descriptive intervals for the analyzed SCP group, not ITT, not causal, no calibrated misclassification."
+    }
+  },
+  "control_axes": {
+    "measurement": "direct scalp electrical potential proxy, not cell-specific control",
+    "modulation": "signed feedback polarity demonstrated in group means; heterogeneous baseline-relative signs in transfer",
+    "causal_effect": "randomized training comparisons but no independent signed neutral causal endpoint",
+    "selectivity": "unproven",
+    "bidirectional": "13/49 meet baseline-relative signs in late transfer blocks; not independently verified neutral or specific",
+    "retention_without_feedback": "not established: terminal reward and training-session context",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Ordinal differentiation is not two-sided regulation relative to independent neutral.",
+    "Terminal outcome reward carries information into later trials despite absence of continuous feedback.",
+    "First block exclusion limits pre-information assessment.",
+    "Drechsler split post hoc and incomplete randomization; no causal effect from subgroup.",
+    "SCP scalp potential can contain ocular/muscle artifacts and shared arousal.",
+    "Hasslinger n49 not all 202 and data restricted; no independent calibration, no new intervention replication of identical protocol.",
+    "Publication bias and multiplicity remain; null p-values not equivalence.",
+    "No clinical intervention or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Strehl transfer polarity/group differences not significant; transfer session-by-group null; no regulation-clinical correlation.",
+    "Drechsler overall polarity differentiation learning null despite negative shift improvement.",
+    "Hasslinger 19/49 differentiate but fail joint baseline-relative sign criterion (inferred nesting); 13/49 signed; no clinical superiority over working memory training.",
+    "No suitable delayed signed neutral raw dataset or NEMAR assignment mapping obtained."
+  ],
+  "next_frontier": "F05z",
+  "next_question": "Can a delayed, reward-free signed/neutral cue test with independently calibrated joint baseline offsets and EOG/EMG controls distinguish true two-sided physiological regulation from ordinal discrimination? Seek adult SCP or other EEG studies with available participant-level signed scores, not more uncalibrated synthetic extensions.",
+  "decisions": [
+    "Shift from hemodynamic measures to SCP scalp electrophysiology to address signed direction directly.",
+    "Use published counts rather than imply raw analysis; distinguish terminal reward from no feedback.",
+    "Shared offset exact bound is conditional and separate from finite-sample inference."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
