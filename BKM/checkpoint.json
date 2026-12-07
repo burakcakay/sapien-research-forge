@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-070",
-  "last_path": "BKM/runs/20261207T011121Z-BKM-070.json",
-  "last_commit": "f537f04c011c3fc532d0e45d3b0248194c7bc105",
+  "last_run": "BKM-071",
+  "last_path": "BKM/runs/20261207T021121Z-BKM-071.json",
+  "last_commit": "1612309e2a85c366a8f8c96f2a11f17ec2321f6a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -306,9 +306,15 @@
     "10.1002/hbm.70127",
     "10.1038/s41598-017-04012-0",
     "10.1038/s44271-026-00431-w",
-    "10.7554/eLife.29086"
+    "10.7554/eLife.29086",
+    "10.1038/s41598-021-87031-2",
+    "10.1016/j.neucli.2025.103122",
+    "10.1038/s42003-020-0801-z",
+    "10.1523/JNEUROSCI.1975-19.2019",
+    "10.1088/1741-2552/acdffd",
+    "10.1016/j.jneumeth.2023.109865"
   ],
-  "next_frontier": "F05g",
+  "next_frontier": "F05h",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -455,7 +461,9 @@
     "F05e: fixed 2A/2S six-order crossover yields pooled D=beta-k/4-lambda/2 under additive lag and cumulative history; transfer all exposed to both, no separate cumulative attribution. Use first-run and randomized dose/parallel transfer comparisons; no calibrated k/lambda.",
     "Preserve Enz n44 beta/38 alpha, 11.2pp aggregate interaction contrast, tonic/burst and behavior null; Sampaio-Baptista 20/28, FA nonspecific and no data sharing consent; Zotev n18 F3/FTA positive, mixed-exposure transfer, differing practice task, OSF 3rnq4 inaccessible. No raw human data or delayed autonomic control proof.",
     "F05f: stationary two-state event incidence r=a(1-p)=bp is not onset hazard; incidence can increase while onset decreases. Preserve at-risk exposure and distinct onset/offset counts; conditional rectangular bounds; no calibrated event labels or human hazards.",
-    "Preserve Ossadtchi n18, rate trend p=.00016, duration/amplitude trend null, theta denominator, text/Fig8 p=.00203 vs .0203 discrepancy; Maaz n60 randomized plus external n32, nonspecific alpha/theta/SMR increase, OSF wevtz access failed; Shin count-matched timing p=.01, retained 52.4±1.5% and timing-matched count p=.075 in humans, association not intervention. No raw data or delayed selective control."
+    "Preserve Ossadtchi n18, rate trend p=.00016, duration/amplitude trend null, theta denominator, text/Fig8 p=.00203 vs .0203 discrepancy; Maaz n60 randomized plus external n32, nonspecific alpha/theta/SMR increase, OSF wevtz access failed; Shin count-matched timing p=.01, retained 52.4±1.5% and timing-matched count p=.075 in humans, association not intervention. No raw data or delayed selective control.",
+    "F05g: landmark survivor composition can reverse offset risk contrast despite positive within-class cue effect; randomize after common eligibility, fixed-horizon endpoint, participant clustering; later hazard selection remains. Perfect minimum-duration detection identifies conditional tail only, not hidden short incidence; amplitude changes can break even tail identification.",
+    "Preserve Bichsel 2021/2026 same n8 cohort, immediate beta transfer and day2 motor-only outcome; Karvat 3+2 rats dynamic threshold and 70ms filter; Tinkhauser n15 timing null p=.72/.25 and rate association; Cho mouse n8 and annotation uncertainty; Chen synthetic ROC variable sensitivity. No human age-specific causal offset or raw data analysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -750,15 +758,21 @@
     "39780508",
     "28630468",
     "41820645",
-    "29106374"
+    "29106374",
+    "33846456",
+    "41349333",
+    "32060396",
+    "31919131",
+    "37339619",
+    "37086753"
   ],
-  "next_question": "Can event-age-conditioned onset and offset hazards be estimated from trial-level public EEG/MEG with frozen threshold and exposure denominators, and separated from common time-on-task changes under randomized feedback and a delayed neutral-referenced no-feedback block?",
+  "next_question": "Can an externally audited, frozen detector and randomized landmark cue identify a short-horizon offset effect among already active events, with missing short events and amplitude-only changes separately bounded, and can this effect transfer to delayed no-feedback tests?",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
-    "distinct_primary_reports": 3,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_report_families": 5,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0071",
+    "mathematical_id": "BKM-M0072",
     "raw_human_analysis": false,
     "aggregate_reanalysis": false,
     "synthetic_computation": true
