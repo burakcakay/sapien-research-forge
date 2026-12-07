@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-072",
-  "last_path": "BKM/runs/20261207T031121Z-BKM-072.json",
-  "last_commit": "105bb1e56739c898f0ec0640dc7b0f60902a0b0b",
+  "last_run": "BKM-073",
+  "last_path": "BKM/runs/20261207T041121Z-BKM-073.json",
+  "last_commit": "018ecbc2c585df2d9ead5fd759bb4e2314e3b5a2",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -316,9 +316,13 @@
     "10.1093/brain/awx010",
     "10.1523/jneurosci.1913-18.2018",
     "10.1016/j.neuroimage.2020.117222",
-    "10.1016/j.isci.2026.116034"
+    "10.1016/j.isci.2026.116034",
+    "10.1016/j.neuroimage.2026.121912",
+    "10.1088/1741-2560/14/1/016001",
+    "10.1152/jn.00125.2024",
+    "10.1162/IMAG.a.1258"
   ],
-  "next_frontier": "F05i",
+  "next_frontier": "F05j",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -469,7 +473,9 @@
     "F05g: landmark survivor composition can reverse offset risk contrast despite positive within-class cue effect; randomize after common eligibility, fixed-horizon endpoint, participant clustering; later hazard selection remains. Perfect minimum-duration detection identifies conditional tail only, not hidden short incidence; amplitude changes can break even tail identification.",
     "Preserve Bichsel 2021/2026 same n8 cohort, immediate beta transfer and day2 motor-only outcome; Karvat 3+2 rats dynamic threshold and 70ms filter; Tinkhauser n15 timing null p=.72/.25 and rate association; Cho mouse n8 and annotation uncertainty; Chen synthetic ROC variable sensitivity. No human age-specific causal offset or raw data analysis.",
     "F05h: under common eligibility, no pre-execution effects and exclusion outside true active execution set, ITT D=q*d, q=PPV*conditional residual survival. Independently calibrate detector and latency; no voluntary offset evidence.",
-    "Preserve Tinkhauser paired n8 long bursts 12.8 vs 16.9 per 200s, p=.035, responder-selected and previous cohorts; Holt n8/10 phase-dependent amplitude, single pulse and firing rate null; Hannah reused EEG and fixed-time TMS, EMG outcome; Oh n44 offline outcome-conditioned patterns. No raw data or physiological q calibration."
+    "Preserve Tinkhauser paired n8 long bursts 12.8 vs 16.9 per 200s, p=.035, responder-selected and previous cohorts; Holt n8/10 phase-dependent amplitude, single pulse and firing rate null; Hannah reused EEG and fixed-time TMS, EMG outcome; Oh n44 offline outcome-conditioned patterns. No raw data or physiological q calibration.",
+    "F05i: arm-specific binary detector misclassification yields sharp true-offset bounds; sign can remain unidentified despite positive measured contrast; calibration needed before dividing by opportunity q.",
+    "Preserve Jacques n108 post-treatment learner selection; Willett n3 invasive device-specific adaptive policies; Langford simulation sustained events misdetected; Maaz n90 incl 60 reused controls, 30 new downregulation, update rate null. No raw data, physiological bandwidth or voluntary offset certification."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -774,17 +780,21 @@
     "28334851",
     "30552179",
     "32768628",
-    "42305582"
+    "42305582",
+    "41962614",
+    "27900953",
+    "40408132",
+    "42232075"
   ],
-  "next_question": "Can prospective causal detection and independently timed actuation be calibrated from public data to bound q, distinguish latency-limited access from genuine absence of control, and separate amplitude masking from true offset?",
+  "next_question": "Can public electrophysiology datasets with paired independent reference annotations and prospective timestamps estimate arm-specific detector error and latency jointly, and can held-out calibration certify the sign of voluntary control rather than amplitude masking?",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "distinct_report_families": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0073",
+    "mathematical_id": "BKM-M0074",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": true,
+    "aggregate_reanalysis": false,
     "synthetic_computation": true
   },
   "seen_other_ids": [
