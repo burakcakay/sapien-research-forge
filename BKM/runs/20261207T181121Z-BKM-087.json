@@ -1,0 +1,387 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-087",
+  "scheduled_slot_utc": "2026-12-07T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-086",
+    "last_path": "BKM/runs/20261207T171121Z-BKM-086.json",
+    "last_commit": "afd1087471845e62aca5c0e73775c4d6f96683de",
+    "checkpoint_blob": "bab04b745d84c4546ce3c0eddcffc79f66c997b7"
+  },
+  "frontier": "F05w",
+  "source_ledger": [
+    {
+      "citation": "Young et al. 2017",
+      "date": "2017-04-14",
+      "doi": "10.1176/appi.ajp.2017.16060637",
+      "pmid": "28407727",
+      "url": "https://doi.org/10.1176/appi.ajp.2017.16060637",
+      "access": "PubMed abstract and publisher indexed methods/results; PMC direct open CAPTCHA",
+      "type": "randomized_human",
+      "population": "unmedicated adults with MDD",
+      "n": 36,
+      "arms": [
+        19,
+        17
+      ],
+      "analyzed": [
+        18,
+        15
+      ],
+      "comparator": "active intraparietal feedback",
+      "measurement": "amygdala BOLD and MADRS response >50% decrease at one week",
+      "unit": "BOLD relative signal; binary clinical response",
+      "effect": {
+        "response": [
+          12,
+          2
+        ],
+        "remission": [
+          6,
+          1
+        ],
+        "transfer_active_t_lower": 2.67,
+        "transfer_active_d_lower": 0.61
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "limits": [
+        "one withdrawal each arm, one control motion exclusion",
+        "clinical follow-up not same as delayed bidirectional physiological transfer",
+        "different cue contents and reward experience may matter",
+        "BOLD proxy, no causal mediator isolation"
+      ],
+      "registration": "NCT02079610"
+    },
+    {
+      "citation": "Mehler et al. 2018",
+      "date": "2018-06-23",
+      "doi": "10.1038/s41386-018-0126-5",
+      "pmid": "29967368",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6186421/",
+      "access": "indexed full methods/results in PMC and Nature, PubMed",
+      "type": "randomized_human",
+      "population": "medicated adults with depression",
+      "n": 43,
+      "arms": null,
+      "analyzed": [
+        16,
+        16
+      ],
+      "followup_n": 28,
+      "comparator": "higher visual ROI feedback",
+      "measurement": "ROI BOLD regulation t values, HDRS-17",
+      "unit": "t statistic; HDRS points",
+      "effect": {
+        "transfer_t": 1.404,
+        "transfer_p_fdr": 0.17,
+        "feedback_vs_transfer_t": 2.397,
+        "feedback_vs_transfer_p": 0.023,
+        "primary_HDRS_difference": -0.415,
+        "primary_ci": [
+          -4.847,
+          4.016
+        ],
+        "primary_p": 0.848,
+        "remission_completers": [
+          4,
+          8
+        ]
+      },
+      "uncertainty": {
+        "ci": [
+          -4.847,
+          4.016
+        ]
+      },
+      "limits": [
+        "no inactive/sham control",
+        "11 of 43 did not complete primary outcome",
+        "month consolidation with feedback, not delayed feedback-free test",
+        "home practice encouraged; ROI localizer varies",
+        "no transfer significance does not establish equivalence to zero"
+      ],
+      "registration": "NCT01544205"
+    },
+    {
+      "citation": "Tsuchiyagaito et al. 2023",
+      "date": "2023-01-11",
+      "doi": "10.1159/000528377",
+      "pmid": "36630946",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238612/",
+      "access": "PMC full manuscript methods/results, Table 2 and Figure 1 image inspected; data availability restricted",
+      "type": "randomized_human",
+      "population": "adults with MDD",
+      "n": 43,
+      "arms": [
+        22,
+        21
+      ],
+      "analyzed": [
+        20,
+        19
+      ],
+      "comparator": "artificial feedback matched probabilistically",
+      "measurement": "PCC-rTPJ gPPI connectivity and one-week RRS-B reliable change",
+      "unit": "gPPI estimate; questionnaire points; binary clinical response",
+      "effect": {
+        "target_interaction_F": 0.86,
+        "target_interaction_p": 0.46,
+        "rrs_interaction_F": 8.7,
+        "rrs_interaction_p": 0.005,
+        "rrs_interaction_p_fdr": 0.02,
+        "rrs_means_pre": [
+          12.85,
+          12.37
+        ],
+        "rrs_means_post": [
+          9.7,
+          11.84
+        ],
+        "reliable_change_threshold": 4.15,
+        "reliable_improvement": [
+          6,
+          0
+        ],
+        "reliable_deterioration": [
+          0,
+          0
+        ],
+        "reported_fisher_p": 0.02,
+        "followup_between_p_fdr": 0.08
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "limits": [
+        "2 per arm excluded for motion, none lost to follow-up",
+        "primary neural target null and no association with clinical change",
+        "exploratory RSC-rTPJ cannot identify mediator",
+        "no delayed neural transfer measurement; one week clinical outcome",
+        "no public participant data, available on request"
+      ],
+      "registration": "NCT04941066",
+      "figure_url": "https://cdn.ncbi.nlm.nih.gov/pmc/blobs/60fd/10238612/a3da2bd821e7/nihms-1875510-f0001.jpg"
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1176/appi.ajp.2017.16060637",
+      "claim": "One-week-separated training visits show upregulation/transfer BOLD contrasts; clinical response is a separate endpoint."
+    },
+    {
+      "source": "10.1038/s41386-018-0126-5",
+      "claim": "Target ROI activation with feedback does not establish transfer; transfer FDR p=.170 and feedback-vs-transfer p=.023; clinical contrast null."
+    },
+    {
+      "source": "10.1159/000528377",
+      "claim": "One-week clinical reliable improvement despite primary connectivity target null; clinical result not proof of intended neural control."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "publisher indexed content",
+      "CONSORT figure image"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "independent_repertoire_dataset": null,
+    "limit": "Tsuchiyagaito data restricted; Young PMC direct access blocked, indexed publisher methods/results accessible. No individual signed cue data obtained."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "Z",
+        "type": "randomized_training"
+      },
+      {
+        "id": "u",
+        "type": "cue_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "x",
+        "type": "neural_and_vascular_state"
+      },
+      {
+        "id": "a",
+        "type": "shared_arousal_expectancy"
+      },
+      {
+        "id": "y",
+        "type": "BOLD_proxy"
+      },
+      {
+        "id": "b",
+        "type": "clinical_response"
+      },
+      {
+        "id": "m",
+        "type": "motion_and_observation_selection"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Z",
+        "to": "v",
+        "sign": "design",
+        "evidence": "RCT allocation",
+        "conditions": "training"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "10.1176/appi.ajp.2017.16060637",
+        "conditions": "positive memory task"
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "alternative mechanism",
+        "conditions": "arousal/expectation"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "hemodynamic proxy",
+        "conditions": "MRI"
+      },
+      {
+        "from": "x",
+        "to": "b",
+        "sign": "unidentified",
+        "evidence": "10.1159/000528377",
+        "conditions": "primary mediator null"
+      },
+      {
+        "from": "a",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "alternative mechanism",
+        "conditions": "clinical"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "10.1159/000528377",
+        "conditions": "motion censoring"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural activity, vascular state, learned policy, shared drive)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; clinical response is a different readout",
+    "input_u": "intent/cue",
+    "input_v": "feedback",
+    "disturbance_w": "motion, arousal, respiration, context",
+    "fit": null
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0088",
+    "type": "sharp partial-identification result for set-valued labels; standard transport/min-cut extension, no originality claim",
+    "states": "R={empty,up,down,both}; observed label L is nonempty subset of R containing true repertoire; missing label is R",
+    "assumptions": "Known population label marginals p,q under random assignment; correct joint label coverage, arbitrary cross-world coupling and arbitrary latent true state conditional on label pair; no further shared constraints. Not sample-confidence bounds.",
+    "definition": "For event E on repertoire pairs, E_possible={(L,M): exists a in L,b in M with E(a,b)}; E_forced={(L,M): every a in L,b in M satisfies E(a,b)}.",
+    "derivation": "For fixed label coupling, lower event mass equals mass of forced edges and upper equals mass of possible edges: select any witnessing latent pair independently per label pair. Optimize over couplings. For any bipartite relation H, U(H)=1-max_S[p(S)-q(N_H(S))] by max-flow/min-cut; complete unmatched mass arbitrarily. Sharp bounds [1-U((E^c)_possible), U(E_possible)]. Works for gain (strict inclusion), loss (not inclusion), or their combinations. Full unknown label can avoid strict gain for every opposite label, widening bounds. If uncertainty intervals on p,q are jointly valid, minimize/maximize these extrema over that set; no sampling confidence set calculated here.",
+    "falsification": "A feasible coupling outside bound falsifies solver or assumptions. Independent classification audit must validate simultaneous coverage; unknown labels not treated as negative. Additional restrictions on latent states invalidate sharpness, not necessarily outer bounds.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "const labels=[1,2,4,8,15], perms=[[0,1,2],[0,2,1],[1,0,2],[1,2,0],[2,0,1],[2,1,0]];const E=(a,b)=>a!==b&&(a&b)===a;function possible(l,r,ev){for(let a=0;a<4;a++)for(let b=0;b<4;b++)if((l>>a&1)&&(r>>b&1)&&ev(a,b))return true;return false}function maxMatch(g){let deficit=0;for(let s=0;s<8;s++){let n=0,k=0;for(let i=0;i<3;i++)if(s>>i&1){k++;for(let j=0;j<3;j++)if(g[i][j])n|=1<<j}let count=0;for(let j=0;j<3;j++)count+=n>>j&1;deficit=Math.max(deficit,k-count)}return 3-deficit}let n=0,bad=0;for(let a of labels)for(let b of labels)for(let c of labels)for(let d of labels)for(let e of labels)for(let f of labels){let L=[a,b,c],R=[d,e,f],yes=L.map(l=>R.map(r=>possible(l,r,E))),no=L.map(l=>R.map(r=>possible(l,r,(a,b)=>!E(a,b))));let lo=3-maxMatch(no),hi=maxMatch(yes);let low=Math.min(...perms.map(p=>p.reduce((s,j,i)=>s+Number(!no[i][j]),0))),high=Math.max(...perms.map(p=>p.reduce((s,j,i)=>s+Number(yes[i][j]),0)));n++;bad+=Number(lo!==low||hi!==high)};\nconsole.log({n,bad});\nconst trials=[[\"Tsuchiyagaito\",22,20,6,21,19,0],[\"Young\",19,18,12,17,15,2]]; const out=trials.map(([id,n1,o1,s1,n0,o0,s0])=>{const ds=[];for(let a=0;a<=n1-o1;a++)for(let b=0;b<=n0-o0;b++)ds.push((s1+a)/n1-(s0+b)/n0);return {id,complete:s1/o1-s0/o0,lower:Math.min(...ds),upper:Math.max(...ds),completions:ds.length,flip_budget_to_erase:Array.from({length:s1+o0-s0+1},(_,k)=>k).find(k=>Array.from({length:k+1},(_,i)=>i).some(i=>i<=s1&&k-i<=o0-s0&&(s1-i)/n1-(s0+n0-o0+k-i)/n0<=0))}});\nconsole.log(out);",
+      "output": {
+        "verification": {
+          "n": 15625,
+          "bad": 0
+        },
+        "clinical": [
+          {
+            "id": "Tsuchiyagaito",
+            "complete": 0.3,
+            "lower": 0.17748917748917747,
+            "upper": 0.36363636363636365,
+            "completions": 9,
+            "flip_budget_to_erase": 4
+          },
+          {
+            "id": "Young",
+            "complete": 0.5333333333333333,
+            "lower": 0.3962848297213622,
+            "upper": 0.56656346749226,
+            "completions": 6,
+            "flip_budget_to_erase": 7
+          }
+        ]
+      },
+      "method": "All 5^6 label configurations of three equally weighted labels per arm, 6 permutations checked against subset-cut formula; binary clinical missing outcomes enumerated exactly."
+    },
+    "clinical_aggregate_reanalysis": {
+      "formula": "For binary outcome, n_z assigned, o_z observed, s_z observed successes: contrast in [s1/n1-(s0+n0-o0)/n0, (s1+n1-o1)/n1-s0/n0]. Attain endpoints by adversarial binary completions. Descriptive assigned-arm contrasts only; not statistical confidence intervals or cross-world individual effects.",
+      "results": [
+        {
+          "id": "Tsuchiyagaito",
+          "complete": 0.3,
+          "lower": 0.17748917748917747,
+          "upper": 0.36363636363636365,
+          "completions": 9,
+          "flip_budget_to_erase": 4
+        },
+        {
+          "id": "Young",
+          "complete": 0.5333333333333333,
+          "lower": 0.3962848297213622,
+          "upper": 0.56656346749226,
+          "completions": 6,
+          "flip_budget_to_erase": 7
+        }
+      ],
+      "warning": "Clinical outcomes used only to test attrition accounting on actual rosters; not physiological gain certificates. Flip budget is hypothetical minimum extra adversarial observed-label errors after worst missing completion; not measured classification error."
+    }
+  },
+  "control_axes": {
+    "measurement": "BOLD proxy",
+    "modulation": "Young positive, Mehler transfer null",
+    "causal_effect": "assignment-level clinical results, not mediator",
+    "selectivity": "unidentified",
+    "bidirectional": "no new same-person matched-neutral evidence",
+    "retention_without_feedback": "no new delayed signed repertoire dataset",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Clinical endpoint cannot substitute for physiological repertoire.",
+    "Complete-case selection due to motion may bias arm contrasts; missingness bounds do not address sampling or adaptive randomization.",
+    "No verified joint label calibration or raw trial data; all set-valued theorem assumptions conditional.",
+    "Target connectivity null is not evidence of exact absence; exploratory alternate connection may reflect multiplicity.",
+    "BOLD and shared arousal/vascular changes do not isolate neural mechanism; publication bias not quantified.",
+    "No personal health data, no clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Mehler no-feedback transfer pFDR=.170 and primary clinical p=.848; 11 incomplete.",
+    "Tsuchiyagaito primary neural interaction p=.46; target-clinical association null; follow-up simple between-group contrast FDR p=.08.",
+    "No raw human data; no new physiological bidirectional control or retained repertoire certificate."
+  ],
+  "next_frontier": "F05x",
+  "next_question": "Can an open, randomized physiological transfer study supply participant-level joint signed and neutral cue labels plus simultaneous calibration sets, and can their sampling uncertainty be propagated through the label-space transport bounds? Prioritize physiological outcomes and avoid substituting clinical response for repertoire.",
+  "decisions": [
+    "Use real binary clinical outcome rosters solely as attrition sensitivity examples because joint signed physiology data unavailable.",
+    "Use set-valued labels rather than treating missing outcomes as failures.",
+    "Separate independent cohorts from identical protocol replication; no new identical intervention replication."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
