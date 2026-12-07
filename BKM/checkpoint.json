@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-085",
-  "last_path": "BKM/runs/20261207T161121Z-BKM-085.json",
-  "last_commit": "7a1c7cec9ef5fb62db0fb8da3bb7a4107f89ac4a",
+  "last_run": "BKM-086",
+  "last_path": "BKM/runs/20261207T171121Z-BKM-086.json",
+  "last_commit": "afd1087471845e62aca5c0e73775c4d6f96683de",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -366,9 +366,12 @@
     "10.1177/0271678X16646124",
     "10.3390/s24082630",
     "10.1364/BOE.8.004987",
-    "10.1016/j.neuroimage.2019.03.016"
+    "10.1016/j.neuroimage.2019.03.016",
+    "10.1371/journal.pone.0024522",
+    "10.3389/fnbeh.2014.00299",
+    "10.1038/s41398-023-02467-6"
   ],
-  "next_frontier": "F05v",
+  "next_frontier": "F05w",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -544,7 +547,9 @@
     "F05t: exact forward/backward interval projection for recovered mixture s=w+z and independent delayed readout y3=w+z_prev+e; DC contrast zero leaves constant aligned target unidentified even noiseless. Requires exact mixture, calibrated transfer, joint rectangular bounds and independent absolute anchor. Backward smoothing is offline; no human calibration.",
     "Preserve Birn 25 enrolled/24 connectivity matrix, removed-variance ICC .48-.81/.37-.69 and connectivity ICC decline; Kassinopoulos and Miedema abstract only, n unknown; Bolt 13 CO2 comparison, overlapping cohorts and residual alternatives; Gorgolewski ds001168 descriptor n22, S3 DNS failure. No raw human analysis or new selective intervention replication.",
     "F05u: exact sustained contrast interval under calibrated common L-Lipschitz offset, bounded errors and positive constant gain; all same-type checks and cross-type interval intersection sufficient via cone envelope. No anchor or arbitrary session offset leaves gauge even with nonzero DC gain. Missing rows weaken certificate; independent target-null reference and joint calibration absent.",
-    "Preserve Dolui paired n436 PC vs ASL 8.06 mean difference, r=.59 individual calibration negative; Fletcher 52 duration/15 repeat-day, MDC sex-specific, not drift bound; Giacalone n88 short repeat; Yang n15 absolute vs task-change reliability reversal. Figshare metadata only, DOI open failed. No raw human analysis or intervention replication."
+    "Preserve Dolui paired n436 PC vs ASL 8.06 mean difference, r=.59 individual calibration negative; Fletcher 52 duration/15 repeat-day, MDC sex-specific, not drift bound; Giacalone n88 short repeat; Yang n15 absolute vs task-change reliability reversal. Figshare metadata only, DOI open failed. No raw human analysis or intervention replication.",
+    "F05v: set-valued potential repertoire strict gain and any loss sharp bounds via subset max-flow cuts; all-assigned joint signed cue classification and calibrated measurement required. No-loss feasible iff Hall inequalities; no proof from mean gains.",
+    "Preserve Zotev n28 transfer t=2.47 and whole-brain FDR null; Paret n32 right ROI interaction p=.522/outlier sensitivity; Zhao n25 completers, n19 day30 d=.986 p=.047, attrition and clinical null. NDA 10.15154/1527951 catalog only, no individual data or drift calibration."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -899,14 +904,17 @@
     "27142868",
     "38676247",
     "29188096",
-    "30894335"
+    "30894335",
+    "21931738",
+    "25278851",
+    "37230984"
   ],
-  "next_question": "Can independently target-null, bracketing references calibrate the offset drift envelope at subject/session level, and can a genuine voluntary target contrast survive drift transport, gain uncertainty and missingness without conditioning on responders? If no empirical calibration is available, pivot to randomized transfer trials with explicit negative/neutral cues rather than further synthetic decoder optimization.",
+  "next_question": "Can an accessible randomized delayed-transfer dataset provide same-person signed cue and matched-neutral scores, all-assigned rosters and independently calibrated classification errors, so that set-valued repertoire gain/loss bounds can be estimated with joint sampling and missingness uncertainty? If unavailable, quantify how much missingness alone destroys a positive gain certificate using a real trial roster and prespecified bounded outcome, not synthetic sensor tuning.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0086",
+    "mathematical_id": "BKM-M0087",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
