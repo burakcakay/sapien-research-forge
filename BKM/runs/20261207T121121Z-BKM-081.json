@@ -1,0 +1,429 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-081",
+  "scheduled_slot_utc": "2026-12-07T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-080",
+    "last_path": "BKM/runs/20261207T111121Z-BKM-080.json",
+    "last_commit": "bf0ce690eb90bca91a06fdacee8a7b3ef057524a",
+    "checkpoint_blob": "2db9c298eb6bebf72f3d03edfefa385e36f07507"
+  },
+  "frontier": "F05q",
+  "source_ledger": [
+    {
+      "authors": "Godet et al.",
+      "title": "Subjective feeling of control during fNIRS-based neurofeedback targeting the DL-PFC is related to neural activation determined with short-channel correction",
+      "date": "2023-08-16",
+      "doi": "10.1371/journal.pone.0290005",
+      "pmid": "37585456",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0290005",
+      "access": "publisher full text, methods/results",
+      "study_type": "uncontrolled human within-session neurofeedback pilot",
+      "species": "human",
+      "n": 30,
+      "control": "rest comparison; no sham/control arm; paired offline processing variants",
+      "measurement": "at least one of four target fNIRS channels significantly activated (HbO2/HbR GLM); participant count",
+      "unit": "participants; fraction",
+      "effect": {
+        "narrow_all_trials": [
+          2,
+          12
+        ],
+        "narrow_best10": [
+          18,
+          13
+        ],
+        "narrow_best10_paired": {
+          "both": 10,
+          "uncorrected_only": 8,
+          "corrected_only": 3,
+          "neither": 9
+        },
+        "broad_all_trials": [
+          12,
+          16
+        ],
+        "broad_best10": [
+          25,
+          21
+        ],
+        "broad_best10_paired": {
+          "both": 18,
+          "uncorrected_only": 7,
+          "corrected_only": 3,
+          "neither": 2
+        },
+        "order": "without, with short-channel correction"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "outcome-dependent best-trial selection",
+        "no sham arm",
+        "filter dependence",
+        "superficial/systemic hemodynamics; short channel not verified target-null",
+        "one session"
+      ],
+      "data_url": "https://doi.org/10.57745/XOAXC6",
+      "data_access": "publisher reports raw data and channel statistics; DOI and attempted Dataverse landing/API inaccessible via web; not downloaded"
+    },
+    {
+      "authors": "Mucarquer et al.",
+      "title": "Improving EEG Muscle Artifact Removal With an EMG Array",
+      "date": "2019-05-01",
+      "issue_date": "2020-03",
+      "doi": "10.1109/tim.2019.2906967",
+      "pmid": "32205896",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7088455/",
+      "access": "PMC author manuscript full text methods/results",
+      "study_type": "hybrid real/simulated signal-processing benchmark",
+      "species": "human recordings and synthetic signals",
+      "n": null,
+      "n_detail": "EEG from 2 people; EMG from 1 person; overlap unspecified; not independent intervention sample",
+      "control": "EEG denoising without EMG reference and varying simulated EMG channel counts",
+      "measurement": "artifact removal and EEG reconstruction, simulated mixing; EMG reference count",
+      "unit": "channels; SNR dB",
+      "effect": {
+        "reported_improvement_range_channels": [
+          2,
+          16
+        ],
+        "no_significant_additional_improvement_up_to": 128
+      },
+      "uncertainty": null,
+      "confounders": [
+        "assumed linear instantaneous mixing",
+        "real EEG manually cleaned not absolute ground truth",
+        "synthetic mixtures",
+        "reused windows",
+        "artifact reference target exclusion assumed"
+      ],
+      "data_access": "source EEG described as BNCI Horizon 2020; no raw data downloaded"
+    },
+    {
+      "authors": "Wu et al.",
+      "title": "Suppressing Systemic Interference in fNIRS Monitoring of the Hemodynamic Cortical Response to Motor Execution and Imagery",
+      "date": "2018-03-05",
+      "doi": "10.3389/fnhum.2018.00085",
+      "pmid": "29556184",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2018.00085/full",
+      "access": "publisher full text methods/results",
+      "study_type": "human within-subject motor execution and imagery study, preprocessing comparison",
+      "species": "human",
+      "n": 16,
+      "control": "right/left execution and imagery; rest, counterbalanced sessions; no independent sham intervention",
+      "measurement": "31-channel fNIRS HbO2/HbR/HbT, GLM beta and channel t statistics",
+      "unit": "normalized concentration Z score, dimensionless t",
+      "effect": {
+        "reported_t_threshold_execution": 2.27,
+        "reported_t_threshold_imagery": 1.81,
+        "df": 15,
+        "task_unrelated_channel_abs_correlation_cutoff": 0.2
+      },
+      "uncertainty": null,
+      "confounders": [
+        "task-derived regressor not independently target-null",
+        "zero-phase offline filtering",
+        "systemic oscillations overlap task frequency",
+        "unknown optical path length; standardization changes units",
+        "no independent concurrent ground truth"
+      ],
+      "data_access": "no raw signals acquired in this run"
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1371/journal.pone.0290005",
+      "claim": "Correction effect reverses sign with all versus selected trials in narrow band; paired reclassification supports measurement sensitivity, not ground truth or training efficacy."
+    },
+    {
+      "source": "10.1109/tim.2019.2906967",
+      "claim": "Extra EMG references can improve synthetic/semisynthetic reconstruction with diminishing gains, but model-based ground truth does not certify nuisance coverage in humans."
+    },
+    {
+      "source": "10.3389/fnhum.2018.00085",
+      "claim": "Systemic oscillations overlap task frequencies; internally chosen low-task-correlation regressors do not independently certify target exclusion."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "PLOS One",
+      "Frontiers",
+      "Dataverse DOI/API attempted"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "trial_level_data": false,
+    "limitations": "Godet dataset DOI reported by paper, inaccessible on attempted web routes; published paired counts reanalyzed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_intention"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "x",
+        "type": "target_neural_state"
+      },
+      {
+        "id": "w",
+        "type": "systemic_or_muscular_drive"
+      },
+      {
+        "id": "y",
+        "type": "mixed_target_proxy"
+      },
+      {
+        "id": "n",
+        "type": "reference_channel"
+      },
+      {
+        "id": "R",
+        "type": "estimated_corrected_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "task contrast, not pathway identification",
+        "conditions": "imagery or feedback task"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "unknown",
+        "evidence": "alternative pathway",
+        "conditions": "effort/arousal/movement"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "feedback design",
+        "conditions": "closed loop"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement dependent",
+        "evidence": "10.1371/journal.pone.0290005",
+        "conditions": "neurovascular proxy"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [
+          "10.1371/journal.pone.0290005",
+          "10.1109/tim.2019.2906967",
+          "10.3389/fnhum.2018.00085"
+        ],
+        "conditions": "mixed measurement"
+      },
+      {
+        "from": "w",
+        "to": "n",
+        "sign": "unknown",
+        "evidence": [
+          "10.1371/journal.pone.0290005",
+          "10.1109/tim.2019.2906967"
+        ],
+        "conditions": "short-channel or EMG"
+      },
+      {
+        "from": "x",
+        "to": "n",
+        "sign": "unknown",
+        "evidence": "possible leakage; not established",
+        "conditions": "reference not independently target-null"
+      },
+      {
+        "from": "y",
+        "to": "R",
+        "sign": "+",
+        "evidence": "processing definition",
+        "conditions": "fixed units"
+      },
+      {
+        "from": "n",
+        "to": "R",
+        "sign": "coefficient dependent",
+        "evidence": "regression",
+        "conditions": "offline correction"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural target, vascular state, muscular state, learned policy)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon, n=H_ref(x)+epsilon_ref; local contrast Y=A+N+E, calibration C=N_C+E_C",
+    "input_u": "assigned voluntary cue; not direct neural input",
+    "input_v": "external feedback",
+    "disturbance_w": "systemic hemodynamics, effort, EMG, drift",
+    "parameter_fit": null
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0082",
+    "type": "sharp deterministic calibration-to-test geometry, standard projection/SVD and angular distance applied to BKM; priority not established",
+    "typed_objects": {
+      "C": "R^(p x k), exact target-null calibration contrasts",
+      "Y": "R^(p x l), test contrasts in same fixed output coordinates",
+      "S": "unknown common nuisance column subspace",
+      "A": "test target-specific contrast",
+      "E": "spectral norm bounded error"
+    },
+    "general_exact_calibration": {
+      "assumptions": "C target-null exact; C and nuisance test D columns lie in a common subspace S, dim S<=r; s=rank C<=r; Y=A+D+E, ||E||2<=eps; unrestricted A,D and fixed output units; no biological assumption of rank cap",
+      "result": "minimum rank A=max(0, count_i[sigma_i(P Y)>eps]-(r-s)), P orthogonal projector onto col(C)^perp",
+      "proof": "P D has rank <=r-s since S contains col C. Rank subadditivity and Eckart-Young-Mirsky yield lower bound. For equality put (I-P)Y into D, allocate up to r-s above-eps singular components of PY to D, remaining above-eps to A and all <=eps to E. The augmented nuisance [C,D] has rank <=r. If s>r the assumed model is infeasible. Rank not actuator count."
+    },
+    "noisy_rank_one": {
+      "assumptions": "p>=2; nonzero observed calibration c and observed test y; true calibration c*=c-e_C lies on common unknown line S; c target-null; ||e_C||2<=eps_C<||c||; y=a+d+e_Y with d in S and ||e_Y||2<=eps_Y. Errors can vary independently within deterministic balls; same nuisance direction across regimes, amplitudes unrestricted. No claim about biological values.",
+      "result": "let phi=acos(|c^T y|/(||c||||y||)) in [0,pi/2], alpha=asin(eps_C/||c||). min ||a||2=max(0,||y|| sin(max(0,phi-alpha))-eps_Y).",
+      "proof": "A feasible line has acute angle to c <=alpha, exactly, by distance from c to line. The smallest angle to y in that cone is max(0,phi-alpha), attained by rotating toward y in span(c,y) (or selecting line y if inside cone). Distance from y to line is ||y||sin(angle). Projection onto line yields nuisance d and the residual is split between e_Y up to eps_Y and a. This attains lower bound. For two independently target-null calibrations with errors < norms, one common line exists iff phi<=asin(eps_C/||c||)+asin(eps_Y/||y||); angle triangle necessity and intermediate line sufficiency. If eps_C>=||c||, calibration can be zero, all lines feasible, min target norm zero.",
+      "countermodel": "Calibration c=(1,0), true nuisance line rotated by <=asin(.2); test y unit vector at 15 degrees, eps_Y=.1. Naive residual sin(15deg)=.2588, exact certified target norm 0. Calibration rank 1 alone cannot bound nuisance rank in new contexts: add arbitrary direction absent during calibration.",
+      "falsification": "Prespecify line model; use distinct target-null calibration contexts with simultaneous measurement error balls. Reject shared rank 1 if angular caps do not intersect. Non-rejection is not proof of future coverage."
+    },
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "()=>{const d=Math.PI/180, rows=[];for(const phi of [0,10,15,20,30,45,60,90]){const a=Math.asin(.2), b=phi*d;const exact=Math.max(0,Math.sin(Math.max(0,b-a))-.1);let grid=Infinity;for(let k=0;k<=20000;k++){const t=-a+2*a*k/20000;grid=Math.min(grid,Math.max(0,Math.abs(Math.sin(b-t))-.1))}rows.push({phi_deg:phi,naive:Math.sin(b),bound:exact,grid,abs_difference:Math.abs(exact-grid)});}const choose=(n,k)=>{let a=1;for(let j=1;j<=k;j++)a=a*(n-j+1)/j;return a};const paired=(both,uncorrected_only,corrected_only,neither)=>{let n=both+uncorrected_only+corrected_only+neither,m=uncorrected_only+corrected_only;return {both,uncorrected_only,corrected_only,neither,n,discordance:m/n,change:(corrected_only-uncorrected_only)/n,exact_mcnemar:Math.min(1,2*Array.from({length:Math.min(uncorrected_only,corrected_only)+1},(_,k)=>choose(m,k)).reduce((a,b)=>a+b,0)/2**m)}};return {epsilon_C:.2,epsilon_Y:.1,angle_rejection_deg:(Math.asin(.2)+Math.asin(.1))/d,rows,max_grid_difference:Math.max(...rows.map(r=>r.abs_difference)),grid_candidates:rows.length*20001,aggregate:{narrow_all_change:(12-2)/30,narrow_selected:paired(10,8,3,9),broad_selected:paired(18,7,3,2),broad_all_change:(16-12)/30}}}",
+      "output": {
+        "epsilon_C": 0.2,
+        "epsilon_Y": 0.1,
+        "angle_rejection_deg": 17.276129510082278,
+        "rows": [
+          {
+            "phi_deg": 0,
+            "naive": 0,
+            "bound": 0,
+            "grid": 0,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 10,
+            "naive": 0.17364817766693033,
+            "bound": 0,
+            "grid": 0,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 15,
+            "naive": 0.25881904510252074,
+            "bound": 0,
+            "grid": 0,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 20,
+            "naive": 0.3420201433256687,
+            "bound": 0.0471714090034015,
+            "grid": 0.0471714090034015,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 30,
+            "naive": 0.49999999999999994,
+            "bound": 0.21669286779974786,
+            "grid": 0.21669286779974786,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 45,
+            "naive": 0.7071067811865475,
+            "bound": 0.4513989667902414,
+            "grid": 0.4513989667902414,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 60,
+            "naive": 0.8660254037844386,
+            "bound": 0.648528137423857,
+            "grid": 0.648528137423857,
+            "abs_difference": 0
+          },
+          {
+            "phi_deg": 90,
+            "naive": 1,
+            "bound": 0.8797958971132712,
+            "grid": 0.8797958971132712,
+            "abs_difference": 0
+          }
+        ],
+        "max_grid_difference": 0,
+        "grid_candidates": 160008,
+        "aggregate": {
+          "narrow_all_change": 0.3333333333333333,
+          "narrow_selected": {
+            "both": 10,
+            "uncorrected_only": 8,
+            "corrected_only": 3,
+            "neither": 9,
+            "n": 30,
+            "discordance": 0.36666666666666664,
+            "change": -0.16666666666666666,
+            "exact_mcnemar": 0.2265625
+          },
+          "broad_selected": {
+            "both": 18,
+            "uncorrected_only": 7,
+            "corrected_only": 3,
+            "neither": 2,
+            "n": 30,
+            "discordance": 0.3333333333333333,
+            "change": -0.13333333333333333,
+            "exact_mcnemar": 0.34375
+          },
+          "broad_all_change": 0.13333333333333333
+        }
+      },
+      "note": "Finite angle grid corroborates closed form, not proof or physiological benchmark. McNemar is exploratory on published paired reclassification, not biological intervention effect; best-trial selection and multiplicity remain."
+    }
+  },
+  "control_axes": {
+    "measurement": "paired processing sensitivity demonstrated",
+    "modulation": "uncontrolled fNIRS task evidence",
+    "causal_effect": "no new randomized intervention contrast",
+    "selectivity": "not established",
+    "bidirectional": "not tested",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established across participants or modalities"
+  },
+  "red_team": [
+    "Reference channels may contain target signal; task-null assumption requires independent validation.",
+    "Short-channel correction can remove genuine signal or reveal signal; classification change is not accuracy against truth.",
+    "Post hoc selection and filter choices create multiplicity, outcome selection and possible bias.",
+    "Separate studies are distinct cohorts/datasets as reported, not independent replication of a common intervention.",
+    "Rank and angle bounds are scale dependent; freeze units and jointly calibrate error before interpreting.",
+    "No raw trial data; no real nuisance rank or calibrated angular cap; no clinical or self-experiment instructions.",
+    "The previous expert synthesis noisy-negative-control norm bound and current shared-column geometry address different assumptions; not a new universal theorem."
+  ],
+  "negative_null_findings": [
+    "Godet best10 narrow-band paired McNemar exact p=.2265625; not significant, does not prove equivalence. All-trial counts move in opposite direction; no sham.",
+    "Mucarquer reported no significant extra gain from 16 to 128 simulated references.",
+    "Wu systemic drift overlap, reference selection from same tasks, no independent truth; no online claim.",
+    "No new durable or selective voluntary physiological control."
+  ],
+  "next_frontier": "F05r",
+  "next_question": "Can two independently target-null, synchronized calibration regimes (with prespecified common units and joint error balls) reject a shared one-dimensional nuisance direction, and can any published channel-level tables support that test without outcome-selected reference channels?",
+  "decisions": [
+    "Use target-null calibration subspace geometry instead of treating observed nuisance rank as upper bound.",
+    "Reanalyze published paired counts because raw Godet dataset not reachable.",
+    "Three new DOI/PMID entries, not three intervention replications."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
