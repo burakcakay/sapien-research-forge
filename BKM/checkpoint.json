@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-084",
-  "last_path": "BKM/runs/20261207T151121Z-BKM-084.json",
-  "last_commit": "4ddfef0e6a694c4a779a3d461fa436c90f4f097a",
+  "last_run": "BKM-085",
+  "last_path": "BKM/runs/20261207T161121Z-BKM-085.json",
+  "last_commit": "7a1c7cec9ef5fb62db0fb8da3bb7a4107f89ac4a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -362,9 +362,13 @@
     "10.1016/j.neuroimage.2019.116150",
     "10.1016/j.neuroimage.2025.121369",
     "10.1038/s41593-025-01945-y",
-    "10.1038/sdata.2014.54"
+    "10.1038/sdata.2014.54",
+    "10.1177/0271678X16646124",
+    "10.3390/s24082630",
+    "10.1364/BOE.8.004987",
+    "10.1016/j.neuroimage.2019.03.016"
   ],
-  "next_frontier": "F05u",
+  "next_frontier": "F05v",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -538,7 +542,9 @@
     "F05s: frozen causal FIR cross-relation cancels common scalar source; ||R||inf>B with B=M(||h2||1 delta1+||h1||1 delta2)+||h2||1 eps1+||h1||1 eps2 rejects bounded joint model, not unique cause. Residual null misses aligned target a_i=h_i*z. LTI, history and simultaneous calibration required; lower bound conservative, no source count proof.",
     "Preserve Bright n12 rest lag split-half r=-.03 p=.92, challenge text/caption r=.83/.86; Byrge IU n51/HCP n72, 70%/58% scans above null, HCP denominator discrepancy; Gong n9 reused prior data, r=.278/.440 and selection, restricted raw; Tong example lag not cohort estimate, n unavailable. ds001168 n22 README verified only. No raw human analysis or voluntary control proof.",
     "F05t: exact forward/backward interval projection for recovered mixture s=w+z and independent delayed readout y3=w+z_prev+e; DC contrast zero leaves constant aligned target unidentified even noiseless. Requires exact mixture, calibrated transfer, joint rectangular bounds and independent absolute anchor. Backward smoothing is offline; no human calibration.",
-    "Preserve Birn 25 enrolled/24 connectivity matrix, removed-variance ICC .48-.81/.37-.69 and connectivity ICC decline; Kassinopoulos and Miedema abstract only, n unknown; Bolt 13 CO2 comparison, overlapping cohorts and residual alternatives; Gorgolewski ds001168 descriptor n22, S3 DNS failure. No raw human analysis or new selective intervention replication."
+    "Preserve Birn 25 enrolled/24 connectivity matrix, removed-variance ICC .48-.81/.37-.69 and connectivity ICC decline; Kassinopoulos and Miedema abstract only, n unknown; Bolt 13 CO2 comparison, overlapping cohorts and residual alternatives; Gorgolewski ds001168 descriptor n22, S3 DNS failure. No raw human analysis or new selective intervention replication.",
+    "F05u: exact sustained contrast interval under calibrated common L-Lipschitz offset, bounded errors and positive constant gain; all same-type checks and cross-type interval intersection sufficient via cone envelope. No anchor or arbitrary session offset leaves gauge even with nonzero DC gain. Missing rows weaken certificate; independent target-null reference and joint calibration absent.",
+    "Preserve Dolui paired n436 PC vs ASL 8.06 mean difference, r=.59 individual calibration negative; Fletcher 52 duration/15 repeat-day, MDC sex-specific, not drift bound; Giacalone n88 short repeat; Yang n15 absolute vs task-change reliability reversal. Figshare metadata only, DOI open failed. No raw human analysis or intervention replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -889,16 +895,20 @@
     "31487547",
     "40653282",
     "40335772",
-    "25977805"
+    "25977805",
+    "27142868",
+    "38676247",
+    "29188096",
+    "30894335"
   ],
-  "next_question": "Can an independently calibrated absolute reference and contrast transfer with nonzero DC gain bound sustained aligned target effects across sessions, and can the bound survive missing physiological channels, measurement drift and uncertainty in the recovered mixture? Use independently held-out subject/session blocks, not post-selected voxels.",
+  "next_question": "Can independently target-null, bracketing references calibrate the offset drift envelope at subject/session level, and can a genuine voluntary target contrast survive drift transport, gain uncertainty and missingness without conditioning on responders? If no empirical calibration is available, pivot to randomized transfer trials with explicit negative/neutral cues rather than further synthetic decoder optimization.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
+    "new_dois": 4,
+    "new_pmids": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0085",
+    "mathematical_id": "BKM-M0086",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": false,
+    "aggregate_reanalysis": true,
     "synthetic_computation": true,
     "actual_trigger_logs": false
   },
