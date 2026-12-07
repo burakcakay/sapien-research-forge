@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-087",
-  "last_path": "BKM/runs/20261207T181121Z-BKM-087.json",
-  "last_commit": "1d3ddb43cf5bcd1e633c53f753bdaec0ac62354f",
+  "last_run": "BKM-088",
+  "last_path": "BKM/runs/20261207T191121Z-BKM-088.json",
+  "last_commit": "67a7e8369546aab8092d46d601f5fd36ff45896e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -372,9 +372,12 @@
     "10.1038/s41398-023-02467-6",
     "10.1176/appi.ajp.2017.16060637",
     "10.1038/s41386-018-0126-5",
-    "10.1159/000528377"
+    "10.1159/000528377",
+    "10.1016/j.neuroscience.2016.09.026",
+    "10.1016/j.neuroimage.2016.02.035",
+    "10.1109/access.2025.3552625"
   ],
-  "next_frontier": "F05x",
+  "next_frontier": "F05y",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -554,7 +557,9 @@
     "F05v: set-valued potential repertoire strict gain and any loss sharp bounds via subset max-flow cuts; all-assigned joint signed cue classification and calibrated measurement required. No-loss feasible iff Hall inequalities; no proof from mean gains.",
     "Preserve Zotev n28 transfer t=2.47 and whole-brain FDR null; Paret n32 right ROI interaction p=.522/outlier sensitivity; Zhao n25 completers, n19 day30 d=.986 p=.047, attrition and clinical null. NDA 10.15154/1527951 catalog only, no individual data or drift calibration.",
     "F05w: set-valued label transport sharp bounds via possible/forced edge relations under independently valid joint label containment; sample confidence region not calculated. Missing labels fully unknown; no physiology repertoire data.",
-    "Preserve Young n36/33 response 12/2; Mehler 43/32, transfer pFDR=.170 and clinical null; Tsuchiyagaito 43/39, 2 per arm motion exclusions, target connectivity p=.46, 6/0 clinical reliable improvement. Assigned-arm binary completion bounds [.3963,.5666] and [.1775,.3636] respectively, not sampling CIs or physiological effects; data restricted."
+    "Preserve Young n36/33 response 12/2; Mehler 43/32, transfer pFDR=.170 and clinical null; Tsuchiyagaito 43/39, 2 per arm motion exclusions, target connectivity p=.46, 6/0 clinical reliable improvement. Assigned-arm binary completion bounds [.3963,.5666] and [.1775,.3636] respectively, not sampling CIs or physiological effects; data restricted.",
+    "F05x: conservative simultaneous Hoeffding cut lower confidence bound max(0,max d_hat - sqrt((1/n0+1/n1)log(K/alpha)/2)-beta0-beta1), independent fixed holdout cut K=1; label miscoverage bounds need separate calibration coverage. Not sharp finite-sample; iid parallel participant sampling only.",
+    "Preserve Sorger n10 paired positive correlation criterion 6/8, gain3 loss1 p=.625 exploratory; no signed neutral or delayed endpoint. Yao 2-day up only abstract n null; Hiyama n8 crossover abstract, PMID null; NEMAR nm000549 14 labels/560 recordings, condition day mapping and cohort overlap unknown. No raw signals or physiological certificate."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -915,18 +920,19 @@
     "37230984",
     "28407727",
     "29967368",
-    "36630946"
+    "36630946",
+    "27659118",
+    "26899786"
   ],
-  "next_question": "Can an open, randomized physiological transfer study supply participant-level joint signed and neutral cue labels plus simultaneous calibration sets, and can their sampling uncertainty be propagated through the label-space transport bounds? Prioritize physiological outcomes and avoid substituting clinical response for repertoire.",
+  "next_question": "Can an independently preregistered cut and randomized delayed no-feedback signed/neutral cue experiment supply joint label containment and enough participant-level information to distinguish retained repertoire from graded positive-only modulation? Audit assignment mapping and condition order in open fNIRS sources before analysis; prioritize direct physiological endpoints.",
   "last_delta": {
     "new_dois": 3,
-    "new_pmids": 3,
+    "new_pmids": 2,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0088",
+    "mathematical_id": "BKM-M0089",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
-    "synthetic_computation": true,
-    "actual_trigger_logs": false
+    "synthetic_computation": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
