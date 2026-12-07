@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-091",
-  "last_path": "BKM/runs/20261207T221121Z-BKM-091.json",
-  "last_commit": "25e7790570ca43b5003bc272ee95754b29d243c5",
+  "last_run": "BKM-092",
+  "last_path": "BKM/runs/20261207T231121Z-BKM-092.json",
+  "last_commit": "d43e7bb1f6e67067ba5068a1b8a634b5fcf77de4",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -386,9 +386,12 @@
     "10.1038/s41597-021-00883-1",
     "10.1016/j.dib.2022.108225",
     "10.1007/s13755-021-00142-y",
-    "10.13026/c28g6p"
+    "10.13026/c28g6p",
+    "10.1038/s41597-020-0535-2",
+    "10.3390/s24165207",
+    "10.3389/fnhum.2014.00817"
   ],
-  "next_frontier": "F06b",
+  "next_frontier": "F06c",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -576,7 +579,9 @@
     "F05z: Gevensleben Table2 active n9 paired moments (P 6.84 SD8.84, M -.32 SD7.47, diff SD7.86) admit explicit synthetic witnesses of 0/9 and 6/9 two-sign subjects at nominal zero, identical covariance rho=.54643 and paired t=2.7328. Not sharp upper, not actual IPD. Preserve table/prose SD and sham subtraction discrepancies; independent neutral/EMG/EOG still missing.",
     "Preserve Barth 84 randomized/67 analyzed, 8/26 SCP vs 13/21 fNIRS ordinal learners, terminal reward and six-month boosters, clinical group null; correction sex-label only; Mayer cohort overlap unresolved. Maaz new n32 passive online plus reused offline n32, fixed-circle Pz standardized trial slope .018 CrI [.011,.024] BF>100, OSF yp8fw inaccessible. No raw human reanalysis, delayed signed control or independent intervention replication.",
     "F06a: PhysioNet EEGMMIDB mirror S001 R04/08/12 pinned EDF blobs, 45 paired epochs, frozen 8–13Hz C3/C4 log double ratio. Held-out n30 trial pairs same person: L=-.014419, R=-.013766, contrast=-.000653, expected signs 16/30, 0/2 runs pass both signed means. No independent EMG/EOG, true neutral, verified feedback history or delayed retention. Common relative power gain cancels; differential drift/additive mixing do not.",
-    "Preserve Kaya n13/CLA7 missing passive in one session; Stieger n62/598 sessions/269099 trials online; Peterson n10 MI/rest EMG exclusion, only one direction; Neo n46 LR58% good LR16%, classifier-dependent. Four paper DOI plus dataset DOI, no new intervention replication. F06b prioritize independent participants and matched neutral/EMG; do not tune on S001."
+    "Preserve Kaya n13/CLA7 missing passive in one session; Stieger n62/598 sessions/269099 trials online; Peterson n10 MI/rest EMG exclusion, only one direction; Neo n46 LR58% good LR16%, classifier-dependent. Four paper DOI plus dataset DOI, no new intervention replication. F06b prioritize independent participants and matched neutral/EMG; do not tune on S001.",
+    "F06b BKM-M0093: Peterson public tree EMG R4/R5 aliases for two subject codes, R5 outside supplied R1–R4 analysis; do not double-count. EMGdetect flags >50 of 100 windows >5 SD, so accepted gate alone cannot upper-bound mean envelope without cap; calibrated transfer and null-space coverage needed. No synchronized raw EEG/EMG analysis.",
+    "Smith n10 high gamma significant 9 right/8 left but spatial EEG/fMRI match both only 2; Mattei n11 published decoding on execution, no inference to imagery; Ma n25/22500 trials, independent EMG/EOG not verified. F06c artifact transfer calibration or direct neural recordings."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -949,17 +954,21 @@
     "30325349",
     "33795705",
     "35599834",
-    "33786162"
+    "33786162",
+    "32561769",
+    "39204903",
+    "25360100"
   ],
-  "next_question": "Can frozen signed EEG endpoints generalize across independent participants with a matched neutral cue and independent EMG/EOG, using whole-run/subject holdout and all opportunities? Prioritize Peterson EMG data for artifact calibration (one direction only), and seek Kaya CLA neutral-cue records with no feedback; do not optimize S001 or claim BCI decoding equals new control.",
+  "next_question": "Can independent calibration bound the EEG contribution of measured and unmeasured muscles, with subject-level holdout and an all-opportunity denominator? First obtain synchronized trial timestamps and calibrate a conservative transfer bound; if unavailable, treat artifact uncertainty as unbounded and pivot to direct neural recordings or multimodal negative controls.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0092",
-    "raw_human_analysis": true,
+    "mathematical_id": "BKM-M0093",
+    "raw_human_analysis": false,
     "aggregate_reanalysis": false,
-    "synthetic_computation": false
+    "synthetic_computation": true,
+    "source_code_audit": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
