@@ -1,0 +1,419 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-076",
+  "scheduled_slot_utc": "2026-12-07T07:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-075",
+    "path": "BKM/runs/20261207T061121Z-BKM-075.json",
+    "commit": "097bed1b2307e9f2b3c38306d437bf980f6095b5",
+    "checkpoint_blob": "67b0ac59112ea91df2e455e57721d646ec29bece",
+    "branch_head": "558ae91d08d8eeb5360ce32bdf463b072516fe78"
+  },
+  "frontier": "F05l",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Zrenner et al. NeuroImage 2020",
+      "date": "2020-07-01",
+      "doi": "10.1016/j.neuroimage.2020.116761",
+      "pmid": "32198050",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7284312/",
+      "access": "indexed methods/results and abstract",
+      "type": "human resting EEG and simulation; separate TMS illustration",
+      "species": "human",
+      "n": 140,
+      "n_analyzed": 132,
+      "control": "alternative estimators and synthetic known phase",
+      "measurement": "circular phase error",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Low amplitude/SNR reduces even offline phase estimability; 8 datasets excluded from resting analysis.",
+      "confounders": [
+        "sensor mixing",
+        "spectral peak exclusion",
+        "offline proxy not ground truth"
+      ],
+      "new_to_ledger": true
+    },
+    {
+      "id": "S2",
+      "citation": "Shirinpour et al. J Neural Eng 2020",
+      "date": "2020-07-13",
+      "doi": "10.1088/1741-2552/ab9dba",
+      "pmid": "32554882",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8293904/",
+      "access": "indexed methods/results and abstract",
+      "type": "human within-subject technical comparison and prerecorded replay",
+      "species": "human",
+      "n": 8,
+      "additional_prerecorded_n": 25,
+      "beta_subset_n": 4,
+      "control": "randomized region/algorithm order; AR and FFT comparators",
+      "measurement": "author-defined phase accuracy; not a hit probability",
+      "unit": "fraction",
+      "effect_size": {
+        "ETP": 0.702,
+        "AR": 0.666,
+        "FFT": 0.611,
+        "ETP_minus_FFT": 0.091
+      },
+      "uncertainty": null,
+      "finding": "Real-time technical metric lower in beta than alpha for ETP (.654 vs .702), not a test of voluntary control.",
+      "confounders": [
+        "small human sample",
+        "different frequency ranges",
+        "offline phase benchmark",
+        "one motor-region record removed for noise"
+      ],
+      "new_to_ledger": true
+    },
+    {
+      "id": "S3",
+      "citation": "Wodeyar et al. eLife 2021",
+      "date": "2021-09-27",
+      "doi": "10.7554/eLife.68803",
+      "pmid": "34569936",
+      "url": "https://elifesciences.org/articles/68803",
+      "access": "indexed methods/results and abstract",
+      "type": "simulation plus in vivo demonstrations",
+      "species": "human and rat",
+      "n": null,
+      "human_demo_n": 1,
+      "control": "other phase estimators; synthetic truth; acausal model smoothing",
+      "measurement": "circular phase error and model uncertainty",
+      "unit": "degree",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "State-space model separates modeled oscillators and noise; human demonstration reuses Zrenner data, excludes intervals where target rhythm not identified.",
+      "confounders": [
+        "shared human dataset S1",
+        "model-defined benchmark",
+        "selective exclusion"
+      ],
+      "new_to_ledger": true
+    },
+    {
+      "id": "S4",
+      "citation": "McIntosh and Sajda J Neural Eng 2020",
+      "date": "2020-06-02",
+      "doi": "10.1088/1741-2552/ab8683",
+      "pmid": "32244233",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32244233/",
+      "access": "indexed abstract only; direct page challenge",
+      "type": "EEG computational methods",
+      "species": "human EEG context; sample details not extracted",
+      "n": null,
+      "control": "conventional signal processing methods",
+      "measurement": "phase estimation accuracy",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Machine-learning causal mapping approximates noncausal processing; not a biological ground truth.",
+      "confounders": [
+        "sample and validation details unverified",
+        "reference leakage risk if splits overlap"
+      ],
+      "new_to_ledger": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "type": "technical_measurement",
+      "sources": [
+        "S1",
+        "S2",
+        "S3",
+        "S4"
+      ],
+      "finding": "Phase tracking is estimator- and signal-quality-dependent. No independent intervention replication. S3 human demonstration shares S1. S4 abstract-only independence cannot be fully audited."
+    },
+    {
+      "type": "original_empirical_replay",
+      "source": "D1",
+      "finding": "One awake human EEG stream replayed at fixed grid with past-only projection and two centered proxies. Amplitude gate may improve conditional agreement at cost of coverage; report joint denominator and missing reference bounds."
+    }
+  ],
+  "data_access": {
+    "D1": {
+      "citation": "Roesler, O. (2013), EEG Eye State, UCI",
+      "doi": "10.24432/C57G7J",
+      "url": "https://archive.ics.uci.edu/dataset/264/eeg%2Beye%2Bstate",
+      "license": "CC BY 4.0 per UCI",
+      "mirror": "https://github.com/datasets/eeg-eye-state/blob/main/data/eeg-eye-state.csv",
+      "blob_sha": "851ca44288d0064a103d37726602a298ed69600e",
+      "rows": 14980,
+      "channels": 14,
+      "human_n": 1,
+      "duration_seconds_reported": 117,
+      "sample_rate_hz_assumed": 128,
+      "units": "native values; physical unit not independently verified",
+      "data_kind": "public continuous commercial EEG channel values; no actual intervention timestamps",
+      "retrieval": "5 line ranges, same blob SHA and row shape verified",
+      "raw_data_redistributed": false
+    },
+    "other_attempts": [
+      {
+        "url": "https://api.figshare.com/v2/articles/14374355",
+        "status": "DNS failure in container"
+      },
+      {
+        "url": "https://physionet.org/files/eegmmidb/1.0.0/S001/S001R01.edf",
+        "status": "DNS failure in container"
+      },
+      {
+        "url": "https://github.com/Eden-Kramer-Lab/SSPE-paper",
+        "status": "tree verified; 1.94 MB MAT fixture not decoded"
+      },
+      {
+        "url": "https://github.com/bnplab/phastimate",
+        "status": "repository tree inspected; no matching text signal file"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "x_oscillator",
+      "w_arousal_motion_noise",
+      "y_EEG",
+      "past_estimator",
+      "gate",
+      "offline_reference",
+      "v_feedback"
+    ],
+    "edges": [
+      {
+        "from": "x_oscillator",
+        "to": "y_EEG",
+        "sign": "mixed",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "condition": "sensor mixing"
+      },
+      {
+        "from": "w_arousal_motion_noise",
+        "to": "y_EEG",
+        "sign": "mixed",
+        "evidence": [
+          "S1",
+          "D1"
+        ],
+        "condition": "not independently separated"
+      },
+      {
+        "from": "y_EEG",
+        "to": "past_estimator",
+        "sign": "algorithmic",
+        "evidence": [
+          "D1"
+        ],
+        "condition": "past-only window"
+      },
+      {
+        "from": "past_estimator",
+        "to": "gate",
+        "sign": "+ amplitude",
+        "evidence": [
+          "D1"
+        ],
+        "condition": "training quartile threshold"
+      },
+      {
+        "from": "y_EEG",
+        "to": "offline_reference",
+        "sign": "algorithmic",
+        "evidence": [
+          "D1"
+        ],
+        "condition": "centered future samples"
+      },
+      {
+        "from": "u_intent",
+        "to": "x_oscillator",
+        "sign": null,
+        "evidence": [],
+        "condition": "untested in replay"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": null,
+        "evidence": [],
+        "condition": "no feedback administered"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(a,b) latent oscillator quadratures; nuisance w",
+    "measurement": "y=H(x)+epsilon, H(x)=a+mixed sources",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative F=omega*J*x-lambda*x+B*u+C*v+w; J=[[0,-1],[1,0]]",
+    "u": "voluntary input not manipulated",
+    "v": "external feedback absent",
+    "w": "unobserved arousal, artifacts, interfering sources",
+    "calibrated": false
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0077",
+    "type": "conditional circular metric bounds plus empirical replay; standard triangle inequality not a new universal theorem",
+    "assumptions": [
+      "fixed candidate grid, gate A depends only on past and frozen training threshold",
+      "circular metric d",
+      "if true latent phase is within epsilon of at least one of two reference phases, not necessarily both; epsilon is not empirically certified",
+      "missing references unrestricted"
+    ],
+    "derivation": "Let e_j=d(c,r_j), tau desired phase tolerance. For available paired references, max(e_j)<=tau-epsilon guarantees true success under at-least-one-reference assumption by triangle inequality; min(e_j)>tau+epsilon rules it out by reverse triangle inequality. Divide guaranteed and possible counts by all grid opportunities N, including rejected gate as zero success and missing paired references as unresolved among selected. For epsilon=0, this is a dual-proxy selector interval, not a latent truth guarantee unless one reference equals truth. Conditional hit fraction alone can increase even as joint hit opportunity declines.",
+    "falsification": "Independent known-phase calibration that violates epsilon coverage invalidates true-phase certificate; reproduce on pinned blob; compare with past-only optimized estimator and external timestamp logs.",
+    "constraints": "not an event onset/offset detector; no clinical actuation; one subject, overlapping windows, fixed 10Hz not individual peak, native artifact threshold exploratory; no confidence interval or population estimate",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function analyze(data){\nconst fs=128,N=data.length,pi=Math.PI;\nconst quant=(a,p)=>{let b=a.slice().sort((x,y)=>x-y);if(!b.length)return null;let k=(b.length-1)*p,i=Math.floor(k);return b[i]+(b[Math.min(i+1,b.length-1)]-b[i])*(k-i)};\nconst circ=(a,b)=>Math.abs(Math.atan2(Math.sin(a-b),Math.cos(a-b)))*180/pi;\nfunction est(t,left,right,ch){let lo=t+left,hi=t+right,min=Infinity,max=-Infinity,sw=0,mean=0;\nfor(let i=lo;i<=hi;i++){let v=data[i][ch],w=.5-.5*Math.cos(2*pi*(i-lo)/(hi-lo));min=Math.min(min,v);max=Math.max(max,v);sw+=w;mean+=w*v;}\nif(max-min>200)return null;mean/=sw;let re=0,im=0;\nfor(let i=lo;i<=hi;i++){let v=data[i][ch]-mean,w=.5-.5*Math.cos(2*pi*(i-lo)/(hi-lo)),p=2*pi*10*(i-t)/fs;re+=w*v*Math.cos(p);im-=w*v*Math.sin(p);}\nreturn {a:2*Math.hypot(re,im)/sw,p:Math.atan2(im,re)};}\nconst out={N,fs_assumed:fs,step_samples:8,channels:{}};\nfor(let ch of [6,7]){let rows=[];for(let t=128;t<N-64;t+=8){let c=est(t,-128,0,ch),o=est(t,-64,64,ch),o2=est(t,-32,32,ch);rows.push({t,c,o,o2});}\nlet train=rows.filter(r=>r.t<N/3-64&&r.c),test=rows.filter(r=>r.t>=N/3+128);let th=quant(train.map(r=>r.c.a),.75);\nfunction score(gate){let selected=test.filter(r=>r.c&&(!gate||r.c.a>=th)),both=selected.filter(r=>r.o&&r.o2),missing=selected.length-both.length;\nlet err=both.map(r=>[circ(r.c.p,r.o.p),circ(r.c.p,r.o2.p)]);\nlet hit=err.filter(e=>e[0]<=45).length,def=err.filter(e=>Math.max(...e)<=45).length,pos=err.filter(e=>Math.min(...e)<=45).length;\nlet d15=err.filter(e=>Math.max(...e)<=30).length,p15=err.filter(e=>Math.min(...e)<=60).length;\nreturn {selected:selected.length,both_refs:both.length,missing_refs:missing,coverage:selected.length/test.length,median_error_deg:quant(err.map(e=>e[0]),.5),p90_error_deg:quant(err.map(e=>e[0]),.9),median_offline_disagreement_deg:quant(both.map(r=>circ(r.o.p,r.o2.p)),.5),hit_ref1:hit,hit_ref1_conditional:hit/both.length,dual_proxy_definite:def,dual_proxy_possible:pos,joint_proxy_interval:[def/test.length,(pos+missing)/test.length],joint_true_conditional_epsilon15_interval:[d15/test.length,(p15+missing)/test.length]};}\nout.channels[ch===6?\"O1\":\"O2\"]={train_n:train.length,test_grid_n:test.length,threshold_native_units:th,ungated:score(false),gated:score(true)};}\nreturn out;}",
+      "loader": "Fetch file lines 1..14981 in 3000-line chunks, same blob SHA; trim and join by LF, split CSV numeric rows after header; call analyze(data).",
+      "output": {
+        "N": 14980,
+        "fs_assumed": 128,
+        "step_samples": 8,
+        "channels": {
+          "O1": {
+            "train_n": 585,
+            "test_grid_n": 1224,
+            "threshold_native_units": 2.394638117437889,
+            "ungated": {
+              "selected": 1176,
+              "both_refs": 1152,
+              "missing_refs": 24,
+              "coverage": 0.9607843137254902,
+              "median_error_deg": 81.03575789184418,
+              "p90_error_deg": 157.97880313047355,
+              "median_offline_disagreement_deg": 17.65480537017283,
+              "hit_ref1": 330,
+              "hit_ref1_conditional": 0.2864583333333333,
+              "dual_proxy_definite": 229,
+              "dual_proxy_possible": 399,
+              "joint_proxy_interval": [
+                0.18709150326797386,
+                0.34558823529411764
+              ],
+              "joint_true_conditional_epsilon15_interval": [
+                0.11029411764705882,
+                0.4395424836601307
+              ]
+            },
+            "gated": {
+              "selected": 274,
+              "both_refs": 274,
+              "missing_refs": 0,
+              "coverage": 0.2238562091503268,
+              "median_error_deg": 65.48741294494965,
+              "p90_error_deg": 149.60018727897366,
+              "median_offline_disagreement_deg": 18.22843343707634,
+              "hit_ref1": 95,
+              "hit_ref1_conditional": 0.3467153284671533,
+              "dual_proxy_definite": 58,
+              "dual_proxy_possible": 108,
+              "joint_proxy_interval": [
+                0.04738562091503268,
+                0.08823529411764706
+              ],
+              "joint_true_conditional_epsilon15_interval": [
+                0.029411764705882353,
+                0.11683006535947713
+              ]
+            }
+          },
+          "O2": {
+            "train_n": 585,
+            "test_grid_n": 1224,
+            "threshold_native_units": 3.26609925616924,
+            "ungated": {
+              "selected": 1192,
+              "both_refs": 1176,
+              "missing_refs": 16,
+              "coverage": 0.9738562091503268,
+              "median_error_deg": 69.860084268061,
+              "p90_error_deg": 159.234115991005,
+              "median_offline_disagreement_deg": 17.359386053534735,
+              "hit_ref1": 409,
+              "hit_ref1_conditional": 0.34778911564625853,
+              "dual_proxy_definite": 268,
+              "dual_proxy_possible": 472,
+              "joint_proxy_interval": [
+                0.21895424836601307,
+                0.39869281045751637
+              ],
+              "joint_true_conditional_epsilon15_interval": [
+                0.1184640522875817,
+                0.4918300653594771
+              ]
+            },
+            "gated": {
+              "selected": 329,
+              "both_refs": 322,
+              "missing_refs": 7,
+              "coverage": 0.2687908496732026,
+              "median_error_deg": 58.639464567972084,
+              "p90_error_deg": 156.72840103898892,
+              "median_offline_disagreement_deg": 15.191368957144254,
+              "hit_ref1": 136,
+              "hit_ref1_conditional": 0.422360248447205,
+              "dual_proxy_definite": 85,
+              "dual_proxy_possible": 151,
+              "joint_proxy_interval": [
+                0.06944444444444445,
+                0.12908496732026145
+              ],
+              "joint_true_conditional_epsilon15_interval": [
+                0.04003267973856209,
+                0.14705882352941177
+              ]
+            }
+          }
+        }
+      },
+      "reference_note": "Both centered references use same channel and overlap; not independent. 15 degree epsilon illustrative only. Training gate threshold corrected to use causal window alone; reference availability no longer selects test denominator."
+    }
+  },
+  "control_axes": {
+    "measurement": "empirical proxy agreement only",
+    "modulation": "not tested",
+    "causal_effect": "not tested",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established; one recording"
+  },
+  "red_team": [
+    "Reference signal is neither latent phase nor independent physiological ground truth.",
+    "Fixed 10 Hz and 1 s past window are deliberately simple, not a tuned state-of-the-art baseline; severe phase errors may be method-specific.",
+    "200 native-unit peak-to-peak rule and 75th percentile gate exploratory; no clinical threshold.",
+    "Past-only means signal-processing causal, not causally identified biological intervention. All samples are pre-existing.",
+    "Overlapping candidate windows and two channels from one subject cannot be treated as independent people or trials.",
+    "Arousal, eye movements, EMG and frequency variability unseparated; eye label not phase ground truth.",
+    "No claim of publication-bias adjusted synthesis, nor independent human replication for overlapping datasets.",
+    "No unsafe self-experiment or clinical intervention instructions."
+  ],
+  "negative_null_findings": [
+    "High amplitude does not guarantee phase agreement; conditional success may mask loss of opportunity.",
+    "S1 low SNR undermines offline reference; S3 reuses cohort and excludes weak rhythm intervals.",
+    "No raw trigger logs, independent reference, actual biological actuation, voluntary event termination, selective molecular control or delayed retention proof."
+  ],
+  "next_frontier": "F05m",
+  "next_question": "Can a preregistered causal state-space or AR estimator beat the fixed projection on multi-person open awake recordings under the same joint opportunity denominator, while known-phase hybrid injections calibrate reference uncertainty and separate actual trigger logs from replay?",
+  "decisions": [
+    "Use awake eye-state public CSV after DNS failures; phase is a temporal-control proxy rather than claimed event boundary.",
+    "Freeze amplitude threshold on first segment; leave temporal gap; score complete test grid including invalid and missing reference slots.",
+    "Four papers screened; no claim of four independent human cohorts."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only_path": "BKM/runs/20261207T071121Z-BKM-076.json",
+    "checkpoint_update": "separate commit after verified run; preserve all existing keys and pending items",
+    "public_only": true
+  }
+}
