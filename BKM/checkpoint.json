@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-089",
-  "last_path": "BKM/runs/20261207T201121Z-BKM-089.json",
-  "last_commit": "b19f66389b9347d2435add689a85f1f1842c8d62",
+  "last_run": "BKM-090",
+  "last_path": "BKM/runs/20261207T211121Z-BKM-090.json",
+  "last_commit": "08848386894753fd5c3cea8807f4c3b6c3a09420",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -378,9 +378,12 @@
     "10.1109/access.2025.3552625",
     "10.1186/1744-9081-3-35",
     "10.3389/fnhum.2017.00135",
-    "10.1007/s10802-021-00858-1"
+    "10.1007/s10802-021-00858-1",
+    "10.3389/fnhum.2014.00990",
+    "10.1038/s41598-021-95928-1",
+    "10.1111/psyp.70285"
   ],
-  "next_frontier": "F05z",
+  "next_frontier": "F06a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -564,7 +567,9 @@
     "F05x: conservative simultaneous Hoeffding cut lower confidence bound max(0,max d_hat - sqrt((1/n0+1/n1)log(K/alpha)/2)-beta0-beta1), independent fixed holdout cut K=1; label miscoverage bounds need separate calibration coverage. Not sharp finite-sample; iid parallel participant sampling only.",
     "Preserve Sorger n10 paired positive correlation criterion 6/8, gain3 loss1 p=.625 exploratory; no signed neutral or delayed endpoint. Yao 2-day up only abstract n null; Hiyama n8 crossover abstract, PMID null; NEMAR nm000549 14 labels/560 recordings, condition day mapping and cohort overlap unknown. No raw signals or physiological certificate.",
     "F05y: shared bounded neutral offset yields exact signed empirical contrast range via interval endpoints and cells; assumes one common offset, not population confidence or physiological validation. Distinguish terminal feedback and genuinely reward-free delayed first assessment.",
-    "Preserve Drechsler n30 incomplete randomization and differentiation null; Strehl n150 transfer polarity null and terminal reward; Hasslinger n202, SCP 32/49 differentiation vs 13/49 both signs, 19/49 difference-only. Raw data restricted; BCI II catalog binary classification only, NEMAR mapping unresolved."
+    "Preserve Drechsler n30 incomplete randomization and differentiation null; Strehl n150 transfer polarity null and terminal reward; Hasslinger n202, SCP 32/49 differentiation vs 13/49 both signs, 19/49 difference-only. Raw data restricted; BCI II catalog binary classification only, NEMAR mapping unresolved.",
+    "F05z: Gevensleben Table2 active n9 paired moments (P 6.84 SD8.84, M -.32 SD7.47, diff SD7.86) admit explicit synthetic witnesses of 0/9 and 6/9 two-sign subjects at nominal zero, identical covariance rho=.54643 and paired t=2.7328. Not sharp upper, not actual IPD. Preserve table/prose SD and sham subtraction discrepancies; independent neutral/EMG/EOG still missing.",
+    "Preserve Barth 84 randomized/67 analyzed, 8/26 SCP vs 13/21 fNIRS ordinal learners, terminal reward and six-month boosters, clinical group null; correction sex-label only; Mayer cohort overlap unresolved. Maaz new n32 passive online plus reused offline n32, fixed-circle Pz standardized trial slope .018 CrI [.011,.024] BF>100, OSF yp8fw inaccessible. No raw human reanalysis, delayed signed control or independent intervention replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -930,14 +935,17 @@
     "26899786",
     "17655749",
     "28408873",
-    "34478006"
+    "34478006",
+    "25566020",
+    "34413344",
+    "41874341"
   ],
-  "next_question": "Can a delayed, reward-free signed/neutral cue test with independently calibrated joint baseline offsets and EOG/EMG controls distinguish true two-sided physiological regulation from ordinal discrimination? Seek adult SCP or other EEG studies with available participant-level signed scores, not more uncalibrated synthetic extensions.",
+  "next_question": "Can openly downloadable trial-level EEG with a verified neutral cue, EOG/EMG channels and complete performance-information timestamps support a held-out individual signed endpoint? If no matched delayed neurofeedback data, use a pre-specified safe motor-imagery EEG dataset as a measurement benchmark only, with explicit non-retention status; avoid further moment-only synthetic expansions.",
   "last_delta": {
     "new_dois": 3,
     "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0090",
+    "mathematical_id": "BKM-M0091",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
