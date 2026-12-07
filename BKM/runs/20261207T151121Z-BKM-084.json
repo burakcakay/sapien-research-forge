@@ -1,0 +1,464 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-084",
+  "scheduled_slot_utc": "2026-12-07T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-083",
+    "last_path": "BKM/runs/20261207T141121Z-BKM-083.json",
+    "last_commit": "c5b2bd17c09b6c275d22b8c281d41aaca553e1f0",
+    "checkpoint_blob": "3f136308f4aea2e88b20f95788a822e701b7ab1a",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F05t",
+  "source_ledger": [
+    {
+      "doi": "10.1089/brain.2014.0284",
+      "pmid": "25112809",
+      "date": "2014-09-01",
+      "authors": "Birn et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4146390/",
+      "access": "PMC methods and results",
+      "type": "human test-retest observational",
+      "species": "human",
+      "n": 25,
+      "n_analysis": 24,
+      "control": "no correction and multiple physiological regression pipelines; three scans per subject",
+      "measurement": "ICC of connectivity and fraction of variance removed",
+      "unit": "dimensionless ICC",
+      "effect": {
+        "removed_variance_ICC_within": [
+          0.48,
+          0.81
+        ],
+        "removed_variance_ICC_between": [
+          0.37,
+          0.69
+        ],
+        "several_corrections_reduce_connectivity_ICC": true,
+        "p_threshold_corrected": 0.05
+      },
+      "uncertainty": {
+        "CI": null,
+        "analysis_denominator": "Methods state 24 for connectivity matrix; abstract 25; jackknife description 25"
+      },
+      "confounders": [
+        "stable nuisance can increase ICC",
+        "pipeline dependence",
+        "shared physiology may include signal of interest",
+        "no ground truth neural specificity"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2019.116150",
+      "pmid": "31487547",
+      "date": "2019-11-15",
+      "authors": "Kassinopoulos and Mitsis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31487547/",
+      "access": "PubMed abstract; NeuroVault collection metadata",
+      "type": "human HCP methodological reanalysis",
+      "species": "human",
+      "n": null,
+      "control": "canonical versus population/subject/session/scan-specific physiological response functions",
+      "measurement": "BOLD variance explained by cardiac/respiratory convolution regressors",
+      "unit": "fraction of variance; minutes",
+      "effect": {
+        "robust_scan_specific_duration_reported_min": 5,
+        "requires_longer_than_min": true,
+        "across_subject_variation": true,
+        "across_session_variation_smaller": true,
+        "numeric_effect": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "scan-specific fit not independent calibration",
+        "HCP reused in literature",
+        "heart rate distribution covaries with model parameters"
+      ],
+      "data_url": "https://neurovault.org/collections/5654/"
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2025.121369",
+      "pmid": "40653282",
+      "date": "2025-08-15",
+      "authors": "Miedema et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40653282/",
+      "access": "PubMed indexed abstract; OpenAlex metadata",
+      "type": "human test-retest methods study",
+      "species": "human",
+      "n": null,
+      "control": "rest versus distinct supervised task conditions; test-retest",
+      "measurement": "cardiac/respiratory response functions and central autonomic network connectivity",
+      "unit": null,
+      "effect": {
+        "cardiac_response_varies_across_conditions_and_subjects": true,
+        "numeric_effect": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "shared autonomic neural and vascular signals",
+        "condition shift",
+        "same research group as 2019 study; cohort overlap not established"
+      ]
+    },
+    {
+      "doi": "10.1038/s41593-025-01945-y",
+      "pmid": "40335772",
+      "date": "2025-05-07",
+      "authors": "Bolt et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13725885/",
+      "access": "indexed PMC methods/results and publisher abstract/data availability",
+      "type": "human multimodal multi-cohort observational and task/reanalysis",
+      "species": "human",
+      "n": null,
+      "n_by_subset": {
+        "ME_REST": 11,
+        "ME_TASK": 6,
+        "ME_TASK_CUE": 12,
+        "NATVIEW_selected": 21,
+        "NATVIEW_total": 22,
+        "CO2_comparison": 13
+      },
+      "control": "free versus clamped end-tidal CO2 subset; resting and task datasets; EEG/peripheral readouts",
+      "measurement": "global fMRI spatiotemporal pattern, EEG and peripheral coupling",
+      "unit": "Hz; correlation",
+      "effect": {
+        "frequency_Hz": [
+          0.01,
+          0.1
+        ],
+        "global_spatial_structure_persists_under_CO2_clamp": true,
+        "numeric_contrast": null
+      },
+      "uncertainty": {
+        "CI": null,
+        "overlap": "ME-REST and cue overlap 9, rest and respiration task overlap 1; HCP reuse; not summed"
+      },
+      "confounders": [
+        "shared arousal pathways",
+        "global BOLD not direct neuronal assay",
+        "cohort overlap",
+        "pupil signal quality selection",
+        "CO2 clamp does not remove all vascular effects"
+      ],
+      "data_url": "https://doi.org/10.6084/m9.figshare.28225415.v3"
+    },
+    {
+      "doi": "10.1038/sdata.2014.54",
+      "pmid": "25977805",
+      "date": "2015-01-20",
+      "authors": "Gorgolewski et al.",
+      "url": "https://www.nature.com/articles/sdata201454",
+      "access": "publisher data descriptor and OpenNeuro metadata/README",
+      "type": "human open test-retest data descriptor",
+      "species": "human",
+      "n": 22,
+      "control": "two sessions one week apart, repeated rest scans",
+      "measurement": "7T BOLD, respiration, pulse, blood pressure and cognitive measures",
+      "unit": "seconds, mm",
+      "effect": {
+        "sessions": 2,
+        "whole_brain_scans_per_session": 2,
+        "whole_brain_TR_s": 3,
+        "whole_brain_volumes": 300,
+        "prefrontal_scans_per_session": 1,
+        "prefrontal_TR_s": 4
+      },
+      "uncertainty": null,
+      "confounders": [
+        "documented missing/misaligned physiological recordings in one session",
+        "one participant different voxel resolution",
+        "rest does not establish target-null status"
+      ],
+      "data_url": "https://openneuro.org/datasets/ds001168/versions/1.0.1"
+    }
+  ],
+  "new_evidence": [
+    "Birn: reproducible nuisance can reduce ICC when removed; reliability is not validity.",
+    "Kassinopoulos and Miedema: physiological transfer varies by subject/session/condition; frozen transfer requires independent testing.",
+    "Bolt: global brain-body spatial pattern persists when CO2 fluctuations suppressed in 13-person subset; rejects CO2-only explanation, not all vascular alternatives.",
+    "Gorgolewski data descriptor documents two-session synchronized multimodal archive and acquisition issues; not a voluntary intervention."
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": false,
+    "synthetic_computation": true,
+    "platforms": [
+      "PubMed",
+      "PMC indexed methods/results",
+      "Nature publisher",
+      "OpenAlex",
+      "NeuroVault",
+      "OpenNeuro"
+    ],
+    "candidate_dataset": {
+      "id": "ds001168",
+      "version": "1.0.1",
+      "doi": "10.18112/openneuro.ds001168.v1.0.1",
+      "license": "CC0",
+      "n": 22,
+      "raw_access": "anonymous S3 listing attempt failed DNS in computation environment; no waveform download"
+    },
+    "alternative": "Bolt Figshare 28225415 v3 listed by publisher, not downloaded; restricted CO2 subset requires agreement"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned voluntary cue"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "w",
+        "type": "shared latent physiology"
+      },
+      {
+        "id": "z",
+        "type": "hypothetical aligned target contribution"
+      },
+      {
+        "id": "s",
+        "type": "mixture w+z"
+      },
+      {
+        "id": "y12",
+        "type": "two aligned measurements"
+      },
+      {
+        "id": "y3",
+        "type": "independent contrast channel candidate"
+      },
+      {
+        "id": "d",
+        "type": "difference measurement"
+      },
+      {
+        "id": "anchor",
+        "type": "independent absolute reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "not demonstrated"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "unknown",
+        "evidence": "Bolt multimodal associations",
+        "condition": "shared arousal alternative"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "learning hypothesis",
+        "condition": "feedback available"
+      },
+      {
+        "from": "w",
+        "to": "s",
+        "sign": "+",
+        "evidence": "model assumption",
+        "condition": "normalized units"
+      },
+      {
+        "from": "z",
+        "to": "s",
+        "sign": "+",
+        "evidence": "aligned target model",
+        "condition": "same transfer"
+      },
+      {
+        "from": "s",
+        "to": "y12",
+        "sign": "transfer dependent",
+        "evidence": "BKM-083 model",
+        "condition": "known LTI"
+      },
+      {
+        "from": "w",
+        "to": "y3",
+        "sign": "+",
+        "evidence": "synthetic assumption",
+        "condition": "unit direct gain"
+      },
+      {
+        "from": "z",
+        "to": "y3",
+        "sign": "+ delayed",
+        "evidence": "synthetic assumption",
+        "condition": "one sample delay"
+      },
+      {
+        "from": "y3",
+        "to": "d",
+        "sign": "+",
+        "evidence": "algebra",
+        "condition": "subtract independently recovered s"
+      },
+      {
+        "from": "s",
+        "to": "d",
+        "sign": "-",
+        "evidence": "algebra",
+        "condition": "exact mixture in derivation"
+      },
+      {
+        "from": "anchor",
+        "to": "z",
+        "sign": "bounds",
+        "evidence": "assumption",
+        "condition": "independently calibrated reference, not inferred from residual"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(systemic state, target state, history z[t-1], learned policy)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); sampled model s_t=w_t+z_t, y3_t=w_t+z_(t-1)+e_t",
+    "measurement": "y=H(x)+epsilon; y_i=h_i*s for first two ideal sensors, third as above",
+    "u": "assigned voluntary command, realized actuator unknown",
+    "v": "external feedback",
+    "w": "bounded systemic drive",
+    "parameter_identification": "exact s assumption requires independently verified inverse or direct readout; no empirical fit"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0085",
+    "type": "sharp conditional scalar finite-horizon identification; standard interval propagation/difference constraints, no novelty claim",
+    "assumptions": [
+      "s_t known exactly for t=0..T; third channel y3_t=w_t+z_(t-1)+e_t for t>=1; |e_t|<=eta_t jointly",
+      "|w_t|<=M_t and |z_t|<=Z_t; optional independently known absolute z_t interval, arbitrary real values",
+      "independent rectangular deterministic error bounds; no unmodeled transfer drift or initial unknown before t=0; offline smoothing not real-time controller"
+    ],
+    "derivation": "Let B_t=[-Z_t,Z_t] intersect [s_t-M_t,s_t+M_t] intersect optional anchor. d_t=y3_t-s_t implies z_t-z_(t-1) in D_t=[-d_t-eta_t,-d_t+eta_t]. Forward F_0=B_0, F_t=B_t intersect (F_(t-1)+D_t) via Minkowski interval sum. Empty F implies no compatible trajectory. Otherwise backward A_T=F_T and A_t=F_t intersect (A_(t+1)-D_(t+1)), with interval subtraction [a,b]-[c,d]=[a-d,b-c]. Every value in F_t has a feasible prefix by induction. Every value in A_t admits a successor in A_(t+1) and a prefix; joining them at shared value yields a complete trajectory. Conversely every feasible path lies in every corresponding interval. Thus A_t exactly the coordinate projection, extrema attained for bounded closed intervals. Forward is causal prefix information; backward uses future. Linear time in horizon; joint Cartesian product of A_t is generally not feasible.",
+    "countermodel": "Even perfect extra channel can have contrast (delay minus identity), whose DC null contains constants. For any feasible trajectory, adding constant k to all z and subtracting k from all w preserves s and y3 whenever amplitude bounds permit. Exact d=0 and s=0 with M=Z=5 permits every constant z in [-5,5]. The channel is physically distinct but not sufficient to identify absolute sustained target.",
+    "falsification": "Empty forward interval rejects joint bounded transfer model, not uniquely a source or pathway. Nonzero lower bound on signed z is conditional on source bounds and anchor, not evidence of intentional causation. Independent measurement of absolute reference, transfer calibration and matched null blocks needed. Nonzero DC gain may remove constant ambiguity but not guarantee robust inverse or causal control.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function intersect(a,b){return [Math.max(a[0],b[0]),Math.min(a[1],b[1])]}function solve(box,d){let f=[box[0]];if(f[0][0]>f[0][1])return null;for(let i=1;i<box.length;i++){let p=f[i-1],q=d[i-1];f.push(intersect(box[i],[p[0]+q[0],p[1]+q[1]]));if(f[i][0]>f[i][1])return null}let a=f.map(x=>x.slice());for(let i=a.length-2;i>=0;i--){let q=d[i];a[i]=intersect(f[i],[a[i+1][0]-q[1],a[i+1][1]-q[0]])}return a}function brute(box,d){let min=box.map(()=>Infinity),max=box.map(()=>-Infinity),n=0;function rec(p){let i=p.length;if(i===box.length){n++;p.forEach((v,j)=>{min[j]=Math.min(min[j],v);max[j]=Math.max(max[j],v)});return}for(let v=box[i][0];v<=box[i][1];v++)if(!i||(v-p[i-1]>=d[i-1][0]&&v-p[i-1]<=d[i-1][1]))rec([...p,v])}rec([]);return n?min.map((v,i)=>[v,max[i]]):null}const bs=[[-2,2],[-1,1],[0,2],[-2,0],[1,1]],ds=[[-2,-1],[-1,1],[0,0],[1,2],[0,2]];let cases=0,feasible=0,mismatch=0;for(const a of bs)for(const b of bs)for(const c of bs)for(const d of bs)for(const p of ds)for(const q of ds)for(const r of ds){let x=solve([a,b,c,d],[p,q,r]),y=brute([a,b,c,d],[p,q,r]);cases++;if(x)feasible++;if(JSON.stringify(x)!==JSON.stringify(y))mismatch++}let box=Array.from({length:4},()=>[-5,5]);return {cases,feasible,mismatch,unanchored:solve(box,[[1,1],[1,1],[1,1]]),anchored:solve([[-1,1],...box.slice(1)],[[1,1],[1,1],[1,1]]),noisy:solve([[-1,1],...box.slice(1)],[[0,2],[0,2],[0,2]]),dc:solve(box,[[0,0],[0,0],[0,0]])};",
+      "output": {
+        "cases": 78125,
+        "feasible": 53628,
+        "mismatch": 0,
+        "unanchored": [
+          [
+            -5,
+            2
+          ],
+          [
+            -4,
+            3
+          ],
+          [
+            -3,
+            4
+          ],
+          [
+            -2,
+            5
+          ]
+        ],
+        "anchored": [
+          [
+            -1,
+            1
+          ],
+          [
+            0,
+            2
+          ],
+          [
+            1,
+            3
+          ],
+          [
+            2,
+            4
+          ]
+        ],
+        "noisy": [
+          [
+            -1,
+            1
+          ],
+          [
+            -1,
+            3
+          ],
+          [
+            -1,
+            5
+          ],
+          [
+            -1,
+            5
+          ]
+        ],
+        "dc": [
+          [
+            -5,
+            5
+          ],
+          [
+            -5,
+            5
+          ],
+          [
+            -5,
+            5
+          ],
+          [
+            -5,
+            5
+          ]
+        ]
+      },
+      "method": "Exhaustive integer enumeration of four-time trajectories for 5^4 box choices and 5^3 increment interval choices. Endpoints integer; interval recurrences establish exact continuous projection separately. No human data.",
+      "units": "arbitrary normalized units"
+    }
+  },
+  "control_axes": {
+    "measurement": "exact conditional interval projection for a hypothetical aligned target with delayed third channel",
+    "modulation": "no new voluntary evidence",
+    "causal_effect": "CO2-only explanation limited by published supervised comparison; no selective causal claim",
+    "selectivity": "not established; persistent DC ambiguity",
+    "bidirectional": "not tested",
+    "retention_without_feedback": "not tested",
+    "generalization": "subject/context-dependent transfer documented; independently frozen bounds not validated"
+  },
+  "red_team": [
+    "Third readout may share target and arousal; modality independence is not exclusion.",
+    "Exact mixture and fixed unit/delay gains are illustrative assumptions, not human calibration; unknown recovery error may be temporally coupled.",
+    "Resting-state data is not target-null; no fitted human drift/noise envelope.",
+    "High ICC can reflect stable nuisance; lower ICC after correction does not prove removal of only nuisance.",
+    "HCP and ME dataset overlap; count distinct publications not independent intervention replications. Abstract-only n and quantitative effects left null.",
+    "No systematic publication-bias assessment; no clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Birn: several correction pipelines reduce ICC despite stable removed variance; n denominator discrepancy retained.",
+    "Bolt: suppression of CO2 variation does not eliminate global spatial structure; residual vascular/arousal alternatives remain.",
+    "Third channel with zero DC contrast cannot identify constant aligned target, even noiselessly; noisy increments enlarge intervals.",
+    "No raw human data retrieved; no direct new selective voluntary control, bidirectionality or delayed retention."
+  ],
+  "next_frontier": "F05u",
+  "next_question": "Can an independently calibrated absolute reference and contrast transfer with nonzero DC gain bound sustained aligned target effects across sessions, and can the bound survive missing physiological channels, measurement drift and uncertainty in the recovered mixture? Use independently held-out subject/session blocks, not post-selected voxels.",
+  "decisions": [
+    "Replace cross-filter nonrejection with exact scalar compatibility and absolute-reference counterexample.",
+    "Count four research publications and one data descriptor as five unique DOI/PMID additions, not five independent intervention replications.",
+    "Attempt S3 listing before synthetic fallback; no fabricated physiological calibration."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
