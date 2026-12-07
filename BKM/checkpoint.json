@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-074",
-  "last_path": "BKM/runs/20261207T051121Z-BKM-074.json",
-  "last_commit": "864965faf0c08f22e69d4a7279812105a3086090",
+  "last_run": "BKM-075",
+  "last_path": "BKM/runs/20261207T061121Z-BKM-075.json",
+  "last_commit": "097bed1b2307e9f2b3c38306d437bf980f6095b5",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -324,9 +324,13 @@
     "10.1016/j.clinph.2014.10.158",
     "10.1038/s41597-020-0533-4",
     "10.1088/1741-2552/ab0933",
-    "10.1093/sleepadvances/zpaf007"
+    "10.1093/sleepadvances/zpaf007",
+    "10.1038/nmeth.2855",
+    "10.1016/j.jneumeth.2018.08.014",
+    "10.1038/s41598-022-11210-y",
+    "10.3389/fnhum.2015.00353"
   ],
-  "next_frontier": "F05k",
+  "next_frontier": "F05l",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -481,7 +485,9 @@
     "F05i: arm-specific binary detector misclassification yields sharp true-offset bounds; sign can remain unidentified despite positive measured contrast; calibration needed before dividing by opportunity q.",
     "Preserve Jacques n108 post-treatment learner selection; Willett n3 invasive device-specific adaptive policies; Langford simulation sustained events misdetected; Maaz n90 incl 60 reused controls, 30 new downregulation, update rate null. No raw data, physiological bandwidth or voluntary offset certification.",
     "F05j: true identity and timely marginal probabilities give sharp Frechet joint opportunity bounds; reference offset enclosure gives definite/possible timely bounds. Conditional factorization exact, marginal independence not assumed; require same denominator and subject clustering.",
-    "Preserve Kulkarni MASS Table 2 n19 rho=-0.891 descriptive, <150 ms n4 mean FDR .738 vs .190 n15, fold exclusion rho -.95 to -.835; OR/AND mean latency 340/205ms. Wendt duration reliability limitation; MODA raw data unavailable; DREAMS rater1 truncation; Jourde n10 97.6% before offline offset and evoked sigma null, external actuation only. No raw EEG or voluntary causal certificate."
+    "Preserve Kulkarni MASS Table 2 n19 rho=-0.891 descriptive, <150 ms n4 mean FDR .738 vs .190 n15, fold exclusion rho -.95 to -.835; OR/AND mean latency 340/205ms. Wendt duration reliability limitation; MODA raw data unavailable; DREAMS rater1 truncation; Jourde n10 97.6% before offline offset and evoked sigma null, external actuation only. No raw EEG or voluntary causal certificate.",
+    "F05k: MODA raw annotation pair reanalysis completed (not EEG). Preserve official roster join and phase2 offset 2025, paired-view denominators, IoU thresholds and boundary sensitivity. True offset uncertainty not bounded without independent calibration; virtual trigger not real.",
+    "Preserve Warby optimized F1 max .53, A7 F1 .70 SD .03 and same WSC cohort, SUMO same MODA and test expert comparison limitation, O'Reilly heterogeneous rules and shared datasets; no independent voluntary intervention or awake timing proof."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -794,18 +800,23 @@
     "25434753",
     "32561751",
     "30790769",
-    "40626105"
+    "40626105",
+    "24562424",
+    "30107208",
+    "35538137",
+    "26157375"
   ],
-  "next_question": "Can held-out dual-rater event timestamps and logged detector outputs establish joint true-and-timely bounds, including reference uncertainty, then test their transport to awake voluntary tasks? Prioritize accessible event-level paired annotations and real timestamps; no new synthetic sweeps until attempted.",
+  "next_question": "Can public awake EEG/MEG with actual causal detector trigger logs and independent blinded reference bound timely target access? If no logs, replay causal detector on licensed open signals, separate replay timestamps from actual human intervention.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
-    "distinct_report_families": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0075",
+    "mathematical_id": "BKM-M0076",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": true,
-    "synthetic_computation": false
+    "raw_annotation_analysis": true,
+    "aggregate_reanalysis": false,
+    "synthetic_computation": false,
+    "virtual_timing_analysis": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
