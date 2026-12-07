@@ -1,0 +1,395 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-091",
+  "scheduled_slot_utc": "2026-12-07T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-090",
+    "path": "BKM/runs/20261207T211121Z-BKM-090.json",
+    "commit": "08848386894753fd5c3cea8807f4c3b6c3a09420",
+    "checkpoint_blob": "73fd15c7ebee3d121317be36d07e7afb80fb1111"
+  },
+  "frontier": "F06a",
+  "source_ledger": [
+    {
+      "author": "Kaya et al.",
+      "date": "2018-10-16",
+      "doi": "10.1038/sdata.2018.211",
+      "pmid": "30325349",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30325349/",
+      "aux_url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Kaya2018.html",
+      "access": "abstract + MOABB documentation",
+      "type": "human dataset descriptor",
+      "species": "human",
+      "n": 13,
+      "comparator": "multiple paradigms; CLA subset n=7, left/right/passive",
+      "measurement": "EEG",
+      "unit": "uV",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "CLA subset includes one recording without passive trials",
+        "interactive interface in one subject per adapter documentation",
+        "not delayed neurofeedback"
+      ]
+    },
+    {
+      "author": "Stieger et al.",
+      "date": "2021-04-01",
+      "doi": "10.1038/s41597-021-00883-1",
+      "pmid": "33795705",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8016873/",
+      "aux_url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Stieger2021.html",
+      "access": "indexed full-text sections + adapter documentation",
+      "type": "human longitudinal data descriptor",
+      "species": "human",
+      "n": 62,
+      "comparator": "33 mindfulness training / 29 controls per adapter, online feedback",
+      "measurement": "SMR EEG, BCI trials",
+      "unit": "trial",
+      "effect_size": null,
+      "uncertainty": null,
+      "descriptive": {
+        "sessions": 598,
+        "trials": 269099
+      },
+      "confounders": [
+        "online feedback",
+        "selection against baseline ceiling performance",
+        "not independent replication of feedback-free retention"
+      ]
+    },
+    {
+      "author": "Peterson et al.",
+      "date": "2022-04-30",
+      "doi": "10.1016/j.dib.2022.108225",
+      "pmid": "35599834",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35599834/",
+      "aux_url": "https://moabb.neurotechx.com/docs/generated/moabb.datasets.Peterson2020.html",
+      "access": "abstract + indexed methods + MOABB documentation; direct PMC CAPTCHA",
+      "type": "human dataset descriptor",
+      "species": "human",
+      "n": 10,
+      "comparator": "dominant-hand MI vs idle, four runs with 20 trials per condition each",
+      "measurement": "15 EEG channels at 125 Hz and two EMG electrodes",
+      "unit": "Hz; trial",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "EMG-contaminated trial exclusion; counts not extracted",
+        "unshielded office",
+        "only one MI direction",
+        "original 2020 feasibility cohort not counted separately"
+      ]
+    },
+    {
+      "author": "Neo et al.",
+      "date": "2021-03-13",
+      "doi": "10.1007/s13755-021-00142-y",
+      "pmid": "33786162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33786162/",
+      "aux_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7956071/",
+      "access": "abstract + indexed full-text introduction",
+      "type": "human within-subject EEG classification comparison",
+      "species": "human",
+      "n": 46,
+      "comparator": "six pairs of four imagined effectors",
+      "measurement": "pairwise classification accuracy",
+      "unit": "percent",
+      "effect_size": {
+        "left_right_accuracy": 58,
+        "good_left_right_proportion_percent": 16
+      },
+      "uncertainty": null,
+      "confounders": [
+        "classifier and feature dependence",
+        "crosstalk is authors' mechanistic interpretation, not directly isolated",
+        "no signed neutral outcome"
+      ]
+    },
+    {
+      "author": "Schalk",
+      "date": "2009-09-09",
+      "doi": "10.13026/c28g6p",
+      "pmid": null,
+      "url": "https://doi.org/10.13026/C28G6P",
+      "aux_url": "https://github.com/muhaiminsarker/eeg-motor-imagery",
+      "access": "official data documentation + three mirror EDF files actually decoded",
+      "type": "human public dataset",
+      "species": "human",
+      "n": 109,
+      "n_analyzed_here": 1,
+      "comparator": "left/right imagery and preceding rest",
+      "measurement": "64-channel EEG 160 Hz",
+      "unit": "uV; log power ratio",
+      "effect_size": {
+        "nL": 15,
+        "nR": 15,
+        "L": -0.014418710168716016,
+        "R": -0.013765752556240796,
+        "contrast": -0.0006529576124752207,
+        "margin": -0.014418710168716016,
+        "hitL": 8,
+        "hitR": 8,
+        "correct_sign": 16,
+        "total": 30,
+        "occL": 0.015152880377959654,
+        "occR": 0.06113876093679614,
+        "both_sign_runs": 0
+      },
+      "uncertainty": null,
+      "confounders": [
+        "no independent EMG/EOG",
+        "visual targets differ",
+        "preceding rest may carry over",
+        "feedback and delayed retention not independently established",
+        "mirror not byte-compared against upstream"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 4,
+    "independent_publication_records": 4,
+    "new_data_descriptor_or_resource": 4,
+    "independent_intervention_replications": 0,
+    "negative": "Neo LR classification 58%, other effector pairs better; not evidence of generalized inability",
+    "raw_human_analysis": true
+  },
+  "data_access": {
+    "official": "https://physionet.org/content/eegmmidb/1.0.0/",
+    "mirror": "https://github.com/muhaiminsarker/eeg-motor-imagery",
+    "license": "ODC Attribution 1.0 upstream; no raw data republished",
+    "direct_download": "DNS failure",
+    "mirror_method": "GitHub contents base64 decoded in JS; blob SHA pinned, not compared with official upstream",
+    "n": 1,
+    "run_count": 3,
+    "bytes_each": 2596896,
+    "total_seconds": 375,
+    "EEG_channels": 64,
+    "annotation_channels": 1,
+    "sampling_Hz": 160,
+    "paired_trials": 45,
+    "heldout_pairs": 30,
+    "protocol": "chosen before inspecting numerical results: fixed C3/C4, O1/O2 comparator, Hann DFT 8-13 Hz inclusive, 2 seconds beginning 0.5s after cue and previous T0 onset. Run4 descriptive pilot; run8/12 held out within participant; no feature tuning. 15 pairs/run, none excluded. No independent EOG/EMG or verified feedback history.",
+    "runs": [
+      {
+        "run": 4,
+        "sha": "c17011b7101dbf5315cec20c55fa265ae0654b70",
+        "path": "data/S001/S001R04.edf",
+        "nL": 8,
+        "nR": 7,
+        "L": -0.17157390544003054,
+        "R": -0.41090106774512725,
+        "occL": 0.14761904457979805,
+        "occR": -0.037103650739525894,
+        "c3L": -0.15355997316268732,
+        "c4L": 0.018013932277343603,
+        "c3R": -0.44181603320435514,
+        "c4R": -0.03091496545922772,
+        "hitL": 3,
+        "hitR": 5,
+        "contrast": 0.2393271623050967,
+        "margin": -0.17157390544003054,
+        "sign_pass": false
+      },
+      {
+        "run": 8,
+        "sha": "e08a8c4e8c37e629684f55a6ed7f9b7f4f754990",
+        "path": "data/S001/S001R08.edf",
+        "nL": 8,
+        "nR": 7,
+        "L": 0.09172982007496248,
+        "R": 0.13491090502003775,
+        "occL": -0.25258706172180917,
+        "occR": 0.41343733343925454,
+        "c3L": -0.418407802406942,
+        "c4L": -0.5101376224819048,
+        "c3R": 0.31774986714213,
+        "c4R": 0.182838962122092,
+        "hitL": 5,
+        "hitR": 2,
+        "contrast": -0.04318108494507526,
+        "margin": -0.13491090502003775,
+        "sign_pass": false
+      },
+      {
+        "run": 12,
+        "sha": "b7f45b626a608d95518fed6cba7de90c284e043e",
+        "path": "data/S001/S001R12.edf",
+        "nL": 7,
+        "nR": 8,
+        "L": -0.13573131616149145,
+        "R": -0.14385782793548452,
+        "occL": 0.3211413856348383,
+        "occR": -0.24712249000285497,
+        "c3L": -0.42987142196480427,
+        "c4L": -0.2941401058033133,
+        "c3R": -0.40286803896209844,
+        "c4R": -0.25901021102661437,
+        "hitL": 3,
+        "hitR": 6,
+        "contrast": 0.008126511773993067,
+        "margin": -0.13573131616149145,
+        "sign_pass": false
+      }
+    ],
+    "heldout": {
+      "nL": 15,
+      "nR": 15,
+      "L": -0.014418710168716016,
+      "R": -0.013765752556240796,
+      "contrast": -0.0006529576124752207,
+      "margin": -0.014418710168716016,
+      "hitL": 8,
+      "hitR": 8,
+      "correct_sign": 16,
+      "total": 30,
+      "occL": 0.015152880377959654,
+      "occR": 0.06113876093679614,
+      "both_sign_runs": 0
+    },
+    "code": "// Run in JS environment with files loaded as Uint8Array a; EDF+ int16, 160 Hz. Equivalent compact implementation of executed analysis.\nfunction analyze(a){\nconst str=(o,n)=>String.fromCharCode(...a.slice(o,o+n)).trim(),ns=+str(252,4),head=+str(184,8),nr=+str(236,8),dur=+str(244,8);\nlet off=256;const field=w=>{let r=Array.from({length:ns},(_,i)=>str(off+i*w,w));off+=ns*w;return r};\nconst labels=field(16);field(80);const units=field(8),pmin=field(8).map(Number),pmax=field(8).map(Number),dmin=field(8).map(Number),dmax=field(8).map(Number);field(80);const samples=field(8).map(Number);\nconst chs=labels.map(s=>s.toLowerCase().replace(/\\./g,\"\")),ids=[\"c3\",\"c4\",\"o1\",\"o2\"].map(x=>chs.indexOf(x)),ann=labels.findIndex(x=>x.includes(\"Annotations\"));\nif(ids.some(x=>x<0)||ann<0)throw Error(\"channels\");\nconst start=samples.map((_,i)=>2*samples.slice(0,i).reduce((p,c)=>p+c,0)),recbytes=2*samples.reduce((p,c)=>p+c,0);if(a.length!==head+nr*recbytes)throw Error(\"length\");\nlet sig=ids.map(()=>[]),events=[];const dv=new DataView(a.buffer,a.byteOffset,a.byteLength);\nfor(let r=0;r<nr;r++){const o=head+r*recbytes;ids.forEach((k,j)=>{for(let t=0;t<samples[k];t++){const q=dv.getInt16(o+start[k]+2*t,true);sig[j].push(pmin[k]+(q-dmin[k])*(pmax[k]-pmin[k])/(dmax[k]-dmin[k]))}});\nconst raw=String.fromCharCode(...a.slice(o+start[ann],o+start[ann]+2*samples[ann]));for(const tal of raw.split(\"\\x00\")){const pp=tal.split(\"\\x14\");if(pp.length<2)continue;const [on,du]=pp[0].split(\"\\x15\").map(Number);for(const c of pp.slice(1))if(/^T[012]$/.test(c))events.push({on,du,c})}}\nconst fs=samples[ids[0]]/dur,N=2*fs;\nfunction power(x,i){let xx=x.slice(i,i+N);if(xx.length!==N)throw Error(\"short\");const mean=xx.reduce((a,b)=>a+b,0)/N;xx=xx.map((v,j)=>(v-mean)*(.5-.5*Math.cos(2*Math.PI*j/(N-1))));let p=0;for(let k=16;k<=26;k++){let re=0,im=0;for(let j=0;j<N;j++){re+=xx[j]*Math.cos(2*Math.PI*k*j/N);im+=xx[j]*Math.sin(2*Math.PI*k*j/N)}p+=re*re+im*im}return p}\nlet rows=[];for(let i=1;i<events.length;i++){const t=events[i],r=events[i-1];if(t.c===\"T0\"||r.c!==\"T0\"||t.du<2.5||r.du<2.5)continue;const feat=e=>{const p=sig.map(x=>power(x,Math.round((e.on+.5)*fs)));return [Math.log(p[0]/p[1]),Math.log(p[2]/p[3]),Math.log(p[0]),Math.log(p[1])]};const x=feat(t),y=feat(r);rows.push({c:t.c,d:x[0]-y[0],occ:x[1]-y[1],dc3:x[2]-y[2],dc4:x[3]-y[3]})}\nreturn rows;\n}"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "cue",
+        "type": "assigned visual input"
+      },
+      {
+        "id": "u",
+        "type": "intended imagery"
+      },
+      {
+        "id": "x",
+        "type": "latent motor cortical state"
+      },
+      {
+        "id": "w",
+        "type": "arousal, cue, muscles, eyes, carryover"
+      },
+      {
+        "id": "y",
+        "type": "scalp EEG log band power"
+      },
+      {
+        "id": "v",
+        "type": "external feedback, not verified"
+      }
+    ],
+    "edges": [
+      {
+        "from": "cue",
+        "to": "u",
+        "sign": null,
+        "evidence": "dataset task instructions",
+        "conditions": "compliance unverified"
+      },
+      {
+        "from": "cue",
+        "to": "w",
+        "sign": null,
+        "evidence": "plausible confound",
+        "conditions": "different visual targets"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": null,
+        "evidence": "hypothesized motor imagery response",
+        "conditions": "not independently isolated"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": null,
+        "evidence": "EEG mixing",
+        "conditions": "no source localization"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": null,
+        "evidence": "artifact alternative",
+        "conditions": "EOG/EMG absent"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothesis",
+        "conditions": "feedback status not independently verified"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent bilateral sensorimotor activity, visual/arousal and artifact states)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); no parameter identification attempted",
+    "measurement": "y=H(x)+epsilon; band powers P_i derived from scalp channels; D=log(P_C3/P_C4)_task-log(P_C3/P_C4)_rest",
+    "u": "imagery intent",
+    "v": "external feedback",
+    "w": "visual/arousal, carryover, EEG artifact",
+    "units": "natural log ratio, dimensionless"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0092",
+    "type": "analytical identity and conditional bound; known log-ratio algebra, no novelty claim",
+    "assumptions": "positive powers; multiplicative gains in power domain; common additive log contrast bias b within [-eta,eta] if independently calibrated",
+    "derivation": "If P_i^obs(t)=g_i(t) P_i^true(t), log double ratio Dobs=Dtrue+log(g3_task/g4_task)-log(g3_rest/g4_rest). Constant per-channel gains or unchanged relative gains cancel exactly. Differential gain drift does not. For mean responses L,R with target L>0,R<0, signed margin m=min(L,-R)=(L-R)/2-abs((L+R)/2). If both mean responses share unknown additive bias b, true L=Lobs-b and true R=Robs-b; inf_{|b|<=eta} min(Lobs-b,-Robs+b)=mobs-eta. Exact under stated interval. Separability L-R can be positive while margin is negative.",
+    "falsification": "heldout L>tau and R<-tau with calibrated error; if either sign fails, this endpoint not certified; not a test of all physiological control",
+    "observed": {
+      "nL": 15,
+      "nR": 15,
+      "L": -0.014418710168716016,
+      "R": -0.013765752556240796,
+      "contrast": -0.0006529576124752207,
+      "margin": -0.014418710168716016,
+      "hitL": 8,
+      "hitR": 8,
+      "correct_sign": 16,
+      "total": 30,
+      "occL": 0.015152880377959654,
+      "occR": 0.06113876093679614,
+      "both_sign_runs": 0
+    },
+    "limits": "no physiological gain/error calibration, no common bias model validated; additive mixing/artifact not canceled; descriptive one participant; no independent trial inference"
+  },
+  "control_axes": {
+    "measurability": "EEG proxy observed",
+    "modulation": "fixed signed endpoint failed",
+    "causal_effect": "unidentified",
+    "selective_control": "unidentified",
+    "bidirectional": "not certified for this feature",
+    "feedback_free_retention": "not measured",
+    "generalization": "two held-out runs same individual; failed signed endpoint"
+  },
+  "red_team": [
+    "single participant and nonrandom selection first dataset ID",
+    "not population evidence; trial dependence",
+    "no muscle or eye channel independent calibration",
+    "occipital comparator not validated negative control",
+    "different visual cues, resting epochs not randomly matched; carryover",
+    "no filtering or artifact rejection beyond demeaning and Hann; no significance claim",
+    "mirror blob provenance but no upstream byte check",
+    "classification or task modulation not evidence of learned control; no risky intervention"
+  ],
+  "negative_null_findings": [
+    "No heldout run met both signed means; pooled expected-sign trials 16/30, descriptive only",
+    "no new delayed feedback-free retention evidence",
+    "no verified individual signed causal control"
+  ],
+  "next_frontier": "F06b",
+  "next_question": "Can frozen signed EEG endpoints generalize across independent participants with a matched neutral cue and independent EMG/EOG, using whole-run/subject holdout and all opportunities? Prioritize Peterson EMG data for artifact calibration (one direction only), and seek Kaya CLA neutral-cue records with no feedback; do not optimize S001 or claim BCI decoding equals new control.",
+  "decisions": [
+    "prioritize actual raw data instead of another synthetic sweep",
+    "use first public subject and fixed frequency/electrode choices before numerical decoding",
+    "count four papers plus one resource DOI separately; no cohort replication claims"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "only": "one new run JSON plus checkpoint",
+    "raw_data_republished": false
+  }
+}
