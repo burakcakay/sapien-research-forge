@@ -1,0 +1,377 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-085",
+  "scheduled_slot_utc": "2026-12-07T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-084",
+    "last_path": "BKM/runs/20261207T151121Z-BKM-084.json",
+    "last_commit": "4ddfef0e6a694c4a779a3d461fa436c90f4f097a",
+    "checkpoint_blob": "d8819959ae4080fecda4571549c76845ff7032ae",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F05u",
+  "source_ledger": [
+    {
+      "doi": "10.1177/0271678X16646124",
+      "pmid": "27142868",
+      "date": "2016-05-03",
+      "authors": "Dolui et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4929707/",
+      "access": "indexed PMC abstract and discussion; PubMed abstract; UC eScholarship abstract; direct PMC CAPTCHA",
+      "type": "human cross-sectional paired modality multisite study",
+      "species": "human",
+      "n": 436,
+      "control": "paired phase contrast MRI vs pseudo-continuous ASL, two sites",
+      "measurement": "global cerebral blood flow",
+      "unit": "mL/100g/min",
+      "effect": {
+        "PC_mean": 55.76,
+        "PC_SD": 12.05,
+        "ASL_mean": 47.7,
+        "ASL_SD": 9.75,
+        "r": 0.59,
+        "p_difference": "<0.001",
+        "p_r": "<0.001",
+        "PC_site_difference": true
+      },
+      "uncertainty": {
+        "CI": null,
+        "SD": "reported between-person"
+      },
+      "confounders": [
+        "no gold standard",
+        "site differences",
+        "labeling efficiency and measurement errors",
+        "cross-sectional not longitudinal drift"
+      ]
+    },
+    {
+      "doi": "10.3390/s24082630",
+      "pmid": "38676247",
+      "date": "2024-04-20",
+      "authors": "Fletcher et al.",
+      "url": "https://www.mdpi.com/1424-8220/24/8/2630",
+      "access": "publisher full text abstract, introduction, discussion and data statement",
+      "type": "human methodological reliability",
+      "species": "human",
+      "n": null,
+      "n_by_subset": {
+        "duration_analysis": 52,
+        "repeated_days": 15
+      },
+      "control": "shorter windows against full 10-minute recording; repeated morning and afternoon over five days",
+      "measurement": "FD-NIRS oxygen saturation and hemoglobin",
+      "unit": "percentage points; micromolar; ICC",
+      "effect": {
+        "ICC_range": [
+          0.5,
+          0.96
+        ],
+        "MDC_StO2_female": 1.15,
+        "MDC_StO2_male": 2.75,
+        "MDC_THb_female": 3.12,
+        "MDC_THb_male": 5.51
+      },
+      "uncertainty": {
+        "MDC_StO2_female_CI": [
+          0.336,
+          1.96
+        ],
+        "MDC_StO2_male_CI": [
+          0.807,
+          4.7
+        ],
+        "MDC_THb_female_CI": [
+          0.915,
+          5.33
+        ],
+        "MDC_THb_male_CI": [
+          1.62,
+          9.42
+        ]
+      },
+      "confounders": [
+        "extracerebral layers",
+        "diurnal variation",
+        "small repeated-day subgroup",
+        "duration comparator is not independent truth"
+      ],
+      "data_access": "on request; no request sent"
+    },
+    {
+      "doi": "10.1364/BOE.8.004987",
+      "pmid": "29188096",
+      "date": "2017-10-12",
+      "authors": "Giacalone et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29188096/",
+      "access": "PubMed abstract and figure legends; indexed PMC abstract; direct PMC CAPTCHA",
+      "type": "human observational optical reproducibility",
+      "species": "human",
+      "n": 88,
+      "control": "three measurements at five-minute intervals; no gold standard",
+      "measurement": "TD-NIRS hemoglobin and saturation",
+      "unit": "micromolar; percent",
+      "effect": {
+        "repeat_variation_percent": [
+          1.8,
+          6.9
+        ],
+        "HbR_mean": 24,
+        "HbR_SD": 7,
+        "HbO_mean": 33.3,
+        "HbO_SD": 9.5,
+        "HbT_mean": 57.4,
+        "HbT_SD": 15.8,
+        "StO2_mean": 58,
+        "StO2_SD": 4.2
+      },
+      "uncertainty": {
+        "CI": null,
+        "SD": "between-person global values"
+      },
+      "confounders": [
+        "homogeneous semi-infinite diffusion model",
+        "scalp/skull contributions",
+        "short repeat interval not cross-session drift"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2019.03.016",
+      "pmid": "30894335",
+      "date": "2019-03-17",
+      "authors": "Yang et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30894335/",
+      "access": "PubMed indexed abstract only; direct page limited",
+      "type": "human repeated-measure reliability",
+      "species": "human",
+      "n": 15,
+      "control": "rest vs psychomotor vigilance task; three scans",
+      "measurement": "absolute regional CBF and task-induced change ICC",
+      "unit": "ICC; mL/100g/min",
+      "effect": {
+        "absolute_reliability": "excellent",
+        "change_reliability": "poor to moderate",
+        "numeric_ICC": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small sample",
+        "task dependence",
+        "reliability not causal specificity",
+        "no sham training"
+      ]
+    }
+  ],
+  "new_evidence": [
+    "Dolui: independent quantitative modalities disagree at individual level; authors reject individual PC calibration of ASL.",
+    "Fletcher: repeated-day MDC depends on population/measurement; cannot use MDC as uniform deterministic offset bound.",
+    "Giacalone: short-interval absolute optical repeatability does not establish absolute source specificity.",
+    "Yang: stable absolute flow and unreliable task differences can coexist."
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "MDPI publisher",
+      "UC eScholarship",
+      "NLM Dataset Catalog"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "synthetic_computation": true,
+    "prior_candidate": {
+      "doi": "10.6084/m9.figshare.28225415.v3",
+      "url": "https://datasetcatalog.nlm.nih.gov/dataset?q=0002494676",
+      "license": "CC BY 4.0",
+      "status": "metadata and publisher availability confirmed; DOI open returned internal error; no file download or raw analysis"
+    },
+    "limits": "Fletcher raw data on request; no contact. No independently calibrated target-null drift trajectory obtained."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned voluntary command"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "w",
+        "type": "shared physiological drive"
+      },
+      {
+        "id": "z",
+        "type": "hypothetical sustained target"
+      },
+      {
+        "id": "g",
+        "type": "nonzero DC contrast gain"
+      },
+      {
+        "id": "b",
+        "type": "offset and residual common physiology"
+      },
+      {
+        "id": "d",
+        "type": "recovered mixture contrast"
+      },
+      {
+        "id": "a",
+        "type": "independent offset reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "not established"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "unknown",
+        "evidence": "alternative",
+        "condition": "shared arousal"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "learning hypothesis",
+        "condition": "feedback"
+      },
+      {
+        "from": "w",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "measurement model",
+        "condition": "bounded residual only"
+      },
+      {
+        "from": "z",
+        "to": "d",
+        "sign": "+",
+        "evidence": "model",
+        "condition": "independently calibrated positive DC gain"
+      },
+      {
+        "from": "g",
+        "to": "d",
+        "sign": "multiplicative",
+        "evidence": "model",
+        "condition": "constant gain"
+      },
+      {
+        "from": "b",
+        "to": "d",
+        "sign": "+",
+        "evidence": "model",
+        "condition": "same offset"
+      },
+      {
+        "from": "b",
+        "to": "a",
+        "sign": "+",
+        "evidence": "model",
+        "condition": "target-null reference, known scale"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target, shared physiology, offset, learned policy)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); sampled plateau z constant over prespecified test windows; |b_i-b_j|<=L|t_i-t_j|",
+    "measurement": "y=H(x)+epsilon; contrast d_i=g*z+b_i+e_i; target-null reference a_j=b_j+e_j; e bound includes mixture-recovery error after calibrated subtraction",
+    "u": "assigned voluntary cue, realized actuator unknown",
+    "v": "external feedback",
+    "w": "arousal, systemic physiology and drift",
+    "parameter_identification": "no fitted physiological g, L or error envelope; independently calibrated joint bounds required"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0086",
+    "type": "sharp conditional scalar set identification by Lipschitz interval extension; known mathematical machinery, no priority claim",
+    "assumptions": [
+      "fixed plateau target z; shared positive constant gain g in [gmin,gmax], gmin>0; reference rows type=0 and test rows type=1; y_i=type_i*p+b_i+e_i with p=g*z",
+      "joint rectangular |e_i|<=eta_i; offset b Lipschitz with known L across observed times; no unbounded hidden shift or reference leakage; mixture recovery error included in eta_i",
+      "missing rows omitted, no inference about missing target plateaus; fixed selection and independent calibration; g independent of feasible p and b"
+    ],
+    "derivation": "For given p, each offset lies in interval I_i=[y_i-type_i*p-eta_i,y_i-type_i*p+eta_i]. A common L-Lipschitz offset exists iff every pair of intervals satisfies lower_i<=upper_j+L|t_i-t_j| (both directions). Necessity immediate; sufficiency construct b(t)=max_i(lower_i-L|t-t_i|), an L-Lipschitz function inside every interval at observation times. Thus |(y_i-y_j)-(type_i-type_j)*p|<=eta_i+eta_j+L|t_i-t_j|. Same-type pairs check model coherence independent of p; different-type pairs give closed intervals for p whose intersection is exact. With no reference, p unbounded unless external prior. For independent g in positive bounded interval, z extrema are min/max of the four endpoint ratios; any intervening z attainable by continuity. Empty intersection falsifies joint assumptions only. O(n^2) pair check, no inversion or future prediction; offline bracketing cannot be called online control.",
+    "countermodel": "Without target-null reference, z->z+k, b->b-g*k leaves all d unchanged despite nonzero DC gain, and Lipschitz drift unchanged. Even with reference, allowing arbitrary session-specific offset jumps recreates ambiguity. Repeated observations alone do not shrink deterministic shared offset error.",
+    "falsification": "Same-type drift violations or empty p interval reject bounded common-offset model; positive lower bound conditional on target-null reference/exclusion and transport, not voluntary causality. Prospective fixed blocks and independent calibration of L and g; retain all missingness and compare randomized sham/neutral commands. Test plateau assumption independently; no risky intervention proposed.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function solve(rows,L,lo=-6,hi=6){for(let i=0;i<rows.length;i++)for(let j=i+1;j<rows.length;j++){const a=rows[i],b=rows[j],d=a.y-b.y,k=a.e+b.e+L*Math.abs(a.t-b.t),h=a.type-b.type;if(!h){if(Math.abs(d)>k)return null;}else{let q=d/h;lo=Math.max(lo,q-k);hi=Math.min(hi,q+k);if(lo>hi)return null;}}return [lo,hi]}\nfunction brute(rows,L){let vals=[];for(let p=-6;p<=6;p++){function rec(i,prev){if(i===rows.length)return true;let r=rows[i],m=r.y-r.type*p;for(let b=m-r.e;b<=m+r.e;b++){if(i&&Math.abs(b-prev)>L*(r.t-rows[i-1].t))continue;if(rec(i+1,b))return true;}return false;}if(rec(0,0))vals.push(p);}return vals.length?[vals[0],vals.at(-1)]:null}\nlet cases=0,feasible=0,mismatch=0;for(let type=0;type<27;type++)for(let val=0;val<27;val++)for(const L of [0,1])for(const e of [0,1]){let a=type,b=val,rows=[];for(const t of [0,1,3]){let k=a%3,y=(b%3-1)*2;a=Math.floor(a/3);b=Math.floor(b/3);if(k!==2)rows.push({t,type:k,y,e});}let x=solve(rows,L),y=brute(rows,L);cases++;if(x)feasible++;if(JSON.stringify(x)!==JSON.stringify(y))mismatch++;}console.log({cases,feasible,mismatch});",
+      "output": {
+        "cases": 2916,
+        "feasible": 2360,
+        "mismatch": 0,
+        "example": {
+          "p": [
+            2.3,
+            3.7
+          ],
+          "z": [
+            1.9166666666666665,
+            4.625
+          ],
+          "no_reference_clipped": [
+            -6,
+            6
+          ],
+          "missing_near_measurements": [
+            1.8,
+            4.2
+          ]
+        },
+        "Dolui_aggregate": {
+          "mean_difference": 8.059999999999995,
+          "r_squared": 0.34809999999999997,
+          "paired_difference_SD_approx": 10.08115816759166
+        }
+      },
+      "method": "Exact integer enumeration for three times, three row states (reference/test/missing), three values and two drift/error bounds, p restricted to integer [-6,6] for testing; integer endpoints allow integer offset witnesses. Real-valued result proved separately. Example uses same solver; no reference result clipped only for illustration. Dolui SD reconstructed from rounded paired correlation and marginal SDs; not reported individual error bound.",
+      "units": "synthetic normalized units; aggregate CBF in mL/100g/min"
+    }
+  },
+  "control_axes": {
+    "measurement": "conditional sharp plateau interval and published quantitative readout reliability",
+    "modulation": "no new evidence",
+    "causal_effect": "no new randomized voluntary effect",
+    "selectivity": "not demonstrated; reference leakage unresolved",
+    "bidirectional": "not tested",
+    "retention_without_feedback": "not tested; plateau not learned retention",
+    "generalization": "not established; session transport and individual calibration unresolved"
+  },
+  "red_team": [
+    "Absolute instrument units do not imply biological specificity or target-null reference.",
+    "Pairwise interval criterion assumes a shared offset and bounded joint errors, not independently estimated marginal CIs; MDC/ICC cannot substitute deterministic envelope.",
+    "Missing measurements can erase all cross-type constraints; missingness mechanism and plateau membership require audit.",
+    "Unbounded session shift, target leakage, variable gain, or target dynamics invalidate sharpness.",
+    "No individual data or gold standard; reconstructed SD is approximate and not individual calibration.",
+    "No independent intervention replication; no systematic publication bias assessment; no clinical advice."
+  ],
+  "negative_null_findings": [
+    "Dolui authors do not support individual ASL calibration using PC; site dependence.",
+    "Yang task-induced changes poor to moderate reliability despite excellent absolute reliability.",
+    "Fletcher 15 repeat-day subjects; short-duration reference not ground truth; data on request.",
+    "No calibrated absolute target or drift envelope; no new human waveform analysis or direct selective voluntary control."
+  ],
+  "next_frontier": "F05v",
+  "next_question": "Can independently target-null, bracketing references calibrate the offset drift envelope at subject/session level, and can a genuine voluntary target contrast survive drift transport, gain uncertainty and missingness without conditioning on responders? If no empirical calibration is available, pivot to randomized transfer trials with explicit negative/neutral cues rather than further synthetic decoder optimization.",
+  "decisions": [
+    "Extend prior DC ambiguity to nonzero gain with unknown drifting offset; use exact Lipschitz compatibility rather than another filter benchmark.",
+    "Four distinct publications, no new intervention replication; no total n across Fletcher subsets.",
+    "Raw Figshare DOI resolution failed; record metadata only; use published aggregate moments and synthetic tests."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
