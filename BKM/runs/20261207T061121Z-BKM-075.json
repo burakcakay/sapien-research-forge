@@ -1,0 +1,451 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-075",
+  "scheduled_slot_utc": "2026-12-07T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-074",
+    "path": "BKM/runs/20261207T051121Z-BKM-074.json",
+    "commit": "864965faf0c08f22e69d4a7279812105a3086090"
+  },
+  "frontier": "F05k",
+  "source_ledger": [
+    {
+      "citation": "Warby et al. 2014",
+      "date": "2014-02-23",
+      "doi": "10.1038/nmeth.2855",
+      "pmid": "24562424",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3972193/",
+      "access": "indexed full-text methods/results",
+      "type": "human observational detector benchmark",
+      "species": "human",
+      "n": 110,
+      "comparator": "24 experts, non-experts, six automated detectors vs consensus",
+      "measurement": "event F1",
+      "unit": "proportion",
+      "effect": {
+        "automated_range": [
+          0.21,
+          0.52
+        ],
+        "optimized_max": 0.53,
+        "ensemble": 0.54
+      },
+      "uncertainty": null,
+      "confounders": [
+        "consensus construction",
+        "older cohort",
+        "threshold optimization",
+        "same WSC cohort as A7 and Wendt"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "citation": "Lacourse et al. A7 2019",
+      "date": "2018-08-11",
+      "issue_date": "2019-03-15",
+      "doi": "10.1016/j.jneumeth.2018.08.014",
+      "pmid": "30107208",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6415669/",
+      "access": "indexed full-text methods/results/table 3",
+      "type": "human EEG algorithm validation",
+      "species": "human",
+      "n": 110,
+      "comparator": "WSC consensus, block-split train/validation, individual experts",
+      "measurement": "event precision, recall, F1",
+      "unit": "proportion",
+      "effect": {
+        "precision": 0.74,
+        "recall": 0.68,
+        "F1": 0.7,
+        "expert_F1": 0.67
+      },
+      "uncertainty": {
+        "sd_bootstrap_F1": 0.03,
+        "expert_sd_F1": 0.13
+      },
+      "confounders": [
+        "same WSC cohort as Warby",
+        "block rather than guaranteed subject split",
+        "offline window extension",
+        "not true causal event timing"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "citation": "Kaulen et al. 2022 SUMO",
+      "date": "2022-05-10",
+      "doi": "10.1038/s41598-022-11210-y",
+      "pmid": "35538137",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9090778/",
+      "access": "indexed full-text methods/results",
+      "type": "human EEG algorithm validation",
+      "species": "human",
+      "n": 180,
+      "n_test": null,
+      "comparator": "MODA held-out test A7 vs SUMO",
+      "measurement": "F1 difference",
+      "unit": "proportion",
+      "effect": {
+        "younger": 0.1,
+        "older": 0.08
+      },
+      "uncertainty": null,
+      "confounders": [
+        "same MODA source as prior round",
+        "individual experts not evaluated on test set",
+        "offline agreement not causal trigger timestamp"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "citation": "O'Reilly and Nielsen 2015",
+      "date": "2015-06-24",
+      "doi": "10.3389/fnhum.2015.00353",
+      "pmid": "26157375",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2015.00353/full",
+      "access": "indexed full-text methods/results",
+      "type": "human EEG multiset benchmark",
+      "species": "human",
+      "n": 65,
+      "n_by_dataset": [
+        8,
+        28,
+        19,
+        10
+      ],
+      "comparator": "four algorithms vs different experts on four datasets",
+      "measurement": "detector agreement and precision/recall",
+      "unit": "proportion",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "MASS and DREAMS reused in other publications",
+        "different scoring rules",
+        "one MASS expert excludes four nights",
+        "sparse-event specificity misleading"
+      ],
+      "new_to_checkpoint": true
+    }
+  ],
+  "new_evidence": {
+    "distinct_new_dois": 4,
+    "independent_intervention_replications": 0,
+    "empirical_annotation_reanalysis": true,
+    "raw_waveform_analysis": false,
+    "actual_trigger_logs": false,
+    "negative": "Warby detector F1 max 0.53 despite tuning; O'Reilly scoring rules confound; no biological ground truth."
+  },
+  "data_access": [
+    {
+      "repository": "https://github.com/klacourse/MODA_GC",
+      "path": "input/3_EventLocations_exp_re.txt",
+      "blob_sha": "af759574ce8314e0ad1ea497f0381377c594777e",
+      "full_text_loaded": true,
+      "raw_public_annotation_or_roster": true
+    },
+    {
+      "repository": "https://github.com/klacourse/MODA_GC",
+      "path": "input/1_EpochViews_exp_re.txt",
+      "blob_sha": "dfe7f9cc146da8bfb8f0dc862b9a66bf13003337",
+      "full_text_loaded": true,
+      "raw_public_annotation_or_roster": true
+    },
+    {
+      "repository": "https://github.com/klacourse/MODA_GC",
+      "path": "input/5_userSubtypeAnonymLUT_exp_re.txt",
+      "blob_sha": "091c03a58e39ec0b2c53654547253ebaa48cf92e",
+      "full_text_loaded": true,
+      "raw_public_annotation_or_roster": true
+    },
+    {
+      "repository": "https://github.com/klacourse/MODA_GC",
+      "path": "input/6_segListSrcDataLoc_p1.txt",
+      "blob_sha": "3000fba0adb7c80195379e586fa9498e2cef9431",
+      "full_text_loaded": true,
+      "raw_public_annotation_or_roster": true
+    },
+    {
+      "repository": "https://github.com/klacourse/MODA_GC",
+      "path": "input/7_segListSrcDataLoc_p2.txt",
+      "blob_sha": "87c91334f3c64f930c4d12419421612b47ae175d",
+      "full_text_loaded": true,
+      "raw_public_annotation_or_roster": true
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "w",
+      "latent_event",
+      "EEG",
+      "rater_A",
+      "rater_B",
+      "detector",
+      "actual_trigger"
+    ],
+    "edges": [
+      {
+        "from": "latent_event",
+        "to": "EEG",
+        "sign": "context dependent",
+        "evidence": "measurement model",
+        "conditions": "sleep N2"
+      },
+      {
+        "from": "EEG",
+        "to": "rater_A",
+        "sign": "unknown",
+        "evidence": "MODA public annotations",
+        "conditions": "offline"
+      },
+      {
+        "from": "EEG",
+        "to": "rater_B",
+        "sign": "unknown",
+        "evidence": "MODA public annotations",
+        "conditions": "offline"
+      },
+      {
+        "from": "EEG",
+        "to": "detector",
+        "sign": "unknown",
+        "evidence": "A7/SUMO",
+        "conditions": "offline benchmark"
+      },
+      {
+        "from": "w",
+        "to": "EEG",
+        "sign": "unknown",
+        "evidence": "artifact and state confounds",
+        "conditions": "not estimated"
+      },
+      {
+        "from": "u",
+        "to": "latent_event",
+        "sign": "unknown",
+        "evidence": "hypothesis only",
+        "conditions": "awake voluntary transfer untested"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis only",
+        "conditions": "not in sleep dataset"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent event state,event age,amplitude,arousal)",
+    "measurement": "y=H(x)+epsilon; O_j=O+e_j conditional on identity match",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary input, v external feedback, w disturbance; no fitted physiology"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0076",
+    "type": "empirical annotation audit plus conditional interval result; not novel universal theorem",
+    "assumptions": "matched event identity, true offset between two annotator ends (not established), hypothetical cue C=max(onsetA,onsetB)+d; no real detector trigger",
+    "derivation": "For each matched pair, I(C<min(OA,OB)) <= I(C<O) <= I(C<max(OA,OB)); sum and divide by matched pairs. Width equals fraction straddling C; offset spread not upper bound on latent error unless enclosure certified.",
+    "falsification": "third independent validated modality with true offset outside bracket falsifies enclosure; actual logged trigger required for deployment; test subject-held-out and cluster uncertainty",
+    "method": "Full public TSV files, PSG-technologist subtype, official phase/subject/epoch roster with phase2 +2025 index offset; same epoch pair only when both viewed; greedy descending IoU one-to-one matches, thresholds .2/.5; sensitivity excluding boundary annotations (2.5-22.5s); raw UI labels not cleaned consensus; overlapping windows and multiple scorer pairs duplicate biological events; descriptive pair-weighted metrics; quantiles floor index; no person-level records exported.",
+    "code_language": "JavaScript",
+    "code": "function analyze(inputs){\nconst rows=s=>s.trimEnd().split(/\\r?\\n/).slice(1).map(r=>r.split(\"\\t\"));\nconst tech=new Set(rows(inputs[2]).filter(r=>r[1]===\"psgTech\").map(r=>r[0]));const eligible=new Set(),roster=new Set();\nfor(let p=1;p<=2;p++)for(const r of rows(inputs[p+2])){roster.add(r[1]);for(let j=0;j<5;j++)eligible.add(`phase${p}|${+r[0]+j+(p===2?2025:0)}|${r[1]}`)}\nconst sub=f=>f.split(\"-smp\")[0].split(\"-\").slice(2).join(\"-\");\nconst epochs=new Map();let offRosterViews=0;for(const r of rows(inputs[1])){if(!tech.has(r[4]))continue;if(!eligible.has(`${r[3]}|${+r[1]}|${sub(r[0])}`)){offRosterViews++;continue}const k=r[3]+\"|\"+r[0];if(!epochs.has(k))epochs.set(k,new Map());epochs.get(k).set(r[4],[])}\nlet excluded=0,valid=0,offRosterEvents=0;for(const r of rows(inputs[0])){if(!tech.has(r[5]))continue;if(!eligible.has(`${r[1]}|${+r[3]}|${r[2]}`)){offRosterEvents++;continue}const a=epochs.get(r[1]+\"|\"+r[0])?.get(r[5]);const s=+r[10],e=s+(+r[11]);if(!a||!Number.isFinite(s)||!Number.isFinite(e)||e<=s){excluded++;continue}a.push([s,e]);valid++}\nfunction quant(a,p){const b=a.slice().sort((a,b)=>a-b);return b[Math.floor((b.length-1)*p)]}\nfunction calc(th,interior){let pairs=0,den=0,matches=0,offset=[],onset=[],timing=[0.2,0.4,0.6].map(d=>({d,lo:0,hi:0})),subjects=new Map(),raters=new Set();let phase={};for(const [key,group] of epochs){const g=[...group.entries()];for(let i=0;i<g.length;i++)for(let j=i+1;j<g.length;j++){const filter=a=>!interior||a[0]>=2.5&&a[1]<=22.5;const a=g[i][1].filter(filter),b=g[j][1].filter(filter);pairs++;den+=a.length+b.length;const cs=[];for(let x=0;x<a.length;x++)for(let y=0;y<b.length;y++){const ov=Math.max(0,Math.min(a[x][1],b[y][1])-Math.max(a[x][0],b[y][0]));const u=Math.max(a[x][1],b[y][1])-Math.min(a[x][0],b[y][0]);if(ov/u>=th)cs.push([ov/u,x,y])}cs.sort((x,y)=>y[0]-x[0]||x[1]-y[1]||x[2]-y[2]);const aa=new Set(),bb=new Set();for(const [,x,y] of cs){if(aa.has(x)||bb.has(y))continue;aa.add(x);bb.add(y);matches++;const o=Math.abs(a[x][1]-b[y][1]);offset.push(o);onset.push(Math.abs(a[x][0]-b[y][0]));const base=Math.max(a[x][0],b[y][0]),lo=Math.min(a[x][1],b[y][1]),hi=Math.max(a[x][1],b[y][1]);for(const t of timing){t.lo+=+(base+t.d<lo);t.hi+=+(base+t.d<hi)};const id=sub(key.split(\"|\")[1]);if(!subjects.has(id))subjects.set(id,[]);subjects.get(id).push(o);raters.add(g[i][0]);raters.add(g[j][0]);const p=key.split(\"|\")[0];phase[p]=(phase[p]||0)+1}}}return {th,interior,pairs,den,matches,microF1:2*matches/den,offsetMs:[.5,.9,.95].map(p=>1000*quant(offset,p)),onsetMs:[.5,.9,.95].map(p=>1000*quant(onset,p)),offsetOver100:offset.filter(x=>x>.1).length/matches,offsetOver200:offset.filter(x=>x>.2).length/matches,subjectMedianOffsetMs:[.5,.9].map(p=>1000*quant([...subjects.values()].map(a=>quant(a,.5)),p)),timing,subjects:subjects.size,raters:raters.size,phase}}\nreturn {totalRows:rows(inputs[0]).length,views:rows(inputs[1]).length,tech:tech.size,roster:roster.size,eligibleEpochs:eligible.size,epochs:epochs.size,valid,excluded,offRosterViews,offRosterEvents,results:[calc(.2,false),calc(.5,false),calc(.2,true)]}\n}",
+    "input_order": [
+      "input/3_EventLocations_exp_re.txt",
+      "input/1_EpochViews_exp_re.txt",
+      "input/5_userSubtypeAnonymLUT_exp_re.txt",
+      "input/6_segListSrcDataLoc_p1.txt",
+      "input/7_segListSrcDataLoc_p2.txt"
+    ],
+    "output": {
+      "totalRows": 38088,
+      "views": 26264,
+      "tech": 47,
+      "roster": 180,
+      "eligibleEpochs": 3745,
+      "epochs": 3745,
+      "valid": 29104,
+      "excluded": 7,
+      "offRosterViews": 915,
+      "offRosterEvents": 761,
+      "results": [
+        {
+          "th": 0.2,
+          "interior": false,
+          "pairs": 37006,
+          "den": 117866,
+          "matches": 33130,
+          "microF1": 0.5621638131437395,
+          "offsetMs": [
+            81.99605097827956,
+            377.7769300672737,
+            573.521168278968
+          ],
+          "onsetMs": [
+            71.12375533428406,
+            305.5231942070868,
+            466.05816342658454
+          ],
+          "offsetOver100": 0.4311198309689104,
+          "offsetOver200": 0.21907636583157258,
+          "subjectMedianOffsetMs": [
+            81.69353954151592,
+            127.15697298208894
+          ],
+          "timing": [
+            {
+              "d": 0.2,
+              "lo": 33087,
+              "hi": 33125
+            },
+            {
+              "d": 0.4,
+              "lo": 31251,
+              "hi": 32612
+            },
+            {
+              "d": 0.6,
+              "lo": 21068,
+              "hi": 26752
+            }
+          ],
+          "subjects": 178,
+          "raters": 47,
+          "phase": {
+            "phase1": 22078,
+            "phase2": 11052
+          }
+        },
+        {
+          "th": 0.5,
+          "interior": false,
+          "pairs": 37006,
+          "den": 117866,
+          "matches": 29799,
+          "microF1": 0.5056420002375579,
+          "offsetMs": [
+            71.16326853168874,
+            266.7140825035581,
+            373.39971550497705
+          ],
+          "onsetMs": [
+            67.65153311205907,
+            240.1296032874978,
+            333.3333333333357
+          ],
+          "offsetOver100": 0.38561696701231585,
+          "offsetOver200": 0.1627235813282325,
+          "subjectMedianOffsetMs": [
+            72.19851430377666,
+            100.96930533117998
+          ],
+          "timing": [
+            {
+              "d": 0.2,
+              "lo": 29790,
+              "hi": 29796
+            },
+            {
+              "d": 0.4,
+              "lo": 28618,
+              "hi": 29393
+            },
+            {
+              "d": 0.6,
+              "lo": 19846,
+              "hi": 23998
+            }
+          ],
+          "subjects": 178,
+          "raters": 47,
+          "phase": {
+            "phase1": 20133,
+            "phase2": 9666
+          }
+        },
+        {
+          "th": 0.2,
+          "interior": true,
+          "pairs": 37006,
+          "den": 91266,
+          "matches": 25550,
+          "microF1": 0.5599018254333487,
+          "offsetMs": [
+            80.77544426494399,
+            373.3997155049789,
+            574.8519116855153
+          ],
+          "onsetMs": [
+            71.12375533428406,
+            302.27596017070016,
+            455.5555555555548
+          ],
+          "offsetOver100": 0.42731898238747557,
+          "offsetOver200": 0.2171037181996086,
+          "subjectMedianOffsetMs": [
+            80.89141773352182,
+            124.46657183499354
+          ],
+          "timing": [
+            {
+              "d": 0.2,
+              "lo": 25518,
+              "hi": 25547
+            },
+            {
+              "d": 0.4,
+              "lo": 24183,
+              "hi": 25179
+            },
+            {
+              "d": 0.6,
+              "lo": 16200,
+              "hi": 20649
+            }
+          ],
+          "subjects": 178,
+          "raters": 47,
+          "phase": {
+            "phase1": 16931,
+            "phase2": 8619
+          }
+        }
+      ]
+    },
+    "virtual_600ms": {
+      "lower": 0.6359191065499548,
+      "upper": 0.8074856625415032,
+      "width": 0.17156655599154844
+    }
+  },
+  "control_axes": {
+    "measurability": "annotation reliability quantified, latent accuracy unknown",
+    "modulation": "not studied",
+    "causal": "not studied",
+    "selectivity": "not studied",
+    "bidirectionality": "not studied",
+    "retention_without_feedback": "not studied",
+    "generalization": "awake transfer unknown"
+  },
+  "red_team": [
+    "Raw source includes non-roster views; filter official phase-specific epoch/subject joins. Phase2 local roster IDs offset by 2025 in raw source; preliminary no-offset join erroneously omitted phase2, corrected before commit.",
+    "Greedy matching not maximum-cardinality; thresholds and boundary sensitivity reported; duplicate events across epochs and pairs; no inferential CI or publication-bias quantification.",
+    "Neither rater independent of EEG nuisance; both can be wrong in same direction; true offset may be outside bracket.",
+    "Virtual cue offsets are hypothetical, not actual command latency or intervention protocol.",
+    "Sleep is not awake voluntary physiology; no clinical recommendations."
+  ],
+  "negative_null_findings": [
+    "No actual detector trigger stream or raw EEG loaded; MASS waveforms licensed.",
+    "No direct intentional event control, durable retention, or causal bandwidth estimate."
+  ],
+  "next_frontier": "F05l",
+  "next_question": "Can public awake EEG/MEG with actual causal detector trigger logs and independent blinded reference bound timely target access? If no logs, replay causal detector on licensed open signals, separate replay timestamps from actual human intervention.",
+  "decisions": "Prioritized real human event annotations over synthetic sweeps; chose IoU thresholds .2/.5 and hypothetical delay grid for diagnostic sensitivity only; no raw annotation rows or individual IDs written.",
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main": false
+  }
+}
