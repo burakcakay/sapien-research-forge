@@ -1,0 +1,442 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-080",
+  "scheduled_slot_utc": "2026-12-07T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-079",
+    "last_path": "BKM/runs/20261207T101121Z-BKM-079.json",
+    "last_commit": "78d7d87baa3a500f7995faac00430649111a9319",
+    "checkpoint_blob": "15c18b6a9cc3400bc094821879bf0c44b6ffdc92"
+  },
+  "frontier": "F05p",
+  "source_ledger": {
+    "new_sources": [
+      {
+        "doi": "10.1038/s42003-025-08465-2",
+        "pmid": "40640486",
+        "date": "2025-07-11",
+        "citation": "Pierrieau et al., Communications Biology",
+        "url": "https://www.nature.com/articles/s42003-025-08465-2",
+        "access": "publisher indexed methods/results and PubMed; PMC direct CAPTCHA",
+        "species": "human",
+        "study_type": "two within-subject counterbalanced experiments",
+        "n_enrolled": 60,
+        "n_analyzed": 58,
+        "comparator": "active beta-down vs beta-up; passive sham with no active strategy; not a cue-matched sham factorial",
+        "measurement": "C3/D19 beta power, force, reaction time, movement time",
+        "units": [
+          "percent change",
+          "ms",
+          "standardized effect"
+        ],
+        "effects": [
+          {
+            "contrast": "down vs up",
+            "W": 510,
+            "p": 0.028,
+            "r": -0.4
+          },
+          {
+            "contrast": "down vs passive",
+            "p": 0.159,
+            "d": -0.22
+          },
+          {
+            "contrast": "up vs passive",
+            "p": 0.227,
+            "r": 0.18
+          },
+          {
+            "contrast": "beta and force",
+            "F": 8.1,
+            "p": 0.01
+          },
+          {
+            "contrast": "instruction effect on force",
+            "p": 0.178
+          },
+          {
+            "contrast": "beta and reaction time",
+            "p": 0.136
+          },
+          {
+            "contrast": "fast vs slow beta",
+            "p": 0.734,
+            "d": 0.06
+          },
+          {
+            "responders": 34,
+            "anti_responders": 14,
+            "non_responders": 10,
+            "denominator": 58
+          }
+        ],
+        "uncertainty": "multiple LME outcomes, two exclusions; responder classification is within-person significance, not a binary ground-truth capability",
+        "confounders": [
+          "active imagery vs relaxation and passive sham differ in strategy",
+          "block fatigue and condition order",
+          "first 10 active trials only in EXP1 behavioral model",
+          "postassignment achieved EEG associations do not identify mediator"
+        ],
+        "dataset": {
+          "doi": "10.5281/zenodo.14638353",
+          "url": "https://zenodo.org/records/14638353",
+          "access": "landing metadata and file inventory verified; no files downloaded",
+          "files": [
+            {
+              "name": "EXP1.zip",
+              "size": "1.1 GB",
+              "md5": "f4e6f1c543c6623add48aad4735e4aaa"
+            },
+            {
+              "name": "EXP2.zip",
+              "size": "17.0 GB",
+              "md5": "5c567dcfe01761295f4888d5eb391d2c"
+            }
+          ],
+          "license": "CC BY 4.0",
+          "note": "preprocessed EEG, behavior and Matlab code, processed intermediate data; source XLSX mentioned by publisher, not retrieved"
+        }
+      },
+      {
+        "doi": "10.1093/cercor/bhac525",
+        "pmid": "36600612",
+        "date": "2023-01-03",
+        "citation": "Kodama et al., Cerebral Cortex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36600612/",
+        "access": "PubMed abstract; indexed Oxford methods/results excerpts, direct access failed",
+        "species": "human",
+        "study_type": "double-blind randomized yoked-sham study",
+        "n_enrolled": null,
+        "n_analyzed": null,
+        "comparator": "motor imagery with real versus others' EEG feedback",
+        "measurement": "SMR-ERD, MRI grey/white matter volume",
+        "units": [
+          "relative EEG power",
+          "MRI volume"
+        ],
+        "effects": [
+          {
+            "endpoint": "SMR learning rate",
+            "direction": "between-arm difference",
+            "estimate": null,
+            "p": null
+          },
+          {
+            "endpoint": "MRI changes",
+            "direction": "both arms changed, spatial patterns differed",
+            "estimate": null,
+            "p": null
+          },
+          {
+            "endpoint": "beta source-level significant voxels",
+            "direction": "none reported in either group",
+            "p": null
+          }
+        ],
+        "uncertainty": null,
+        "confounders": [
+          "short-term MRI volume is not direct structural mechanism or synaptic growth",
+          "same research group as earlier Muraoka; participant overlap unverified",
+          "imagery effort and expectation"
+        ]
+      },
+      {
+        "doi": "10.1093/cercor/bhad360",
+        "pmid": "37750349",
+        "date": "2023-09-25",
+        "citation": "Zito et al., Cerebral Cortex",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/37750349/",
+        "access": "PubMed abstract and publisher indexed discussion",
+        "species": "human",
+        "study_type": "two experiments, second parallel sham-controlled",
+        "n_enrolled": null,
+        "n_analyzed": null,
+        "comparator": "real vs sham theta neurofeedback",
+        "measurement": "central theta power, task performance, subjective judgment of agency",
+        "units": null,
+        "effects": [
+          {
+            "endpoint": "task performance",
+            "direction": "improved after theta training",
+            "estimate": null,
+            "p": null
+          },
+          {
+            "endpoint": "judgment of agency",
+            "direction": "no improvement reported",
+            "estimate": null,
+            "p": null
+          }
+        ],
+        "uncertainty": null,
+        "confounders": [
+          "task learning and attention",
+          "association of achieved theta with behavior not mediator identification",
+          "erratum PMID 37930724 flagged; content not independently audited"
+        ]
+      },
+      {
+        "doi": "10.1212/WNL.0000000000011989",
+        "pmid": "33879597",
+        "date": "2021-04-20",
+        "citation": "Mihara et al., Neurology",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/33879597/",
+        "access": "PubMed abstract and publisher abstract, direct PMC CAPTCHA",
+        "species": "human",
+        "study_type": "two-center double-blind randomized clinical study",
+        "n_enrolled": 54,
+        "n_analyzed": null,
+        "comparator": "28 verum vs 26 sham fNIRS SMA imagery training",
+        "measurement": "3-meter Timed Up and Go improvement at 4 weeks, SMA activation, resting connectivity",
+        "units": [
+          "s",
+          "partial eta squared"
+        ],
+        "effects": [
+          {
+            "endpoint": "TUG improvement",
+            "real_mean": 12.84,
+            "real_sd": 15.07,
+            "sham_mean": 5.51,
+            "sham_sd": 7.64,
+            "difference": 7.33,
+            "ci95": [
+              0.83,
+              13.83
+            ],
+            "p": 0.028
+          },
+          {
+            "endpoint": "adjusted group x time",
+            "F": 4.5,
+            "p": 0.03,
+            "partial_eta2": 0.083
+          }
+        ],
+        "uncertainty": "reported CI; classified Class III evidence by authors",
+        "confounders": [
+          "rehabilitation population and concurrent care",
+          "functional outcome not delayed command-specific physiological retention",
+          "fNIRS hemodynamic proxy"
+        ],
+        "registration": "UMIN000010723"
+      }
+    ],
+    "duplicate_excluded": [
+      "10.1088/2057-1976/ab872c",
+      "10.1038/s41598-026-38064-y"
+    ],
+    "new_dois": 4,
+    "new_pmids": 4,
+    "independent_identical_intervention_replications": 0
+  },
+  "new_evidence": [
+    {
+      "source": "10.1038/s42003-025-08465-2",
+      "claim": "Signed beta contrast exists but neither active direction significantly differs from passive sham; motor association changes direction with task goal; passive comparator does not isolate feedback contingency."
+    },
+    {
+      "source": "10.1093/cercor/bhac525",
+      "claim": "Distinct feedback groups show different SMR learning and MRI patterns; short-term MRI is not molecular access."
+    },
+    {
+      "source": "10.1093/cercor/bhad360",
+      "claim": "Behavioral performance and subjective agency dissociate; erratum pending audit."
+    },
+    {
+      "source": "10.1212/WNL.0000000000011989",
+      "claim": "4-week functional endpoint supports intervention-level effect in clinical population, not physiological command retention."
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "trial_level_data": false,
+    "aggregate_reanalysis": true,
+    "platforms": [
+      "PubMed",
+      "publisher indexed results (Nature and Oxford)",
+      "Zenodo metadata"
+    ],
+    "open_data_limit": "18.2 GB archives not downloaded; smaller source XLSX not retrieved; no participant-level reanalysis"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "Z",
+        "type": "randomized_feedback_training"
+      },
+      {
+        "id": "U",
+        "type": "randomized_command_cue"
+      },
+      {
+        "id": "V",
+        "type": "feedback"
+      },
+      {
+        "id": "X",
+        "type": "target_state"
+      },
+      {
+        "id": "W",
+        "type": "shared_drive"
+      },
+      {
+        "id": "Y",
+        "type": "target_readouts"
+      },
+      {
+        "id": "N",
+        "type": "negative_controls"
+      },
+      {
+        "id": "C",
+        "type": "task_context"
+      },
+      {
+        "id": "R",
+        "type": "behavior"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Z",
+        "to": "V",
+        "sign": "design",
+        "evidence": "randomization"
+      },
+      {
+        "from": "U",
+        "to": "X",
+        "sign": "context-dependent",
+        "evidence": "10.1038/s42003-025-08465-2",
+        "condition": "strategy and feedback co-vary"
+      },
+      {
+        "from": "U",
+        "to": "W",
+        "sign": "unknown",
+        "evidence": "alternative model"
+      },
+      {
+        "from": "X",
+        "to": "Y",
+        "sign": "readout-specific",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "W",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "nuisance model"
+      },
+      {
+        "from": "W",
+        "to": "N",
+        "sign": "unknown",
+        "evidence": "calibration hypothesis"
+      },
+      {
+        "from": "X",
+        "to": "R",
+        "sign": "context-dependent candidate",
+        "evidence": "10.1038/s42003-025-08465-2"
+      },
+      {
+        "from": "C",
+        "to": "R",
+        "sign": "context-dependent",
+        "evidence": "10.1038/s42003-025-08465-2"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target states, shared physiological drive, learned policy)",
+    "input_u": "randomized signed or target-indexed voluntary cue",
+    "input_v": "external feedback; fixed zero in transfer",
+    "disturbance_w": "arousal, EMG, respiration, drift, expectancy",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon",
+    "contrast": "Y[:,j]=(E[y|Z=1,U=j]-E[y|Z=1,U=0])-(E[y|Z=0,U=j]-E[y|Z=0,U=0]); N analogous; randomized assignment, all assigned participants, common context and no interference/carryover or history-balanced design; contrast is assignment effect not latent actuation"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0081",
+    "type": "sharp conditional rank bound; application of standard rank subadditivity and Eckart-Young-Mirsky, not novel universal theorem",
+    "assumptions": "Fixed calibrated units and joint error budget; N is an independently calibrated exact nuisance-control contrast matrix; Q has orthonormal columns spanning ker(N). Covered nuisance has form L N and vanishes under Q. Residual hidden nuisance H has rank <=r; residual combined sampling/calibration error E has spectral norm <=eps. R=YQ=A+H+E, where A is projected target-specific contrast, unrestricted real matrix. No biological justification for r or eps yet.",
+    "result": "min rank(A)=max(0,number of singular values of R strictly greater than eps minus r).",
+    "derivation": "If rank A=k, rank(A+H)<=k+r; Eckart-Young-Mirsky gives sigma_(k+r+1)(R)<=||E||2<=eps, so k>=m-r where m=#sigma>eps. Sharpness: use SVD, assign min(r,m) above-eps components to H, remaining above-eps components to A, all <=eps components to E. Orthogonal Q removes only independently calibrated row-space nuisance. A represents projected response rank, not anatomical actuator count or local controllability. A nonlinear single scalar input can yield a high-rank endpoint matrix (u,u^2).",
+    "falsification": "Independent sham/target-null calibration and held-out cue blocks must support residual rank and simultaneous spectral error limits; if not, certificate fails. For biological selectivity need measured independent interventions and matched histories, not rank alone.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "()=>{let cases=0,violations=0;for(let a=0;a<=4;a++)for(let b=0;b<=a;b++)for(let d=0;d<=b;d++)for(let eps=0;eps<=4;eps++)for(let r=0;r<=3;r++){const s=[a,b,d],n=s.filter(x=>x>eps).length,expected=Math.max(0,n-r);let best=4;for(let mask=0;mask<8;mask++){const used=[0,1,2].filter(i=>mask&(1<<i));if(used.length>r)continue;const target=s.map((x,i)=>used.includes(i)||x<=eps?0:x);best=Math.min(best,target.filter(x=>x>0).length);}cases++;if(best!==expected)violations++;}return {cases,violations,example:[3,1,.1].map((_,r)=>({r,minimumRank:Math.max(0,2-r)})),aggregate:{responder:34/58,anti:14/58,non:10/58,allEnrolledBounds:[34/60,36/60]}}}",
+      "output": {
+        "cases": 700,
+        "violations": 0,
+        "example": [
+          {
+            "r": 0,
+            "minimumRank": 2
+          },
+          {
+            "r": 1,
+            "minimumRank": 1
+          },
+          {
+            "r": 2,
+            "minimumRank": 0
+          }
+        ],
+        "aggregate": {
+          "responder": 0.5862068965517241,
+          "anti": 0.2413793103448276,
+          "non": 0.1724137931034483,
+          "allEnrolledBounds": [
+            0.5666666666666667,
+            0.6
+          ]
+        }
+      },
+      "example_assumptions": "illustrative singular values [3,1,0.1], eps=0.4; r=0,1,2. Grid is a finite diagonal SVD witness check, not a general proof or physiology benchmark."
+    }
+  },
+  "control_axes": {
+    "measurement": "EEG, MRI, fNIRS and behavior support context-specific proxies",
+    "modulation": "signed group contrast; substantial anti/nonresponders",
+    "causal_effect": "assignment effects in randomized sham studies; cue-by-feedback interaction not isolated",
+    "selectivity": "unproven; conditional projected response rank only",
+    "bidirectional": "relative down/up contrast, absolute signed changes vs neutral not established",
+    "retention_without_feedback": "4-week functional clinical outcome only; no delayed command-specific physiological retention",
+    "generalization": "context dependent; no global claim"
+  },
+  "red_team": [
+    "No verified cue-matched factorial or independent nuisance rank calibration.",
+    "Passive sham differs in effort and strategy; cannot subtract shared drive without independent calibration.",
+    "Postassignment responder significance classification is not biological capability prevalence.",
+    "Nonsignificant contrasts do not establish equivalence.",
+    "Publication bias, shared research groups, small samples and multiple outcomes; no pooled effect.",
+    "MRI/fNIRS proxies, EMG and arousal confounds; no molecular or arbitrary cellular access.",
+    "No patient-specific advice or self-experiment."
+  ],
+  "negative_null_findings": [
+    "Pierrieau neither direction vs passive sham significant, force instruction p=.178, beta/RT p=.136, 14/58 anti-responders reconstructed from reported strata.",
+    "Zito subjective agency null; erratum content pending.",
+    "Kodama beta source-level significant voxels absent in indexed excerpt; no participant count verified.",
+    "No real independent factorial negative-control dataset analyzed; no delayed physiologic command retention."
+  ],
+  "next_frontier": "F05q",
+  "next_question": "Can a held-out cue-by-feedback design supply a jointly calibrated nuisance rank and spectral error bound (or falsify low-rank nuisance) across contexts, using smaller published source tables and synchronized negative-control measurements before claiming independent response dimensions?",
+  "decisions": [
+    "Use low-rank contamination as a testable conditional model rather than assume arousal is scalar.",
+    "Prioritize signed-cue/context dissociation and explicit negative results; no large archive download.",
+    "Do not count distinct protocols as independent same-intervention replications."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
