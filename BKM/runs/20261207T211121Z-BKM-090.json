@@ -1,0 +1,385 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-090",
+  "scheduled_slot_utc": "2026-12-07T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-089",
+    "last_path": "BKM/runs/20261207T201121Z-BKM-089.json",
+    "last_commit": "b19f66389b9347d2435add689a85f1f1842c8d62",
+    "checkpoint_blob": "ce4f6336c657d973d6080612543e49f8f864d1ea"
+  },
+  "frontier": "F05z",
+  "source_ledger": [
+    {
+      "doi": "10.3389/fnhum.2014.00990",
+      "pmid": "25566020",
+      "date": "2014-12-11",
+      "authors": "Gevensleben et al.",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00990/full",
+      "access": "publisher full text, methods/results Table 2",
+      "type": "controlled_human_double_blind_sham",
+      "species": "human",
+      "n": 20,
+      "control": "9 SCP, 11 sham; session analysis 9 each, two sham records lost, two sham LOCF",
+      "measurement": "Cz slow cortical potential regulation index and positive/negative cue amplitude; CNV and CPT",
+      "unit": "microvolt",
+      "effect": {
+        "mean_all_session_regulation_active": 3.68,
+        "sd_active": 5.03,
+        "mean_sham": -1.25,
+        "sd_sham": 3.85,
+        "t": 2.33,
+        "p": 0.03,
+        "session8_active": {
+          "n": 9,
+          "positive_mean": 6.84,
+          "positive_sd_table": 8.84,
+          "positive_sd_prose": 7.31,
+          "negative_mean": -0.32,
+          "negative_sd": 7.47,
+          "difference_mean": 7.16,
+          "difference_sd": 7.86,
+          "paired_t_reported": 2.73,
+          "p": 0.026
+        },
+        "session8_sham_table": {
+          "positive_mean": 6.35,
+          "negative_mean": 5.79,
+          "difference_mean": 1.82,
+          "difference_sd": 6.69
+        },
+        "between_arm_session8_p": 0.14
+      },
+      "uncertainty": "SD as above; no independent neutral calibration or individual signed scores",
+      "confounders": [
+        "small sample",
+        "missing sham records, LOCF",
+        "ocular correction and individualized artifact thresholds",
+        "training/transfer summaries not delayed fully reward-free test",
+        "prose/table discrepancies"
+      ],
+      "finding": "Average separation across sessions favors SCP; mainly negative cue response, not positive cue difference. CNV returns toward baseline by post assessment. Session8 between-group separation not significant."
+    },
+    {
+      "doi": "10.1038/s41598-021-95928-1",
+      "pmid": "34413344",
+      "date": "2021-08-19",
+      "authors": "Barth et al.",
+      "url": "https://doi.org/10.1038/s41598-021-95928-1",
+      "access": "indexed publisher and PMC methods/results; PubMed abstract; direct open restricted",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 84,
+      "analyzed_n": 67,
+      "control": "SCP 26, fNIRS 21, EMG biofeedback 20 in reported analysis; 84 randomized in methods",
+      "measurement": "late-session 28/29 transfer up/down differentiation learner classification; ADHD symptoms; EEG and fNIRS",
+      "unit": "participants; learner criterion proportions",
+      "effect": {
+        "scp_learners": 8,
+        "scp_denominator": 26,
+        "fnirs_learners": 13,
+        "fnirs_denominator": 21,
+        "descriptive_proportion_difference": 0.31135531135531136
+      },
+      "uncertainty": null,
+      "confounders": [
+        "different target modalities and thresholds",
+        "postassignment learner classification",
+        "attrition 84 to 67",
+        "terminal reinforcement in transfer trials",
+        "six-month follow-up includes three booster sessions",
+        "retrospective registration relative to project start; enrollment timing not independently audited"
+      ],
+      "finding": "All arms improved clinically without overall group superiority. Learner labels measure differentiation, not two signed deviations from independent neutral. No fully feedback-free delayed signed evidence.",
+      "registry": "DRKS00006767",
+      "correction": {
+        "doi": "10.1038/s41598-022-10840-6",
+        "pmid": "35440616",
+        "date": "2022-04-19",
+        "url": "https://www.nature.com/articles/s41598-022-10840-6",
+        "note": "Table 1 sex label corrected; not a distinct study."
+      }
+    },
+    {
+      "doi": "10.1111/psyp.70285",
+      "pmid": "41874341",
+      "date": "2026-03-24",
+      "authors": "Maaz et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13011910/",
+      "access": "PMC full text methods/results",
+      "type": "controlled_human_passive_feedback",
+      "species": "human",
+      "n": 32,
+      "control": "fixed circle vs 1/5/10 Hz real feedback; separate earlier cohort n=32 offline feedback reused in comparisons; new cohort distinct from earlier cohort per methods",
+      "measurement": "8–12 Hz EEG alpha spectral power, standardized within experiment; repeated trials",
+      "unit": "standardized power per trial",
+      "effect": {
+        "control_trial_slope_Fz": 0.016,
+        "Cz": 0.017,
+        "Pz": 0.018,
+        "credible_interval_Pz": [
+          0.011,
+          0.024
+        ],
+        "BF10_Pz": ">100"
+      },
+      "uncertainty": "95% posterior CrI, model-dependent; control condition estimates from model considering both cohorts",
+      "confounders": [
+        "time-on-task/fatigue/attention not separately identified",
+        "historical rather than concurrently randomized online/offline cohort",
+        "passive task not intentional regulation",
+        "offline zero-phase filtering not causal online estimator"
+      ],
+      "finding": "Alpha increases without explicit regulation instructions, even with fixed visual stimulus. Evidence against interpreting single-session drift as learned control. Feedback update effects on alpha not supported.",
+      "data_url": "https://osf.io/yp8fw"
+    }
+  ],
+  "new_evidence": {
+    "unique_primary_dois": 3,
+    "unique_primary_pmids": 3,
+    "distinct_new_cohorts_as_described": 3,
+    "independent_replications_of_same_intervention": 0,
+    "aggregate_reanalysis": true,
+    "raw_human_analysis": false,
+    "negative_control": "Passive alpha drift in Maaz; SCP positive direction and clinical group contrasts null.",
+    "screened_not_counted": [
+      {
+        "doi": "10.1016/j.clinph.2015.11.013",
+        "pmid": "26684900",
+        "reason": "Mayer 2016 n24 abstract only; same investigators as Barth, cohort overlap unresolved, not included in primary ledger."
+      },
+      {
+        "doi": "10.1162/imag.a.1258",
+        "reason": "Already in checkpoint; do not count again."
+      },
+      {
+        "doi": "10.1038/s44271-026-00431-w",
+        "reason": "Already in checkpoint."
+      }
+    ]
+  },
+  "data_access": {
+    "OSF_yp8fw": "publisher reports data/code; direct OSF open failed; no raw data downloaded",
+    "participant_level_signed_SCP": "not obtained",
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers",
+      "Nature indexed publisher",
+      "OSF"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_intention_cue"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback_and_terminal_reward"
+      },
+      {
+        "id": "x",
+        "type": "latent_cortical_activity"
+      },
+      {
+        "id": "a",
+        "type": "arousal_attention_time_on_task"
+      },
+      {
+        "id": "m",
+        "type": "ocular_muscle_activity"
+      },
+      {
+        "id": "y",
+        "type": "measured_EEG"
+      },
+      {
+        "id": "r",
+        "type": "retained_policy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context_dependent",
+        "evidence": "Gevensleben cue-associated response; pathway not isolated",
+        "conditions": "during training"
+      },
+      {
+        "from": "v",
+        "to": "r",
+        "sign": "unknown",
+        "evidence": "Barth transfer includes terminal reward; delayed autonomous retention not established",
+        "conditions": "repeated training"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "positive_alpha_association",
+        "evidence": "Maaz passive repetition; mechanism not causally identified",
+        "conditions": "fixed circle/control"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "Gevensleben ocular artifact correction",
+        "conditions": "EEG measurement"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement_dependent",
+        "evidence": "EEG proxy",
+        "conditions": "fixed montage"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(cortical_state,policy_memory,arousal,ocular_muscle_state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u=assigned signed/neutral cue as proxy for actual voluntary input; v=continuous or terminal external information; w=disturbances including time-on-task; F unspecified/not fitted",
+    "measurement": "y=H(x)+epsilon; for SCP proxy y_Cz=h_c*x_c+h_m*x_m+b(t)+epsilon, coefficients not calibrated",
+    "estimand": "same-person signed cue contrasts vs independent neutral at delayed first no-performance-information assessment; no identified numerical human estimate"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0091",
+    "type": "constructive_nonidentifiability_witness_using_published_rounded_moments",
+    "claim": "Even exact joint first and second moments of paired signed cue scores, including variance of their difference, do not generally determine the individual two-sign proportion.",
+    "assumptions": [
+      "n=9 paired subject summaries; treat rounded Table 2 active session 8 values as exact for construction only",
+      "sample SD denominator n-1",
+      "nominal neutral zero, strict signs, no measurement error; more restrictive than actual target",
+      "no individual range constraints supplied"
+    ],
+    "derivation": "Given means muP,muM and positive SDs sP,sM,sD, covariance=(sP^2+sM^2-sD^2)/2. For rho in (-1,1), choose any orthonormal a,b in the zero-sum subspace of R^n (n>=3). P=muP*1+sqrt(n-1)*sP*a; M=muM*1+sqrt(n-1)*sM*(rho*a+sqrt(1-rho^2)*b). All choices have identical means, SDs, covariance and difference SD. Count of P_i>0 and M_i<0 is nonlinear and can vary. Explicit witnesses verify this for the published rounded moments. This uses standard Gram-factorization and moment geometry, no originality claim.",
+    "calculation": {
+      "language": "JavaScript",
+      "executed": true,
+      "method": "seeded search for two constructive witnesses, not a global optimizer",
+      "code": "function experiment(){\nlet seed=90; const rand=()=>((seed=(Math.imul(seed,1664525)+1013904223)>>>0)/4294967296);\nconst n=9,mp=6.84,mm=-.32,sp=8.84,sm=7.47,sd=7.86;\nconst rho=(sp*sp+sm*sm-sd*sd)/(2*sp*sm);\nconst dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);\nconst center=a=>{const m=a.reduce((s,x)=>s+x,0)/n;return a.map(x=>x-m)};\nconst norm=a=>Math.sqrt(dot(a,a));\nconst unit=a=>a.map(x=>x/norm(a));\nlet low=null,high=null;\nfor(let k=0;k<20000;k++){const a=unit(center(Array.from({length:n},()=>rand()-.5)));let b=center(Array.from({length:n},()=>rand()-.5));const d=dot(a,b);b=unit(b.map((x,i)=>x-d*a[i]));const p=a.map(x=>mp+Math.sqrt(n-1)*sp*x),m=a.map((x,i)=>mm+Math.sqrt(n-1)*sm*(rho*x+Math.sqrt(1-rho*rho)*b[i]));const both=p.filter((x,i)=>x>0&&m[i]<0).length;const r={both,p,m};if(!low||both<low.both)low=r;if(!high||both>high.both)high=r;}\nconst mean=a=>a.reduce((s,x)=>s+x,0)/a.length;const std=a=>Math.sqrt(a.reduce((s,x)=>s+(x-mean(a))**2,0)/(a.length-1));\nconst summarize=r=>({both:r.both,meanP:mean(r.p),meanM:mean(r.m),sdP:std(r.p),sdM:std(r.m),sdDiff:std(r.p.map((x,i)=>x-r.m[i]))});\nreturn {rho,low,high,checks:[summarize(low),summarize(high)],difference_t:(mp-mm)/(sd/3),barth_diff:13/21-8/26};\n}\nconsole.log(experiment());",
+      "output": {
+        "rho": 0.5464308213245139,
+        "low": {
+          "both": 0,
+          "p": [
+            -0.9174211702080202,
+            10.514401837409187,
+            -3.040706572696932,
+            14.644258117859614,
+            -2.7290382718365773,
+            8.439284804270123,
+            -0.38627848728178993,
+            20.565633566933265,
+            14.46986617555113
+          ],
+          "m": [
+            -13.285636196566076,
+            6.94098762528531,
+            1.8382834651941613,
+            1.133995872127601,
+            -2.3963317438099616,
+            8.142617958271696,
+            -11.123962375327148,
+            1.3598654886522288,
+            4.510179906172184
+          ]
+        },
+        "high": {
+          "both": 6,
+          "p": [
+            1.0923985825425362,
+            1.7605203273869803,
+            19.552319774282473,
+            -0.3299353617179701,
+            0.560642624772929,
+            22.575891349699795,
+            11.225219604274187,
+            4.844818770905623,
+            0.2781243278534511
+          ],
+          "m": [
+            -7.2202341482523416,
+            -5.084911338357567,
+            0.07050588440379824,
+            7.15030408820075,
+            -1.9013434740251987,
+            16.221323718280882,
+            -5.2610259622894215,
+            -3.8088407126895296,
+            -3.0457780552713722
+          ]
+        },
+        "checks": [
+          {
+            "both": 0,
+            "meanP": 6.84,
+            "meanM": -0.3200000000000004,
+            "sdP": 8.840000000000002,
+            "sdM": 7.469999999999999,
+            "sdDiff": 7.859999999999998
+          },
+          {
+            "both": 6,
+            "meanP": 6.840000000000002,
+            "meanM": -0.32000000000000006,
+            "sdP": 8.840000000000002,
+            "sdM": 7.469999999999998,
+            "sdDiff": 7.860000000000001
+          }
+        ],
+        "difference_t": 2.732824427480916,
+        "barth_diff": 0.31135531135531136
+      }
+    },
+    "falsification": "Check sample moments of both witnesses and sign counts independently; if actual paired scores become available, compute actual counts and calibrated neutral intervals. Witnesses are compatible with selected moment constraints only, not asserted compatible with all raw data or study protocol.",
+    "limitations": [
+      "not sharp maximum; zero is witnessed minimum, at least six is achievable under selected summaries",
+      "rounding and prose/table discrepancies; chose table active SD 8.84, not 7.31 from prose",
+      "not real participant-level data",
+      "group means/SD and paired t not sufficient for individual classification; no causal or retention inference"
+    ]
+  },
+  "control_axes": {
+    "measurement": "EEG SCP/alpha and fNIRS proxies",
+    "modulation": "limited cue-associated SCP differences; alpha drift without intent",
+    "causality": "sham/active comparator contrasts only, target pathway not isolated",
+    "selectivity": "not established",
+    "bidirectionality": "not identifiable from published paired moments or differentiation counts",
+    "feedback_free_retention": "not demonstrated; terminal reward and boosters in Barth",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Do not infer between-arm effect from within-arm significance.",
+    "Gevensleben Table2 session8 active positive SD 8.84 versus text 7.31; sham means differ between prose and table and table subtraction inconsistent; preserve without repair.",
+    "Barth 84 randomized vs 67 reported; learner count is postassignment ordinal classification across modalities, not comparable signed capacity; no ITT estimate for signed endpoint.",
+    "Maaz prior offline sample reused, new online n32 counted once; passive drift not proof of absence of multi-session learning.",
+    "Measurement artifact correction does not certify bounded residual; no EOG/EMG independently calibrated joint error.",
+    "Small samples, publication/selection bias, no pooled effects or clinical advice."
+  ],
+  "negative_null_findings": [
+    "No new delayed first-trial reward-free signed/neutral human endpoint.",
+    "No raw data reanalysis; OSF access unsuccessful.",
+    "No evidence for full physiological admin access.",
+    "Gevensleben session8 intergroup p=.14; positive cue across sessions p=.36; Barth overall clinical group superiority absent; Maaz passive alpha drift."
+  ],
+  "next_frontier": "F06a",
+  "next_question": "Can openly downloadable trial-level EEG with a verified neutral cue, EOG/EMG channels and complete performance-information timestamps support a held-out individual signed endpoint? If no matched delayed neurofeedback data, use a pre-specified safe motor-imagery EEG dataset as a measurement benchmark only, with explicit non-retention status; avoid further moment-only synthetic expansions.",
+  "decisions": [
+    "Prioritize empirical adult SCP signed summaries and passive negative control rather than additional uncalibrated sensor models.",
+    "Use Table2 active session8 rounded moments and zero sign threshold for witness; not reconstructed participants.",
+    "Do not count correction or unresolved Mayer cohort as independent study."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "other_paths_allowed": [
+      "BKM/checkpoint.json"
+    ]
+  }
+}
