@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-082",
-  "last_path": "BKM/runs/20261207T131121Z-BKM-082.json",
-  "last_commit": "c9ce96312b79c7f6bbffbd2f2ed495e8401186ad",
+  "last_run": "BKM-083",
+  "last_path": "BKM/runs/20261207T141121Z-BKM-083.json",
+  "last_commit": "c5b2bd17c09b6c275d22b8c281d41aaca553e1f0",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -353,9 +353,13 @@
     "10.1117/1.NPh.7.3.035011",
     "10.1016/j.neuroimage.2012.02.074",
     "10.3389/fnins.2022.803297",
-    "10.1117/1.NPh.12.1.015015"
+    "10.1117/1.NPh.12.1.015015",
+    "10.1117/1.jbo.17.10.106004",
+    "10.1016/j.neuroimage.2016.12.027",
+    "10.1016/j.neuroimage.2017.12.082",
+    "10.1016/j.neuroimage.2023.120120"
   ],
-  "next_frontier": "F05s",
+  "next_frontier": "F05t",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -525,7 +529,9 @@
     "F05q: exact target-null calibration column space consumes s of shared nuisance rank r; sharp remaining target rank from projected test singular values. With noisy rank-one calibration, exact target norm lower bound from angular cone and independent norm balls; two target-null vectors can falsify common line, but calibration rank does not upper bound new-context nuisance.",
     "Preserve Godet 30 subjects, all 15 narrow 2->12 vs best10 18->13, paired 8 losses/3 gains p=.22656; no sham and raw DOI access failed. Mucarquer hybrid 2 EEG/1 EMG recording subjects, saturation above 16 simulated references; Wu n16 task-derived reference, zero-phase offline. No physiological calibration or causal intervention replication.",
     "F05r: exact common-line feasibility iff some signed normalized convex hull has distance >=1 from origin; all-sign midpoint witnesses reject three 0/60/120deg lines despite every pair passing at 35deg caps. One sinusoid at different sensor delays yields rank 2; static rank not source count. Joint target-null error calibration still absent.",
-    "Preserve Wyser n5 local/global null and real/hybrid denominators; Kirilina n15 non-simultaneous, fMRI motion exclusion; Abdalmalak n10 SC+phys within-session null, raw data restricted; Sinfield n1/10 sessions ICC chromophore reversal. No raw human calibration or selective control."
+    "Preserve Wyser n5 local/global null and real/hybrid denominators; Kirilina n15 non-simultaneous, fMRI motion exclusion; Abdalmalak n10 SC+phys within-session null, raw data restricted; Sinfield n1/10 sessions ICC chromophore reversal. No raw human calibration or selective control.",
+    "F05s: frozen causal FIR cross-relation cancels common scalar source; ||R||inf>B with B=M(||h2||1 delta1+||h1||1 delta2)+||h2||1 eps1+||h1||1 eps2 rejects bounded joint model, not unique cause. Residual null misses aligned target a_i=h_i*z. LTI, history and simultaneous calibration required; lower bound conservative, no source count proof.",
+    "Preserve Bright n12 rest lag split-half r=-.03 p=.92, challenge text/caption r=.83/.86; Byrge IU n51/HCP n72, 70%/58% scans above null, HCP denominator discrepancy; Gong n9 reused prior data, r=.278/.440 and selection, restricted raw; Tong example lag not cohort estimate, n unavailable. ds001168 n22 README verified only. No raw human analysis or voluntary control proof."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -867,14 +873,18 @@
     "33029548",
     "22426347",
     "35350556",
-    "40115048"
+    "40115048",
+    "23224003",
+    "28025128",
+    "29288128",
+    "37072074"
   ],
-  "next_question": "Can an independently calibrated causal transfer model with bounded delay and frequency-dependent gains explain apparent multi-dimensional nuisance responses across held-out target-null regimes, and what synchronized public data permit testing static rank rejection versus a single dynamic source?",
+  "next_question": "Can a frozen bank of causal FIR cross-relations be calibrated from disjoint subject/session blocks with simultaneous drift and sensor-error bounds, and can a held-out independent channel distinguish aligned target effects from a common source? Test on synchronized open fMRI/physiology data without selecting high-correlation voxels post hoc.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0083",
+    "mathematical_id": "BKM-M0084",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
