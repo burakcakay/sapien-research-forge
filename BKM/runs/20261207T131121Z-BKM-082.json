@@ -1,0 +1,541 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-082",
+  "scheduled_slot_utc": "2026-12-07T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-081",
+    "last_path": "BKM/runs/20261207T121121Z-BKM-081.json",
+    "last_commit": "95cff407b58798d8f00c5b5c55a45eb81fb8d276",
+    "checkpoint_blob": "36d64c64566bda45bde832ffda79daaae42058a1"
+  },
+  "frontier": "F05r",
+  "source_ledger": [
+    {
+      "authors": "Wyser et al.",
+      "title": "Short-channel regression in functional near-infrared spectroscopy is more effective when considering heterogeneous scalp hemodynamics",
+      "date": "2020-09-29",
+      "doi": "10.1117/1.NPh.7.3.035011",
+      "pmid": "33029548",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7523733/",
+      "access": "PubMed abstract and indexed PMC methods/results; direct PMC CAPTCHA",
+      "study_type": "human within-person task/rest and hybrid signal benchmark",
+      "species": "human and synthetic",
+      "n": 5,
+      "control": "five regressors, local/global/multiple short channels; rest with injected HRF",
+      "measurement": "short-channel correlations, reconstructed HRF fit",
+      "unit": "dimensionless Pearson r; trials",
+      "effect": {
+        "reported_correlation_range": [
+          0.69,
+          0.92
+        ],
+        "real_grasp_trials": 180,
+        "simulated_trials": 270,
+        "short_channels": 8,
+        "short_distance_mm": 8,
+        "local_vs_global": "no advantage observed"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "five participants; repeated trials; model HRF fit not ground truth; superficial target leakage; selected high-quality LS signals; phase shifts"
+      ],
+      "data_access": "no channel waveforms or joint error calibration acquired"
+    },
+    {
+      "authors": "Kirilina et al.",
+      "title": "The physiological origin of task-evoked systemic artefacts in functional near infrared spectroscopy",
+      "date": "2012-05-15",
+      "doi": "10.1016/j.neuroimage.2012.02.074",
+      "pmid": "22426347",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3348501/",
+      "access": "PubMed abstract and indexed PMC methods/results/discussion; direct PMC CAPTCHA",
+      "study_type": "human within-person multimodal cognitive task",
+      "species": "human",
+      "n": 15,
+      "control": "semantic versus word CPT with rest; fNIRS and fMRI in separate sessions; high-resolution subset n=5",
+      "measurement": "scalp and cortical fMRI, HbO/HbR/HbT, peripheral blood flow and autonomic measures",
+      "unit": "hemoglobin change, MR signal; exact effect units not extracted",
+      "effect": {
+        "fMRI_motion_excluded": 1,
+        "high_resolution_subset": 5,
+        "superficial_component": "reported primarily HbO/HbT, not HbR; compatible with sympathetic vascular changes"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "not simultaneous modalities; posture, task familiarity, environment, n-back subset; correlations do not prove vascular mediation"
+      ],
+      "data_access": "no raw recordings acquired"
+    },
+    {
+      "authors": "Abdalmalak et al.",
+      "title": "Effects of Systemic Physiology on Mapping Resting-State Networks Using Functional Near-Infrared Spectroscopy",
+      "date": "2022-03-08",
+      "doi": "10.3389/fnins.2022.803297",
+      "pmid": "35350556",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2022.803297/full",
+      "access": "publisher full text methods/results and Table 1; PubMed metadata; Birmingham university repository metadata",
+      "study_type": "human resting-state within-person preprocessing comparison",
+      "species": "human",
+      "n": 10,
+      "control": "no regression, short channels, short channels plus physiology, PCA",
+      "measurement": "average normalized Euclidean distance of pairwise participant network maps; first PCA component covariance fraction",
+      "unit": "dimensionless normalized distance and fraction",
+      "effect": {
+        "networks": [
+          "motor",
+          "auditory",
+          "FPC",
+          "DMN"
+        ],
+        "no_regression": [
+          0.66,
+          0.63,
+          0.55,
+          0.73
+        ],
+        "SC": [
+          0.37,
+          0.41,
+          0.31,
+          0.49
+        ],
+        "SC_phys": [
+          0.28,
+          0.33,
+          0.28,
+          0.41
+        ],
+        "PCA": [
+          0.41,
+          0.34,
+          0.34,
+          0.58
+        ],
+        "first_component_covariance_HbO_range": [
+          0.24,
+          0.64
+        ],
+        "first_component_covariance_HbR_range": [
+          0.16,
+          0.55
+        ],
+        "within_session": "SC+phys did not improve within-subject reproducibility versus SC; PCA highest performance for this metric"
+      },
+      "uncertainty": {
+        "type": "published interquartile ranges of pairwise normalized distances, not independent participant CIs",
+        "no_regression": [
+          [
+            0.53,
+            0.81
+          ],
+          [
+            0.51,
+            0.75
+          ],
+          [
+            0.45,
+            0.62
+          ],
+          [
+            0.62,
+            0.82
+          ]
+        ],
+        "SC_phys": [
+          [
+            0.26,
+            0.31
+          ],
+          [
+            0.28,
+            0.37
+          ],
+          [
+            0.24,
+            0.34
+          ],
+          [
+            0.34,
+            0.46
+          ]
+        ]
+      },
+      "confounders": [
+        "rest not target-null; neural connectivity not independently measured; pairwise distances dependent; same data used in preprocessing comparison; normalization; temporal lag adjustment"
+      ],
+      "data_access": "author request with agreement and ethics approval, not open raw access"
+    },
+    {
+      "authors": "Sinfield et al.",
+      "title": "Intra-subject test-retest reliability for auditory-evoked functional near-infrared spectroscopy responses: effects of systemic physiology correction",
+      "date": "2025-03-17",
+      "doi": "10.1117/1.NPh.12.1.015015",
+      "pmid": "40115048",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11924667/",
+      "access": "PubMed abstract and indexed PMC methods/results Table 1",
+      "study_type": "single-human repeated session passive auditory measurement benchmark",
+      "species": "human",
+      "n": 1,
+      "control": "six preprocessing approaches over 10 sessions",
+      "measurement": "ICC(3,k) as reported for speech responses across sessions/ROIs",
+      "unit": "dimensionless ICC",
+      "effect": {
+        "sessions": 10,
+        "methods": [
+          "none",
+          "phys",
+          "SC",
+          "SC+phys",
+          "SC+phys+lag",
+          "SC+tCCA"
+        ],
+        "HbO": [
+          0.72,
+          0.785,
+          0.64,
+          0.654,
+          0.683,
+          0.664
+        ],
+        "HbR": [
+          0.773,
+          0.767,
+          0.782,
+          0.77,
+          0.772,
+          0.778
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "one participant; reliability is not accuracy; ROIs not independent participants; no true target response; model specification"
+      ],
+      "data_access": "no raw recordings acquired"
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1117/1.NPh.7.3.035011",
+      "claim": "Heterogeneous scalp hemodynamics and lag matter; local vs global alone not superior."
+    },
+    {
+      "source": "10.1016/j.neuroimage.2012.02.074",
+      "claim": "Cognitive task has plausible autonomic vascular route into target proxy; modalities not simultaneous."
+    },
+    {
+      "source": "10.3389/fnins.2022.803297",
+      "claim": "Physiology regression changes network distances, but short+phys has no added within-session reproducibility advantage over short-only; rest not target-null."
+    },
+    {
+      "source": "10.1117/1.NPh.12.1.015015",
+      "claim": "HbO and HbR ICC rankings differ; high repeatability is not accuracy."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed HTML",
+      "Frontiers publisher full text",
+      "Birmingham university repository metadata",
+      "SONAR metadata"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "trial_level_data": false,
+    "limitations": "No jointly calibrated same-coordinate target-null vectors or simultaneous error balls obtained. No empirical shared-rank rejection; published Table 1 distances and ICC values only reanalyzed. No data request sent."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "x",
+        "type": "neural_target"
+      },
+      {
+        "id": "w",
+        "type": "systemic_vascular_drive"
+      },
+      {
+        "id": "d",
+        "type": "site_specific_delay_and_gain"
+      },
+      {
+        "id": "y",
+        "type": "fNIRS_proxy"
+      },
+      {
+        "id": "n",
+        "type": "short_channel_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "candidate control path",
+        "conditions": "task specific"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "context-dependent",
+        "evidence": "10.1016/j.neuroimage.2012.02.074",
+        "conditions": "cognitive task association"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "closed-loop design",
+        "conditions": "feedback available"
+      },
+      {
+        "from": "w",
+        "to": "d",
+        "sign": "unknown",
+        "evidence": "10.1117/1.NPh.7.3.035011",
+        "conditions": "vascular transport"
+      },
+      {
+        "from": "d",
+        "to": "y",
+        "sign": "phase dependent",
+        "evidence": "10.3389/fnins.2022.803297",
+        "conditions": "mixed proxy"
+      },
+      {
+        "from": "d",
+        "to": "n",
+        "sign": "phase dependent",
+        "evidence": "10.1117/1.NPh.7.3.035011",
+        "conditions": "superficial measurement"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": "neurovascular coupling model",
+        "conditions": "not direct neural assay"
+      },
+      {
+        "from": "x",
+        "to": "n",
+        "sign": "unknown",
+        "evidence": "possible leakage not ruled out",
+        "conditions": "short separation not exactly target-null"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural state, vascular compartment states, learned policy)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local delayed observation y_i(t)=H_i(x(t))+g_i w(t-tau_i)+epsilon_i(t)",
+    "measurement": "y=H(x)+epsilon; target-null calibration c_i=d_i+e_i, d_i in common line S, ||e_i||<=eps_i",
+    "input_u": "voluntary assigned cue, not directly observed actuator",
+    "input_v": "external feedback",
+    "disturbance_w": "arousal, systemic perfusion, respiration, motion, drift",
+    "parameter_fit": null
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0083",
+    "type": "exact finite rank-one feasibility reduction via convex projection; standard geometry, novelty not claimed; independent dynamic countermodel",
+    "assumptions": "Nonzero observed calibration c_i in common fixed R^p units, each genuinely target-null; simultaneous deterministic Euclidean error bounds 0<=eps_i<||c_i||; unknown shared static line; nuisance amplitudes unconstrained. Drop constraints with eps_i>=||c_i|| since zero latent calibration allowed.",
+    "result": "Let b_i=sqrt(||c_i||^2-eps_i^2), v_i=c_i/b_i. A common line exists iff max over sign vectors s (one sign fixed by global symmetry) dist(0,conv{s_i v_i})>=1. Equivalently every sign branch has a convex-combination witness of norm <1 iff rank-one model is infeasible. Exact threshold equality feasible. This is a finite convex-hull distance test, not a statistical p-value.",
+    "proof": "Distance from c_i to span(q), ||q||=1, is sqrt(||c_i||^2-(q^T c_i)^2). Thus feasibility equivalent to |q^T v_i|>=1. Fix signs: all q^T s_i v_i>=1 iff every point in convex hull has dot product >=1. Necessity via Cauchy-Schwarz. Sufficiency: nearest point z of hull to origin satisfies z^T h>=||z||^2 for every h in hull (projection optimality), hence q=z/||z|| has all dot products >=||z||>=1. Enumerate signs, global reversal redundant.",
+    "counterexample": "Three unit calibration vectors at 0,60,120 degrees in R2, each cap half-width 35 degrees (eps=sin35). Every pair is feasible (acute line separation 60<70; pair minimum max error .5), but no common line exists. Product of three pairwise signed inner products is negative under any sign choice, so some signed pair has dot=-.5; its midpoint after dividing by cos35 has norm 1/(2 cos35)<1. This gives all-sign infeasibility witnesses. In projective circle the largest gap between line directions is 60 deg; smallest enclosing arc is 120 deg, so global min maximal residual sin60=sqrt(3)/2, even though pairwise checks pass.",
+    "dynamic_countermodel": "Single latent scalar oscillator w(t)=sin(omega t) measured at two delays, y=(sin(omega t),sin(omega t-phi)). For uniformly sampled full cycles covariance eigenvalues=(1±|cos(phi)|)/2. At phi=pi/2 both eigenvalues .5, rank 2 despite one underlying source. Static rank rejection is not source count; lag and frequency-dependent transfer may suffice.",
+    "falsification": "Use >=3 independent target-null calibration regimes in frozen output units with joint error coverage. Predeclare rank-one static model and all-sign feasibility. Rejection means static line inadequate conditional on target exclusion/error calibration, not selective control. Then compare with independently calibrated causal delay model on held-out regimes; if delay model also fails, require richer nuisance mechanism. Nonrejection does not establish coverage.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function calculate(){const d=Math.PI/180,angles=[0,60,120],v=angles.map(a=>[Math.cos(a*d),Math.sin(a*d)]),eps=Math.sin(35*d),b=Math.cos(35*d),dot=(a,b)=>a.reduce((z,x,i)=>z+x*b[i],0),pairs=[];for(let i=0;i<3;i++)for(let j=i+1;j<3;j++)pairs.push({i,j,acute_deg:Math.acos(Math.min(1,Math.abs(dot(v[i],v[j]))))/d,pair_min_max_error:.5});const branches=[];for(const s1 of [-1,1])for(const s2 of [-1,1]){const signs=[1,s1,s2];let min=Infinity,witness=null;for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){const x=v[i].map((a,k)=>(signs[i]*a+signs[j]*v[j][k])/(2*b));const n=Math.hypot(...x);if(n<min){min=n;witness=[i,j]}}branches.push({signs,witness,convex_combo_norm:min,reject:min<1})}let best=Infinity,bestAngle=null;for(let j=0;j<18000;j++){const a=j*d/100;const m=Math.max(...angles.map(t=>Math.abs(Math.sin(a-t*d))));if(m<best){best=m;bestAngle=j/100}}const delays=[0,30,60,90].map(phase=>{let a=0,b=0,c=0;for(let j=0;j<360;j++){const x=Math.sin(j*d),y=Math.sin((j-phase)*d);a+=x*x/360;b+=x*y/360;c+=y*y/360}const ev=[(a+c+Math.hypot(a-c,2*b))/2,(a+c-Math.hypot(a-c,2*b))/2];return {phase_deg:phase,eigenvalues:ev,analytic:[(1+Math.abs(Math.cos(phase*d)))/2,(1-Math.abs(Math.cos(phase*d)))/2]}});const baseline=[.66,.63,.55,.73],scphys=[.28,.33,.28,.41];return {eps,cap_deg:35,pairs,branches,grid:{count:18000,best_max_error:best,best_angle_deg:bestAngle,analytic:Math.sqrt(3)/2},delay_countermodel:delays,aggregate:{SC_phys_vs_none_relative_reduction:baseline.map((v,i)=>1-scphys[i]/v),ICC_HbO_SC_minus_none:.640-.720,ICC_HbR_SC_minus_none:.782-.773}}}",
+      "output": {
+        "eps": 0.573576436351046,
+        "cap_deg": 35,
+        "pairs": [
+          {
+            "i": 0,
+            "j": 1,
+            "acute_deg": 59.99999999999999,
+            "pair_min_max_error": 0.5
+          },
+          {
+            "i": 0,
+            "j": 2,
+            "acute_deg": 60.00000000000002,
+            "pair_min_max_error": 0.5
+          },
+          {
+            "i": 1,
+            "j": 2,
+            "acute_deg": 60.00000000000001,
+            "pair_min_max_error": 0.5
+          }
+        ],
+        "branches": [
+          {
+            "signs": [
+              1,
+              -1,
+              -1
+            ],
+            "witness": [
+              0,
+              1
+            ],
+            "convex_combo_norm": 0.6103872943807279,
+            "reject": true
+          },
+          {
+            "signs": [
+              1,
+              -1,
+              1
+            ],
+            "witness": [
+              0,
+              1
+            ],
+            "convex_combo_norm": 0.6103872943807279,
+            "reject": true
+          },
+          {
+            "signs": [
+              1,
+              1,
+              -1
+            ],
+            "witness": [
+              1,
+              2
+            ],
+            "convex_combo_norm": 0.6103872943807279,
+            "reject": true
+          },
+          {
+            "signs": [
+              1,
+              1,
+              1
+            ],
+            "witness": [
+              0,
+              2
+            ],
+            "convex_combo_norm": 0.6103872943807281,
+            "reject": true
+          }
+        ],
+        "grid": {
+          "count": 18000,
+          "best_max_error": 0.8660254037844386,
+          "best_angle_deg": 60,
+          "analytic": 0.8660254037844386
+        },
+        "delay_countermodel": [
+          {
+            "phase_deg": 0,
+            "eigenvalues": [
+              0.9999999999999994,
+              0
+            ],
+            "analytic": [
+              1,
+              0
+            ]
+          },
+          {
+            "phase_deg": 30,
+            "eigenvalues": [
+              0.933012701892219,
+              0.06698729810778054
+            ],
+            "analytic": [
+              0.9330127018922194,
+              0.06698729810778065
+            ]
+          },
+          {
+            "phase_deg": 60,
+            "eigenvalues": [
+              0.7499999999999998,
+              0.24999999999999972
+            ],
+            "analytic": [
+              0.75,
+              0.24999999999999994
+            ]
+          },
+          {
+            "phase_deg": 90,
+            "eigenvalues": [
+              0.4999999999999997,
+              0.4999999999999997
+            ],
+            "analytic": [
+              0.5,
+              0.49999999999999994
+            ]
+          }
+        ],
+        "aggregate": {
+          "SC_phys_vs_none_relative_reduction": [
+            0.5757575757575757,
+            0.47619047619047616,
+            0.49090909090909085,
+            0.4383561643835616
+          ],
+          "ICC_HbO_SC_minus_none": -0.07999999999999996,
+          "ICC_HbR_SC_minus_none": 0.009000000000000008
+        }
+      },
+      "limitations": "Grid is illustrative, analytic certificate is exact; trig and arithmetic floating point; no physiological parameters calibrated. Published distance/ICC contrasts descriptive; no p-values or independence assumptions added."
+    }
+  },
+  "control_axes": {
+    "measurement": "preprocessing sensitivity and static calibration falsification criterion",
+    "modulation": "no new learned modulation evidence",
+    "causal_effect": "not identified; vascular mechanism candidate from multimodal association",
+    "selectivity": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "no new evidence; rest and passive tasks context-limited"
+  },
+  "red_team": [
+    "All-sign test exponential in calibration count; convex distance can be solved by QP, numerical threshold requires certified margins.",
+    "Pairwise consistency not global; calibration rank is not future nuisance upper bound.",
+    "Static response rank can exceed source count via site-specific delays; dynamic source model must be tested before assigning independent control dimensions.",
+    "Rest and short channels do not prove target null; no calibrated simultaneous errors. If target-null assumption fails, model rejection ambiguous.",
+    "Samples small; repeated windows/participant pairs dependent; publication bias and unobserved negative results; no sham or direct biological actuator.",
+    "Independent modalities may be non-simultaneous; measurement proxies not molecular or neuronal ground truth. ICC measures repeatability not validity.",
+    "No risky experiments; clinical research only under supervision."
+  ],
+  "negative_null_findings": [
+    "All pairwise checks pass while global rank-one model fails in exact synthetic example.",
+    "Wyser local/global regressors no observed advantage of one alone; no independent target-null calibration.",
+    "Abdalmalak SC+phys no within-session reproducibility advantage over SC only, though between-subject network dispersion decreases.",
+    "Sinfield HbO ICC decreases with SC only; HbR increases slightly; no ground truth or population inference.",
+    "No human calibration data meeting required assumptions, no selective/bidirectional/durable control proof."
+  ],
+  "next_frontier": "F05s",
+  "next_question": "Can an independently calibrated causal transfer model with bounded delay and frequency-dependent gains explain apparent multi-dimensional nuisance responses across held-out target-null regimes, and what synchronized public data permit testing static rank rejection versus a single dynamic source?",
+  "decisions": [
+    "Extend pairwise angular check to simultaneous rank-one feasibility with explicit all-sign witnesses.",
+    "Add single-source delayed measurement countermodel to avoid conflating rank with source count.",
+    "Use published aggregate data instead of unverified waveforms; four bibliographically unique studies, not intervention replications."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
