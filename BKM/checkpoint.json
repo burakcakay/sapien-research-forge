@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-076",
-  "last_path": "BKM/runs/20261207T071121Z-BKM-076.json",
-  "last_commit": "b6d06101aa8f6734298a06af33b09ee88574865e",
+  "last_run": "BKM-077",
+  "last_path": "BKM/runs/20261207T081121Z-BKM-077.json",
+  "last_commit": "bd599361d4914b61416f7cce281d5b32375e8da1",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -332,9 +332,12 @@
     "10.1016/j.neuroimage.2020.116761",
     "10.1088/1741-2552/ab9dba",
     "10.7554/eLife.68803",
-    "10.1088/1741-2552/ab8683"
+    "10.1088/1741-2552/ab8683",
+    "10.1088/1741-2552/ac2f7b",
+    "10.1007/s12264-024-01321-z",
+    "10.1109/TBME.2025.3589970"
   ],
-  "next_frontier": "F05m",
+  "next_frontier": "F05n",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -493,7 +496,9 @@
     "F05k: MODA raw annotation pair reanalysis completed (not EEG). Preserve official roster join and phase2 offset 2025, paired-view denominators, IoU thresholds and boundary sensitivity. True offset uncertainty not bounded without independent calibration; virtual trigger not real.",
     "Preserve Warby optimized F1 max .53, A7 F1 .70 SD .03 and same WSC cohort, SUMO same MODA and test expert comparison limitation, O'Reilly heterogeneous rules and shared datasets; no independent voluntary intervention or awake timing proof.",
     "F05l: UCI EEG Eye State (n1, 14980 rows, pinned blob 851ca44288d0064a103d37726602a298ed69600e), past-only fixed 10Hz projection, 1224 candidate test slots/channel. O1 gate conditional ref1 agreement 28.65->34.67%, coverage 96.08->22.39%; O2 34.78->42.24%, coverage 97.39->26.88%; joint dual proxy intervals decrease. Missing reference slots retained. Two centered references share signal; latent phase bound conditional on uncalibrated epsilon, no independence or true-phase calibration. No actual trigger logs or intentional control. Multi-subject held-out benchmark and optimized estimators pending.",
-    "Preserve Zrenner 140/132 and low SNR reference limits; Shirinpour n8 and separate 25 replay, author accuracy ETP .702 vs AR .666 vs FFT .611; Wodeyar one reused human demo, weak rhythm exclusions; McIntosh abstract only. Figshare/PhysioNet DNS failed, SSPE MAT not decoded. No new independent voluntary intervention replication."
+    "Preserve Zrenner 140/132 and low SNR reference limits; Shirinpour n8 and separate 25 replay, author accuracy ETP .702 vs AR .666 vs FFT .611; Wodeyar one reused human demo, weak rhythm exclusions; McIntosh abstract only. Figshare/PhysioNet DNS failed, SSPE MAT not decoded. No new independent voluntary intervention replication.",
+    "F05m: pinned same n1 UCI raw EEG, 913 common test slots per O1/O2, fixed oscillator Kalman vs 1s projection, real ref1 hits 297/433 and 326/448; paired exact-one-proxy advantage bounds [-268,132]/913 and [-275,137]/913 include zero. Known injected component at .5 robust scale projection 913/907 vs Kalman 586/583; fixed-frequency injection favors projection; drift/dropout and multisubject independent reference calibration pending.",
+    "Preserve Onojima abstract-only, Liu online 5/6 and prior n20, BTP n10 ETP theta failed 10/10 and beta 2/10; conditional accuracy not all opportunities; repeated-condition two-sample tests require audit. PhysioNet DNS failure; no actual trigger logs, new voluntary control or retention."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -814,20 +819,24 @@
     "32198050",
     "32554882",
     "34569936",
-    "32244233"
+    "32244233",
+    "34644689",
+    "39612043",
+    "40668710"
   ],
-  "next_question": "Can a preregistered causal state-space or AR estimator beat the fixed projection on multi-person open awake recordings under the same joint opportunity denominator, while known-phase hybrid injections calibrate reference uncertainty and separate actual trigger logs from replay?",
+  "next_question": "Can phase-reference ranking be calibrated against independent known-phase mixed oscillators with frequency drift and burst dropout, then repeated on held-out multiple human recordings with full attempt denominators and independent trigger logs?",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0077",
+    "mathematical_id": "BKM-M0078",
     "raw_human_analysis": true,
+    "raw_human_n": 1,
+    "raw_human_reused": true,
     "raw_annotation_analysis": false,
     "aggregate_reanalysis": false,
-    "synthetic_computation": false,
+    "synthetic_computation": true,
     "virtual_timing_analysis": true,
-    "raw_human_n": 1,
     "actual_trigger_logs": false
   },
   "seen_other_ids": [
