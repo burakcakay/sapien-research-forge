@@ -1,0 +1,315 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-092",
+  "scheduled_slot_utc": "2026-12-07T23:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-091",
+    "path": "BKM/runs/20261207T221121Z-BKM-091.json",
+    "commit": "25e7790570ca43b5003bc272ee95754b29d243c5",
+    "checkpoint_blob": "9fdab70ec18c3b237688484036937bd506e4df7a"
+  },
+  "frontier": "F06b",
+  "source_ledger": [
+    {
+      "author": "Ma, Qiu, He",
+      "date": "2020-06-19",
+      "doi": "10.1038/s41597-020-0535-2",
+      "pmid": "32561769",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32561769/",
+      "data_url": "https://doi.org/10.7910/DVN/RBN3XG",
+      "access": "abstract, data catalog; publisher and PMC direct access failed",
+      "type": "human dataset descriptor",
+      "species": "human",
+      "n": 25,
+      "comparator": "right hand imagery, right elbow imagery, eyes-open rest",
+      "measurement": "EEG",
+      "unit": "trial",
+      "effect_size": null,
+      "uncertainty": null,
+      "descriptive": {
+        "trials": 22500
+      },
+      "confounders": [
+        "not delayed transfer",
+        "no independent EMG/EOG verified",
+        "related prior decoder publication may reuse data"
+      ]
+    },
+    {
+      "author": "Mattei et al.",
+      "date": "2024-08-11",
+      "doi": "10.3390/s24165207",
+      "pmid": "39204903",
+      "url": "https://www.mdpi.com/1424-8220/24/16/5207",
+      "data_url": "https://doi.org/10.5281/zenodo.12804784",
+      "access": "publisher full methods/results and NEMAR catalog",
+      "type": "human multimodal dataset and decoding analysis",
+      "species": "human",
+      "n": 11,
+      "comparator": "rest, imagery and execution of right hand movements; published classification focuses on execution",
+      "measurement": "32-channel EEG and optical hand kinematics; classification accuracy",
+      "unit": "fraction correct",
+      "effect_size": {
+        "rest_vs_execution_best": 0.64,
+        "openclose_vs_wrist_best": 0.55,
+        "above_chance_for_last": false
+      },
+      "uncertainty": null,
+      "confounders": [
+        "fixed rest-imagery-execution order",
+        "dry electrodes",
+        "kinematics cannot exclude isometric EMG",
+        "published classification not imagery control"
+      ]
+    },
+    {
+      "author": "Smith et al.",
+      "date": "2014-10-16",
+      "doi": "10.3389/fnhum.2014.00817",
+      "pmid": "25360100",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2014.00817/full",
+      "access": "publisher full methods/results and Table 2; PubMed",
+      "type": "human within-subject multimodal comparison",
+      "species": "human",
+      "n": 10,
+      "comparator": "randomized left/right imagery cues vs preceding fixation; EEG and fMRI separate sessions",
+      "measurement": "source reconstructed high gamma EEG and BOLD spatial proximity",
+      "unit": "mm",
+      "effect_size": {
+        "proximity_mean_mm": 14,
+        "proximity_sd_mm": 8,
+        "significant_HG_right": 9,
+        "significant_HG_left": 8,
+        "significant_spatial_match_either": 7,
+        "significant_spatial_match_both": 2
+      },
+      "uncertainty": "spatial permutation p<0.05; not population CI",
+      "confounders": [
+        "muscle artifact rejection imperfect",
+        "separate sessions",
+        "cue and imagery not separated",
+        "one left condition had no significant HG activity",
+        "no delayed retention"
+      ]
+    },
+    {
+      "author": "Peterson et al. (already seen)",
+      "date": "2022-04-30",
+      "doi": "10.1016/j.dib.2022.108225",
+      "pmid": "35599834",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35599834/",
+      "aux_url": "https://github.com/vpeterson/MI-OpenBCI",
+      "access": "public repository tree, EMG scripts and first 12 lines of one REST file; indexed paper methods; direct PMC CAPTCHA",
+      "type": "human dataset re-audit",
+      "species": "human",
+      "n": 10,
+      "comparator": "dominant-hand MI vs idle",
+      "measurement": "EEG and two EMG sensor channels",
+      "unit": "uV (recording header), Hz",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "manual synchronization",
+        "two muscles only",
+        "EMG-dependent exclusion",
+        "11 EMG subjects includes one excluded from EEG cohort"
+      ],
+      "new": false
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 3,
+    "new_pmids": 3,
+    "independent_intervention_replications": 0,
+    "raw_human_analysis": false,
+    "source_code_audit": true,
+    "repository_manifest_audit": true,
+    "negative": "Smith only 2/10 significant spatial match in both directions; Mattei execution gesture comparison below reported chance threshold."
+  },
+  "data_access": {
+    "peterson_tree_sha": "57b4c04fd9f3d02bac85380cd86ddbad74973000",
+    "tree_truncated": false,
+    "emg_txt_files": 68,
+    "eeg_mat_or_txt_files": 5,
+    "unique_blobs": 71,
+    "duplicate_groups": [
+      [
+        "e757c3e7ae19fda971fc50e75f6fb97537563d7a",
+        [
+          "EMG Data/S04/OpenBCI-RAW-S04_S1R4.txt",
+          "EMG Data/S04/OpenBCI-RAW-S04_S1R5.txt"
+        ]
+      ],
+      [
+        "0ccba98116f981643e8b960743e5a706d911cbae",
+        [
+          "EMG Data/S08/OpenBCI-RAW-S08_S1R4.txt",
+          "EMG Data/S08/OpenBCI-RAW-S08_S1R5.txt"
+        ]
+      ]
+    ],
+    "duplicate_interpretation": "R5 copies of R4 for two subject labels; published code only uses R1–R4, no evidence paper double-counted. Treat aliases as one blob.",
+    "script_blobs": {
+      "EMGdetect": "7987756981ec0d68bebc6811cf50697ba2fbbd5d",
+      "DetectEMGActivation": "54c915227626ba9c75ca560754363d5caa2370aa",
+      "ExtractTrialsEMG": "2197e410bbc3d64cc0c466469b7eaf072df84199",
+      "ConvertEMGFiles": "fd95796373fd6f7d6697585f1232c534a00d3a6e"
+    },
+    "rest_header": {
+      "blob": "0ed2cf25d45b1ce6b09e8e6f5e30524e81a833f8",
+      "sample_rate_hz": 200,
+      "only_header_and_six_samples_read": true
+    },
+    "raw_signal_analysis": null,
+    "limitation": "No synchronized EEG/EMG epochs processed, no artifact transfer coefficients estimated. Ma and MOVING catalogs only for raw data."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "cortical_state",
+      "muscle_state",
+      "arousal",
+      "EEG",
+      "EMG",
+      "kinematics",
+      "gate"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "cortical_state",
+        "sign": "context dependent",
+        "evidence": "Smith imagery contrasts, not isolated causal effect"
+      },
+      {
+        "from": "u",
+        "to": "muscle_state",
+        "sign": "unknown",
+        "evidence": "possible covert contraction"
+      },
+      {
+        "from": "cortical_state",
+        "to": "EEG",
+        "sign": "mixed",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "muscle_state",
+        "to": "EEG",
+        "sign": "mixed",
+        "evidence": "Smith artifact concern"
+      },
+      {
+        "from": "muscle_state",
+        "to": "EMG",
+        "sign": "mixed",
+        "evidence": "Peterson sensors"
+      },
+      {
+        "from": "muscle_state",
+        "to": "kinematics",
+        "sign": "conditional",
+        "evidence": "Mattei movement; isometric counterexample"
+      },
+      {
+        "from": "EMG",
+        "to": "gate",
+        "sign": "threshold",
+        "evidence": "Peterson script"
+      },
+      {
+        "from": "arousal",
+        "to": "cortical_state",
+        "sign": "unknown",
+        "evidence": "alternative model"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "state": [
+      "cortical state",
+      "muscle state",
+      "arousal"
+    ],
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u=intent, v=external feedback, w=disturbance; F uncalibrated",
+    "measurement": "y=H(x)+epsilon; local linear example EEG=c+K*m+e, EMG=S*m+noise, optical kinematics=J*m+noise; kernels unknown"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0093",
+    "type": "analytic counterexample and sharp bound for scalar window-envelope gate; not novel general theorem",
+    "assumptions": "5s epoch, 100 nonoverlapping 0.05s windows, nonnegative envelope window means a_j, threshold T=5*SD(rest)>0; single channel; flag only if more than 50 windows exceed T. Normalize by T.",
+    "derivation": "For any A>1, 50 windows at A and 50 at zero pass gate while average=A/2, hence no finite mean upper bound follows from passing alone. With independent cap a_j<=C (C>=T), accepted maximum mean=(C+T)/2 attained at 50 windows C and 50 windows T. No claim that sensor physically permits infinite amplitude; no cap given by gate alone. If independently calibrated EEG artifact operator K has |K*m|<=k*mean(a), then bound k*(C+T)/2 conditional on adequate sensor coverage and calibration; otherwise no certified EEG artifact bound. Unobserved muscle direction in ker(S) not in ker(K) gives identical measured EMG and different EEG, regardless of threshold.",
+    "falsification": "Inspect synchronized holdout EEG/EMG and independent cap and transfer bounds; demonstrate mismatch beyond bound to reject assumed K or sensor coverage. Verify gate implementation against code version; not a claim published participants had bursts.",
+    "code": "const gate=a=>a.filter(x=>x>1).length>50; for(const A of [2,10,100,1000]){const a=[...Array(50).fill(A),...Array(50).fill(0)]; console.log(A,gate(a),a.reduce((s,x)=>s+x,0)/100)}",
+    "output": [
+      {
+        "A": 2,
+        "flag": false,
+        "mean": 1
+      },
+      {
+        "A": 10,
+        "flag": false,
+        "mean": 5
+      },
+      {
+        "A": 100,
+        "flag": false,
+        "mean": 50
+      },
+      {
+        "A": 1000,
+        "flag": false,
+        "mean": 500
+      }
+    ],
+    "execution": "JavaScript evaluated in this turn; source tree group by SHA and synthetic gate evaluation",
+    "novelty": "BKM-specific audit of public code; elementary inequality and null-space counterexample"
+  },
+  "control_axes": {
+    "measurement": "EEG, limited EMG, optical kinematics; coverage incomplete",
+    "modulation": "task-linked evidence, not new training",
+    "causal_effect": "not isolated from cue, muscle, arousal",
+    "selectivity": "not certified",
+    "bidirectionality": "not established for same signed target",
+    "retention": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "EMG threshold is artifact screening, not proof of no contamination; envelope smoothing/filter effects not modeled.",
+    "Git object aliases do not imply independent opportunities or misconduct; R5 not used by provided R1–R4 script.",
+    "Smith proximity analysis is not independent validation of neuronal control or simultaneous modalities; small n, multiple contrasts.",
+    "Mattei classification concerns executed movements; no extrapolation to motor imagery or training.",
+    "No individual raw signal endpoint computed. Missing EMG/EOG coverage, sensor calibration, carryover, selection and publication bias remain.",
+    "No self-experiment instructions; only secondary research."
+  ],
+  "negative_null_findings": [
+    "No new trained feedback-free signed control demonstration.",
+    "No paired raw EEG/EMG analysis completed.",
+    "Gate alone cannot certify bounded artifact; absence of movement on camera cannot exclude muscle activity."
+  ],
+  "next_frontier": "F06c",
+  "next_question": "Can independent calibration bound the EEG contribution of measured and unmeasured muscles, with subject-level holdout and an all-opportunity denominator? First obtain synchronized trial timestamps and calibrate a conservative transfer bound; if unavailable, treat artifact uncertainty as unbounded and pivot to direct neural recordings or multimodal negative controls.",
+  "decisions": [
+    "Audit actual artifact detection code and repository provenance rather than tune prior S001 endpoint.",
+    "Count only new paper DOI/PMID, not existing Peterson or data mirrors.",
+    "Use synthetic envelope counterexample to test logical gate guarantee, not model real muscle amplitudes."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261207T231121Z-BKM-092.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
