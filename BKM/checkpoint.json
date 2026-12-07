@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-086",
-  "last_path": "BKM/runs/20261207T171121Z-BKM-086.json",
-  "last_commit": "afd1087471845e62aca5c0e73775c4d6f96683de",
+  "last_run": "BKM-087",
+  "last_path": "BKM/runs/20261207T181121Z-BKM-087.json",
+  "last_commit": "1d3ddb43cf5bcd1e633c53f753bdaec0ac62354f",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -369,9 +369,12 @@
     "10.1016/j.neuroimage.2019.03.016",
     "10.1371/journal.pone.0024522",
     "10.3389/fnbeh.2014.00299",
-    "10.1038/s41398-023-02467-6"
+    "10.1038/s41398-023-02467-6",
+    "10.1176/appi.ajp.2017.16060637",
+    "10.1038/s41386-018-0126-5",
+    "10.1159/000528377"
   ],
-  "next_frontier": "F05w",
+  "next_frontier": "F05x",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -549,7 +552,9 @@
     "F05u: exact sustained contrast interval under calibrated common L-Lipschitz offset, bounded errors and positive constant gain; all same-type checks and cross-type interval intersection sufficient via cone envelope. No anchor or arbitrary session offset leaves gauge even with nonzero DC gain. Missing rows weaken certificate; independent target-null reference and joint calibration absent.",
     "Preserve Dolui paired n436 PC vs ASL 8.06 mean difference, r=.59 individual calibration negative; Fletcher 52 duration/15 repeat-day, MDC sex-specific, not drift bound; Giacalone n88 short repeat; Yang n15 absolute vs task-change reliability reversal. Figshare metadata only, DOI open failed. No raw human analysis or intervention replication.",
     "F05v: set-valued potential repertoire strict gain and any loss sharp bounds via subset max-flow cuts; all-assigned joint signed cue classification and calibrated measurement required. No-loss feasible iff Hall inequalities; no proof from mean gains.",
-    "Preserve Zotev n28 transfer t=2.47 and whole-brain FDR null; Paret n32 right ROI interaction p=.522/outlier sensitivity; Zhao n25 completers, n19 day30 d=.986 p=.047, attrition and clinical null. NDA 10.15154/1527951 catalog only, no individual data or drift calibration."
+    "Preserve Zotev n28 transfer t=2.47 and whole-brain FDR null; Paret n32 right ROI interaction p=.522/outlier sensitivity; Zhao n25 completers, n19 day30 d=.986 p=.047, attrition and clinical null. NDA 10.15154/1527951 catalog only, no individual data or drift calibration.",
+    "F05w: set-valued label transport sharp bounds via possible/forced edge relations under independently valid joint label containment; sample confidence region not calculated. Missing labels fully unknown; no physiology repertoire data.",
+    "Preserve Young n36/33 response 12/2; Mehler 43/32, transfer pFDR=.170 and clinical null; Tsuchiyagaito 43/39, 2 per arm motion exclusions, target connectivity p=.46, 6/0 clinical reliable improvement. Assigned-arm binary completion bounds [.3963,.5666] and [.1775,.3636] respectively, not sampling CIs or physiological effects; data restricted."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -907,14 +912,17 @@
     "30894335",
     "21931738",
     "25278851",
-    "37230984"
+    "37230984",
+    "28407727",
+    "29967368",
+    "36630946"
   ],
-  "next_question": "Can an accessible randomized delayed-transfer dataset provide same-person signed cue and matched-neutral scores, all-assigned rosters and independently calibrated classification errors, so that set-valued repertoire gain/loss bounds can be estimated with joint sampling and missingness uncertainty? If unavailable, quantify how much missingness alone destroys a positive gain certificate using a real trial roster and prespecified bounded outcome, not synthetic sensor tuning.",
+  "next_question": "Can an open, randomized physiological transfer study supply participant-level joint signed and neutral cue labels plus simultaneous calibration sets, and can their sampling uncertainty be propagated through the label-space transport bounds? Prioritize physiological outcomes and avoid substituting clinical response for repertoire.",
   "last_delta": {
     "new_dois": 3,
     "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0087",
+    "mathematical_id": "BKM-M0088",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
