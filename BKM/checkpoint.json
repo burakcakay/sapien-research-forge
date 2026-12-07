@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-083",
-  "last_path": "BKM/runs/20261207T141121Z-BKM-083.json",
-  "last_commit": "c5b2bd17c09b6c275d22b8c281d41aaca553e1f0",
+  "last_run": "BKM-084",
+  "last_path": "BKM/runs/20261207T151121Z-BKM-084.json",
+  "last_commit": "4ddfef0e6a694c4a779a3d461fa436c90f4f097a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -357,9 +357,14 @@
     "10.1117/1.jbo.17.10.106004",
     "10.1016/j.neuroimage.2016.12.027",
     "10.1016/j.neuroimage.2017.12.082",
-    "10.1016/j.neuroimage.2023.120120"
+    "10.1016/j.neuroimage.2023.120120",
+    "10.1089/brain.2014.0284",
+    "10.1016/j.neuroimage.2019.116150",
+    "10.1016/j.neuroimage.2025.121369",
+    "10.1038/s41593-025-01945-y",
+    "10.1038/sdata.2014.54"
   ],
-  "next_frontier": "F05t",
+  "next_frontier": "F05u",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -531,7 +536,9 @@
     "F05r: exact common-line feasibility iff some signed normalized convex hull has distance >=1 from origin; all-sign midpoint witnesses reject three 0/60/120deg lines despite every pair passing at 35deg caps. One sinusoid at different sensor delays yields rank 2; static rank not source count. Joint target-null error calibration still absent.",
     "Preserve Wyser n5 local/global null and real/hybrid denominators; Kirilina n15 non-simultaneous, fMRI motion exclusion; Abdalmalak n10 SC+phys within-session null, raw data restricted; Sinfield n1/10 sessions ICC chromophore reversal. No raw human calibration or selective control.",
     "F05s: frozen causal FIR cross-relation cancels common scalar source; ||R||inf>B with B=M(||h2||1 delta1+||h1||1 delta2)+||h2||1 eps1+||h1||1 eps2 rejects bounded joint model, not unique cause. Residual null misses aligned target a_i=h_i*z. LTI, history and simultaneous calibration required; lower bound conservative, no source count proof.",
-    "Preserve Bright n12 rest lag split-half r=-.03 p=.92, challenge text/caption r=.83/.86; Byrge IU n51/HCP n72, 70%/58% scans above null, HCP denominator discrepancy; Gong n9 reused prior data, r=.278/.440 and selection, restricted raw; Tong example lag not cohort estimate, n unavailable. ds001168 n22 README verified only. No raw human analysis or voluntary control proof."
+    "Preserve Bright n12 rest lag split-half r=-.03 p=.92, challenge text/caption r=.83/.86; Byrge IU n51/HCP n72, 70%/58% scans above null, HCP denominator discrepancy; Gong n9 reused prior data, r=.278/.440 and selection, restricted raw; Tong example lag not cohort estimate, n unavailable. ds001168 n22 README verified only. No raw human analysis or voluntary control proof.",
+    "F05t: exact forward/backward interval projection for recovered mixture s=w+z and independent delayed readout y3=w+z_prev+e; DC contrast zero leaves constant aligned target unidentified even noiseless. Requires exact mixture, calibrated transfer, joint rectangular bounds and independent absolute anchor. Backward smoothing is offline; no human calibration.",
+    "Preserve Birn 25 enrolled/24 connectivity matrix, removed-variance ICC .48-.81/.37-.69 and connectivity ICC decline; Kassinopoulos and Miedema abstract only, n unknown; Bolt 13 CO2 comparison, overlapping cohorts and residual alternatives; Gorgolewski ds001168 descriptor n22, S3 DNS failure. No raw human analysis or new selective intervention replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -877,16 +884,21 @@
     "23224003",
     "28025128",
     "29288128",
-    "37072074"
+    "37072074",
+    "25112809",
+    "31487547",
+    "40653282",
+    "40335772",
+    "25977805"
   ],
-  "next_question": "Can a frozen bank of causal FIR cross-relations be calibrated from disjoint subject/session blocks with simultaneous drift and sensor-error bounds, and can a held-out independent channel distinguish aligned target effects from a common source? Test on synchronized open fMRI/physiology data without selecting high-correlation voxels post hoc.",
+  "next_question": "Can an independently calibrated absolute reference and contrast transfer with nonzero DC gain bound sustained aligned target effects across sessions, and can the bound survive missing physiological channels, measurement drift and uncertainty in the recovered mixture? Use independently held-out subject/session blocks, not post-selected voxels.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 5,
+    "new_pmids": 5,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0084",
+    "mathematical_id": "BKM-M0085",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": true,
+    "aggregate_reanalysis": false,
     "synthetic_computation": true,
     "actual_trigger_logs": false
   },
