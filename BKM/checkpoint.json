@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-088",
-  "last_path": "BKM/runs/20261207T191121Z-BKM-088.json",
-  "last_commit": "67a7e8369546aab8092d46d601f5fd36ff45896e",
+  "last_run": "BKM-089",
+  "last_path": "BKM/runs/20261207T201121Z-BKM-089.json",
+  "last_commit": "b19f66389b9347d2435add689a85f1f1842c8d62",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -375,9 +375,12 @@
     "10.1159/000528377",
     "10.1016/j.neuroscience.2016.09.026",
     "10.1016/j.neuroimage.2016.02.035",
-    "10.1109/access.2025.3552625"
+    "10.1109/access.2025.3552625",
+    "10.1186/1744-9081-3-35",
+    "10.3389/fnhum.2017.00135",
+    "10.1007/s10802-021-00858-1"
   ],
-  "next_frontier": "F05y",
+  "next_frontier": "F05z",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -559,7 +562,9 @@
     "F05w: set-valued label transport sharp bounds via possible/forced edge relations under independently valid joint label containment; sample confidence region not calculated. Missing labels fully unknown; no physiology repertoire data.",
     "Preserve Young n36/33 response 12/2; Mehler 43/32, transfer pFDR=.170 and clinical null; Tsuchiyagaito 43/39, 2 per arm motion exclusions, target connectivity p=.46, 6/0 clinical reliable improvement. Assigned-arm binary completion bounds [.3963,.5666] and [.1775,.3636] respectively, not sampling CIs or physiological effects; data restricted.",
     "F05x: conservative simultaneous Hoeffding cut lower confidence bound max(0,max d_hat - sqrt((1/n0+1/n1)log(K/alpha)/2)-beta0-beta1), independent fixed holdout cut K=1; label miscoverage bounds need separate calibration coverage. Not sharp finite-sample; iid parallel participant sampling only.",
-    "Preserve Sorger n10 paired positive correlation criterion 6/8, gain3 loss1 p=.625 exploratory; no signed neutral or delayed endpoint. Yao 2-day up only abstract n null; Hiyama n8 crossover abstract, PMID null; NEMAR nm000549 14 labels/560 recordings, condition day mapping and cohort overlap unknown. No raw signals or physiological certificate."
+    "Preserve Sorger n10 paired positive correlation criterion 6/8, gain3 loss1 p=.625 exploratory; no signed neutral or delayed endpoint. Yao 2-day up only abstract n null; Hiyama n8 crossover abstract, PMID null; NEMAR nm000549 14 labels/560 recordings, condition day mapping and cohort overlap unknown. No raw signals or physiological certificate.",
+    "F05y: shared bounded neutral offset yields exact signed empirical contrast range via interval endpoints and cells; assumes one common offset, not population confidence or physiological validation. Distinguish terminal feedback and genuinely reward-free delayed first assessment.",
+    "Preserve Drechsler n30 incomplete randomization and differentiation null; Strehl n150 transfer polarity null and terminal reward; Hasslinger n202, SCP 32/49 differentiation vs 13/49 both signs, 19/49 difference-only. Raw data restricted; BCI II catalog binary classification only, NEMAR mapping unresolved."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -922,14 +927,17 @@
     "29967368",
     "36630946",
     "27659118",
-    "26899786"
+    "26899786",
+    "17655749",
+    "28408873",
+    "34478006"
   ],
-  "next_question": "Can an independently preregistered cut and randomized delayed no-feedback signed/neutral cue experiment supply joint label containment and enough participant-level information to distinguish retained repertoire from graded positive-only modulation? Audit assignment mapping and condition order in open fNIRS sources before analysis; prioritize direct physiological endpoints.",
+  "next_question": "Can a delayed, reward-free signed/neutral cue test with independently calibrated joint baseline offsets and EOG/EMG controls distinguish true two-sided physiological regulation from ordinal discrimination? Seek adult SCP or other EEG studies with available participant-level signed scores, not more uncalibrated synthetic extensions.",
   "last_delta": {
     "new_dois": 3,
-    "new_pmids": 2,
+    "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0089",
+    "mathematical_id": "BKM-M0090",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
