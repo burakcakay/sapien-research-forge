@@ -1,0 +1,381 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-069",
+  "scheduled_slot_utc": "2026-12-07T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-068",
+    "path": "BKM/runs/20261206T231121Z-BKM-068.json",
+    "commit": "7b044d5e0a3de46ecd5ae30382f2176073bf5ea4"
+  },
+  "frontier": "F05e",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Enz et al., Psychophysiology",
+      "date": "2022-06-02",
+      "doi": "10.1111/psyp.14115",
+      "pmid": "35652562",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9786254/",
+      "access": "PubMed abstract and indexed full-text methods/results; PMC direct CAPTCHA",
+      "type": "randomized parallel four-group human study",
+      "species": "human",
+      "n": 82,
+      "comparator": "beta up/down (44 total), alpha up/down (38 total)",
+      "measurement": "relative rIFC beta power; resting EEG; transient beta bursts; stop-signal behavior",
+      "unit": "relative power percent, percentage points",
+      "effect": {
+        "up_pre": 62,
+        "up_final": 64.2,
+        "down_pre": 59.5,
+        "down_final": 50.5,
+        "direction_time_F": 5.98,
+        "df": [
+          1,
+          40.04
+        ],
+        "p": 0.019,
+        "d": 0.77,
+        "up_p": 0.43,
+        "down_p": 0.018,
+        "calibration_up": [
+          62,
+          64.2
+        ],
+        "calibration_down": [
+          64.1,
+          52.3
+        ],
+        "calibration_interaction_p": 0.001
+      },
+      "uncertainty": {
+        "up_se": [
+          3.03,
+          3.03
+        ],
+        "down_se": [
+          3.65,
+          3.89
+        ]
+      },
+      "confounders": [
+        "different participants for up/down",
+        "rest versus active task",
+        "relative not absolute spectral power",
+        "no neutral active direction arm",
+        "EEG artifacts"
+      ],
+      "data": {
+        "url": "https://osf.io/3rnq4/",
+        "doi": "10.17605/OSF.IO/3RNQ4",
+        "status": "article cites summary data and scripts; OSF web and API access failed; not analyzed"
+      }
+    },
+    {
+      "id": "S2",
+      "citation": "Sampaio-Baptista et al., Cell Reports",
+      "date": "2021-10-26",
+      "doi": "10.1016/j.celrep.2021.109890",
+      "pmid": "34706229",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8961413/",
+      "access": "PMC full-text methods/results",
+      "type": "mixed within-person condition, between-group real/yoked sham controlled human",
+      "species": "human",
+      "n": 20,
+      "n_enrolled": 28,
+      "comparator": "10 real vs 10 sham; association/dissociation during executed left hand movement; counterbalanced",
+      "measurement": "ipsilateral sensorimotor BOLD, EMG, diffusion tensor fractional anisotropy 24h later",
+      "unit": "BOLD arbitrary units; FA dimensionless",
+      "effect": {
+        "condition_group_F": 12.082,
+        "df": [
+          1,
+          18
+        ],
+        "p": 0.003,
+        "FA_cluster": "corrected p<0.05, opposing changes"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "8 of 28 incomplete",
+        "actual movement",
+        "FA not myelin-specific",
+        "cluster selected for visualization",
+        "BOLD not excitation/inhibition specific",
+        "software vendor author interests"
+      ],
+      "data": "No consent for participant-level data sharing; group data on request"
+    },
+    {
+      "id": "S3",
+      "citation": "Zotev et al., Human Brain Mapping",
+      "date": "2025-01-08",
+      "doi": "10.1002/hbm.70127",
+      "pmid": "39780508",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/hbm.70127",
+      "access": "publisher full-text methods/results; PubMed metadata",
+      "type": "randomized counterbalanced within-person active-sham human experiment",
+      "species": "human",
+      "n": 18,
+      "comparator": "six orders of two active and two sham runs; three participants per order",
+      "measurement": "frontal theta asymmetry, F3/F4 normalized theta power, simultaneous fMRI, transfer run",
+      "unit": "normalized power/asymmetry (dimensionless)",
+      "effect": {
+        "F3_active_minus_sham_mean": 0.078,
+        "F3_t": 3.27,
+        "F3_d": 0.77,
+        "F4_t": 0.724,
+        "F4_d": 0.171,
+        "FTA_difference": 0.055,
+        "FTA_t": 4.09,
+        "FTA_d": 0.96,
+        "transfer_vs_last_active_t": 1.61,
+        "transfer_vs_last_sham_t": 2.19,
+        "transfer_vs_last_sham_p_bound": 0.043,
+        "channel_type_F": 12.2,
+        "channel_type_df": [
+          1,
+          12
+        ]
+      },
+      "uncertainty": {
+        "F3_paired_difference_sd": 0.101,
+        "FTA_paired_difference_sd": 0.057
+      },
+      "confounders": [
+        "all participants receive active and sham before transfer",
+        "practice task differs from transfer",
+        "motion and cardiac artifacts",
+        "shared cognitive task",
+        "order interaction null not equivalence",
+        "no long term retention test"
+      ],
+      "data": "available on reasonable request; no public participant data inspected"
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "E1",
+      "source": "S1",
+      "finding": "Independent directional asymmetry at right frontal site; down group significant, up group not; no subsequent resting, beta burst or cognitive benefit. Distinct direction groups do not certify within-person reversibility."
+    },
+    {
+      "id": "E2",
+      "source": "S2",
+      "finding": "Condition-dependent ipsilateral BOLD and 24h FA contrast with movement monitored. FA is not cellular mechanism or retained command response; contralateral group effects null."
+    },
+    {
+      "id": "E3",
+      "source": "S3",
+      "finding": "Immediate feedback-free transfer after mixed exposure; independent fMRI measurement during training, but no clean active-only versus sham-only transfer counterfactual."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary strategy/cue"
+      },
+      {
+        "id": "v",
+        "type": "feedback assignment"
+      },
+      {
+        "id": "l",
+        "type": "learned policy/history"
+      },
+      {
+        "id": "x",
+        "type": "target oscillatory or regional state"
+      },
+      {
+        "id": "m",
+        "type": "movement/task/arousal nuisance"
+      },
+      {
+        "id": "y",
+        "type": "EEG/BOLD measurement"
+      },
+      {
+        "id": "z",
+        "type": "secondary FA or behavioral endpoint"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "learning hypothesis"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "direction-dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "conditions": "task with feedback"
+      },
+      {
+        "from": "l",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "S3"
+        ],
+        "conditions": "carryover hypothesis, not separately identified"
+      },
+      {
+        "from": "m",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "conditions": "movement/cognitive tasks"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement-dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "conditions": "proxy"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "mediation not established; behavior null in S1"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural state, learned policy, nuisance, history)",
+    "input": "u=voluntary strategy and assigned task cue",
+    "external_feedback": "v=active/sham/absent",
+    "disturbances": "w=practice, motion, arousal, drift, measurement noise",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; z=G(x)+eta",
+    "local": "y_it=b_i+d_t+beta*A_it+k*A_i,t-1+lambda*P_it+epsilon_it; P_it=sum_{j<t}A_ij; A=1 active,0 sham; lag at first run=0"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0070",
+    "type": "exact design-specific contrast algebra, not novel general theorem",
+    "assumptions": [
+      "six orders equally weighted; complete four-run data; stable additive coefficients; first lag initialized zero; mean-zero errors; equal period weights",
+      "transfer model additive cumulative exposure; no claim biological model true"
+    ],
+    "derivation": "Each order has 2 A and 2 S, each period has 3 A and 3 S across six orders. For t=1..4, E[P|A=1,t]=(t-1)/3 and E[P|A=0,t]=2(t-1)/3. Thus pooled active-minus-sham contrast D=beta-k/4-lambda/2; lag contrast is -1/3 for t>1 and 0 first. Balanced period and subject intercepts cancel, but history does not. If k and lambda independently bounded by K,L then beta in [D-K/4-L/2,D+K/4+L/2]. At transfer all histories have two A and two S, so y_T=b+2g_A+2g_S+practice; replacing g_A by g_A+q and g_S by g_S-q preserves transfer observations, but changes all-active vs all-sham prediction by 8q. This applies to additive equal-retention model; order dependence can add information only under separately justified assumptions.",
+    "counterexample": {
+      "observed_D": 0.078,
+      "model1": {
+        "beta": 0.078,
+        "k": 0,
+        "lambda": 0
+      },
+      "model2": {
+        "beta": 0,
+        "k": 0,
+        "lambda": -0.156
+      },
+      "note": "synthetic normalized units, not estimates; both yield same pooled D"
+    },
+    "test": "Estimate first randomized run contrast and history-conditioned contrasts; independently estimate k/lambda from run-level data, preserve participant clustering and prespecified uncertainty; delayed no-feedback endpoint before booster with random allocation of cumulative active dose or parallel sham-only group, neutral cue and independent readout.",
+    "falsification": "Nonadditive order interactions, differential dropout, nonstationarity or independent bounds incompatible with observed contrast reject model or specific certificate; cannot infer absence of real modulation from ambiguity.",
+    "code_language": "JavaScript",
+    "executed_code": "const seq=[\"ASAS\",\"SASA\",\"ASSA\",\"SAAS\",\"AASS\",\"SSAA\"];\nconst rows=seq.flatMap((s,i)=>[...s].map((c,t)=>({i,t,a:+(c===\"A\"),lag:+(t>0&&s[t-1]===\"A\"),prior:[...s.slice(0,t)].filter(x=>x===\"A\").length})));\nfunction diff(key){return [1,0].map(a=>rows.filter(r=>r.a===a).reduce((s,r)=>s+r[key],0)/12).reduce((a,b)=>a-b)}\nconsole.log({rows:rows.length,lag:diff(\"lag\"),prior:diff(\"prior\"),priorAtTransfer:seq.map(s=>[...s].filter(c=>c===\"A\").length),perPeriod:[0,1,2,3].map(t=>[1,0].map(a=>rows.filter(r=>r.t===t&&r.a===a).reduce((s,r)=>s+r.prior,0)/3)),enz_rest:(64.2-62)-(50.5-59.5),enz_cal:(64.2-62)-(52.3-64.1),sampaio_eta:12.082/(12.082+18)});",
+    "output": {
+      "rows": 24,
+      "lag_contrast": -0.25,
+      "prior_contrast": -0.5,
+      "prior_at_transfer": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "per_period_prior_active_sham": [
+        [
+          0,
+          0
+        ],
+        [
+          0.3333333333333333,
+          0.6666666666666666
+        ],
+        [
+          0.6666666666666666,
+          1.3333333333333333
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "enz_rest_direction_change_pp": 11.2,
+      "enz_calibration_direction_change_pp": 14,
+      "sampaio_partial_eta_squared": 0.4016355295525564
+    },
+    "limitations": [
+      "design-level computation and aggregate arithmetic only; no actual run-level EEG or human raw data",
+      "not a corrected estimate for S3, history coefficients not measured",
+      "S3 transfer vs last active nonsignificance is not equivalence",
+      "all-active vs all-sham extrapolation is model illustration"
+    ]
+  },
+  "control_axes": {
+    "measurement": "EEG/BOLD/DTI/EMG proxy support",
+    "modulation": "positive, directional asymmetry",
+    "causal_effect": "controlled feedback contrast but carryover sensitivity; no molecular mediation",
+    "selective_control": "limited spatial contrasts, no independent actuator certificate",
+    "bidirectional_control": "different groups S1; S2 two conditions, not independent neutral-referenced control",
+    "retention_without_feedback": "immediate mixed exposure S3; no delayed on-demand proof",
+    "generalization": "S1 cognitive null; S2 FA association not task transfer"
+  },
+  "red_team": [
+    "randomized balanced order does not erase history under fixed total treatment count",
+    "group-level significance difference not proof of directional difference without interaction (S1 interaction actually reported)",
+    "FA nonspecific, EMG monitoring does not ensure equivalent all muscle activity",
+    "small n, attrition, multiplicity and publication bias",
+    "no calibrated arousal/measurement bounds",
+    "no unsafe self-experiment or clinical protocol"
+  ],
+  "negative_null_findings": [
+    "S1 no resting or subsequent cognitive changes, no tonic training effect on beta bursts; alpha control modulation not achieved",
+    "S2 contralateral group effects absent, no public participant-level data consent",
+    "S3 no clear separation of accumulated active/sham transfer effects; no lasting cognitive proof",
+    "OSF summary archive inaccessible; no new trial-level human analysis"
+  ],
+  "next_frontier": "F05f",
+  "next_question": "Can a public trial-level dataset with randomized feedback dose or parallel sham-only exposure, neutral cue and delayed no-feedback block provide a participant-level signed control certificate independent of carryover? Prioritize small tabular derivatives and separate tonic power from event dynamics.",
+  "decisions": [
+    "chose actual published six-order design rather than arbitrary synthetic grid; focused on causal attribution of transfer and directional evidence; no raw data access; three distinct reports, not exact replications"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
