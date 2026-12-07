@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-078",
-  "last_path": "BKM/runs/20261207T091121Z-BKM-078.json",
-  "last_commit": "a488f5fecf3d03a6a713c9f926a8cc812df49bfa",
+  "last_run": "BKM-079",
+  "last_path": "BKM/runs/20261207T101121Z-BKM-079.json",
+  "last_commit": "78d7d87baa3a500f7995faac00430649111a9319",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -339,9 +339,12 @@
     "10.1016/j.jneumeth.2021.109288",
     "10.1016/j.expneurol.2021.113869",
     "10.1088/1741-2552/ae10e1",
-    "10.1523/ENEURO.0507-22.2023"
+    "10.1523/ENEURO.0507-22.2023",
+    "10.1162/imag_a_00383",
+    "10.1016/j.neuroimage.2025.121608",
+    "10.1016/j.neuroimage.2025.121647"
   ],
-  "next_frontier": "F05o",
+  "next_frontier": "F05p",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -504,7 +507,8 @@
     "F05m: pinned same n1 UCI raw EEG, 913 common test slots per O1/O2, fixed oscillator Kalman vs 1s projection, real ref1 hits 297/433 and 326/448; paired exact-one-proxy advantage bounds [-268,132]/913 and [-275,137]/913 include zero. Known injected component at .5 robust scale projection 913/907 vs Kalman 586/583; fixed-frequency injection favors projection; drift/dropout and multisubject independent reference calibration pending.",
     "Preserve Onojima abstract-only, Liu online 5/6 and prior n20, BTP n10 ETP theta failed 10/10 and beta 2/10; conditional accuracy not all opportunities; repeated-condition two-sample tests require audit. PhysioNet DNS failure; no actual trigger logs, new voluntary control or retention.",
     "F05n: hybrid replay reused n1 UCI O1/O2 background with 4 seeds, fixed/drift/mixed/dropout, four causal estimators and 0/8 sample horizon; known phase injected only. Independent reset with uniform conditional phase gives active hit cap 1-q(1-tau/pi); no biological reset calibration. Preserve all opportunities and inactive false addresses.",
-    "Preserve Bruegger n10 ITPC .39 external visual timing; Busch abstract-only; Liufu n40 EEG/n11 tremor/n11 rat plus 2 rat real-time validation, one-cycle effect and repeated outputs; Wodeyar phase definition disagreement. Preprints not double counted. No new intentional biological control or retention."
+    "Preserve Bruegger n10 ITPC .39 external visual timing; Busch abstract-only; Liufu n40 EEG/n11 tremor/n11 rat plus 2 rat real-time validation, one-cycle effect and repeated outputs; Wodeyar phase definition disagreement. Preprints not double counted. No new intentional biological control or retention.",
+    "F05o: Muraoka randomized 24, EEG/RT 22, TMS 17; SICI transfer proxy and RT effect but pooled association not causal mediation. Dousset n50 ERP changes; de Matos independent cohorts n40 each primary, HRV n25/36/35 and combined sham > real. BKM-M0080 observationally equivalent SCMs differ under do(X); need cue factorial and mediator exclusion; raw data unavailable."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -832,21 +836,20 @@
     "34274403",
     "34563510",
     "41061717",
-    "37833061"
+    "37833061",
+    "40800510",
+    "41275944",
+    "41391628"
   ],
-  "next_question": "Can cue-randomized human neurofeedback with independent physiological readout distinguish learned control gain from decoder observability, without requiring unobservable phase during dropout? Seek public multihuman trial-level sham/transfer data; use the reset bound only when its assumptions are calibrated.",
+  "next_question": "Can an independent randomized cue-by-feedback factorial design with calibrated negative-control channels distinguish task-level command gain from shared physiological drive, and are accessible individual-level datasets sufficient to estimate the interaction without conditioning on learning success?",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0079",
-    "raw_human_analysis": true,
-    "raw_human_n": 1,
-    "raw_human_reused": true,
-    "raw_annotation_analysis": false,
-    "aggregate_reanalysis": false,
+    "mathematical_id": "BKM-M0080",
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
     "synthetic_computation": true,
-    "virtual_timing_analysis": true,
     "actual_trigger_logs": false
   },
   "seen_other_ids": [
