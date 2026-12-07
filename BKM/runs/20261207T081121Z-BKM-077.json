@@ -1,0 +1,526 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-077",
+  "scheduled_slot_utc": "2026-12-07T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-076",
+    "last_path": "BKM/runs/20261207T071121Z-BKM-076.json",
+    "last_commit": "b6d06101aa8f6734298a06af33b09ee88574865e",
+    "checkpoint_blob": "47a30c00e99455dbf44e7ee61972ff4e93c55893"
+  },
+  "frontier": "F05m",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.1088/1741-2552/ac2f7b",
+      "pmid": "34644689",
+      "date": "2021-11-09",
+      "citation": "Onojima & Kitajo, J Neural Eng",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34644689/",
+      "access": "abstract",
+      "type": "algorithm real-time EEG comparison",
+      "species": "human EEG",
+      "n": null,
+      "comparator": "conventional AR",
+      "measurement": "phase prediction accuracy",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "findings": "Kalman prediction reported superior to AR; numerical magnitude unavailable.",
+      "confounders": [
+        "unknown sample and preprocessing from abstract",
+        "algorithm accuracy not voluntary control"
+      ],
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "id": "S2",
+      "doi": "10.1007/s12264-024-01321-z",
+      "pmid": "39612043",
+      "date": "2024-11-29",
+      "citation": "Liu et al., Neurosci Bull (2025 issue)",
+      "url": "https://link.springer.com/article/10.1007/s12264-024-01321-z",
+      "access": "indexed methods and results",
+      "type": "human EEG algorithm comparison and simulation",
+      "species": "human and synthetic",
+      "n": {
+        "retrospective": 20,
+        "online_recruited": 6,
+        "online_analyzed": 5
+      },
+      "comparator": "MLOF, AR, ETP",
+      "measurement": "author-defined accuracy and mean absolute circular error",
+      "units": "accuracy percent; MACE radians",
+      "effect": {
+        "online_accuracy_percent": {
+          "EPN": 78.4,
+          "MLOF": 66.2,
+          "AR": 72.14,
+          "ETP": 70.82
+        },
+        "online_MACE": {
+          "EPN": 0.68,
+          "MLOF": 1.06,
+          "AR": 0.88,
+          "ETP": 0.92
+        },
+        "simulated_accuracy_percent": {
+          "EPN": 69.43,
+          "AR": 47.8
+        }
+      },
+      "uncertainty": {
+        "online_EPN_vs_AR_p": "<0.001",
+        "CI": null
+      },
+      "confounders": [
+        "5 online subjects",
+        "offline filtered phase is proxy",
+        "within-person windows not independent",
+        "source ds002094 reused",
+        "accuracy not hit probability"
+      ],
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "id": "S3",
+      "doi": "10.1109/TBME.2025.3589970",
+      "pmid": "40668710",
+      "date": "2026-02",
+      "citation": "Shirinpour et al., IEEE TBME",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12395933/",
+      "access": "indexed methods/results and tables; direct PMC challenge",
+      "type": "human within-session algorithm comparison",
+      "species": "human",
+      "n": 10,
+      "comparator": "ETP",
+      "measurement": "author-defined accuracy and circular phase error",
+      "units": "unitless accuracy; degrees",
+      "effect": {
+        "BTP_alpha": 0.74,
+        "ETP_alpha": 0.7,
+        "BTP_beta": 0.74,
+        "ETP_beta": 0.69,
+        "BTP_theta": 0.78,
+        "ETP_theta": null,
+        "ETP_beta_failed_participants": 2,
+        "ETP_theta_failed_participants": 10
+      },
+      "uncertainty": {
+        "reported_SD_alpha_BTP": 0.04,
+        "reported_SD_alpha_ETP": 0.04,
+        "alpha_p": 0.038,
+        "beta_p": 0.037,
+        "CI": null
+      },
+      "confounders": [
+        "ETP beta failed in 2/10; theta in 10/10",
+        "two-sample tests reported despite repeated participant conditions",
+        "posthoc phase reference",
+        "author accuracy not all-opportunity success",
+        "same team as earlier ETP paper"
+      ],
+      "new_doi": true,
+      "new_pmid": true
+    }
+  ],
+  "new_evidence": [
+    "Fixed-parameter causal oscillator Kalman vs one-second projection replay on same pinned UCI recording; not independent biological replication.",
+    "S3 comparator failure is a negative finding: ETP theta 0/10 participants could be tracked; beta failure 2/10. Missing success cannot be represented by accuracy among accepted outputs alone.",
+    "S2 reports improved proxy accuracy, not selective or intentional control."
+  ],
+  "data_access": {
+    "dataset": "UCI EEG Eye State",
+    "doi": "10.24432/C57G7J",
+    "url": "https://archive.ics.uci.edu/dataset/264/eeg%2Beye%2Bstate",
+    "mirror": "https://github.com/datasets/eeg-eye-state/blob/main/data/eeg-eye-state.csv",
+    "blob_sha": "851ca44288d0064a103d37726602a298ed69600e",
+    "license": "CC BY 4.0 per UCI",
+    "n": 1,
+    "raw_rows": 14980,
+    "raw_channels": 14,
+    "multi_person_attempt": "PhysioNet S001R02 EDF DNS resolution failure; no new participant data",
+    "actual_trigger_logs": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "nuisance"
+      },
+      {
+        "id": "x",
+        "type": "latent_oscillator"
+      },
+      {
+        "id": "y",
+        "type": "EEG"
+      },
+      {
+        "id": "est",
+        "type": "algorithm_estimate"
+      },
+      {
+        "id": "ref",
+        "type": "offline_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "model",
+        "condition": "linear observation approximation"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "S2,S3",
+        "condition": "noise and artifacts"
+      },
+      {
+        "from": "y",
+        "to": "est",
+        "sign": "mixed",
+        "evidence": "S1-S3 and replay",
+        "condition": "causal estimator"
+      },
+      {
+        "from": "y",
+        "to": "ref",
+        "sign": "mixed",
+        "evidence": "S2,S3",
+        "condition": "acausal filtering; shared measurement"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": null,
+        "evidence": "not tested"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothetical learned feedback"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y=H(x)+epsilon; H=[1,0] in oscillator approximation",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative oscillator dx/dt=[[-gamma,-omega],[omega,-gamma]]x+B*u+C*v+w; discrete estimator uses rho R(omega), Q=.02 I, R=.5; B,C unknown, no voluntary actuation measured",
+    "u": "intent",
+    "v": "external feedback",
+    "w": "process noise and confounders"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0078",
+    "type": "conditional paired partial-identification bound; elementary min/max, no novelty claim",
+    "assumptions": "common opportunity grid; binary hit at tolerance tau; true phase at each slot equals one of two references (strong unvalidated assumption); same reference choice applies to both estimators; arbitrary choices across slots",
+    "derivation": "d_ij=I(d(A_i,r_ij)<=tau)-I(d(B_i,r_ij)<=tau); paired advantage D lies in [sum_i min_j d_ij/N,sum_i max_j d_ij/N]; sharp over unconstrained per-slot reference choices. This interval is contained in marginal interval [mean min hitA-mean max hitB,mean max hitA-mean min hitB] by elementary min/max inequality. If references only within epsilon, replace hits with candidate-set indicators over union of arcs; no epsilon calibrated.",
+    "falsification": "independent known-phase validation can falsify reference-exactness and model; held-out multichannel multisubject replay with same denominator tests estimator ranking; positive lower bound required for robust superiority",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function benchmark(csv){\n const rows=csv.trim().split(/\\r?\\n/).slice(1).map(s=>s.split(\",\").map(Number)), N=rows.length, split=Math.floor(N/2), w=2*Math.PI*10/128, tau=Math.PI/4;\n if(N!==14980||rows.some(r=>r.length!==15||r.some(x=>!Number.isFinite(x))))throw Error(\"bad rows\");\n const median=a=>{const z=a.slice().sort((a,b)=>a-b);let k=z.length>>1;return z.length%2?z[k]:(z[k-1]+z[k])/2};\n const dist=(a,b)=>Math.abs(Math.atan2(Math.sin(a-b),Math.cos(a-b)));\n function proj(x,t,l,r){let m=0;for(let i=l;i<=r;i++)m+=x[t+i];m/=r-l+1;let re=0,im=0;for(let i=l;i<=r;i++){let z=x[t+i]-m;re+=z*Math.cos(w*i);im-=z*Math.sin(w*i)}return Math.atan2(im,re)}\n function kalman(x){let a=0,b=0,P=1,Q=0,R=1;let out=[];const co=.98*Math.cos(w),si=.98*Math.sin(w);\n for(let y of x){let aa=co*a-si*b,bb=si*a+co*b;\n let pp=co*co*P-2*co*si*Q+si*si*R+.02,qq=co*si*(P-R)+(co*co-si*si)*Q,rr=si*si*P+2*co*si*Q+co*co*R+.02;\n let k=pp/(pp+.5),j=qq/(pp+.5),e=y-aa;a=aa+k*e;b=bb+j*e;P=pp*(1-k);Q=qq*(1-k);R=rr-j*qq;out.push(Math.atan2(b,a))}\n return out}\n let results=[];\n for(let ch of [6,7]){let raw=rows.map(r=>r[ch]);let m=median(raw.slice(0,split)),mad=median(raw.slice(0,split).map(v=>Math.abs(v-m))),scale=Math.max(1e-9,1.4826*mad);\n let x=raw.map(v=>Math.max(-8,Math.min(8,(v-m)/scale)));\n for(let amp of [0,.5,1,2]){let y=x.map((v,i)=>v+amp*Math.cos(w*i+.37)), k=kalman(y);let metrics={projection:{n:0,ref1:0,both:0,either:0,known:0,sum:0},kalman:{n:0,ref1:0,both:0,either:0,known:0,sum:0}};\n let paired={kalman_only_ref1:0,projection_only_ref1:0,lower:0,upper:0};\n for(let t=split+128;t<N-64;t+=8){let r1=proj(y,t,-64,63),r2=proj(y,t,-32,31),truth=w*t+.37;\n let pred={projection:proj(y,t,-127,0),kalman:k[t]};let hit={};\n for(let name of Object.keys(pred)){let p=pred[name],e1=dist(p,r1),e2=dist(p,r2),a=e1<=tau,b=e2<=tau,z=metrics[name];z.n++;z.ref1+=+a;z.both+=+(a&&b);z.either+=+(a||b);z.known+=+(dist(p,truth)<=tau);z.sum+=amp?dist(p,truth):e1;hit[name]=[a,b]}\n let A=hit.kalman,B=hit.projection;paired.kalman_only_ref1+=+(A[0]&&!B[0]);paired.projection_only_ref1+=+(B[0]&&!A[0]);\n // If one of two proxy phases is exact, same true candidate must be used for both algorithms.\n let v1=+A[0]-+B[0],v2=+A[1]-+B[1];paired.lower+=Math.min(v1,v2);paired.upper+=Math.max(v1,v2);\n }\n for(let z of Object.values(metrics)){z.mean_abs_deg=z.sum/z.n*180/Math.PI;delete z.sum;if(!amp)z.known=null}\n results.push({channel:ch===6?\"O1\":\"O2\",amp_injected_robust_scale:amp,train_median:m,train_scale:scale,metrics,paired});\n }}\n return {rows:N,split,fs_assumed:128,frequency:10,stride:8,results};\n}",
+      "output": {
+        "rows": 14980,
+        "split": 7490,
+        "fs_assumed": 128,
+        "frequency": 10,
+        "stride": 8,
+        "results": [
+          {
+            "channel": "O1",
+            "amp_injected_robust_scale": 0,
+            "train_median": 4074.36,
+            "train_scale": 18.25080599999992,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 433,
+                "both": 234,
+                "either": 532,
+                "known": null,
+                "mean_abs_deg": 62.3673569590744
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 297,
+                "both": 196,
+                "either": 434,
+                "known": null,
+                "mean_abs_deg": 82.12004794491664
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 136,
+              "projection_only_ref1": 272,
+              "lower": -268,
+              "upper": 132
+            }
+          },
+          {
+            "channel": "O1",
+            "amp_injected_robust_scale": 0.5,
+            "train_median": 4074.36,
+            "train_scale": 18.25080599999992,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 913,
+                "both": 909,
+                "either": 913,
+                "known": 913,
+                "mean_abs_deg": 6.540652076176377
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 587,
+                "both": 566,
+                "either": 618,
+                "known": 586,
+                "mean_abs_deg": 43.86481602924873
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 0,
+              "projection_only_ref1": 326,
+              "lower": -345,
+              "upper": -293
+            }
+          },
+          {
+            "channel": "O1",
+            "amp_injected_robust_scale": 1,
+            "train_median": 4074.36,
+            "train_scale": 18.25080599999992,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 913,
+                "both": 913,
+                "either": 913,
+                "known": 913,
+                "mean_abs_deg": 3.206361842945919
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 806,
+                "both": 801,
+                "either": 818,
+                "known": 809,
+                "mean_abs_deg": 22.729447184113
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 0,
+              "projection_only_ref1": 107,
+              "lower": -112,
+              "upper": -95
+            }
+          },
+          {
+            "channel": "O1",
+            "amp_injected_robust_scale": 2,
+            "train_median": 4074.36,
+            "train_scale": 18.25080599999992,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 913,
+                "both": 913,
+                "either": 913,
+                "known": 913,
+                "mean_abs_deg": 1.58876466327475
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 890,
+                "both": 890,
+                "either": 890,
+                "known": 890,
+                "mean_abs_deg": 11.287536631698412
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 0,
+              "projection_only_ref1": 23,
+              "lower": -23,
+              "upper": -23
+            }
+          },
+          {
+            "channel": "O2",
+            "amp_injected_robust_scale": 0,
+            "train_median": 4610.77,
+            "train_scale": 15.21147599999965,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 448,
+                "both": 277,
+                "either": 558,
+                "known": null,
+                "mean_abs_deg": 61.01734358331758
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 326,
+                "both": 217,
+                "either": 480,
+                "known": null,
+                "mean_abs_deg": 75.92470041534573
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 152,
+              "projection_only_ref1": 274,
+              "lower": -275,
+              "upper": 137
+            }
+          },
+          {
+            "channel": "O2",
+            "amp_injected_robust_scale": 0.5,
+            "train_median": 4610.77,
+            "train_scale": 15.21147599999965,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 904,
+                "both": 881,
+                "either": 906,
+                "known": 907,
+                "mean_abs_deg": 11.16261924130917
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 606,
+                "both": 578,
+                "either": 669,
+                "known": 583,
+                "mean_abs_deg": 43.01991212295058
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 3,
+              "projection_only_ref1": 301,
+              "lower": -324,
+              "upper": -216
+            }
+          },
+          {
+            "channel": "O2",
+            "amp_injected_robust_scale": 1,
+            "train_median": 4610.77,
+            "train_scale": 15.21147599999965,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 913,
+                "both": 909,
+                "either": 913,
+                "known": 913,
+                "mean_abs_deg": 5.420790585236567
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 804,
+                "both": 790,
+                "either": 816,
+                "known": 791,
+                "mean_abs_deg": 24.15738805476836
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 0,
+              "projection_only_ref1": 109,
+              "lower": -123,
+              "upper": -93
+            }
+          },
+          {
+            "channel": "O2",
+            "amp_injected_robust_scale": 2,
+            "train_median": 4610.77,
+            "train_scale": 15.21147599999965,
+            "metrics": {
+              "projection": {
+                "n": 913,
+                "ref1": 913,
+                "both": 913,
+                "either": 913,
+                "known": 913,
+                "mean_abs_deg": 2.677293329067193
+              },
+              "kalman": {
+                "n": 913,
+                "ref1": 876,
+                "both": 874,
+                "either": 880,
+                "known": 873,
+                "mean_abs_deg": 12.482670736205387
+              }
+            },
+            "paired": {
+              "kalman_only_ref1": 0,
+              "projection_only_ref1": 37,
+              "lower": -39,
+              "upper": -33
+            }
+          }
+        ]
+      },
+      "method": "First half robust center/MAD, clip ±8 using train-only values; fixed 10Hz rho/Q/R, no optimization; second half grid every 8 samples; two centered Fourier proxies, known-component hybrid injections at .5,1,2 robust scale, not known biological truth. No abstention, all common slots included. Different grid/preprocessing than preceding run, no direct numerical comparison."
+    }
+  },
+  "control_axes": {
+    "measurement": "single-human proxy replay and hybrid component truth",
+    "modulation": "no new evidence",
+    "causal_effect": "not evaluated",
+    "selective": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not established",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Single human; overlapping windows and repeated channels are dependent; no inference to population.",
+    "Fixed 128Hz assumption; native measurement values; clipping changes waveform; no timing verification.",
+    "The Kalman and projection models are not optimized reproductions of published implementations. No tuning on test set but no independent preregistration.",
+    "Hybrid sinusoid at fixed frequency is model-favorable; background may itself contain alpha. Known injected component is not true latent EEG phase.",
+    "Both proxies use same EEG, can share errors; exact-one-reference assumption unvalidated.",
+    "Prior BKM-076 reused this data; not independent replication.",
+    "Literature comparison metrics are not probabilities of within-tolerance success; repeated-subject tests and missing attempts require audit. No clinical or self-experiment protocol."
+  ],
+  "negative_null_findings": [
+    "No new direct voluntary control or biological retention evidence.",
+    "No multi-person replay; no actual trigger logs or independent true-phase calibration.",
+    "ETP theta failed in all 10 participants in S3; beta failed in two.",
+    "No new intervention replication."
+  ],
+  "next_frontier": "F05n",
+  "next_question": "Can phase-reference ranking be calibrated against independent known-phase mixed oscillators with frequency drift and burst dropout, then repeated on held-out multiple human recordings with full attempt denominators and independent trigger logs?",
+  "decisions": [
+    "Use fixed oscillator Kalman vs projection before tuning, reuse accessible UCI to avoid inventing multi-person data, add hybrid known component stress test and paired certificate."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only_path": "BKM/runs/20261207T081121Z-BKM-077.json",
+    "checkpoint_path": "BKM/checkpoint.json"
+  }
+}
