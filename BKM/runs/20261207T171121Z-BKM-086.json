@@ -1,0 +1,394 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-086",
+  "scheduled_slot_utc": "2026-12-07T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-085",
+    "last_path": "BKM/runs/20261207T161121Z-BKM-085.json",
+    "last_commit": "7a1c7cec9ef5fb62db0fb8da3bb7a4107f89ac4a",
+    "checkpoint_blob": "4688d8f85507e3af6b8fc29a53a9a341d2ea3c70"
+  },
+  "frontier": "F05v",
+  "source_ledger": [
+    {
+      "citation": "Zotev et al. 2011",
+      "date": "2011-09-08",
+      "doi": "10.1371/journal.pone.0024522",
+      "pmid": "21931738",
+      "url": "https://doi.org/10.1371/journal.pone.0024522",
+      "access": "publisher methods/results and PubMed",
+      "type": "randomized_human",
+      "population": "healthy male volunteers",
+      "n": 28,
+      "arms": [
+        14,
+        14
+      ],
+      "comparator": "alternative ROI (left HIPS) feedback",
+      "measurement": "left amygdala BOLD percent signal change during positive-memory task",
+      "unit": "percentage points BOLD; standardized contrast",
+      "effect": {
+        "transfer_between_groups_t": 2.47,
+        "df": 26,
+        "reported_p_upper": 0.02,
+        "derived_cohens_d": 0.9335722483327913,
+        "run3_difference_lower_reported": 0.4
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "limits": [
+        "immediate transfer only, no increase/decrease matched neutral cues",
+        "whole-brain group contrast did not survive FDR",
+        "right amygdala training-by-group p reported <.722; no significant interaction",
+        "emotional experience not independently assessed",
+        "regional BOLD is hemodynamic proxy"
+      ]
+    },
+    {
+      "citation": "Paret et al. 2014",
+      "date": "2014",
+      "doi": "10.3389/fnbeh.2014.00299",
+      "pmid": "25278851",
+      "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2014.00299/full",
+      "access": "publisher full methods/results tables 1-2",
+      "type": "randomized_human",
+      "population": "healthy women",
+      "n": 32,
+      "arms": [
+        16,
+        16
+      ],
+      "comparator": "rostral caudate feedback, 3 control technical deviations",
+      "measurement": "right amygdala GLM parameter estimate REG vs VIEW relative to neutral, immediate no-feedback transfer",
+      "unit": "arbitrary parameter-estimate units",
+      "effect": {
+        "active_reg_minus_view": -0.13999999999999999,
+        "control_reg_minus_view": -0.07999999999999999,
+        "derived_interaction": -0.06,
+        "interaction_p": 0.522,
+        "active_within_p": 0.014,
+        "control_within_p": 0.308,
+        "region_hemisphere_group_outlier_included_p": 0.073
+      },
+      "uncertainty": {
+        "ci": null,
+        "paired_covariance": null
+      },
+      "limits": [
+        "neutral uses different visual content from active and view",
+        "no corrected whole-brain group contrast",
+        "outlier sensitivity",
+        "immediate transfer not delayed retention",
+        "within-arm significance difference not between-arm significance"
+      ]
+    },
+    {
+      "citation": "Zhao et al. 2023",
+      "date": "2023-05-25",
+      "doi": "10.1038/s41398-023-02467-6",
+      "pmid": "37230984",
+      "url": "https://www.nature.com/articles/s41398-023-02467-6",
+      "access": "publisher indexed methods and results, PubMed, NDA catalog",
+      "type": "randomized_human",
+      "population": "PTSD",
+      "n": 25,
+      "n_definition": "completed training, not verified all randomized denominator",
+      "arms": [
+        14,
+        11
+      ],
+      "n_30day_imaging_comparison": 19,
+      "comparator": "yoked sham",
+      "measurement": "change from baseline in individualized amygdala ROI GLM beta during downregulation after untrained trauma stimuli",
+      "unit": "GLM beta estimate",
+      "effect": {
+        "immediate_d": 0.58,
+        "immediate_p": 0.171,
+        "day30_d": 0.986,
+        "day30_p": 0.047,
+        "day30_active_mean": -0.279,
+        "day30_active_se": 0.146,
+        "day30_sham_mean": 0.202,
+        "day30_sham_se": 0.167,
+        "derived_difference": -0.481,
+        "caps_day30_p": 0.708,
+        "caps_day60_p": 0.406
+      },
+      "uncertainty": {
+        "ci": null
+      },
+      "limits": [
+        "5 missed follow-up imaging (4 active,1 sham); one sham baseline motion exclusion",
+        "both active improvement and sham deterioration contribute",
+        "no matched up and neutral cue",
+        "blinding guesses differed",
+        "clinical symptoms and resting connectivity group contrasts null",
+        "no proof of direct neural mediator"
+      ],
+      "data_catalog": {
+        "doi": "10.15154/1527951",
+        "url": "https://nda.nih.gov/study.html?id=1766",
+        "access": "catalog only, no participant data accessed"
+      }
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1371/journal.pone.0024522",
+      "claim": {
+        "transfer_between_groups_t": 2.47,
+        "df": 26,
+        "reported_p_upper": 0.02,
+        "derived_cohens_d": 0.9335722483327913,
+        "run3_difference_lower_reported": 0.4
+      }
+    },
+    {
+      "source": "10.3389/fnbeh.2014.00299",
+      "claim": {
+        "active_reg_minus_view": -0.13999999999999999,
+        "control_reg_minus_view": -0.07999999999999999,
+        "derived_interaction": -0.06,
+        "interaction_p": 0.522,
+        "active_within_p": 0.014,
+        "control_within_p": 0.308,
+        "region_hemisphere_group_outlier_included_p": 0.073
+      }
+    },
+    {
+      "source": "10.1038/s41398-023-02467-6",
+      "claim": {
+        "immediate_d": 0.58,
+        "immediate_p": 0.171,
+        "day30_d": 0.986,
+        "day30_p": 0.047,
+        "day30_active_mean": -0.279,
+        "day30_active_se": 0.146,
+        "day30_sham_mean": 0.202,
+        "day30_sham_se": 0.167,
+        "derived_difference": -0.481,
+        "caps_day30_p": 0.708,
+        "caps_day60_p": 0.406
+      }
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "platforms": [
+      "PubMed",
+      "PLOS",
+      "Frontiers",
+      "Nature indexed methods/results",
+      "NIMH Data Archive",
+      "SAGE methods abstract"
+    ],
+    "limitations": "No independently target-null calibration dataset obtained; prior unresolved calibration remains open. NDA catalog inspected only; no request or raw acquisition. No pooled effect or independent replication of identical protocol."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "Z",
+        "type": "randomized_training_assignment"
+      },
+      {
+        "id": "u",
+        "type": "assigned_voluntary_cue"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "L",
+        "type": "learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "latent_neural_state"
+      },
+      {
+        "id": "w",
+        "type": "arousal_respiration_expectation"
+      },
+      {
+        "id": "y",
+        "type": "BOLD_proxy"
+      },
+      {
+        "id": "R",
+        "type": "thresholded_cue_repertoire"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Z",
+        "to": "v",
+        "sign": "design",
+        "evidence": "randomized trials"
+      },
+      {
+        "from": "v",
+        "to": "L",
+        "sign": "unknown",
+        "evidence": "training mechanism hypothesis"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "Zotev, Paret, Zhao task contrast, mediation not identified"
+      },
+      {
+        "from": "L",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "alternative mechanism"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "hemodynamic confounding"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": "BOLD proxy"
+      },
+      {
+        "from": "y",
+        "to": "R",
+        "sign": "defined",
+        "evidence": "prospective threshold and matched neutral comparisons, not implemented in studies"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent target, vascular state, learned policy)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon",
+    "u": "randomized signed/neutral cue, not realized neural actuation",
+    "v": "external feedback, absent at retention assessment",
+    "w": "arousal, respiratory and vascular variation, expectation, task history",
+    "parameter_identification": "not fitted; target-null drift/gain bounds absent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0087",
+    "type": "sharp finite transport bounds for set-valued potential outcomes; established max-flow/min-cut and partial-identification mathematics applied to BKM, not a novelty claim",
+    "definitions": "R(z) subset of {up,down}: both signs evaluated on the same subject in a pre-specified standardized feedback-free assessment under assignment z, using reliable signed contrasts against a matched neutral and fixed effect and safety thresholds. Distinct labels 0=empty,1=up,2=down,3=both. p_i=P(R(0)=i), q_j=P(R(1)=j). Gain E(i,j) iff i proper subset of j. Loss iff i not subset of j, even if replaced by a different sign.",
+    "assumptions": "Well-defined potential assessment outcomes; randomized assignment, consistency, no interference, same target and prespecified comparator across groups; accurate classification and complete outcomes or separately bounded missingness. Marginals treated as known in theorem; sampling uncertainty not included. No monotonicity or cross-world independence.",
+    "derivation": "For any event relation E, let N_E(S) be all right vertices adjacent to S in E. Network left supply p and right demand q, allowed event edges unlimited. Max flow/min cut gives maximal event mass U(E)=1-max_{S subset left}(p(S)-q(N_E(S))). A maximal partial flow can be completed by arbitrarily transporting leftover supply to demand; any extra E mass contradicts maximality. Thus L(E)=1-U(E^c). Apply to strict repertoire inclusion and any loss separately; bounds are sharp over all couplings. For integral counts replace 1 by N. Gain and loss extrema need not simultaneously occur. No-loss monotonicity is feasible iff U(nonloss)=1, equivalently all subset Hall mass inequalities hold; it is not established by feasibility.",
+    "falsification": "With jointly valid confidence region over marginal categories, if every feasible marginal pair violates a no-loss Hall inequality then individual monotonic repertoire preservation is falsified. A positive lower strict-gain bound establishes some gain only under validated assessment and assumptions, not direct biological actuator growth. A causal within-person contrast remains unobserved.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "const gain=(i,j)=>i!==j&&(i&j)===i;\nconst loss=(i,j)=>(i&j)!==i;\nfunction maxEvent(p,q,E){\n let deficit=0;\n for(let s=0;s<16;s++){\n  let a=0,n=0;\n  for(let i=0;i<4;i++)if(s>>i&1){a+=p[i];for(let j=0;j<4;j++)if(E(i,j))n|=1<<j}\n  let b=0;for(let j=0;j<4;j++)if(n>>j&1)b+=q[j];\n  deficit=Math.max(deficit,a-b);\n }\n return p.reduce((a,b)=>a+b,0)-deficit;\n}\nfunction bounds(p,q,E){return [p.reduce((a,b)=>a+b,0)-maxEvent(p,q,(i,j)=>!E(i,j)),maxEvent(p,q,E)]}\nfunction compositions(n){const r=[];for(let i=0;i<=n;i++)for(let j=0;j<=n-i;j++)for(let k=0;k<=n-i-j;k++)r.push([i,j,k,n-i-j-k]);return r}\nconst N=5;let assignments=0,pairs=0,mismatch=0;\nfor(const p of compositions(N)){\n const rows=p.flatMap((n,i)=>Array(n).fill(i));const table=new Map();\n for(let a=0;a<4**N;a++){\n  let q=[0,0,0,0],g=0,l=0;\n  for(let k=0;k<N;k++){let j=(a>>(2*k))&3;q[j]++;g+=+gain(rows[k],j);l+=+loss(rows[k],j)}\n  let key=q.join(','),v=table.get(key)||[Infinity,-Infinity,Infinity,-Infinity];\n  table.set(key,[Math.min(v[0],g),Math.max(v[1],g),Math.min(v[2],l),Math.max(v[3],l)]);assignments++;\n }\n for(const [key,v] of table){const q=key.split(',').map(Number);let b=[...bounds(p,q,gain),...bounds(p,q,loss)];pairs++;if(b.some((x,i)=>x!==v[i]))mismatch++}\n}\nconst p=[4,3,2,1],q=[2,2,2,4];const example={p,q,gain:bounds(p,q,gain),loss:bounds(p,q,loss),mean_cardinality_difference:(q[1]+q[2]+2*q[3]-p[1]-p[2]-2*p[3])/10};\nconst p2=[0,5,5,0],q2=[0,5,5,0];const same={p:p2,q:q2,gain:bounds(p2,q2,gain),loss:bounds(p2,q2,loss)};\nreturn {N,assignments,pairs,mismatch,example,same};",
+      "output": {
+        "N": 5,
+        "assignments": 57344,
+        "pairs": 3136,
+        "mismatch": 0,
+        "example": {
+          "p": [
+            4,
+            3,
+            2,
+            1
+          ],
+          "q": [
+            2,
+            2,
+            2,
+            4
+          ],
+          "gain": [
+            3,
+            8
+          ],
+          "loss": [
+            0,
+            6
+          ],
+          "mean_cardinality_difference": 0.5
+        },
+        "same": {
+          "p": [
+            0,
+            5,
+            5,
+            0
+          ],
+          "q": [
+            0,
+            5,
+            5,
+            0
+          ],
+          "gain": [
+            0,
+            0
+          ],
+          "loss": [
+            0,
+            10
+          ]
+        }
+      },
+      "method": "exhaustive N=5 integer assignments with grouped marginals, compared against subset-cut formula; counts not biological samples"
+    },
+    "prior_art": {
+      "citation": "Lu, Ding, Dasgupta 2018, ordinal potential-outcome sharp bounds; here partial order instead of ordinal",
+      "doi": "10.3102/1076998618776435",
+      "url": "https://journals.sagepub.com/doi/10.3102/1076998618776435",
+      "access": "abstract",
+      "count_as_new_biological_study": false
+    },
+    "test_design": "prespecified repeated signed and neutral tasks with counterbalanced/randomized cues, separate real/sham assignment and first delayed feedback-free assessment, all assigned included with explicit unknown class/missingness. Clinical research only; no self-experiment."
+  },
+  "control_axes": {
+    "measurement": "BOLD proxy; independent target-null calibration unavailable",
+    "modulation": "one-sided task-level evidence",
+    "causal_effect": "randomized feedback assignment contrasts; 30-day complete-case signal positive but missingness",
+    "selective": "no direct actuator or mediator identification",
+    "bidirectional": "not established; Marxen archive already has up-down but both active relative to rest nonsignificant",
+    "retention_without_feedback": "Zhao delayed task-specific evidence, incomplete followup; others immediate",
+    "generalization": "Zhao untrained stimuli in same patient population only"
+  },
+  "red_team": [
+    "Arousal and hemodynamic pathways may mediate assignment effects; do not mechanically adjust postassignment variables.",
+    "Paret within-group p difference is not interaction; outlier and technical deviations.",
+    "Zotev corrected whole-brain null; immediate transfer and no direct affect assay.",
+    "Zhao p=.047 with missing imaging and two follow-up tests; no symptom group superiority; no paired directional assessment; followup attrition may bias complete case.",
+    "A repertoire class is an operational endpoint, not intrinsic neural access. Threshold measurement error, learning during test, cue carryover, selection, publication bias, sampling uncertainty can all invalidate estimated marginals.",
+    "No harmful self-experiment or personalized clinical intervention."
+  ],
+  "negative_null_findings": [
+    "No new human raw analysis, no drift/gain calibration, no identical independent replication.",
+    "No source supplied joint individually certified positive and negative signed cue effects versus matched neutral at delayed transfer.",
+    "No clinical symptom superiority in Zhao; Paret right ROI interaction p=.522; Zotev whole-brain FDR null."
+  ],
+  "next_frontier": "F05w",
+  "next_question": "Can an accessible randomized delayed-transfer dataset provide same-person signed cue and matched-neutral scores, all-assigned rosters and independently calibrated classification errors, so that set-valued repertoire gain/loss bounds can be estimated with joint sampling and missingness uncertainty? If unavailable, quantify how much missingness alone destroys a positive gain certificate using a real trial roster and prespecified bounded outcome, not synthetic sensor tuning.",
+  "decisions": [
+    "Pivot from drift/decoder mathematics to randomized human transfer evidence because no independent target-null calibration was obtained.",
+    "Choose amygdala regulation because separate teams have comparable task-level endpoints; do not pool different designs.",
+    "Do not recount Marxen 2016 or 2026 alpha study; both in ledger. Methods reference and NDA data DOI cited but not counted as independent study.",
+    "Use intended next chronological research slot after BKM-085, and no external personal records."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
