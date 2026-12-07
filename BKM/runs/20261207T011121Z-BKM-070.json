@@ -1,0 +1,395 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-070",
+  "scheduled_slot_utc": "2026-12-07T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-069",
+    "path": "BKM/runs/20261207T001121Z-BKM-069.json",
+    "commit": "0caf884fbdeb7401cfa29a702b0925087118da1e",
+    "checkpoint_blob": "b6ab6c8da22e4a83a62facaac7929d43e7354091"
+  },
+  "frontier": "F05f",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "title": "Neurofeedback learning modifies the incidence rate of alpha spindles, but not their duration and amplitude",
+      "authors": "Ossadtchi et al.",
+      "date": "2017-06-19",
+      "doi": "10.1038/s41598-017-04012-0",
+      "pmid": "28630468",
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC5476573/",
+        "https://www.nature.com/articles/s41598-017-04012-0"
+      ],
+      "access": "PMC methods, results, discussion",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 18,
+      "arms": {
+        "real": 9,
+        "sham": 9
+      },
+      "control": "prerecorded other-subject EEG, identical instructions",
+      "measurements": [
+        {
+          "metric": "P4 alpha event incidence",
+          "unit": "events/time, normalized count",
+          "effect_size": null,
+          "p": 0.002,
+          "uncertainty": null,
+          "contrast": "within real arm across two days"
+        },
+        {
+          "metric": "between-arm training-segment trend for incidence rate",
+          "unit": "correlation coefficient",
+          "effect_size": null,
+          "p": 0.00016,
+          "uncertainty": null
+        },
+        {
+          "metric": "between-arm trends for amplitude and duration",
+          "unit": "correlation coefficient",
+          "effect_size": null,
+          "p_values": {
+            "amplitude": 0.136,
+            "duration": 0.114
+          },
+          "uncertainty": null
+        }
+      ],
+      "confounders": [
+        "small n; alpha envelope normalized to daily theta envelope, not independently invariant; threshold set using both days; 250–350 ms system delay; limited scalp channels; no delayed transfer; nonsignificant amplitude/duration effects not equivalence"
+      ],
+      "notes": "Results support event-rate modulation during training, not independently identified endogenous onset hazard. Text and figure 8 disagree on one within-arm incidence versus duration contrast p=.00203 vs .0203; neither used as primary evidence."
+    },
+    {
+      "id": "S2",
+      "title": "Alpha power increases spontaneously during a neurofeedback session",
+      "authors": "Maaz et al.",
+      "date": "2026-03-12",
+      "doi": "10.1038/s44271-026-00431-w",
+      "pmid": "41820645",
+      "urls": [
+        "https://www.nature.com/articles/s44271-026-00431-w",
+        "https://pubmed.ncbi.nlm.nih.gov/41820645/"
+      ],
+      "access": "indexed publisher methods and discussion; PubMed abstract; direct publisher/PMC access blocked",
+      "type": "preregistered_randomized_human_plus_external_comparator",
+      "species": "human",
+      "n": 92,
+      "arms": {
+        "real_randomized": 30,
+        "sham_randomized": 30,
+        "external_passive": 32
+      },
+      "control": "double-blind sham; passive group from earlier study, not randomized with other arms",
+      "measurements": [
+        {
+          "metric": "alpha spectral power",
+          "unit": "standardized z-score in analysis",
+          "effect_size": null,
+          "uncertainty": null,
+          "p": null,
+          "finding": "increase across session without evidence of dependence on veracity or active engagement; theta and SMR also increased"
+        }
+      ],
+      "confounders": [
+        "single session; passive comparator external; fatigue/mind wandering not specifically measured; no direct event hazard measurements; null evidence not universal equivalence"
+      ],
+      "data": {
+        "url": "https://osf.io/wevtz/",
+        "status": "article reports public data/code; direct OSF page access failed; files not analyzed"
+      }
+    },
+    {
+      "id": "S3",
+      "title": "The rate of transient beta frequency events predicts behavior across tasks and species",
+      "authors": "Shin et al.",
+      "date": "2017-11-06",
+      "doi": "10.7554/eLife.29086",
+      "pmid": "29106374",
+      "urls": [
+        "https://elifesciences.org/articles/29086",
+        "https://pubmed.ncbi.nlm.nih.gov/29106374/"
+      ],
+      "access": "indexed eLife results and figures; direct page challenge",
+      "type": "human_meg_and_animal_lfp_association_reanalysis",
+      "species": [
+        "human",
+        "mouse"
+      ],
+      "n": null,
+      "cohorts": {
+        "human_detection": 10,
+        "human_attention": 10,
+        "mouse_sessions": 10,
+        "unique_human_total": null,
+        "mouse_animals": null
+      },
+      "control": "detected vs nondetected trials and attention conditions; post hoc event-count or event-time matching",
+      "measurements": [
+        {
+          "metric": "recent beta event timing after count matching",
+          "unit": "ms",
+          "effect_size": null,
+          "uncertainty": null,
+          "p": 0.01,
+          "contrast": "human detection one-sided paired t test"
+        },
+        {
+          "metric": "fraction of human detection trials retained after count matching",
+          "unit": "percent",
+          "effect_size": 52.4,
+          "uncertainty": {
+            "SEM": 1.5
+          },
+          "p": null
+        },
+        {
+          "metric": "event number after timing matching",
+          "unit": "events/trial",
+          "effect_size": null,
+          "uncertainty": null,
+          "p": 0.075,
+          "contrast": "human detection"
+        }
+      ],
+      "confounders": [
+        "association not intervention; conditioning on >=1 event; matching trims trials; threshold-dependent relative importance; human data reanalyzed from earlier studies, cohort overlap not verified against all prior BKM records"
+      ],
+      "notes": "Not a neurofeedback replication or proof of voluntary timing control."
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "S1",
+      "claim": "Within-training alpha event incidence and training trend differ; onset hazard not separately estimated."
+    },
+    {
+      "source": "S2",
+      "claim": "Single-session alpha power increases can occur in real, sham and passive conditions; theta is not guaranteed stationary across protocols."
+    },
+    {
+      "source": "S3",
+      "claim": "Event timing can predict tactile detection conditional on event count; not causal or volitional."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "arousal_fatigue_artifacts"
+      },
+      {
+        "id": "a",
+        "type": "onset_hazard_per_second"
+      },
+      {
+        "id": "b",
+        "type": "offset_hazard_per_second"
+      },
+      {
+        "id": "p",
+        "type": "latent_event_occupancy"
+      },
+      {
+        "id": "r",
+        "type": "event_incidence_per_second"
+      },
+      {
+        "id": "y",
+        "type": "thresholded_EEG_readout"
+      },
+      {
+        "id": "behavior",
+        "type": "tactile_detection"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "hypothesis motivated by S1",
+        "conditions": "not independently estimated"
+      },
+      {
+        "from": "v",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "S1 protocol effect on observed incidence, indirect",
+        "conditions": "during training"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "context_dependent",
+        "evidence": "S2 and S1 normalization limits",
+        "conditions": "not direct arousal measurement"
+      },
+      {
+        "from": "a",
+        "to": "p",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "fixed b"
+      },
+      {
+        "from": "b",
+        "to": "p",
+        "sign": "-",
+        "evidence": "model",
+        "conditions": "fixed a"
+      },
+      {
+        "from": "a",
+        "to": "r",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "stationary fixed b"
+      },
+      {
+        "from": "b",
+        "to": "r",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "stationary fixed a"
+      },
+      {
+        "from": "p",
+        "to": "y",
+        "sign": "conditional +",
+        "evidence": "model",
+        "conditions": "fixed amplitude and detector"
+      },
+      {
+        "from": "r",
+        "to": "behavior",
+        "sign": "associative negative",
+        "evidence": "S3",
+        "conditions": "tactile detection, not causal"
+      }
+    ]
+  },
+  "model": {
+    "state": "p(t)=Pr(Z(t)=1), Z latent binary event state",
+    "dynamics": "dp/dt=a(u,v,w;theta)*(1-p)-b(u,v,w;theta)*p",
+    "measurements": "y=H(x)+epsilon; thresholded envelope, occupancy p and onset count per total exposure r, optionally event-conditioned amplitude; H requires stable event labels and time calibration",
+    "inputs": {
+      "u": "intent/behavior",
+      "v": "external feedback",
+      "w": "arousal, artifacts, prior state and context"
+    },
+    "units": {
+      "a": "s^-1",
+      "b": "s^-1",
+      "r": "events/s",
+      "p": "dimensionless"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0071",
+    "type": "conditional exact Markov/at-risk exposure algebra; known counting-process mathematics applied to BKM, not novel theorem",
+    "assumptions": [
+      "two-state continuous-time Markov process with positive constant transition intensities in each condition; stationary for population formula; accurate event detection, nonoverlapping binary state; common units and condition-specific at-risk exposure"
+    ],
+    "derivation": "At stationarity p=a/(a+b), event incidence r=a(1-p)=b*p. Thus a=r/(1-p), b=r/p for interior p. Incidence can rise when onset hazard falls because off-state exposure rises. Finite complete path estimators a_hat=N01/T0, b_hat=N10/T1 under constant intensity; count imbalance N01-N10=Z(T)-Z(0). Nonstationary time-varying hazards yield exposure-weighted averages, not instantaneous rates. For independent rectangular certified bounds r in [rL,rU], p in [pL,pU] within (0,1), a in [rL/(1-pL),rU/(1-pU)]; certify increased onset only if post lower > pre upper. For paired contrast use simultaneous bounds; these need not be sharp if r,p errors dependent.",
+    "counterexample": {
+      "baseline": {
+        "a": 1,
+        "b": 1,
+        "p": 0.5,
+        "r": 0.5
+      },
+      "post": {
+        "a": 0.8,
+        "b": 4,
+        "p": 0.16666666666666666,
+        "r": 0.6666666666666666
+      },
+      "interpretation": "incidence rises by one-third while onset hazard falls by 20 percent; synthetic rates, not human estimates"
+    },
+    "test": "Use independently calibrated event detector, retain onset/offset counts and at-risk time by participant and randomized cue, include neutral/sham and delayed no-feedback block; fit event-history model accounting for event age, time-on-task and participant clustering; test signed hazard effects on held-out data and separate offset effects.",
+    "falsification": "Systematic duration-dependent hazard or latent-state misclassification rejects simple constant-intensity model; overlapping simultaneous events or threshold drift violate binary model; null/uncertain signed contrast fails control certificate, does not prove impossibility.",
+    "code_language": "JavaScript",
+    "executed_code": "const model=(a,b)=>({on:a,off:b,p:a/(a+b),r:a*b/(a+b)});\nconsole.log([model(1,1),model(1,3),model(.8,4),model(2,2)]);\nlet total=0,bad=0,opposite=0;\nfor(let a=1;a<=20;a++)for(let b=1;b<=20;b++)for(let c=1;c<=20;c++)for(let d=1;d<=20;d++){total++;const r0=a*b/(a+b),r1=c*d/(c+d);const p0=a/(a+b),p1=c/(c+d);if(Math.abs(r0/(1-p0)-a)>1e-10||Math.abs(r1/(1-p1)-c)>1e-10)bad++;if(c<a&&c*d*(a+b)>a*b*(c+d))opposite++;}\nconsole.log({total,bad,opposite});",
+    "output": {
+      "ordered_rate_pairs": 160000,
+      "reconstruction_mismatches": 0,
+      "incidence_up_onset_down": 17931,
+      "examples": [
+        {
+          "a": 1,
+          "b": 1,
+          "p": 0.5,
+          "r": 0.5
+        },
+        {
+          "a": 1,
+          "b": 3,
+          "p": 0.25,
+          "r": 0.75
+        },
+        {
+          "a": 0.8,
+          "b": 4,
+          "p": 0.16666666666666666,
+          "r": 0.6666666666666666
+        },
+        {
+          "a": 2,
+          "b": 2,
+          "p": 0.5,
+          "r": 1
+        }
+      ]
+    },
+    "limitations": "Grid is illustrative; no prevalence inference; no human raw data or physiological rate calibration. Power alone cannot recover occupancy unless amplitude/background known. Hazard is not necessarily a directly addressable actuator."
+  },
+  "control_axes": {
+    "measurement": "conditional EEG event detection; latent hazard requires calibration",
+    "modulation": "S1 positive during training; S2 nonspecific power increase",
+    "causality": "limited randomized intervention evidence for observed trend; not onset-specific causal pathway",
+    "selectivity": "frequency/location trend in S1, no independent cellular or onset/offset control",
+    "bidirectional": "not established",
+    "retention_without_feedback": "no new delayed evidence",
+    "generalization": "S3 behavior association, not transfer of learned control"
+  },
+  "red_team": [
+    "S1 alpha measure is envelope ratio, not direct absolute power; daily theta denominator may shift; S2 theta trend does not prove it shifted in S1 but rejects assuming invariance universally.",
+    "Separate within-arm p values do not establish between-arm effects; S1 reports between-arm trend test separately.",
+    "Threshold crossing may reflect amplitude shift or noise; no equivalence bounds for duration/amplitude.",
+    "S2 passive group historical and sample 30 per randomized arm; single-session null cannot refute multiday learning.",
+    "S3 event timing association after count matching excludes zero-event trials, discards about half of trials and may condition on a collider; no causal claim.",
+    "Publication bias, between-study protocol differences, shared arousal, EEG/EMG artifacts and within-subject dependence remain.",
+    "No new clinical or self-experiment instructions; supervised research only."
+  ],
+  "negative_null_findings": [
+    "No delayed neutral-cue independently measured hazard control dataset analyzed; OSF direct access failed.",
+    "No proof of independent onset/offset control, autonomous molecular modulation, or full biological access.",
+    "No new intervention replication of exact prior protocol; S3 observational reanalysis."
+  ],
+  "next_frontier": "F05g",
+  "next_question": "Can event-age-conditioned onset and offset hazards be estimated from trial-level public EEG/MEG with frozen threshold and exposure denominators, and separated from common time-on-task changes under randomized feedback and a delayed neutral-referenced no-feedback block?",
+  "decisions": [
+    "Chose event-at-risk exposure denominator rather than another mean-power model; used two neurofeedback studies and one cross-species behavioral association as distinct evidence, not three intervention replications.",
+    "Used expected next slot from verified checkpoint and existing run naming convention; checked exact target path absent.",
+    "No raw human analysis; preserved prior pending items."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "other_projects_unchanged_by_this_run": true
+  }
+}
