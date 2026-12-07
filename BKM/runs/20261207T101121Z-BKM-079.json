@@ -1,0 +1,408 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-079",
+  "scheduled_slot_utc": "2026-12-07T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-078",
+    "last_path": "BKM/runs/20261207T091121Z-BKM-078.json",
+    "last_commit": "a488f5fecf3d03a6a713c9f926a8cc812df49bfa",
+    "checkpoint_blob": "ca24ecf1a54c74cc0d307be064bf0a32fc35cf32"
+  },
+  "frontier": "F05o",
+  "source_ledger": {
+    "new_sources": [
+      {
+        "doi": "10.1162/imag_a_00383",
+        "pmid": "40800510",
+        "date": "2024-12-11",
+        "citation": "Muraoka, Iwama & Ushiba, Imaging Neuroscience",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12315730/",
+        "access": "indexed full-text methods/results; PubMed direct CAPTCHA",
+        "species": "human",
+        "study_type": "double-blind parallel randomized sham-controlled",
+        "n_enrolled": 24,
+        "n_analyzed": 22,
+        "n_TMS": 17,
+        "comparator": "real/sham 11 each after 2 muscle-contraction exclusions",
+        "measurement": "C3 SMR-ERD; TMS paired/single MEP ratio (SICI proxy); reaction time",
+        "units": [
+          "relative spectral power",
+          "percent",
+          "ms"
+        ],
+        "effects": [
+          {
+            "endpoint": "EEG evaluation time by group",
+            "F": 7.85,
+            "p": 0.01
+          },
+          {
+            "endpoint": "reaction time difference in changes",
+            "approx_real_change_ms": -10,
+            "t": -2.83,
+            "p": 0.01,
+            "d_reported": 1.2
+          },
+          {
+            "endpoint": "SICI condition by time by group",
+            "F": 3.83,
+            "p": 0.041
+          },
+          {
+            "endpoint": "single-pulse MEP change interaction",
+            "F": 1.31,
+            "p": 0.28
+          },
+          {
+            "endpoint": "partial correlation SICI and ERSP changes",
+            "r": -0.738,
+            "p": 0.003
+          }
+        ],
+        "confidence_intervals": null,
+        "confounders": [
+          "five TMS exclusions including four absent SICI; selection and small sample",
+          "pooled group correlations do not establish mediation",
+          "TMS timing depends on reaction time; SICI is indirect inhibitory circuit readout",
+          "researcher commercial interests disclosed"
+        ],
+        "data_availability": "on reasonable request; public code link https://github.com/Junichi-Ushiba-Laboratory/neurofeedback-induced-desynchronization-of-sensorimotor-rhythm"
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2025.121608",
+        "pmid": "41275944",
+        "date": "2025-11-21",
+        "issue_date": "2025-12-15",
+        "citation": "Dousset et al., NeuroImage",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41275944/",
+        "access": "abstract",
+        "species": "human",
+        "study_type": "double-blind randomized placebo-controlled",
+        "n": 50,
+        "comparator": "sham feedback; group counts not extracted",
+        "measurement": "absolute SMR 12–15 Hz, beta power, P3b ERP in bimodal Oddball after 10 sessions",
+        "units": null,
+        "effects": [
+          {
+            "endpoint": "SMR",
+            "d": 0.58,
+            "p": 0.04
+          },
+          {
+            "endpoint": "beta power",
+            "d": 0.58,
+            "p": 0.036
+          },
+          {
+            "endpoint": "P3b amplitude",
+            "partial_eta_squared": 0.08,
+            "p": 0.044
+          }
+        ],
+        "confidence_intervals": null,
+        "confounders": [
+          "multiple outcomes",
+          "ERP is proxy for attentional processing, not independent proof of specific cellular access",
+          "possible overlap with same team's previous studies not established"
+        ],
+        "data_availability": null
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2025.121647",
+        "pmid": "41391628",
+        "date": "2025-12-12",
+        "issue_date": "2026-01",
+        "citation": "de Matos et al., NeuroImage",
+        "url": "https://doi.org/10.1016/j.neuroimage.2025.121647",
+        "registry": "https://clinicaltrials.gov/study/NCT05711550",
+        "access": "publisher indexed methods/results and Table 4, PubMed abstract; registry ID from PubMed not independently read",
+        "species": "human",
+        "study_type": "three double-blind randomized sham crossover studies, distinct cohorts",
+        "n_enrolled": [
+          44,
+          42,
+          45
+        ],
+        "n_primary": [
+          40,
+          40,
+          40
+        ],
+        "n_HRV": [
+          25,
+          36,
+          35
+        ],
+        "comparator": "within participant verum vs prerecorded sham; counterbalanced",
+        "measurement": "resting fMRI connectivity, ECG RMSSD and respiration pre/post",
+        "units": [
+          "ms",
+          "bpm",
+          "s"
+        ],
+        "effects": [
+          {
+            "endpoint": "combined protocol RMSSD paired change contrast",
+            "Z": -2.621,
+            "p": 0.009,
+            "direction": "sham larger than real"
+          },
+          {
+            "endpoint": "single component fMRI",
+            "result": "neither survives FDR"
+          },
+          {
+            "endpoint": "combined fMRI",
+            "result": "significant FDR interaction"
+          },
+          {
+            "endpoint": "heart rate",
+            "result": "time effect all three, no condition interaction"
+          }
+        ],
+        "confidence_intervals": null,
+        "confounders": [
+          "HRV substantial missingness especially FB only",
+          "respiratory and arousal mediation",
+          "distinct cohorts prohibit unadjusted cross-protocol causal synergy inference",
+          "post hoc connectivity hubs and exploratory HRV",
+          "resting post-training change is not command-contingent control"
+        ],
+        "data_availability": null
+      }
+    ],
+    "duplicates_not_counted": [
+      {
+        "doi": "10.1073/pnas.2525769123",
+        "pmid": "41961852",
+        "reason": "existing; positive feedback-free switching, same laboratory as Muraoka but different study; overlap unknown"
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "pmid": "42833463",
+        "reason": "existing; early target engagement not sustained in transfer"
+      },
+      {
+        "doi": "10.1186/s12984-026-01912-z",
+        "reason": "existing; cognition null"
+      },
+      {
+        "doi": "10.1186/s12984-025-01653-5",
+        "reason": "existing"
+      },
+      {
+        "doi": "10.1038/s41598-026-38064-y",
+        "reason": "existing"
+      }
+    ],
+    "excluded_unverified": [
+      {
+        "doi": "10.1038/s42003-026-11335-0",
+        "reason": "direct publisher unavailable; abstract snippet only; insufficient cohort verification"
+      }
+    ]
+  },
+  "new_evidence": [
+    {
+      "source": "10.1162/imag_a_00383",
+      "claim": "Real feedback improves measured motor-rhythm modulation and short-term behavioral transfer with a separate TMS-derived inhibition proxy; specific causal mediation unresolved."
+    },
+    {
+      "source": "10.1016/j.neuroimage.2025.121608",
+      "claim": "Group-level SMR and beta increases with separate task ERP change; no selective bidirectionality or sustained transfer established."
+    },
+    {
+      "source": "10.1016/j.neuroimage.2025.121647",
+      "claim": "Combined feedback yields resting-state fMRI contrast, but HRV change favors sham; single components fail corrected primary test. Independent modality does not imply specific intentional control."
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "trial_level_data": false,
+    "aggregate_reanalysis": true,
+    "platforms": [
+      "PubMed",
+      "PMC indexed full text",
+      "ScienceDirect indexed full text"
+    ],
+    "open_data_limit": "Muraoka data on request; no trial-level data obtained; no request sent."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "Z",
+        "type": "randomized_feedback_assignment"
+      },
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "X",
+        "type": "target_neural_activity"
+      },
+      {
+        "id": "A",
+        "type": "latent_shared_drive"
+      },
+      {
+        "id": "M",
+        "type": "independent_TMS_proxy"
+      },
+      {
+        "id": "R",
+        "type": "reaction_time"
+      },
+      {
+        "id": "V",
+        "type": "feedback_display"
+      }
+    ],
+    "edges": [
+      {
+        "from": "Z",
+        "to": "V",
+        "sign": "design",
+        "evidence": "randomized assignment"
+      },
+      {
+        "from": "u",
+        "to": "X",
+        "sign": "context-dependent",
+        "evidence": "10.1162/imag_a_00383",
+        "condition": "motor imagery"
+      },
+      {
+        "from": "X",
+        "to": "V",
+        "sign": "algorithm dependent",
+        "evidence": "feedback design"
+      },
+      {
+        "from": "X",
+        "to": "M",
+        "sign": "hypothesized",
+        "evidence": "association in Muraoka; not identified"
+      },
+      {
+        "from": "A",
+        "to": "X",
+        "sign": "unknown",
+        "evidence": "alternative model"
+      },
+      {
+        "from": "A",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "alternative model"
+      },
+      {
+        "from": "Z",
+        "to": "M",
+        "sign": "unknown",
+        "evidence": "alternative direct pathway"
+      },
+      {
+        "from": "M",
+        "to": "R",
+        "sign": "negative candidate",
+        "evidence": "association only"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural state, inhibitory state, arousal, learned policy)",
+    "input_u": "intent/cue",
+    "input_v": "external feedback",
+    "disturbance_w": "arousal, muscle activity, noise, respiration",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local linearization dx/dt=A x+B u+C v+G w",
+    "measurement": "y=H(x)+epsilon; EEG and TMS/EMG or ERP as different readout functions",
+    "parameter_identification": "requires independently calibrated readout and exclusion or experimental variation in mediator; no parameter fit"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0080",
+    "type": "analytic counterexample; standard structural causal nonidentifiability applied to BKM, not novel universal theorem",
+    "assumptions": "Z randomized independent of e,f,h; X observed perfectly for stronger counterexample; arbitrary independent noise or fixed exogenous values; no actual physiological units",
+    "model_A": "X=2Z+e; M=3X+f; R=-2M+h",
+    "model_B": "X=2Z+e; M=6Z+3e+f; R=-2M+h; no causal arrow X->M",
+    "derivation": "Substitute X into A, then all observable triples (X,M,R) equal B for each Z,e,f,h. Under intervention do(X:=X+1) holding Z,e,f,h fixed, A changes M by 3 and R by -6, B changes neither. Randomization of feedback and independent physiological readout identify total assignment effects under standard assumptions, not mediator-specific causal effect.",
+    "falsification": "Selective intervention on X with justified exclusion restriction and matched shared drive distinguishes these exact models; safe supervised study design only. Observational fit cannot distinguish the pair.",
+    "test_design": "factorially randomized feedback training plus randomized regulation cue during no-feedback transfer, all trials analyzed, separate prespecified physiological proxy, sham matched for expectation and success, control of EMG and arousal; random cues identify cue effects but not X-specific mediation without exclusion assumptions.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "const rows=[]; for(const Z of [0,1]) for(const e of [-2,-1,0,1,2]) for(const f of [-1,0,1]) for(const h of [-1,0,1]) { const X=2*Z+e; const M_A=3*X+f, M_B=6*Z+3*e+f; const R_A=-2*M_A+h, R_B=-2*M_B+h; const M_A_do=3*(X+1)+f, M_B_do=M_B; rows.push({same:M_A===M_B&&R_A===R_B, deltaA:M_A_do-M_A,deltaB:M_B_do-M_B, deltaRA:-2*M_A_do+h-R_A,deltaRB:-2*M_B_do+h-R_B}); } const table=[[56.37,73.59,68.03,76.09],[60.06,69.27,66.39,75.89],[52.53,62.12,49.22,65.91]]; const contrast=table.map(([a,b,c,d])=>({real:+(b-a).toFixed(2),sham:+(d-c).toFixed(2),diff:+(b-a-d+c).toFixed(2)})); return {rows:rows.length,observational_mismatches:rows.filter(r=>!r.same).length,do_X_plus_1_A:[...new Set(rows.map(r=>r.deltaA))],do_X_plus_1_B:[...new Set(rows.map(r=>r.deltaB))],do_R_A:[...new Set(rows.map(r=>r.deltaRA))],do_R_B:[...new Set(rows.map(r=>r.deltaRB))],RMSSD_ms:contrast};",
+      "output": {
+        "rows": 90,
+        "observational_mismatches": 0,
+        "do_X_plus_1_A": [
+          3
+        ],
+        "do_X_plus_1_B": [
+          0
+        ],
+        "do_R_A": [
+          -6
+        ],
+        "do_R_B": [
+          0
+        ],
+        "RMSSD_ms": [
+          {
+            "real": 17.22,
+            "sham": 8.06,
+            "diff": 9.16
+          },
+          {
+            "real": 9.21,
+            "sham": 9.5,
+            "diff": -0.29
+          },
+          {
+            "real": 9.59,
+            "sham": 16.69,
+            "diff": -7.1
+          }
+        ]
+      },
+      "aggregate_source": "de Matos Table 4, order FB-only, ILF-only, combined; contrasts from rounded marginal means, paired variance unavailable, no cross-cohort test"
+    }
+  },
+  "control_axes": {
+    "measurement": "multimodal proxy support",
+    "modulation": "positive for motor EEG",
+    "causal_effect": "randomized assignment contrasts support intervention-level effects; mediation not identified",
+    "selectivity": "unproven at circuit/cellular level",
+    "bidirectional": "no new evidence",
+    "retention_without_feedback": "short-term task transfer evidence; no long-term retention",
+    "generalization": "motor reaction time and ERP, context-specific; no broad claim"
+  },
+  "red_team": [
+    "Randomized assignment does not randomize achieved mediator.",
+    "Common arousal and motor preparation could affect both EEG and secondary outcomes.",
+    "TMS readout is physiological but proxy, not direct GABA assay.",
+    "Postrandomization exclusions and multiplicity; no individual data or CI.",
+    "Null significance not evidence of equivalence.",
+    "Independent cohorts across teams are likely; no identical intervention replication; Dousset earlier cohort overlap unknown.",
+    "No clinical advice or risky self-experiment."
+  ],
+  "negative_null_findings": [
+    "Muraoka single-pulse MEP interaction p=.28; 5 TMS exclusions.",
+    "de Matos single components primary fMRI FDR null; HRV combined contrast favors sham, not verum.",
+    "No trial-level public data obtained; no direct selective causal mediation or durable bidirectional control."
+  ],
+  "next_frontier": "F05p",
+  "next_question": "Can an independent randomized cue-by-feedback factorial design with calibrated negative-control channels distinguish task-level command gain from shared physiological drive, and are accessible individual-level datasets sufficient to estimate the interaction without conditioning on learning success?",
+  "decisions": [
+    "Return to randomized intervention evidence rather than additional decoder simulation.",
+    "Use distinct readouts and explicitly preserve mediator ambiguity.",
+    "Treat three publications as distinct DOI entries, not three identical intervention replications; one publication contains three separate cohorts."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
