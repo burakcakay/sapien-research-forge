@@ -1,0 +1,398 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-083",
+  "scheduled_slot_utc": "2026-12-07T14:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-082",
+    "last_path": "BKM/runs/20261207T131121Z-BKM-082.json",
+    "last_commit": "c9ce96312b79c7f6bbffbd2f2ed495e8401186ad",
+    "checkpoint_blob": "b0abd5013ae3049bdf19d0a3cdb94e576da56ee2",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F05s",
+  "source_ledger": [
+    {
+      "doi": "10.1117/1.jbo.17.10.106004",
+      "pmid": "23224003",
+      "date": "2012-10",
+      "authors": "Tong, Hocke, Licata, Frederick",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23224003/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3461094/",
+      "access": "abstract and indexed methods/figure caption; direct PMC request CAPTCHA",
+      "type": "observational concurrent multimodal human",
+      "species": "human",
+      "n": null,
+      "control": "within-subject finger/toe/brain comparisons, no randomized comparator",
+      "measurement": "peripheral total Hb change and BOLD, cross-correlation, lag",
+      "unit": "s, Hz, correlation",
+      "effect": {
+        "example_toe_lag_relative_to_finger_s": 2.72,
+        "example_only": true,
+        "frequency_band_Hz": [
+          0.01,
+          0.15
+        ],
+        "nirs_sampling_Hz": 12.5
+      },
+      "uncertainty": null,
+      "confounders": [
+        "offline zero-phase filter; correlation not causal direction",
+        "multiple circulating drivers and possible neural contributions",
+        "example lag not population estimate"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2016.12.027",
+      "pmid": "28025128",
+      "date": "2017-07-01",
+      "authors": "Bright, Tench, Murphy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5489212/",
+      "access": "PMC methods/results and PubMed metadata; university archive metadata also checked",
+      "type": "human methods study and simulations",
+      "species": "human + synthetic",
+      "n": 12,
+      "control": "true versus phase-randomized and wrong-subject regressors; split-half; within-person conditions",
+      "measurement": "BOLD/end-tidal CO2 lag reproducibility and model significance",
+      "unit": "Pearson r; p; percent voxels",
+      "effect": {
+        "rest_split_half_r": -0.03,
+        "rest_p": 0.92,
+        "challenge_caption_r": 0.86,
+        "challenge_text_r": 0.83,
+        "challenge_p": 0.0004,
+        "rest_subjects_significant_and_above_simulated": 5,
+        "denominator": 12,
+        "simulated_false_positive_percent_before": 51,
+        "after": 13,
+        "wrong_subject_before": 34,
+        "wrong_subject_after": 9
+      },
+      "uncertainty": {
+        "confidence_interval": null,
+        "caption_text_disagreement": "challenge r .86 versus .83; preserve both"
+      },
+      "confounders": [
+        "serial autocorrelation",
+        "lag search multiplicity",
+        "imperfect prewhitening",
+        "weak resting signal",
+        "no biological ground truth"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2017.12.082",
+      "pmid": "29288128",
+      "date": "2018-05-01",
+      "authors": "Byrge, Kennedy",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5857478/",
+      "access": "indexed PMC methods/results and PubMed metadata; direct PMC CAPTCHA",
+      "type": "observational human, two cohorts cross-dataset prediction",
+      "species": "human",
+      "n": 123,
+      "n_by_cohort": {
+        "IU": 51,
+        "HCP": 72
+      },
+      "control": "cross-cohort learned lagged template; permuted unrelated participant scans; raw displacement",
+      "measurement": "global cortical BOLD prediction after framewise displacement",
+      "unit": "seconds, dimensionless beta and R2",
+      "effect": {
+        "IU_runs": 261,
+        "HCP_runs_main_report": 226,
+        "HCP_runs_regression_df_implies": 222,
+        "IU_beta_mean": 0.25,
+        "IU_beta_sd": 0.14,
+        "HCP_beta_mean": 0.2,
+        "HCP_beta_sd": 0.16,
+        "IU_scan_fraction_above_permutation": 0.7,
+        "HCP_scan_fraction_above_permutation": 0.58,
+        "raw_FD_R2_mean_both": 0.0007,
+        "lag_duration_s": [
+          20,
+          30
+        ]
+      },
+      "uncertainty": {
+        "ci": null,
+        "repeat_scan_unit": "not independent participants",
+        "denominator_note": "226 HCP runs in methods, t(221) for predictive regression; exact analysis exclusions not reconciled"
+      },
+      "confounders": [
+        "respiration covaries with head motion",
+        "global signal may contain neural effects",
+        "additive template approximation",
+        "no selective perturbation"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2023.120120",
+      "pmid": "37072074",
+      "date": "2023-07-01",
+      "authors": "Gong, Stickland, Bright",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10208394/",
+      "access": "indexed PMC methods/results and PubMed metadata",
+      "type": "within-subject human reanalysis",
+      "species": "human",
+      "n": 9,
+      "control": "rest versus data segment including supervised vascular challenge; two smoothing settings",
+      "measurement": "voxelwise relative hemodynamic delay agreement",
+      "unit": "seconds, spatial correlation, regression slope",
+      "effect": {
+        "median_spatial_r_no_amplitude_threshold_less_smoothed": 0.278,
+        "median_spatial_r_no_amplitude_threshold_more_smoothed": 0.44,
+        "median_slope_all_thresholds_below": 1,
+        "matched_amplitude_band_coverage_approx": 0.25
+      },
+      "uncertainty": {
+        "ci": null,
+        "source_data": "restricted ethics approval; reused Stickland et al. 2021 neuroimaging data"
+      },
+      "confounders": [
+        "data-derived gray-matter reference",
+        "amplitude-based voxel selection",
+        "smoothing increases shared variance",
+        "relative delay is not arterial transit time",
+        "shared author with Bright 2017; not counted as independent intervention replication"
+      ]
+    }
+  ],
+  "new_evidence": [
+    "Concurrent peripheral and cerebral signals can share lagged components without independent biological control (Tong).",
+    "Resting CO2 optimal lag failed split-half reproducibility (Bright).",
+    "Cross-cohort lagged displacement models capture structure missed by instantaneous displacement; not all runs exceed permutation null (Byrge).",
+    "Relative hemodynamic delay transport is poor without selecting high-SNR voxels (Gong)."
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "synthetic_computation": true,
+    "platforms": [
+      "PubMed",
+      "PMC indexed methods/results",
+      "University of Nottingham archive metadata",
+      "public OpenNeuro GitHub README"
+    ],
+    "candidate_dataset": {
+      "id": "ds001168",
+      "url": "https://github.com/OpenNeuroDatasets/ds001168/blob/master/README",
+      "readme_blob": "9ed22f38159f0adcebcbee5d76bc2dc66c2e4bba",
+      "n": 22,
+      "sessions": 2,
+      "contains": "rest fMRI, respiration, pulse, BP; README verified only",
+      "status": "no synchronized waveforms or voxel time series retrieved; target-null assumption not established"
+    },
+    "known_restricted": "Gong raw data unavailable under ethics conditions; Byrge subset ABIDE II and HCP identified, no data downloaded"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned voluntary cue"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "w",
+        "type": "latent systemic drive"
+      },
+      {
+        "id": "x",
+        "type": "target physiology"
+      },
+      {
+        "id": "h1",
+        "type": "causal sensor transfer"
+      },
+      {
+        "id": "h2",
+        "type": "causal sensor transfer"
+      },
+      {
+        "id": "y1",
+        "type": "measured channel"
+      },
+      {
+        "id": "y2",
+        "type": "measured channel"
+      },
+      {
+        "id": "R",
+        "type": "cross-filter residual"
+      }
+    ],
+    "edges": [
+      {
+        "from": "w",
+        "to": "h1",
+        "sign": "frequency-dependent",
+        "evidence": "Tong 2012, hypothesis scalar source",
+        "condition": "linear time-invariant approximation"
+      },
+      {
+        "from": "w",
+        "to": "h2",
+        "sign": "frequency-dependent",
+        "evidence": "Tong 2012; Byrge 2018",
+        "condition": "lagged transfer"
+      },
+      {
+        "from": "h1",
+        "to": "y1",
+        "sign": "transfer dependent",
+        "evidence": "measurement model",
+        "condition": "frozen kernel"
+      },
+      {
+        "from": "h2",
+        "to": "y2",
+        "sign": "transfer dependent",
+        "evidence": "measurement model",
+        "condition": "frozen kernel"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis, not tested",
+        "condition": "voluntary cue"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "unknown",
+        "evidence": "alternative shared arousal pathway",
+        "condition": "task context"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "feedback learning hypothesis",
+        "condition": "feedback available"
+      },
+      {
+        "from": "x",
+        "to": "y1",
+        "sign": "unknown",
+        "evidence": "target contribution model",
+        "condition": "proxy not direct assay"
+      },
+      {
+        "from": "x",
+        "to": "y2",
+        "sign": "unknown",
+        "evidence": "target leakage possible",
+        "condition": "proxy not direct assay"
+      },
+      {
+        "from": "y1",
+        "to": "R",
+        "sign": "filtered positive",
+        "evidence": "algebra",
+        "condition": "frozen nominal h2"
+      },
+      {
+        "from": "y2",
+        "to": "R",
+        "sign": "filtered negative",
+        "evidence": "algebra",
+        "condition": "frozen nominal h1"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target physiological state, systemic state, learning policy); convolution memory appended as shift-register states",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); sampled local measurement y_i[t]=(h_i*w)[t]+a_i[t]+e_i[t]; a_i is target-related contribution only if all alternative sources excluded",
+    "measurement": "y=H(x)+epsilon; H includes causal FIR history, sensor noise and synchronized time base",
+    "u": "voluntary assigned command (not verified actuator)",
+    "v": "external feedback",
+    "w": "bounded scalar systemic disturbance; other unmodeled disturbances must be separately bounded",
+    "parameter_identification": "independent calibration of kernels, source bound, measurement error and transfer across contexts; no fitted human parameters"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0084",
+    "type": "conditional analytic bound plus counterexample; standard multichannel cross-relation and Young inequality, BKM application not novelty claim",
+    "prior_art": {
+      "doi": "10.1109/78.489039",
+      "url": "https://doi.org/10.1109/78.489039",
+      "role": "1996 multichannel FIR blind identification explicitly discusses cross-relation; no claim of discovery; excluded from biomedical DOI counts"
+    },
+    "assumptions": [
+      "real causal FIR h_i with frozen nominal hhat_i and ||h_i-hhat_i||_1<=delta_i",
+      "||w||_infty<=M, ||e_i||_infty<=eps_i simultaneously across test regime",
+      "matched units and synchronized time, full known history or discard startup transients; zero padding only in synthetic data",
+      "same source, LTI, no hidden path outside model; a_i additive unmodeled contribution, not necessarily voluntary physiology"
+    ],
+    "derivation": "R=hhat2*y1-hhat1*y2. Write h_i=hhat_i+d_i; nominal terms cancel by commutation of convolution. R=(hhat2*d1-hhat1*d2)*w+hhat2*e1-hhat1*e2+hhat2*a1-hhat1*a2. Young l1-linfty and triangle give B=M(||hhat2||1 delta1+||hhat1||1 delta2)+||hhat2||1 eps1+||hhat1||1 eps2. Hence max(||a1||inf,||a2||inf)>=(||R||inf-B)_+/(||hhat1||1+||hhat2||1) if denominator nonzero. Necessary rejection of bounded single-source null, not sufficient compatibility when R<=B and not a sharp bound in general.",
+    "countermodels": [
+      "Aligned nonzero a_i=hhat_i*z is annihilated exactly; a null residual cannot establish no target or one biological source. If source amplitude constraints are relevant the aligned explanation may itself violate M; residual cannot certify compatibility.",
+      "Without independent drift calibration a single source changing transfer can produce residual. LTV filters need not commute; fixed FIR statement does not extend automatically."
+    ],
+    "falsification": "On held-out target-null contexts, ||R||inf>B rejects the joint frozen single-source model plus its assumed bounds, not uniquely source count. To infer selectivity, independent target/exclusion evidence and calibrated alternative nuisances required.",
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "const conv=(a,b)=>{const o=Array(a.length+b.length-1).fill(0);for(let i=0;i<a.length;i++)for(let j=0;j<b.length;j++)o[i+j]+=a[i]*b[j];return o}; const add=(a,b,s=1)=>Array.from({length:Math.max(a.length,b.length)},(_,i)=>(a[i]||0)+s*(b[i]||0));const inf=a=>Math.max(...a.map(Math.abs));const l1=a=>a.reduce((s,x)=>s+Math.abs(x),0);const h1=[1,1],h2=[0,1,-1],r=(y1,y2)=>add(conv(h2,y1),conv(h1,y2),-1);const M=2,delta1=1,delta2=1,eps1=1,eps2=1,B=M*(l1(h2)*delta1+l1(h1)*delta2)+l1(h2)*eps1+l1(h1)*eps2;let count=0,violations=0,maxR=0,exactNonzero=0;const perturb=n=>[Array(n).fill(0),...Array.from({length:n*2},(_,i)=>Array.from({length:n},(_,j)=>j===Math.floor(i/2)?(i%2?1:-1):0))];for(let k=0;k<243;k++){let z=k;const w=Array.from({length:5},()=>{const x=2*(z%3-1);z=Math.floor(z/3);return x});if(inf(r(conv(h1,w),conv(h2,w)))!==0)exactNonzero++;for(const d1 of perturb(2))for(const d2 of perturb(3))for(const sg1 of [-1,1])for(const sg2 of [-1,1]){const y1=add(conv(add(h1,d1),w),[sg1,-sg1,sg1,-sg1,sg1,-sg1]);const y2=add(conv(add(h2,d2),w),[sg2,-sg2,sg2,-sg2,sg2,-sg2,sg2]);const val=inf(r(y1,y2));maxR=Math.max(maxR,val);count++;if(val>B)violations++;}}const w=[2,-2,0,2,-2],z=[0,0,20,0,0],base=[conv(h1,w),conv(h2,w)],aligned=inf(r(add(base[0],conv(h1,z)),add(base[1],conv(h2,z)))),off=inf(r(base[0],add(base[1],z)));const lower=Math.max(0,off-B)/(l1(h1)+l1(h2));return {B,count,violations,maxR,exactNonzero,aligned,off,lower};",
+      "output": {
+        "B": 12,
+        "count": 34020,
+        "violations": 0,
+        "maxR": 10,
+        "exactNonzero": 0,
+        "aligned": 0,
+        "off": 20,
+        "lower": 2
+      },
+      "method": "exhaustive 243 ternary 5-sample source sequences, 5 and 7 integer single-tap perturbation choices, four alternating-noise sign pairs. Integer convolution exact for these small values. Grid not all real signals; analytic proof covers continuum under assumptions. No human data.",
+      "units": "arbitrary normalized units",
+      "aggregate_reanalysis": {
+        "Bright_rest_above_simulated_fraction": 0.4166666666666667,
+        "Byrge_IU_vs_HCP_percent_point_difference": 12,
+        "Gong_spatial_r_difference": 0.16199999999999998,
+        "interpretation": "descriptive arithmetic only; no independent-group inferential test"
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "lag-aware observational validation; conditional model falsification",
+    "modulation": "no new intentional modulation evidence",
+    "causal_effect": "no independent selective intervention; motion and respiration associations not causal proof",
+    "selectivity": "unidentified; aligned targets invisible",
+    "bidirectional": "not tested",
+    "retention_without_feedback": "not tested",
+    "generalization": "cross-dataset lagged displacement patterns partly transport; rest-to-challenge lag transport weak; no voluntary transfer"
+  },
+  "red_team": [
+    "Lag optimization on test data inflates apparent model fit; frozen independent validation necessary.",
+    "Common arousal may cause target and peripheral proxy changes; shared physiological pathways need not be nuisance for total effect.",
+    "Proxy BOLD and NIRS are hemodynamic not direct neural state; temporal order does not identify causal direction.",
+    "Repeated runs, voxels and simulated rows are not independent human participants; HCP reuse possible with prior archive.",
+    "No verified joint physiological noise/transfer bounds; rank and residual cannot prove independent actuator count.",
+    "Published studies selected by relevance, no systematic meta-analysis or publication-bias correction.",
+    "No personal data, clinical instructions or risky self-experiment."
+  ],
+  "negative_null_findings": [
+    "Bright rest split-half r=-.03 p=.92, five of 12 significant beyond simulated; whitening residual false positives 13%/9%.",
+    "Byrge customized model does not exceed permutation null in 30% IU and 42% HCP scans (rounded); raw FD R2 mean .0007.",
+    "Gong unthresholded median agreement r=.278/.440; raw data restricted; reused cohort.",
+    "Aligned target passes cross-relation exactly; nonrejection is not proof of single source.",
+    "No new raw human analysis or causal intervention replication; no empirically calibrated B."
+  ],
+  "next_frontier": "F05t",
+  "next_question": "Can a frozen bank of causal FIR cross-relations be calibrated from disjoint subject/session blocks with simultaneous drift and sensor-error bounds, and can a held-out independent channel distinguish aligned target effects from a common source? Test on synchronized open fMRI/physiology data without selecting high-correlation voxels post hoc.",
+  "decisions": [
+    "Use frozen causal FIR cross-relation to extend static nuisance geometry; no unstable inverse or future samples.",
+    "Four new bibliographic entries, three distinct primary research teams plus a reused-data analysis; no claim of four independent replications.",
+    "Use zero padding and alternating bounded errors only in synthetic experiment; numerical examples not physiological calibration.",
+    "Metadata-only dataset screening; no full text copied."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
