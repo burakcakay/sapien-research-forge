@@ -1,0 +1,290 @@
+{
+  "schema": "bkm.checkpoint.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-073",
+  "scheduled_slot_utc": "2026-12-07T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261207T031121Z-BKM-072.json",
+    "commit": "105bb1e56739c898f0ec0640dc7b0f60902a0b0b",
+    "checkpoint_blob": "b9f0a1ce0e46bc688acfb6be6fac1e09407111cf"
+  },
+  "frontier": "F05i",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.neuroimage.2026.121912",
+      "pmid": "41962614",
+      "date": "2026-04-08",
+      "issue_date": "2026-05-15",
+      "citation": "Jacques et al., NeuroImage",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41962614/",
+      "access": "abstract only; OpenAlex bibliographic crosscheck https://openalex.org/W7151772107",
+      "study_type": "controlled_human",
+      "species": "human",
+      "n": 108,
+      "comparator": "active placebo; learners versus nonlearners classified after training",
+      "measurement": "resting individual alpha frequency, task alpha ERD latency and amplitude, Attention Network Test reaction time and efficiency",
+      "unit": "Hz; latency and response time units not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "post-training learner selection",
+        "practice",
+        "arousal",
+        "mediation requires unmeasured-confounding assumptions"
+      ],
+      "finding": "Learners had shorter alpha ERD latency and faster responses; mediation association reported. This is not direct voluntary control of individual event offset or a randomized contrast of learners versus nonlearners."
+    },
+    {
+      "doi": "10.1088/1741-2560/14/1/016001",
+      "pmid": "27900953",
+      "date": "2016-11-30",
+      "issue_date": "2017-02",
+      "citation": "Willett et al., Journal of Neural Engineering",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27900953/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5239755/",
+      "access": "abstract plus indexed full-text methods/results; direct PMC CAPTCHA",
+      "study_type": "controlled_human",
+      "species": "human",
+      "n": 3,
+      "comparator": "within-user variation of cursor decoder gain and smoothing, alternative fitted policy models; no sham",
+      "measurement": "intracortical neural population activity, 2D cursor control, cross-validated prediction",
+      "unit": "seconds for dwell and timeout; neural effect units not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "selected clinical participants",
+        "device-specific dynamics",
+        "repeated blocks within person",
+        "forward model is an assumption"
+      ],
+      "finding": "Participants adapted neural control policy to decoder gain and smoothing; target distance and in some users velocity predicted control. 114 blocks are not 114 independent people. External cursor control is not unrestricted control of the underlying neural population."
+    },
+    {
+      "doi": "10.1152/jn.00125.2024",
+      "pmid": "40408132",
+      "date": "2025-05-23",
+      "issue_date": "2025-07-01",
+      "citation": "Langford & Wilson, Journal of Neurophysiology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40408132/",
+      "full_text_url": "https://journals.physiology.org/doi/full/10.1152/jn.00125.2024",
+      "access": "indexed publisher full-text introduction/results/discussion and abstract; direct find failed",
+      "study_type": "simulation",
+      "species": "none; synthetic neural signals",
+      "n": null,
+      "comparator": "known transient versus sustained signal generators, amplitude-only versus true count changes",
+      "measurement": "threshold detector recovered events, duration, count, power, SNR",
+      "unit": "seconds, Hz, count",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "chosen signal generator and noise",
+        "threshold and wavelet biases",
+        "no ground truth for human neural signals"
+      ],
+      "finding": "Sustained 0.5–0.8 s events can be reported as transient events; changing amplitude alone can produce apparent count differences. No human trial."
+    },
+    {
+      "doi": "10.1162/IMAG.a.1258",
+      "pmid": "42232075",
+      "date": "2026-05-29",
+      "citation": "Maaz et al., Imaging Neuroscience",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42232075/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13224316/",
+      "access": "abstract plus indexed HTML full-text methods; direct PubMed CAPTCHA",
+      "study_type": "controlled_human historical comparators",
+      "species": "human",
+      "n": 90,
+      "n_new": 30,
+      "comparator": "30 new alpha-down; 30 alpha-up and 30 sham reused from earlier Maaz study DOI 10.1038/s44271-026-00431-w",
+      "measurement": "EEG alpha power trajectories, theta, SMR, beta; feedback updates 1/5/10 Hz and immediate no-feedback transfer block",
+      "unit": "Hz for updates and spectral bands; power unit not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "historical comparison cohorts not jointly randomized",
+        "single session",
+        "time-on-task, fatigue, arousal",
+        "update frequency not total latency"
+      ],
+      "finding": "Alpha rose regardless of direction, veracity and update frequency in the reported training results. Cannot establish absence of all long-term learning."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "distinct_report_families": 4,
+    "independent_intervention_replications": 0,
+    "new_human_report_families": 3,
+    "simulation_reports": 1,
+    "note": "Maaz historical cohorts overlap with earlier archived study; only 30 new participants in that report. Cross-report participant independence not globally audited."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "w_arousal",
+      "x_latent_event",
+      "a_amplitude",
+      "m_detector_offset",
+      "y_reference_offset",
+      "decoder_dynamics",
+      "cursor",
+      "attention_latency"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "cursor",
+        "sign": "task dependent",
+        "evidence": "27900953",
+        "condition": "via invasive neural decoder"
+      },
+      {
+        "from": "decoder_dynamics",
+        "to": "u_intent",
+        "sign": "adaptive",
+        "evidence": "27900953",
+        "condition": "inferred policy adjustment"
+      },
+      {
+        "from": "a_amplitude",
+        "to": "m_detector_offset",
+        "sign": "negative amplitude may increase apparent offset",
+        "evidence": "40408132",
+        "condition": "threshold detector; simulation"
+      },
+      {
+        "from": "x_latent_event",
+        "to": "y_reference_offset",
+        "sign": "positive",
+        "evidence": "hypothesis",
+        "condition": "independent adjudication required"
+      },
+      {
+        "from": "w_arousal",
+        "to": "a_amplitude",
+        "sign": "unknown",
+        "evidence": "42232075",
+        "condition": "plausible nuisance not isolated"
+      },
+      {
+        "from": "u_intent",
+        "to": "attention_latency",
+        "sign": "negative association",
+        "evidence": "41962614",
+        "condition": "post-training learner group; not direct causal identification"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "context dependent",
+        "evidence": "27900953,42232075",
+        "condition": "device/task dependent"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent event state z, envelope a, learned controller l)",
+    "measurement": "y=H(x)+epsilon; raw envelope y_a=a*z+epsilon; binary detected offset M with P(M=1|Y=1,A=i)=s_i and P(M=1|Y=0,A=i)=f_i",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); hybrid z with age-dependent transition hazard; da/dt=F_a(x,u,v,w;theta), dl/dt=F_l(x,u,v,w;theta)",
+    "u": "volitional cue/strategy",
+    "v": "external feedback and decoder timing",
+    "w": "arousal, noise, task history, artifact"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0074",
+    "type": "sharp binary misclassification partial-identification bounds; standard measurement error algebra applied to BKM, no novelty claim",
+    "assumptions": [
+      "common cue-eligible cohort, randomized cue for causal interpretation",
+      "binary true offset Y by fixed horizon, observed detector M; m_i=P(M=1|A=i)",
+      "arm-specific false positive f and sensitivity s in independent rectangular externally calibrated ranges, fhi<slo",
+      "exact population probabilities; uncertainty not included; no cross-arm calibration restrictions"
+    ],
+    "derivation": "m=f(1-p)+sp, p=P(Y=1|A=i). For fixed p the attainable m interval is [flo+(slo-flo)p, fhi+(shi-fhi)p]. Intersect with observed m to obtain L=max(0,(m-fhi)/(shi-fhi)), U=min(1,(m-flo)/(slo-flo)); require m in [flo,shi]. Both endpoints are attainable via calibration choices. Independent arm intervals imply sharp contrast [L1-U0,U1-L0]. Under parent exclusion and common opportunity q>0, conditional effect equals D/q, constrained to [-1,1]; if calibration interval intersects both signs, latency correction alone cannot resolve sign.",
+    "falsification": "A blinded independent reference must measure arm-specific detector errors, verify stable target identity and fixed endpoint, and quantify sampling uncertainty. Observations incompatible with calibration bounds falsify model or calibration. Do not equate update frequency with end-to-end latency.",
+    "limits": "Binary reference may also be imperfect; calibration transportability, dependency across arms, uncertainty, event reentry and informative missingness require separate modeling. Numerical examples are synthetic not physiological.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function bounds(m,flo,fhi,slo,shi){if(fhi>=slo||m<flo-1e-12||m>shi+1e-12)throw Error(\"infeasible\");return [Math.max(0,(m-fhi)/(shi-fhi)),Math.min(1,(m-flo)/(slo-flo))]}\nconst b0=bounds(.4,.02,.08,.85,.95), b1=bounds(.5,.10,.35,.85,.95), diff=[b1[0]-b0[1],b1[1]-b0[0]]; let checks=0, violations=0;for(let i=0;i<=100;i++)for(let j=0;j<=10;j++)for(let k=0;k<=10;k++){const p=i/100,f=.10+.25*j/10,s=.85+.10*k/10,m=f*(1-p)+s*p,[lo,hi]=bounds(m,.10,.35,.85,.95);checks++;if(p<lo-1e-10||p>hi+1e-10)violations++}",
+      "b0": [
+        0.367816091954023,
+        0.45783132530120485
+      ],
+      "b1": [
+        0.25000000000000006,
+        0.5333333333333333
+      ],
+      "diff": [
+        -0.2078313253012048,
+        0.16551724137931034
+      ],
+      "examples": [
+        {
+          "p0": 0.4,
+          "p1": 0.3,
+          "s0": 0.9,
+          "s1": 0.9,
+          "f0": 0.06666666666666664,
+          "f1": 0.32857142857142857,
+          "m0": 0.4,
+          "m1": 0.5,
+          "delta": -0.10000000000000003
+        },
+        {
+          "p0": 0.4,
+          "p1": 0.5,
+          "s0": 0.9,
+          "s1": 0.85,
+          "f0": 0.06666666666666664,
+          "f1": 0.15000000000000002,
+          "m0": 0.4,
+          "m1": 0.5,
+          "delta": 0.09999999999999998
+        }
+      ],
+      "checks": 12221,
+      "violations": 0,
+      "raw_human_data": false,
+      "aggregate_reanalysis": false,
+      "synthetic": true
+    }
+  },
+  "control_axes": {
+    "observability": "proxy with detector-dependent bias; true offset unvalidated",
+    "modulation": "reported alpha frequency and neural cursor modulation; single-session alpha direction negative",
+    "causal_effect": "limited to controlled task/feedback manipulation; learner contrast not causal",
+    "selective_control": "not established for event offset",
+    "bidirectional": "not established; downregulation null in Maaz",
+    "feedback_free_retention": "no new verified durable independent offset control",
+    "generalization": "attention task association and decoder parameter adaptation; not biological system transfer"
+  },
+  "red_team": [
+    "post-treatment learner selection may induce bias",
+    "three clinical BCI users and correlated blocks; no general population inference",
+    "Maaz historical controls overlap prior evidence and cannot be counted as independent re-replication",
+    "simulation generator choices do not establish actual neural prevalence",
+    "publication bias not quantified",
+    "threshold changes and shared arousal can mimic control",
+    "no self-experiment or clinical procedure proposed"
+  ],
+  "negative_null_findings": [
+    "No validated voluntary single-event offset, physiological opportunity q or independent biological control bandwidth",
+    "No raw data downloaded or processed; no numerical effect sizes extracted from new human reports",
+    "Detector-based offset sign can be nonidentified even with apparent positive contrast",
+    "No new evidence of selective molecular, autonomic, durable or universal control"
+  ],
+  "next_frontier": "F05j",
+  "next_question": "Can public electrophysiology datasets with paired independent reference annotations and prospective timestamps estimate arm-specific detector error and latency jointly, and can held-out calibration certify the sign of voluntary control rather than amplitude masking?",
+  "decisions": [
+    "Prioritize detector error calibration before assigning biological bandwidth; include decoder adaptation as cross-disciplinary control comparator.",
+    "Maaz new report logged with explicit overlapping cohorts; no new claim of independent replication."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261207T041121Z-BKM-073.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_other_changes": true
+  }
+}
