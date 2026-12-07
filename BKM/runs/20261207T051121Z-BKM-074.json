@@ -1,0 +1,415 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-074",
+  "scheduled_slot_utc": "2026-12-07T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-073",
+    "last_path": "BKM/runs/20261207T041121Z-BKM-073.json",
+    "last_commit": "018ecbc2c585df2d9ead5fd759bb4e2314e3b5a2",
+    "checkpoint_blob_sha": "030f0d755087b99b9e5ecd5055b8441574058ab2"
+  },
+  "frontier": "F05j",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.clinph.2014.10.158",
+      "pmid": "25434753",
+      "date": "2014-11-10",
+      "issue": "2015-08",
+      "citation": "Wendt et al., Clin Neurophysiol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25434753/",
+      "access": "abstract",
+      "type": "observational measurement reliability",
+      "species": "human",
+      "n": 110,
+      "n_raters": 24,
+      "comparator": "repeat and independent expert scores, C3-M2 N2 EEG",
+      "measurement": "F1, kappa",
+      "unit": "fraction",
+      "effect": {
+        "inter_F1": 0.61,
+        "intra_F1": 0.72,
+        "inter_kappa": 0.52,
+        "intra_kappa": 0.66
+      },
+      "uncertainty": {
+        "inter_F1_reported_plus_minus": 0.06,
+        "intra_F1_reported_plus_minus": 0.07
+      },
+      "confounders": [
+        "same EEG shared by raters",
+        "duration less reliable than amplitude/frequency",
+        "not neural ground truth"
+      ],
+      "independent_intervention_replication": false
+    },
+    {
+      "doi": "10.1038/s41597-020-0533-4",
+      "pmid": "32561751",
+      "date": "2020-06-19",
+      "citation": "Lacourse et al., Scientific Data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7305234/",
+      "access": "indexed abstract and public repository documentation; publisher direct access failed",
+      "type": "dataset and detector benchmarking",
+      "species": "human",
+      "n": 180,
+      "comparator": "expert/researcher/nonexpert scores and seven detectors",
+      "measurement": "consensus spindle counts and detector agreement",
+      "unit": "events",
+      "effect": {
+        "consensus_events": 5342,
+        "algorithms_comparable_to_experts": 2,
+        "algorithms_tested": 7
+      },
+      "uncertainty": null,
+      "confounders": [
+        "artifact-free N2 sampling",
+        "consensus is not independent physiological truth",
+        "MASS data family may overlap other detector benchmarks"
+      ],
+      "independent_intervention_replication": false
+    },
+    {
+      "doi": "10.1088/1741-2552/ab0933",
+      "pmid": "30790769",
+      "date": "2019-02-21",
+      "citation": "Kulkarni et al., J Neural Eng",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6527330/",
+      "access": "indexed methods/results and Table 2, cross-checked publisher indexed table",
+      "type": "algorithm validation on existing EEG and additional datasets",
+      "species": "human and other validation datasets; analyzed MASS human only",
+      "n": 19,
+      "n_scope": "MASS Table 2 only",
+      "comparator": "expert annotations, offline algorithms, OR/AND reference criteria",
+      "measurement": "median detection latency, FDR, sensitivity",
+      "unit": "ms and fraction",
+      "effect": {
+        "mean_latency_OR_ms": 340,
+        "mean_latency_AND_ms": 205,
+        "table2_reanalysis": {
+          "all": {
+            "n": 19,
+            "rho": -0.8912280701754387,
+            "latency_mean_ms": 224.07394736842105,
+            "mean_fdr": 0.30561578947368423,
+            "mean_sensitivity": 0.900678947368421
+          },
+          "fast_lt_150ms": {
+            "n": 4,
+            "rho": 0.19999999999999996,
+            "latency_mean_ms": 85.02875,
+            "mean_fdr": 0.73825,
+            "mean_sensitivity": 0.983025
+          },
+          "other": {
+            "n": 15,
+            "rho": -0.8,
+            "latency_mean_ms": 261.1526666666667,
+            "mean_fdr": 0.19024666666666665,
+            "mean_sensitivity": 0.8787199999999998
+          },
+          "leave_one_fold_out": [
+            {
+              "excluded": 1,
+              "n": 15,
+              "rho": -0.95,
+              "latency_mean_ms": 216.99099999999999,
+              "mean_fdr": 0.3543933333333334,
+              "mean_sensitivity": 0.9108333333333334
+            },
+            {
+              "excluded": 2,
+              "n": 15,
+              "rho": -0.8964285714285714,
+              "latency_mean_ms": 201.72566666666668,
+              "mean_fdr": 0.36032,
+              "mean_sensitivity": 0.9322600000000001
+            },
+            {
+              "excluded": 3,
+              "n": 15,
+              "rho": -0.8500000000000001,
+              "latency_mean_ms": 222.61233333333337,
+              "mean_fdr": 0.31026666666666664,
+              "mean_sensitivity": 0.8883333333333333
+            },
+            {
+              "excluded": 4,
+              "n": 15,
+              "rho": -0.8821428571428571,
+              "latency_mean_ms": 229.63233333333338,
+              "mean_fdr": 0.28154666666666667,
+              "mean_sensitivity": 0.8892599999999999
+            },
+            {
+              "excluded": 5,
+              "n": 16,
+              "rho": -0.8352941176470587,
+              "latency_mean_ms": 247.825,
+              "mean_fdr": 0.22680625,
+              "mean_sensitivity": 0.8838312499999998
+            }
+          ],
+          "reference_change_ms": 135,
+          "relative_to_340": 0.39705882352941174
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "cross-validation folds share training data",
+        "between-subject case mix",
+        "reference onset definition",
+        "event matching tolerance",
+        "not a randomized speed manipulation"
+      ],
+      "independent_intervention_replication": false
+    },
+    {
+      "doi": "10.1093/sleepadvances/zpaf007",
+      "pmid": "40626105",
+      "date": "2025-07-07",
+      "citation": "Jourde et al., Sleep Advances",
+      "url": "https://academic.oup.com/sleepadvances/article/6/2/zpaf007/8189909",
+      "access": "indexed methods/results and abstract",
+      "type": "within-person external auditory stimulation versus sham during sleep",
+      "species": "human",
+      "n": 10,
+      "comparator": "six nights per participant, half sham",
+      "measurement": "EEG sigma power, offline detector timing, spindle duration",
+      "unit": "ms and proportion",
+      "effect": {
+        "before_offline_offset": 0.976,
+        "mean_offline_duration_ms": 958.7,
+        "typical_stim_onset_ms": [
+          300,
+          500
+        ],
+        "early_offset": "reported",
+        "evoked_spindle_additional_sigma": "null"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "offline algorithm reference",
+        "repeated events within subjects",
+        "sound has broad arousal effects",
+        "sleep not volitional control",
+        "97.6% denominator is reported stimulations, not all latent events"
+      ],
+      "independent_intervention_replication": false
+    }
+  ],
+  "new_evidence": [
+    "Four new DOI/PMID records verified against checkpoint, no independent voluntary intervention replications; shared MASS family not double counted as independent biological data.",
+    "Reference choice shifts reported mean latency by 135 ms within Kulkarni MASS benchmark. Table 2 participant summary reanalysis reveals strong inverse descriptive association of latency with FDR; no causal speed tradeoff inferred.",
+    "Jourde provides external actuation evidence during sleep, including early apparent offset and later sigma increase, but no independent biological ground truth or voluntary control."
+  ],
+  "data_access": [
+    {
+      "url": "https://github.com/klacourse/MODA_GC",
+      "status": "README fetched; documented output text path returned 404; folder web access failed; container DNS failure; PSG requires request",
+      "raw_downloaded": false
+    },
+    {
+      "url": "https://osf.io/8bma7/",
+      "status": "identified in repository; not downloaded",
+      "raw_downloaded": false
+    },
+    {
+      "url": "https://github.com/numediart/The-DREAMS-Databases-and-Assessment-algorithm",
+      "status": "README indexed; expert1 truncation after 1000 s; archive not downloaded",
+      "raw_downloaded": false
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "a_external_sound",
+      "x_latent_event",
+      "y_EEG",
+      "detector",
+      "reference",
+      "timestamp",
+      "w_arousal"
+    ],
+    "edges": [
+      {
+        "from": "x_latent_event",
+        "to": "y_EEG",
+        "sign": "context dependent",
+        "evidence": "hypothesis",
+        "condition": "scalp proxy"
+      },
+      {
+        "from": "y_EEG",
+        "to": "detector",
+        "sign": "algorithm dependent",
+        "evidence": "30790769",
+        "condition": "MASS"
+      },
+      {
+        "from": "reference",
+        "to": "timestamp",
+        "sign": "criterion dependent",
+        "evidence": "30790769,25434753",
+        "condition": "annotation onset/offset"
+      },
+      {
+        "from": "a_external_sound",
+        "to": "y_EEG",
+        "sign": "early offset/later sigma increase",
+        "evidence": "40626105",
+        "condition": "NREM, sham comparator"
+      },
+      {
+        "from": "w_arousal",
+        "to": "y_EEG",
+        "sign": "unknown",
+        "evidence": "plausible confounder",
+        "condition": "not separately isolated"
+      },
+      {
+        "from": "u_intent",
+        "to": "x_latent_event",
+        "sign": "unknown",
+        "evidence": "none in this round",
+        "condition": "awake voluntary task required"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(event identity z, age a, envelope e, learned policy l)",
+    "measurement": "y=H(x)+epsilon; detector produces timestamp C, independent adjudication bounds latent offset O in [Olo,Ohi]",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); hybrid age dependent transitions",
+    "u": "voluntary intent, untested",
+    "v": "external feedback, not equivalent to external actuation",
+    "w": "arousal, measurement artifacts, event morphology, history"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0075",
+    "type": "partial identification and aggregate empirical reanalysis; standard probability bounds applied to BKM",
+    "assumptions": [
+      "same prospectively logged detection denominator for joint marginals",
+      "T denotes true event identity, B denotes timeliness under prespecified reference; q=P(T and B)",
+      "for interval reference, true offset lies within adjudicated interval; no reentry, same event; C timestamp fixed",
+      "no claim that expert disagreement itself guarantees enclosure"
+    ],
+    "derivation": "Given only p=P(T), t=P(B), sharp Frechet bounds max(0,p+t-1)<=q<=min(p,t). Product p*t needs independence; parent q=p*P(B|T) is exact when timeliness is conditional. For N detections with identity indicator T known and true offset O in [Olo,Ohi], qL=sum(T*1[C<Olo])/N, qU=sum(T*1[C<Ohi])/N for strict pre-offset eligibility. C before lower endpoint is definitely timely, C at or beyond upper endpoint definitely late; intermediate ambiguous. With arbitrary offsets inside each interval and no shared constraints, sharp. Uncertain identity must also be bounded; do not substitute consensus as truth.",
+    "falsification": "prospective timestamps plus held-out blinded adjudication, check true-event identity and reference interval coverage on independent modality where feasible; report joint contingency table and subject-cluster uncertainty; if observed q outside bounds, assumptions or denominator fail",
+    "limits": "No real joint opportunity estimate from Table 2 median latency and FDR; median alone lacks paired residual event durations. Sleep data cannot calibrate awake voluntary control. No causal inference from correlation.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "source": "Kulkarni Table 2 published subject summaries, not raw EEG",
+      "code": "const L=[250.85,250.16,286.44,215.09,269.76,262.96,355.86,342.94,238.9,273.01,227.11,179.2,333.87,207.54,223.6,47.91,58.425,118.88,114.9], F=[0.0566,0.1088,0.0572,0.2682,0.1418,0.1904,0.0601,0.0096,0.2215,0.1681,0.3486,0.4145,0.1761,0.2721,0.3601,0.7752,0.7519,0.8102,0.6157], S=[0.8739,0.927,0.7142,0.9353,0.7153,0.89,0.7882,0.7355,0.954,0.8854,0.9711,0.9774,0.9087,0.9444,0.9604,0.9605,0.9974,0.9897,0.9845], G=L.map((_,i)=>Math.floor(i/4)+1);\nfunction stats(ids){let a=ids.map(i=>L[i]),b=ids.map(i=>F[i]);function rank(v){return v.map(x=>1+v.filter(y=>y<x).length)}let ra=rank(a),rb=rank(b),n=a.length;return {n,rho:1-6*ra.reduce((s,x,i)=>s+(x-rb[i])**2,0)/(n*(n*n-1)),latency_mean_ms:a.reduce((s,x)=>s+x,0)/n,mean_fdr:b.reduce((s,x)=>s+x,0)/n,mean_sensitivity:ids.reduce((s,i)=>s+S[i],0)/n}}\nconst ids=L.map((_,i)=>i); console.log(JSON.stringify({all:stats(ids),fast_lt_150ms:stats(ids.filter(i=>L[i]<150)),other:stats(ids.filter(i=>L[i]>=150)),leave_one_fold_out:[1,2,3,4,5].map(g=>({excluded:g,...stats(ids.filter(i=>G[i]!==g))})),reference_change_ms:340-205,relative_to_340:135/340},null,2));",
+      "output": {
+        "all": {
+          "n": 19,
+          "rho": -0.8912280701754387,
+          "latency_mean_ms": 224.07394736842105,
+          "mean_fdr": 0.30561578947368423,
+          "mean_sensitivity": 0.900678947368421
+        },
+        "fast_lt_150ms": {
+          "n": 4,
+          "rho": 0.19999999999999996,
+          "latency_mean_ms": 85.02875,
+          "mean_fdr": 0.73825,
+          "mean_sensitivity": 0.983025
+        },
+        "other": {
+          "n": 15,
+          "rho": -0.8,
+          "latency_mean_ms": 261.1526666666667,
+          "mean_fdr": 0.19024666666666665,
+          "mean_sensitivity": 0.8787199999999998
+        },
+        "leave_one_fold_out": [
+          {
+            "excluded": 1,
+            "n": 15,
+            "rho": -0.95,
+            "latency_mean_ms": 216.99099999999999,
+            "mean_fdr": 0.3543933333333334,
+            "mean_sensitivity": 0.9108333333333334
+          },
+          {
+            "excluded": 2,
+            "n": 15,
+            "rho": -0.8964285714285714,
+            "latency_mean_ms": 201.72566666666668,
+            "mean_fdr": 0.36032,
+            "mean_sensitivity": 0.9322600000000001
+          },
+          {
+            "excluded": 3,
+            "n": 15,
+            "rho": -0.8500000000000001,
+            "latency_mean_ms": 222.61233333333337,
+            "mean_fdr": 0.31026666666666664,
+            "mean_sensitivity": 0.8883333333333333
+          },
+          {
+            "excluded": 4,
+            "n": 15,
+            "rho": -0.8821428571428571,
+            "latency_mean_ms": 229.63233333333338,
+            "mean_fdr": 0.28154666666666667,
+            "mean_sensitivity": 0.8892599999999999
+          },
+          {
+            "excluded": 5,
+            "n": 16,
+            "rho": -0.8352941176470587,
+            "latency_mean_ms": 247.825,
+            "mean_fdr": 0.22680625,
+            "mean_sensitivity": 0.8838312499999998
+          }
+        ],
+        "reference_change_ms": 135,
+        "relative_to_340": 0.39705882352941174
+      },
+      "raw_human_data": false,
+      "aggregate_reanalysis": true,
+      "synthetic": false
+    }
+  },
+  "control_axes": {
+    "observability": "EEG proxy and expert-reference agreement, not latent ground truth",
+    "modulation": "external auditory actuation only",
+    "causal_effect": "within-person sham comparison external sound; offset algorithm dependent",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "sleep benchmark only, cannot transport to awake voluntary control"
+  },
+  "red_team": [
+    "FDR is false discovery proportion against reference, not false-positive rate conditional on absence",
+    "fast subgroup chosen descriptively after viewing data; no inferential p value; folds correlated",
+    "reference changes may change matched event sets as well as onset timestamp",
+    "published results subject to selection and publication bias; no quantitative bias assessment",
+    "common arousal, detector error, latent event identity remain unresolved",
+    "DREAMS expert annotation truncation invalidates naive full-record count comparison",
+    "no personal or clinical intervention instructions"
+  ],
+  "negative_null_findings": [
+    "No raw EEG or independent ground-truth labels processed; access restrictions recorded",
+    "No validated joint detector error and timing estimate for voluntary task",
+    "No new evidence of selective voluntary offset, bidirectionality, durable feedback-free control or molecular access",
+    "No additional sigma response to stimulation of evoked spindle reported by Jourde"
+  ],
+  "next_frontier": "F05k",
+  "next_question": "Can held-out dual-rater event timestamps and logged detector outputs establish joint true-and-timely bounds, including reference uncertainty, then test their transport to awake voluntary tasks? Prioritize accessible event-level paired annotations and real timestamps; no new synthetic sweeps until attempted.",
+  "decisions": [
+    "Use sleep spindle research as calibration comparator, not evidence of conscious control.",
+    "Use published MASS subject-level table after direct raw-file access failed.",
+    "Use exploratory 150 ms cutoff only to describe observed heterogeneity; no clinical threshold."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261207T051121Z-BKM-074.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_other_changes": true
+  }
+}
