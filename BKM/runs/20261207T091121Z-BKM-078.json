@@ -1,0 +1,621 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-078",
+  "scheduled_slot_utc": "2026-12-07T09:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-077",
+    "last_path": "BKM/runs/20261207T081121Z-BKM-077.json",
+    "last_commit": "bd599361d4914b61416f7cce281d5b32375e8da1",
+    "checkpoint_blob": "93b2d414c473c9fbf9c6a0d60e998a5bf1a27aad"
+  },
+  "frontier": "F05n",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.1016/j.jneumeth.2021.109288",
+      "pmid": "34274403",
+      "date": "2021-07-16",
+      "citation": "Bruegger & Abegg, J Neurosci Methods",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34274403/",
+      "access": "indexed abstract",
+      "type": "prospective phase-locked visual stimulus study and simulation",
+      "species": "human and synthetic",
+      "n": 10,
+      "comparator": "published autoregressive algorithm",
+      "measurement": "inter-trial phase coherence, phase offset, circular SD, latency",
+      "units": "ITPC unitless",
+      "effect": {
+        "ITPC": 0.39,
+        "synthetic_SNR_dB": "below -20 reported"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "externally timed stimuli, not intentional neural control",
+        "abstract does not give group-level uncertainty or all-attempt denominator"
+      ],
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "id": "S2",
+      "doi": "10.1016/j.expneurol.2021.113869",
+      "pmid": "34563510",
+      "date": "2021-09-23",
+      "citation": "Busch et al., Exp Neurol (2022 issue)",
+      "url": "https://pub.dzne.de/record/162635/",
+      "access": "indexed abstract and institutional bibliographic record",
+      "type": "replayed human LFP algorithm comparison",
+      "species": "human",
+      "n": null,
+      "comparator": "causal Hilbert modification",
+      "measurement": "phase and amplitude agreement with offline proxy",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "offline phase not independent ground truth",
+        "sample and numerical accuracy not available in accessed abstract"
+      ],
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "id": "S3",
+      "doi": "10.1088/1741-2552/ae10e1",
+      "pmid": "41061717",
+      "date": "2025-10-24",
+      "citation": "Liufu et al., J Neural Eng",
+      "url": "https://doi.org/10.1088/1741-2552/ae10e1",
+      "access": "indexed publisher methods/results and abstract; direct PMC challenge",
+      "type": "retrospective algorithm comparison plus in vivo validation",
+      "species": "human and rat",
+      "n": {
+        "human_EEG": 40,
+        "human_tremor": 11,
+        "rat_LFP": 11,
+        "real_time_rat": 2
+      },
+      "comparator": "ecHT, HT, PM; varied input window",
+      "measurement": "algorithm output accuracy, precision, phase variability",
+      "units": "R squared unitless; window ms",
+      "effect": {
+        "mean_R2_SNR": 0.42,
+        "mean_R2_amplitude_frequency_variability": 0.5,
+        "rat_one_cycle_ms": 150,
+        "rat_1_5_cycle_accuracy": "about half of one-cycle accuracy"
+      },
+      "uncertainty": {
+        "real_time_accuracy_prediction_R2": 0.95,
+        "p": 9.97e-41,
+        "CI": null
+      },
+      "confounders": [
+        "two rats in real-time validation; repeated outputs not independent animals",
+        "different algorithms and tolerance than local benchmark (45 degrees total width)",
+        "offline reference proxy",
+        "data on reasonable request; raw files not acquired"
+      ],
+      "related_preprint": {
+        "doi": "10.1101/2024.08.24.609522",
+        "pmid": "39253473",
+        "counted": false
+      },
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "id": "S4",
+      "doi": "10.1523/ENEURO.0507-22.2023",
+      "pmid": "37833061",
+      "date": "2023-11-03",
+      "citation": "Wodeyar et al., eNeuro",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10626504/",
+      "access": "indexed published abstract and indexed preprint methods/results",
+      "type": "simulation with example in vivo applications",
+      "species": "synthetic and in vivo (sample not extracted)",
+      "n": null,
+      "comparator": "Hilbert, state-space, Poincare phase definitions",
+      "measurement": "cross-method phase consistency and uncertainty",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "phase definitions differ by generative model",
+        "agreement not true-phase validation",
+        "same group as previously archived SSPE paper"
+      ],
+      "related_preprint": {
+        "doi": "10.1101/2023.01.05.522914",
+        "pmid": "37693592",
+        "counted": false
+      },
+      "new_doi": true,
+      "new_pmid": true
+    }
+  ],
+  "new_evidence": [
+    "Four distinct publication records; not four independent biological intervention replications.",
+    "S3 shows frequency/amplitude variability and window size affect phase estimation; S4 shows model-dependent phase ambiguity.",
+    "Pinned reused n=1 human EEG background with injected known phase: comparison across fixed, drifting, mixed and dropout/restart targets on identical opportunity grids."
+  ],
+  "data_access": {
+    "dataset": "UCI EEG Eye State",
+    "doi": "10.24432/C57G7J",
+    "url": "https://archive.ics.uci.edu/dataset/264/eeg%2Beye%2Bstate",
+    "mirror": "https://github.com/datasets/eeg-eye-state/blob/main/data/eeg-eye-state.csv",
+    "blob_sha": "851ca44288d0064a103d37726602a298ed69600e",
+    "license": "CC BY 4.0 per UCI",
+    "n": 1,
+    "rows": 14980,
+    "channels": [
+      "O1",
+      "O2"
+    ],
+    "raw_human_reused": true,
+    "actual_trigger_logs": false,
+    "new_multisubject_data": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "x",
+        "type": "latent_target_state"
+      },
+      {
+        "id": "z",
+        "type": "confounding_oscillator"
+      },
+      {
+        "id": "y",
+        "type": "measurement"
+      },
+      {
+        "id": "est",
+        "type": "causal_estimate"
+      }
+    ],
+    "edges": [
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "model",
+        "condition": "target present"
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "S4 and simulation",
+        "condition": "mixed oscillators"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "mixed",
+        "evidence": "synthetic drift/reset model",
+        "condition": "unobserved innovations"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "EEG background",
+        "condition": "measurement nuisance"
+      },
+      {
+        "from": "y",
+        "to": "est",
+        "sign": "mixed",
+        "evidence": "S1-S4 and replay",
+        "condition": "past samples only"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": null,
+        "evidence": "not tested"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothetical"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y=H(x)+epsilon; H(x)=A cos(phi)+C cos(psi); EEG background used as epsilon",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); between jumps dphi/dt=2pi f(t)+B_phi u+C_phi v+w_phi; dA/dt=F_A(x,u,v,w); jump at restart phi~Uniform(0,2pi); hybrid rather than globally smooth",
+    "u": "intent",
+    "v": "external feedback",
+    "w": "unobserved resets, drift and nuisance",
+    "unknown": [
+      "B_phi",
+      "C_phi",
+      "human reset law"
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0079",
+    "type": "conditional prediction impossibility bound; elementary conditional probability, no literature novelty claim",
+    "assumptions": [
+      "causal estimate measurable with respect to history at t",
+      "at target time t+L, active phase is uniform conditional on history and event R (a post-decision independent phase reset followed by phase evolution not dependent on reset phase)",
+      "angular hit tolerance tau in [0,pi]",
+      "no observations after t used"
+    ],
+    "derivation": "On R, P(hit|history,R)=2tau/(2pi)=tau/pi for any point estimate. For q=P(R|active at execution), P(hit|active)<=1-q(1-tau/pi). If a=P(active), P(active and hit)<=a[1-q(1-tau/pi)]. No estimator complexity can exceed this bound under these assumptions. If abstention is allowed, all-opportunity success cannot increase simply by abstaining; false-address loss may decrease.",
+    "falsification": "On independent held-out reset events, test conditional uniformity and history dependence; an informative restart phase, post-decision observation, or intervention that changes restart law invalidates the bound for that system. A finite sample can exceed the expectation bound by chance.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function benchmark(csv){\nconst rows=csv.trim().split(/\\r?\\n/).slice(1).map(s=>s.split(\",\").map(Number)),N=rows.length,split=N>>1,fs=128,w=2*Math.PI*10/fs,tau=Math.PI/4;\nif(N!==14980||rows.some(r=>r.length!==15||r.some(x=>!Number.isFinite(x))))throw Error(\"bad rows\");\nconst med=x=>{let a=x.slice().sort((a,b)=>a-b),k=a.length>>1;return a.length%2?a[k]:(a[k-1]+a[k])/2};\nconst distance=(a,b)=>Math.abs(Math.atan2(Math.sin(a-b),Math.cos(a-b)));\nfunction rng(seed){let z=seed>>>0;return()=>{z=(Math.imul(1664525,z)+1013904223)>>>0;return (z+.5)/4294967296}}\nfunction projection(x,t,n,f){let m=0,re=0,im=0,om=2*Math.PI*f/fs;for(let k=1-n;k<=0;k++)m+=x[t+k];m/=n;for(let k=1-n;k<=0;k++){let a=x[t+k]-m;re+=a*Math.cos(om*k);im-=a*Math.sin(om*k)}return [Math.atan2(im,re),re*re+im*im]}\nfunction kalman(x){let a=0,b=0,P=1,Q=0,R=1,out=[];let c=.98*Math.cos(w),s=.98*Math.sin(w);for(let y of x){let aa=c*a-s*b,bb=s*a+c*b,pp=c*c*P-2*c*s*Q+s*s*R+.02,qq=c*s*(P-R)+(c*c-s*s)*Q,rr=s*s*P+2*c*s*Q+c*c*R+.02;let k=pp/(pp+.5),j=qq/(pp+.5),e=y-aa;a=aa+k*e;b=bb+j*e;P=pp*(1-k);Q=qq*(1-k);R=rr-j*qq;out.push(Math.atan2(b,a))}return out}\nlet out={};\nfor(let ch of [6,7]){\nlet a=rows.map(r=>r[ch]),m=med(a.slice(0,split)),sc=Math.max(1e-9,1.4826*med(a.slice(0,split).map(v=>Math.abs(v-m)))),bg=a.map(v=>Math.max(-8,Math.min(8,(v-m)/sc)));\nfor(let scenario of [\"fixed\",\"drift\",\"mixed\",\"dropout\"])for(let seed of [11,23,47,89]){\nlet random=rng(seed),p=2*Math.PI*random(),other=2*Math.PI*random(),truth=[],active=[],reset=[],y=[];\nfor(let i=0;i<N;i++){let f=scenario===\"fixed\"?10:10+2*Math.sin(2*Math.PI*i/(fs*3));p+=2*Math.PI*f/fs;let re=scenario===\"dropout\"&&i%256===64;if(re)p=2*Math.PI*random();let on=scenario!==\"dropout\"||i%256>=64;truth.push(p);active.push(on);reset.push(re);y.push(bg[i]+(on?Math.cos(p):0)+([\"mixed\",\"dropout\"].includes(scenario)?.7*Math.cos(2*Math.PI*12*i/fs+other):0))}\nlet kal=kalman(y);\nfor(let t=split+128;t<N-64;t+=8){\nlet long=projection(y,t,128,10),short=projection(y,t,32,10),best=[0,-1,10];for(let f of [8,9,10,11,12]){let q=projection(y,t,64,f);if(q[1]>best[1])best=[q[0],q[1],f]}\nlet preds={fourier128:[long[0],10],fourier32:[short[0],10],bank64:[best[0],best[2]],kalman:[kal[t],10]};\nfor(let h of [0,8]){\nlet key=scenario+\"_h\"+h;if(!out[key])out[key]={n:0,active:0,cross_reset:0,methods:Object.fromEntries(Object.keys(preds).map(k=>[k,{hits:0,reset_hits:0,abs_error_active:0}]))};let o=out[key],j=t+h,on=active[j],cross=on&&reset.slice(t+1,j+1).some(Boolean);o.n++;o.active+=+on;o.cross_reset+=+cross;\nfor(let k of Object.keys(preds)){let [ph,f]=preds[k],e=distance(ph+2*Math.PI*f*h/fs,truth[j]),hit=on&&e<=tau;let z=o.methods[k];z.hits+=+hit;z.reset_hits+=+(cross&&hit);z.abs_error_active+=on?e:0}\n}\n}\n}\n}\nfor(let o of Object.values(out))for(let z of Object.values(o.methods)){z.hit_all=z.hits/o.n;z.hit_active=z.hits/o.active;z.reset_hit=o.cross_reset?z.reset_hits/o.cross_reset:null;z.mean_abs_error_active_deg=z.abs_error_active/o.active*180/Math.PI;delete z.abs_error_active}\nreturn out\n}",
+      "method": "128 Hz assumed; first half median/MAD normalization and clipping ±8; second half t=split+128..N-64 step8; same 4 seeds and 2 channels per scenario; 1 robust-scale injected target, 0.7 scale 12Hz interferer in mixed/dropout; drift 8–12 Hz period 3s, dropout first 64/256 samples and independent pseudo-random phase restart; 0 or 8-sample prediction horizon; no future measurements or oracle gating; all slots denominator; true phase only for injected target; same EEG background repeatedly reused",
+      "results": {
+        "fixed_h0": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 7304,
+              "reset_hits": 0,
+              "hit_all": 1,
+              "hit_active": 1,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 3.86632813724913
+            },
+            "fourier32": {
+              "hits": 7280,
+              "reset_hits": 0,
+              "hit_all": 0.9967141292442497,
+              "hit_active": 0.9967141292442497,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 7.615527325120948
+            },
+            "bank64": {
+              "hits": 7232,
+              "reset_hits": 0,
+              "hit_all": 0.9901423877327492,
+              "hit_active": 0.9901423877327492,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 6.1845373639960375
+            },
+            "kalman": {
+              "hits": 6345,
+              "reset_hits": 0,
+              "hit_all": 0.8687020810514786,
+              "hit_active": 0.8687020810514786,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 23.444278479338863
+            }
+          }
+        },
+        "fixed_h8": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 7304,
+              "reset_hits": 0,
+              "hit_all": 1,
+              "hit_active": 1,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 3.866328137240109
+            },
+            "fourier32": {
+              "hits": 7280,
+              "reset_hits": 0,
+              "hit_all": 0.9967141292442497,
+              "hit_active": 0.9967141292442497,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 7.615527325116862
+            },
+            "bank64": {
+              "hits": 7230,
+              "reset_hits": 0,
+              "hit_all": 0.98986856516977,
+              "hit_active": 0.98986856516977,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 6.381689609335104
+            },
+            "kalman": {
+              "hits": 6345,
+              "reset_hits": 0,
+              "hit_all": 0.8687020810514786,
+              "hit_active": 0.8687020810514786,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 23.4442784793367
+            }
+          }
+        },
+        "drift_h0": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 2225,
+              "reset_hits": 0,
+              "hit_all": 0.3046276013143483,
+              "hit_active": 0.3046276013143483,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 77.2772852597244
+            },
+            "fourier32": {
+              "hits": 2694,
+              "reset_hits": 0,
+              "hit_all": 0.36883899233296824,
+              "hit_active": 0.36883899233296824,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 56.39856077930081
+            },
+            "bank64": {
+              "hits": 5627,
+              "reset_hits": 0,
+              "hit_all": 0.7703997809419496,
+              "hit_active": 0.7703997809419496,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 28.468649510174675
+            },
+            "kalman": {
+              "hits": 5267,
+              "reset_hits": 0,
+              "hit_all": 0.7211117196056955,
+              "hit_active": 0.7211117196056955,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 34.00654568648475
+            }
+          }
+        },
+        "drift_h8": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 1728,
+              "reset_hits": 0,
+              "hit_all": 0.23658269441401972,
+              "hit_active": 0.23658269441401972,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 91.20976617600033
+            },
+            "fourier32": {
+              "hits": 1742,
+              "reset_hits": 0,
+              "hit_all": 0.23849945235487405,
+              "hit_active": 0.23849945235487405,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 84.1670077050111
+            },
+            "bank64": {
+              "hits": 4257,
+              "reset_hits": 0,
+              "hit_all": 0.5828313253012049,
+              "hit_active": 0.5828313253012049,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 43.23504652033888
+            },
+            "kalman": {
+              "hits": 3254,
+              "reset_hits": 0,
+              "hit_all": 0.4455093099671413,
+              "hit_active": 0.4455093099671413,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 55.779775105229724
+            }
+          }
+        },
+        "mixed_h0": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 2225,
+              "reset_hits": 0,
+              "hit_all": 0.3046276013143483,
+              "hit_active": 0.3046276013143483,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 77.27728525972455
+            },
+            "fourier32": {
+              "hits": 2704,
+              "reset_hits": 0,
+              "hit_all": 0.3702081051478642,
+              "hit_active": 0.3702081051478642,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 63.42318852445977
+            },
+            "bank64": {
+              "hits": 4723,
+              "reset_hits": 0,
+              "hit_all": 0.6466319824753559,
+              "hit_active": 0.6466319824753559,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 40.32230531351725
+            },
+            "kalman": {
+              "hits": 3990,
+              "reset_hits": 0,
+              "hit_all": 0.5462760131434831,
+              "hit_active": 0.5462760131434831,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 48.913576386397665
+            }
+          }
+        },
+        "mixed_h8": {
+          "n": 7304,
+          "active": 7304,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 1728,
+              "reset_hits": 0,
+              "hit_all": 0.23658269441401972,
+              "hit_active": 0.23658269441401972,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 91.20976617600047
+            },
+            "fourier32": {
+              "hits": 1712,
+              "reset_hits": 0,
+              "hit_all": 0.2343921139101862,
+              "hit_active": 0.2343921139101862,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 89.30858247012804
+            },
+            "bank64": {
+              "hits": 3779,
+              "reset_hits": 0,
+              "hit_all": 0.5173877327491785,
+              "hit_active": 0.5173877327491785,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 53.22074418505536
+            },
+            "kalman": {
+              "hits": 2883,
+              "reset_hits": 0,
+              "hit_all": 0.39471522453450164,
+              "hit_active": 0.39471522453450164,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 64.9346043229583
+            }
+          }
+        },
+        "dropout_h0": {
+          "n": 7304,
+          "active": 5448,
+          "cross_reset": 0,
+          "methods": {
+            "fourier128": {
+              "hits": 1826,
+              "reset_hits": 0,
+              "hit_all": 0.25,
+              "hit_active": 0.33516886930983847,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 71.72084775823572
+            },
+            "fourier32": {
+              "hits": 2243,
+              "reset_hits": 0,
+              "hit_all": 0.307092004381161,
+              "hit_active": 0.4117107195301028,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 58.40932961349806
+            },
+            "bank64": {
+              "hits": 3233,
+              "reset_hits": 0,
+              "hit_all": 0.4426341730558598,
+              "hit_active": 0.5934287812041116,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 46.26802737842092
+            },
+            "kalman": {
+              "hits": 3319,
+              "reset_hits": 0,
+              "hit_all": 0.45440854326396496,
+              "hit_active": 0.6092143906020558,
+              "reset_hit": null,
+              "mean_abs_error_active_deg": 44.674196357920195
+            }
+          }
+        },
+        "dropout_h8": {
+          "n": 7304,
+          "active": 5448,
+          "cross_reset": 232,
+          "methods": {
+            "fourier128": {
+              "hits": 1425,
+              "reset_hits": 71,
+              "hit_all": 0.1950985761226725,
+              "hit_active": 0.2615638766519824,
+              "reset_hit": 0.30603448275862066,
+              "mean_abs_error_active_deg": 83.24761226764201
+            },
+            "fourier32": {
+              "hits": 1288,
+              "reset_hits": 61,
+              "hit_all": 0.17634173055859803,
+              "hit_active": 0.23641703377386197,
+              "reset_hit": 0.2629310344827586,
+              "mean_abs_error_active_deg": 82.7916929035714
+            },
+            "bank64": {
+              "hits": 2510,
+              "reset_hits": 67,
+              "hit_all": 0.3436473165388828,
+              "hit_active": 0.46071953010279,
+              "reset_hit": 0.28879310344827586,
+              "mean_abs_error_active_deg": 60.92733542887423
+            },
+            "kalman": {
+              "hits": 2218,
+              "reset_hits": 62,
+              "hit_all": 0.30366922234392113,
+              "hit_active": 0.40712187958883994,
+              "reset_hit": 0.2672413793103448,
+              "mean_abs_error_active_deg": 62.01653732848274
+            }
+          }
+        }
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "known injected phase only; latent biological phase unknown",
+    "modulation": "no new intentional modulation",
+    "causal_effect": "not tested",
+    "selective_control": "not demonstrated",
+    "bidirectional_control": "not demonstrated",
+    "retention_without_feedback": "not tested",
+    "generalization": "one reused human background; simulations not independent participants"
+  },
+  "red_team": [
+    "Fixed-frequency injection favors fixed-frequency projection; bank is not optimized or comparable to published SSPE/BTP.",
+    "Synthetic dropout/restart law not a measured biological law.",
+    "Shared EEG background and overlapping windows; no independent-participant inference or confidence intervals.",
+    "The phase of an injected component is not the phase of native neural activity.",
+    "All algorithms always output: inactive slots are false addresses if interpreted as control attempts; no actual actuation.",
+    "Publication bias, SNR, artifacts and shared arousal not independently measured; no personalized or unsafe intervention."
+  ],
+  "negative_null_findings": [
+    "No new direct voluntary phase-control, selective autonomic or molecular control, feedback-free retention or independent human intervention replication.",
+    "No new multisubject EEG or actual trigger logs analyzed.",
+    "S4 phase definitions disagree in uncertain regimes; no uniquely calibrated biological reference."
+  ],
+  "next_frontier": "F05o",
+  "next_question": "Can cue-randomized human neurofeedback with independent physiological readout distinguish learned control gain from decoder observability, without requiring unobservable phase during dropout? Seek public multihuman trial-level sham/transfer data; use the reset bound only when its assumptions are calibrated.",
+  "decisions": [
+    "Test previous F05n with a hybrid replay rather than more stationary toy cases.",
+    "Four algorithms, window sizes, seeds and horizons fixed by analyst for exploratory comparison, not tuned or preregistered.",
+    "Return next to intentional-control causal evidence rather than indefinitely optimizing measurement."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only_run": true,
+    "checkpoint_update": true,
+    "no_main_merge_release": true
+  }
+}
