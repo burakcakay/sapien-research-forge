@@ -1,0 +1,366 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-093",
+  "scheduled_slot_utc": "2026-12-08T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261207T231121Z-BKM-092.json",
+    "commit": "d43e7bb1f6e67067ba5068a1b8a634b5fcf77de4",
+    "checkpoint_blob": "05b59491e19e64ab18ef7ce123fb47bb6fe1f00e"
+  },
+  "frontier": "F06c",
+  "source_ledger": [
+    {
+      "doi": "10.1038/nature09510",
+      "pmid": "20981100",
+      "citation": "Cerf et al., Nature",
+      "date": "2010-10-28",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3010923/",
+      "access": "full text methods/results",
+      "type": "controlled_human_with_replay",
+      "species": "human",
+      "n": 12,
+      "comparator": "replayed prior image trajectories, within-subject",
+      "measurement": "intracranial single/multi-unit spikes in 100-ms bins and decoder task success",
+      "unit": "spike counts; proportion",
+      "effect": {
+        "real_success": 596,
+        "real_trials": 864,
+        "failures": 202,
+        "timeouts": 66,
+        "sham_success_fraction": 0.312,
+        "sham_trials": null,
+        "reported_chi_square": 69.9,
+        "df": 2,
+        "p": "<0.0001",
+        "TDC_mean": 0.44,
+        "TDC_sd": 0.28,
+        "n_units": 72
+      },
+      "uncertainty": "TDC SD reported; clustered subject-level CI for success difference unavailable",
+      "confounders": [
+        "units prescreened for concept response",
+        "real and replay change the neural-to-display mapping itself",
+        "visual reafference",
+        "trial clustering",
+        "no delayed feedback-free neutral condition"
+      ]
+    },
+    {
+      "doi": "10.1093/brain/aww246",
+      "pmid": "27797807",
+      "citation": "Corlier et al., Brain",
+      "date": "2016-10-22",
+      "url": "https://academic.oup.com/brain/article/139/12/3084/2433574",
+      "access": "publisher indexed results and figure legends plus PubMed abstract; not complete methods",
+      "type": "controlled_human_within_session",
+      "species": "human",
+      "n": 6,
+      "comparator": "baseline and within-session temporal trends; independent sham not verified",
+      "measurement": "intracranial gamma 30-80 Hz, relative spectral fraction 1-200 Hz and absolute gamma power",
+      "unit": "spectral fraction; z-score relative to baseline",
+      "effect": {
+        "relative_gamma_significant_increase": 4,
+        "absolute_gamma_significant_increase": 5,
+        "absolute_gamma_significant_decrease": 1,
+        "microelectrode_subjects": 2,
+        "slow_gamma_coupling_increase": 5
+      },
+      "uncertainty": "exact effect magnitudes and intervals unavailable; individual trend tests reported",
+      "confounders": [
+        "relative denominator variation",
+        "other cortical sites co-modulated",
+        "small clinical cohort",
+        "multiple endpoints",
+        "feedback dependence"
+      ]
+    },
+    {
+      "doi": "10.1016/j.clinph.2025.2111490",
+      "pmid": "41453292",
+      "citation": "Matsuhashi et al., Clinical Neurophysiology",
+      "date": "2025-12-22",
+      "issue_date": "2026-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41453292/",
+      "secondary_url": "https://aesnet.org/abstractslisting/optimization-of-memory-neurofeedback-system-utilizing-intracranial-eeg-of-the-hippocampus",
+      "access": "indexed abstract; full text not verified",
+      "type": "controlled_human_pilot",
+      "species": "human",
+      "n": 10,
+      "comparator": "7 targeted feedback; 3 additional random-feedback patients",
+      "measurement": "bilateral intracranial hippocampal theta activity during memory task",
+      "unit": null,
+      "effect": {
+        "targeted_significant_individual_increases": 5,
+        "targeted_n": 7,
+        "random_significant_individual_increases": 0,
+        "random_n": 3,
+        "targeted_mixed_model_p": 0.0032,
+        "contralateral_p": 0.19,
+        "amplitude": null
+      },
+      "uncertainty": "effect size and CI unavailable; p values not direct group or side interaction tests",
+      "confounders": [
+        "clinical laterality and disease",
+        "group randomization not established",
+        "memory encoding",
+        "unequal groups",
+        "possible overlap with earlier pilot not resolved"
+      ]
+    },
+    {
+      "doi": "10.1002/hbm.70611",
+      "pmid": "42458811",
+      "citation": "Syrjanen et al., Human Brain Mapping",
+      "date": "2026-07-15",
+      "issue_date": "2026-08-01",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.70611",
+      "data_url": "https://zenodo.org/records/18266174",
+      "access": "publisher full-text sections including methods/results/discussion; data catalog only",
+      "type": "human_within_subject_feature_comparison",
+      "species": "human",
+      "n": 20,
+      "comparator": "four target-specific sessions within same people; no independent sham contrast used for this extraction",
+      "measurement": "scalp EEG target feature above/below threshold for at least half of session",
+      "unit": "proportion of participants satisfying threshold; dB for spectral changes",
+      "effect": {
+        "theta_up": 0,
+        "alpha_up": 12,
+        "smr_down": 19,
+        "beta_down": 18,
+        "at_least_two": 20,
+        "three": 9,
+        "n": 20
+      },
+      "uncertainty": "author threshold criterion; no population causal CI; computed one-sided exact upper for theta below",
+      "confounders": [
+        "one session per feature",
+        "distinct target directions and thresholds",
+        "strategy and fatigue",
+        "nonselective feedback",
+        "surface EEG not direct firing",
+        "no verified independent EMG calibration or delayed transfer"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_papers": 4,
+    "unique_pmids": 4,
+    "independent_replications_of_same_intervention": 0,
+    "scope": "distinct study records, not four independent replications; earlier Matsuhashi cohort overlap unverified",
+    "existing_seed_context": {
+      "doi": "10.1093/brain/awab370",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719845/",
+      "note": "already in bootstrap; trial terminates on target firing criterion, authors discuss spontaneous successes; not a new DOI"
+    }
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Oxford Academic",
+      "Wiley",
+      "OpenAlex",
+      "AES conference catalog",
+      "Zenodo",
+      "Researchdata.se"
+    ],
+    "raw_human_analysis": false,
+    "artifact_transfer_calibrated": false,
+    "public_candidate": {
+      "doi": "10.5281/zenodo.18266174",
+      "url": "https://zenodo.org/records/18266174",
+      "kind": "processed EEG and code, not a separate intervention; no downloaded signals",
+      "same_study": "10.1002/hbm.70611"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "command"
+      },
+      {
+        "id": "x",
+        "type": "latent neural response"
+      },
+      {
+        "id": "v",
+        "type": "external sensory feedback"
+      },
+      {
+        "id": "y",
+        "type": "recorded neural proxy"
+      },
+      {
+        "id": "w",
+        "type": "uncontrolled inputs"
+      },
+      {
+        "id": "s",
+        "type": "decoder success"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown; may be signed",
+        "evidence": "hypothesis; Cerf concept-based modulation",
+        "conditions": "specified target and task"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+ in calibrated local scalar approximation",
+        "evidence": "intracranial measurement",
+        "conditions": "stable unit/sensor"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "configured",
+        "evidence": "Cerf experimental decoder",
+        "conditions": "real feedback"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "sensory reafference candidate, not estimated",
+        "conditions": "local linear approximation"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "potential arousal and task context",
+        "conditions": "all"
+      },
+      {
+        "from": "y",
+        "to": "s",
+        "sign": "configured",
+        "evidence": "decoder definition",
+        "conditions": "real closed loop"
+      }
+    ]
+  },
+  "model": {
+    "state": "x = neural response deviation (normalized); scalar local approximation",
+    "measurement": "y=H(x)+epsilon, H(x)=x under independent calibration",
+    "dynamics": "dx/dt=-lambda*x+alpha*u+beta*v+w; v=k*x in ideal noiseless feedback; lambda>0; stable iff lambda-beta*k>0",
+    "parameters": "a=alpha/lambda, b=beta/lambda; steady slope c(k)=a/(1-b*k)",
+    "inputs": {
+      "u": "command contrast",
+      "v": "external sensory feedback",
+      "w": "disturbance; zero conditional mean in assumed test"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0094",
+    "type": "analytic conditional identifiability and counterexample; standard linear feedback algebra, not novel universal theorem",
+    "assumptions": [
+      "stable linear scalar plant within same learned state and context",
+      "gain randomized independently of disturbances; no adaptation between gain conditions",
+      "neural response calibrated, fixed-duration uncensored endpoint, steady state",
+      "distinct known gains; nonzero response slope a"
+    ],
+    "derivation": [
+      "At fixed cue u, equilibrium x=(alpha*u+w)/(lambda-beta*k). Thus c(k)=a/(1-b*k).",
+      "At k=1, choose a=1-b with 0<=b<1; all produce c=1 despite open-loop c(0)=a approaching zero.",
+      "For distinct k1,k2, b=(c2-c1)/(k2*c2-k1*c1), a=c1*(1-b*k1); denominator nonzero for a!=0 under stable model.",
+      "Reciprocal c(k)^-1=(1-b*k)/a is affine in k; third independently observed gain provides falsification check."
+    ],
+    "scope": "identifies normalized a,b, not lambda or absolute alpha,beta. Replay must be independent of cue conditional on matched stimuli; measure neural response, not displayed success. Direct means independent of external feedback only, not monosynaptic, cellular, or independent of cognitive strategy.",
+    "test": "pre-register physiological endpoint and fit first two gain slopes, predict third with uncertainty; check stability, neutral baseline, both directions, off-target equivalence, all opportunities, participant-level holdout and delayed no-feedback",
+    "falsifier": "third slope inconsistent with predicted reciprocal relation outside joint measurement/estimation error, or gain-dependent adaptation/nonlinearity; near-zero slopes ill-conditioned",
+    "code_language": "JavaScript",
+    "code": "function calculate(){const c=(n,k)=>{if(k<0||k>n)return 0;let v=1;for(let i=1;i<=k;i++)v=v*(n-i+1)/i;return v};const probs=[2,3,4,5].map(x=>c(7,x)*c(3,5-x)/c(10,5));const fisher=probs.filter(p=>p<=probs[3]+1e-12).reduce((a,b)=>a+b,0);const witnesses=[0,0.5,0.9,0.99].map(b=>{const a=1-b;return {a,b,closed:a/(1-b),open:a,half_gain:a/(1-b*0.5)}});let max_error=0,tested=0;for(let i=1;i<=20;i++)for(let j=-19;j<=19;j++){const a=i/10,b=j/20,k1=0.25,k2=0.75,c1=a/(1-b*k1),c2=a/(1-b*k2);const bh=(c2-c1)/(k2*c2-k1*c1),ah=c1*(1-bh*k1);max_error=Math.max(max_error,Math.abs(ah-a),Math.abs(bh-b));tested++;}return {cerf_success_difference_pp:69-31.2,cerf_real_fraction:596/864,matsuhashi_label_risk_difference:5/7,fisher_two_sided:fisher,hypergeometric:probs,syrjanen_zero_of_20_one_sided_95_upper:1-Math.pow(.05,1/20),witnesses,two_gain_grid:{tested,max_error}};}",
+    "outputs": {
+      "cerf_success_difference_pp": 37.8,
+      "cerf_real_fraction": 0.6898148148148148,
+      "matsuhashi_label_risk_difference": 0.7142857142857143,
+      "fisher_two_sided": 0.16666666666666666,
+      "hypergeometric": [
+        0.08333333333333333,
+        0.4166666666666667,
+        0.4166666666666667,
+        0.08333333333333333
+      ],
+      "syrjanen_zero_of_20_one_sided_95_upper": 0.13910834066826516,
+      "witnesses": [
+        {
+          "a": 1,
+          "b": 0,
+          "closed": 1,
+          "open": 1,
+          "half_gain": 1
+        },
+        {
+          "a": 0.5,
+          "b": 0.5,
+          "closed": 1,
+          "open": 0.5,
+          "half_gain": 0.6666666666666666
+        },
+        {
+          "a": 0.09999999999999998,
+          "b": 0.9,
+          "closed": 1,
+          "open": 0.09999999999999998,
+          "half_gain": 0.18181818181818177
+        },
+        {
+          "a": 0.010000000000000009,
+          "b": 0.99,
+          "closed": 1,
+          "open": 0.010000000000000009,
+          "half_gain": 0.01980198019801982
+        }
+      ],
+      "two_gain_grid": {
+        "tested": 780,
+        "max_error": 8.881784197001252e-16
+      }
+    },
+    "computation_status": "executed; aggregate arithmetic plus synthetic parameter grid; no raw physiological computation"
+  },
+  "control_axes": {
+    "measurability": "intracranial spikes/LFP reduce scalp mixing; calibration still incomplete",
+    "modulation": "task-contingent human evidence for selected units and bands",
+    "causal_effect": "closed-loop task dependence supported, magnitude of feedback-independent neural effect not identified",
+    "selectivity": "limited recorded targets; contralateral null not equivalence",
+    "bidirectionality": "Cerf differential target/distractor responses; independent signed neutral criterion unverified",
+    "retention_without_feedback": "not established",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Cerf replay task output is mechanically decoupled; success-rate difference is not neural effect difference; same effort asserted, not independently established; 864 trials nested in 12 people.",
+    "Patel stopping on target creates endpoint selection; this audit does not invalidate their additional learning analyses.",
+    "Matsuhashi Fisher arithmetic compares significance labels, not physiological amplitudes; assumes exchangeability for inferential reading, not established; no side-by-group contrast or equivalence.",
+    "Syrjanen 0/20 theta threshold failures only under tested single-session protocol, not biological impossibility; binomial upper conditional on iid sampling and exact labels; no raw data processed.",
+    "Small clinical cohorts, selected electrodes, possible publication bias, common arousal and sensory reafference; no calibrated upper bound on unmeasured muscle mixing.",
+    "No clinical or self-experiment guidance; research design only under authorized supervision."
+  ],
+  "negative_null_findings": [
+    "No calibrated EEG muscle transfer bound obtained; pivot to direct recordings as planned.",
+    "No new feedback-free selective bidirectional retained biological control proof.",
+    "Corlier relative gamma increased in 4/6; absolute gamma decreased in one despite broad success elsewhere.",
+    "Syrjanen theta 0/20, even though all meet two other target criteria; spatial and frequency selectivity limited.",
+    "No raw human signal processed; no new independent intervention replication."
+  ],
+  "next_frontier": "F06d",
+  "next_question": "In independent fixed-duration cue-locked neural recordings, estimate physiological response (not decoder success) under two randomized feedback gains and a held-out zero-gain/replay condition; test whether reciprocal gain law survives, and whether target-specific effect transfers with no terminal reward. Examine Syrjanen public processed EEG data for feature specificity, not a gain intervention that it does not contain.",
+  "decisions": [
+    "Pivot to intracranial studies because no independent muscle transfer calibration available; add recent within-subject EEG negative comparator.",
+    "Use normalized steady-state scalar model for falsifiable feedback-path identification; synthetic parameters chosen by analyst.",
+    "Do not count dataset/conference abstract as extra study; do not infer effect sizes from p values."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_separate": true
+  }
+}
