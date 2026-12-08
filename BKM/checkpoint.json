@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-111",
-  "last_path": "BKM/runs/20261208T181121Z-BKM-111.json",
-  "last_commit": "e6f51863c509a2f43dcef4d23f47653e108d43ca",
+  "last_run": "BKM-112",
+  "last_path": "BKM/runs/20261208T191121Z-BKM-112.json",
+  "last_commit": "1c4939ae8dc4f7bac18f38db7882d5a0b14c24d9",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -479,9 +479,14 @@
     "10.3758/bf03193669",
     "10.1038/s41598-021-95833-7",
     "10.7554/eLife.46331",
-    "10.1523/JNEUROSCI.5613-10.2011"
+    "10.1523/JNEUROSCI.5613-10.2011",
+    "10.1523/JNEUROSCI.2551-20.2021",
+    "10.1038/s41562-024-01971-z",
+    "10.1038/s41467-024-48342-w",
+    "10.1016/j.cogpsych.2020.101321",
+    "10.1162/IMAG.a.60"
   ],
-  "next_frontier": "F06v",
+  "next_frontier": "F06w",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -708,7 +713,9 @@
     "F06t BKM-M0111: Bpre=S+Cpre, Bpost=L+Cpost; sharp S interval D±(delta+lambda) if independently bounded decision mismatch and post-cue leakage. Bang n30 aggregate D=-.36 approximate 95% CI [-.5052,-.2148], nuisance budget must be <.2148 to certify negative S at nominal level. No physiological bounds measured; 9261 synthetic constructive cases.",
     "Bang post-cue effect .82 vs .46 pre; d-prime contrast p=.19, non-equivalence; Kloosterman n16 drift bias, Mulder n20 starting point with null drift, Noorbaloochi n13 fast guess better fits under deadline. Public Bang MAT directory (30 files) and MATLAB analysis script verified but raw data not analyzed. Need held-out calibration and competing dynamic models.",
     "F06u BKM-M0112: deterministic time-varying translation x'=x-h, c'=c-h and b'=b-h' preserves first passage time, choice and forced response pathwise. Random response timing cannot separate unrestricted moving boundary center from drift. 10000 discrete paths and 100000 forced readouts, no mismatches; not biological calibration.",
-    "Ratcliff n7 partial vs guess joint fit individual chi-square 3/3/1; Diederich two-stage vs drift deadline failure; Thakur 67+41 pooled fit awareness confounds; Urai six reused datasets; Hanks 2 human/4 macaque. Raw data DNS blocked; no held-out comparison or new physiological access proof. Need independent readout anchor."
+    "Ratcliff n7 partial vs guess joint fit individual chi-square 3/3/1; Diederich two-stage vs drift deadline failure; Thakur 67+41 pooled fit awareness confounds; Urai six reused datasets; Hanks 2 human/4 macaque. Raw data DNS blocked; no held-out comparison or new physiological access proof. Need independent readout anchor.",
+    "F06v BKM-M0113: fixed event kernels with finite supports and full observation identifiable under two distinct RT shifts; matched 56-row synthetic designs rank 16/24 vs 24/24; held-out RMSE .11435 vs .01403 at wider shift. True stopped accumulator min(t,R) also admits onset/response decomposition, so full rank and deconvolution are not biological proof.",
+    "Frömer 2024 overlap alternative and O'Connell 2025 methodological rebuttal both retained. Yau urgency model, Xie intracranial gamma graded, Kohl context uncertainty. Verified public data README; raw human model fit not performed. Need randomized evidence history and variable-duration competing models."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1174,18 +1181,24 @@
     "16773893",
     "34417478",
     "31264959",
-    "21525274"
+    "21525274",
+    "34035140",
+    "39242928",
+    "38773117",
+    "32592971",
+    "40800858"
   ],
-  "next_question": "Can independently calibrated neural readouts anchor accumulator coordinates across payoff and response-signal contexts, and can a held-out intervention discriminate dynamic boundary translation from drift bias? Prioritize open trial-level neural and choice data or registered studies, then assess arousal/motor calibration.",
+  "next_question": "Can externally randomized evidence pulses, with motor mapping reversal and matched response timing, discriminate true evidence integration from event-locked mixture and urgency, using held-out trial-level data? Require an independently calibrated signed neural readout; prioritize OpenNeuro ds002734 and OSF b24dv, and model recovery with variable-duration signals.",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
     "distinct_primary_reports": 4,
+    "methodological_commentaries": 1,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0112",
+    "mathematical_id": "BKM-M0113",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": true,
+    "aggregate_reanalysis": false,
     "synthetic_computation": true
   },
   "seen_other_ids": [
