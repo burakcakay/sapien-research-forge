@@ -1,0 +1,391 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-095",
+  "scheduled_slot_utc": "2026-12-08T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-094",
+    "path": "BKM/runs/20261208T011121Z-BKM-094.json",
+    "commit": "a0986121a49548e48b720ec0774e77b3a6eb76b6",
+    "checkpoint_blob": "fcf3b55ab79782d9ac9c239b0925d53687e96e9b"
+  },
+  "frontier": "F06e",
+  "source_ledger": [
+    {
+      "citation": "Grosselin et al., Scientific Reports",
+      "date": "2021-09-16",
+      "doi": "10.1038/s41598-021-96893-5",
+      "pmid": "34531416",
+      "url": "https://www.nature.com/articles/s41598-021-96893-5",
+      "access": "indexed full-text methods/results and PubMed; direct publisher/PMC open failed",
+      "species": "human",
+      "type": "double-blind randomized sham-controlled",
+      "n": 48,
+      "groups": {
+        "real": 25,
+        "yoked_auditory_sham": 23
+      },
+      "measurement": "EEG individual alpha NF index",
+      "unit": "NF index units per session",
+      "effect": {
+        "real_slope": 0.04,
+        "sham_slope": -0.04,
+        "group_session_F": 5.01,
+        "df": [
+          1,
+          46.049
+        ],
+        "p": 0.03
+      },
+      "uncertainty": {
+        "real_ci": [
+          0.03,
+          0.06
+        ],
+        "sham_ci": [
+          -0.06,
+          -0.02
+        ],
+        "interaction_ci": null
+      },
+      "confounders": [
+        "baseline group difference possible (p=.0789 does not establish equality)",
+        "wearable EEG proxy",
+        "commercial device affiliations",
+        "no independent delayed bidirectional control endpoint verified"
+      ],
+      "finding": "Across 12 weekly sessions, NF index slopes diverged; both groups improved subjective outcomes with no group difference; theta/low beta did not show comparable pattern."
+    },
+    {
+      "citation": "Uslu and Vögele, Frontiers in Human Neuroscience",
+      "date": "2023-01-17",
+      "doi": "10.3389/fnhum.2023.1077039",
+      "pmid": "36733608",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2023.1077039/full",
+      "access": "full text methods/results",
+      "species": "human",
+      "type": "double-blind randomized sham and pacing factorial",
+      "n": 60,
+      "groups": {
+        "real_vs_sham": "randomized",
+        "self_vs_external_pacing": "randomized",
+        "cell_n": null
+      },
+      "measurement": "relative individual upper alpha power, 10-second epochs, normalized to pretraining rest",
+      "unit": "percentage change scale per epoch",
+      "effect": {
+        "feedback_time_interaction": 0.064,
+        "SE": 0.022,
+        "likelihood_ratio": 8.557,
+        "p_upper": 0.01,
+        "real_reported_change_percent": 22.48,
+        "sham_reported_change_percent": 11.02,
+        "resting_model_LR": 12.04,
+        "resting_model_df": 7,
+        "resting_model_p": 0.1
+      },
+      "uncertainty": {
+        "simultaneous_one_sided_95_lower": 0.017
+      },
+      "confounders": [
+        "postassignment learning slope is not randomized",
+        "shared pretraining reference normalization",
+        "epoch dependence modeled with AR(1)",
+        "not a delayed commanded transfer",
+        "other bands not analyzed"
+      ],
+      "finding": "Training slope differs between randomized feedback conditions, but omnibus resting-state model does not outperform intercept-only model. Association of learning slope with rest change is not causal mediation.",
+      "data": "authors state data available; no directly retrieved raw data"
+    },
+    {
+      "citation": "Zhou et al., npj Science of Learning",
+      "date": "2024-04-18",
+      "doi": "10.1038/s41539-024-00242-w",
+      "pmid": "38637595",
+      "url": "https://www.nature.com/articles/s41539-024-00242-w",
+      "access": "indexed full-text methods/results and PubMed; direct publisher/PMC access failed",
+      "species": "human",
+      "type": "single-blind randomized sham-controlled",
+      "n": 40,
+      "groups": {
+        "real": 20,
+        "sham": 20
+      },
+      "measurement": "EEG alpha 8–12 Hz amplitude, within-session block and across-day contrasts",
+      "unit": "partial eta squared dimensionless; amplitude unit not extracted",
+      "effect": {
+        "group_block_F": 3.29,
+        "df": [
+          4,
+          35
+        ],
+        "p": 0.022,
+        "reported_partial_eta2": 0.273,
+        "group_day_F": 0.22,
+        "group_day_p": 0.924
+      },
+      "uncertainty": {
+        "CI": null
+      },
+      "confounders": [
+        "single blinding",
+        "five days not long-term retention",
+        "failure to reject day effect not equivalence",
+        "different cognitive task endpoints"
+      ],
+      "finding": "Within-session differential trajectory but no detected group-by-day interaction; working memory effects task dependent."
+    },
+    {
+      "citation": "Matsuo et al., Brain Sciences",
+      "date": "2026-08-20",
+      "doi": "10.3390/brainsci16080886",
+      "pmid": "42651194",
+      "url": "https://www.mdpi.com/2076-3425/16/8/886",
+      "access": "full text methods/results and PubMed",
+      "species": "human",
+      "type": "exploratory sex-stratified randomized pilot",
+      "n": 15,
+      "groups": {
+        "intervention": 7,
+        "control": 8
+      },
+      "measurement": "single-channel Fp2 EEG alpha power and alpha/beta ratio pre-post Stroop",
+      "unit": "power in microvolt squared before log/calibration transformation; ratio as authors defined; r dimensionless",
+      "effect": {
+        "task1_alpha_r": 0.72,
+        "task1_alpha_p": 0.01,
+        "task1_alpha_adjusted_p": 0.07,
+        "task1_ratio_r": 0.78,
+        "task1_ratio_adjusted_p": 0.02,
+        "task1_post_artifact_rejection_r": 0.66,
+        "task1_post_artifact_rejection_p": 0.01
+      },
+      "uncertainty": {
+        "CI": null
+      },
+      "confounders": [
+        "no matched sham verified",
+        "small convenience sample",
+        "differential artifact exclusion",
+        "no formal task-by-treatment interaction",
+        "ratio can change via denominator"
+      ],
+      "finding": "Alpha alone loses significance after multiplicity correction; ratio remains significant only in easier task, with no detected behavioral difference."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1038/s41598-021-96893-5",
+      "evidence": "double-blind randomized sham-controlled",
+      "claim": "Across 12 weekly sessions, NF index slopes diverged; both groups improved subjective outcomes with no group difference; theta/low beta did not show comparable pattern."
+    },
+    {
+      "doi": "10.3389/fnhum.2023.1077039",
+      "evidence": "double-blind randomized sham and pacing factorial",
+      "claim": "Training slope differs between randomized feedback conditions, but omnibus resting-state model does not outperform intercept-only model. Association of learning slope with rest change is not causal mediation."
+    },
+    {
+      "doi": "10.1038/s41539-024-00242-w",
+      "evidence": "single-blind randomized sham-controlled",
+      "claim": "Within-session differential trajectory but no detected group-by-day interaction; working memory effects task dependent."
+    },
+    {
+      "doi": "10.3390/brainsci16080886",
+      "evidence": "exploratory sex-stratified randomized pilot",
+      "claim": "Alpha alone loses significance after multiplicity correction; ratio remains significant only in easier task, with no detected behavioral difference."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC (indexed excerpts; direct access challenged)",
+      "Nature (indexed methods/results)",
+      "Frontiers",
+      "MDPI"
+    ],
+    "raw_human_analysis": false,
+    "excluded_existing_pmids": [
+      "41820645",
+      "42232075",
+      "33166941",
+      "41874341"
+    ],
+    "trial_level_fixed_duration_data_retrieved": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "assignment_z",
+      "intent_u",
+      "feedback_v",
+      "latent_effort_arousal_w",
+      "initial_state_X",
+      "physiological_state_x",
+      "EEG_y",
+      "learning_state_theta"
+    ],
+    "edges": [
+      {
+        "from": "assignment_z",
+        "to": "feedback_v",
+        "sign": "+/conditional",
+        "evidence": "randomized feedback manipulation in Grosselin, Uslu, Zhou"
+      },
+      {
+        "from": "feedback_v",
+        "to": "physiological_state_x",
+        "sign": "context dependent",
+        "evidence": "Uslu training slope interaction; direct pathway not identified"
+      },
+      {
+        "from": "intent_u",
+        "to": "physiological_state_x",
+        "sign": "unknown",
+        "evidence": "hypothesis, not isolated"
+      },
+      {
+        "from": "latent_effort_arousal_w",
+        "to": "physiological_state_x",
+        "sign": "unknown",
+        "evidence": "alternative mechanism"
+      },
+      {
+        "from": "initial_state_X",
+        "to": "physiological_state_x",
+        "sign": "+ under scalar retention model",
+        "evidence": "model only"
+      },
+      {
+        "from": "physiological_state_x",
+        "to": "EEG_y",
+        "sign": "measurement-dependent",
+        "evidence": "EEG proxy, source mixing"
+      },
+      {
+        "from": "feedback_v",
+        "to": "learning_state_theta",
+        "sign": "unknown",
+        "evidence": "hypothesis; no structural identification"
+      }
+    ]
+  },
+  "model": {
+    "state": "x scalar physiological deviation from fixed reference; theta slow learning state",
+    "measurement": "y=H(x)+epsilon; illustrative H(x)=x in calibrated units",
+    "dynamics": "dx/dt=-lambda_z*x + alpha*u + beta*v + w; under fixed policy and context effective dx/dt=-lambda_z*(x-q_z), lambda_z>0; dtheta/dt unknown",
+    "input_roles": {
+      "u": "volitional command/strategy",
+      "v": "external feedback",
+      "w": "disturbances, arousal and unmeasured strategy"
+    },
+    "limitations": "effective equilibrium and rate describe the context, not anatomical pathways; feedback-free retention requires separate v=0 assessment"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0096",
+    "type": "analytic conditional identification using replicate measurement instrumental-variable covariance; known errors-in-variables and first-order dynamics, BKM application, not new general theorem",
+    "assumptions": [
+      "randomized assignment z after replicate baseline W1=X+e1,W2=X+e2; same underlying initial state, nonzero Var(X|z)",
+      "errors mean zero and mutually uncorrelated and uncorrelated with X and terminal residual; no condition-dependent measurement gain",
+      "fixed evaluation T, homogeneous affine conditional mean Y=A_z+B_z X+noise; physical interpretation requires stationary first-order relaxation and fixed effective policy"
+    ],
+    "derivation": [
+      "Cov(Y,W1|z)=B_z Var(X|z); Cov(W2,W1|z)=Var(X|z); B_z is their ratio.",
+      "A_z=E[Y|z]-B_z E[W1|z]. For scalar stable first-order dynamics B_z=exp(-lambda_z T), A_z=(1-B_z)q_z. Thus q_z=A_z/(1-B_z), lambda_z=-log(B_z)/T, if 0<B_z<1.",
+      "Different retention coefficients and equilibria can yield identical mean endpoint. A baseline-dependent input or changing policy can mimic both, so the interpretation is effective, not structural.",
+      "If B_z near one, q_z unstable: errors in A amplified by 1/(1-B_z); report A,B directly if weak identification. If feedback-off context differs, no inference to persistence."
+    ],
+    "code_language": "JavaScript",
+    "code": "function calculate(){\n const cov=(rows,a,b)=>{let ma=rows.reduce((s,r)=>s+r[a],0)/rows.length,mb=rows.reduce((s,r)=>s+r[b],0)/rows.length;return rows.reduce((s,r)=>s+(r[a]-ma)*(r[b]-mb),0)/rows.length};\n return [{name:\"control\",B:.5,q:0},{name:\"retention\",B:.8,q:0},{name:\"shift\",B:.5,q:1.2}].map(({name,B,q})=>{\n let rows=[];for(let x of [1,3])for(let e1 of [-1,1])for(let e2 of [-1,1])for(let e3 of [-.5,.5])rows.push({w1:x+e1,w2:x+e2,y:B*x+(1-B)*q+e3});\n let slope=cov(rows,\"y\",\"w1\")/cov(rows,\"w2\",\"w1\"),naive=cov(rows,\"y\",\"w1\")/cov(rows,\"w1\",\"w1\"),my=rows.reduce((s,r)=>s+r.y,0)/rows.length,mw=rows.reduce((s,r)=>s+r.w1,0)/rows.length;\n return {name,B,q,rows:rows.length,mean_y:my,naive_slope:naive,identified_B:slope,identified_q:(my-slope*mw)/(1-slope),rate_per_normalized_T:-Math.log(slope),cross_cov:cov(rows,\"w2\",\"w1\")};\n })\n}",
+    "outputs": [
+      {
+        "name": "control",
+        "B": 0.5,
+        "q": 0,
+        "rows": 16,
+        "mean_y": 1,
+        "naive_slope": 0.25,
+        "identified_B": 0.5,
+        "identified_q": 0,
+        "rate_per_normalized_T": 0.6931471805599453,
+        "cross_cov": 1
+      },
+      {
+        "name": "retention",
+        "B": 0.8,
+        "q": 0,
+        "rows": 16,
+        "mean_y": 1.5999999999999996,
+        "naive_slope": 0.4000000000000001,
+        "identified_B": 0.8000000000000002,
+        "identified_q": -3.3306690738754724e-15,
+        "rate_per_normalized_T": 0.22314355131420957,
+        "cross_cov": 1
+      },
+      {
+        "name": "shift",
+        "B": 0.5,
+        "q": 1.2,
+        "rows": 16,
+        "mean_y": 1.6000000000000003,
+        "naive_slope": 0.25000000000000006,
+        "identified_B": 0.5000000000000001,
+        "identified_q": 1.2000000000000004,
+        "rate_per_normalized_T": 0.6931471805599451,
+        "cross_cov": 1
+      }
+    ],
+    "aggregate_arithmetic": {
+      "uslu_reported_change_difference_pp": 11.46,
+      "uslu_nominal_normal_ci": [
+        0.020880000000000003,
+        0.10711999999999999
+      ],
+      "grosselin_rounded_slope_difference": 0.08,
+      "zhou_block_eta2_from_F": 0.2732558139534884,
+      "zhou_day_eta2_from_F": 0.024526198439241916
+    },
+    "computation_status": "executed finite weighted equally probable support enumeration and published aggregate arithmetic; no human raw data",
+    "test": "Randomize contingency, obtain repeated preassignment baseline within stationarity window, use fixed-duration physiological outcome not decoder, estimate B and A with participant-level uncertainty and independent held-out replication; compare with third timepoint or multiple T for exponential consistency. For delayed transfer repeat in v=0 context with neutral and signed commands.",
+    "falsifier": "If calibrated B outside (0,1), exponential time relation fails, or replicate residuals correlate, scalar stationary interpretation fails; independent condition-specific baseline-dependent strategy defeats direct pathway interpretation."
+  },
+  "control_axes": {
+    "measurability": "EEG proxies only",
+    "modulation": "randomized training trajectory differences supported in some protocols",
+    "causal_effect": "assignment effect on measured training trajectory, not neural pathway",
+    "selectivity": "Grosselin band specificity conditional; not independent cellular control",
+    "bidirectionality": "not tested",
+    "retention_without_feedback": "not demonstrated; Uslu resting omnibus null and Zhou across-day null",
+    "generalization": "task-dependent and not established"
+  },
+  "red_team": [
+    "no proof of full biological admin",
+    "new papers distinct DOI/PMID and author cohorts; not identical intervention replications",
+    "post-treatment moderator confounding and shared reference",
+    "null tests not equivalence; no pooling unlike outcomes",
+    "relative spectral measures and ratio denominators may obscure absolute target",
+    "differential artifact exclusion, fatigue/arousal, publication bias and small samples",
+    "no self-experiment or clinical advice; only supervised research design"
+  ],
+  "negative_null_findings": [
+    "Zhou group-day p=.924 despite group-block p=.022",
+    "Uslu resting-state omnibus p=.10, no direct delayed commanded response",
+    "Matsuo absolute alpha adjusted p=.07, no behavioral difference; task interaction not tested",
+    "no public trial-level raw physiological gain data processed; independent baseline calibration not achieved"
+  ],
+  "next_frontier": "F06f",
+  "next_question": "Can a public, repeated-measure human dataset with calibrated preassignment replicate baselines and fixed-duration trajectories support participant-level estimation of A,B with uncertainty? If unavailable, leave alpha synthesis and examine independently measured disturbance recovery in non-EEG biofeedback, distinguishing return-rate from target shift; no synthetic-only loop.",
+  "decisions": [
+    "use four distinct human studies with positive and null findings, not count already seen 2026 alpha studies",
+    "choose effective scalar relaxation and replicate baseline IV as testable separation of retention and target shift",
+    "no meta-analysis across incompatible endpoints; no intervention recommendations"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "allowed_paths": [
+      "BKM/runs/20261208T021121Z-BKM-095.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
