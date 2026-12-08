@@ -1,0 +1,32 @@
+{
+  "round": "R003",
+  "entries": [
+    {
+      "id": "OBSERVED_VS_POSITIVE_GRAPH",
+      "status": "REFUTED",
+      "record": "statistics_agent/compactness_audit_results.json"
+    },
+    {
+      "id": "ONE_UNBOUNDED_GAIN",
+      "status": "REFUTED",
+      "record": "statistics_agent/compactness_audit_results.json"
+    },
+    {
+      "id": "OBSERVED_FIT_IMPLIES_LATENT_UNIQUENESS",
+      "status": "REFUTED",
+      "record": "statistics_agent/compactness_audit_results.json"
+    },
+    {
+      "id": "STRICT_SUBLEVEL_COMPACT",
+      "status": "REFUTED",
+      "record": "statistics_agent/compactness_audit_results.json"
+    },
+    {
+      "id": "BELLMAN_FORD_GAUGE_INCONSISTENCY",
+      "status": "FIXED_AND_EXACTLY_CHECKED",
+      "effect": "Returned rank-zero potential had arbitrary q0 while compact bounds assumed q0=0",
+      "repair": "Normalize q by subtracting q0",
+      "record": "proofs_agent/closure_results.json"
+    }
+  ]
+}

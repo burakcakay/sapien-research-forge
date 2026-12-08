@@ -1,0 +1,43 @@
+{
+  "all_passed": true,
+  "scripts": [
+    {
+      "script": "proofs_agent/closure_certificate_checks.py",
+      "exit_code": 0,
+      "seconds": 0.397387386000446,
+      "log": "verification/proofs_agent__closure_certificate_checks.py.log"
+    },
+    {
+      "script": "statistics_agent/compactness_counterexamples.py",
+      "exit_code": 0,
+      "seconds": 0.38293083899998237,
+      "log": "verification/statistics_agent__compactness_counterexamples.py.log"
+    },
+    {
+      "script": "benchmark_agent/exact_loop_optimizer.py",
+      "exit_code": 0,
+      "seconds": 0.6786245309999686,
+      "log": "verification/benchmark_agent__exact_loop_optimizer.py.log"
+    },
+    {
+      "script": "operators.py",
+      "exit_code": 0,
+      "seconds": 0.26562848499997926,
+      "log": "verification/operators.py.log"
+    },
+    {
+      "script": "plot_nonuniqueness.py",
+      "exit_code": 0,
+      "seconds": 0.46427008599994224,
+      "log": "verification/plot_nonuniqueness.py.log"
+    }
+  ],
+  "wall_seconds": 2.189465304999885,
+  "python": "3.12.16",
+  "gpu_used": false,
+  "rng_used": false,
+  "evidence": "Exact constructed fixtures and analytic proofs; no empirical data",
+  "reference": "Sibling sealed R002/core/certified_poisson.py",
+  "mode": "checkpoint preparation",
+  "output_directory": "/workspace/scratch/d84a1d03fd69/repo/sapien-research-forge/projects/xi-glitch/R003"
+}

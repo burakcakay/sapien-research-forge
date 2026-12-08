@@ -1,8 +1,32 @@
 # Ξ-GLITCH research archive
 
-## Current checkpoint: R002 / v0.3.0
+## Current checkpoint: R003 / v0.4.0
 
-The current research package is [R002](R002/README.md), with the complete
+[R003](R003/README.md) adds the complete [v0.4.0 canon](R003/XI_GLITCH_CANON_v0.4.0.md),
+strong-connectivity conditions for closed observed-channel families, explicit
+compactness bounds, rational strict-separator existence, and attained/unique
+observed count fits with an exact gradient dual. A lower-only feasibility
+operator returns a negative cycle or a rank-zero model. A unique observed fit
+is explicitly shown to permit distinct hidden geometries.
+
+The sealed R003 snapshot has 35 payload files and five successful exact
+computation/diagnostic/plot scripts. All inputs are constructed fixtures;
+no empirical physical findings or global novelty claim is made. The portable
+`exports/XI_GLITCH_R003_v0.4.0_bundle.zip` includes both R002 and R003, because
+the new optimum audit reads the unchanged R002 rational verifier.
+
+```bash
+python sapien-research-forge/projects/xi-glitch/R003/verify_archive.py
+python sapien-research-forge/projects/xi-glitch/R003/run_all.py --output-root /tmp/xi-glitch-r003-reproduction
+```
+
+See [CURRENT_CHECKPOINT.json](CURRENT_CHECKPOINT.json) for manifest hashes and
+the next unresolved full-dual search target. The draft PR remains
+https://github.com/burakcakay/sapien-research-forge/pull/28 .
+
+## Preserved checkpoint: R002 / v0.3.0
+
+The previous research package is [R002](R002/README.md), with the complete
 [v0.3.0 canon](R002/XI_GLITCH_CANON_v0.3.0.md). It adds an exact sparse
 calibration/uncertainty frontier, weak-infeasibility counterexamples and a
 certified sequential Poisson count-to-geometry exclusion operator.

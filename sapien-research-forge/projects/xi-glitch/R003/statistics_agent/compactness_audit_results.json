@@ -1,0 +1,552 @@
+{
+  "status": "VERIFIED_EXACT_SYMBOLIC_COUNTEREXAMPLES_AND_DUAL_IDENTITY",
+  "real_data": false,
+  "seed": null,
+  "positive_support_not_sc": {
+    "observed_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "positive_count_edges": [
+      [
+        0,
+        1
+      ]
+    ],
+    "counts": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        0
+      ]
+    ],
+    "exposures": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ]
+    ],
+    "all_gain_bounds": "0",
+    "reduced_objective": "1+exp(-m)>1; infimum 1 is never attained",
+    "sequence": [
+      {
+        "m": 1,
+        "log_channel": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "1/4",
+            "-1/4"
+          ],
+          [
+            "-1/4",
+            "1/4"
+          ]
+        ],
+        "reduced_objective_exact": "exp(-1) + 1"
+      },
+      {
+        "m": 2,
+        "log_channel": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-2",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "1/2",
+            "-1/2"
+          ],
+          [
+            "-1/2",
+            "1/2"
+          ]
+        ],
+        "reduced_objective_exact": "exp(-2) + 1"
+      },
+      {
+        "m": 10,
+        "log_channel": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-10",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "5/2",
+            "-5/2"
+          ],
+          [
+            "-5/2",
+            "5/2"
+          ]
+        ],
+        "reduced_objective_exact": "exp(-10) + 1"
+      },
+      {
+        "m": 100,
+        "log_channel": [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-100",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "25",
+            "-25"
+          ],
+          [
+            "-25",
+            "25"
+          ]
+        ],
+        "reduced_objective_exact": "exp(-100) + 1"
+      }
+    ]
+  },
+  "one_unbounded_gain": {
+    "positive_count_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        0
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        1
+      ]
+    ],
+    "positive_support_strongly_connected": true,
+    "counts": [
+      [
+        0,
+        1,
+        0
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        0,
+        1,
+        0
+      ]
+    ],
+    "exposures": [
+      [
+        0,
+        1,
+        1
+      ],
+      [
+        1,
+        0,
+        1
+      ],
+      [
+        1,
+        1,
+        0
+      ]
+    ],
+    "gain_upper": [
+      "0",
+      null,
+      "0"
+    ],
+    "reduced_objective": "4+2*exp(-2m)>4; infimum 4 is never attained",
+    "sequence": [
+      {
+        "m": 1,
+        "self_logs": [
+          "0",
+          "1",
+          "0"
+        ],
+        "log_channel": [
+          [
+            "0",
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "-2",
+            "0",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "1",
+            "0",
+            "-1"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "0",
+            "1"
+          ]
+        ],
+        "reduced_objective_exact": "2*exp(-2) + 4"
+      },
+      {
+        "m": 2,
+        "self_logs": [
+          "0",
+          "2",
+          "0"
+        ],
+        "log_channel": [
+          [
+            "0",
+            "0",
+            "-4"
+          ],
+          [
+            "0",
+            "2",
+            "0"
+          ],
+          [
+            "-4",
+            "0",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "2",
+            "0",
+            "-2"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-2",
+            "0",
+            "2"
+          ]
+        ],
+        "reduced_objective_exact": "2*exp(-4) + 4"
+      },
+      {
+        "m": 10,
+        "self_logs": [
+          "0",
+          "10",
+          "0"
+        ],
+        "log_channel": [
+          [
+            "0",
+            "0",
+            "-20"
+          ],
+          [
+            "0",
+            "10",
+            "0"
+          ],
+          [
+            "-20",
+            "0",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "10",
+            "0",
+            "-10"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-10",
+            "0",
+            "10"
+          ]
+        ],
+        "reduced_objective_exact": "2*exp(-20) + 4"
+      },
+      {
+        "m": 100,
+        "self_logs": [
+          "0",
+          "100",
+          "0"
+        ],
+        "log_channel": [
+          [
+            "0",
+            "0",
+            "-200"
+          ],
+          [
+            "0",
+            "100",
+            "0"
+          ],
+          [
+            "-200",
+            "0",
+            "0"
+          ]
+        ],
+        "gram": [
+          [
+            "100",
+            "0",
+            "-100"
+          ],
+          [
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "-100",
+            "0",
+            "100"
+          ]
+        ],
+        "reduced_objective_exact": "2*exp(-200) + 4"
+      }
+    ]
+  },
+  "unique_observed_mle_nonunique_geometry": {
+    "observed_edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        2,
+        0
+      ]
+    ],
+    "counts_and_exposures_per_edge": 1,
+    "self_log_upper": [
+      1,
+      1,
+      1
+    ],
+    "mle_observed_logs": [
+      0,
+      0,
+      0
+    ],
+    "first_squared_distances": [
+      [
+        "0",
+        "2",
+        "2"
+      ],
+      [
+        "2",
+        "0",
+        "2"
+      ],
+      [
+        "2",
+        "2",
+        "0"
+      ]
+    ],
+    "second_squared_distances": [
+      [
+        "0",
+        "5/2",
+        "1"
+      ],
+      [
+        "5/2",
+        "0",
+        "5/2"
+      ],
+      [
+        "1",
+        "5/2",
+        "0"
+      ]
+    ],
+    "first_gram": [
+      [
+        "2/3",
+        "-1/3",
+        "-1/3"
+      ],
+      [
+        "-1/3",
+        "2/3",
+        "-1/3"
+      ],
+      [
+        "-1/3",
+        "-1/3",
+        "2/3"
+      ]
+    ],
+    "second_gram": [
+      [
+        "1/2",
+        "-1/2",
+        "0"
+      ],
+      [
+        "-1/2",
+        "1",
+        "-1/2"
+      ],
+      [
+        "0",
+        "-1/2",
+        "1/2"
+      ]
+    ],
+    "first_full_log_channel": [
+      [
+        "1",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "1"
+      ]
+    ],
+    "second_full_log_channel": [
+      [
+        "1",
+        "0",
+        "1"
+      ],
+      [
+        "-1/2",
+        "1",
+        "0"
+      ],
+      [
+        "0",
+        "-1/2",
+        "1"
+      ]
+    ],
+    "strict_convexity_certificate": "Each observed term exp(ell)-ell has unique minimum at ell=0."
+  },
+  "nonzero_dual_attainment": {
+    "counts_per_direction": 2,
+    "exposure_per_direction": 1,
+    "H": [
+      0,
+      0
+    ],
+    "primal_observed_logs": [
+      0,
+      0
+    ],
+    "gradient_offdiagonal": [
+      -1,
+      -1
+    ],
+    "exact_dual_matrix": [
+      [
+        "1",
+        "-1"
+      ],
+      [
+        "-1",
+        "1"
+      ]
+    ],
+    "primal_optimum": "2 - log(16)",
+    "dual_bound": "2 - 4*log(2)",
+    "gap_exact": "0",
+    "conjugate_domain_slack_per_edge": "1"
+  },
+  "strict_sublevel_noncompact": {
+    "n": 2,
+    "H": [
+      0,
+      0
+    ],
+    "positive_counts_and_exposures_per_direction": 1,
+    "squared_distance_sequence": "t_m=1-1/m, m>=2",
+    "reduced_objective": "F(t)=2*exp(-t/2)+t",
+    "threshold": "b=F(1)",
+    "witness": "F is strictly increasing for t>0; all t_m are in F<b, limit t=1 is excluded.",
+    "closed_sublevels_remain_compact": true
+  },
+  "sympy_version": "1.14.0"
+}
