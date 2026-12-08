@@ -1,0 +1,485 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-097",
+  "scheduled_slot_utc": "2026-12-08T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-096",
+    "last_path": "BKM/runs/20261208T031121Z-BKM-096.json",
+    "last_commit": "bf1e6378afe1dc8fdbbcda9022a143f56272e682",
+    "checkpoint_blob": "64faa490bb3167c9b64522f3f696c731fe4a9331"
+  },
+  "frontier": "F06g",
+  "source_ledger": [
+    {
+      "citation": "Miller et al., Psychoneuroendocrinology 2018",
+      "date": "2017-12-29 online; 2018-04 issue",
+      "doi": "10.1016/j.psyneuen.2017.12.019",
+      "pmid": "29370954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29370954/",
+      "alternate_url": "https://publikationen.sulb.uni-saarland.de/handle/20.500.11880/35147?locale=en",
+      "access": "indexed abstract and university abstract; full text not inspected",
+      "type": "human model-based secondary analysis",
+      "species": "human",
+      "n": 210,
+      "groups": "10 densely sampled Montreal men; 200 sparsely sampled Dresden participants; independent unstressed comparator not reported in abstract",
+      "measurement": "salivary cortisol time series; secretion, elimination, onset delay, unrelated fluctuations",
+      "unit": null,
+      "effect": {
+        "reported_model_R2": 0.99
+      },
+      "uncertainty": null,
+      "confounders": [
+        "model dependence",
+        "sampling density",
+        "possible overlap with earlier archived cohorts not checked",
+        "secretory delay is not specifically saliva transport lag"
+      ],
+      "finding": "Model explicitly separates stress-related secretion and elimination, with delay and unrelated secretion; fit is not proof of unique physiological identification."
+    },
+    {
+      "citation": "Trifonova et al., Psychoneuroendocrinology 2013",
+      "date": "2012-12-14 online; 2013-07 issue",
+      "doi": "10.1016/j.psyneuen.2012.10.016",
+      "pmid": "23246325",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23246325/",
+      "access": "PubMed abstract",
+      "type": "paired observational human validation",
+      "species": "human",
+      "n": 18,
+      "groups": "same healthy men, paired plasma/saliva; no intervention comparator",
+      "measurement": "15-minute paired samples over 8 h, deconvolved secretory peaks",
+      "unit": "minutes, count, correlation",
+      "effect": {
+        "plasma_peaks_mean": 7.8,
+        "saliva_peaks_mean": 7,
+        "plasma_interpeak_min": 59.6,
+        "saliva_interpeak_min": 61,
+        "peak_count_r": 0.83,
+        "peak_count_p_upper": 0.0001,
+        "temporal_concordance": 0.84,
+        "morning_concordance": 0.9,
+        "unmatched_plasma_peaks_mean": 1.3
+      },
+      "uncertainty": {
+        "plasma_peaks_reported_plusminus": 1.5,
+        "saliva_peaks_reported_plusminus": 1.4,
+        "plasma_interpeak_reported_plusminus": 10.5,
+        "saliva_interpeak_reported_plusminus": 11.5,
+        "unmatched_peaks_reported_plusminus": 0.8,
+        "plusminus_type": null
+      },
+      "confounders": [
+        "sampling resolution",
+        "deconvolution model",
+        "morning versus later time",
+        "healthy men only"
+      ],
+      "finding": "Substantial paired concordance but not perfect; 84% peak timing concordance does not establish a fixed saliva delay."
+    },
+    {
+      "citation": "Bae et al., Psychoneuroendocrinology 2019",
+      "date": "2018-10-28 online; 2019-03 issue",
+      "doi": "10.1016/j.psyneuen.2018.10.015",
+      "pmid": "30408721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30408721/",
+      "access": "indexed PubMed abstract only; PDF not analyzed",
+      "type": "controlled human stress comparison, allocation method not verified",
+      "species": "human",
+      "n": 67,
+      "groups": "33 TSST, 34 placebo-TSST, healthy men",
+      "measurement": "14 paired blood/saliva sampling times, hormonal markers, anxiety and HR",
+      "unit": "ROC AUC, Spearman rho",
+      "effect": {
+        "salivary_cortisone_AUC_20min_post": 0.909,
+        "p_upper": 0.0001,
+        "anxiety_rho": 0.477,
+        "anxiety_p": 0.016,
+        "heart_rate_rho": 0.699,
+        "heart_rate_p_upper": 0.0001
+      },
+      "uncertainty": {
+        "AUC_reported_plusminus": 0.044,
+        "plusminus_type": null
+      },
+      "confounders": [
+        "multiple biomarkers and sampling times",
+        "common stress drive",
+        "male-only population",
+        "cortisone is not cortisol"
+      ],
+      "finding": "Cortisone discriminates stress conditions at one time; discrimination is not elimination-rate estimation or intentional control."
+    },
+    {
+      "citation": "Smyth et al., Psychoneuroendocrinology 2013",
+      "date": "2013-01-09 online; 2013-09 issue",
+      "doi": "10.1016/j.psyneuen.2012.12.013",
+      "pmid": "23312064",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23312064/",
+      "access": "indexed PubMed abstract",
+      "type": "human sampling-adherence comparison and intensive time series",
+      "species": "human",
+      "n": null,
+      "groups": "study 1: 50 healthy women four days, adherent vs nonadherent days; study 2: 10 participants two days, overlap not confirmed",
+      "measurement": "awakening cortisol and electronically verified sample times",
+      "unit": "minutes",
+      "effect": {
+        "study1_median_selfreport_awakening_discrepancy_min": 4,
+        "moderate_delay_min": [
+          5,
+          15
+        ],
+        "study2_first_significant_rise_min": 10
+      },
+      "uncertainty": null,
+      "confounders": [
+        "awakening not laboratory stress recovery",
+        "nonrandom adherence",
+        "sex and cohort differences"
+      ],
+      "finding": "Moderate collection timing errors changed estimated magnitude and peak timing; awakening latency cannot be transplanted as a universal plasma-saliva lag."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/j.psyneuen.2017.12.019",
+      "pmid": "29370954",
+      "finding": "Model explicitly separates stress-related secretion and elimination, with delay and unrelated secretion; fit is not proof of unique physiological identification.",
+      "evidence_class": "human model-based secondary analysis"
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2012.10.016",
+      "pmid": "23246325",
+      "finding": "Substantial paired concordance but not perfect; 84% peak timing concordance does not establish a fixed saliva delay.",
+      "evidence_class": "paired observational human validation"
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2018.10.015",
+      "pmid": "30408721",
+      "finding": "Cortisone discriminates stress conditions at one time; discrimination is not elimination-rate estimation or intentional control.",
+      "evidence_class": "controlled human stress comparison, allocation method not verified"
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2012.12.013",
+      "pmid": "23312064",
+      "finding": "Moderate collection timing errors changed estimated magnitude and peak timing; awakening latency cannot be transplanted as a universal plasma-saliva lag.",
+      "evidence_class": "human sampling-adherence comparison and intensive time series"
+    }
+  ],
+  "data_access": {
+    "nian": {
+      "doi": "10.1038/s41597-025-06362-1",
+      "status": "already seen; indexed methods and table 1 re-audited; no new DOI",
+      "url": "https://www.nature.com/articles/s41597-025-06362-1",
+      "data_url": "https://doi.org/10.17605/OSF.IO/JBECX",
+      "attempts": [
+        "web OSF node and API inaccessible",
+        "container curl DNS resolution failed"
+      ],
+      "raw_processed": false,
+      "design": "T1/T2 baseline, T3 immediately post-stress, T4 about 30 min, T5 about 60 min; cognitive filler task ongoing between T3 and T5; assay sensitivity 1.5 nmol/L; published log10 analysis not raw concentration",
+      "audit": {
+        "session_counts": [
+          [
+            36,
+            36
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            54,
+            0
+          ],
+          [
+            41,
+            39
+          ]
+        ],
+        "session_sum": [
+          240,
+          131
+        ],
+        "abstract_counts": [
+          241,
+          130
+        ],
+        "difference": [
+          -1,
+          1
+        ],
+        "matched_session_counts": [
+          131,
+          131
+        ],
+        "stress_only": 109
+      },
+      "consequence": "session counts and abstract allocation differ by one participant; unresolved, neither count silently corrected. Two sessions lack controls, so pooled group comparison confounds session. Three approximate post-stress timepoints do not demonstrate free decay, with T4 planned near peak and cognitive activity ongoing."
+    },
+    "sam": {
+      "doi": "10.34894/SUH5J0",
+      "url": "https://b2find.eudat.eu/dataset/9c0d8e9b-d015-5367-8f12-a1c5ce6b7ab9",
+      "status": "catalog inspected; restrictedAccess, no raw access, not counted as new study",
+      "description": "120 men, actual saliva sampling timestamps, cortisol and sAA CSVs, TSST/placebo; prospective access only"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/behavior"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "stress/circadian/arousal"
+      },
+      {
+        "id": "s",
+        "type": "net_secretion_input"
+      },
+      {
+        "id": "x",
+        "type": "circulating cortisol excess"
+      },
+      {
+        "id": "z",
+        "type": "salivary readout compartment"
+      },
+      {
+        "id": "y",
+        "type": "assay measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "w",
+        "to": "s",
+        "sign": "context dependent",
+        "evidence": "Miller, Bae",
+        "conditions": "stress and background variation"
+      },
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": "hypothesis; not established in this round",
+        "conditions": "needs randomized intentional command"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "if external feedback present"
+      },
+      {
+        "from": "s",
+        "to": "x",
+        "sign": "+",
+        "evidence": "physiological model",
+        "conditions": "linearized local model"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "+",
+        "evidence": "Trifonova paired association; modeled first-order transfer not calibrated",
+        "conditions": "positive gain"
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "+",
+        "evidence": "assay",
+        "conditions": "affine idealization"
+      }
+    ]
+  },
+  "model": {
+    "state": "(x,z)",
+    "dynamics": "dx/dt=-lambda*x+a*f(u,v,w,t); dz/dt=k*(h*x-z)",
+    "measurement": "y=H(x,z)+epsilon=z+b+epsilon",
+    "units": "lambda,k in inverse minutes; example rates synthetic; f dimensionless normalized drive, a unknown input gain",
+    "notes": "deviations around a fixed baseline; model is not a validated physiological saliva compartment; cortisol/cortisone/sAA cannot be equated"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0098",
+    "type": "analytic structural nonidentifiability and conditional resolution; standard transfer-function pole permutation applied to BKM, no originality claim",
+    "assumptions": [
+      "zero initial deviations or known zero-state response",
+      "linear time invariant cascade; positive distinct lambda,k",
+      "unknown positive input gain a; fixed h, unknown actual biological drive scale",
+      "observable noncancelled poles; for cross-group resolution sensor rate k shared, biological rates differ, both modes identified"
+    ],
+    "derivation": "Laplace Y/F=ahk/((s+lambda)(s+k)). Swap lambda and k and set a'=a*k/lambda: identical transfer function for every input and all observation times. Biological half-life changes despite exactly identical measured time series. More samples alone cannot break this symmetry. If two conditions have pole sets {lambda_1,k}, {lambda_2,k}, with all three rates distinct and common k independently justified, singleton intersection identifies k and the remaining poles identify lambda_1, lambda_2. If k is not invariant or poles coincide or cancel, assignment fails. Direct circulating measurement or independent saliva transfer calibration is an alternative. Pure constant time shift of an already single-exponential free decay changes amplitude, not rate; not the same as a dynamic observation compartment or ongoing secretion.",
+    "falsification": "Under shared-k two-mode model, independently estimated pole sets must share a rate within predeclared uncertainty; an independently calibrated transfer rate incompatible with that shared pole rejects the model. Joint plasma/saliva trajectories must predict held-out observations; no proof of control without randomized intent and comparable disturbances. Under zero-state model any claimed identification from saliva-only input-output without gain/label information is refuted by swap.",
+    "code": "function compute(){\nconst sessions=[[36,36],[28,29],[26,27],[55,0],[54,0],[41,39]];\nconst sums=sessions.reduce((a,x)=>[a[0]+x[0],a[1]+x[1]],[0,0]);\nconst lambda=.04,k=.16,a=1,h=1;\nconst impulse=(t,l,m,g)=>g*m*(Math.exp(-l*t)-Math.exp(-m*t))/(m-l);\nconst step=(t,l,m,g)=>g*m*((1-Math.exp(-l*t))/l-(1-Math.exp(-m*t))/m)/(m-l);\nconst times=Array.from({length:301},(_,i)=>i*.5);\nconst maxdiff=(f)=>Math.max(...times.map(t=>Math.abs(f(t,lambda,k,a*h)-f(t,k,lambda,a*h*k/lambda))));\nconst samples=[0,5,10,20,30,60,120].map(t=>({t,model_A:impulse(t,lambda,k,a*h),model_B:impulse(t,k,lambda,a*h*k/lambda)}));\nconst obs1=[.04,.16],obs2=[.07,.16],shared=obs1.filter(x=>obs2.includes(x));\nreturn {nian:{session_counts:sessions,session_sum:sums,abstract_counts:[241,130],difference:sums.map((x,i)=>x-[241,130][i]),matched_session_counts:[131,131],stress_only:109},trifonova:{nonconcordance:1-.84},cascade:{lambda,k,swapped_input_gain:a*k/lambda,half_life_A_min:Math.log(2)/lambda,half_life_B_min:Math.log(2)/k,max_impulse_difference:maxdiff(impulse),max_step_difference:maxdiff(step),samples,shared_pole_example:{obs1,obs2,shared,identified_bio_rates:[.04,.07]}}}\n}",
+    "output": {
+      "nian": {
+        "session_counts": [
+          [
+            36,
+            36
+          ],
+          [
+            28,
+            29
+          ],
+          [
+            26,
+            27
+          ],
+          [
+            55,
+            0
+          ],
+          [
+            54,
+            0
+          ],
+          [
+            41,
+            39
+          ]
+        ],
+        "session_sum": [
+          240,
+          131
+        ],
+        "abstract_counts": [
+          241,
+          130
+        ],
+        "difference": [
+          -1,
+          1
+        ],
+        "matched_session_counts": [
+          131,
+          131
+        ],
+        "stress_only": 109
+      },
+      "trifonova": {
+        "nonconcordance": 0.16000000000000003
+      },
+      "cascade": {
+        "lambda": 0.04,
+        "k": 0.16,
+        "swapped_input_gain": 4,
+        "half_life_A_min": 17.328679513998633,
+        "half_life_B_min": 4.332169878499658,
+        "max_impulse_difference": 0,
+        "max_step_difference": 0,
+        "samples": [
+          {
+            "t": 0,
+            "model_A": 0,
+            "model_B": 0
+          },
+          {
+            "t": 5,
+            "model_A": 0.4925357186143471,
+            "model_B": 0.4925357186143471
+          },
+          {
+            "t": 10,
+            "model_A": 0.6245647040546453,
+            "model_B": 0.6245647040546453
+          },
+          {
+            "t": 20,
+            "model_A": 0.5447556801851405,
+            "model_B": 0.5447556801851405
+          },
+          {
+            "t": 30,
+            "model_A": 0.3906192864842429,
+            "model_B": 0.3906192864842429
+          },
+          {
+            "t": 60,
+            "model_A": 0.12086696607056222,
+            "model_B": 0.12086696607056222
+          },
+          {
+            "t": 120,
+            "model_A": 0.01097298994911771,
+            "model_B": 0.01097298994911771
+          }
+        ],
+        "shared_pole_example": {
+          "obs1": [
+            0.04,
+            0.16
+          ],
+          "obs2": [
+            0.07,
+            0.16
+          ],
+          "shared": [
+            0.16
+          ],
+          "identified_bio_rates": [
+            0.04,
+            0.07
+          ]
+        }
+      }
+    },
+    "empirical_status": "published group counts and concordance arithmetic only; no raw human rate estimated"
+  },
+  "control_axes": {
+    "measurement": "paired human blood/saliva validation, imperfect temporal concordance",
+    "modulation": "stress responses supported; intentional modulation not tested in new studies",
+    "causal_effect": "stress vs placebo evidence for stress perturbation only",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "limited by sex, time, cohort, assay; cross-matrix agreement not control"
+  },
+  "red_team": [
+    "R2 and ROC AUC do not identify physiological poles or causality.",
+    "Unknown ongoing secretion, pulsatility, circadian drift, cognitive filler, assay dynamics and group mean mixtures can violate free-decay assumptions.",
+    "Exact pole symmetry assumes unknown gain, linearity and zero-state conditions; known secretion dose and readout gain may break it.",
+    "No evidence that observation rate is invariant under stress, saliva flow changes or condition; shared-pole solution conditional.",
+    "Sampling adherence results are awakening-specific, not a universal cortisol delay.",
+    "Study cohort overlap with previous archive not independently verified; new bibliographic records are not independent intervention replications.",
+    "Publication bias not quantified; null and adverse results retained.",
+    "No clinical or self-experiment instructions; only analysis of existing observations."
+  ],
+  "negative_null_findings": [
+    "No raw data retrieved; no biological elimination contrast identified.",
+    "Nian reported group allocation inconsistent with per-session counts; cannot resolve from descriptor alone.",
+    "Trifonova 16% nonconcordance by complement of reported 84%; no perfect paired timing.",
+    "Smyth demonstrates sampling timing bias; no universal correction.",
+    "No new voluntary selective, bidirectional, or retained control."
+  ],
+  "next_frontier": "F06h",
+  "next_question": "Can independently paired plasma/ACTH/saliva time series identify the observation pole and distinguish ongoing secretion from elimination, with a held-out condition? Seek unrestricted downloadable matched data or published individual curves; if access fails, pivot to a different physiological system with direct sensor calibration rather than repeat saliva-only fits.",
+  "decisions": [
+    "Chosen a two-compartment structural countermodel instead of fitting unverified Nian curves.",
+    "Four unique research reports; no claim of four independent intervention replications; source dates and unverified quantities retained.",
+    "SAM restricted data not downloaded or counted."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_required": true
+  }
+}
