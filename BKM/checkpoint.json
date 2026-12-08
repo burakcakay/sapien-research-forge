@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-097",
-  "last_path": "BKM/runs/20261208T041121Z-BKM-097.json",
-  "last_commit": "e2395cf8c8fc25caf1cfd0ff2a6dc2edf5d6dc6a",
+  "last_run": "BKM-098",
+  "last_path": "BKM/runs/20261208T051121Z-BKM-098.json",
+  "last_commit": "fabf918ab5f0988625a15c0c664ce52e9142f5ce",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -411,9 +411,12 @@
     "10.1016/j.psyneuen.2017.12.019",
     "10.1016/j.psyneuen.2012.10.016",
     "10.1016/j.psyneuen.2018.10.015",
-    "10.1016/j.psyneuen.2012.12.013"
+    "10.1016/j.psyneuen.2012.12.013",
+    "10.1152/ajpendo.00167.2004",
+    "10.1186/1472-6823-14-91",
+    "10.1210/jc.2015-3694"
   ],
-  "next_frontier": "F06h",
+  "next_frontier": "F06i",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -612,7 +615,9 @@
     "F06f BKM-M0097: equal-window arithmetic mean differences identify scalar decay r under constant affine observation and unforced single-mode dynamics; sharp vertex ratio interval with fixed denominator sign; fourth window falsification. Nonlinear RMSSD and lagged salivary biomarkers do not automatically satisfy model.",
     "Preserve Hunter sAA main p=.03 but time interaction p=.92; partial eta2 .053785 versus .001217; cortisol .31 and stress .24. Plans 75 recovery RMSSD contrast 26.02 ms vs passive, HR .08; Whited n27 recovery null; Mikkelsen between cortisol g=-.05 p=.48; Engert lag association not causality. Nian n371 open descriptor only, no raw file. No new retained selective control or calibrated rate.",
     "F06g BKM-M0098: zero-state two-compartment cortisol/observation cascade has pole-swap symmetry with unknown gain; equal measured trajectories despite fourfold biological half-life. Shared invariant observation pole across conditions could resolve labels only if distinct visible poles and invariance independently justified; no calibration yet.",
-    "Nian 371 descriptor: per-session sums 240 stress/131 control versus abstract 241/130; unresolved. T4 near peak, T3–T5 cognitive filler, two stress-only sessions, nominal not actual timestamps. OSF API inaccessible and DNS failed. SAM timestamped data restricted. Trifonova 84% concordance, Miller modeled secretion and delay, Bae AUC not rate, Smyth timing bias; no raw analysis or new control."
+    "Nian 371 descriptor: per-session sums 240 stress/131 control versus abstract 241/130; unresolved. T4 near peak, T3–T5 cognitive filler, two stress-only sessions, nominal not actual timestamps. OSF API inaccessible and DNS failed. SAM timestamped data restricted. Trifonova 84% concordance, Miller modeled secretion and delay, Bae AUC not rate, Smyth timing bias; no raw analysis or new control.",
+    "F06h BKM-M0099: exact scalar positive concentration endpoint feasibility interval under independent bounded nonnegative secretion; without upper source bound elimination rate has no finite upper bound. ACTH concentration alone not flux. Synthetic interval [.0336472,.0789194] min^-1, no human calibration.",
+    "Keenan n32 estimated total/free kinetics differ and gain CV; Jung n12 8/8 with four overlap, two oral saliva exclusions, endogenous r .62 to .73 after outlier; Debono n14 cortisone rho .91 but cortisol nondetection/contamination. No raw matched data, no new voluntary control. F06i pivot to calibrated pupil signals."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1010,15 +1015,18 @@
     "29370954",
     "23246325",
     "30408721",
-    "23312064"
+    "23312064",
+    "15186998",
+    "25425285",
+    "26812690"
   ],
-  "next_question": "Can independently paired plasma/ACTH/saliva time series identify the observation pole and distinguish ongoing secretion from elimination, with a held-out condition? Seek unrestricted downloadable matched data or published individual curves; if access fails, pivot to a different physiological system with direct sensor calibration rather than repeat saliva-only fits.",
+  "next_question": "Pivot to noninvasive pupillometry with independent luminance and gaze/accommodation calibration and separate direct light reflex dynamics: can externally calibrated perturbation-response identify voluntary input versus sensory pathway change? Seek open trial-level pupil traces and a negative control; avoid repetition of cortisol-only fitting.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
     "primary_randomized_intervention_reports": 0,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0098",
+    "mathematical_id": "BKM-M0099",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
