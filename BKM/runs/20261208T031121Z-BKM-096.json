@@ -1,0 +1,465 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-096",
+  "scheduled_slot_utc": "2026-12-08T03:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-095",
+    "path": "BKM/runs/20261208T021121Z-BKM-095.json",
+    "commit": "a7144dbae2470b5e08f3e6bcd4a922b09c1befb7",
+    "checkpoint_blob": "1dcf8886461d9ff3031527257d285aedc85b1111"
+  },
+  "frontier": "F06f",
+  "source_ledger": [
+    {
+      "doi": "10.2196/12227",
+      "pmid": "30684437",
+      "date": "2019-01-11",
+      "citation": "Plans et al., JMIR Formative Research",
+      "url": "https://formative.jmir.org/2019/1/e12227",
+      "access": "publisher methods/results",
+      "type": "randomized pilot",
+      "species": "human",
+      "n": 75,
+      "comparator": "passive and rumination, modified app without guided breathing",
+      "measurement": "ECG HRV across six-minute recovery block",
+      "unit": "RMSSD ms; pNN50 percent; HR bpm; HF log-transformed",
+      "effects": {
+        "RMSSD_means_SD": [
+          [
+            65.9,
+            20.51
+          ],
+          [
+            39.88,
+            20.73
+          ],
+          [
+            43.77,
+            27.46
+          ]
+        ],
+        "order": [
+          "app",
+          "passive",
+          "rumination"
+        ],
+        "RMSSD_partial_eta2": 0.22,
+        "RMSSD_p": 0.001,
+        "pNN50_partial_eta2": 0.21,
+        "pNN50_p": 0.001,
+        "HR_p": 0.08,
+        "HF_p": 0.02
+      },
+      "uncertainty": "SDs as reported; no rate CI",
+      "confounders": [
+        "guided respiration and feedback bundled",
+        "HRV depends on respiration",
+        "not preregistered",
+        "one recovery block not rate estimate"
+      ],
+      "finding": "Recovery-block RMSSD higher under app assignment; HR omnibus null."
+    },
+    {
+      "doi": "10.2196/15974",
+      "pmid": "31769761",
+      "date": "2019-11-26",
+      "citation": "Hunter et al., JMIR Serious Games",
+      "url": "https://games.jmir.org/2019/4/e15974",
+      "access": "publisher methods/results",
+      "type": "randomized experiment",
+      "species": "human",
+      "n": 140,
+      "comparator": "phone present unused; no phone",
+      "measurement": "sAA, cortisol, subjective stress, post-stress and +20 min recovery",
+      "unit": "sAA square root of U/mL; cortisol log-transformed; stress 0–100",
+      "effects": {
+        "sAA_condition_F": [
+          3.78,
+          2,
+          133
+        ],
+        "sAA_condition_p": 0.03,
+        "sAA_time_condition_F": [
+          0.081,
+          2,
+          133
+        ],
+        "sAA_time_condition_p": 0.92,
+        "sAA_adjusted_means": [
+          9.132,
+          10.078,
+          10.007
+        ],
+        "sAA_SE": [
+          0.266,
+          0.271,
+          0.28
+        ],
+        "order": [
+          "game",
+          "no phone",
+          "phone present"
+        ],
+        "cortisol_condition_F": [
+          1.19,
+          2,
+          126
+        ],
+        "cortisol_p": 0.31,
+        "subjective_condition_F": [
+          1.42,
+          2,
+          133
+        ],
+        "subjective_p": 0.24
+      },
+      "uncertainty": "reported adjusted means and SE; no independent rate estimate",
+      "confounders": [
+        "app bundle and distraction",
+        "no matched sham",
+        "salivary flow and analyte kinetics",
+        "data-dependent covariates and outlier exclusions",
+        "two authors app company employees"
+      ],
+      "finding": "Condition main effect for sAA, but time-by-condition null; cortisol and subjective main effects null."
+    },
+    {
+      "doi": "10.1007/s10484-014-9243-z",
+      "pmid": "24526291",
+      "date": "2014-06",
+      "citation": "Whited et al., Applied Psychophysiology and Biofeedback",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24526291/",
+      "access": "PubMed abstract",
+      "type": "randomized training experiment",
+      "species": "human",
+      "n": 27,
+      "comparator": "no treatment",
+      "measurement": "rest, stress and recovery HRV pre/post training",
+      "unit": "pNN50 percent; other units null",
+      "effects": null,
+      "uncertainty": null,
+      "confounders": [
+        "small sample",
+        "no active sham",
+        "abstract-only"
+      ],
+      "finding": "Training did not improve tonic HRV or recovery; post-training stress-period pNN50 higher."
+    },
+    {
+      "doi": "10.1016/j.cpnec.2020.100020",
+      "pmid": "35754452",
+      "date": "2020-12-11",
+      "citation": "Mikkelsen et al., Comprehensive Psychoneuroendocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35754452/",
+      "access": "PubMed abstract",
+      "type": "systematic review/meta-analysis",
+      "species": "human",
+      "n": null,
+      "n_studies": 17,
+      "n_cortisol_meta": 12,
+      "comparator": "regulation instructions vs none; within-person regulated vs unregulated",
+      "measurement": "cortisol",
+      "unit": "standardized Hedges g",
+      "effects": {
+        "between_g": -0.05,
+        "between_p": 0.48,
+        "within_g": 0.18,
+        "within_p": 0.03
+      },
+      "uncertainty": null,
+      "confounders": [
+        "within-person change can include spontaneous recovery",
+        "heterogeneous contexts",
+        "overlap with primary studies not audited"
+      ],
+      "finding": "Between-condition null; within-person change significant. Review not an independent intervention cohort."
+    },
+    {
+      "doi": "10.1016/j.psyneuen.2011.02.018",
+      "pmid": "21470780",
+      "date": "2011-04-05",
+      "citation": "Engert et al., Psychoneuroendocrinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21470780/",
+      "access": "PubMed abstract",
+      "type": "two laboratory stress time-series studies",
+      "species": "human",
+      "n": 50,
+      "comparator": "lagged biomarker association, not training",
+      "measurement": "sAA and cortisol sampled every 2 min",
+      "unit": "minutes and Pearson r",
+      "effects": {
+        "sAA_precedes_cortisol_min": 13.5,
+        "r": 0.27,
+        "p_upper": 0.001,
+        "reverse_lag_min": 13.5,
+        "reverse_r": -0.16
+      },
+      "uncertainty": null,
+      "confounders": [
+        "shared stress input",
+        "correlation not causal",
+        "abstract introductory biomarker labels appear reversed relative to standard interpretation; no mechanistic inference from that sentence"
+      ],
+      "finding": "Temporal cross-correlation not evidence of directional causality."
+    },
+    {
+      "doi": "10.1038/s41597-025-06362-1",
+      "pmid": "41360799",
+      "date": "2025-12-08",
+      "citation": "Nian et al., Scientific Data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12820245/",
+      "access": "indexed data descriptor and variable table; publisher direct access failed",
+      "type": "data descriptor controlled laboratory stress",
+      "species": "human",
+      "n": 371,
+      "comparator": "stress 241 vs control 130",
+      "measurement": "salivary cortisol at two baselines and immediate, approximately 30 and 60 min post-stress",
+      "unit": null,
+      "effects": null,
+      "uncertainty": null,
+      "confounders": [
+        "not randomized voluntary regulation",
+        "approximate times",
+        "delayed cortisol response",
+        "raw OSF file not acquired"
+      ],
+      "finding": "Candidate null/recovery benchmark, not evidence of learned control."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_primary_randomized_intervention_reports": 3,
+    "independent_replications_of_same_protocol": 0,
+    "review": 1,
+    "temporal_association": 1,
+    "data_descriptor": 1,
+    "ledger_counts_are_not_bibliographic_audit": true
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "JMIR publisher",
+      "PMC indexed descriptor",
+      "Nature indexed descriptor",
+      "MathWorld"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "open_data_candidate": "Nian et al., OSF reported by descriptor, raw file not acquired; two baselines plus three post-stress measurements; not three validated equispaced free-decay observations"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "assignment",
+      "voluntary strategy u",
+      "external feedback v",
+      "respiration/attention",
+      "autonomic state",
+      "HPA state",
+      "salivary kinetics",
+      "ECG HRV",
+      "sAA",
+      "cortisol",
+      "disturbance w"
+    ],
+    "edges": [
+      {
+        "from": "assignment",
+        "to": "voluntary strategy u",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.2196/12227",
+          "10.2196/15974"
+        ],
+        "condition": "bundled app assignment"
+      },
+      {
+        "from": "assignment",
+        "to": "external feedback v",
+        "sign": "enables",
+        "evidence": [
+          "10.2196/12227",
+          "10.2196/15974"
+        ],
+        "condition": "app condition"
+      },
+      {
+        "from": "voluntary strategy u",
+        "to": "respiration/attention",
+        "sign": "variable",
+        "evidence": [
+          "10.2196/12227"
+        ],
+        "condition": "candidate mediator not isolated"
+      },
+      {
+        "from": "respiration/attention",
+        "to": "ECG HRV",
+        "sign": "variable",
+        "evidence": [
+          "10.2196/12227"
+        ],
+        "condition": "respiration and state jointly affect proxy"
+      },
+      {
+        "from": "autonomic state",
+        "to": "sAA",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.2196/15974"
+        ],
+        "condition": "salivary flow and gland kinetics"
+      },
+      {
+        "from": "HPA state",
+        "to": "cortisol",
+        "sign": "positive proxy",
+        "evidence": [
+          "10.2196/15974"
+        ],
+        "condition": "lagged and assay dependent"
+      },
+      {
+        "from": "salivary kinetics",
+        "to": "cortisol",
+        "sign": "dynamic",
+        "evidence": [
+          "10.1016/j.psyneuen.2011.02.018"
+        ],
+        "condition": "lag association does not identify kernel"
+      },
+      {
+        "from": "disturbance w",
+        "to": "autonomic state",
+        "sign": "variable",
+        "evidence": [
+          "10.2196/15974"
+        ],
+        "condition": "stress and recovery context"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(autonomic,HPA,measurement-compartment states)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local scalar free-decay reduction dx/dt=-lambda(x-q)",
+    "observation": "y=H(x)+epsilon; local observation y(t)=h*x(t)+b+epsilon; biochemical readout may instead obey a lagged compartment dz/dt=k(H(x)-z), y=z+epsilon",
+    "input": "u voluntary command/strategy; v external feedback; w stress, breathing-related nuisance, circadian drift and measurement context"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0097",
+    "type": "conditional analytical derivation and aggregate audit; known exponential/Prony algebra applied to BKM, no novelty claim",
+    "assumptions": [
+      "single constant free-decay mode lambda>0",
+      "fixed effective equilibrium and affine time-invariant readout",
+      "three equal contiguous nonoverlapping windows with actual arithmetic averages, not nonlinear HRV summaries",
+      "nonzero initial displacement and nonzero gain",
+      "independently calibrated simultaneous error box"
+    ],
+    "derivation": "M_j=q_y+A_y*(1-exp(-lambda*T))/(lambda*T)*exp(-lambda*j*T). With r=exp(-lambda*T), (M2-M1)/(M1-M0)=r; unknown offset, equilibrium, amplitude and constant sensor gain cancel. Fourth window tests (M3-M2)=r*(M2-M1). Under independent box limits for each M and denominator sign fixed over box, ratio extrema occur at vertices: along each coordinate the fractional-linear function is monotone or constant. Intersect ratio range with (0,1); lambda=-log(r)/T reverses bounds. If denominator can vanish no finite certificate from this procedure. For nonlinear window statistics such as RMSSD this derivation cannot be assumed.",
+    "falsification": "held-out fourth window ratio mismatch beyond calibrated simultaneous error; time-varying forcing, multi-exponential dynamics, sensor lag, or nonlinear observation invalidates scalar rate interpretation. Matching four windows does not prove biological mechanism.",
+    "empirical_audit": "Hunter main-effect and time interaction answer different questions. Partial eta2=F*df1/(F*df1+df2); null interaction not equivalence. Plans whole-window nonlinear HRV summaries not valid arithmetic averages for this model. No participant-level rate recovered.",
+    "priority_reference": "https://mathworld.wolfram.com/PronysMethod.html",
+    "code": "function compute(){\n const eta=(f,d1,d2)=>f*d1/(f*d1+d2);\n const empirical={plans_RMSSD_app_minus_passive:65.9-39.88,plans_RMSSD_app_minus_rumination:65.9-43.77,hunter_sAA_main_partial_eta2:eta(3.78,2,133),hunter_sAA_interaction_partial_eta2:eta(.081,2,133),hunter_cortisol_partial_eta2:eta(1.19,2,126),hunter_stress_partial_eta2:eta(1.42,2,133),hunter_transformed_mean_difference:9.132-10.078};\n const m=[8,5,3.5],e=.1,ratios=[];\n for(let i=0;i<8;i++){let x=m.map((v,j)=>v+((i>>j)&1?e:-e));ratios.push((x[2]-x[1])/(x[1]-x[0]))}\n const rlo=Math.min(...ratios),rhi=Math.max(...ratios);\n const means=(q,A,l,T)=>Array.from({length:4},(_,j)=>q+A*(-Math.expm1(-l*T))/(l*T)*Math.exp(-l*j*T));\n const test=means(2,10,.4,1), ratio=(x,i)=>(x[i+2]-x[i+1])/(x[i+1]-x[i]);\n const mix=means(2,5,.2,1).map((v,i)=>v+means(0,5,1.2,1)[i]);\n return {empirical,interval_example:{m,e,ratios,r_interval:[rlo,rhi],lambda_interval_for_unit_T:[-Math.log(rhi),-Math.log(rlo)]},single_mode:{test,ratios:[ratio(test,0),ratio(test,1)],expected:Math.exp(-.4)},mixture:{means:mix,ratios:[ratio(mix,0),ratio(mix,1)]}};\n}",
+    "output": {
+      "empirical": {
+        "plans_RMSSD_app_minus_passive": 26.020000000000003,
+        "plans_RMSSD_app_minus_rumination": 22.130000000000003,
+        "hunter_sAA_main_partial_eta2": 0.05378486055776892,
+        "hunter_sAA_interaction_partial_eta2": 0.0012165632838197083,
+        "hunter_cortisol_partial_eta2": 0.018538713195201745,
+        "hunter_stress_partial_eta2": 0.020906949352179034,
+        "hunter_transformed_mean_difference": -0.9459999999999997
+      },
+      "interval_example": {
+        "m": [
+          8,
+          5,
+          3.5
+        ],
+        "e": 0.1,
+        "ratios": [
+          0.5000000000000001,
+          0.4687500000000002,
+          0.6071428571428569,
+          0.5666666666666665,
+          0.4333333333333334,
+          0.40625000000000017,
+          0.5357142857142854,
+          0.49999999999999983
+        ],
+        "r_interval": [
+          0.40625000000000017,
+          0.6071428571428569
+        ],
+        "lambda_interval_for_unit_T": [
+          0.4989911661189883,
+          0.9007865453381894
+        ]
+      },
+      "single_mode": {
+        "test": [
+          10.241998849109017,
+          7.524777047960442,
+          5.703368805125487,
+          4.482442347938666
+        ],
+        "ratios": [
+          0.6703200460356391,
+          0.6703200460356401
+        ],
+        "expected": 0.6703200460356393
+      },
+      "mixture": {
+        "means": [
+          9.443421956749612,
+          6.587252086986854,
+          5.301852877049154,
+          4.566625030246256
+        ],
+        "ratios": [
+          0.4500429836284451,
+          0.5719840506503292
+        ]
+      }
+    }
+  },
+  "control_axes": {
+    "measurability": "ECG and salivary biomarkers measured; latent autonomic/HPA states not directly observed",
+    "modulation": "app-dependent HRV and sAA differences",
+    "causal_effect": "randomized assignment bundle effects only; rate not identified",
+    "selective_control": "not shown",
+    "bidirectionality": "not tested",
+    "feedback_free_retention": "not established; Whited recovery null",
+    "generalization": "not established; protocols and endpoints differ"
+  },
+  "red_team": [
+    "respiratory changes affect HRV without new autonomic access",
+    "sAA and cortisol have different kinetics and gland/assay confounds",
+    "group main effects not rate change",
+    "null interactions do not establish equivalence",
+    "selective reporting and small samples; review overlap unresolved",
+    "no raw participant data; no intervention instructions; clinical study supervision required"
+  ],
+  "negative_null_findings": [
+    "Hunter sAA time interaction p=.92, cortisol p=.31, subjective stress p=.24",
+    "Plans HR p=.08",
+    "Whited recovery and tonic HRV null",
+    "Mikkelsen between-condition cortisol g=-.05 p=.48",
+    "no calibrated human recovery rate or new retained/selective control"
+  ],
+  "next_frontier": "F06g",
+  "next_question": "Can timestamped cortisol/sAA stress and control trajectories identify an observation-delay-adjusted return-rate contrast with independent calibration? Prioritize actual open data, separately test whether post-stress observations are in a free-decay phase; no learned-control inference from stress-only data.",
+  "decisions": [
+    "left alpha EEG domain per checkpoint",
+    "selected non-EEG autonomic/endocrine recovery literature and aggregate audit",
+    "no physiological manipulation or synthetic-only progress claim"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_or_other_projects": false
+  }
+}
