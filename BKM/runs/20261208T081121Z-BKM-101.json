@@ -1,0 +1,533 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-101",
+  "scheduled_slot_utc": "2026-12-08T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261208T071121Z-BKM-100.json",
+    "last_commit": "cfb0b3d14f04a67d3afcc404576d64510620bd8a",
+    "checkpoint_blob": "36306149c18d55f39a26da01cda04755e482019e"
+  },
+  "frontier": "F06k",
+  "source_ledger": [
+    {
+      "doi": "10.1371/journal.pone.0078168",
+      "pmid": "24205144",
+      "date": "2013",
+      "citation": "Mathôt et al., The pupillary light response reveals the focus of covert visual attention",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0078168",
+      "access": "full text methods/results and public participant summary CSVs",
+      "species": "human",
+      "type": "controlled_human",
+      "n": {
+        "exp1": 15,
+        "exp2": 15,
+        "overlap_at_least": 7,
+        "unique": null
+      },
+      "comparator": "within-person attended bright versus dark, identical physical display; visual versus auditory cues across experiments",
+      "measurement": "relative pupil area; signed area between traces at 1–2 s; ce behavioral cue contrast",
+      "unit": "relative area percent for paper time course; CSV pe integrated trace units not explicitly calibrated in readme",
+      "effect": {
+        "relative_pupil_area_difference_percent": [
+          3,
+          4
+        ],
+        "reported_dz": [
+          1.07,
+          1.12
+        ],
+        "recomputed": [
+          {
+            "n": 15,
+            "positive": 13,
+            "negative": 2,
+            "mean": 29.433665451072,
+            "sd": 28.502941099932652,
+            "dz": 1.0326536250373666,
+            "sign_p_two_sided": 0.00738525390625,
+            "loo_dz_range": [
+              0.9634836105516582,
+              1.4668145405352528
+            ],
+            "pearson_ce_pe": 0.07159948911854612
+          },
+          {
+            "n": 15,
+            "positive": 11,
+            "negative": 4,
+            "mean": 27.783950867262,
+            "sd": 25.56119675678043,
+            "dz": 1.086958139387271,
+            "sign_p_two_sided": 0.11846923828125,
+            "loo_dz_range": [
+              1.0176292658035495,
+              1.29133017369202
+            ],
+            "pearson_ce_pe": 0.4490296923442541
+          }
+        ]
+      },
+      "uncertainty": "participant sign test and leave-one-out sensitivity computed; not independent cohorts (five naive participants overlap plus authors)",
+      "confounders": [
+        "gaze residuals",
+        "cue type",
+        "arousal",
+        "behavioral strategy",
+        "participant overlap"
+      ]
+    },
+    {
+      "doi": "10.1155/2015/179542",
+      "pmid": "26090217",
+      "date": "2015-05-24",
+      "citation": "Steinhauer et al., Pharmacological Isolation of Cognitive Components Influencing the Pupillary Light Reflex",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458281/",
+      "access": "indexed full text methods/results/table 1",
+      "species": "human",
+      "type": "controlled_human_repeated_measures_randomized_session_order",
+      "n": 29,
+      "comparator": "within-person no task/easy/difficult and placebo versus selective peripheral muscle blockade in supervised study",
+      "measurement": "absolute constriction amplitude",
+      "unit": "mm",
+      "effect": {
+        "placebo_no_task": {
+          "mean": 0.956,
+          "sd": 0.46
+        },
+        "placebo_difficult": {
+          "mean": 0.731,
+          "sd": 0.446
+        },
+        "dilator_block_no_task": {
+          "mean": 0.867,
+          "sd": 0.365
+        },
+        "dilator_block_difficult": {
+          "mean": 0.799,
+          "sd": 0.409
+        },
+        "task_F": {
+          "F": 12.68,
+          "df1": 1.7,
+          "df2": 46.8,
+          "p": "<0.001"
+        },
+        "task_drug_F": {
+          "F": 4.31,
+          "df1": 1.9,
+          "df2": 53.8,
+          "p": 0.02
+        },
+        "derived": {
+          "placebo_change": -0.22499999999999998,
+          "dilator_block_change": -0.06799999999999995,
+          "interaction": -0.15700000000000003,
+          "task_eta2": 0.3153490549476271
+        }
+      },
+      "uncertainty": "paired covariance unavailable, no paired CI from aggregate means; corrected df rounded",
+      "confounders": [
+        "incomplete blockade",
+        "baseline diameter/floor",
+        "task difficulty and speech",
+        "central pathway not directly measured"
+      ]
+    },
+    {
+      "doi": "10.1523/jneurosci.2433-16.2017",
+      "pmid": "28432136",
+      "date": "2017-05-10",
+      "citation": "Ebitz and Moore, Selective Modulation of the Pupil Light Reflex by Microstimulation of Prefrontal Cortex",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6596477/",
+      "access": "full text methods/results",
+      "species": "rhesus macaque",
+      "type": "animal_causal_perturbation",
+      "n": 2,
+      "comparator": "within-session stimulation versus no stimulation crossed with spatially matched probe-in/probe-out/no probe; 32 sessions",
+      "measurement": "PLR minimum pupil response and area",
+      "unit": "session t statistics, standardized dz; physical unit not extracted",
+      "effect": {
+        "probe_in_t": 3.03,
+        "probe_out_t": -3.75,
+        "gain_t": 5.91,
+        "df": 31,
+        "no_probe_t": -0.23,
+        "no_probe_p": ">0.8",
+        "derived_session_dz": {
+          "probe_in": 0.5356333867488097,
+          "probe_out": -0.6629126073623882,
+          "gain": 1.0447502692031239
+        }
+      },
+      "uncertainty": "session statistics not independent animal observations; individual animal analyses also reported",
+      "confounders": [
+        "electrical stimulation is not voluntary intent",
+        "two animals",
+        "fixation errors increased",
+        "possible sensory afferent modulation rather than local effector gain"
+      ]
+    },
+    {
+      "doi": "10.1016/j.isci.2026.115919",
+      "pmid": "42205707",
+      "date": "2026-04-28 online; 2026-06-19 issue",
+      "citation": "Yang and Liao, Pupillary responses to invisible brightness escape from attentional modulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13207345/",
+      "access": "indexed full text methods/results; direct PMC open challenged; PubMed abstract verified",
+      "species": "human",
+      "type": "controlled_human_within_subject",
+      "n": {
+        "exp1_enrolled": 18,
+        "exp1_analyzed": 17,
+        "exp2_enrolled": 17,
+        "exp2_analyzed": 12
+      },
+      "comparator": "visible versus interocular suppression, spatial attention dark versus bright, feature attention in separate experiment",
+      "measurement": "z-scored pupil response, 0.5–2 s window",
+      "unit": "z units",
+      "effect": {
+        "visible_beta": 0.46,
+        "visible_t": 9.98,
+        "suppressed_beta": 0.03,
+        "suppressed_t": 1.15,
+        "suppressed_p": 0.251,
+        "interaction_F": 8.87,
+        "df": [
+          1,
+          11
+        ],
+        "interaction_p": 0.013,
+        "visible_BF10": 9.14,
+        "suppressed_BF10": 0.35,
+        "feature_suppression_BF01": 28.64,
+        "derived": {
+          "interaction": 0.4464016104680423,
+          "visible": 0.5033860045146727,
+          "suppressed": 0.028268551236749116
+        }
+      },
+      "uncertainty": "small selected sample, no paired contrast covariance extracted, suppressed null not equivalence",
+      "confounders": [
+        "visibility was secondary unbalanced design factor",
+        "different mask-eye presentation",
+        "five exclusions in exp2",
+        "gaze missingness 31.32% exp2, 39.41% exp1",
+        "interpolation",
+        "arousal and spatial attention"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "independent_publications": 4,
+    "human_reports": 3,
+    "animal_reports": 1,
+    "independent_voluntary_training_replications": 0,
+    "participant_summary_reanalysis": [
+      {
+        "exp": "exp1",
+        "path": "Mathot et al (2013 PLoS ONE)/stats/exp1/cuingVsPupilEffect.csv",
+        "blob_sha": "8fddd94941069ab325fb244fe884b13b84acb040",
+        "url": "https://github.com/smathot/data_repository/blob/master/Mathot%20et%20al%20(2013%20PLoS%20ONE)/stats/exp1/cuingVsPupilEffect.csv",
+        "stats": {
+          "n": 15,
+          "positive": 13,
+          "negative": 2,
+          "mean": 29.433665451072,
+          "sd": 28.502941099932652,
+          "dz": 1.0326536250373666,
+          "sign_p_two_sided": 0.00738525390625,
+          "loo_dz_range": [
+            0.9634836105516582,
+            1.4668145405352528
+          ],
+          "pearson_ce_pe": 0.07159948911854612
+        }
+      },
+      {
+        "exp": "exp2",
+        "path": "Mathot et al (2013 PLoS ONE)/stats/exp2/cuingVsPupilEffect.csv",
+        "blob_sha": "c7d4aa6ba57e3705679b898cddb1ef3ecf9f4a6e",
+        "url": "https://github.com/smathot/data_repository/blob/master/Mathot%20et%20al%20(2013%20PLoS%20ONE)/stats/exp2/cuingVsPupilEffect.csv",
+        "stats": {
+          "n": 15,
+          "positive": 11,
+          "negative": 4,
+          "mean": 27.783950867262,
+          "sd": 25.56119675678043,
+          "dz": 1.086958139387271,
+          "sign_p_two_sided": 0.11846923828125,
+          "loo_dz_range": [
+            1.0176292658035495,
+            1.29133017369202
+          ],
+          "pearson_ce_pe": 0.4490296923442541
+        }
+      }
+    ],
+    "findings": [
+      "Task-selective pupil modulation replicated at group level but not every participant has predicted sign.",
+      "Cortical perturbation changes spatial probe response in opposite directions in macaques; direct pupil command not established.",
+      "Spatial attentional modulation depends on visible/suppressed condition in Yang/Liao; feature attention under suppression null."
+    ]
+  },
+  "data_access": {
+    "previous_4tu": "DOI web access failed again",
+    "yang_osf": {
+      "doi": "10.17605/OSF.IO/CGVW8",
+      "status": "OSF page and API failed; no raw files read"
+    },
+    "mathot": {
+      "repo": "https://github.com/smathot/data_repository",
+      "license": "CC BY-SA 3.0",
+      "status": "two public participant-level derived CSVs read; no raw waveforms or paired refraction/vergence processed",
+      "files": [
+        {
+          "exp": "exp1",
+          "path": "Mathot et al (2013 PLoS ONE)/stats/exp1/cuingVsPupilEffect.csv",
+          "blob_sha": "8fddd94941069ab325fb244fe884b13b84acb040",
+          "url": "https://github.com/smathot/data_repository/blob/master/Mathot%20et%20al%20(2013%20PLoS%20ONE)/stats/exp1/cuingVsPupilEffect.csv"
+        },
+        {
+          "exp": "exp2",
+          "path": "Mathot et al (2013 PLoS ONE)/stats/exp2/cuingVsPupilEffect.csv",
+          "blob_sha": "c7d4aa6ba57e3705679b898cddb1ef3ecf9f4a6e",
+          "url": "https://github.com/smathot/data_repository/blob/master/Mathot%20et%20al%20(2013%20PLoS%20ONE)/stats/exp2/cuingVsPupilEffect.csv"
+        }
+      ]
+    },
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "PLOS publisher",
+      "public GitHub",
+      "OSF attempted"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "cue_intent"
+      },
+      {
+        "id": "attention",
+        "type": "cognitive_mediator"
+      },
+      {
+        "id": "visibility",
+        "type": "sensory_context"
+      },
+      {
+        "id": "probe",
+        "type": "exogenous_input"
+      },
+      {
+        "id": "FEF",
+        "type": "cortical_population"
+      },
+      {
+        "id": "parasympathetic",
+        "type": "autonomic_pathway"
+      },
+      {
+        "id": "iris",
+        "type": "effector"
+      },
+      {
+        "id": "y",
+        "type": "measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "attention",
+        "sign": "context",
+        "evidence": "Mathot 2013"
+      },
+      {
+        "from": "visibility",
+        "to": "attention_to_PLR_gain",
+        "sign": "permissive in protocol",
+        "evidence": "Yang 2026"
+      },
+      {
+        "from": "probe",
+        "to": "parasympathetic",
+        "sign": "+",
+        "evidence": "PLR"
+      },
+      {
+        "from": "FEF",
+        "to": "probe_response",
+        "sign": "spatially + or -",
+        "evidence": "Ebitz 2017 animal stimulation"
+      },
+      {
+        "from": "attention",
+        "to": "parasympathetic",
+        "sign": "context-dependent",
+        "evidence": "Steinhauer 2015; inferred not directly recorded"
+      },
+      {
+        "from": "parasympathetic",
+        "to": "iris",
+        "sign": "negative diameter",
+        "evidence": "Steinhauer 2015"
+      },
+      {
+        "from": "iris",
+        "to": "y",
+        "sign": "+",
+        "evidence": "optical measurement with calibration"
+      }
+    ],
+    "note": "attention_to_PLR_gain and probe_response denote edge/response concepts rather than identified anatomical nodes; graph is schematic"
+  },
+  "model": {
+    "state": "x=(pupil diameter, latent arousal, effective sensory gain)",
+    "input": "u=assigned cognitive cue/strategy; v=external feedback; w=probe location, luminance, visibility, gaze, endogenous state",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); reduced dp/dt=-lambda(p-p0)+a*u+g(u,w)*L+beta*v+noise",
+    "measurement": "y=H(p,gaze)+epsilon; calibrated monotone H assumed only in theorem",
+    "units": "p mm when calibrated; reduced contrast model arbitrary units"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0102",
+    "type": "conditional analytic order constraint and nonlinear counterexample; elementary monotonicity, no originality claim",
+    "question": "Can a fixed monotone effector with a common additive latent cue effect explain probe-specific reversal?",
+    "assumptions": [
+      "binary cue U=0,1",
+      "probe condition l exogenous",
+      "Y(U,l)=H_l(z_l+a U)+e(U,l)",
+      "each H_l nondecreasing in same orientation, may differ with l and saturate",
+      "a same across l; no cue-dependent readout, baseline drift or other pathway",
+      "absolute cell mean error independently bounded by epsilon"
+    ],
+    "derivation": "If a>=0, all latent contrasts D_l=H_l(z_l+a)-H_l(z_l)>=0; if a<=0 all D_l<=0. Thus two true opposite nonzero signs rule out a common additive latent shift with any fixed monotone readout. Observed D_l differs by <=2epsilon; opposite contrasts >2epsilon and <-2epsilon certify rejection under assumptions. A nonzero mixed difference alone does not: sigmoid(z+a)-sigmoid(z) depends on z even at constant a.",
+    "falsifier": "pre-registered randomized matched probes; holdout calibration of error and common orientation; require simultaneous uncertainty bounds for opposite signs. If bounds overlap zero do not reject. Even rejection does not localize gain change or imply intentional iris control; cue-dependent sensory input, hidden states or sensor changes are alternatives.",
+    "calculation": {
+      "method": "JavaScript direct CSV participant-level summary and elementary algebra",
+      "code": "function summarize(csv){const rows=csv.trim().split(/\\r?\\n/).slice(1).map(s=>s.split(\",\").map(Number));const x=rows.map(r=>r[2]),n=x.length;const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;const sd=a=>Math.sqrt(a.reduce((s,v)=>s+(v-mean(a))**2,0)/(a.length-1));const k=x.filter(v=>v>0).length;const choose=(n,k)=>{let a=1;for(let i=1;i<=k;i++)a=a*(n-i+1)/i;return a};const signP=Math.min(1,2*Array.from({length:Math.min(k,n-k)+1},(_,i)=>choose(n,i)).reduce((a,b)=>a+b,0)/2**n);const loo=x.map((_,i)=>{const a=x.filter((_,j)=>i!==j);return mean(a)/sd(a)});const a=rows.map(r=>r[1]);const pearson=a.reduce((s,v,i)=>s+(v-mean(a))*(x[i]-mean(x)),0)/((n-1)*sd(a)*sd(x));return {n,positive:k,negative:x.filter(v=>v<0).length,mean:mean(x),sd:sd(x),dz:mean(x)/sd(x),sign_p_two_sided:signP,loo_dz_range:[Math.min(...loo),Math.max(...loo)],pearson_ce_pe:pearson}}\nfunction calc(){const eta=(f,d1,d2)=>f*d1/(f*d1+d2);const sigmoid=x=>1/(1+Math.exp(-x));const contrasts=[-2,0,2].map(l=>sigmoid(l+1)-sigmoid(l));return {yang_partial_eta2:{interaction:eta(8.87,1,11),visible:eta(11.15,1,11),suppressed:eta(.32,1,11)},yang_LME_contrast_ratio:.03/.46,steinhauer_mm:{placebo_change:.731-.956,dilator_block_change:.799-.867,interaction:(.731-.956)-(.799-.867),task_eta2:eta(12.68,1.7,46.8)},ebitz_session_dz:{probe_in:3.03/Math.sqrt(32),probe_out:-3.75/Math.sqrt(32),gain:5.91/Math.sqrt(32)},nonlinear_fixed_additive_counterexample:{probe_levels:[-2,0,2],contrasts,mixed_difference:contrasts[1]-contrasts[0]},robust_example:{observed_contrasts:[.08,-.06],per_cell_error:.02,intervals:[[.04,.12],[-.10,-.02]]}}}",
+      "output": {
+        "yang_partial_eta2": {
+          "interaction": 0.4464016104680423,
+          "visible": 0.5033860045146727,
+          "suppressed": 0.028268551236749116
+        },
+        "yang_LME_contrast_ratio": 0.06521739130434782,
+        "steinhauer_mm": {
+          "placebo_change": -0.22499999999999998,
+          "dilator_block_change": -0.06799999999999995,
+          "interaction": -0.15700000000000003,
+          "task_eta2": 0.3153490549476271
+        },
+        "ebitz_session_dz": {
+          "probe_in": 0.5356333867488097,
+          "probe_out": -0.6629126073623882,
+          "gain": 1.0447502692031239
+        },
+        "nonlinear_fixed_additive_counterexample": {
+          "probe_levels": [
+            -2,
+            0,
+            2
+          ],
+          "contrasts": [
+            0.14973849934787756,
+            0.2310585786300049,
+            0.07177704884455105
+          ],
+          "mixed_difference": 0.08132007928212734
+        },
+        "robust_example": {
+          "observed_contrasts": [
+            0.08,
+            -0.06
+          ],
+          "per_cell_error": 0.02,
+          "intervals": [
+            [
+              0.04,
+              0.12
+            ],
+            [
+              -0.1,
+              -0.02
+            ]
+          ]
+        }
+      },
+      "participant_outputs": [
+        {
+          "n": 15,
+          "positive": 13,
+          "negative": 2,
+          "mean": 29.433665451072,
+          "sd": 28.502941099932652,
+          "dz": 1.0326536250373666,
+          "sign_p_two_sided": 0.00738525390625,
+          "loo_dz_range": [
+            0.9634836105516582,
+            1.4668145405352528
+          ],
+          "pearson_ce_pe": 0.07159948911854612
+        },
+        {
+          "n": 15,
+          "positive": 11,
+          "negative": 4,
+          "mean": 27.783950867262,
+          "sd": 25.56119675678043,
+          "dz": 1.086958139387271,
+          "sign_p_two_sided": 0.11846923828125,
+          "loo_dz_range": [
+            1.0176292658035495,
+            1.29133017369202
+          ],
+          "pearson_ce_pe": 0.4490296923442541
+        }
+      ]
+    },
+    "empirical_application": "Ebitz provides animal proof of opposite probe-specific perturbation responses at session level; does not supply calibrated per-cell deterministic error or human intentional route. Yang visible/suppressed contrast is attenuation not reversal; it cannot satisfy order test."
+  },
+  "control_axes": {
+    "measurability": "human optical data; gaze residuals remain",
+    "modulation": "human cognitive cue contrast supported",
+    "causal_effect": "assigned cue and animal stimulation supported at intervention level",
+    "selective_control": "spatially selective animal perturbation; human attention effect context-specific, not effector selectivity",
+    "bidirectional_control": "animal probe response signs only; no new independent human direct bidirectional evidence",
+    "feedback_free_retention": "no longitudinal training test",
+    "generalization": "limited by context and individual variation"
+  },
+  "red_team": [
+    "No raw waveform or switch-rate estimate; prior open question not solved.",
+    "Mathot summary analysis is retrospective and participant signs are descriptive, not per-person significance; overlapping cohorts not pooled.",
+    "Sign-test null assumes independent participants within each experiment and no systematic sign bias; authors included; no multiplicity adjustment; not a new experiment.",
+    "Animal sessions are clustered within two animals; session dz not population effect.",
+    "Yang suppression alters sensory signal as well as awareness, so not isolated consciousness intervention; visibility trials unbalanced and missing gaze substantial.",
+    "Arousal, eye geometry, accommodation, task effort, sensory routing can mimic gain changes; publication bias not estimated.",
+    "No personal data, treatment instructions or risky self-experiment; supervised pharmacological and invasive experiments are literature only."
+  ],
+  "negative_null_findings": [
+    "Yang feature-based attention under suppression BF01=28.64; spatial attention suppressed BF10=.35 (limited evidence, not equivalence).",
+    "Ebitz no-probe main effect p>0.8 is null, not proof of absence.",
+    "No direct voluntary iris pathway, no learned retained control, no calibrated switch cap."
+  ],
+  "next_frontier": "F06l",
+  "next_question": "Can a non-ocular effector with independently measured reflex input and randomized context (e.g., human spinal H-reflex conditioning with matched background EMG) show learned reflex-gain changes retained without feedback, rather than a cue-dependent sensory shift? Deduplicate against existing ledger before selecting; leave pupil literature unless synchronized new raw data become accessible.",
+  "decisions": [
+    "Pivot from inaccessible synchronized pupil/refraction data to randomized spatial probes and public participant summary CSVs; then move to independently calibrated reflex conditioning instead of repeating pupil studies.",
+    "Use sign-reversal criterion rather than infer topology from a generic interaction."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261208T081121Z-BKM-101.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
