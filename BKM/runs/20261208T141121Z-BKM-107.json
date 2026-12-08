@@ -1,0 +1,460 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-107",
+  "scheduled_slot_utc": "2026-12-08T14:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-106",
+    "last_path": "BKM/runs/20261208T131121Z-BKM-106.json",
+    "last_commit": "864dbff5ab176aa9f6245131c049fcecccc8ebfd",
+    "checkpoint_blob": "816315607f7464e2132b37a17f9b42bdad3828d8"
+  },
+  "frontier": "F06q",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Héroux et al., PLoS ONE",
+      "date": "2015-04-20",
+      "doi": "10.1371/journal.pone.0124532",
+      "pmid": "25894558",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4403994/",
+      "access": "full text methods/results",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 8,
+      "control": "no stimulation and matched non-coherent stimulus; second experiment 5 of 8 per methods",
+      "measurement": "C7 lateral sway RMS; normalized medium-latency vestibular-evoked EMG",
+      "units": "relative percent; normalized cumulant",
+      "effects": [
+        {
+          "measure": "preconditioning sway relative to control",
+          "value": 364,
+          "sd": 112,
+          "unit": "percent"
+        },
+        {
+          "measure": "visual conditioning x stimulus interaction",
+          "F": 7.1,
+          "df": [
+            3,
+            21
+          ],
+          "p": 0.002
+        },
+        {
+          "measure": "non-coherent stimulus pre-post comparison",
+          "p": 0.56
+        },
+        {
+          "measure": "postconditioning coupled reflex vs control",
+          "p": 0.26
+        }
+      ],
+      "uncertainty": "SD for aggregate sway; other CIs shown in figures but not extracted",
+      "confounders": [
+        "small sample",
+        "mixed vestibular afferent recruitment",
+        "motion-dependent closed loop",
+        "EMG normalization",
+        "methods n=5 for second experiment vs figure 3 caption n=8"
+      ],
+      "finding": "Motion-coherent altered vestibular signals became compatible with stable stance after cross-modal conditioning; uncorrelated signals did not. Independent reflex probe recovered instead of remaining suppressed. Consistent with predictive recalibration, not proof of unique mechanism or intentional control."
+    },
+    {
+      "id": "S2",
+      "citation": "Hannan et al., Scientific Reports",
+      "date": "2021-04-14",
+      "doi": "10.1038/s41598-021-87485-4",
+      "pmid": "33854124",
+      "url": "https://www.nature.com/articles/s41598-021-87485-4",
+      "access": "indexed abstract, discussion, conclusion and data statement; direct full page unavailable",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 45,
+      "control": "walking with stimulus, walking without stimulus, quiet sitting; pre/post standing",
+      "measurement": "vestibular stimulus to horizontal ground force gain",
+      "units": "percent relative gain; seconds/minutes",
+      "effects": [
+        {
+          "measure": "standing gain change",
+          "value": -18,
+          "unit": "percent",
+          "tau_seconds": 19
+        },
+        {
+          "measure": "walking gain change",
+          "value": -38,
+          "unit": "percent",
+          "tau_seconds": 4020
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "task-specific mechanics and motor activity",
+        "EMG/force output not receptor activity",
+        "no voluntary targeting of vestibular gain"
+      ],
+      "finding": "Walking-associated attenuation did not measurably carry over to standing; automatic adaptation is not generalizable access."
+    },
+    {
+      "id": "S3",
+      "citation": "Abubacker et al., Hearing Research",
+      "date": "2025-10-29",
+      "issue_date": "2025-12",
+      "doi": "10.1016/j.heares.2025.109466",
+      "pmid": "41183445",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41183445/",
+      "access": "abstract",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 30,
+      "control": "baseline vs visual Stroop dual task",
+      "measurement": "cVEMP P1-N1 amplitude and latency",
+      "units": null,
+      "effects": [
+        {
+          "measure": "amplitude",
+          "direction": "decrease",
+          "p_upper": 0.02,
+          "value": null
+        },
+        {
+          "measure": "latency and asymmetry",
+          "direction": "no significant change",
+          "value": null
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "background neck muscle activation",
+        "arousal",
+        "dual-task load",
+        "order and EMG normalization unavailable from abstract"
+      ],
+      "finding": "Cognitive load associated with altered vestibular reflex output; peripheral sensory gain not localized."
+    },
+    {
+      "id": "S4",
+      "citation": "Cullen and Minor, Journal of Neuroscience",
+      "date": "2002-06-01",
+      "doi": "10.1523/JNEUROSCI.22-11-j0002.2002",
+      "pmid": "12040085",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12040085/",
+      "access": "abstract and PMC DOI metadata",
+      "type": "animal_single_unit",
+      "species": "macaque",
+      "n": null,
+      "n_units": 24,
+      "control": "passive vs active head-on-body rotations",
+      "measurement": "single afferent bias discharge and rotational sensitivity",
+      "units": "spikes/s; sensitivity to velocity and acceleration",
+      "effects": [
+        {
+          "measure": "active vs passive afferent gain and baseline",
+          "direction": "no difference detected",
+          "value": null
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "24 fibers not 24 animals",
+        "semicircular canals and particular behaviors only",
+        "null is not equivalence",
+        "no intentional sensory gain instruction"
+      ],
+      "finding": "No detected peripheral afferent gain difference despite motor action; direct counterevidence to universal peripheral modulation."
+    },
+    {
+      "id": "S5",
+      "citation": "Roy and Cullen, Journal of Neuroscience",
+      "date": "2004-03-03",
+      "doi": "10.1523/JNEUROSCI.3988-03.2004",
+      "pmid": "14999061",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14999061/",
+      "access": "abstract; PMC indexed excerpt; full text blocked",
+      "type": "animal_single_unit",
+      "species": "macaque",
+      "n": null,
+      "control": "matched and mismatched intended vs actual head movement",
+      "measurement": "vestibular nuclei neuron activity and cancellation",
+      "units": null,
+      "effects": [
+        {
+          "measure": "reafference cancellation",
+          "direction": "conditional suppression when proprioceptive feedback matched prediction",
+          "value": null
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "shared lab with S4; animal overlap unverified",
+        "invasive animal research",
+        "prediction mechanism inferred",
+        "not direct voluntary gain control"
+      ],
+      "finding": "Central cancellation depends on match between expected and actual proprioceptive consequences."
+    }
+  ],
+  "new_evidence": [
+    "S1: coherent vs incoherent sensory calibration distinguishes forward prediction from simple nonspecific reweighting",
+    "S2: task-specific attenuation fails immediate transfer",
+    "S3: cognitive task modulates cVEMP, not anatomical target identification",
+    "S4 and S5: complementary peripheral null and central context-dependent cancellation in macaques, not a paired human dataset"
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "dataset": {
+      "doi": "10.26078/beqj-ye69",
+      "url": "https://digitalcommons.usu.edu/all_datasets/121/",
+      "license": "CC BY 4.0",
+      "files": 180,
+      "archives": 6,
+      "archive_total_reported_kB": 3613258,
+      "access": "landing page verified; DOI redirect and README download failed; large archives not downloaded within this turn; no direct afferent recording in dataset"
+    },
+    "heroux": "individual data restricted by ethics; no request made"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_motor_or_cognitive_task"
+      },
+      {
+        "id": "q",
+        "type": "predicted_self_motion"
+      },
+      {
+        "id": "m",
+        "type": "actual_motion"
+      },
+      {
+        "id": "g",
+        "type": "peripheral_gain"
+      },
+      {
+        "id": "r",
+        "type": "afferent_signal"
+      },
+      {
+        "id": "j",
+        "type": "external_calibrated_probe"
+      },
+      {
+        "id": "z",
+        "type": "central_prediction_error"
+      },
+      {
+        "id": "y",
+        "type": "vestibulomotor_output"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "q",
+        "sign": "+",
+        "evidence": [
+          "S5"
+        ],
+        "condition": "motor expectation, hypothesis for human"
+      },
+      {
+        "from": "m",
+        "to": "r",
+        "sign": "+",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "local matched direction"
+      },
+      {
+        "from": "g",
+        "to": "r",
+        "sign": "+",
+        "evidence": [],
+        "condition": "model parameter"
+      },
+      {
+        "from": "j",
+        "to": "r",
+        "sign": "+",
+        "evidence": [
+          "S1"
+        ],
+        "condition": "idealized calibrated bypass of mechanotransduction"
+      },
+      {
+        "from": "r",
+        "to": "z",
+        "sign": "+",
+        "evidence": [
+          "S5"
+        ],
+        "condition": "conceptual"
+      },
+      {
+        "from": "q",
+        "to": "z",
+        "sign": "-",
+        "evidence": [
+          "S5"
+        ],
+        "condition": "match gate"
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "+",
+        "evidence": [
+          "S1",
+          "S5"
+        ],
+        "condition": "local sign convention"
+      },
+      {
+        "from": "v",
+        "to": "q",
+        "sign": "unknown",
+        "evidence": [
+          "S1"
+        ],
+        "condition": "cross-modal adaptation; proposed"
+      },
+      {
+        "from": "y",
+        "to": "m",
+        "sign": "-",
+        "evidence": [],
+        "condition": "synthetic stable negative feedback"
+      },
+      {
+        "from": "w",
+        "to": "m",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "disturbance"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(m,q,g,k,f), local fixed gains g,k,f in short stationary blocks",
+    "dynamics": "tau_m dm/dt=-m+d(u,w)-l*y; tau_q dq/dt=-q+Q(u,v,w); dg/dt=dk/dt=df/dt=0 within block; adaptations across blocks unspecified",
+    "measurement": "y=H(x,j)+epsilon=k*(g*m+j-f*q)+epsilon; j external probe distinct from feedback v",
+    "inputs": {
+      "u": "voluntary task",
+      "v": "external feedback",
+      "w": "disturbances",
+      "d": "calibrated external mechanical input in movement-equivalent units",
+      "j": "independent calibrated afferent-equivalent probe",
+      "q": "predicted self-motion, latent in real experiment"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0108",
+    "type": "analytic_conditional_identification_known_linear_feedback_algebra_application",
+    "assumptions": [
+      "local scalar linear stationary model; common output gain k !=0; same closed loop across probes; independent calibrated additive mechanical disturbance d and neural probe j; no direct nuisance path; q held fixed or independently identified; known relative probe calibration; nonzero denominator; stable system for stationary measurement"
+    ],
+    "derivation": "At steady state m=d-l*y, y=k*(g*m+j-f*q). Rearranging yields y=k*(g*d+j-f*q)/(1+l*k*g). Hence Td=kg/(1+lkg), Tj=k/(1+lkg), Tq=-kf/(1+lkg). Ratios Td/Tj=g and -Tq/Tj=f if q is independently available. Endogenous m is not an independent experimental input. For known LTI filters the same algebra applies frequency-wise with common denominator and matched calibrated injection units; no claim of anatomical identification without exclusion restrictions.",
+    "counterexample": "During active motion with q=m and no independent probe, output at fixed actual m is k*(g-f)*m. g=.5,f=0 vs g=1,f=.5 with k=1 yield equal active residual but different independent transfer ratios. With unknown mechanical calibration b and neural calibration c, Td/Tj=g*b/c, so even ideal measurements cannot identify g.",
+    "falsification": "Pre-register matched independent probe transfer estimates, test invariance of ratios across feedback contexts while g/f held fixed, reject specified common-gain model if predictions fail beyond jointly estimated uncertainty. Nonzero ratio change only estimates peripheral gain under calibrated exclusion restrictions; no physiological validation.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "()=>{let n=0,maxError=0;for(const g of [.25,.5,1,2,4])for(const k of [.25,.5,1,2,4])for(const l of [0,.1,.5,1,2])for(const f of [0,.5,1,2,4]){const den=1+l*k*g,td=k*g/den,tj=k/den,tq=-k*f/den;maxError=Math.max(maxError,Math.abs(td/tj-g),Math.abs(-tq/tj-f));n++;}return {n,maxError,example:[{g:.5,k:1,l:1,f:0},{g:1,k:1,l:1,f:.5}].map(({g,k,l,f})=>({g,k,l,f,Td:k*g/(1+l*k*g),Tj:k/(1+l*k*g),Tq:-k*f/(1+l*k*g),active_residual:g-f})),eta2p_visual_interaction:7.1*3/(7.1*3+21),archive_total_reported_kB:[256120,249051,258766,949325,947261,952735].reduce((a,b)=>a+b,0),unknown_calibration_counterexample:[{g:1,b:1,c:1},{g:2,b:.5,c:1}].map(({g,b,c})=>({g,b,c,Td_over_Tj:g*b/c}))};}",
+      "output": {
+        "n": 625,
+        "maxError": 0,
+        "example": [
+          {
+            "g": 0.5,
+            "k": 1,
+            "l": 1,
+            "f": 0,
+            "Td": 0.3333333333333333,
+            "Tj": 0.6666666666666666,
+            "Tq": 0,
+            "active_residual": 0.5
+          },
+          {
+            "g": 1,
+            "k": 1,
+            "l": 1,
+            "f": 0.5,
+            "Td": 0.5,
+            "Tj": 0.5,
+            "Tq": -0.25,
+            "active_residual": 0.5
+          }
+        ],
+        "eta2p_visual_interaction": 0.5035460992907801,
+        "archive_total_reported_kB": 3613258,
+        "unknown_calibration_counterexample": [
+          {
+            "g": 1,
+            "b": 1,
+            "c": 1,
+            "Td_over_Tj": 1
+          },
+          {
+            "g": 2,
+            "b": 0.5,
+            "c": 1,
+            "Td_over_Tj": 1
+          }
+        ]
+      },
+      "method": "exact analytic expressions evaluated on Cartesian parameter grid; floating point comparison, not empirical fit"
+    },
+    "limitations": [
+      "not novel control theorem",
+      "q is not directly observed in cited human studies",
+      "GVS may recruit multiple afferents and affect other pathways; no calibrated unit injection",
+      "no inference to arbitrary voluntary access"
+    ]
+  },
+  "control_axes": {
+    "measurability": "supported for sway, EMG and animal single units",
+    "modulation": "task and stimulus dependent human support",
+    "causal_effect": "external controlled perturbation and task level; peripheral intentional pathway not isolated",
+    "selective_control": "not established",
+    "bidirectional_control": "not established for voluntary target",
+    "retention_without_feedback": "not established; walking attenuation did not transfer to standing",
+    "generalization": "limited; cross-context transfer negative"
+  },
+  "red_team": [
+    "small cohort and repeated units are not independent people",
+    "source-specific probes may alter biomechanics, muscle activity and prediction simultaneously",
+    "null not equivalence; no preregistered effect bounds found",
+    "common arousal and EMG confounds",
+    "publication bias not quantified",
+    "no self-experiment or stimulation instructions; supervised research only",
+    "no raw human analysis; closed-loop formula is idealized; feedback invariance alone does not prove anatomical source"
+  ],
+  "negative_null_findings": [
+    "S1 matched non-coherent perturbation did not improve after conditioning (p=.56); post-control p=.12/.26 not proof of equivalence",
+    "S2 no detected transfer from walking to standing",
+    "S4 no detected afferent gain difference",
+    "S3 latency/asymmetry null",
+    "no independent voluntary selective gain learning replication",
+    "raw data access incomplete"
+  ],
+  "next_frontier": "F06r",
+  "next_question": "Can a small public paired dataset with independent mechanical and neural probes, preferably including intentional task and EMG or afferent calibration, identify peripheral gain separately from predictive cancellation? If unavailable move to somatosensory attenuation using matched self-generated and external stimulation with open trial-level data.",
+  "decisions": [
+    "chose vestibular modality from checkpoint and a closed-loop ratio model",
+    "used five primary reports across human/animal; participant overlap between animal papers unverified",
+    "did not download multi-gigabyte archives; no source-specific paired human dataset established"
+  ],
+  "sync_scope": "Only BKM append and checkpoint on bkm-research-20261204"
+}
