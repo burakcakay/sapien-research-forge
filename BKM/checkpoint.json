@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-098",
-  "last_path": "BKM/runs/20261208T051121Z-BKM-098.json",
-  "last_commit": "fabf918ab5f0988625a15c0c664ce52e9142f5ce",
+  "last_run": "BKM-099",
+  "last_path": "BKM/runs/20261208T061121Z-BKM-099.json",
+  "last_commit": "4642e561fa3a5c9952b0916368205ab0c49620ca",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -414,9 +414,14 @@
     "10.1016/j.psyneuen.2012.12.013",
     "10.1152/ajpendo.00167.2004",
     "10.1186/1472-6823-14-91",
-    "10.1210/jc.2015-3694"
+    "10.1210/jc.2015-3694",
+    "10.1523/jneurosci.3440-12.2013",
+    "10.1167/jov.22.7.7",
+    "10.1523/eneuro.0005-23.2023",
+    "10.3758/s13428-015-0588-x",
+    "10.1177/0956797613503556"
   ],
-  "next_frontier": "F06i",
+  "next_frontier": "F06j",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -617,7 +622,9 @@
     "F06g BKM-M0098: zero-state two-compartment cortisol/observation cascade has pole-swap symmetry with unknown gain; equal measured trajectories despite fourfold biological half-life. Shared invariant observation pole across conditions could resolve labels only if distinct visible poles and invariance independently justified; no calibration yet.",
     "Nian 371 descriptor: per-session sums 240 stress/131 control versus abstract 241/130; unresolved. T4 near peak, T3–T5 cognitive filler, two stress-only sessions, nominal not actual timestamps. OSF API inaccessible and DNS failed. SAM timestamped data restricted. Trifonova 84% concordance, Miller modeled secretion and delay, Bae AUC not rate, Smyth timing bias; no raw analysis or new control.",
     "F06h BKM-M0099: exact scalar positive concentration endpoint feasibility interval under independent bounded nonnegative secretion; without upper source bound elimination rate has no finite upper bound. ACTH concentration alone not flux. Synthetic interval [.0336472,.0789194] min^-1, no human calibration.",
-    "Keenan n32 estimated total/free kinetics differ and gain CV; Jung n12 8/8 with four overlap, two oral saliva exclusions, endogenous r .62 to .73 after outlier; Debono n14 cortisone rho .91 but cortisol nondetection/contamination. No raw matched data, no new voluntary control. F06i pivot to calibrated pupil signals."
+    "Keenan n32 estimated total/free kinetics differ and gain CV; Jung n12 8/8 with four overlap, two oral saliva exclusions, endogenous r .62 to .73 after outlier; Debono n14 cortisone rho .91 but cortisol nondetection/contamination. No raw matched data, no new voluntary control. F06i pivot to calibrated pupil signals.",
+    "F06i BKM-M0100: pupil ratio sign requires independently calibrated multiplicative residual bound; aggregate artificial-eye near geometry threshold 2.7356% conditional only. Three-level light contrast slope does not identify direct iris command under hidden additive mediator.",
+    "Hu baseline-specific attenuation and Kim reward/stimulus dissociation; Laeng direct constriction negative; no new raw human data or independent direct-control replication. Hayes OSF unavailable. F06j seek matched gaze/accommodation pupil data or pivot."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1018,15 +1025,20 @@
     "23312064",
     "15186998",
     "25425285",
-    "26812690"
+    "26812690",
+    "23365255",
+    "35758900",
+    "37699706",
+    "25953668",
+    "24285432"
   ],
-  "next_question": "Pivot to noninvasive pupillometry with independent luminance and gaze/accommodation calibration and separate direct light reflex dynamics: can externally calibrated perturbation-response identify voluntary input versus sensory pathway change? Seek open trial-level pupil traces and a negative control; avoid repetition of cortisol-only fitting.",
+  "next_question": "Can an independent matched pupil response dataset with gaze and accommodation measures plus randomized light and effort probes distinguish direct command from latent imagery/attention? Prioritize obtaining actual trial data or calibrated multiple-channel response; if inaccessible, pivot to accommodation or independent autonomic effector rather than repeating aggregate pupil papers.",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
+    "new_dois": 5,
+    "new_pmids": 5,
     "primary_randomized_intervention_reports": 0,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0099",
+    "mathematical_id": "BKM-M0100",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
