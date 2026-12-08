@@ -1,0 +1,128 @@
+{
+  "schema": "xi-operator-ast-0.3.0",
+  "status": "Descriptive typed expressions, not an executable parser or proof-assistant calculus",
+  "types": {
+    "N": "SquareMatrix[NonnegativeInt64], diagonal=0",
+    "T": "SquareMatrix[NonnegativeRational], diagonal=0",
+    "H": "Vector[Rational | UnboundedAbove]",
+    "W": "SquareMatrix[Rational]",
+    "alpha": "Rational in (0,1)",
+    "interval": "Pair[RationalLower,RationalUpper]"
+  },
+  "operators": [
+    {
+      "id": "DUAL_VALID",
+      "requires": [
+        "W*1=0",
+        "transpose(W)*1=0",
+        "sym(W) PSD by exact Schur elimination",
+        "W_ij=0 if i!=j and T_ij=0"
+      ],
+      "returns": "Exact validity certificate with positive pivots"
+    },
+    {
+      "id": "JOINT_LOG_MIXTURE",
+      "expression": {
+        "op": "sum",
+        "over": "all e with T_e>0",
+        "body": {
+          "op": "add",
+          "args": [
+            {
+              "op": "multiply",
+              "args": [
+                "T_e",
+                {
+                  "op": "exp",
+                  "args": [
+                    "L_e"
+                  ]
+                }
+              ]
+            },
+            {
+              "op": "negate",
+              "args": [
+                {
+                  "op": "multiply",
+                  "args": [
+                    "N_e",
+                    "L_e"
+                  ]
+                }
+              ]
+            },
+            "c_e"
+          ]
+        }
+      },
+      "constant": "c_e=log(N_e!)-(N_e+1)*log(1+T_e)",
+      "contract": "Fixed Gamma(1,1) in predeclared units; common full-data likelihood"
+    },
+    {
+      "id": "FENCHEL_CONJUGATE",
+      "let": "A=N_e+y",
+      "branches": [
+        {
+          "if": "A>0",
+          "value": "A*(log(A/T_e)-1)-c_e"
+        },
+        {
+          "if": "A=0",
+          "value": "-c_e"
+        },
+        {
+          "if": "A<0",
+          "value": "+infinity"
+        }
+      ]
+    },
+    {
+      "id": "CERTIFIED_LOWER_BOUND",
+      "expression": {
+        "op": "subtract",
+        "args": [
+          {
+            "op": "negate",
+            "args": [
+              {
+                "op": "sum",
+                "over": "all observed e",
+                "body": "f_star_e(W_e)"
+              }
+            ]
+          },
+          {
+            "op": "sum",
+            "over": "nodes i",
+            "body": "sym(W)_ii*H_i"
+          }
+        ]
+      },
+      "returns": "Outward rational interval or no finite bound"
+    },
+    {
+      "id": "REJECT",
+      "requires": [
+        "DUAL_VALID",
+        "Poisson/predictability/fixed-numerator premises",
+        "Correct gain bounds"
+      ],
+      "rule": "lower(B_interval)>=upper(log_interval(1/alpha))",
+      "returns": [
+        "REJECT_MODEL_FAMILY",
+        "INCONCLUSIVE"
+      ],
+      "error_contract": "P_true(any main-process false rejection at any time)<=alpha"
+    },
+    {
+      "id": "CYCLE4_FRONTIER",
+      "inputs": [
+        "eta>=0",
+        "delta>=0"
+      ],
+      "feasible_iff": "20*eta+16*delta>=3",
+      "scope": "Explicit reciprocal four-cycle centers specified in proof I3"
+    }
+  ]
+}

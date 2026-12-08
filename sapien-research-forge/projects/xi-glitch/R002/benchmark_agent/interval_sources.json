@@ -1,0 +1,23 @@
+{
+  "checked_after_first_computation": true,
+  "checked_date": "2026-12-08",
+  "sources": [
+    {
+      "author": "F. Garwood",
+      "year": 1936,
+      "title": "Fiducial Limits for the Poisson Distribution",
+      "doi": "10.1093/biomet/28.3-4.437",
+      "publisher_url": "https://academic.oup.com/biomet/article-abstract/28/3-4/437/220104",
+      "original_paper_copy_read": "https://jhanley.biostat.mcgill.ca/bios601/Intensity-Rate/Garwood1936.pdf",
+      "supported_claims": ["Exact Poisson confidence limits", "Discrete intervals may overcover", "Zero-count lower limit is zero"]
+    },
+    {
+      "organization": "SciPy",
+      "version": "1.17.0",
+      "title": "scipy.stats.chi2",
+      "url": "https://docs.scipy.org/doc/scipy-1.17.0/reference/generated/scipy.stats.chi2.html",
+      "supported_claims": ["ppf is inverse CDF", "isf is inverse survival function", "Chi-square degrees of freedom are the df parameter"]
+    }
+  ],
+  "novelty_limit": "No novelty claim for Garwood intervals, Bonferroni/union bounds, or standard PSD separation."
+}

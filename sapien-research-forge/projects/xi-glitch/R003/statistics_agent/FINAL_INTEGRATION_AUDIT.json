@@ -1,0 +1,36 @@
+{
+  "status": "PASS_SCOPE_CLARIFICATION_RESOLVED",
+  "date": "2026-12-08",
+  "audit_kind": "Read-only independent AI source/claim review",
+  "files": [
+    {
+      "path": "CANON_R003_AMENDMENTS.md",
+      "sha256": "12c4dca0e962f84e2fdd5f04eafdf7c34dc89e64699bfbc53d120308c01d6d97"
+    },
+    {
+      "path": "operators.py",
+      "sha256": "442fa90eb372999c2400586b284d1f599ce05869deb71bb9cb10756e07fc38fe"
+    },
+    {
+      "path": "run_all.py",
+      "sha256": "c4f5cb5a97fc0e75efdd31d2c76bb6d4defcd0ffb43bb2a00fe7d28f90ff0622"
+    },
+    {
+      "path": "benchmark_agent/exact_loop_optimizer.py",
+      "sha256": "563db8cfe4975a54dce665f4d7a8de7dd625ac0de3facda14c52a64e4297c251"
+    },
+    {
+      "path": "verification/RUN_SUMMARY.json",
+      "sha256": "ef3d1355b3b5a1d5b843b9ab94cb5a0965e6a3bed7c6e1d6eb392c4aa34a213b"
+    }
+  ],
+  "material_implementation_bugs": [],
+  "clarification": "RESOLVED: \u00a732 explicitly states unrestricted rank, free separable gains except h<=H, offdiagonal observations and external self-log bounds; it excludes automatic extension to diagonal likelihood/fixed rank/linked gains.",
+  "observed_existing_verification": {
+    "all_passed": true,
+    "script_count": 5,
+    "new_execution_by_auditor": false
+  },
+  "sealed_R002_modified": false,
+  "new_benchmarks_run": false
+}

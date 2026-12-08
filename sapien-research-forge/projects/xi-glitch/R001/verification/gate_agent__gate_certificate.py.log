@@ -1,0 +1,85 @@
+{
+  "status": "VERIFIED_EXACT_ARITHMETIC_IMPLEMENTATION_CHECKS",
+  "physical_evidence": false,
+  "random_seed": null,
+  "random_seed_reason": "No random operations; exact enumeration and rational arithmetic.",
+  "kernel": [
+    [
+      "7/10",
+      "1/10",
+      "1/10",
+      "1/10"
+    ],
+    [
+      "1/10",
+      "7/10",
+      "1/10",
+      "1/10"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "7/10",
+      "1/10"
+    ],
+    [
+      "1/10",
+      "1/10",
+      "1/10",
+      "7/10"
+    ]
+  ],
+  "observational_total_variation": "0",
+  "equivalent_decompositions": [
+    {
+      "leak": "0",
+      "hidden": "3/5"
+    },
+    {
+      "leak": "1/5",
+      "hidden": "1/2"
+    },
+    {
+      "leak": "2/5",
+      "hidden": "1/3"
+    },
+    {
+      "leak": "3/5",
+      "hidden": "0"
+    }
+  ],
+  "illustrative_leakage_bound": "1/20",
+  "illustrative_clean_full_pipeline_bound": "1/100",
+  "null_success_bound": "119/2000",
+  "illustrative_n": 100,
+  "illustrative_successes": 15,
+  "e_value_predictable_alternative": {
+    "exact": "13533947780937518919626996644260635457951749106789729790885212216062780897008990117564900000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000/69614450789487118656477514150364027768249119524639424109286776303616935276264758145997604928973845983949828093335424579115706809318144094757888776916321710781923867983174392051395876513461778338779342069018680566612763158434106013317909366244639981532234484982839745242837089513962749",
+    "float": 194.41290748473963
+  },
+  "optional_stopping_enumeration": {
+    "horizon": 12,
+    "number_of_paths": 4096,
+    "null_rate": "1/4",
+    "alternative": "1/2",
+    "threshold": "20",
+    "expected_final_e": "1",
+    "crossing_probability": {
+      "exact": "23633/2097152",
+      "float": 0.011269092559814453
+    },
+    "ville_bound": "1/20"
+  },
+  "leakage_rate_explaining_true_success_0.15": {
+    "exact": "14/99",
+    "float": 0.1414141414141414
+  },
+  "unexplained_fraction_if_true_rate_0.15_and_leakage_le_0.05": {
+    "exact": "181/1881",
+    "float": 0.0962254120148857
+  },
+  "python_version": "3.12.16",
+  "runtime_seconds": 0.25695134500165295
+}
+
+STDERR

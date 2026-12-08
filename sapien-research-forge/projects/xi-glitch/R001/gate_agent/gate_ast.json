@@ -1,0 +1,70 @@
+{
+  "schema": "xi.glitch.gate-certificate/0.2.0",
+  "status": "THEOREM_CONDITIONAL",
+  "types": {
+    "q": "ConditionalProbabilityUpperBound[CleanWholeInvestigation]",
+    "epsilon": "ConditionalProbabilityUpperBound[OrdinaryLeakage]",
+    "Y": "Bool[PreregisteredCompletePipelineSuccess]",
+    "a": "PredictableAlternativeProbability",
+    "b": "ConditionalProbabilityUpperBound[NullCompletePipelineSuccess]"
+  },
+  "constraints": [
+    "0<=q<=1",
+    "0<=epsilon<=1",
+    "b=epsilon+(1-epsilon)*q",
+    "0<b<1",
+    "b<=a<1",
+    "a is F_previous measurable",
+    "E[Y|F_previous]<=b"
+  ],
+  "null_bound_ast": [
+    "add",
+    "epsilon",
+    [
+      "mul",
+      [
+        "sub",
+        1,
+        "epsilon"
+      ],
+      "q"
+    ]
+  ],
+  "e_factor_ast": [
+    "add",
+    1,
+    [
+      "mul",
+      [
+        "div",
+        [
+          "sub",
+          "a",
+          "b"
+        ],
+        [
+          "mul",
+          "b",
+          [
+            "sub",
+            1,
+            "b"
+          ]
+        ]
+      ],
+      [
+        "sub",
+        "Y",
+        "b"
+      ]
+    ]
+  ],
+  "claims": [
+    "nonnegative_e_factor",
+    "conditional_expected_e_factor_le_1",
+    "product_is_nonnegative_supermartingale",
+    "probability_sup_product_ge_1_over_alpha_le_alpha"
+  ],
+  "observation_unit": "complete investigation, preserving correlated details and candidate-search multiplicity",
+  "physical_inference": "No hidden ontology or subjective identity is identified by null rejection."
+}

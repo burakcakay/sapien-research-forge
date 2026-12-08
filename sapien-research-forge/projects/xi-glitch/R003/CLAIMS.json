@@ -1,0 +1,311 @@
+{
+  "schema": "xi-glitch-claims-0.4.0",
+  "round": "R003",
+  "date": "2026-12-08",
+  "inherited_claims": "../R002/CLAIMS.json",
+  "evidence_classes": [
+    "THEOREM",
+    "VERIFIED",
+    "EMPIRICAL",
+    "HYPOTHESIS",
+    "REFUTED"
+  ],
+  "real_world_empirical_results": [],
+  "claims": [
+    {
+      "result_id": "XI-R003-C1",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Finite lower-only log feasibility is equivalent to absence of a negative directed cycle with costs H_i+H_j-2*l_ij; feasible inputs have a rank-zero realization.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed"
+      ],
+      "derivation": "proofs_agent/STRONG_CONNECTIVITY_CLOSURE.md C1",
+      "evidence": [
+        "proofs_agent/closure_results.json"
+      ],
+      "limitations": [
+        "Not a two-sided box solver",
+        "Strong connectivity not required"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-C2",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Strongly connected finite lower-log support bounds all gauge-fixed potentials and centered Gram matrices explicitly, hence gives compact latent and observed slices.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Strongly connected finite-lower support"
+      ],
+      "derivation": "proofs_agent/STRONG_CONNECTIVITY_CLOSURE.md C2",
+      "evidence": [
+        "proofs_agent/closure_results.json"
+      ],
+      "limitations": [
+        "Unbounded below log regions need another coercivity argument"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-C3",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "The observed log-channel family is closed and convex on strongly connected support.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Strongly connected observed support"
+      ],
+      "derivation": "proofs_agent/STRONG_CONNECTIVITY_CLOSURE.md C3",
+      "evidence": [
+        "proofs_agent/closure_results.json"
+      ],
+      "limitations": [
+        "Sufficient condition, not necessary characterization"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-C4",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "A disjoint nonempty compact convex finite-log region has a strict supported rational dual certificate.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Strongly connected support",
+        "Nonempty compact convex log region"
+      ],
+      "derivation": "proofs_agent/STRONG_CONNECTIVITY_CLOSURE.md C4-C5",
+      "evidence": [
+        "proofs_agent/closure_results.json"
+      ],
+      "limitations": [
+        "Existence, not completeness of fixed rays or fixed precision",
+        "No universal denominator/runtime bound"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-COUNT-ATTAIN",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Strongly connected positive-count support gives compact closed Poisson model sublevels and a finite attained minimum.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Known positive finite observed exposures",
+        "Finite nonnegative counts",
+        "Strongly connected positive-count support"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 1-2",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json"
+      ],
+      "limitations": [
+        "Strict F<b regions need not be compact",
+        "Finite H condition matters"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-OBSERVED-UNIQUE",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Under count-attainment conditions the conditional constrained optimum of the full observed log vector is unique.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "R003-COUNT-ATTAIN assumptions"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 3",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json"
+      ],
+      "limitations": [
+        "Latent geometry and missing rates need not be unique",
+        "Not identification of physical truth under misspecification"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-DUAL-ATTAIN",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "At the attained finite optimum, the score gradient g=T*exp(L*)-N extends to a supported valid dual attaining exactly the primal value.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "R003-COUNT-ATTAIN assumptions"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 4",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json",
+        "benchmark_agent/exact_loop_optimizer_results.json"
+      ],
+      "limitations": [
+        "Specific affine-cone/smooth-likelihood proof",
+        "Rational strict-gap existence does not guarantee equality-boundary certification"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-EXACT-LOOP",
+      "evidence_class": "VERIFIED",
+      "status": "VERIFIED",
+      "precise_claim": "Constructed three-cycle N10,T1,H0 has unique observed optimum0 and matching W=9(I-P), with exact value3*(1+log(10!)-11*log2).",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Constructed integer fixture; not sampled data"
+      ],
+      "derivation": "benchmark_agent/EXACT_LOOP_OPTIMUM.md",
+      "evidence": [
+        "benchmark_agent/exact_loop_optimizer_results.json"
+      ],
+      "limitations": [
+        "Not a power estimate or empirical physics finding"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-OBSERVED-SC-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Observed strong connectivity alone does not force finite count-optimum attainment.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "Zero-count edges allowed"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 5",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json",
+        "benchmark_agent/exact_loop_optimizer_results.json"
+      ],
+      "limitations": [
+        "Positive-count support is a different graph"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-UNBOUNDED-GAIN-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Positive-count strong connectivity without finite gain bounds need not ensure finite optimum attainment.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "One self-log upper bound missing"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 5",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json"
+      ],
+      "limitations": [
+        "Explicit counterexample, not necessity of all hypotheses in every instance"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-LATENT-UNIQUE-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "A unique observed fitted channel need not specify a unique geometry.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed",
+        "H=1, cycle N=T=1"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 5",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json"
+      ],
+      "limitations": [
+        "Two explicit noncongruent triangles share the observed optimum"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    },
+    {
+      "result_id": "XI-R003-STRICT-COMPACT-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Compact closed sublevels do not make a strict F<b region compact.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Offdiagonal observations only",
+        "Finite external self-log upper bounds H",
+        "Unrestricted latent rank",
+        "Coincident labelled coordinates allowed"
+      ],
+      "derivation": "statistics_agent/COMPACT_COUNT_THEOREM.md 5",
+      "evidence": [
+        "statistics_agent/compactness_audit_results.json"
+      ],
+      "limitations": [
+        "Boundary equality excluded from strict region"
+      ],
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false,
+      "global_novelty_claim": false
+    }
+  ]
+}

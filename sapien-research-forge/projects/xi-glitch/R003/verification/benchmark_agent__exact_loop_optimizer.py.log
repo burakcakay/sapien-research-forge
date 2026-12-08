@@ -1,0 +1,128 @@
+{
+  "positive_count_case": {
+    "counts": [
+      [
+        0,
+        10,
+        0
+      ],
+      [
+        0,
+        0,
+        10
+      ],
+      [
+        10,
+        0,
+        0
+      ]
+    ],
+    "unique_observed_log_optimizer": [
+      "0",
+      "0",
+      "0"
+    ],
+    "optimizer_latent_realization": "All coordinates zero, all h_i=0, centered gain potential q=0.",
+    "gradient_at_optimizer": [
+      "-9",
+      "-9",
+      "-9"
+    ],
+    "scalar_halfspace_KKT_multiplier": "9",
+    "witness": [
+      [
+        "9",
+        "-9",
+        "0"
+      ],
+      [
+        "0",
+        "9",
+        "-9"
+      ],
+      [
+        "-9",
+        "0",
+        "9"
+      ]
+    ],
+    "symmetric_part": [
+      [
+        "9",
+        "-9/2",
+        "-9/2"
+      ],
+      [
+        "-9/2",
+        "9",
+        "-9/2"
+      ],
+      [
+        "-9/2",
+        "-9/2",
+        "9"
+      ]
+    ],
+    "skew_part": [
+      [
+        "0",
+        "-9/2",
+        "9/2"
+      ],
+      [
+        "9/2",
+        "0",
+        "-9/2"
+      ],
+      [
+        "-9/2",
+        "9/2",
+        "0"
+      ]
+    ],
+    "symmetric_eigenvalues": {
+      "0": 1,
+      "27/2": 2
+    },
+    "conjugate_masses_N_plus_W": [
+      "1",
+      "1",
+      "1"
+    ],
+    "R002_exact_dual_check": {
+      "valid": true,
+      "symmetric_rank": 2,
+      "positive_pivots": [
+        "9",
+        "27/4"
+      ]
+    },
+    "primal_optimum_exact": "3*(1+log(10!)-11*log(2))",
+    "dual_optimum_exact": "3*(1+log(10!)-11*log(2))",
+    "symbolic_primal_dual_gap": "0",
+    "global_gap_identity": "F(L)-F*=sum_i(exp(L_i)-1-L_i)-9*sum_i L_i",
+    "optimum_high_precision": "25.43938076074835067490846797963338436915524779898738603058426971686720243539821",
+    "rational_Fenchel_enclosure": {
+      "lower_rational": "66044408403552497310782395867913397/2596148429267413814265248164610048",
+      "upper_rational": "132088816807104994621564791735826893/5192296858534827628530496329220096",
+      "lower_display": 25.43938076074835,
+      "upper_display": 25.43938076074835,
+      "width_display": 1.9066706449433635e-32
+    },
+    "alpha": "1/20",
+    "threshold_log20": {
+      "lower_rational": "15554731272985784316151163108331323/5192296858534827628530496329220096",
+      "upper_rational": "243042676140402879939861923567677/81129638414606681695789005144064",
+      "lower_display": 2.995732273553991,
+      "upper_display": 2.995732273553991,
+      "width_display": 9.62964972193618e-34
+    },
+    "exact_interval_comparison_rejects": true,
+    "certified_margin_display": 22.44364848719436,
+    "rational_fixed_witness_used_without_float_search": true
+  },
+  "zero_count_infimum": "-3*log(2)",
+  "zero_count_primal_attained": false,
+  "zero_count_dual_attained": true,
+  "reference_archive_modified": false
+}

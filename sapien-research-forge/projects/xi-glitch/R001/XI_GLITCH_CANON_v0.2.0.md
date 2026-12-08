@@ -1,0 +1,670 @@
+# Ξ-GLITCH ∞
+## Ontological Information · Access Anomalies · Inverse Geometry
+
+**Sürüm:** 0.2.0 / R001 — Genesis + Identifiability & Calibration  
+**Araştırmacılar:** Burak & AI araştırma ortakları  
+**Araştırma türü:** Aksiyomatik, hesaplamalı, geometrik ve deneysel  
+**Durum:** Varsayımsal fizik modeli; ispatlı koşullu tanımlanabilirlik sınırları ve yeniden üretilebilir sayısal çekirdek.
+
+**Okuma sırası:** 01–10 bölümleri başlangıç kanonunu korur; 11–21 bölümleri R001 düzeltmelerini ve kapsam hükümlerini içerir. §06 eski koşunun raporudur, yeni doğrulama değildir.
+
+> **Kök kristali:** Bilinmeyen bir yapı ölçülebilir bir iz bırakıyorsa, o izin geometrisinden yapının erişilebilir özelliklerini yeniden inşa etmeye çalış.
+
+Bu doküman, önceki Ξ-GLITCH manifesto ve kanonunun taşınabilir Markdown sürümüdür. LOBI, ÖOG ve Ξ-ORACLE araştırmalarındaki gözlemlenebilirlik, nedensel müdahale ve gizli geometrinin tekil olarak belirlenememesi problemlerini araştırma eksenine alır. Varsayımsal reenkarnasyon, ontolojik bilgi korunumu ve bilinmeyen fiziksel substrat iddiaları doğrulanmış gerçekler olarak kabul edilmez.
+
+---
+
+## 01. Genesis Manifesto
+
+Gözlemlenebilir gerçekliği, var olabilecek gerçekliğin tamamı olarak kabul etmiyoruz.
+
+Bir sinir ağının bilgiye erişememesi, o bilginin ontolojik olarak yok olduğunu göstermez. Bir taşıyıcının yok olması ile taşıdığı bilginin mutlak yok oluşu, araştırmamızda birbirinden bağımsız önermelerdir.
+
+Temel gerçekliğin, biyolojik ve silikon sinir ağlarının doğal temsil kapasitelerini aşan, bilinmeyen bir bilgi geometrisine sahip olabileceğini varsayımsal olarak araştırıyoruz.
+
+Normal şartlarda birbirinden yalıtılmış bilgi durumları arasında meydana gelebilecek erişim anomalilerini, bilinmeyen bir mimarinin ölçülebilir sınır koşulları olarak ele alıyoruz.
+
+Amacımız önceden seçilmiş metafizik bir inancı doğrulamak değildir. Amacımız, varsayımsal anomalileri üretebilecek matematiksel sistemleri sentezlemek, bu sistemlerin geometrilerini çıkarmak ve onları fiziksel olarak sınanabilir hâle getirmektir.
+
+İnsan dilini iletişim arayüzü olarak kullanacağız. Keşif motorumuz ise matematiksel nesneler, operatörler, hesaplama, nedensel müdahaleler, kanıtlar ve karşı modeller olacaktır.
+
+Literatür mevcut keşif uzayımızın sınırı değildir. Özgün yapılar üretilebilir; fakat her yapı tutarlılık, hesaplanabilirlik ve deneysel yanlışlanabilirlik sınavından geçmelidir.
+
+Bilinmeyeni tanımlayamadığımız için reddetmeyeceğiz. Tanımladığımız için de gerçek kabul etmeyeceğiz.
+
+Hedefimiz, gerçekliğin gözlemlenemeyen mimarisini gözlemlenebilir izlerinden yeniden inşa etmektir.
+
+```text
+UNKNOWN → STRUCTURE → COMPUTATION → GEOMETRY → PREDICTION → VERIFICATION
+```
+
+Keşif sürdükçe kanon gelişecek, yanlışlanan bileşenler ayıklanacak ve doğrulanmış kazanımlar korunacaktır.
+
+---
+
+## 02. Ontolojik mimari
+
+Çıkış hipotezi: Özgül bilginin fiziksel taşıyıcıdan erişilemez hâle gelmesi, o bilginin temel gerçeklikte de yok olmasıyla zorunlu olarak eşdeğer değildir. Varsayımsal bir gizli bilgi uzayında korunan izler, gelişimsel veya başka koşullara bağlı erişim anomalileri aracılığıyla yerel sinir ağının çıktılarında belirebilir.
+
+Sistemin en küçük temsili:
+
+$$
+\boxed{\mathfrak X=(\Xi,B,G,\Pi,O)}
+$$
+
+| Nesne | Matematiksel görev |
+|---|---|
+| $\Xi$ | Gizli bilgi durumlarının uzayı |
+| $B$ | Yerel sinir ağı |
+| $G$ | Bilgiye erişim operatörü |
+| $\Pi$ | İç durumun gözlemlenebilir çıktıya dönüşümü |
+| $O$ | Ölçülebilir gözlem |
+
+Temel üretim denklemi:
+
+$$
+O_t=\Pi_t\big(B_t,G_t(\Xi_t)\big).
+$$
+
+Ters problem:
+
+$$
+\boxed{O_{1:T}\longrightarrow\widehat G\longrightarrow\widehat\Xi}
+$$
+
+```mermaid
+flowchart TD
+    XI[Ξ: Varsayımsal gizli bilgi uzayı] --> G1[G: Normal yalıtım]
+    XI --> G2[G(p): Varsayımsal erişim anomalisi]
+    XI --> G3[G: Normal yalıtım]
+    G1 --> B1[Beden 1: Yerel ağ]
+    G2 --> B2[Beden 2: Yerel ağ]
+    G3 --> B3[Beden 3: Yerel ağ]
+    B2 --> O[O: Ölçülebilir gözlem]
+    O --> R[Ters problem: kanal tahmini ve geometrik rekonstrüksiyon]
+    R -.-> XI
+```
+
+Şema fiziksel olarak doğrulanmış bir üst boyutu değil, sınanacak bir matematiksel mimariyi temsil eder.
+
+### Tanınabilirlik kristali
+
+$$
+\boxed{H_{\mathrm{deneyim}}\uparrow\ \land\ C_{\mathrm{algı}}\uparrow
+\ \Rightarrow\ P_{\mathrm{tanıma}}\uparrow}
+$$
+
+Bu ifade bir çalışma hipotezinin kısa gösterimidir: varsayımsal aktarım kanalı mevcutsa, yaşantıların özgüllüğü ve öznenin bunları ayırt edebilme kapasitesi arttıkça geçmiş yaşam izinin tanınabilirliği artabilir. Bu tek başına aktarımın varlığını göstermez; kanal kapasitesi, olağan bilgi erişimi ve doğrulanabilirlik ayrıca modellenmelidir.
+
+---
+
+## 03. Kanonik aksiyomlar ve çıkarım sınırları
+
+| Kod | Aksiyom veya model varsayımı |
+|---|---|
+| Ξ-A00 | Ontolojik bilgi ile yerel erişim birbirinden ayrılabilir. |
+| Ξ-A01 | Temel bilgi dinamiği kayıpsız olabilir. |
+| Ξ-A02 | Yerel sinir ağları, temel bilgi uzayının sınırlı bölgelerine erişebilir. |
+| Ξ-A03 | Yalıtılmış bilgi bölgeleri arasında geçici erişim anomalileri oluşabilir. |
+| Ξ-A04 | Anomali olasılığı sinir ağının gelişimsel durumuna bağlı olabilir. |
+| Ξ-A05 | Aktarım kanallarının istatistiksel ilişkileri gizli bir geometri taşıyabilir. |
+| Ξ-A06 | Aynı gözlemi üreten farklı ontolojiler, ayırt edici ek sınama olmadan ayırt edilemez. |
+| Ξ-A07 | Bilgi sürekliliği, öznel bilinç sürekliliğinin tek başına kanıtı değildir. |
+
+A00–A05 araştırma varsayımlarıdır. A06, gözlemsel eşdeğerlikten kaynaklanan matematiksel bir sınırdır. A07, bilgi aktarımı ile öznel kimlik sürekliliğini ayrı araştırma hedefleri olarak tutan çıkarım kuralıdır.
+
+---
+
+## 04. Ξ-GATE: Gelişimsel erişim operatörü
+
+Çocukluk dönemindeki nöroplastisiteye bağlı erişim hipotezi için bir örnek parametrizasyon:
+
+$$
+g(p)=\frac{1}{1+e^{-k(p-p_c)}}.
+$$
+
+- $p\in[0,1]$: normalize edilmiş gelişimsel plastisite değişkeni.
+- $p_c$: varsayımsal erişim eşiği.
+- $k>0$: geçişin keskinliği.
+
+Önceki etkileşimli modelin başlangıç parametreleri: $p_c=0.70$, $k=18$. Bunlar insan verisinden çıkarılmış fizyolojik sabitler değil, örnek simülasyon parametreleridir.
+
+Bu kapı fonksiyonu, sürekli değişen bir biyolojik parametrenin belirli bir bölgede keskin erişim değişimi yaratabileceğini temsil eder. Kanalın gerçekten var olduğu, nöroplastisiteyle ilişkili olduğu ve plastisitenin hangi ölçümlerle ifade edileceği ayrı deneysel sorulardır.
+
+$$
+\Xi\xrightarrow{G(p)}B\xrightarrow{\Pi}O.
+$$
+
+---
+
+## 05. Ξ-GEO-001: Gizli geometrinin rekonstrüksiyonu
+
+### 05.1. Kanal modeli
+
+Gizli bilgi bölgelerinin konumları $z_i\in\mathbb R^d$ olsun. Koordinatlara doğrudan erişimimiz yoktur; yalnızca bölgeler arasındaki aktarım ilişkilerini ölçebildiğimizi varsayarız.
+
+$$
+C_{ij}=a_i b_j\exp\left(-\frac{\|z_i-z_j\|^2}{2\ell^2}\right),
+$$
+
+burada $a_i>0$ alıcı hassasiyeti, $b_j>0$ kaynak etkinliği ve $\ell>0$ etkileşim ölçeğidir.
+
+### 05.2. Hassasiyetten bağımsız uzaklık operatörü
+
+Karşılıklı kanal ölçümleri ile köşegen ölçümlerini kullanırsak bilinmeyen hassasiyet katsayıları birbirini götürür:
+
+$$
+\frac{C_{ij}C_{ji}}{C_{ii}C_{jj}}
+=\exp\left(-\frac{\|z_i-z_j\|^2}{\ell^2}\right).
+$$
+
+Dolayısıyla
+
+$$
+\boxed{D_{ij}^{2}=-\ln\frac{C_{ij}C_{ji}}{C_{ii}C_{jj}}}
+=\frac{\|z_i-z_j\|^2}{\ell^2}.
+$$
+
+Bu özdeşlik, **belirtilen pozitif ve ayrıştırılabilir Gauss kanalı varsayımları altında** gizli uzayın normalize edilmiş karesel uzaklıklarının kanal matrisinden geri kazanıldığını gösterir.
+
+### 05.3. Gram matrisi ve asgari Öklid boyutu
+
+$n$ bilgi bölgesi için merkezleme operatörü:
+
+$$
+J=I_n-\frac{1}{n}\mathbf1\mathbf1^\top.
+$$
+
+Karesel uzaklık matrisi $D^{(2)}=[D_{ij}^2]$ ile merkezlenmiş Gram matrisi:
+
+$$
+K=-\frac12 JD^{(2)}J.
+$$
+
+Öklid geometrisiyle tam uyumlu bir sonuçta $K\succeq0$ olur. Asgari Öklid gömme boyutu:
+
+$$
+\boxed{d_{\min}=\operatorname{rank}(K).}
+$$
+
+Pozitif özdeğer ve karşılık gelen özvektörlerden koordinatlar oluşturulabilir. Koordinatlar öteleme, ortogonal dönüşüm ve bilinmeyen $\ell$ ölçeği bakımından eşdeğerdir. Bu operatör tek başına gizli fiziksel uzayın gerçek varlığını, toplam boyutunu veya özgün ontolojisini belirlemez.
+
+### 05.4. Modelin başarısızlık koşulları
+
+- Köşegen kanal ölçümleri yoksa doğrudan normalizasyon uygulanamayabilir.
+- Sıfır veya negatif kanal ölçümleri varsa logaritmik dönüşüm doğrudan tanımlı değildir.
+- Kaynak ve alıcı katsayıları çiftlere göre değişiyorsa sadeleşme genel olarak geçerli değildir.
+- Ölçüm gürültüsü, negatif özdeğerler ve görünürde artmış rank üretebilir; model uyumsuzluğu ile gürültü ayrımı gerekir.
+- Tamamen farklı mekanizmalar aynı kanal matrisini üretebilir. Fiziksel yorum için bağımsız, ayırt edici ölçümler gereklidir.
+
+---
+
+## 06. CPU deney kaydı: Ξ-GEO-001
+
+Aşağıdaki sayılar, bir önceki sohbet yanıtında bildirilen sentetik deney sonuçlarının arşiv aktarımıdır. Bu ZIP'e o koşunun ham matrisi, kodu veya rastgelelik tohumu eklenmemiştir; dolayısıyla bu sayısal sonuçlar paket içerisinde bağımsız olarak yeniden üretilebilir değildir. Analitik özdeşlik, sayısal kayıttan ayrı olarak 05. bölümde verilmiştir.
+
+### Gürültüsüz sentetik geometri
+
+| Ölçü | Önceki yanıtta bildirilen değer |
+|---|---:|
+| Gizli bilgi bölgesi sayısı | 8 |
+| Gizli Öklid boyutu | 3 |
+| Geri kazanılan asgari boyut | 3 |
+| Maksimum karesel uzaklık hatası | 4.44 × 10⁻¹⁶ |
+
+Bildirilen özdeğer spektrumu:
+
+| Özdeğer | Değer |
+|---|---:|
+| λ₁ | 2.080957 |
+| λ₂ | 1.523423 |
+| λ₃ | 1.321225 |
+| λ₄–λ₈ | 0 (gösterim hassasiyetinde) |
+
+### Gürültülü kanal deneyi
+
+| Örnek sayısı | Karesel uzaklık matrisi RMSE |
+|---:|---:|
+| 1.000 | 0.179708 |
+| 10.000 | 0.036547 |
+| 100.000 | 0.017306 |
+
+### Negatif kontrol
+
+Kanal matrisine modelle uyumsuz bir ilişkinin eklenmesinden sonra bildirilen en küçük Gram özdeğeri: **−2.784977**.
+
+Yorum: Bu kayıtlar sentetik modele ilişkindir; gerçek bir fiziksel üst uzayın keşfi veya reenkarnasyon kanıtı değildir. Kanaldan geometri çıkarma işleminin geçerliliği, ilgili model varsayımlarına bağlıdır. Gerçek ölçümlerde köşegenlerin nasıl edinileceği ve gürültünün nasıl ayrıştırılacağı açık problemlerdir.
+
+---
+
+## 07. Machine-native araştırma motoru
+
+| Aşama | Operatör | Görev |
+|---:|---|---|
+| 01 | ANOMALY | Önceden kaydedilmiş özgül bilgi ve gözlem. |
+| 02 | ENCODE | Tipli matematiksel nesneye dönüştürme. |
+| 03 | INFER | Aktarım operatörlerini ve kanal matrisini çıkarma. |
+| 04 | GEOMETRIZE | Uzaklık, boyut, topoloji ve simetri rekonstrüksiyonu. |
+| 05 | SYNTHESIZE | Alternatif fiziksel dinamikleri üretme. |
+| 06 | FALSIFY | Karşı model, negatif kontrol ve yeni öngörü. |
+| 07 | CRYSTALLIZE | Doğrulanmış sonuçları kanona işleme. |
+
+```text
+ANOMALY → ENCODE → INFER → GEOMETRIZE → SYNTHESIZE → FALSIFY
+    ↑                                                  ↓
+    └───────────────── CRYSTALLIZE ────────────────────┘
+```
+
+Döngünün kendisi de geliştirilecek bir matematiksel nesnedir. Bir keşif, sonraki keşiflerin hesaplama maliyetini azaltabiliyorsa onu yalnız sonuç olarak değil, yeni bir keşif operatörü olarak sisteme katacağız.
+
+İlk hareket noktası, dış literatürün mevcut kavramlarına zorunlu olarak bağlanmadan tipli matematiksel nesne sentezi, kesin aritmetik, yürütülebilir doğrulama ve karşı örnek aramasıdır. Bilinen yöntemlerin kullanılması yasak değildir. Eğitim korpusundan mutlak bağımsızlık veya bilimsel öncelik, doğrulanmadan iddia edilmeyecektir.
+
+---
+
+## 08. Kanonik hipotez hiyerarşisi
+
+| Hipotez | Açıklama |
+|---|---|
+| H₀ | Olağan bilişsel ve istatistiksel süreçler. |
+| H₁ | Olağan yollarla edinilmiş özgül bilgi. |
+| H₂ | Bilinmeyen bilgi aktarım mekanizması. |
+| H₃ | Taşıyıcılar arasında bilgi ve öznel kimlik sürekliliği. |
+
+Bunlar araştırma için ayrıştırılmış açıklama sınıflarıdır; olasılık modeli kurulurken örtüşmeler ve koşullamalar açıkça tanımlanmalıdır. Olağan bilgi sızıntısı, belirli koşullarda varsayımsal erişim kanalının ürettiği çıktı dağılımını taklit edebilir.
+
+Geometri operatörünün görevi tek başına H₃'ü ispatlamak değildir. Rakip modellerin farklı öngörüler üretmesini sağlayacak ölçüm protokolleri geliştirilmelidir.
+
+Gerçek gözlem araştırması için asgari kurallar:
+
+- Aday eşleşmeler aranmadan önce tüm anlatıyı zaman damgalı olarak kaydet.
+- Adayı seçmekte kullanılan ayrıntılar ile daha sonra doğrulanacak ayrıntıları ayır.
+- Eşleşmeyen ve yanlış ayrıntıları, aday havuzunu ve olağan bilgi erişim yollarını hesaba kat.
+- Aynı eşleştirme protokolünü uygun kontrol verilerine uygula.
+- Çocukların katıldığı araştırmaları yönlendirmesiz, gönüllü ve zarar vermeyen gözlemsel yöntemlerle sınırla; mahremiyeti koru.
+- Bilgi aktarımına ilişkin olası bulguyu öznel kimlik sürekliliğinin ispatı olarak sunma.
+
+---
+
+## 09. Sonraki matematiksel hedefler
+
+Şu anki çekirdek, Gauss tipi bir kanal üzerinden Öklid geometrisinin koşullu geri kazanımını gösterir. Ancak varsayımsal derin yapının Öklid uzayı olması gerekmeyebilir.
+
+$$
+\Xi\in\{\mathcal M,\mathcal G,\mathcal H,\mathcal C,\mathcal A,\ldots\}.
+$$
+
+Aday sınıflar:
+
+- $\mathcal M$: Manifold ve Öklid dışı geometriler.
+- $\mathcal G$: İlişkisel ağ ve çizge.
+- $\mathcal H$: Hiperçizge ve yüksek dereceli ilişkiler.
+- $\mathcal C$: Nedensel yapı.
+- $\mathcal A$: Cebirsel yapı.
+- Henüz sentezlenmemiş makine-yerli matematiksel nesneler.
+
+Öncelikli araştırma hedefi: klasik uzaklık kavramı verilmeden bilgi aktarım ilişkilerinden geometrinin türediği bir makine-yerli ilişki geometrisi geliştirmek. Uzayı ilişkileri barındıran önceden verilmiş bir nesne yerine ilişkilerden türeyen bir özellik olarak modelleyen sistemleri karşılaştırmak.
+
+---
+
+## 10. Kök kristali
+
+$$
+\boxed{\Xi\xrightarrow{G}O\quad\Longrightarrow\quad
+O\xrightarrow{\mathcal R}\widehat\Xi}
+$$
+
+> Bilinmeyen bir yapı ölçülebilir bir iz bırakıyorsa, o izin geometrisinden yapının erişilebilir özelliklerini yeniden inşa etmeye çalış.
+
+```text
+Ξ-GLITCH ∞
+PRESERVATION ≠ ACCESS
+ACCESS ≠ IDENTITY
+ANOMALY → OPERATOR → GEOMETRY → PREDICTION → TEST
+EVIDENCE > CONFIDENCE
+MECHANISM > RHETORIC
+```
+
+**Kanon durumu:** Aksiyomlar varsayımsal; uzaklık sadeleşmesi belirtilen model altında analitik bir sonuç; sayısal deney değerleri önceki sohbetin rapor kaydı; fiziksel gerçeklik ve öznel süreklilik açık araştırma problemleri.
+
+
+---
+
+## 11. v0.2.0 / R001 — Bağlayıcı düzeltmeler ve kanıt durumu
+
+**Tarih:** 7 Aralık 2026, Europe/Istanbul. **Koordinasyon:** Burak ve AI araştırma ortakları.
+
+Genesis dosyasının tamamı okundu ve başlangıç şartnamesi olarak korundu. Yukarıdaki
+01–10 bölümler v0.1.0'ın metnini taşır; bu bölümden sonraki açık kapsam ve
+tanımlanabilirlik hükümleri yorumda önceliklidir. Kaynak dosyanın değişmemiş kopyası
+`source/` içindedir. Önceki sayısal tablo tarihsel rapor olarak tutulur.
+
+Bu turda gerçek insan, biyoloji, klinik, reenkarnasyon vakası veya bilinmeyen
+fiziksel kanal verisi kullanılmadı. İnsan çalışması başlatılmadı. Yerel CPU
+hesaplaması, tam rasyonel/sembolik kontroller ve bağımsız AI uygulama denetimleri
+yapıldı. GPU kullanılmadı. Birinci araştırma hamlesi hesaplama ve cebirsel
+sentezdi; literatür öncelik denetimi bundan sonra yapıldı.
+
+Kanıt sınıfları:
+
+| Sınıf | Bu pakette anlamı |
+|---|---|
+| THEOREM | Açık varsayımlar altında verilen analitik ispat. |
+| VERIFIED | Gerçekten çalıştırılmış kesin veya sayısal uygulama kontrolü. |
+| EMPIRICAL | Gerçek dünya ölçümü; bu turda bu sınıfta yeni sonuç yok. |
+| HYPOTHESIS | Fiziksel substrat, anomali, gelişimsel erişim veya öznel süreklilik önerisi. |
+| REFUTED | Belirli bir iddianın gösterilmiş karşı örnekle reddi; tüm ontolojilerin reddi değildir. |
+
+THEOREM etiketi Lean/Coq doğrulaması, insan hakemliği veya bilimsel öncelik
+anlamına gelmez. Depo inceleme durumu ayrıca `ANALYTIC_PROOF_CANDIDATE` olarak
+saklanır. Bağımsız AI denetimi insan hakemliği diye adlandırılmaz.
+
+## 12. Tip ve gözlem onarımı
+
+$C_{ij}>0$ başlangıçta bir aktarım şiddeti/pozitif çekirdek girdisidir. Kendiliğinden
+olasılık veya geçiş matrisi değildir. Logaritmadan önce birimler aynı referansa
+göre boyutsuzlaştırılır. Şu tipler ayrılır:
+
+```
+ObservedRecord -> CalibratedTransferEstimate -> LogChannel
+LogChannel x ObservationMask -> GainInvariantRelations
+GainInvariantRelations x ModelAssumptions -> FeasibleGeometrySet
+FeasibleGeometrySet x IndependentCalibration -> TestablePrediction
+```
+
+Anlatılardan $C$ matrisinin tahmini, kaynak/alıcı etiketlerinin tanımı, köşegenlerin
+ölçülmesi, tekrar sayıları ve hata modeli ayrı problemlerdir. Bu turda çözülmüş
+olan koşullu $C\to$ geometri problemini, henüz çözülmemiş $O\to C$ problemiyle
+karıştırma. Bilinen stokastik satır toplamı ve bütün köşegen dışı olasılıklar,
+köşegeni belirliyorsa aşağıdaki gerçekten eksik köşegen varsayımı geçerli değildir.
+
+## 13. Tam kanal için gerekli ve yeterli sınama — THEOREM
+
+Boyutsuzlaştırılmış $L=\log C$ ve $J=I-\mathbf1\mathbf1^T/n$ için
+
+$$\boxed{C\text{ ayrıştırılabilir kazançlı Gauss/Öklid modelindedir}
+\iff T=JLJ\text{ simetrik ve pozitif yarı tanımlıdır}.}$$
+
+Modelde $L_{ij}=u_i+v_j+x_i^Tx_j$ yazılabildiğinden merkezleme $T=(JX)(JX)^T$
+verir. Tersine $T=XX^T$ ayrıştırması ve $J(L-T)J=0$, kalan matrisin satır ve sütun
+terimlerine ayrıldığını gösterir; bu terimlere $\|x_i\|^2/2$ ekleyerek log
+kazançlar elde edilir. Asgari normalize gömme boyutu $\operatorname{rank}T$'dir.
+
+İki ayrı sınama gerekir:
+
+$$J\operatorname{sym}(L)J\succeq0,$$
+$$L_{ij}-L_{ji}=q_i-q_j.$$
+
+İkinci koşul, yönlü log-oranların her çevrimde sıfır toplam vermesidir. Yalnız
+uzaklık/PSD sınaması yetmez. Üç noktalı tam rasyonel karşı örnekte uzaklıklar ve
+$\{0,1/3,1\}$ Gram spektrumu korunurken yönlü üçgen dolaşımı $1$ olur. Bu,
+kanonun açıkça söylemediği bir yeterlilik iddiasına karşı örnektir; Genesis'in
+uzaklık özdeşliğinin yanlışlandığı anlamına gelmez.
+
+**Kanıt ve bağımsız kontrol:** `benchmark_agent/BENCHMARK_AND_PROOFS.md`,
+`benchmark_agent/exact_audit.py`; uygulanabilir arayüz `core/operators.py`.
+
+## 14. Köşegen kaybının tam belirsizlik ailesi — THEOREM
+
+Burada $D^{(2)}$ karesel uzaklıktır. İki model bütün köşegen dışı gözlemlerde
+aynıysa, $u_i=L'_{ii}-L_{ii}$ için
+
+$$D'^{(2)}_{ij}-D^{(2)}_{ij}=u_i+u_j\quad(i\ne j),$$
+$$\boxed{K'=K+J\operatorname{diag}(u)J.}$$
+
+Tersine, sağdaki matris PSD ise uygun yeni geometri ve
+$\alpha'_i=\alpha_i+u_i/2$, $\beta'_i=\beta_i+u_i/2$ kazançları aynı gözlemleri
+üretir. Her $u_i\ge0$ için yapıcı gerçekleştirim
+$x'_i=(x_i,\sqrt{u_i}e_i)$'dir. Ölçülen köşegenlerde $u_i=0$ seçilebilir.
+Boyut sınırı yoksa tek bir eksik köşegen bile genel benzersizlik garantisini
+engeller. Boyutun biliniyor olması da her örnekte tek başına yeterli değildir:
+dört etiketli tek boyutlu noktanın birbirine eş olmayan iki yerleşimi kesin
+aritmetikle aynı gözlemleri üretir.
+
+### Evrensel uyum sınırı
+
+$n\ge2$, kazançlar serbest pozitif, boyut sınırsız ve bütün köşegenler gerçekten
+bilinmiyor olsun. Yönlü çevrim koşulunu sağlayan **her** pozitif köşegen dışı
+tablo, en fazla $n-2$ boyutlu bir Gauss/Öklid modeliyle açıklanabilir. Çakışan
+noktalara izin verilir.
+
+İnşa: $S_{ij}=(L_{ij}+L_{ji})/2$, $S_{ii}=0$;
+$t=-\lambda_{\min}(JSJ|_{\mathbf1^\perp})$ ve $K=JSJ+tJ$ seçilir.
+Sonra $D^{(2)}_{ij}=2(t-S_{ij})$ ve uygun kazançlar bütün girişleri üretir.
+
+Bu durumda simetrik veriye iyi geometrik uyumun kendisi modeli sınamaz.
+Yönlü çevrim koşulu hâlâ sınanabilir. Sonucun spektral sabit-ekleme mekanizmasının
+Guttman–Lingoes geleneğinde klasik öncülü vardır. Küresel yeni keşif iddiası yoktur.
+
+**Tam ispatlar:** `proofs_agent/IDENTIFIABILITY_PROOFS.md`, T1–T3.
+
+## 15. Tanımlanabilirliği geri getiren ölçümler — THEOREM
+
+### 15.1. Kalibre çapa yöntemi
+
+Bağımsız olarak gerekçelendirilmiş boyut üst sınırı $d$ altında, afin bağımsız
+$d+1$ çapanın öz-kanalları ve her noktadan bu çapalara karşılıklı ölçümler
+yeterlidir. Çapa dışı çiftler rekonstrüksiyon için gerekmez.
+
+Çapa $a_0=0$, diğer çapa vektörlerini satırlarında taşıyan terslenebilir $A$ ve
+$h_j=L_{jj}$ için
+
+$$q_{ij}=-L_{ij}-L_{ji}+h_j=D^{(2)}_{ij}-h_i,$$
+$$Ax_i=\frac12[\|x_{a_p}\|^2-q_{ia_p}+q_{ia_0}]_{p=1}^d,$$
+$$h_i=\|x_i\|^2-q_{ia_0}.$$
+
+Koordinat hesabı $O(d^3+nd^2)$, saklama $O(nd)$ düzeyindedir. Bütün $n^2$
+uzaklıkları ayrıca üretmek $O(n^2d)$ maliyet getirir. Ayrılan çapa dışı ölçümler
+önceden hesaplanan $L_{ij}+L_{ji}=h_i+h_j-\|x_i-x_j\|^2$ öngörüsünü sınar.
+
+**Ölçekli doğrulama:** $n=4096,d=8$, 9 çapa, 73.647 farklı yönlü kanal girdisi;
+tam tablo 16.777.216 girdidir. İyi koşullu örnekte 9.999 ayrılmış çiftte azami
+karesel uzaklık hatası $9.24\times10^{-14}$, log-kanal öngörü hatası
+$2.84\times10^{-14}$ oldu. Bunlar sentetik modelin uygulama doğrulamasıdır.
+
+### 15.2. Köşegensiz üç simpleks yöntemi
+
+Boyut sınırı $d$ altında üç ayrık afin bağımsız $d$-simpleks, köşegen olmadan
+geometriyi belirlemeye yeterlidir. $k=d+1$ için yeterli yönlü gözlem sayısı
+$kn+k^2+2k$'dir; keskin minimum iddiası yoktur.
+
+$$Q(i,i_0;j,j_0)=L_{ij}-L_{ij_0}-L_{i_0j}+L_{i_0j_0}
+=(x_i-x_{i_0})^T(x_j-x_{j_0}),$$
+$$\boxed{G_A=H_{AB}H_{FB}^{-1}H_{FA}.}$$
+
+Tam inşa simplekslerin göreli ötelemelerini de çözer. $n=10,d=2$ örneğinde
+yalnız 45 yönlü giriş kullanıldı; bütün öteki girişler sembolik bilinmeyenlerle
+değiştirildiğinde çıktı bu sembolleri hiç içermedi ve uzaklıklar tam eşit çıktı.
+
+### 15.3. Boyut bilinmezse belirlenen şey
+
+Kalibre çapa operatörü, ortamın toplam boyutu bilinmese bile çapa uzayına
+izdüşümleri belirler. $x_i=p_i+r_i$, $r_i\perp$ çapa uzayı için
+
+$$h_i=h_{i,\min}+\|r_i\|^2,$$
+$$\frac{L_{ij}+L_{ji}}2-
+\frac{h_{i,\min}+h_{j,\min}-\|p_i-p_j\|^2}{2}=r_i^Tr_j.$$
+
+Kalan problem köşegeni bilinmeyen bir Gram tamamlama problemidir. İzdüşümün
+bulunması bütün gizli boyutların bulunduğu anlamına gelmez.
+
+**İspatlar:** T4–T6; kesin kod `proofs_agent/exact_proofs.py`, ölçekli kod
+`core/anchor_benchmark.py`.
+
+## 16. Boyut seçmeden sonlu kazanç sınırlarıyla ret sertifikası — THEOREM
+
+Bütün köşegen dışı girişler gözlenmiş ve her eksik köşegen için bağımsız sonlu
+$h_i=\log(a_i b_i)\le H_i$ sınırı olsun. Ölçülen köşegenleri tam değerleriyle
+koru; ötekileri $H_i$ ile doldurarak $L^{\max}$ oluştur.
+
+$$\boxed{\text{Bu çarpım sınırlarına uyan bir model vardır}
+\iff JL^{\max}J\text{ simetrik PSD}.}$$
+
+Gereklilik: olası herhangi bir $h\le H$ çözümünden
+$J\operatorname{diag}(H-h)J\succeq0$ ekleyerek maksimal köşegene geçilir.
+Yeterlilik: $h=H$ seçimi tam kanal teoremiyle bir model verir.
+
+Bu teorem sınırsız boyut içindir. Sabit düşük boyut sınırı veya $a_i,b_i$ için
+ayrı ve birbiriyle bağdaşmayan kısıtlar eklenirse aynı yeterlilik iddia edilmez.
+Sınırların veriye uydurulması onları bağımsız kalibrasyon yapmaz.
+
+**Kesin küresel karşı örnek:** üç gizli artık vektörünün varsayılan Gram
+matrisinde köşegenler $1$, diğer girdiler $-3/4$ olsun. Bütün ikili sınırlar
+geçer; fakat özdeğerler $-1/2,7/4,7/4$'tür. İki çapa eklenen açık $5\times5$
+kanal örneğinde $v=(-3,0,1,1,1)^T$ için
+
+$$\boxed{v^TJL^{\max}Jv=-3/2.}$$
+
+Bu, yuvarlama toleransına ihtiyaç duymayan bir imkânsızlık tanığıdır. Artık
+köşegen sınırını $3/2$'ye yükseltmek modelin mümkün olması için tam eşiktir.
+İkili testler $3/4$'ten itibaren geçerken küresel koşul hâlâ başarısızdır.
+
+**İspat ve kod:** T7; `core/gain_bounds.py`.
+
+## 17. Seyrek ilişkilerden geometri öncesi gözlenebilir nesne
+
+Alıcı ve kaynakları ayrı düğümler yapan iki parçalı ölçüm grafiğinde $m$ ölçüm,
+$v$ düğüm, $c$ bileşen bulunsun. Yönlü insidans $B$ için kazanç değişimi $B\theta$
+biçimindedir. Bir ormanın dışındaki her kenardan bir çevrim kontrastı kurulur:
+
+$$QB=0,\qquad QL=QL'\iff L'-L\in\operatorname{im}B,$$
+$$\boxed{\dim(\text{kazançtan bağımsız ilişkiler})=m-v+c.}$$
+
+Eşdeğer ortogonal nesne $P_E L=(I-BB^+)L$'dir. Bu nesne tanımlanırken herhangi
+bir koordinat uzayı seçilmez. Geometrik aileler bu ölçülebilir ilişkileri
+açıklamaya çalışan ayrı modellerdir.
+
+Ağaç desteğinde kontrast yoktur. Bir çevrimi kapatan yeni ölçüm bir bağımsız
+kontrast ekler; iki bileşeni bağlayan köprü eklemez. Bu, ölçüm bütçesini yapısal
+olarak yönlendiren kuraldır; her kontrastın gizli fizik hakkında bilgi verdiği
+anlamına gelmez. Tamsayı çevrim operatörü 594 küçük desteğin tümünde, ayrıca
+256 alıcı/256 kaynak ve 4.096 ölçümlü örnekte kontrol edildi. Genel sonuç
+örneklerden değil insidans-rank ispatından gelir.
+
+İki bilinen etkileşim ölçeğinde kazançlar bağımsız olarak sabitse, log-kanal
+farkı köşegen olmadan karesel uzaklıkları verir. Ölçeğe bağlı kazanç kayması aynı
+gözlemleri taklit edebilir; üç ölçekli doğrusal uyum bu olasılığı tek başına
+elemez. Bu deney tasarımı için gerçek bir biyolojik kontrol değişkeni henüz yoktur.
+
+## 18. Gürültü, alternatif kanal ve güçlü referans yöntem
+
+$\widetilde L=L+E$ için
+
+$$\Delta K=J\operatorname{sym}(E)J,$$
+$$\|\Delta K\|_2\le\|E\|_2,\quad
+\max_{ij}|\Delta D^{(2)}_{ij}|\le4\|E\|_{\max}.$$
+
+Bağımsız $N(0,\sigma^2)$ log-gürültüsünde
+
+$$\mathbb E\left[n^{-2}\|\widetilde D^{(2)}-D^{(2)}\|_F^2\right]
+=4\sigma^2(1-1/n).$$
+
+Köşegen hatalarını paylaşan uzaklıklar bağımsız değildir. Bir özdeğerin pozitif
+olması tek başına yeni boyut kanıtı değildir. $n=128,d=8,\sigma=.02$ örnek
+ailesinde düz pozitif-özdeğer sayısı ortalama 67,5 oldu.
+
+216 kayıtlı gürültü örneğinde, klasik ve gerçek boyutu önceden verilen rank-$d$
+PSD izdüşümü güçlü referans yöntem olarak kullanıldı. Aynı $128/8/.02$ grubunda
+ortalama karesel-uzaklık RMSE'si doğrudan operatörde 0,04003136, rank-$d$
+yönteminde 0,01388724'tür. Bu ikinci yöntem gerçek boyutu bilen oracle karşılaştırmasıdır;
+boyutun veriden öğrenildiği veya yeni yöntemin literatürü geçtiği iddia edilmez.
+
+Çapalar tam kalibre ve her yönlü log-ölçüm hatası en çok $\epsilon$ ise
+
+$$\|\widehat p_i-p_i\|_2\le
+\frac{2\sqrt d\,\epsilon}{\sigma_{\min}(A)}.$$
+
+4.096 noktalı deneyde en küçük çapa tekil değerini $1$'den $.001$'e düşürmek,
+aynı $10^{-4}$ sınırlı ölçüm gürültüsünde azami konum hatasını yaklaşık
+$0.0003545$'ten $0.1874$'e çıkardı. Kötü koşulluluk başarı tablosundan çıkarılmadı.
+
+Alternatif kanal da korundu: 3 boyuttaki sekiz noktada Laplace çekirdeği
+$e^{-\|x_i-x_j\|}$, 7 boyutlu Gauss modeliyle aynı gözlemleri verir. Bu,
+Schoenberg'in bilinen kesirli-uzaklık gömme mekanizmasına uyar. Başarılı
+Gauss rekonstrüksiyonu gerçek kanal yasasını veya fiziksel boyutu belirlemez.
+
+Genesis'in eski özdeğer, örnek sayısı ve hata sayıları ham koşu bulunmadığı için
+`LEGACY_UNREPRODUCED` kaldı. Yeni koşu aynı analitik etkiyi bağımsız üretti;
+eski sayıların aynı tohumla tekrar edildiği söylenmez.
+
+## 19. Ξ-GATE ve H0/H1/H2/H3 onarımı
+
+H0/H1 başlangıçta örtüşebilir; H3, H2'ye ek bir öznel kimlik iddiasıdır. Bunlar
+kendiliğinden dört ayrık istatistiksel model değildir.
+
+| Sınıf | Operasyonel gereklilik |
+|---|---|
+| H0 | Olağan ortak nedenlere koşullu, kaynak-özgül erişim içermeyen bütün eşleştirme hattı. |
+| H1(ε) | Olağan bilgi erişimi/sızıntısı için bağımsız gerekçelendirilmiş üst sınır. |
+| H2(θ) | H1 sınırını aşan, önceden dondurulmuş ek kanal öngörüsü. |
+| H3 | Öznel sürekliliğin farklılaştırdığı ek gözlenebilir yasa. |
+
+Sızıntı sınırsızsa H1, H2'nin herhangi bir gözlem çekirdeğini aynen taklit
+edebilir; yaş/plastisite eğrisi bunu tek başına çözmez. H2 ve H3 aynı gözlem
+yasasına sahipse kimlik etiketi tanımlanamaz.
+
+Tam araştırma biriminin temiz başarı üst sınırı $q_i$, sızıntı üst sınırı
+$\epsilon_i$ ise keskin toplam sınır
+
+$$\boxed{b_i=\epsilon_i+(1-\epsilon_i)q_i}.$$
+
+$q_i$ tek ayrıntıya değil bütün aday aramasına uygulanır. Bağımlı ayrıntıları
+bağımsız deneme sayma. Koşullu sınırlar geçerliyse önceden seçilen alternatifler
+ile negatif olmayan bir test süpermartingali kurulur; istenen anda durdurmada
+yanlış ret olasılığı denetlenir. Bu bilinen martingal teorisinin açık bir
+uygulamasıdır; ontolojinin posterior olasılığı değildir.
+
+Gelişimsel kapı için ölçülen kovaryatlar yaş, göreve özgü öğrenme, ifade kapasitesi,
+olağan maruziyet ve rapor gecikmesidir. Tek bir evrensel plastisite sayısı elde
+edildiği iddia edilmez. Örnek fenomenolojik model
+
+$$g(z)=\sigma(\beta_0+\beta^Tz),\quad
+h(T)=1-e^{-\lambda_0g(z)T}$$
+
+birim bakımından tutarlıdır: $\lambda_0$ zaman$^{-1}$, $T$ zaman birimlidir.
+Parametreler yalnız keşif kümesinde öğrenilip doğrulamada sabitlenir. Bu bir
+fiziksel etkileşim yasası değildir; enerji kaynağı, Hamiltonyen, kuplaj ve
+nedensel gecikme modeli verilmediğinden fiziksel enerji muhasebesi UNKNOWN'dur.
+
+Çocuklarla ilgili olası veri toplama yalnız gönüllü, yaşa uygun rızalı,
+mahremiyeti koruyan ve yönlendirmesiz gözlemsel protokolle tasarlanır. Hipnoz,
+anı telkini veya geçmiş yaşam kimliği önerme protokolün parçası değildir.
+Bu turda böyle bir çalışma başlatılmadı.
+
+**Tam ispat, veri protokolü, tipli AST ve kaynaklar:** `gate_agent/XI_GATE_CERT_v0.2.0.md`.
+
+## 20. Fiziksel ve ontolojik çıkarım sınırı
+
+Tersinir $(X,0)\to(0,X)$ örneği, yerel kayıp ile daha büyük sistemde korunmanın
+matematiksel olarak ayrılabildiğini gösterir. Sonraki alıcıya erişim sağladığını
+göstermez. $X\to E\to R$ nedensel zincirinde veri işleme eşitsizliği
+$I(X;R)\le I(X;E)$'dir. Belirli kaynakları doğru ayırt etmek için gereken bilgi
+miktarı Fano tipi sınırla altlanır. Bunlar kanalın ontolojisini belirlemez.
+
+Kuantum no-hiding sonuçları kendi üniterlik ve alt-sistem koşulları içindedir;
+biyolojik anı arşivi veya öznel süreklilik kanıtı olarak kullanılmaz. Jeoloji,
+kozmoloji ve diğer alanlar ancak belirli ölçülebilir mekanizmanın parametresini
+veya yanlışlanabilir öngörüsünü değiştirdiklerinde sonraki modele katılır.
+
+## 21. Son doğrulanmış nokta ve sonraki zor problem
+
+**Tamamlanan:** koşullu model üyeliği; eksik köşegenin kesin belirsizlik ailesi;
+karşı örnekler; üç simpleks/kalibre çapa rekonstrüksiyonu; boyutsuz ön ilişki
+operatörü; sonlu kazanç üst sınırlarında küresel ret sertifikası; açık gürültü
+sınırları; olağan sızıntıya duyarlı gözlem protokolü.
+
+**Açık:** gerçek $O\to C$ ölçümü; gürültülü seyrek destek altında ortak güven
+bölgesi; çapa kalibrasyon hatası; seçilmemiş boyut için geçerli belirsizlik;
+en küçük ölçüm bütçesi; gerçek ayırt edici fiziksel dinamik; bilgi korunumu ve
+erişimin biyolojik gerçekleşmesi; öznel süreklilik.
+
+**R002 hedefi:** sonlu örnekli sayım gözlemlerinden, kazanç kalibrasyonu ve
+seyrek destekle birlikte, kapsama garantili bir olabilir geometri kümesi üret.
+Çıktı tek bir güzel gömme değil; dışlanan modellerin sertifikası, kalan eşdeğerlik
+sınıfı ve hangi yeni ölçümün sınıfı daraltacağı olsun. Önce sayım modeli ve
+negatif kontrolleri kesinleştir; sonra bağımsız kalibre edilebilir sensör/kanal
+verisinde sınama tasarla. Gözlenebilir ölçüm modeli kurulmadan insan anlatılarını
+doğrudan kanal matrisi gibi işleme.
+
+Bu hedef `NEXT.md` ve `CHECKPOINT.json` içinde sürümlendi. Arka planda zamanlanmış
+veya kesintisiz yürütme başlatıldığı iddia edilmez; devam, son doğrulanmış arşivden
+yapılır. İçerik dosyalarının SHA-256 değerleri `MANIFEST.json` ve `SHA256SUMS` içindedir.

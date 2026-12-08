@@ -1,0 +1,30 @@
+{
+  "schema": "xi-glitch-lossless-transport-1",
+  "source_local_commit": "c4ccb5c202385c30e62f587c4b593bfb342d6e38",
+  "source_local_tree": "d13865c669c1bc88f21a3c53941858daae3aacfc",
+  "reason": "The 13,424,771-byte original blob needs 17,899,696 base64 characters, exceeding the connector 16 MiB request limit.",
+  "files": [
+    {
+      "target_relative_path": "R001/benchmark_agent/raw_data.npz",
+      "original_bytes": 13424771,
+      "original_sha256": "1fdee0762f80a0b26b963c56ea80f8118a7855072d88e96e9ead1109b96d09fa",
+      "original_git_blob_sha1": "cafeb419f20afb38df8c972f9844500fd9ecdd4a",
+      "parts": [
+        {
+          "relative_path": "transport/R001_raw_data.npz.part001",
+          "bytes": 8388608,
+          "sha256": "d80c74aab69800435e6ba20d6944619d91f53d39c916e4a760fa5f7762020667",
+          "git_blob_sha1": "5e39b5e5eb13c343f9a4c23b20d1328d097a64b3"
+        },
+        {
+          "relative_path": "transport/R001_raw_data.npz.part002",
+          "bytes": 5036163,
+          "sha256": "901fa1a8999df3127ebb164330e216c7b59f2800f85edab1d24477397c88d714",
+          "git_blob_sha1": "a5c5f24a4ce6c8be49d0ef4f1ce5acf22a3d4196"
+        }
+      ]
+    }
+  ],
+  "research_manifest_modified": false,
+  "lossy_transformation": false
+}

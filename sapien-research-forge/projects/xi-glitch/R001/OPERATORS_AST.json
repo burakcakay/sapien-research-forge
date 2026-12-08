@@ -1,0 +1,111 @@
+{
+  "schema": "xi-glitch-typed-ast-0.2.0",
+  "formal_type_checker_implemented": false,
+  "purpose": "Machine-readable operator interfaces, not a formal proof certificate",
+  "types": {
+    "LogChannel": "FiniteRealMatrix[n,n] of log dimensionless positive transfer intensities",
+    "ObservationSupport": "FiniteSet[ReceiverId x SourceId]",
+    "UpperLogProducts": "FiniteRealVector[n] with independent provenance",
+    "CenteredGram": "SymmetricMatrix[n,n] annihilating OneVector",
+    "GeometrySet": "Set[PSD centered Gram completions]",
+    "EvidenceClass": "THEOREM|VERIFIED|EMPIRICAL|HYPOTHESIS|REFUTED"
+  },
+  "operators": [
+    {
+      "id": "XI-GEO-002",
+      "inputs": [
+        "LogChannel"
+      ],
+      "ast": [
+        "And",
+        [
+          "Symmetric",
+          [
+            "DoubleCenter",
+            "L"
+          ]
+        ],
+        [
+          "PSD",
+          [
+            "DoubleCenter",
+            "L"
+          ]
+        ]
+      ],
+      "output": "GaussianModelCompatibility",
+      "preconditions": [
+        "CompletePositiveChannel",
+        "DimensionUnrestricted"
+      ]
+    },
+    {
+      "id": "XI-GEO-008",
+      "inputs": [
+        "OffdiagonalLogChannel",
+        "UpperLogProducts"
+      ],
+      "ast": [
+        "And",
+        [
+          "Symmetric",
+          [
+            "DoubleCenter",
+            [
+              "SetDiagonal",
+              "L",
+              "H"
+            ]
+          ]
+        ],
+        [
+          "PSD",
+          [
+            "DoubleCenter",
+            [
+              "SetDiagonal",
+              "L",
+              "H"
+            ]
+          ]
+        ]
+      ],
+      "output": "BoundedGainCompatibilityCertificate",
+      "preconditions": [
+        "EveryMissingDiagonalBounded",
+        "BoundsIndependentlyJustified",
+        "DimensionUnrestricted"
+      ]
+    },
+    {
+      "id": "XI-REL-001",
+      "inputs": [
+        "ObservationSupport",
+        "ObservedLogValues"
+      ],
+      "ast": [
+        "MatMul",
+        [
+          "FundamentalCycleBasis",
+          "Support"
+        ],
+        "LogValues"
+      ],
+      "output": "GainQuotient",
+      "equivalence": "Same quotient iff difference is in incidence column space"
+    },
+    {
+      "id": "XI-GEO-006",
+      "inputs": [
+        "CalibratedAnchorLogs",
+        "ReciprocalAnchorSpokes"
+      ],
+      "output": "CoordinatesAndSelfLogChannels",
+      "preconditions": [
+        "AmbientDimAtMost_d",
+        "AffineIndependent_d_plus_1_anchors"
+      ],
+      "fallback_without_dimension_bound": "AnchorSpanProjectionAndResidualGramCompletion"
+    }
+  ]
+}

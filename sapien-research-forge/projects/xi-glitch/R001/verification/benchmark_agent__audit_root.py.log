@@ -1,0 +1,112 @@
+{
+  "evidence": "VERIFIED: independent finite exact-coefficient and floating-point implementation audit; general proofs are separate",
+  "seed": 202612070202,
+  "root_operators_sha256": "c77bed6e8508a73041458189d1d37bba696e1de6b9444c7288310b93a4e8c62a",
+  "root_verify_core_sha256": "813c655e01a0c312eaeab866477b8b8b80571d577bd73c77160e999af82ce882",
+  "all_supports_checked": 594,
+  "support_families": [
+    {
+      "n_rows": 1,
+      "n_cols": 1,
+      "all_supports": 2
+    },
+    {
+      "n_rows": 2,
+      "n_cols": 2,
+      "all_supports": 16
+    },
+    {
+      "n_rows": 2,
+      "n_cols": 3,
+      "all_supports": 64
+    },
+    {
+      "n_rows": 3,
+      "n_cols": 3,
+      "all_supports": 512
+    }
+  ],
+  "integer_annihilation_verified": true,
+  "max_dense_LSQR_projection_discrepancy": 1.3156142841808105e-14,
+  "max_normal_equation_residual": 3.5915714846623814e-14,
+  "positive_channel_inverse_distance_error": 3.552713678800501e-15,
+  "two_scale_vector_reconstruction_error": 3.552713678800501e-15,
+  "drifting_gain_counterexample": {
+    "distance_alternative_is_Euclidean": true,
+    "dimension_original": 4,
+    "dimension_alternative": 16,
+    "eigenvalues": [
+      -1.3930672875642366e-15,
+      0.13927434830965557,
+      0.15896809046076746,
+      0.17647908626461242,
+      0.19323981126826623,
+      0.22982787753062964,
+      0.2532369700250431,
+      0.25688793367741725,
+      0.2711664898426394,
+      0.29707695243726556,
+      0.3171444871481645,
+      0.3492695281552949,
+      0.3882535171906555,
+      4.094269838931065,
+      14.469275357009467,
+      23.798668530819658,
+      27.77130004307151
+    ],
+    "offdiagonal_log_channel_error": 8.881784197001252e-16,
+    "scope": "Dimension unrestricted, diagonal unobserved, gains allowed to drift with coupling."
+  },
+  "nonstandard_anchor_reconstruction": {
+    "n": 33,
+    "known_maximum_dimension": 3,
+    "anchor_coordinates": [
+      [
+        2.0,
+        -1.0,
+        0.7
+      ],
+      [
+        2.8,
+        -0.7,
+        0.9
+      ],
+      [
+        1.9,
+        0.6,
+        1.2
+      ],
+      [
+        2.4,
+        -0.2,
+        2.6
+      ]
+    ],
+    "max_all_pairs_squared_distance_error": 3.197442310920451e-14,
+    "max_reconstructed_self_log_error": 2.5091040356528538e-14,
+    "anchor_diagnostics": {
+      "anchor_gram_eigenvalues": [
+        0.5406544732379456,
+        1.3069083405826347,
+        6.15243718617942
+      ],
+      "anchor_gram_condition": 11.37961025150289,
+      "assumed_max_dimension": 3,
+      "dimension_prior_was_verified_from_data": false
+    },
+    "scope": "Noiseless separable Gaussian model, dimension <=3, four affinely independent calibrated anchors."
+  },
+  "fixed_API_validation_checks": {
+    "fractional_edge_rejected": true,
+    "nonfinite_scale_log_rejected": true,
+    "negative_scale_rejected": true,
+    "incidence_integer_dtype": true
+  },
+  "minor_API_validation_limits": [
+    "gain_residual depends on LSQR convergence diagnostics and caller-chosen numerical tolerance.",
+    "full_diagnostic uses absolute numerical tolerance; it is not a noise model or statistical test."
+  ],
+  "mathematical_or_algorithmic_bug_found": false
+}
+
+STDERR

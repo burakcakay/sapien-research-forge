@@ -1,0 +1,96 @@
+{
+  "status": "VERIFIED_NUMERICAL_IMPLEMENTATION_CHECKS",
+  "general_validity": "Proof, not these checks, supplies coverage.",
+  "real_data": false,
+  "seed": 2026120802,
+  "zero_count_log_interval": [
+    "-Infinity",
+    1.3053227409632366
+  ],
+  "positive_count_log_interval": [
+    0.008617287910849153,
+    1.8991605463746313
+  ],
+  "holdout_examples": [
+    {
+      "log_e": 47.926686756897645,
+      "null_loglik_sup": -39.38904898272881,
+      "numerator_loglik": 8.537637774168836,
+      "multiplier": 38.1960594957538,
+      "null_rates": [
+        1.19019702521231,
+        0.84019702521231
+      ],
+      "status": "NUMERIC_CONSTRAINED_MLE",
+      "constraint_residual": 7.646661082105766e-14,
+      "numeric_dual_upper": -39.389048982725896
+    },
+    {
+      "log_e": -64.16481061543891,
+      "null_loglik_sup": -33.86294361119891,
+      "numerator_loglik": -98.02775422663782,
+      "multiplier": 0.0,
+      "null_rates": [
+        0.5,
+        0.5
+      ],
+      "status": "UNCONSTRAINED_MLE_IN_NULL",
+      "constraint_residual": 1.3862943611198906,
+      "numeric_dual_upper": -33.86294361119891
+    },
+    {
+      "log_e": 12.862943611198949,
+      "null_loglik_sup": -20.000000000000043,
+      "numerator_loglik": -7.137056388801094,
+      "multiplier": 10.000000000000023,
+      "null_rates": [
+        1.0000000000000022,
+        0.9999999999999977
+      ],
+      "status": "NUMERIC_CONSTRAINED_MLE",
+      "constraint_residual": 4.551914400963142e-15,
+      "numeric_dual_upper": -20.0
+    },
+    {
+      "log_e": -0.10000000000000048,
+      "null_loglik_sup": 0.2958368660043291,
+      "numerator_loglik": 0.19583686600432865,
+      "multiplier": 0.0,
+      "null_rates": [
+        0.0,
+        3.0
+      ],
+      "status": "SATURATED_NULL_LIMIT_ZERO_COUNT",
+      "constraint_residual": null,
+      "numeric_dual_upper": 0.2958368660043291
+    }
+  ],
+  "adaptive_trace": {
+    "steps": 240,
+    "total_exposure": 175.0,
+    "final_counts": [
+      6,
+      13,
+      26,
+      35,
+      114,
+      268
+    ],
+    "final_exposures": [
+      10.5,
+      14.0,
+      20.0,
+      23.5,
+      42.0,
+      65.0
+    ],
+    "largest_log_mixture_at_truth": 2.1662123273088274,
+    "policy": "largest Gamma(1,1) posterior variance; exposure .5 for odd cumulative counts, 1 otherwise"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0"
+  },
+  "runtime_seconds": 0.013665849000062735
+}

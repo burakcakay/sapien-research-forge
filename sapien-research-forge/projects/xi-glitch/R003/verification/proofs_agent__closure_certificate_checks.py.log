@@ -1,0 +1,255 @@
+{
+  "evidence": "EXACT_SYMBOLIC_SYNTHETIC",
+  "seed": null,
+  "records": {
+    "strong_support_compactness_bounds": {
+      "result": {
+        "feasible": true,
+        "strongly_connected": true,
+        "rank0_potential": [
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "rank0_logs": {
+          "(0, 1)": "-1/2",
+          "(1, 2)": "1/4",
+          "(2, 3)": "1/12",
+          "(3, 0)": "-2/3",
+          "(0, 2)": "-1/4"
+        },
+        "potential_lower": [
+          "0",
+          "-227/20",
+          "-121/15",
+          "-2"
+        ],
+        "potential_upper": [
+          "0",
+          "29/20",
+          "68/15",
+          "53/5"
+        ],
+        "edge_squared_distance_upper": {
+          "(0, 1)": "64/5",
+          "(1, 2)": "64/5",
+          "(2, 3)": "63/5",
+          "(3, 0)": "63/5",
+          "(0, 2)": "63/5"
+        },
+        "edge_log_upper": {
+          "(0, 1)": "207/40",
+          "(1, 2)": "601/120",
+          "(2, 3)": "67/20",
+          "(3, 0)": "139/30",
+          "(0, 2)": "227/60"
+        },
+        "root_squared_radius_upper": {
+          "0": "0",
+          "1": "64/5",
+          "2": "63/5",
+          "3": "252/5"
+        },
+        "centered_gram_trace_upper": "379/5",
+        "shortest_path_costs": [
+          [
+            "0",
+            "29/20",
+            "68/15",
+            "53/5"
+          ],
+          [
+            "227/20",
+            "0",
+            "197/60",
+            "187/20"
+          ],
+          [
+            "121/15",
+            "571/60",
+            "0",
+            "91/15"
+          ],
+          [
+            "2",
+            "69/20",
+            "98/15",
+            "0"
+          ]
+        ]
+      },
+      "actual_gram_trace": "11/2",
+      "all_exact_bounds_verified": true
+    },
+    "negative_cycle_exact_lower_only_rejection": {
+      "feasible": false,
+      "strongly_connected": true,
+      "negative_cycle": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          2
+        ],
+        [
+          2,
+          0
+        ]
+      ],
+      "cycle_cost": "-2",
+      "dual": [
+        [
+          "1",
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "1",
+          "-1"
+        ],
+        [
+          "-1",
+          "0",
+          "1"
+        ]
+      ],
+      "dual_upper": "-1"
+    },
+    "nonstrong_lower_only_rank0_primal": {
+      "feasible": true,
+      "strongly_connected": false,
+      "rank0_potential": [
+        "0",
+        "-2",
+        "-8"
+      ],
+      "rank0_logs": {
+        "(0, 1)": "1",
+        "(0, 2)": "4",
+        "(1, 2)": "3"
+      }
+    },
+    "negative_edge_gauge_normalization": {
+      "feasible": true,
+      "strongly_connected": true,
+      "rank0_potential": [
+        "0",
+        "2"
+      ],
+      "rank0_logs": {
+        "(1, 0)": "1",
+        "(0, 1)": "-1"
+      },
+      "potential_lower": [
+        "0",
+        "2"
+      ],
+      "potential_upper": [
+        "0",
+        "3"
+      ],
+      "edge_squared_distance_upper": {
+        "(1, 0)": "1",
+        "(0, 1)": "1"
+      },
+      "edge_log_upper": {
+        "(1, 0)": "3/2",
+        "(0, 1)": "-1"
+      },
+      "root_squared_radius_upper": {
+        "0": "0",
+        "1": "1"
+      },
+      "centered_gram_trace_upper": "1",
+      "shortest_path_costs": [
+        [
+          "0",
+          "3"
+        ],
+        [
+          "-2",
+          "0"
+        ]
+      ]
+    },
+    "separator_extension": {
+      "edge_flow_balanced": true,
+      "diagonal_recovered_as_negative_outsum": true,
+      "centered_psd": true,
+      "compact_box_upper": "-1/3"
+    },
+    "rational_interior_perturbation": {
+      "integer_positive_flow": {
+        "(0, 1)": 2,
+        "(1, 0)": 2,
+        "(1, 2)": 2,
+        "(2, 1)": 2,
+        "(2, 3)": 2,
+        "(3, 2)": 2,
+        "(3, 0)": 2,
+        "(0, 3)": 2
+      },
+      "integer_dual": [
+        [
+          "4",
+          "-2",
+          "0",
+          "-2"
+        ],
+        [
+          "-2",
+          "4",
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "-2",
+          "4",
+          "-2"
+        ],
+        [
+          "-2",
+          "0",
+          "-2",
+          "4"
+        ]
+      ],
+      "interior_rank": 3,
+      "rational_epsilon": "1/1000",
+      "perturbed_rank": 3,
+      "strict_box_upper": "-2269/7500"
+    },
+    "nonstrong_nonclosed_counterexample": {
+      "support": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "finite_limit": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "exact_sequence_verified": true
+    }
+  }
+}

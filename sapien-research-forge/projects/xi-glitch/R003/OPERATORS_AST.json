@@ -1,0 +1,81 @@
+{
+  "schema": "xi-operator-ast-0.4.0",
+  "status": "Descriptive typed contract, not proof-assistant syntax",
+  "types": {
+    "support": "Finite directed offdiagonal graph on n>=2 nodes",
+    "H": "FiniteRationalVector",
+    "lower": "RationalEdgeVector",
+    "counts": "NonnegativeIntegerMatrix",
+    "exposure": "NonnegativeRationalMatrix"
+  },
+  "operators": [
+    {
+      "id": "LOWER_ONLY_FEASIBILITY",
+      "edge_cost": {
+        "op": "subtract",
+        "args": [
+          {
+            "op": "add",
+            "args": [
+              "H_i",
+              "H_j"
+            ]
+          },
+          {
+            "op": "multiply",
+            "args": [
+              2,
+              "lower_ij"
+            ]
+          }
+        ]
+      },
+      "algorithm": "Exact Bellman-Ford",
+      "outputs": [
+        "negative-cycle supported dual",
+        "rank-zero primal potential"
+      ],
+      "contract": "feasible iff no negative directed cycle; does not solve upper constraints"
+    },
+    {
+      "id": "STRONG_LOWER_COMPACT_BOUNDS",
+      "requires": [
+        "FiniteH",
+        "FiniteLower",
+        "StronglyConnected",
+        "NoNegativeCycle"
+      ],
+      "potential_interval": [
+        "-shortest(i,0)",
+        "shortest(0,i)"
+      ],
+      "squared_distance_upper": "edge_cost(i,j)+shortest(j,i)",
+      "log_upper": "(H_i+H_j+shortest(j,i))/2",
+      "root_squared_radius": "path_length*sum(edge_distance_uppers)",
+      "gram_trace_upper": "sum(root_squared_radii)"
+    },
+    {
+      "id": "CERTIFICATION_REGIME",
+      "observed_edges": "T>0",
+      "positive_count_edges": "T>0 and N>0",
+      "sufficient_closed_condition": "all H finite and observed edges strongly connected",
+      "sufficient_attainment_condition": "all H finite and positive-count edges strongly connected",
+      "failing_condition_result": "INCONCLUSIVE about this guarantee, not a proof of failure"
+    },
+    {
+      "id": "OPTIMAL_SCORE_DUAL",
+      "requires": [
+        "Finite attained optimum L*",
+        "Convex unrestricted-rank family"
+      ],
+      "offdiagonal": "W_e=T_e*exp(L*_e)-N_e on observed,0 on missing",
+      "diagonal": "-sum_outgoing(W)",
+      "certificate": [
+        "W centered",
+        "sym(W) PSD",
+        "N+W>0",
+        "Fenchel bound equals primal minimum"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "all_passed": true,
+  "scripts": [
+    {
+      "script": "proofs_agent/exact_interval_certificates.py",
+      "exit_code": 0,
+      "seconds": 0.4285623090001991,
+      "log": "verification/proofs_agent__exact_interval_certificates.py.log"
+    },
+    {
+      "script": "benchmark_agent/count_benchmark.py",
+      "exit_code": 0,
+      "seconds": 8.977256593999982,
+      "log": "verification/benchmark_agent__count_benchmark.py.log"
+    },
+    {
+      "script": "benchmark_agent/audit_intervals.py",
+      "exit_code": 0,
+      "seconds": 0.6562824689999616,
+      "log": "verification/benchmark_agent__audit_intervals.py.log"
+    },
+    {
+      "script": "statistics_agent/exact_selection_counterexamples.py",
+      "exit_code": 0,
+      "seconds": 0.3568297980000352,
+      "log": "verification/statistics_agent__exact_selection_counterexamples.py.log"
+    },
+    {
+      "script": "statistics_agent/verify_statistics.py",
+      "exit_code": 0,
+      "seconds": 0.34716043100002025,
+      "log": "verification/statistics_agent__verify_statistics.py.log"
+    },
+    {
+      "script": "core/run_certified_counts.py",
+      "exit_code": 0,
+      "seconds": 2.9909765830000197,
+      "log": "verification/core__run_certified_counts.py.log"
+    },
+    {
+      "script": "proofs_agent/root_operator_audit.py",
+      "exit_code": 0,
+      "seconds": 0.9063126959999863,
+      "log": "verification/proofs_agent__root_operator_audit.py.log"
+    },
+    {
+      "script": "plot_results.py",
+      "exit_code": 0,
+      "seconds": 0.6273748190001243,
+      "log": "verification/plot_results.py.log"
+    }
+  ],
+  "wall_seconds": 15.660570896000081,
+  "python": "3.12.16",
+  "libraries": {
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "sympy": "1.14.0",
+    "mpmath": "1.3.0",
+    "matplotlib": "3.10.8"
+  },
+  "gpu_used": false,
+  "mode": "checkpoint preparation",
+  "output_directory": "/workspace/scratch/d84a1d03fd69/repo/sapien-research-forge/projects/xi-glitch/R002",
+  "limitations": [
+    "No real-world observations",
+    "Not proof-assistant verification"
+  ]
+}
