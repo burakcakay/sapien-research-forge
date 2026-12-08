@@ -1,0 +1,848 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-114",
+  "scheduled_slot_utc": "2026-12-08T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-113",
+    "path": "BKM/runs/20261208T201121Z-BKM-113.json",
+    "commit": "b302f3a5c32e20838b12900219f948c42eedbfaa",
+    "checkpoint_blob": "c99f0168bd5fecbd3a1684679f72a2e1904f8ebf"
+  },
+  "frontier": "F06x",
+  "source_ledger": [
+    {
+      "id": "WASKOM2018",
+      "date": "2018-11-21",
+      "doi": "10.1016/j.cub.2018.10.021",
+      "pmid": "30471996",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6279571/",
+      "access": "full text methods/results (accepted manuscript) + public CSV",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 5,
+      "control": "within observer short vs long unpredictable gaps; model comparisons",
+      "measurement": "choice, duration, sample log likelihood ratio",
+      "unit": "s, nats, binary",
+      "effect": {
+        "model_time_constant_s": ">25 in all 5; effectively infinite in 4/5",
+        "reported_cv_loglik_difference_linear_vs_extrema": 788.7,
+        "gap_sensitivity_interaction_beta": 0.29
+      },
+      "uncertainty": {
+        "se": 0.18,
+        "p": 0.11
+      },
+      "confounders": [
+        "trained small cohort",
+        "model-dependent leak",
+        "gain, decision policy and timing may co-vary"
+      ]
+    },
+    {
+      "id": "KIANI2013",
+      "date": "2013-10-16",
+      "doi": "10.1523/JNEUROSCI.2094-13.2013",
+      "pmid": "24133253",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3797371/",
+      "access": "indexed full text methods/results and Table 1; direct page challenge",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 5,
+      "control": "random one vs two motion pulses, equal/unequal strength and varying gaps",
+      "measurement": "motion direction discrimination and logistic coefficients",
+      "unit": "s; model coefficient",
+      "effect": {
+        "gap_range_max_s": 1,
+        "finding": "no systematic performance decline over tested gaps; later pulse has greater weight"
+      },
+      "uncertainty": {
+        "gap_tests_reported": "p>=0.1 equal strength; p>0.1 unequal strength (article summary); individual table includes isolated p=.05/.04 terms"
+      },
+      "confounders": [
+        "one author participant",
+        "small n",
+        "null does not establish equivalence",
+        "shared author with Waskom; cohort independence unverified"
+      ]
+    },
+    {
+      "id": "OSSMY2013",
+      "date": "2013-05-16",
+      "doi": "10.1016/j.cub.2013.04.039",
+      "pmid": "23684972",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23684972/",
+      "archive": "https://ora.ox.ac.uk/objects/uuid%3A672cbc9e-6933-45bd-b611-e056e376a9b2",
+      "access": "abstract only; Oxford metadata",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "sessions dominated by shorter versus longer signals",
+      "measurement": "detection threshold as a function of duration",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "behavior consistent with environmental adjustment of effective integration timescale",
+      "confounders": [
+        "expectation/attention and threshold could change",
+        "no independent neural gain calibration",
+        "not direct command over leak"
+      ]
+    },
+    {
+      "id": "LISI2022",
+      "date": "2022-03-01",
+      "doi": "10.1038/s42003-022-03141-1",
+      "pmid": "35233079",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8888581/",
+      "access": "full text methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "n_by_experiment": [
+        4,
+        5,
+        4
+      ],
+      "control": "separate decision and saccade-relevant evidence; third experiment explicit centroid instructions",
+      "measurement": "psychophysical temporal weights and saccade endpoint",
+      "unit": "ms; degrees",
+      "effect": {
+        "saccadic_integration_window_ms_approx": 100,
+        "fastest_bin_latency_mean_ms": 473
+      },
+      "uncertainty": {
+        "fastest_bin_latency_sd_ms": 76
+      },
+      "confounders": [
+        "small cohorts including authors",
+        "overlap between experiments not quantified",
+        "behavioral not direct neural measure",
+        "task-specific"
+      ]
+    },
+    {
+      "id": "STINE2020",
+      "date": "2020-04-27",
+      "doi": "10.7554/eLife.55365",
+      "pmid": "32338595",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7217695/",
+      "access": "indexed full text methods/results; direct page challenge",
+      "type": "controlled_human_and_simulation",
+      "species": "human and synthetic",
+      "n": 6,
+      "control": "free response and variable duration tasks; constrained competing model predictions",
+      "measurement": "choice, RT, model fit",
+      "unit": "binary, time, log likelihood",
+      "effect": {
+        "prolonged_integration_supported": 5,
+        "clear_integration_support": 3,
+        "one_nonintegrating_or_short_integration_case": true
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small n",
+        "both candidate fits mediocre in some subjects",
+        "model class restrictions",
+        "no neural calibration"
+      ],
+      "negative": "nonintegration strategies mimic conventional integration signatures; one participant not confirmed prolonged integration"
+    },
+    {
+      "id": "HYAFIL2023",
+      "date": "2023-05-04",
+      "doi": "10.7554/eLife.84045",
+      "pmid": "37140191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37140191/",
+      "access": "abstract and indexed PMC sections",
+      "type": "secondary_multi_dataset",
+      "species": "human, macaque, rat",
+      "n": null,
+      "control": "integration versus extrema/snapshot strategies across existing datasets",
+      "measurement": "psychometric curves, temporal weighting, early and late evidence",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "integration models better accounted for tested observations across datasets",
+      "confounders": [
+        "reuse of datasets; not independent new cohort",
+        "candidate model limitations",
+        "not direct physiological access"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "primary_reports": 5,
+    "secondary_reports": 1,
+    "distinct_confirmed_independent_intervention_replications": 0,
+    "summary": "Long-gap maintenance and environment-dependent effective timescale coexist across tasks. Neither isolates internal leak from gain or proves independent volitional control. Public behavioral data reanalyzed, no neural calibration."
+  },
+  "data_access": {
+    "dataset": "Waskom & Kiani 2018",
+    "url": "https://github.com/KianiLab/Waskom_CurrBiol_2018",
+    "license": "CC BY 4.0 dataset; BSD code per README",
+    "trial_blob": "227a7bc5377315cafb39c00706a4c3b361f5d7d9",
+    "pulse_blob": "94cbc5d0d81e675075d4d688d4f45b3b6aa911ec",
+    "trial_file": "data/trial_data.csv",
+    "pulse_file": "data/pulse_data.csv",
+    "raw_behavioral_analysis": true,
+    "raw_neural_analysis": false,
+    "container_download": "DNS resolution failed; GitHub connector fetched both complete CSVs; no raw rows redistributed",
+    "method": "subject-wise train shorter/test longer and reverse; models chosen by training NLL only; all models logistic intercept and slope; features relative to last pulse, not response. No heldout subjects; context transfer only."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "stimulus_e",
+      "b_encoding",
+      "x_memory_modes",
+      "q_readout",
+      "motor_policy",
+      "behavior_y",
+      "w_arousal"
+    ],
+    "edges": [
+      {
+        "from": "stimulus_e",
+        "to": "b_encoding",
+        "sign": "+",
+        "evidence": [
+          "WASKOM2018",
+          "KIANI2013"
+        ],
+        "conditions": "graded visual stimulus"
+      },
+      {
+        "from": "b_encoding",
+        "to": "x_memory_modes",
+        "sign": "+/-",
+        "evidence": [
+          "WASKOM2018",
+          "STINE2020"
+        ],
+        "conditions": "model-mediated, not direct recording"
+      },
+      {
+        "from": "x_memory_modes",
+        "to": "q_readout",
+        "sign": "+/-",
+        "evidence": [
+          "WASKOM2018"
+        ],
+        "conditions": "hypothetical latent representation"
+      },
+      {
+        "from": "q_readout",
+        "to": "behavior_y",
+        "sign": "+/-",
+        "evidence": [
+          "LISI2022"
+        ],
+        "conditions": "decision vs motor temporal streams; readout latent"
+      },
+      {
+        "from": "motor_policy",
+        "to": "behavior_y",
+        "sign": "+/-",
+        "evidence": [
+          "LISI2022"
+        ],
+        "conditions": "saccade endpoint"
+      },
+      {
+        "from": "u_intent",
+        "to": "b_encoding",
+        "sign": "unknown",
+        "evidence": [
+          "OSSMY2013"
+        ],
+        "conditions": "context adaptation; direct causal command not isolated"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "model only"
+      },
+      {
+        "from": "w_arousal",
+        "to": "b_encoding",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "possible confound"
+      }
+    ]
+  },
+  "model": {
+    "state": "x_j latent memory, j=1..r",
+    "dynamics": "dx_j/dt=-lambda_j*x_j+a_j*b(t;u,v)*e(t)+w_j(t)",
+    "measurement": "y=H(x)+epsilon=q(t;u,v)*sum_j c_j*x_j+motor(t)+epsilon; binary choice proxy logistic in raw benchmark",
+    "definitions": {
+      "u": "volitional strategy",
+      "v": "external feedback",
+      "w": "process disturbance/arousal",
+      "e": "randomized sensory input",
+      "theta": "lambda,a,c,b,q"
+    },
+    "mean_kernel": "K(t,s)=q(t)b(s) sum_j A_j exp(-lambda_j*(t-s)), A_j=a_j*c_j"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0115",
+    "type": "analytic rank criterion using known state-space factorization and 2x2 minors; no novelty claim",
+    "claim": "For a scalar linear time-varying memory state and all s_j before all t_i, K(t,s)=q(t)Phi(t,s)b(s) is separable because Phi(t,s)=Phi(t,t0)/Phi(s,t0) for a nonzero fundamental solution. All 2x2 minors vanish regardless of time-varying scalar gains and leak. More generally rank(K)<= state dimension for fixed shared linear dynamics. For positive mixture of distinct fixed exponentials and common positive row/column gains, strict log convexity gives log(K11 K22/(K12 K21))<0 when s1<s2<t1<t2. Proof: f=log(sum A exp(-lambda d)), f''=Var_tilted(lambda)>0; cross contrast=f(d+a)+f(d+b)-f(d)-f(d+a+b)=-integral_0^a integral_0^b f''(d+i+j)di dj, a=s2-s1,b=t2-t1,d=t1-s2. Thus 2x2 cross ratio cancels gains.",
+    "assumptions": [
+      "same linear dynamics and condition across four cells",
+      "all observations after both pulse times",
+      "signed neural mean impulse slopes with strictly positive entries for log test",
+      "positive common separable input/output gains for mixture sign",
+      "independently bounded log errors"
+    ],
+    "error_certificate": "If each log estimate error <=eta simultaneously, |C_hat-C|<=4 eta; |C_hat|>4 eta rejects scalar separability; negative sign consistent with positive mixture but not proof. For general signed kernels use rank/minors and calibrated spectral error.",
+    "falsification": "Positive C beyond error rejects positive shared mixture; nonzero minor rejects scalar linear Markov model, but not nonlinear scalar, heterogeneous trials or direct feedthrough if overlap. Zero minor does not prove dimension=1.",
+    "counterexample": "Each subject/trial can have scalar exponential with differing lambda; population averaged response is a positive multi-exponential, hence rank>1 without within-trial multimode memory. Analyze individual state-conditioned data.",
+    "code_js": "function crosscheck(){\n const k=(t,s,rates,weights)=>rates.reduce((a,l,i)=>a+weights[i]*Math.exp(-l*(t-s)),0);\n const contrast=m=>Math.log(m[0]*m[3]/(m[1]*m[2]));\n let singleMax=0,multiMax=-Infinity,multiMin=Infinity,count=0,noiseViolations=0,certified=0;\n const eta=.01;\n for(const l of [.1,.4,1,2])for(const d of [.2,.6,1,2])for(const w of [.1,.3,.5,.7,.9])for(const a of [.1,.5,1])for(const b of [.1,.5,1]){\n const s=[0,a],t=[a+.2,a+.2+b],g=[.3,2],q=[3,.5];\n const mat=(rs,ws)=>t.flatMap((tt,i)=>s.map((ss,j)=>q[i]*g[j]*k(tt,ss,rs,ws)));\n const c1=contrast(mat([l],[1])),m=mat([l,l+d],[w,1-w]),c2=contrast(m);singleMax=Math.max(singleMax,Math.abs(c1));multiMin=Math.min(multiMin,c2);multiMax=Math.max(multiMax,c2);if(c2<-4*eta)certified++;count++;\n for(let mask=0;mask<16;mask++){const c=contrast(m.map((x,i)=>x*Math.exp((mask>>i&1?1:-1)*eta)));if(Math.abs(c-c2)>4*eta+1e-12)noiseViolations++}\n }\n const example=[1,2].flatMap(t=>[0,.5].map(s=>k(t,s,[.2,2],[.5,.5])));\n return {count,singleMax,multiMin,multiMax,eta,certified,noiseCorners:count*16,noiseViolations,example,exampleContrast:contrast(example)};\n}",
+    "executed_output": {
+      "count": 720,
+      "singleMax": 2.2204460492503136e-16,
+      "multiMin": -0.861622325934239,
+      "multiMax": -0.0000343024321436141,
+      "eta": 0.01,
+      "certified": 188,
+      "noiseCorners": 11520,
+      "noiseViolations": 0,
+      "example": [
+        0.47703301815729726,
+        0.6363584296037009,
+        0.3443178424621868,
+        0.3953026445247909
+      ],
+      "exampleContrast": -0.15008979543763123
+    },
+    "behavior_benchmark": {
+      "code_js": "function benchmark(trialCsv,pulseCsv){\n const rows=s=>s.trim().split(/\\r?\\n/).slice(1).map(x=>x.split(\",\"));\n const ts=rows(trialCsv),ps=rows(pulseCsv),key=r=>r.slice(0,5).join(\"|\");\n const map=new Map(), seen=new Set();let dupP=0,dupT=0,orphan=0,bad=0,correct=0;\n for(const r of ps){const k=key(r),pk=k+\"|\"+r[5];if(seen.has(pk))dupP++;seen.add(pk);if(!map.has(k))map.set(k,[]);map.get(k).push([+r[6],+r[7]])}\n const groups=new Map(),keys=new Set();let n=0, minDur=Infinity,maxDur=0,sumDur=0;\n for(const r of ts){const k=key(r);if(keys.has(k))dupT++;keys.add(k);const p=map.get(k), y=+r[6];if(!p||p.length!==+r[8]||!p.length||![0,1].includes(y)||p.some(a=>!a.every(Number.isFinite))){bad++;continue}const end=Math.max(...p.map(a=>a[1])); const ob={y,p:p.map(([e,t])=>[e,end-t])};let g=r[0]+\"|\"+r[1];if(!groups.has(g))groups.set(g,[]);groups.get(g).push(ob);n++;correct+=(+r[5]===y);const dur=+r[9];minDur=Math.min(minDur,dur);maxDur=Math.max(maxDur,dur);sumDur+=dur}\n for(const k of map.keys())if(!keys.has(k))orphan++;\n if(dupP||dupT||orphan||bad||groups.size!==10)throw Error(JSON.stringify({dupP,dupT,orphan,bad,groups:groups.size}));\n const rates=[.01,.025,.05,.1,.2,.5,1,2], cs=[{kind:\"perfect\",lambda:0,weight:0},{kind:\"last\",lambda:null,weight:null},...rates.map(l=>({kind:\"single\",lambda:l,weight:1})),...rates.flatMap(l=>[.25,.5,.75].map(w=>({kind:\"mixture\",lambda:l,weight:w})))];\n const feature=(o,c)=>o.p.reduce((a,[e,d])=>a+e*(c.kind===\"last\"?(d===0?1:0):1-c.weight+c.weight*Math.exp(-c.lambda*d)),0);\n const loss=(z,y)=>Math.max(z,0)+Math.log1p(Math.exp(-Math.abs(z)))-y*z;\n function fit(xs,ys){let a=0,b=0;for(let it=0;it<30;it++){let g0=0,g1=0,h0=1e-8,h1=0,h2=1e-8;for(let i=0;i<xs.length;i++){const x=xs[i],p=1/(1+Math.exp(-(a+b*x))),d=ys[i]-p,w=p*(1-p);g0+=d;g1+=d*x;h0+=w;h1+=w*x;h2+=w*x*x}const det=h0*h2-h1*h1,da=(h2*g0-h1*g1)/det,db=(h0*g1-h1*g0)/det;a+=da;b+=db;if(Math.abs(da)+Math.abs(db)<1e-9)break}return [a,b]}\n function score(x,y,a,b){let ll=0;for(let i=0;i<x.length;i++)ll+=loss(a+b*x[i],y[i]);return ll}\n const folds=[], totals={};for(const subject of [...new Set([...groups.keys()].map(k=>k.split(\"|\")[0]))])for(const train of [\"shorter\",\"longer\"]){const test=train===\"shorter\"?\"longer\":\"shorter\", A=groups.get(subject+\"|\"+train),B=groups.get(subject+\"|\"+test),ya=A.map(o=>o.y),yb=B.map(o=>o.y);const fits=cs.map(c=>{const x=A.map(o=>feature(o,c)),[a,b]=fit(x,ya);return {...c,a,b,train_nll:score(x,ya,a,b),test_nll:score(B.map(o=>feature(o,c)),yb,a,b)}});const pool={perfect:[\"perfect\"],last:[\"last\"],single:[\"perfect\",\"single\"],mixture:[\"perfect\",\"single\",\"mixture\"]};const out={subject,train,test,n_train:A.length,n_test:B.length,models:{}};for(const [name,kinds] of Object.entries(pool)){const best=fits.filter(c=>kinds.includes(c.kind)).sort((x,y)=>x.train_nll-y.train_nll)[0];out.models[name]=best;totals[name]=(totals[name]||0)+best.test_nll}folds.push(out)}\n return {audit:{trial_rows:ts.length,pulse_rows:ps.length,joined_trials:n,duplicate_trial:dupT,duplicate_pulse:dupP,orphan_pulse_trial:orphan,invalid:bad,subjects:groups.size/2,accuracy:correct/n,trial_duration_seconds:[minDur,sumDur/n,maxDur]},candidate_count:cs.length,folds,pooled_test_nll:totals,pooled_test_mean_nll:Object.fromEntries(Object.entries(totals).map(([k,v])=>[k,v/n])),fit_count:cs.length*folds.length};\n}",
+      "executed_output": {
+        "audit": {
+          "trial_rows": 14869,
+          "pulse_rows": 35327,
+          "joined_trials": 14869,
+          "duplicate_trial": 0,
+          "duplicate_pulse": 0,
+          "orphan_pulse_trial": 0,
+          "invalid": 0,
+          "subjects": 5,
+          "accuracy": 0.7765821507835093,
+          "trial_duration_seconds": [
+            2.22003736973,
+            10.113282724986302,
+            33.96578578514001
+          ]
+        },
+        "candidate_count": 34,
+        "folds": [
+          {
+            "subject": "S1",
+            "train": "shorter",
+            "test": "longer",
+            "n_train": 1326,
+            "n_test": 1733,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.044396741709320946,
+                "b": 2.607043341001909,
+                "train_nll": 440.91003641792713,
+                "test_nll": 562.3189941512749
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.010121681210641753,
+                "b": 2.831928851598696,
+                "train_nll": 613.4964123536852,
+                "test_nll": 824.6257608941382
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.1,
+                "weight": 1,
+                "a": 0.02765910684032968,
+                "b": 3.05886810957297,
+                "train_nll": 429.1620042509595,
+                "test_nll": 576.9221090298729
+              },
+              "mixture": {
+                "kind": "single",
+                "lambda": 0.1,
+                "weight": 1,
+                "a": 0.02765910684032968,
+                "b": 3.05886810957297,
+                "train_nll": 429.1620042509595,
+                "test_nll": 576.9221090298729
+              }
+            }
+          },
+          {
+            "subject": "S1",
+            "train": "longer",
+            "test": "shorter",
+            "n_train": 1733,
+            "n_test": 1326,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.10863903291993515,
+                "b": 2.852431698033809,
+                "train_nll": 560.4629953704266,
+                "test_nll": 442.4733973490056
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.09541240122454661,
+                "b": 2.716719183620465,
+                "train_nll": 823.2355816940488,
+                "test_nll": 614.4998251438038
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.025,
+                "weight": 1,
+                "a": 0.12034206451785122,
+                "b": 3.0801716493219593,
+                "train_nll": 554.4958826544868,
+                "test_nll": 438.31891677889513
+              },
+              "mixture": {
+                "kind": "mixture",
+                "lambda": 0.05,
+                "weight": 0.75,
+                "a": 0.12407654311405765,
+                "b": 3.1567858547096046,
+                "train_nll": 554.4393518083511,
+                "test_nll": 436.80259899090925
+              }
+            }
+          },
+          {
+            "subject": "S2",
+            "train": "shorter",
+            "test": "longer",
+            "n_train": 1275,
+            "n_test": 1607,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.05351149216780256,
+                "b": 2.5588522237246005,
+                "train_nll": 444.25441770631534,
+                "test_nll": 537.9672750575655
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.013871827811061293,
+                "b": 2.704909958618275,
+                "train_nll": 604.8700798635983,
+                "test_nll": 730.0736201807395
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": 0.053426507029011944,
+                "b": 2.77612208596679,
+                "train_nll": 439.63195284202703,
+                "test_nll": 527.7046231454287
+              },
+              "mixture": {
+                "kind": "mixture",
+                "lambda": 0.1,
+                "weight": 0.75,
+                "a": 0.052747985007149535,
+                "b": 2.851352205934693,
+                "train_nll": 439.30237385595433,
+                "test_nll": 528.3741785852295
+              }
+            }
+          },
+          {
+            "subject": "S2",
+            "train": "longer",
+            "test": "shorter",
+            "n_train": 1607,
+            "n_test": 1275,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.18725587895657392,
+                "b": 2.613639718998784,
+                "train_nll": 533.0250017668553,
+                "test_nll": 448.415385875924
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": -0.0860999102365296,
+                "b": 2.9260035888062883,
+                "train_nll": 727.773128928384,
+                "test_nll": 606.8050080542058
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": -0.190085967215727,
+                "b": 3.025402830349054,
+                "train_nll": 521.6045966350572,
+                "test_nll": 444.781402985685
+              },
+              "mixture": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": -0.190085967215727,
+                "b": 3.025402830349054,
+                "train_nll": 521.6045966350572,
+                "test_nll": 444.781402985685
+              }
+            }
+          },
+          {
+            "subject": "S3",
+            "train": "shorter",
+            "test": "longer",
+            "n_train": 1276,
+            "n_test": 1637,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.27496919622855065,
+                "b": 2.636465145873009,
+                "train_nll": 418.13864947558847,
+                "test_nll": 610.5591560171397
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": -0.14825941748091917,
+                "b": 2.5905794410515908,
+                "train_nll": 614.5780433779069,
+                "test_nll": 774.0789609593738
+              },
+              "single": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.27496919622855065,
+                "b": 2.636465145873009,
+                "train_nll": 418.13864947558847,
+                "test_nll": 610.5591560171397
+              },
+              "mixture": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.27496919622855065,
+                "b": 2.636465145873009,
+                "train_nll": 418.13864947558847,
+                "test_nll": 610.5591560171397
+              }
+            }
+          },
+          {
+            "subject": "S3",
+            "train": "longer",
+            "test": "shorter",
+            "n_train": 1637,
+            "n_test": 1276,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.337365535952202,
+                "b": 2.4257496720975453,
+                "train_nll": 574.4604885260193,
+                "test_nll": 444.2266874549641
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.22622190764265168,
+                "b": 2.7782169091039157,
+                "train_nll": 755.9895024129808,
+                "test_nll": 629.4695655506026
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": 0.35247577096545046,
+                "b": 2.8255599744834745,
+                "train_nll": 562.9332269179106,
+                "test_nll": 446.9847794146061
+              },
+              "mixture": {
+                "kind": "mixture",
+                "lambda": 0.2,
+                "weight": 0.5,
+                "a": 0.3550234283896876,
+                "b": 2.9289247449351974,
+                "train_nll": 562.2244335685245,
+                "test_nll": 449.92278397623784
+              }
+            }
+          },
+          {
+            "subject": "S4",
+            "train": "shorter",
+            "test": "longer",
+            "n_train": 1306,
+            "n_test": 1681,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.01983868492908724,
+                "b": 2.2938859232476223,
+                "train_nll": 475.84135539416854,
+                "test_nll": 705.7379319655365
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": -0.04534333709257786,
+                "b": 2.504600742702442,
+                "train_nll": 638.6752542334733,
+                "test_nll": 859.4553075299319
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.01,
+                "weight": 1,
+                "a": -0.019456913319055368,
+                "b": 2.325527241578347,
+                "train_nll": 475.7149656459943,
+                "test_nll": 699.9741779001071
+              },
+              "mixture": {
+                "kind": "mixture",
+                "lambda": 0.2,
+                "weight": 0.25,
+                "a": -0.018884206426129473,
+                "b": 2.4096036826104097,
+                "train_nll": 475.47604533176894,
+                "test_nll": 695.01234312779
+              }
+            }
+          },
+          {
+            "subject": "S4",
+            "train": "longer",
+            "test": "shorter",
+            "n_train": 1681,
+            "n_test": 1306,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": -0.07204279695978152,
+                "b": 1.9289367054930298,
+                "train_nll": 699.0040492176875,
+                "test_nll": 480.53219383629147
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": -0.04851988785640711,
+                "b": 2.3216093800770854,
+                "train_nll": 858.3161529414099,
+                "test_nll": 639.530208320595
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": -0.07673257109299181,
+                "b": 2.251914768885436,
+                "train_nll": 687.1317553440839,
+                "test_nll": 477.9930596499055
+              },
+              "mixture": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": -0.07673257109299181,
+                "b": 2.251914768885436,
+                "train_nll": 687.1317553440839,
+                "test_nll": 477.9930596499055
+              }
+            }
+          },
+          {
+            "subject": "S5",
+            "train": "shorter",
+            "test": "longer",
+            "n_train": 1317,
+            "n_test": 1711,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.13162166028585928,
+                "b": 3.096427458178482,
+                "train_nll": 379.502737314854,
+                "test_nll": 562.5263352027109
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.08191443789734938,
+                "b": 3.298284098975415,
+                "train_nll": 554.3031595083401,
+                "test_nll": 749.3952955530624
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.1,
+                "weight": 1,
+                "a": 0.13377489964125056,
+                "b": 3.5971265926736806,
+                "train_nll": 366.7939787775474,
+                "test_nll": 539.6728615315523
+              },
+              "mixture": {
+                "kind": "single",
+                "lambda": 0.1,
+                "weight": 1,
+                "a": 0.13377489964125056,
+                "b": 3.5971265926736806,
+                "train_nll": 366.7939787775474,
+                "test_nll": 539.6728615315523
+              }
+            }
+          },
+          {
+            "subject": "S5",
+            "train": "longer",
+            "test": "shorter",
+            "n_train": 1711,
+            "n_test": 1317,
+            "models": {
+              "perfect": {
+                "kind": "perfect",
+                "lambda": 0,
+                "weight": 0,
+                "a": 0.42253192482533675,
+                "b": 2.847487515640182,
+                "train_nll": 552.6559746509313,
+                "test_nll": 386.2366309154807
+              },
+              "last": {
+                "kind": "last",
+                "lambda": null,
+                "weight": null,
+                "a": 0.3227646067493054,
+                "b": 3.114636712245277,
+                "train_nll": 741.1109205807219,
+                "test_nll": 560.3760906397516
+              },
+              "single": {
+                "kind": "single",
+                "lambda": 0.05,
+                "weight": 1,
+                "a": 0.4552969092310726,
+                "b": 3.3384408364386537,
+                "train_nll": 529.2564961762823,
+                "test_nll": 376.26345527736964
+              },
+              "mixture": {
+                "kind": "mixture",
+                "lambda": 0.1,
+                "weight": 0.75,
+                "a": 0.459767208054045,
+                "b": 3.461419621780619,
+                "train_nll": 527.0095973533945,
+                "test_nll": 374.56837193498984
+              }
+            }
+          }
+        ],
+        "pooled_test_nll": {
+          "perfect": 5180.993987825894,
+          "last": 6988.309642826205,
+          "single": 5139.174541730562,
+          "mixture": 5134.608865829312
+        },
+        "pooled_test_mean_nll": {
+          "perfect": 0.3484426651305329,
+          "last": 0.46999190549641573,
+          "single": 0.3456301393322054,
+          "mixture": 0.34532307928100825
+        },
+        "fit_count": 340
+      },
+      "baseline": "perfect integration and last-pulse only",
+      "candidate_grid": "single lambda [0,.01,.025,.05,.1,.2,.5,1,2] s^-1, mixture of zero and positive rates with fast weight .25/.5/.75; nested candidate sets; logistic slope/intercept estimated on train only",
+      "interpretation": "Model classes conditional on logistic readout and last-pulse clock. Cross-context out-of-sample predictive score does not identify physiology. Mixture model is not tested with rectangular neural kernel; context shift may change readout; no uncertainty across subjects estimated."
+    }
+  },
+  "control_axes": {
+    "measurability": "behavior yes; calibrated neural pulse slopes absent",
+    "modulation": "task context changes behavior; independent physiological control not proven",
+    "causal_effect": "randomized sensory inputs cause choice modulation; direct volitional leak control unknown",
+    "selective_control": "not demonstrated",
+    "bidirectional": "not demonstrated",
+    "retention_without_feedback": "not tested",
+    "generalization": "cross-context behavioral prediction tested, not cross-person control transfer"
+  },
+  "red_team": [
+    "Small cohorts, author participants and reused datasets; no meta-analysis/publication bias quantification.",
+    "Behavioral proxy cannot identify neural state count or physiology; common arousal, varying gain, nonlinear policy, heterogeneous trial state and motor mapping are rivals.",
+    "Grid selection may overfit, especially mixture; heldout context not independent cohort; no standard errors or preregistration. No neural data.",
+    "Scalar rank certificate is conditional; unknown additive artifacts, differing state across cells, direct feedthrough or nonlinearity can violate it. Aggregation over different single rates yields same mixture.",
+    "Safety: no clinical or self-experiment intervention; only public behavioral data and mathematics."
+  ],
+  "negative_null_findings": [
+    "No independent volitional control replication.",
+    "Kiani gap null and Waskom leak near zero do not prove perfect storage.",
+    "Stine prolonged integration not confirmed for one participant.",
+    "No human neural rectangular pulse kernel measured; structural certificate remains unapplied physiologically."
+  ],
+  "next_frontier": "F06y",
+  "next_question": "Can a calibrated within-person rectangular impulse-response matrix, estimated across randomized pulse/readout times in a single context and with matched arousal, reject scalar-state rank one before aggregation? Compare state-conditioned scalar heterogeneity with genuinely multi-state dynamics using held-out time cells and simultaneous uncertainty.",
+  "decisions": [
+    "Selected rectangular impulse-response rank as continuation of F06x; selected Waskom public CSV and predeclared grid before calculation; analyzed aggregate predictive log loss with subject-context splits.",
+    "Used last pulse as feature reference and logistic readout; not a reproduction of original fitting pipeline."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261208T211121Z-BKM-114.json",
+    "checkpoint": "BKM/checkpoint.json"
+  }
+}
