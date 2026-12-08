@@ -1,0 +1,414 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-113",
+  "scheduled_slot_utc": "2026-12-08T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261208T191121Z-BKM-112.json",
+    "commit": "1c4939ae8dc4f7bac18f38db7882d5a0b14c24d9"
+  },
+  "frontier": "F06w",
+  "source_ledger": [
+    {
+      "author": "Wyart et al.",
+      "date": "2012-11-21",
+      "doi": "10.1016/j.neuron.2012.09.015",
+      "pmid": "23177968",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3975574/",
+      "access": "full text methods/results",
+      "type": "controlled human EEG psychophysics",
+      "species": "human",
+      "n": 15,
+      "comparator": "independently sampled successive category evidence; perceptual vs decision updates",
+      "measurement": "EEG regression and choice weights",
+      "unit": "t statistic, ms",
+      "effect": {
+        "decision_update_peak_t": 5.6,
+        "peak_ms": 500,
+        "next_element_weight_t": -6,
+        "df": 14
+      },
+      "uncertainty": {
+        "cluster_p": "<0.001 for peak",
+        "next_element_p": "<0.001",
+        "ci": null
+      },
+      "confounders": [
+        "EEG mixture",
+        "oscillatory state association not randomized",
+        "small cohort"
+      ],
+      "finding": "Adjacent evidence weights covary inversely with neural encoding; motor beta reflects integrated evidence."
+    },
+    {
+      "author": "Selen et al.",
+      "date": "2012-02-15",
+      "doi": "10.1523/JNEUROSCI.5273-11.2012",
+      "pmid": "22396403",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3299561/",
+      "access": "indexed methods/results/discussion; direct page blocked",
+      "type": "controlled human perturbation",
+      "species": "human",
+      "n": 4,
+      "n_recruited": 5,
+      "comparator": "different viewing duration and motion coherence; background EMG control",
+      "measurement": "normalized stretch reflex EMG gain",
+      "unit": "normalized EMG",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "selection of reliable EMG responders",
+        "motor preparation",
+        "tiny cohort"
+      ],
+      "finding": "Medium and long latency reflexes track evidence strength and viewing duration even within same correct response."
+    },
+    {
+      "author": "Tsetsos et al.",
+      "date": "2015-06-12",
+      "doi": "10.1371/journal.pone.0129473",
+      "pmid": "26068458",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4467085/",
+      "access": "full text methods/results",
+      "type": "within-person human psychophysics and model fit",
+      "species": "human",
+      "n": 6,
+      "comparator": "fixed vs variable decision-response mappings cued before or after evidence",
+      "measurement": "model-based integration time constant",
+      "unit": "s",
+      "effect": {
+        "example_subject_2": {
+          "pre": 0.255,
+          "post": 0.197,
+          "fixed": 0.195
+        },
+        "joint_point_median_s": 0.45
+      },
+      "uncertainty": {
+        "subject_2_ci": {
+          "pre": [
+            0.221,
+            0.314
+          ],
+          "post": [
+            0.145,
+            0.251
+          ],
+          "fixed": [
+            0.152,
+            0.237
+          ]
+        },
+        "group_difference": "no significant consistent difference; not equivalence"
+      },
+      "confounders": [
+        "two author participants",
+        "small n",
+        "model-dependent leak vs mutual inhibition",
+        "missing cells"
+      ],
+      "finding": "Finite integration timescale persists when motor mapping is unknown; no consistent mapping effect."
+    },
+    {
+      "author": "Carland et al.",
+      "date": "2016-02-01",
+      "online_date": "2015-11-25",
+      "doi": "10.1152/jn.00264.2015",
+      "pmid": "26609110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26609110/",
+      "full_text_url": "https://www.cisek.org/pavel/Pubs/CarlandMarcosThuraCisek2016.pdf",
+      "access": "abstract plus indexed PDF text; screenshot attempts failed",
+      "type": "controlled human motion pulse experiment and computational comparison",
+      "species": "human",
+      "n": null,
+      "n_recruited": 44,
+      "comparator": "blocked fast versus interleaved slow decision policy; no pulse and early/late pulse",
+      "measurement": "reaction time",
+      "unit": "ms",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "context alters policy and possibly sensory gain",
+        "response censoring",
+        "heterogeneity",
+        "not independently calibrated neural readout"
+      ],
+      "finding": "Pulse efficacy shifts from early to late when decisions slow, contrary to tested perfect-integration model."
+    },
+    {
+      "author": "Trueblood et al.",
+      "date": "2021-01",
+      "online_date": "2020-08-27",
+      "doi": "10.1037/rev0000255",
+      "pmid": "32852976",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32852976/",
+      "access": "published abstract; indexed 2019 preprint methods separately",
+      "type": "human changing-information experiments and Bayesian model inference",
+      "species": "human",
+      "n": null,
+      "comparator": "changing vs constant information, strength and timing manipulation",
+      "measurement": "model-derived leakage time scale",
+      "unit": "ms",
+      "effect": {
+        "leakage_timescale_approx": [
+          200,
+          250
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "model priors",
+        "performance-based selection in preprint",
+        "relative encoding and urgency jointly inferred"
+      ],
+      "finding": "Evidence encoding depends on earlier evidence; urgency and leakage supported within model. Final publication sample not verified; preprint not counted as separate study."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/j.neuron.2012.09.015",
+      "finding": "Adjacent evidence weights covary inversely with neural encoding; motor beta reflects integrated evidence.",
+      "classification": "experimental or model-dependent evidence; not direct volitional parameter access"
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.5273-11.2012",
+      "finding": "Medium and long latency reflexes track evidence strength and viewing duration even within same correct response.",
+      "classification": "experimental or model-dependent evidence; not direct volitional parameter access"
+    },
+    {
+      "doi": "10.1371/journal.pone.0129473",
+      "finding": "Finite integration timescale persists when motor mapping is unknown; no consistent mapping effect.",
+      "classification": "experimental or model-dependent evidence; not direct volitional parameter access"
+    },
+    {
+      "doi": "10.1152/jn.00264.2015",
+      "finding": "Pulse efficacy shifts from early to late when decisions slow, contrary to tested perfect-integration model.",
+      "classification": "experimental or model-dependent evidence; not direct volitional parameter access"
+    },
+    {
+      "doi": "10.1037/rev0000255",
+      "finding": "Evidence encoding depends on earlier evidence; urgency and leakage supported within model. Final publication sample not verified; preprint not counted as separate study.",
+      "classification": "experimental or model-dependent evidence; not direct volitional parameter access"
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "attempts": [
+      {
+        "url": "https://osf.io/ju95a/",
+        "status": "access error; ASCII data availability reported by Tsetsos"
+      },
+      {
+        "url": "https://osf.io/b24dv/",
+        "status": "access error"
+      },
+      {
+        "url": "https://openneuro.org/datasets/ds002734/versions/1.0.2",
+        "status": "no readable content"
+      }
+    ],
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "APS indexed abstract",
+      "author-hosted paper indexed text",
+      "ResearchGate indexed preprint",
+      "OSF attempted",
+      "OpenNeuro attempted"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "evidence_pulse",
+      "encoding_gain",
+      "memory_state",
+      "urgency_readout_gain",
+      "motor_mapping",
+      "motor_component",
+      "signed_neural_readout",
+      "choice",
+      "w_arousal"
+    ],
+    "edges": [
+      {
+        "from": "evidence_pulse",
+        "to": "memory_state",
+        "sign": "signed",
+        "evidence": [
+          "10.1016/j.neuron.2012.09.015"
+        ],
+        "condition": "task-dependent evidence encoding"
+      },
+      {
+        "from": "memory_state",
+        "to": "motor_component",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1523/JNEUROSCI.5273-11.2012"
+        ],
+        "condition": "reflex proxy; not isolated causal mediation"
+      },
+      {
+        "from": "encoding_gain",
+        "to": "memory_state",
+        "sign": "+ for positive evidence",
+        "evidence": [],
+        "condition": "hypothetical model"
+      },
+      {
+        "from": "memory_state",
+        "to": "signed_neural_readout",
+        "sign": "signed",
+        "evidence": [],
+        "condition": "hypothetical calibrated readout"
+      },
+      {
+        "from": "urgency_readout_gain",
+        "to": "signed_neural_readout",
+        "sign": "multiplicative",
+        "evidence": [
+          "10.1037/rev0000255"
+        ],
+        "condition": "model hypothesis not anatomically verified"
+      },
+      {
+        "from": "motor_mapping",
+        "to": "motor_component",
+        "sign": "reversal",
+        "evidence": [],
+        "condition": "assumed odd nuisance"
+      },
+      {
+        "from": "motor_component",
+        "to": "signed_neural_readout",
+        "sign": "mapping-dependent",
+        "evidence": [],
+        "condition": "measurement mixture hypothesis"
+      },
+      {
+        "from": "u_intent",
+        "to": "encoding_gain",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "untested"
+      },
+      {
+        "from": "v_feedback",
+        "to": "encoding_gain",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "untested"
+      },
+      {
+        "from": "w_arousal",
+        "to": "urgency_readout_gain",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "potential confounder"
+      },
+      {
+        "from": "memory_state",
+        "to": "choice",
+        "sign": "signed",
+        "evidence": [
+          "10.1371/journal.pone.0129473"
+        ],
+        "condition": "model-dependent"
+      }
+    ]
+  },
+  "model": {
+    "state": "x signed evidence memory; lambda >= 0 in s^-1",
+    "dynamics": "dx/dt=-lambda*x+b(t;u,v)*e(t)+w(t), x(0)=0",
+    "measurement": "y=H(x,t,m)+epsilon=q(t;u,v)*x+c(t)+m*r(t,e)+epsilon",
+    "inputs": {
+      "u": "voluntary task instruction or strategy",
+      "v": "external feedback",
+      "e": "externally randomized signed evidence",
+      "m": "random motor mapping +/-1",
+      "w": "disturbance"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0114",
+    "type": "analytic structural counterexample and sharp conditional interval; application of time-varying state rescaling, not novelty claim",
+    "assumptions": [
+      "linear time-varying scalar memory; deterministic mean response to exogenous signed pulses",
+      "positive arbitrary encoding b(s) and readout q(t)",
+      "fixed readout timing, no conditioning on actual response time",
+      "motor nuisance additive and exactly odd under randomized mapping; pulse-independent baseline removed by sign contrast"
+    ],
+    "derivation": [
+      "K(t,s)=q(t)b(s)exp(-lambda(t-s)), t>=s",
+      "For any lambda' >= 0 let d=lambda'-lambda, q'(t)=q(t)exp(d*t), b'(s)=b(s)exp(-d*s); K'=K for every t,s. Thus even complete randomized pulse kernels cannot identify leak if both gains unconstrained.",
+      "Mapping average removes odd nuisance but not even gain drift. At common readout T, early/late pulse response ratio R=G exp(-lambda*Delta), G=b(s_early)/b(s_late).",
+      "For positive response intervals E in [Elo,Ehi], L in [Llo,Lhi], R in [Elo/Lhi,Ehi/Llo]. With independent gain bound G in [glo,ghi], feasible lambda in [log(glo/Rhi)/Delta,log(ghi/Rlo)/Delta] intersect [0,infinity). Sharp under independent rectangular bounds. Empty interval falsifies model. Zero excluded if Rhi<glo (or infeasible model)."
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "function verify(){\nconst times=[.1,.2,.3,.4,.5,.6], L=4, q=t=>1+.4*t,b=s=>1+.2*s;\nlet max=0,evenMax=0,n=0;\nfor(const t of [.7,.9,1.1])for(let mask=0;mask<64;mask++){\n const p=times.map((s,i)=>(mask>>i&1)?1:-1);\n const a=p.reduce((z,v,i)=>z+v*q(t)*b(times[i])*Math.exp(-L*(t-times[i])),0);\n const d=q(t)*Math.exp(-L*t)*p.reduce((z,v,i)=>z+v*b(times[i])*Math.exp(L*times[i]),0);\n const motor=.3*p.reduce((z,v)=>z+v,0)+.2*t;\n const base=.1*t;\n for(const m of [-1,1]){max=Math.max(max,Math.abs((a+base+m*motor)-(d+base+m*motor)));n++}\n evenMax=Math.max(evenMax,Math.abs(((a+base+motor)+(a+base-motor))/2-base-a));\n}\nconst early=Math.exp(-1.6),late=1,e=.02,gmin=.9,gmax=1.1,dt=.4;\nconst rmin=(early-e)/(late+e),rmax=(early+e)/(late-e);\nreturn {n,max,evenMax,early,late,rmin,rmax,lambda_min:Math.log(gmin/rmax)/dt,lambda_max:Math.log(gmax/rmin)/dt,zero_leak_excluded:rmax<gmin};\n}\nconsole.log(verify());",
+      "output": {
+        "n": 384,
+        "max": 8.881784197001252e-16,
+        "evenMax": 4.440892098500626e-16,
+        "early": 0.20189651799465538,
+        "late": 1,
+        "rmin": 0.17832991960260333,
+        "rmax": 0.22642501836189324,
+        "lambda_min": 3.4499522949212196,
+        "lambda_max": 4.548575357892729,
+        "zero_leak_excluded": true
+      },
+      "scope": "exhaustive 64 signed six-pulse histories x 3 readout times x 2 mappings; one fixed synthetic parameter set; 384 comparisons, not human data or independent replicates"
+    },
+    "falsification": [
+      "independently calibrated gains incompatible with observed response ratios",
+      "mapping-by-evidence interaction not odd or invariance fails",
+      "held-out pulse superposition fails; history-dependent gain or nonlinearity then needed"
+    ],
+    "limitations": [
+      "unknown noise dynamics can break equivalence if independently known; equality shown for mean, not full stochastic distributions",
+      "calibration interval and pulse values synthetic",
+      "rank-one separable kernel cannot distinguish anatomical mechanisms",
+      "actual RT conditioning can induce collider bias"
+    ]
+  },
+  "control_axes": {
+    "observability": "EEG and EMG proxies measured; hidden coordinate not identified",
+    "modulation": "task-dependent evidence weighting and motor gains supported",
+    "causal_effect": "randomized sensory pulse effect on behavior, not isolated physiological mechanism",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "limited; mapping result in six observers"
+  },
+  "red_team": [
+    "small cohorts and exclusions",
+    "publication bias not quantified",
+    "motor reversal cancels only mapping-odd effects; even arousal and motor terms remain",
+    "proxy EEG not independently calibrated",
+    "context changes encoding, urgency and decision policy jointly",
+    "no human raw-data model comparison; no clinical or self-experiment guidance"
+  ],
+  "negative_null_findings": [
+    "Carland contradicts tested fixed-bound perfect integrator, not all nonleaky models",
+    "Tsetsos reports no significant consistent motor mapping effect, not proof of equivalence",
+    "new physiological voluntary access evidence: none",
+    "raw data access failed"
+  ],
+  "next_frontier": "F06x",
+  "next_question": "Can independent early sensory calibration bound pulse encoding gain across time, while a delayed motor mapping and independently calibrated signed neural measurement test the residual memory kernel? Compare finite-rank and multi-exponential kernels using held-out lag conditions; reject common-gain assumptions if interaction contrasts fail.",
+  "decisions": [
+    "choose pulse-kernel gauge rather than claim raw-data fit",
+    "use publicly available bibliographic and aggregate evidence only",
+    "retain counterexample and conditional calibration bound"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_separate": true
+  }
+}
