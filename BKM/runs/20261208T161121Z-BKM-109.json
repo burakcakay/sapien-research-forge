@@ -1,0 +1,385 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-109",
+  "scheduled_slot_utc": "2026-12-08T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-108",
+    "last_path": "BKM/runs/20261208T151121Z-BKM-108.json",
+    "last_commit": "c22e02258c8552df86c5a0986406709f3e4b754f",
+    "checkpoint_blob_sha": "0916cef2041bea6fb5d58bf9bca08cad2a73b36e"
+  },
+  "frontier": "F06s",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "author": "Dercksen et al.",
+      "date": "2023-12-05",
+      "issue_date": "2024-03",
+      "doi": "10.1002/hbm.26550",
+      "pmid": "38050773",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/hbm.26550",
+      "access": "indexed full-text methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 30,
+      "control": "within participant: 88%, 50%, motor-only; physically identical omissions",
+      "measurement": "EEG ERP temporal PCA",
+      "unit": "standardized paired effect dz; latency ms",
+      "effect": {
+        "early_oN1_88_vs_motor": {
+          "t": 4.3,
+          "df": 29,
+          "BF10": 156,
+          "p": "<.001"
+        },
+        "early_oN1_50_vs_motor": {
+          "t": 1.438,
+          "df": 29,
+          "BF10": 0.491,
+          "p": 0.161
+        },
+        "early_oN1_88_vs_50": {
+          "t": 3.061,
+          "df": 29,
+          "BF10": 8.54,
+          "p": 0.005
+        },
+        "oN2_50_vs_motor": {
+          "t": 0.235,
+          "df": 29,
+          "BF10": 0.199,
+          "p": 0.816
+        },
+        "oN1_peak_ms": 90,
+        "oN2_peak_ms": 172
+      },
+      "uncertainty": {
+        "effect_ci": null,
+        "prior_Cauchy_scale": 0.707
+      },
+      "confounders": [
+        "block contingencies change event frequency and history",
+        "interpress interval differed (1001,965,937 ms, motor/88/50)",
+        "PCA components selected visually",
+        "ERP not direct sensation or source-specific causal intervention"
+      ],
+      "data": "available upon reasonable request"
+    },
+    {
+      "id": "S2",
+      "author": "Kok et al.",
+      "date": "2017-09-12",
+      "doi": "10.1073/pnas.1705652114",
+      "pmid": "28900010",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5625909/",
+      "access": "indexed full-text methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 23,
+      "control": "75% valid vs invalid cue, reversed cue mapping, independent task-irrelevant visual localizer; orientation vs contrast task",
+      "measurement": "MEG orientation reconstruction and behavioral accuracy",
+      "unit": "Pearson r, ms",
+      "effect": {
+        "orientation_r": 0.44,
+        "p": 0.035,
+        "contrast_r": -0.13,
+        "contrast_p": 0.55,
+        "pre_window_ms": [
+          -50,
+          0
+        ],
+        "overall_evoked_amplitude": "no clusters p<.4"
+      },
+      "uncertainty": {
+        "effect_ci": "computed below; approximate Fisher z"
+      },
+      "confounders": [
+        "correlation not mediation",
+        "tasks not optimally matched in difficulty",
+        "cross-decoding pattern similarity is not proof of identical neurons or conscious sensation"
+      ],
+      "data": "https://hdl.handle.net/11633/di.dccn.DSC_3018015.03_369"
+    },
+    {
+      "id": "S3",
+      "author": "Craddock et al.",
+      "date": "2016-12-29",
+      "issue_date": "2017-02",
+      "doi": "10.1016/j.neuropsychologia.2016.12.030",
+      "pmid": "28041948",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28041948/",
+      "access": "indexed abstract and university repository metadata only for extraction",
+      "type": "observational_within_controlled_task",
+      "species": "human",
+      "n": null,
+      "control": "touch present versus absent trials",
+      "measurement": "prestimulus EEG alpha and tactile report",
+      "unit": "Hz (alpha 8–14); report probability",
+      "effect": {
+        "direction": "lower alpha associated with more reports including false alarms; relationship stronger for absent trials",
+        "numeric": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "spontaneous alpha not randomized",
+        "arousal",
+        "decision threshold versus additive sensory baseline"
+      ],
+      "data": null
+    },
+    {
+      "id": "S4",
+      "author": "Chennu et al.",
+      "date": "2016-08-10",
+      "doi": "10.1523/JNEUROSCI.1125-16.2016",
+      "pmid": "27511005",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4978796/",
+      "access": "full-text HTML methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 20,
+      "control": "unexpected vs expected omission; attend auditory vs visual",
+      "measurement": "EEG/MEG ERP and dynamic causal modeling",
+      "unit": "ms; partial eta squared derived for late mismatch interaction",
+      "effect": {
+        "omission_attended_p": 0.0000041,
+        "omission_unattended_p": 0.0000086,
+        "attention_omission_interaction_p": 0.01,
+        "attention_window_ms": [
+          160,
+          190
+        ],
+        "late_mismatch_interaction_F": 9.7,
+        "df": [
+          1,
+          19
+        ]
+      },
+      "uncertainty": {
+        "cluster_p": "FWE corrected",
+        "effect_ci": null
+      },
+      "confounders": [
+        "DCM model set and assumed input temporal profile",
+        "relatively weak omission effect in MEG",
+        "focused mismatch ROI analysis"
+      ],
+      "data": null
+    },
+    {
+      "id": "S5",
+      "author": "Andersen and Lundqvist",
+      "date": "2018-09-10",
+      "issue_date": "2019-01-01",
+      "doi": "10.1016/j.neuroimage.2018.09.014",
+      "pmid": "30213774",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30213774/",
+      "access": "indexed abstract and Aarhus university metadata",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "expected/unexpected tactile stimulation or omission",
+      "measurement": "MEG response latency and source localization",
+      "unit": "ms",
+      "effect": {
+        "omission_latency_approx_ms": 135
+      },
+      "uncertainty": null,
+      "confounders": [
+        "timing and repetition history",
+        "source reconstruction ambiguity",
+        "no direct intentional access manipulation"
+      ],
+      "data": null
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 5,
+    "cohorts_independence": "distinct author groups; participant overlap not verified",
+    "independent_intervention_replications": 0,
+    "summary": "Omission signals depend on predictive context, but passive omissions and decision-related reporting provide rival explanations. Cross-localizer decoding supports representational overlap, not conscious sensation or direct access."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Wiley",
+      "White Rose Research Online",
+      "Aarhus University"
+    ],
+    "Kok_archive": "handle returned inaccessible; no raw download",
+    "Dercksen": "available by request; not obtained",
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "w",
+      "p",
+      "s",
+      "e",
+      "criterion",
+      "report",
+      "EEG_MEG"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "p",
+        "sign": "context dependent",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "condition": "learned action/cue contingency"
+      },
+      {
+        "from": "s",
+        "to": "e",
+        "sign": "+",
+        "evidence": "model",
+        "condition": "signed error definition"
+      },
+      {
+        "from": "p",
+        "to": "e",
+        "sign": "-",
+        "evidence": "model",
+        "condition": "signed error definition"
+      },
+      {
+        "from": "p",
+        "to": "EEG_MEG",
+        "sign": "unknown",
+        "evidence": [
+          "S2"
+        ],
+        "condition": "localizer decoding; anatomical mechanism not isolated"
+      },
+      {
+        "from": "e",
+        "to": "EEG_MEG",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S4",
+          "S5"
+        ],
+        "condition": "omission response, interpretive"
+      },
+      {
+        "from": "criterion",
+        "to": "report",
+        "sign": "-",
+        "evidence": "signal detection model; S3 observational",
+        "condition": "fixed latent evidence"
+      },
+      {
+        "from": "w",
+        "to": "EEG_MEG",
+        "sign": "unknown",
+        "evidence": "nuisance hypothesis",
+        "condition": "movement/arousal/history"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "future neurofeedback not tested"
+      }
+    ]
+  },
+  "model": {
+    "state": [
+      "p",
+      "c"
+    ],
+    "input": "u task/intent",
+    "external_feedback": "v",
+    "disturbances": "w includes arousal, motor, trial history",
+    "physical_probe": "s",
+    "dynamics": "dp/dt=-lambda_p*p+B_p*u+C_p*v+w_p; dc/dt=-lambda_c*c+B_c*u+C_c*v+w_c; e=s-p at readout",
+    "measurement": "y=H(x,s)+epsilon; neural y_N=a*s+b*p+k*(s-p)+epsilon_N; report R=1[g*s+beta*p-c+epsilon_R>0]",
+    "assumptions": "local linear mixture, normalized s,p; equal-variance Gaussian report noise only for signal-detection formulas; unknown mixing gains fixed within analyzed context"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0110",
+    "type": "exact structural nonidentifiability and conditional rank certificate; known linear algebra applied to BKM",
+    "proof": "For all s,p, y_N=(a+k)s+(b-k)p. Transformation (a,b,k)->(a-t,b+t,k+t) leaves y_N unchanged, even with fully crossed randomized s,p. X=[s,p,s-p] has rank<=2; rank=2 if s,p span 2D. Report gauge beta->beta+t, c(p)->c(p)+t*p preserves latent decision variable and all response probabilities even for multiple confidence thresholds translated equally. In equal-variance SDT d'=Phi^-1(H)-Phi^-1(F)=g; both criterion and additive sensory offset affect common translation only. Additional independent calibration row [1,0,0] for a (or any row not orthogonal to null vector [-1,1,1]) gives rank3; calibrated a must be same coefficient in task, not just generic decoder performance.",
+    "falsification": "Independent measurement fixing a and showing held-out neural effects inconsistent with reconstructed b,k rejects local additive model; intensity-by-expectation interaction in d' rejects pure translation under equal variance. Context-dependent coefficients, unequal variance or nonlinear PE need extended models.",
+    "counterexample": "(a,b,k)=(1,1,0) and (0,2,1) both yield s+p; on omissions both yield p. On all report trials beta=1,c=0 and beta=0,c=-p yield identical g*s+p.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer grid for gauge identity, scale s,p by 4; Fisher z intervals on published r; paired dz=t/sqrt(n); partial eta2=F/(F+dferror)",
+      "code_function_body": "const rows=[];for(const s of [0,1])for(const j of [0,1,2,3,4])rows.push([4*s,j,4*s-j]);let max=0,n=0;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++)for(let t=-3;t<=3;t++)for(const [s,p,e] of rows){max=Math.max(max,Math.abs(a*s+b*p+c*e-((a-t)*s+(b+t)*p+(c+t)*e)));n++}const ci=(r,n)=>{let z=Math.atanh(r),d=1.959963984540054/Math.sqrt(n-3);return [Math.tanh(z-d),Math.tanh(z+d)]};return {integer_equality_checks:n,max_abs_integer_error:max,design_rank:2,rank_witness_minor:16,augmented_minor:16,kok_r95:[ci(.44,23),ci(-.13,23)],dercksen_dz:[4.3,1.438,3.061,.235].map(t=>t/Math.sqrt(30)),dercksen_oN2_BF01:1/.199,chennu_late_mismatch_partial_eta2:9.7/(9.7+19)};",
+      "output": {
+        "integer_equality_checks": 8750,
+        "max_abs_integer_error": 0,
+        "design_rank": 2,
+        "rank_witness_minor": 16,
+        "augmented_minor": 16,
+        "kok_r95": [
+          [
+            0.03395647401394436,
+            0.7213683505262977
+          ],
+          [
+            -0.5146253183741228,
+            0.29818056436262036
+          ]
+        ],
+        "dercksen_dz": [
+          0.785068999090738,
+          0.2625416792308096,
+          0.5588595828411045,
+          0.04290493367123801
+        ],
+        "dercksen_oN2_BF01": 5.025125628140703,
+        "chennu_late_mismatch_partial_eta2": 0.33797909407665505
+      },
+      "rank_witness": "rows [4,0,4], [0,4,-4], calibration [1,0,0] determinant -16 (absolute 16); first two rows first two columns determinant 16",
+      "limits": "synthetic grid checks algebra, not empirical validation; r CIs approximate and unadjusted; no direct test of difference between dependent correlations"
+    }
+  },
+  "control_axes": {
+    "measurement": "EEG/MEG and reports observable",
+    "modulation": "context-induced omission/expectation effects supported",
+    "causal_effect": "randomized or manipulated task context only, not individual latent path",
+    "selective_control": "feature-specific decoding not causal control",
+    "bidirectional_control": "not demonstrated",
+    "retention_without_feedback": "not tested",
+    "generalization": "cross-modal analogies, not demonstrated transfer",
+    "admin_access": "not established"
+  },
+  "red_team": [
+    "Omission removes target stimulus not movement, cue or history.",
+    "Neural pattern can encode prediction, mismatch or preparation; sensor mixture nonidentifiable without calibration.",
+    "False alarms are reports, not necessarily subjective perceptual experience.",
+    "Kok correlation cannot distinguish causality; contrast null does not establish a difference between correlations.",
+    "Dercksen early oN1 null BF01~2 weak; oN2 BF01~5 moderate, not exact zero. PCA selection and non-equivalent trial history matter.",
+    "Shared arousal, noise, inverse localization, small samples and publication bias; no formal meta-analysis.",
+    "No risky self-experiment or clinical advice; supervised research only."
+  ],
+  "negative_null_findings": [
+    "Dercksen 50% condition early oN1 p=.161 and oN2 p=.816, BF10=.199 for latter.",
+    "Kok overall ERP amplitude no cluster p<.4; contrast task r=-.13 p=.55.",
+    "Chennu weak MEG omission response; EEG omission still significant in attend-visual condition.",
+    "No direct selective or retained intentional control; no raw human data analyzed."
+  ],
+  "next_frontier": "F06t",
+  "next_question": "Can an independently calibrated, signed prediction-error measurement or a randomized decision-payoff manipulation break the sensory-template/criterion gauge in held-out human data? Seek preregistered multi-intensity signal-detection and independent neural localizers; test cross-context invariance rather than interpreting decoding alone.",
+  "decisions": "Chose cross-modal omission/decision-criterion audit; synthetic gauge model and published aggregate reanalysis; slot path follows canonical sequence.",
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "allowed_checkpoint": "BKM/checkpoint.json"
+  }
+}
