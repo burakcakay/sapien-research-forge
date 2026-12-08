@@ -1,0 +1,428 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-116",
+  "scheduled_slot_utc": "2026-12-08T23:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-115",
+    "last_path": "BKM/runs/20261208T221121Z-BKM-115.json",
+    "last_commit": "053788fb904fa678f517b7eb4b58a804d6561739",
+    "checkpoint_blob": "8ef41fc045a0f84aadc34152384b7cedded0e402"
+  },
+  "frontier": "F06z",
+  "source_ledger": [
+    {
+      "author": "Goris et al.",
+      "date": "2014-04-28",
+      "doi": "10.1038/nn.3711",
+      "pmid": "24777419",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4135707/",
+      "access": "full_text_methods_results",
+      "species": "macaque",
+      "type": "animal observational/model comparison",
+      "n": null,
+      "units_n": {
+        "V1": 379,
+        "awake_MT": 307
+      },
+      "comparator": "standard Poisson vs modulated Poisson",
+      "measurement": "spike counts; gain covariance",
+      "unit": "counts; proportion of units",
+      "effect": {
+        "awake_MT_improved": 224,
+        "awake_MT_total": 307,
+        "standard_model_accepted": 28,
+        "modulated_model_accepted": 294
+      },
+      "uncertainty": {
+        "test_alpha": 0.05,
+        "ci": null
+      },
+      "confounders": [
+        "anesthesia",
+        "shared excitability",
+        "model assumptions",
+        "non-independent units"
+      ],
+      "finding": "Shared gain fluctuations can induce stimulus-dependent correlations despite independent point processes."
+    },
+    {
+      "author": "Churchland et al.",
+      "date": "2010-02-21",
+      "doi": "10.1038/nn.2501",
+      "pmid": "20173745",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2828350/",
+      "access": "indexed full-text sections and abstract",
+      "species": "macaque and cat",
+      "type": "multi-dataset animal electrophysiology",
+      "n": null,
+      "datasets": 14,
+      "comparator": "pre/post onset, rate matched and nonresponsive conditions",
+      "measurement": "spike counts, membrane potential, shared/private covariance",
+      "unit": "Fano factor, covariance",
+      "effect": {
+        "datasets_with_decline": 14,
+        "datasets_total": 14
+      },
+      "uncertainty": null,
+      "confounders": [
+        "factor-analysis dimension",
+        "heterogeneous datasets",
+        "stimulus drive",
+        "anesthesia"
+      ],
+      "finding": "Stimulus onset changes shared network variance, including where mean firing changes little. Input-invariant background is not generally safe."
+    },
+    {
+      "author": "Arazi et al.",
+      "date": "2017-01-04",
+      "doi": "10.1523/JNEUROSCI.1671-16.2016",
+      "pmid": "28053033",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6705669/",
+      "access": "indexed full-text results and abstract",
+      "species": "human",
+      "type": "controlled perceptual task; correlational individual differences",
+      "n": 24,
+      "comparator": "prestimulus versus poststimulus; two stimulus intervals",
+      "measurement": "trialwise EEG variability and contrast discrimination",
+      "unit": "relative change; EEG variability",
+      "effect": {
+        "approx_relative_quenching": 0.4,
+        "mean_ERP_association": "not significant"
+      },
+      "uncertainty": {
+        "ci": null,
+        "mean_ERP_first_interval_pearson_p_lower_bound": 0.1
+      },
+      "confounders": [
+        "between-person differences",
+        "oscillatory power",
+        "eye movement",
+        "correlation not causation"
+      ],
+      "finding": "Variance suppression associates with discrimination; mean ERP did not significantly associate with perceptual measures."
+    },
+    {
+      "author": "Wolff et al.",
+      "date": "2021-05-28",
+      "doi": "10.1016/j.neuroimage.2021.118160",
+      "pmid": "34058331",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34058331/",
+      "access": "abstract",
+      "species": "human",
+      "type": "sEEG dataset and separate EEG dataset analysis",
+      "n": null,
+      "comparator": "high vs low prestimulus variability; early vs late poststimulus",
+      "measurement": "trial-to-trial variability; reaction time",
+      "unit": "ms, SD",
+      "effect": {
+        "late_window_ms": [
+          300,
+          600
+        ],
+        "early_window_ms": [
+          0,
+          300
+        ],
+        "magnitude": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "prestimulus state",
+        "selection by baseline variance",
+        "clinical sample",
+        "regression to mean"
+      ],
+      "finding": "Prestimulus dynamics influence apparent poststimulus variability quenching; separate EEG dataset supports state dependence."
+    },
+    {
+      "author": "Dubarry et al.",
+      "date": "2014-05-23",
+      "doi": "10.1016/j.neuroimage.2014.05.055",
+      "pmid": "24862073",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24862073/",
+      "access": "abstract",
+      "species": "human",
+      "type": "clinical feasibility case",
+      "n": 1,
+      "comparator": "simultaneous MEG EEG SEEG modalities; no independent control group",
+      "measurement": "single-trial amplitude coupling; time-frequency concordance",
+      "unit": "Hz; amplitude correlation",
+      "effect": {
+        "concordance_reported_below_Hz": 40,
+        "correlation": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "shared biological sources",
+        "SEEG equipment artifact",
+        "single patient",
+        "source mixing"
+      ],
+      "finding": "Simultaneous cross-modal readout feasible; correlations do not establish independent measurement errors."
+    },
+    {
+      "author": "Kleeva et al.",
+      "date": "2025-10-03",
+      "doi": "10.1007/s10548-025-01143-w",
+      "pmid": "41042404",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41042404/",
+      "access": "abstract",
+      "species": "human",
+      "type": "comparative simultaneous MEG EEG",
+      "n": null,
+      "comparator": "EEG vs MEG gradiometers and magnetometers",
+      "measurement": "SNR, mutual information, artifacts",
+      "unit": "SNR; mutual information",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "modality-specific sensitivity",
+        "eye and muscle artifacts",
+        "source geometry"
+      ],
+      "finding": "Artifact and signal sensitivity differ by modality; shared physiological contamination cannot be assumed absent."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1038/nn.3711",
+      "finding": "Shared gain fluctuations can induce stimulus-dependent correlations despite independent point processes."
+    },
+    {
+      "doi": "10.1038/nn.2501",
+      "finding": "Stimulus onset changes shared network variance, including where mean firing changes little. Input-invariant background is not generally safe."
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.1671-16.2016",
+      "finding": "Variance suppression associates with discrimination; mean ERP did not significantly associate with perceptual measures."
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2021.118160",
+      "finding": "Prestimulus dynamics influence apparent poststimulus variability quenching; separate EEG dataset supports state dependence."
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2014.05.055",
+      "finding": "Simultaneous cross-modal readout feasible; correlations do not establish independent measurement errors."
+    },
+    {
+      "doi": "10.1007/s10548-025-01143-w",
+      "finding": "Artifact and signal sensitivity differ by modality; shared physiological contamination cannot be assumed absent."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Nature"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u voluntary instruction",
+      "v external feedback",
+      "a randomized sensory probe",
+      "K trial-specific kernel",
+      "B prestimulus state",
+      "g1/g2 calibrated gains",
+      "Y1/Y2 neural readouts",
+      "shared physiological artifact",
+      "private sensor noise"
+    ],
+    "edges": [
+      {
+        "from": "a randomized sensory probe",
+        "to": "Y1/Y2 neural readouts",
+        "sign": "conditional",
+        "evidence": "model; Churchland and Arazi stimulus variability"
+      },
+      {
+        "from": "B prestimulus state",
+        "to": "Y1/Y2 neural readouts",
+        "sign": "unknown",
+        "evidence": "Wolff 2021"
+      },
+      {
+        "from": "K trial-specific kernel",
+        "to": "Y1/Y2 neural readouts",
+        "sign": "conditional on probe",
+        "evidence": "model only"
+      },
+      {
+        "from": "shared physiological artifact",
+        "to": "Y1/Y2 neural readouts",
+        "sign": "unknown",
+        "evidence": "Dubarry and Kleeva modality artifacts; shared input is model counterexample"
+      },
+      {
+        "from": "private sensor noise",
+        "to": "Y1/Y2 neural readouts",
+        "sign": "random",
+        "evidence": "model only"
+      },
+      {
+        "from": "u voluntary instruction",
+        "to": "K trial-specific kernel",
+        "sign": "unknown",
+        "evidence": "hypothesis not established"
+      },
+      {
+        "from": "v external feedback",
+        "to": "u voluntary instruction",
+        "sign": "unknown",
+        "evidence": "candidate, not tested"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(memory state, trial kernel K, prestimulus state B, nuisance state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local probe response K^T a, no fitted physiological F",
+    "measurement": "Y_i(a)=g_i(B_i+K^T a)+epsilon_i(a), y=H(x,a)+epsilon; gains fixed calibrated nonzero",
+    "u": "voluntary command",
+    "v": "external feedback",
+    "w": "process disturbances including state fluctuations"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0117",
+    "status": "derived conditional covariance identity and counterexample; known covariance algebra, no novelty priority claim",
+    "assumptions": [
+      "Random probe assignment independent of joint (B1,B2,K); invariant latent law across signed/zero conditions",
+      "Frozen calibrated gains, same scalar latent kernel projection in both views",
+      "E[epsilon_i|B1,B2,K,a]=0; cross conditional error covariance zero or independently bounded",
+      "finite second moments"
+    ],
+    "derivation": "C(a)=Cov(Y1,Y2|a)/(g1*g2)=Cov(B1,B2)+a^T Cov(K,B2)+Cov(B1,K)^T a+a^T Sigma_K a+r(a). D12(a)=(C(a)+C(-a))/2-C(0)=a^T Sigma_K a+R(a). Heteroscedastic private errors cancel if cross conditional covariance vanishes. If independently |r(a)|<=rho_a then |R|<= (rho_a+rho_-a)/2+rho_0. Add simultaneous sampling error bound. Polarization recovers Sigma_ij=(D(e_i+e_j)-D(e_i)-D(e_j))/2. Nonzero D beyond error budget excludes deterministic kernel in this model, not alternative shared artifacts or biological state dimension.",
+    "counterexample": "Scalar z in {-1,0,1} with K=(z,z²-2/3) has rank-2 covariance diag(2/3,2/9). A scalar switching state suffices. Fixed biological K plus shared stimulus-dependent artifact reproduces every observation of switching model exactly. Thus covariance rank is not instantaneous physiological state dimension.",
+    "falsification": "Pre-register signed and zero probes with calibrated frozen two-view readouts; independent artifact-negative control bounds; test held-out quadratic predictions and simultaneous intervals; reject model if violations exceed calibrated error. No human intervention proposed.",
+    "code": "function experiment(){\n const probes=[[1,0],[0,1],[1,1],[1,-1],[2,1]],dot=(a,b)=>a[0]*b[0]+a[1]*b[1];\n function moments(a,mode){\n  let arr=[];\n  for(let z of [-1,0,1])for(let r1 of [-1,1])for(let r2 of [-1,1]){\n   let k=[z,z*z-2/3],s=dot(a,k),base1=z/2,base2=-z/3;\n   let e1=(1+Math.abs(a[0]))*r1,e2=(1+2*Math.abs(a[1]))*r2;\n   // Shared-artifact world: true K=0, both sensors receive identical stimulus-dependent nuisance s.\n   let signal=mode===\"switch\"?s:0,shared=mode===\"artifact\"?s:0;\n   arr.push([base1+signal+shared+e1,2*(base2+signal+shared)+e2]);\n  }\n  const m=[0,1].map(i=>arr.reduce((t,r)=>t+r[i],0)/arr.length);\n  return {cov:arr.reduce((t,r)=>t+(r[0]-m[0])*(r[1]-m[1]),0)/arr.length,var1:arr.reduce((t,r)=>t+(r[0]-m[0])**2,0)/arr.length,arr};\n }\n function contrast(a,mode,key){let p=moments(a,mode)[key],m=moments(a.map(x=>-x),mode)[key],b=moments([0,0],mode)[key];return (p+m)/2-b}\n let rows=probes.map(a=>({a,expected:2/3*a[0]**2+2/9*a[1]**2,cross_switch:contrast(a,\"switch\",\"cov\")/2,cross_fixed:contrast(a,\"fixed\",\"cov\")/2,cross_artifact:contrast(a,\"artifact\",\"cov\")/2,single_switch:contrast(a,\"switch\",\"var1\"),distribution_identical:JSON.stringify(moments(a,\"switch\").arr)===JSON.stringify(moments(a,\"artifact\").arr)}));\n let S=[rows[0].cross_switch,(rows[2].cross_switch-rows[0].cross_switch-rows[1].cross_switch)/2,rows[1].cross_switch];\n return {rows,recovered_covariance:[[S[0],S[1]],[S[1],S[2]]],eigenvalues:[2/3,2/9],max_abs_error:Math.max(...rows.map(r=>Math.abs(r.cross_switch-r.expected))),heldout_probes:probes.slice(3),enumeration_per_condition:12};\n}\nconsole.log(JSON.stringify(experiment()));",
+    "output": {
+      "rows": [
+        {
+          "a": [
+            1,
+            0
+          ],
+          "expected": 0.6666666666666666,
+          "cross_switch": 0.6666666666666667,
+          "cross_fixed": 5.551115123125783e-17,
+          "cross_artifact": 0.6666666666666667,
+          "single_switch": 3.666666666666667,
+          "distribution_identical": true
+        },
+        {
+          "a": [
+            0,
+            1
+          ],
+          "expected": 0.2222222222222222,
+          "cross_switch": 0.22222222222222224,
+          "cross_fixed": -5.551115123125783e-17,
+          "cross_artifact": 0.22222222222222224,
+          "single_switch": 0.22222222222222232,
+          "distribution_identical": true
+        },
+        {
+          "a": [
+            1,
+            1
+          ],
+          "expected": 0.8888888888888888,
+          "cross_switch": 0.8888888888888888,
+          "cross_fixed": 9.71445146547012e-17,
+          "cross_artifact": 0.8888888888888888,
+          "single_switch": 3.8888888888888884,
+          "distribution_identical": true
+        },
+        {
+          "a": [
+            1,
+            -1
+          ],
+          "expected": 0.8888888888888888,
+          "cross_switch": 0.8888888888888891,
+          "cross_fixed": 9.71445146547012e-17,
+          "cross_artifact": 0.8888888888888891,
+          "single_switch": 3.8888888888888884,
+          "distribution_identical": true
+        },
+        {
+          "a": [
+            2,
+            1
+          ],
+          "expected": 2.888888888888889,
+          "cross_switch": 2.888888888888889,
+          "cross_fixed": 9.71445146547012e-17,
+          "cross_artifact": 2.888888888888889,
+          "single_switch": 10.888888888888888,
+          "distribution_identical": true
+        }
+      ],
+      "recovered_covariance": [
+        [
+          0.6666666666666667,
+          -6.938893903907228e-17
+        ],
+        [
+          -6.938893903907228e-17,
+          0.22222222222222224
+        ]
+      ],
+      "eigenvalues": [
+        0.6666666666666666,
+        0.2222222222222222
+      ],
+      "max_abs_error": 2.220446049250313e-16,
+      "heldout_probes": [
+        [
+          1,
+          -1
+        ],
+        [
+          2,
+          1
+        ]
+      ],
+      "enumeration_per_condition": 12
+    },
+    "method": "Executed JavaScript exact finite-state enumeration (uniform weights, floating arithmetic); first three probes identify 2x2 matrix, last two held out; not statistical sample or human benchmark."
+  },
+  "control_axes": {
+    "measurability": "human multimodal feasibility and variability measures",
+    "modulation": "stimulus-associated variability; not voluntary kernel modulation",
+    "causal_effect": "stimulus perturbation evidence but pathway confounded",
+    "selectivity": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Shared arousal and stimulus-dependent cross-channel contamination survive contrast.",
+    "Randomization alone does not guarantee invariant latent law after probe; pre/post background can change.",
+    "Neural covariance is a proxy, not direct synaptic readout.",
+    "Animal units and datasets not independent subjects; human case n=1; sample counts null when unavailable.",
+    "Publication bias not quantified; cohort overlap not fully audited.",
+    "No risky self-experiment or clinical treatment; only observational data and math."
+  ],
+  "negative_null_findings": [
+    "Arazi mean ERP association null; not equivalence.",
+    "Churchland and Wolff undermine invariant background assumption.",
+    "Cross-channel independence not established by multimodal correlation.",
+    "Rank-2 kernel covariance produced by scalar switching state; no state dimension proof.",
+    "No new independent voluntary-control replication, no raw neural analysis."
+  ],
+  "next_frontier": "F07a",
+  "next_question": "Can independently calibrated artifact reference channels and within-trial paired probe histories bound stimulus-dependent common-mode contamination and discriminate nonlinear scalar switching from multi-state dynamics out of sample?",
+  "decisions": [
+    "Chose cross-view signed covariance, scalar nonlinear counterexample and deterministic finite enumeration; not a physiological benchmark.",
+    "Six candidate reports checked against checkpoint DOI and PMID; count only fresh entries."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "path": "BKM/runs/20261208T231121Z-BKM-116.json"
+  }
+}
