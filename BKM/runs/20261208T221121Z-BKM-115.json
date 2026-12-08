@@ -1,0 +1,456 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-115",
+  "scheduled_slot_utc": "2026-12-08T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261208T211121Z-BKM-114.json",
+    "last_commit": "a62e16d4732a7b7fc19f8904457bf5b7f025a1b0"
+  },
+  "frontier": "F06y",
+  "source_ledger": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 4,
+    "independent_intervention_replications": 0,
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Wiley",
+      "PLOS",
+      "SUNY university research archive"
+    ],
+    "dedup": "case-insensitive DOI and string PMID vs current checkpoint; correction not counted separately"
+  },
+  "new_evidence": [
+    {
+      "doi": "10.1038/nn.4546",
+      "pmid": "28414333",
+      "date": "2017-04-17",
+      "authors": "Wolff et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5446784/",
+      "access": "indexed full-text methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": [
+        30,
+        19,
+        20
+      ],
+      "control": "remembered vs discarded, prioritized vs unprioritized; behavioral no-impulse comparison",
+      "measurement": "EEG multivariate orientation decoding; behavioral accuracy",
+      "units": "decoder distance and proportion",
+      "effect": null,
+      "uncertainty": "experiment 2 trial-level relation to alpha lateralization not significant; p>0.058 early and p>0.148 late, uncorrected",
+      "finding": "Impulse response carried retained item information; discarded items not reliably decoded.",
+      "confounders": [
+        "attention",
+        "sensory history",
+        "limited power for pre-impulse code",
+        "indirect synaptic proxy"
+      ]
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2023.119895",
+      "pmid": "36717041",
+      "date": "2023-01-28",
+      "authors": "Nakuci et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36717041/",
+      "secondary_url": "https://researchconnect.suny.edu/en/publications/single-trial-variability-in-neural-activity-during-a-working-memo/",
+      "access": "published abstract; university bibliographic record",
+      "type": "observational_within_task",
+      "species": "human",
+      "n": null,
+      "control": "data-driven comparison of trial clusters",
+      "measurement": "single-trial EEG ERP patterns",
+      "units": null,
+      "effect": {
+        "clusters": 3
+      },
+      "uncertainty": null,
+      "finding": "Three spatiotemporal trial subtypes associated with decision differences.",
+      "confounders": [
+        "clustering choice",
+        "arousal",
+        "no causal proof of discrete modes",
+        "sample size not verified"
+      ]
+    },
+    {
+      "doi": "10.1111/psyp.70020",
+      "pmid": "40013416",
+      "date": "2025-02-27",
+      "authors": "Karabay et al.",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1111/psyp.70020",
+      "access": "full-text methods and results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 30,
+      "control": "spatial-frequency match vs mismatch randomized/counterbalanced within person",
+      "measurement": "EEG Mahalanobis orientation decoding; reaction time; relative variance; alpha power",
+      "units": "ms, percent, normalized decoder distance",
+      "effect": {
+        "rt_match_ms": 534.9,
+        "rt_mismatch_ms": 537.7,
+        "rt_difference_ms": -2.8,
+        "accuracy_match_percent": 77.6,
+        "accuracy_mismatch_percent": 77.1
+      },
+      "uncertainty": {
+        "rt_p": 0.028,
+        "accuracy_p": 0.07,
+        "decoding_match_difference_p": 0.04,
+        "variance_difference_p": 1,
+        "variance_n": 29,
+        "paired_effect_ci": null
+      },
+      "finding": "Feature matching enhanced decoding, without detected differential global variance reduction.",
+      "confounders": [
+        "visual pathway overlap",
+        "post-hoc power",
+        "dynamic baselining removes sustained activity",
+        "no equivalence test for variance",
+        "reanalysis of Wolff data is not new cohort"
+      ],
+      "data_url": "https://osf.io/7wrjh/"
+    },
+    {
+      "doi": "10.1016/j.brs.2025.02.020",
+      "pmid": "40024366",
+      "date": "2025-02-28",
+      "authors": "Uluç et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12097927/",
+      "access": "full-text methods, results, discussion",
+      "type": "controlled_human",
+      "species": "human",
+      "n": {
+        "enrolled": 23,
+        "active": 21,
+        "control": 18
+      },
+      "control": "same participants, attenuated stimulation control",
+      "measurement": "four-class EEG decoding; simulated local electric field",
+      "units": "percent, V/m, normalized cluster sum",
+      "effect": {
+        "chance_percent": 25,
+        "active_cluster_sum": 137.2,
+        "critical_cluster_sum": 130,
+        "active_field_V_m": 74.11,
+        "control_field_V_m": 34.75
+      },
+      "uncertainty": {
+        "cross_participant_corrected_p": "<0.05",
+        "within_participant_corrected_p": "<0.01",
+        "direct_active_control_contrast_ci": null
+      },
+      "finding": "Active condition showed post-perturbation decoding above chance; control did not. Not a direct test of condition difference by significance alone.",
+      "confounders": [
+        "network propagation",
+        "subthreshold active representations",
+        "unequal attrition",
+        "EEG proxy",
+        "stimulation artifacts"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pbio.3001436",
+      "pmid": "34673775",
+      "date": "2021-10-21",
+      "authors": "Barbosa et al.",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001436",
+      "access": "full-text reanalysis and correction",
+      "type": "secondary_reanalysis",
+      "species": "human and simulation",
+      "n": null,
+      "control": "higher-power decoding, alpha power, simulation; existing datasets",
+      "measurement": "pre-impulse decoding",
+      "units": "normalized decoding strength",
+      "effect": null,
+      "uncertainty": {
+        "corrected_high_decoding_sessions_delay_p": 0.002,
+        "pre_ping_p": 0.039,
+        "discarded_p": ">0.45"
+      },
+      "finding": "Previously undetected retained memory can be electrically decodable; pinging is not proof of silent storage.",
+      "confounders": [
+        "selected high-decoding sessions",
+        "reused cohorts",
+        "one-sided tests",
+        "baseline-dependent permutation issue corrected"
+      ],
+      "correction": {
+        "doi": "10.1371/journal.pbio.3001603",
+        "date": "2022-03-25",
+        "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001603",
+        "note": "Removed invalid Fig 3 inset and revised text; not independent study"
+      }
+    }
+  ],
+  "data_access": {
+    "raw_human_data_new": false,
+    "raw_neural_data_new": false,
+    "prior_benchmark_aggregate_reanalysis": true,
+    "osf": "identified, not downloaded",
+    "limitations": "PMC recaptcha on some pages; alternate indexed text/publisher used; no new neural data processed"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "a_random_probe",
+      "z_trial_state",
+      "x_memory",
+      "K_trial_kernel",
+      "B_baseline",
+      "y_neural",
+      "decoder",
+      "behavior"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "x_memory",
+        "sign": "context dependent",
+        "evidence": [
+          "Wolff"
+        ],
+        "condition": "remember/discard cue"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis only"
+      },
+      {
+        "from": "z_trial_state",
+        "to": "K_trial_kernel",
+        "sign": "unknown",
+        "evidence": [
+          "Nakuci"
+        ],
+        "condition": "trial heterogeneity candidate, not causal proof"
+      },
+      {
+        "from": "a_random_probe",
+        "to": "y_neural",
+        "sign": "depends on K",
+        "evidence": [
+          "Karabay",
+          "Uluç"
+        ],
+        "condition": "external perturbation"
+      },
+      {
+        "from": "x_memory",
+        "to": "K_trial_kernel",
+        "sign": "unknown",
+        "evidence": [
+          "Karabay",
+          "Wolff"
+        ],
+        "condition": "hypothesized readout interaction"
+      },
+      {
+        "from": "B_baseline",
+        "to": "y_neural",
+        "sign": "additive",
+        "evidence": [],
+        "condition": "model assumption"
+      },
+      {
+        "from": "y_neural",
+        "to": "decoder",
+        "sign": "depends on readout",
+        "evidence": [
+          "Barbosa"
+        ],
+        "condition": "analysis dependent"
+      },
+      {
+        "from": "x_memory",
+        "to": "behavior",
+        "sign": "context dependent",
+        "evidence": [
+          "Wolff"
+        ],
+        "condition": "association"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(memory state, trial context z)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x,z)e(t); u=intent, v=external feedback, w=disturbance, e=exogenous randomized signed probe",
+    "measurement": "y=H(x)+epsilon; local trial model Y(a)=B+K^T a with baseline B absorbing invariant measurement noise",
+    "alternatives": [
+      "fixed two-mode kernel K=E[K_z]",
+      "scalar per-trial mode K_z",
+      "fixed kernel with input-dependent correlated noise"
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0116",
+    "type": "conditional moment identification using elementary covariance algebra; no novelty claim",
+    "claim": "For randomized a independent of joint (B,K), finite second moments, linear trial response Y(a)=B+K^T a, symmetric contrast D(a)=(Var(Y|a)+Var(Y|-a))/2-Var(Y|0)=a^T Cov(K) a even when B and K correlate. Polarization identifies off-diagonal entries. This separates a deterministic fixed kernel from heterogeneous trial kernels with nonzero variance along measured directions, not scalar vs multistate in general.",
+    "derivation": "Var(B+K^T a)=Var(B)+2 a^T Cov(K,B)+a^T Cov(K)a; average +/- cancels cross term. D(e_i) gives diagonal, (D(e_i+e_j)-D(e_i-e_j))/4 gives covariance. If all observed D have simultaneous absolute error <=delta, Dhat(a)>delta rejects fixed kernel under assumptions. PSD required for covariance; heldout amplitude tests quadratic relation.",
+    "falsification": "Reproducibly negative D beyond calibrated uncertainty, non-PSD covariance beyond error, or failed quadratic heldout predictions falsify invariant additive random-kernel model. Input-dependent noise mimics covariance exactly; cannot infer mechanism without calibration.",
+    "counterexample": "Fixed K=mean(K_z) and additive noise epsilon(a)=B+(K_z-mean K)^T a produces identical full conditional response distribution for every a, not just moments. Thus no universal identifiability without restrictions. Random multistate kernels can also generate covariance.",
+    "code_js": "function exactVariance(){\n const rates=[.2,2],p=.5, noise=.1;\n const ks=rates.map(l=>[Math.exp(-l*1.5),Math.exp(-l*.5)]);\n const m=ks[0].map((x,i)=>p*x+(1-p)*ks[1][i]);\n const cov=ks[0].map((x,i)=>ks[0].map((y,j)=>p*(1-p)*(x-ks[1][i])*(y-ks[1][j])));\n const mean=a=>a.reduce((s,x)=>s+x,0)/a.length;\n const variance=a=>mean(a.map(x=>(x-mean(a))**2));\n const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);\n // Correlated baseline deliberately retained; all eight combinations? 2 states x 2 noise signs.\n function moments(a,kind){let y=[];for(let z=0;z<2;z++)for(const e of [-1,1]){\n  const baseline=(z?1:-1)*.3;\n  const signal=dot(a,kind===\"switch\"?ks[z]:m);\n  const extra=kind===\"mimic\"?dot(a,ks[z].map((k,i)=>k-m[i])):0;\n  y.push(baseline+signal+extra+e*noise);\n }return {mean:mean(y),variance:variance(y)}}\n function D(a,kind){return (moments(a,kind).variance+moments(a.map(x=>-x),kind).variance)/2-moments([0,0],kind).variance}\n let out={};for(const kind of [\"switch\",\"fixed\",\"mimic\"]){let d1=D([1,0],kind),d2=D([0,1],kind),cross=(D([1,1],kind)-D([1,-1],kind))/4;let hold=D([2,-1],kind);out[kind]={mean_at_1_1:moments([1,1],kind).mean,estimated_covariance:[[d1,cross],[cross,d2]],heldout_variance_contrast:hold,predicted_heldout:4*d1-4*cross+d2}}\n return {rates,ks,mean_kernel:m,true_covariance:cov,results:out,noise,baseline:\"±0.3 correlated with state\",units:\"dimensionless synthetic\"}\n}",
+    "executed_output": {
+      "rates": [
+        0.2,
+        2
+      ],
+      "ks": [
+        [
+          0.7408182206817179,
+          0.9048374180359595
+        ],
+        [
+          0.049787068367863944,
+          0.36787944117144233
+        ]
+      ],
+      "mean_kernel": [
+        0.3953026445247909,
+        0.6363584296037009
+      ],
+      "true_covariance": [
+        [
+          0.1193810133670532,
+          0.09276367237420076
+        ],
+        [
+          0.09276367237420076,
+          0.07208096722960884
+        ]
+      ],
+      "results": {
+        "switch": {
+          "mean_at_1_1": 1.0316610741284917,
+          "estimated_covariance": [
+            [
+              0.11938101336705323,
+              0.09276367237420077
+            ],
+            [
+              0.09276367237420077,
+              0.07208096722960886
+            ]
+          ],
+          "heldout_variance_contrast": 0.17855033120101862,
+          "predicted_heldout": 0.17855033120101868
+        },
+        "fixed": {
+          "mean_at_1_1": 1.031661074128492,
+          "estimated_covariance": [
+            [
+              0,
+              1.3877787807814457e-17
+            ],
+            [
+              1.3877787807814457e-17,
+              0
+            ]
+          ],
+          "heldout_variance_contrast": 0,
+          "predicted_heldout": -5.551115123125783e-17
+        },
+        "mimic": {
+          "mean_at_1_1": 1.031661074128492,
+          "estimated_covariance": [
+            [
+              0.11938101336705328,
+              0.09276367237420077
+            ],
+            [
+              0.09276367237420077,
+              0.07208096722960886
+            ]
+          ],
+          "heldout_variance_contrast": 0.17855033120101862,
+          "predicted_heldout": 0.1785503312010189
+        }
+      },
+      "noise": 0.1,
+      "baseline": "±0.3 correlated with state",
+      "units": "dimensionless synthetic"
+    },
+    "prior_aggregate_audit": {
+      "method": "recompute equal-participant single-minus-mixture heldout NLL per trial from previous run fold totals; exact 32 sign permutations, exploratory symmetry assumption",
+      "per_subject": {
+        "S1": {
+          "delta": 1.5163177879858836,
+          "n": 3059
+        },
+        "S2": {
+          "delta": -0.6695554398007744,
+          "n": 2882
+        },
+        "S3": {
+          "delta": -2.9380045616317148,
+          "n": 2913
+        },
+        "S4": {
+          "delta": 4.961834772317047,
+          "n": 2987
+        },
+        "S5": {
+          "delta": 1.695083342379803,
+          "n": 3028
+        }
+      },
+      "per_subject_mean_deltas": [
+        0.0004956906793023483,
+        -0.00023232319215849215,
+        -0.0010085837836016872,
+        0.0016611432113548868,
+        0.0005598029532297897
+      ],
+      "mean": 0.0002951459736253691,
+      "sign_flip_p": 0.5625,
+      "warning": "n=5, prior reported predictions not raw re-fit, no independent replication, exchangeable signs assumption; small-sample inference"
+    },
+    "scope": "synthetic exact finite distribution, not human calibration or benchmark victory"
+  },
+  "control_axes": {
+    "measurement": "EEG content and trial variability measurable",
+    "modulation": "external probe and task cue dependent",
+    "causal_effect": "randomized visual feature effect on decoder, not storage mechanism",
+    "selective_control": "not demonstrated for memory kernel",
+    "bidirectional": "not demonstrated",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established across contexts"
+  },
+  "red_team": [
+    "causal external intervention does not imply voluntary access",
+    "EEG decoding not synaptic state or calibrated impulse slope",
+    "arousal and motion may change K or noise",
+    "random probe may change latent state distribution, violating independence",
+    "small samples, reuse and post-hoc analyses",
+    "publication bias unquantified",
+    "no unsafe self-experiment; clinical stimulation only supervised",
+    "equal participant sign-flip exploratory; no new data fit"
+  ],
+  "negative_null_findings": [
+    "No evidence for differential global variance reduction in Karabay, not equivalence",
+    "Barbosa correction invalidates original inset; retained code detectable in selected sessions",
+    "No new direct physiological selective or lasting control",
+    "No raw neural data benchmark; no determination of within-trial state dimension"
+  ],
+  "next_frontier": "F06z",
+  "next_question": "Can signed, randomized sensory probes with a frozen neural readout and independently bounded stimulus-dependent noise recover trialwise kernel covariance, and can repeated calibrated readouts distinguish a stable scalar switching state from a genuinely multistate stochastic model?",
+  "decisions": [
+    "selected symmetric covariance contrasts to address BKM-M0115 aggregation counterexample",
+    "fixed finite synthetic distribution with baseline-state correlation and held-out amplitude",
+    "reanalyzed previous aggregate fold scores at participant level instead of pretending raw data fit"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261208T221121Z-BKM-115.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_main_merge_release": true
+  }
+}
