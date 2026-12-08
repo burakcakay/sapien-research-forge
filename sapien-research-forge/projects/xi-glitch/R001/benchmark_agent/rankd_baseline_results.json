@@ -1,0 +1,101 @@
+{
+  "evidence": "VERIFIED: synthetic numerical benchmark using a standard spectral projection baseline",
+  "input_raw_data_sha256": "1fdee0762f80a0b26b963c56ea80f8118a7855072d88e96e9ead1109b96d09fa",
+  "baseline": "Best rank-at-most-d PSD approximation of the noisy Gram matrix in Frobenius norm, by retaining the top d nonnegative eigenvalues.",
+  "prior": "d equals the true simulated dimension and is supplied by an oracle. The unprojected invariant estimator does not use d.",
+  "not_claimed": "Optimal squared-distance RMSE, unknown-dimension estimation, physical geometry discovery, or superiority over state-of-the-art methods.",
+  "original_benchmark_outputs_unchanged": true,
+  "rows": 216,
+  "summary": [
+    {
+      "case": "n8_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.002,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.003772111548680773,
+      "mean_rank_d_PSD_D2_RMSE": 0.0028932873998610054,
+      "mean_paired_RMSE_difference": 0.0008788241488197679,
+      "paired_RMSE_difference_standard_error": 9.769567788908656e-05
+    },
+    {
+      "case": "n8_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.02,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.038756126323708624,
+      "mean_rank_d_PSD_D2_RMSE": 0.03103825931443092,
+      "mean_paired_RMSE_difference": 0.007717867009277706,
+      "paired_RMSE_difference_standard_error": 0.0014368999780218768
+    },
+    {
+      "case": "n8_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.2,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.36223811140357687,
+      "mean_rank_d_PSD_D2_RMSE": 0.31446689721989235,
+      "mean_paired_RMSE_difference": 0.04777121418368449,
+      "paired_RMSE_difference_standard_error": 0.014653594749439494
+    },
+    {
+      "case": "n32_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.002,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.003935937310581935,
+      "mean_rank_d_PSD_D2_RMSE": 0.0016676171458924049,
+      "mean_paired_RMSE_difference": 0.00226832016468953,
+      "paired_RMSE_difference_standard_error": 5.663939721137759e-05
+    },
+    {
+      "case": "n32_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.02,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.03905852076340439,
+      "mean_rank_d_PSD_D2_RMSE": 0.01632962649098257,
+      "mean_paired_RMSE_difference": 0.022728894272421817,
+      "paired_RMSE_difference_standard_error": 0.0004525028657582467
+    },
+    {
+      "case": "n32_d3",
+      "oracle_known_dimension": 3,
+      "sigma_log": 0.2,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.3834895405032254,
+      "mean_rank_d_PSD_D2_RMSE": 0.1760264074016528,
+      "mean_paired_RMSE_difference": 0.2074631331015726,
+      "paired_RMSE_difference_standard_error": 0.0071308608122210276
+    },
+    {
+      "case": "n128_d8",
+      "oracle_known_dimension": 8,
+      "sigma_log": 0.002,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.003986596919459883,
+      "mean_rank_d_PSD_D2_RMSE": 0.0013833225326270874,
+      "mean_paired_RMSE_difference": 0.002603274386832795,
+      "paired_RMSE_difference_standard_error": 1.994122566297558e-05
+    },
+    {
+      "case": "n128_d8",
+      "oracle_known_dimension": 8,
+      "sigma_log": 0.02,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.04003135763450153,
+      "mean_rank_d_PSD_D2_RMSE": 0.013887239194274868,
+      "mean_paired_RMSE_difference": 0.026144118440226665,
+      "paired_RMSE_difference_standard_error": 0.0002642502247391358
+    },
+    {
+      "case": "n128_d8",
+      "oracle_known_dimension": 8,
+      "sigma_log": 0.2,
+      "replicates": 24,
+      "mean_invariant_D2_RMSE": 0.3956596899404337,
+      "mean_rank_d_PSD_D2_RMSE": 0.15781427663138328,
+      "mean_paired_RMSE_difference": 0.23784541330905043,
+      "paired_RMSE_difference_standard_error": 0.0031811840364165313
+    }
+  ]
+}

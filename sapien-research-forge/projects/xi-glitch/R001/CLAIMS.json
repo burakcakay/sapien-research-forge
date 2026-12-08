@@ -1,0 +1,467 @@
+{
+  "schema": "xi-glitch-claims-0.2.0",
+  "project": "XI-GLITCH",
+  "round": "R001",
+  "date": "2026-12-07",
+  "authors": [
+    "Burak",
+    "AI research collaborators"
+  ],
+  "evidence_classes": [
+    "THEOREM",
+    "VERIFIED",
+    "EMPIRICAL",
+    "HYPOTHESIS",
+    "REFUTED"
+  ],
+  "original_canon_sha256": "a98e95608da4c86cdb6a6b64812784cd3f1fac19ba765b4a19f3437bb2b87cff",
+  "formal_verification": false,
+  "global_novelty_claim": false,
+  "real_world_empirical_results": [],
+  "legacy_reports": {
+    "source": "source/XI_GLITCH_GENESIS_CANON_v0.1.0.md section 06",
+    "status": "LEGACY_UNREPRODUCED",
+    "reason": "No original source, seed, raw matrix or noise law supplied; current replication validates analytic effect only."
+  },
+  "claims": [
+    {
+      "result_id": "XI-GEO-002",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "A complete positive transfer matrix has a finite-dimensional separable-gain Gaussian realization iff J log(C) J is symmetric PSD; minimum normalized dimension equals its rank.",
+      "assumptions": [
+        "All n*n positive, dimensionless entries observed",
+        "Unrestricted positive separable gains",
+        "Euclidean Gaussian radial model"
+      ],
+      "derivation": "benchmark_agent/BENCHMARK_AND_PROOFS.md B1",
+      "evidence": [
+        "core/operators.py",
+        "benchmark_agent/exact_audit.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Exact noiseless model criterion",
+        "Does not identify physical space or channel law"
+      ],
+      "priority": "EDM/Gram equivalence is classical; full directed channel criterion derived and audited here without priority claim.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-PSD-ONLY",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "PSD of the reconstructed symmetric Gram matrix alone is sufficient for full directed model membership.",
+      "assumptions": [
+        "Complete positive directed observations"
+      ],
+      "derivation": "benchmark_agent/BENCHMARK_AND_PROOFS.md B2",
+      "evidence": [
+        "benchmark_agent/exact_audit.json"
+      ],
+      "counterexamples": [
+        "Exact 3-point channel retains Gram spectrum {0,1/3,1} but log-skew triangle sum is 1."
+      ],
+      "limitations": [
+        "Refutes an unjustified extension, not the original distance identity"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-003",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Same complete offdiagonal observations induce exactly the family K+J diag(u) J with PSD constraint and corresponding gain shifts.",
+      "assumptions": [
+        "Missing self channels",
+        "Positive separable gains",
+        "Admissible dimension unrestricted unless separately stated"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T1",
+      "evidence": [
+        "proofs_agent/exact_proofs.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Known stochastic normalization or external gain constraints can remove ambiguity"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-004",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Any positive complete offdiagonal table is realizable iff its log-skew is a vertex gradient; if realizable, dimension <= n-2 suffices.",
+      "assumptions": [
+        "n>=2",
+        "All diagonals genuinely unknown",
+        "Unrestricted positive gains and dimension",
+        "Coincident points allowed"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T2",
+      "evidence": [
+        "proofs_agent/proof_verification.json"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Not applicable unchanged to normalized complete transition probabilities",
+        "Symmetric fit then has no falsifying power"
+      ],
+      "priority": "Classical Guttman-Lingoes additive-constant geometry; explicit gain-confounding corollary.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-KNOWN-D-SUFFICES",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "A known dimension alone always identifies geometry from complete offdiagonal channels.",
+      "assumptions": [
+        "d=1",
+        "Four labeled vertices",
+        "Unknown positive gains"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T3",
+      "evidence": [
+        "proofs_agent/exact_proofs.py"
+      ],
+      "counterexamples": [
+        "Exact algebraic two-configuration witness changes first squared distance from 1 to 4."
+      ],
+      "limitations": [
+        "Does not assert generic nonidentification for arbitrarily large n"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-005",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Three disjoint affinely spanning d-simplexes give a sufficient diagonal-free reconstruction design from (d+1)n+(d+1)^2+2(d+1) directed entries.",
+      "assumptions": [
+        "Independent ambient dimension upper bound d",
+        "Three disjoint full-rank affine simplexes",
+        "Specified support observed exactly"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T4",
+      "evidence": [
+        "proofs_agent/exact_proofs.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Sufficient, not minimal threshold",
+        "Ill-conditioning matters",
+        "Higher-dimensional alternatives remain without dimension bound"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-006",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "d+1 calibrated anchors and reciprocal spokes identify positions and self log channels under an ambient dimension bound d.",
+      "assumptions": [
+        "Known d upper bound",
+        "Affine independence",
+        "Exact anchor self measurements",
+        "Reciprocal anchor spokes"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T5",
+      "evidence": [
+        "core/anchor_benchmark.py",
+        "benchmark_agent/audit_root.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Coordinate cost O(nd^2+d^3); full output distances add O(n^2 d)",
+        "Dimension prior is not inferred from successful fit"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-007",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Without ambient dimension bound, anchor data identify anchor-span projections and reduce remaining uncertainty to a residual Gram completion.",
+      "assumptions": [
+        "Exact calibrated affine anchors and spokes",
+        "Gaussian separable-gain model"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T6",
+      "evidence": [
+        "proofs_agent/exact_proofs.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Only projections and gain-product lower bounds are identified"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GEO-008",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "With independent finite upper bounds on all missing log gain products, feasibility in unrestricted dimension is equivalent to symmetry and PSD of the maximal-diagonal completion.",
+      "assumptions": [
+        "Complete offdiagonal data",
+        "Finite h_i<=H_i on every missing diagonal",
+        "Measured diagonals retained exactly",
+        "Unrestricted ambient dimension"
+      ],
+      "derivation": "proofs_agent/IDENTIFIABILITY_PROOFS.md T7",
+      "evidence": [
+        "core/gain_bounds.py",
+        "proofs_agent/exact_proofs.py"
+      ],
+      "counterexamples": [
+        "Pairwise-pass 5-node example has exact v^T K v=-3/2."
+      ],
+      "limitations": [
+        "Does not incorporate separate a_i,b_i constraints",
+        "Maximal-completion rank is not minimum feasible rank",
+        "Noise requires external uncertainty calibration"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-REL-001",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Fundamental bipartite cycle contrasts are maximal invariants of sparse row/column gain action; number is m-v+c.",
+      "assumptions": [
+        "Fixed distinct observation support",
+        "Positive entries/log representation",
+        "All vertices including isolated ones counted"
+      ],
+      "derivation": "core/THEOREMS.md Q2",
+      "evidence": [
+        "core/operators.py",
+        "benchmark_agent/audit_root.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Not a uniqueness theorem for geometry",
+        "Cycle construction not claimed asymptotically optimal"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-SCALE-001",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Two known coupling scales identify observed squared distances if gains and geometry are fixed across scales.",
+      "assumptions": [
+        "Positive distinct known couplings",
+        "Independent gain-stability constraint",
+        "Same labeled observations"
+      ],
+      "derivation": "core/THEOREMS.md Q3",
+      "evidence": [
+        "core/verify_core.py"
+      ],
+      "counterexamples": [
+        "Scale-dependent gain drift plus orthogonal lift preserves all offdiagonal measurements at every scale."
+      ],
+      "limitations": [
+        "No established physical control of hypothetical access channel"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-NOISE-001",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Log-noise obeys deltaK=J sym(E)J, spectral bound <=||E||2, max squared-distance error <=4||E||max; iid Gaussian log-noise has expected MSE 4 sigma^2(1-1/n).",
+      "assumptions": [
+        "Additive dimensionless log noise",
+        "Independence/normality only for MSE formula"
+      ],
+      "derivation": "benchmark_agent/BENCHMARK_AND_PROOFS.md B3",
+      "evidence": [
+        "benchmark_agent/reproduce.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Shared self-channel errors correlate distances",
+        "True simulated E is an oracle, not a real-data noise estimate"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-ANCHOR-NOISE-001",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Exact anchor calibration and per-log-spoke error <=epsilon imply projection error <=2 sqrt(d) epsilon/sigma_min(A).",
+      "assumptions": [
+        "Exact anchor matrix and diagonal calibration",
+        "Bounded forward/reverse log errors"
+      ],
+      "derivation": "core/THEOREMS.md Q4",
+      "evidence": [
+        "core/anchor_benchmark.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Anchor calibration noise not covered by this bound"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-REPRO-001",
+      "evidence_class": "VERIFIED",
+      "status": "NUMERICAL",
+      "precise_claim": "Independent analytic-effect replication, exact counterexamples, 216-noise-matrix benchmark, sparse 4096-node anchor test, and independent core audit were executed.",
+      "assumptions": [
+        "Synthetic models stated in source",
+        "Recorded seeds and runtime",
+        "Raw arrays archived"
+      ],
+      "derivation": "README.md",
+      "evidence": [
+        "verification/RUN_SUMMARY.json",
+        "benchmark_agent/results.json",
+        "core/anchor_results.json",
+        "benchmark_agent/ROOT_AUDIT.json"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "No real physical data",
+        "No proof from success percentages",
+        "Original Genesis numerical run remains unreproduced"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GATE-001",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Unrestricted ordinary leakage and additional hidden transfer can generate the same full observable law.",
+      "assumptions": [
+        "Identical source/covariate distributions",
+        "Ordinary exposure class permits matching kernel"
+      ],
+      "derivation": "gate_agent/XI_GATE_CERT_v0.2.0.md GATE-T1",
+      "evidence": [
+        "gate_agent/gate_certificate.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Does not assert that leakage actually occurred"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GATE-002",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "An identity variable that changes no observable law is unidentifiable; identical predictive models have Bayes factor 1.",
+      "assumptions": [
+        "Identical likelihoods and shared nuisance priors"
+      ],
+      "derivation": "gate_agent/XI_GATE_CERT_v0.2.0.md GATE-T2",
+      "evidence": [
+        "gate_agent/gate_certificate.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "Does not prohibit discovering a distinctive observable law"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GATE-003",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Whole-investigation success is bounded sharply by b=epsilon+(1-epsilon)q; predictable alternatives form a nonnegative evidence supermartingale under valid conditional bounds.",
+      "assumptions": [
+        "Whole-pipeline clean success bound q",
+        "Independent justified leakage upper bound epsilon",
+        "Conditional bounds given past",
+        "Alternatives chosen before each outcome"
+      ],
+      "derivation": "gate_agent/XI_GATE_CERT_v0.2.0.md GATE-T3/T4",
+      "evidence": [
+        "gate_agent/gate_certificate.py"
+      ],
+      "counterexamples": [],
+      "limitations": [
+        "No substitution of detail-level coincidence odds",
+        "Dependence must be in conditional model",
+        "e-value is not ontology posterior"
+      ],
+      "priority": "Established contamination/total-probability and test-martingale mechanisms; explicit integrated protocol.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-GATE-DEV-001",
+      "evidence_class": "HYPOTHESIS",
+      "status": "CONJECTURE",
+      "precise_claim": "Measured developmental covariates may gate an additional access rate through a sigmoid and Poisson event model.",
+      "assumptions": [
+        "Measured standardized covariates",
+        "Specified rate units",
+        "Frozen validation predictions"
+      ],
+      "derivation": "gate_agent/XI_GATE_CERT_v0.2.0.md section 7",
+      "evidence": [],
+      "counterexamples": [],
+      "limitations": [
+        "No physiological constants estimated",
+        "No human observations",
+        "Energy/coupling mechanism unknown"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-PHYS-001",
+      "evidence_class": "HYPOTHESIS",
+      "status": "CONJECTURE",
+      "precise_claim": "Source-specific information may remain in a wider system and be accessible after loss of a local carrier.",
+      "assumptions": [
+        "A concrete preservation dynamics and later access mechanism must be specified"
+      ],
+      "derivation": "XI_GLITCH_CANON_v0.2.0.md sections 02,20",
+      "evidence": [],
+      "counterexamples": [],
+      "limitations": [
+        "Not verified",
+        "Information preservation does not imply access, identity or subjective continuity"
+      ],
+      "priority": "No global novelty asserted; exact combined construction not exhaustively priority-audited.",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    }
+  ]
+}

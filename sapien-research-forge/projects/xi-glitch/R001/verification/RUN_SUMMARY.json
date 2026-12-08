@@ -1,0 +1,74 @@
+{
+  "started_at": "2026-12-07T13:48:10.618887+03:00",
+  "python": "3.12.16",
+  "gpu_used": false,
+  "scripts": [
+    {
+      "script": "benchmark_agent/reproduce.py",
+      "source_sha256": "c2a3924f34a43c6f1944f1f76147336698457f3ebab0e0d0a0aa661da199a7f0",
+      "exit_code": 0,
+      "seconds": 1.5248083639999095,
+      "log": "verification/benchmark_agent__reproduce.py.log"
+    },
+    {
+      "script": "benchmark_agent/exact_audit.py",
+      "source_sha256": "cb8ae357f13de064ab0fb7574b227fd6e50871999f04117e036b7c59c5d5e7b2",
+      "exit_code": 0,
+      "seconds": 0.6882508950002375,
+      "log": "verification/benchmark_agent__exact_audit.py.log"
+    },
+    {
+      "script": "proofs_agent/exact_proofs.py",
+      "source_sha256": "4fac04fc91c2c6289df68f5abc271b984d81544bf7df4385af405a5dbaa549ce",
+      "exit_code": 0,
+      "seconds": 0.7285316530014825,
+      "log": "verification/proofs_agent__exact_proofs.py.log"
+    },
+    {
+      "script": "gate_agent/gate_certificate.py",
+      "source_sha256": "c55a1140a2ea1b3c137b08bc15a0453825f976fc658985317a27bde27fa634cd",
+      "exit_code": 0,
+      "seconds": 0.2932290970002214,
+      "log": "verification/gate_agent__gate_certificate.py.log"
+    },
+    {
+      "script": "core/verify_core.py",
+      "source_sha256": "813c655e01a0c312eaeab866477b8b8b80571d577bd73c77160e999af82ce882",
+      "exit_code": 0,
+      "seconds": 1.5047414240016224,
+      "log": "verification/core__verify_core.py.log"
+    },
+    {
+      "script": "core/anchor_benchmark.py",
+      "source_sha256": "2188ed55425c53b5918c06315bd3e41af0afb0ce7854e633c3cd28b14567a71c",
+      "exit_code": 0,
+      "seconds": 0.47099834400069085,
+      "log": "verification/core__anchor_benchmark.py.log"
+    },
+    {
+      "script": "core/gain_bounds.py",
+      "source_sha256": "448ea25932188a78448bcd0f68bdcc2729f1fdeb1dc81a30d0964d95987c7bde",
+      "exit_code": 0,
+      "seconds": 0.3066541190000862,
+      "log": "verification/core__gain_bounds.py.log"
+    },
+    {
+      "script": "benchmark_agent/rankd_baseline.py",
+      "source_sha256": "78a61357461397de39507b271c4a71d5f45c9deaeb1d5fb9fdaf63f04c5fff35",
+      "exit_code": 0,
+      "seconds": 0.38536782400115044,
+      "log": "verification/benchmark_agent__rankd_baseline.py.log"
+    },
+    {
+      "script": "benchmark_agent/audit_root.py",
+      "source_sha256": "4af7ac2278ac3966bb6b4f52c01a03543559c68cc17b14ce12ce516ee3e14fb3",
+      "exit_code": 0,
+      "seconds": 0.6038946080007008,
+      "log": "verification/benchmark_agent__audit_root.py.log"
+    }
+  ],
+  "meaning": "Executable checks, not empirical evidence or proof by sampling.",
+  "completed": true,
+  "finished_at": "2026-12-07T13:48:17.126486+03:00",
+  "elapsed_seconds": 6.507037285999104
+}

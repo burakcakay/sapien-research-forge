@@ -1,0 +1,48 @@
+# Ξ-GLITCH research archive
+
+The R001 research snapshot contains the v0.2.0 canon, conditional mathematical
+results, source code, synthetic raw data, negative controls, and verification
+records. Its scientific limits and evidence levels are documented in
+[R001/README.md](R001/README.md) and the
+[canon](R001/XI_GLITCH_CANON_v0.2.0.md).
+
+## Restore the complete R001 payload and verify it
+
+One 13,424,771-byte raw-data file is distributed as two **lossless binary parts**
+because the publishing connector has a 16 MiB request limit and base64 encoding
+of that file exceeds it. No observations were discarded or rounded. All other
+R001 files retain their original bytes, including its manifest and hash list.
+
+From the repository root, run this single command using Python 3:
+
+```bash
+python sapien-research-forge/projects/xi-glitch/restore_large_files.py --verify-archive
+```
+
+The command verifies each part, reconstructs
+`R001/benchmark_agent/raw_data.npz` into a temporary file, verifies its original
+SHA256, and atomically installs it. It then runs the unchanged R001 archive
+verifier against every original payload hash. An existing file with different
+bytes is never overwritten. An existing matching file is simply verified.
+
+The split is a transport representation. The Git transport tree differs from
+the original local tree; after restoration the R001 research payload matches
+the original manifest byte for byte. Original local commit:
+`c4ccb5c202385c30e62f587c4b593bfb342d6e38`.
+Original local tree: `d13865c669c1bc88f21a3c53941858daae3aacfc`.
+The exact part sizes and hashes are in
+[TRANSPORT_MANIFEST.json](transport/TRANSPORT_MANIFEST.json).
+
+The archived R001 checkpoint records the historical approval block from before
+publication. It is intentionally preserved as part of the immutable research
+record. Publication and subsequent research status are maintained outside R001.
+
+## Reproduce the synthetic work
+
+First run the restoration-and-verification command above. Then follow
+[R001/README.md](R001/README.md) for dependencies and experiment reruns. Some
+experiment scripts overwrite generated outputs; verify the archived hashes
+before rerunning them.
+
+The research does not establish a physical anomalous channel, reincarnation,
+carrier-independent memory storage, or subjective identity continuity.

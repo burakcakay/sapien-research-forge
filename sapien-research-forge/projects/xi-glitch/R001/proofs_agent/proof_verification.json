@@ -1,0 +1,190 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "sympy": "1.14.0",
+  "checks": {
+    "fixed_dimension_1_continuum_witness": {
+      "exact": true,
+      "x": [
+        "0",
+        "1",
+        "2",
+        "3"
+      ],
+      "y": [
+        "0",
+        "2",
+        "3/4 + sqrt(73)/4",
+        "5/4 + sqrt(73)/4"
+      ],
+      "gain_log_diagonal_shift": [
+        "-1/2 + sqrt(73)/2",
+        "7/2 - sqrt(73)/2",
+        "13/8 - sqrt(73)/8",
+        "-19/8 + sqrt(73)/8"
+      ],
+      "distance12_squared": [
+        1,
+        4
+      ]
+    },
+    "three_simplexes_dim2_exact": {
+      "exact": true,
+      "n": 10,
+      "d": 2,
+      "max_error": "0",
+      "observed_directed_entries": 45,
+      "all_other_entries_symbolic": true,
+      "gram_A": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ]
+      ]
+    },
+    "anchor_dim2_exact": {
+      "exact": true,
+      "n": 10,
+      "known_diagonals": 3,
+      "max_error": "0",
+      "unobserved_edges_ignored": true
+    },
+    "anchors_ambient_dim4_projection_dim2": {
+      "exact": true,
+      "n": 10,
+      "observed_anchor_span": 2,
+      "actual_dimension": 4,
+      "projection_edm_error": "0",
+      "residual_gram_error": "0"
+    },
+    "universal_saturation_numeric": {
+      "verified": true,
+      "seed": 20261207,
+      "samples": [
+        {
+          "n": 2,
+          "rank": 0,
+          "t": -0.2380329863765328,
+          "edm_max_error": 0.0,
+          "offdiag_log_channel_max_error": 2.7755575615628914e-17
+        },
+        {
+          "n": 3,
+          "rank": 1,
+          "t": 0.7471007046012172,
+          "edm_max_error": 8.881784197001252e-16,
+          "offdiag_log_channel_max_error": 3.3306690738754696e-16
+        },
+        {
+          "n": 4,
+          "rank": 2,
+          "t": 1.3154514968492041,
+          "edm_max_error": 2.6645352591003757e-15,
+          "offdiag_log_channel_max_error": 1.3322676295501878e-15
+        },
+        {
+          "n": 8,
+          "rank": 6,
+          "t": 3.6948508467499552,
+          "edm_max_error": 1.3322676295501878e-14,
+          "offdiag_log_channel_max_error": 7.105427357601002e-15
+        },
+        {
+          "n": 16,
+          "rank": 14,
+          "t": 4.117941557589853,
+          "edm_max_error": 8.881784197001252e-15,
+          "offdiag_log_channel_max_error": 5.10702591327572e-15
+        },
+        {
+          "n": 32,
+          "rank": 30,
+          "t": 6.992871722170515,
+          "edm_max_error": 2.4868995751603507e-14,
+          "offdiag_log_channel_max_error": 1.2545520178264269e-14
+        }
+      ]
+    },
+    "single_unobserved_diagonal_exact": {
+      "exact": true,
+      "u": [
+        "0",
+        "2",
+        "0"
+      ],
+      "max_error": "0"
+    },
+    "finite_gain_upper_bound_monotonicity_exact": {
+      "exact": true,
+      "n": 4,
+      "known_diagonals": 2,
+      "psd_decomposition_verified": true
+    },
+    "pairwise_gain_bounds_pass_global_psd_fails_exact": {
+      "exact": true,
+      "pairwise_cauchy_schwarz_all_pass": true,
+      "residual_eigenvalues": [
+        "-1/2",
+        "7/4",
+        "7/4"
+      ],
+      "residual_determinant": "-49/32",
+      "channel_n": 5,
+      "known_anchor_diagonals": 2,
+      "unobserved_diagonal_upper_bounds": [
+        "1",
+        "1",
+        "1"
+      ],
+      "negative_witness": [
+        "-3",
+        "0",
+        "1",
+        "1",
+        "1"
+      ],
+      "negative_quadratic_form": "-3/2",
+      "log_channel_max_diagonal": [
+        [
+          "0",
+          "-1/2",
+          "0",
+          "0",
+          "0"
+        ],
+        [
+          "-1/2",
+          "0",
+          "-1/2",
+          "-1/2",
+          "-1/2"
+        ],
+        [
+          "0",
+          "-1/2",
+          "1",
+          "-3/4",
+          "-3/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "-3/4",
+          "1",
+          "-3/4"
+        ],
+        [
+          "0",
+          "-1/2",
+          "-3/4",
+          "-3/4",
+          "1"
+        ]
+      ]
+    }
+  }
+}
