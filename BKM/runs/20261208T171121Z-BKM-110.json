@@ -1,0 +1,564 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-110",
+  "scheduled_slot_utc": "2026-12-08T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-109",
+    "path": "BKM/runs/20261208T161121Z-BKM-109.json",
+    "commit": "b4d90d92e21797337f91aefd9c3b8815196cf75f",
+    "checkpoint_blob": "cbcbd56a8f078e2eb93b94deba1bec2686c8c73f"
+  },
+  "frontier": "F06t",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Bang & Rahnev, Scientific Reports 7:17072",
+      "date": "2017-12-06",
+      "doi": "10.1038/s41598-017-16885-2",
+      "pmid": "29213117",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5719011/",
+      "publisher_url": "https://www.nature.com/articles/s41598-017-16885-2",
+      "access": "Indexed full-text methods/results; direct page fetch challenged",
+      "type": "controlled_human",
+      "organism": "human",
+      "n": 30,
+      "control": "within-person predictive vs neutral cues and pre vs post stimulus timing; 66.67% valid predictive cues; post cue 500 ms after masked stimulus sequence",
+      "measurement": "orientation discrimination, criterion c, sensitivity d-prime, reverse correlation",
+      "unit": "standardized evidence units; angle degrees",
+      "effects": [
+        {
+          "measure": "left-minus-right cue criterion contrast",
+          "pre": 0.46,
+          "post": 0.82,
+          "t": 5.07,
+          "df": 29,
+          "p": 0.00002
+        },
+        {
+          "measure": "sensitivity contrast pre vs post",
+          "t": 1.36,
+          "df": 29,
+          "p": 0.19
+        },
+        {
+          "measure": "criterion contrasts cross-person correlation",
+          "r": 0.75,
+          "p": 0.000002
+        },
+        {
+          "measure": "post criterion contrast greater than pre",
+          "count": 25,
+          "n": 30
+        }
+      ],
+      "uncertainty": "SEM in published figures; paired contrast SE/CI reconstructed below; equivalence not demonstrated for d-prime",
+      "confounders": [
+        "Cue timing can change memory and decision policy; masking cannot prove stored sensory information is immutable",
+        "cue contrast is not a direct sensory measurement",
+        "block context and salience may differ"
+      ]
+    },
+    {
+      "id": "S2",
+      "citation": "Kloosterman et al., eLife 8:e37321",
+      "date": "2019-02-06",
+      "doi": "10.7554/eLife.37321",
+      "pmid": "30724733",
+      "url": "https://elifesciences.org/articles/37321",
+      "access": "Indexed publisher methods/results; direct find challenged",
+      "type": "controlled_human",
+      "organism": "human",
+      "n": 16,
+      "control": "within-person alternating liberal vs conservative blocks; first condition counterbalanced; differing penalty and instruction",
+      "measurement": "visual detection SDT, fitted diffusion parameters, scalp EEG spectral power",
+      "unit": "d-prime dimensionless, drift in model units, EEG frequency Hz",
+      "effects": [
+        {
+          "measure": "drift bias",
+          "liberal_mean": 2.08,
+          "liberal_sd": 1,
+          "conservative_mean": -0.04,
+          "conservative_sd": 1.17,
+          "p_between": 0.0005
+        },
+        {
+          "measure": "d-prime",
+          "liberal_mean": 2,
+          "liberal_sd": 0.9,
+          "conservative_mean": 2.31,
+          "conservative_sd": 0.82,
+          "p": 0.0002
+        },
+        {
+          "measure": "hit minus false alarm rate difference",
+          "p": 0.81
+        }
+      ],
+      "uncertainty": "paired drift difference SD not extracted; cannot calculate paired dz from marginal SDs",
+      "confounders": [
+        "penalty and instruction co-manipulated",
+        "EEG proxy not causal pathway isolation",
+        "masked stream and implicit absent response",
+        "arousal, attention and motor policy"
+      ]
+    },
+    {
+      "id": "S3",
+      "citation": "Mulder et al., J Neurosci 32:2335-2343",
+      "date": "2012-02-15",
+      "doi": "10.1523/JNEUROSCI.4156-11.2012",
+      "pmid": "22396408",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6621823/",
+      "access": "PubMed and indexed PMC methods/results; direct fetch challenged",
+      "type": "controlled_human",
+      "organism": "human",
+      "n": 20,
+      "control": "within-person prior probability vs potential payoff; neutral vs valid/invalid; inside/outside scanner",
+      "measurement": "motion discrimination accuracy, reaction time, fitted DDM, fMRI",
+      "unit": "proportional starting point change (dimensionless), RT seconds",
+      "effects": [
+        {
+          "measure": "payoff outside scanner starting point proportional change",
+          "median": 0.153,
+          "q25": 0.04,
+          "q75": 0.28,
+          "p_bound": 0.05
+        },
+        {
+          "measure": "payoff inside scanner starting point proportional change",
+          "median": 0.117,
+          "q25": 0.005,
+          "q75": 0.305,
+          "p_bound": 0.01
+        },
+        {
+          "measure": "drift-rate change",
+          "significant": false,
+          "p": null
+        }
+      ],
+      "uncertainty": "IQR for starting-point effect; exact drift p not retrieved",
+      "confounders": [
+        "model dependence",
+        "fMRI temporal and anatomical mixing",
+        "payoff inside scanner behavioral accuracy effect not significant",
+        "no test of persistence"
+      ]
+    },
+    {
+      "id": "S4",
+      "citation": "Noorbaloochi, Sharon & McClelland, J Neurosci 35:10989-11011",
+      "date": "2015-08-05",
+      "doi": "10.1523/JNEUROSCI.0017-15.2015",
+      "pmid": "26245962",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6605280/",
+      "access": "Full-text HTML methods/results accessible; PubMed metadata",
+      "type": "controlled_human",
+      "organism": "human",
+      "n": 13,
+      "n_recruited": 20,
+      "control": "trial-randomized neutral vs asymmetric payoff independent of stimulus direction; two stimulus strengths",
+      "measurement": "choice, RT, grip force, lateralized readiness potential (LRP), competing accumulator model fits",
+      "unit": "ms, N, cents/trial, AIC/BIC dimensionless",
+      "effects": [
+        {
+          "measure": "biased payoff earnings increment",
+          "mean": 0.06,
+          "unit": "US cents/trial",
+          "t": 3.47,
+          "df": 12,
+          "p_one_sided": 0.002
+        },
+        {
+          "measure": "mean AIC",
+          "starting_point": 28257,
+          "drift": 28334,
+          "fast_guess": 27961
+        },
+        {
+          "measure": "mean BIC",
+          "starting_point": 28297,
+          "drift": 28374,
+          "fast_guess": 28027
+        },
+        {
+          "measure": "LRP choice prediction post-stimulus 100–200 ms",
+          "beta": 0.19,
+          "p": 0.001
+        }
+      ],
+      "uncertainty": "AIC SE reported 469,471,446 respectively; model-fit differences not paired CI",
+      "confounders": [
+        "7 of 20 did not reach EEG phase; selected trained participants",
+        "deadline tailored and explicit guessing instruction",
+        "fast guess model proposed after observing data",
+        "LRP motor proxy not sensory localizer"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "distinct_primary_reports": 4,
+    "distinct_laboratory_reports": 4,
+    "confirmed_nonoverlapping_cohorts": null,
+    "independent_same_protocol_replications": 0,
+    "findings": [
+      "S1: delayed cue produced stronger choice bias than pre cue; no significant sensitivity contrast difference. Timing provides an exclusion-control candidate, not proof of exclusion.",
+      "S2: incentive manipulation changed fitted drift bias and EEG; sensitivity slightly favored conservative condition.",
+      "S3: starting-point change, no significant drift change, contradicts universal drift mechanism.",
+      "S4: under deadline pressure fast guessing model better fit all 13 than the two tested competitors; not preregistered independent replication."
+    ]
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "eLife",
+      "Scientific Reports indexed pages",
+      "GitHub public repository"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "public_dataset": {
+      "url": "https://github.com/DobyRahnev/pre_post_cues",
+      "data_path": "Analyses/data",
+      "listed_mat_files": 30,
+      "analysis_script": "Analyses/analysis_behav.m",
+      "status": "README, directory listing and MATLAB analysis script read; binary contents not downloaded or analyzed",
+      "license": "LICENSE.txt listed; contents not inspected"
+    },
+    "additional_dataset": {
+      "url": "https://doi.org/10.6084/m9.figshare.6142940.v1",
+      "status": "identified from S2 data availability statement, not downloaded"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "task_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_reward_feedback"
+      },
+      {
+        "id": "cue",
+        "type": "timed_prior_information"
+      },
+      {
+        "id": "sensory",
+        "type": "latent_encoding"
+      },
+      {
+        "id": "criterion",
+        "type": "latent_decision_policy"
+      },
+      {
+        "id": "drift",
+        "type": "latent_accumulation_bias"
+      },
+      {
+        "id": "guess",
+        "type": "latent_fast_response_policy"
+      },
+      {
+        "id": "report",
+        "type": "observed_binary_choice"
+      },
+      {
+        "id": "eeg",
+        "type": "observed_neural_proxy"
+      },
+      {
+        "id": "w",
+        "type": "arousal_memory_motor_disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "cue",
+        "to": "report",
+        "sign": "cue-congruent",
+        "evidence": "S1",
+        "condition": "pre and post, within subject"
+      },
+      {
+        "from": "cue",
+        "to": "criterion",
+        "sign": "cue-congruent",
+        "evidence": "S1",
+        "condition": "model interpretation; exclusion not verified"
+      },
+      {
+        "from": "u",
+        "to": "drift",
+        "sign": "positive under liberal strategy",
+        "evidence": "S2",
+        "condition": "joint with incentives; fitted"
+      },
+      {
+        "from": "v",
+        "to": "criterion",
+        "sign": "context dependent",
+        "evidence": "S3",
+        "condition": "fitted starting-point proxy"
+      },
+      {
+        "from": "v",
+        "to": "guess",
+        "sign": "favor higher payoff",
+        "evidence": "S4",
+        "condition": "short deadline; post hoc model"
+      },
+      {
+        "from": "drift",
+        "to": "eeg",
+        "sign": "context dependent",
+        "evidence": "S2",
+        "condition": "association only; no causal intervention"
+      },
+      {
+        "from": "sensory",
+        "to": "report",
+        "sign": "+",
+        "evidence": "model",
+        "condition": "signed sensory evidence toward choice"
+      },
+      {
+        "from": "criterion",
+        "to": "report",
+        "sign": "context dependent",
+        "evidence": "S1-S3",
+        "condition": "policy proxy"
+      },
+      {
+        "from": "guess",
+        "to": "report",
+        "sign": "context dependent",
+        "evidence": "S4",
+        "condition": "mixture/race model"
+      },
+      {
+        "from": "w",
+        "to": "sensory",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "uncontrolled disturbances"
+      },
+      {
+        "from": "w",
+        "to": "criterion",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "uncontrolled disturbances"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(E,C,Z) latent sensory evidence, decision criterion and accumulator",
+    "u": "intent/task strategy",
+    "v": "external payoff and performance feedback",
+    "w": "arousal, memory, motor and measurement disturbances",
+    "dynamics": "dE/dt=F_E(E,s,u,v,w;theta); dC/dt=F_C(C,u,v,w;theta); dZ/dt=gE+b(u,v)+w_Z (local conceptual model, not fitted)",
+    "measurement": "y=H(x)+epsilon; report=1[Z-C>0] in fixed-readout model; EEG=H_N(x)+epsilon_N, H_N unknown",
+    "reduced": "Bpre=S+Cpre; Bpost=L+Cpost. S is cue-induced pre-encoding contribution in criterion units, L possible post-encoding leakage; Cpre,Cpost decision contributions. Observed B is left-minus-right criterion contrast."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0111",
+    "type": "proved conditional partial identification, known interval arithmetic applied to BKM; not novel universal theorem",
+    "assumptions": [
+      "additive contrasts on a common calibrated criterion scale",
+      "|Cpre-Cpost| <= delta independently established",
+      "|L| <= lambda independently established",
+      "no other hidden pathways beyond bounds; no sign restriction on S or C"
+    ],
+    "derivation": "D=Bpre-Bpost=S+(Cpre-Cpost)-L. Since the two independent nuisance intervals sum to [-delta-lambda,delta+lambda], S in [D-delta-lambda,D+delta+lambda]. Sharpness: choose any r in [-1,1], S=D+r(delta+lambda), Cpre-Cpost=-r delta, L=r lambda, Cpost=Bpost-L. Then both observed contrasts are recovered. If nuisance bounds are merely assumed rather than calibrated, sign cannot be inferred.",
+    "falsification": "Independently calibrate decision-policy contrast across cue timings with matched non-sensory tasks and post-cue leakage with pre/post neural localizers, using held-out participants; reject S>=0 only if upper confidence endpoint plus total nuisance budget <0. Failed localizer invariance, nonlinear interaction or memory leakage invalidates the model. A third cue timing tests invariance but cannot itself guarantee exclusion.",
+    "aggregate_reanalysis": {
+      "source": "S1 rounded means and paired t, n=30",
+      "D": -0.35999999999999993,
+      "SE": 0.0710059171597633,
+      "t_critical_95_df29": 2.045229642,
+      "approximate_CI95": [
+        -0.5052234065325443,
+        -0.2147765934674556
+      ],
+      "dz_post_minus_pre": 0.9256511221837308,
+      "two_sided_sign_test_p": 0.0003249142318964005,
+      "conditional_budget_threshold_point": 0.36,
+      "conditional_budget_threshold_95": 0.2147765934674556,
+      "intervals": [
+        {
+          "budget": 0,
+          "point": [
+            -0.35999999999999993,
+            -0.35999999999999993
+          ],
+          "confidence": [
+            -0.5052234065325443,
+            -0.2147765934674556
+          ]
+        },
+        {
+          "budget": 0.1,
+          "point": [
+            -0.45999999999999996,
+            -0.2599999999999999
+          ],
+          "confidence": [
+            -0.6052234065325443,
+            -0.11477659346745558
+          ]
+        },
+        {
+          "budget": 0.2,
+          "point": [
+            -0.5599999999999999,
+            -0.15999999999999992
+          ],
+          "confidence": [
+            -0.7052234065325442,
+            -0.014776593467455579
+          ]
+        },
+        {
+          "budget": 0.3,
+          "point": [
+            -0.6599999999999999,
+            -0.05999999999999994
+          ],
+          "confidence": [
+            -0.8052234065325443,
+            0.0852234065325444
+          ]
+        },
+        {
+          "budget": 0.36,
+          "point": [
+            -0.72,
+            5.551115123125783e-17
+          ],
+          "confidence": [
+            -0.8652234065325443,
+            0.1452234065325444
+          ]
+        },
+        {
+          "budget": 0.5,
+          "point": [
+            -0.8599999999999999,
+            0.14000000000000007
+          ],
+          "confidence": [
+            -1.0052234065325443,
+            0.2852234065325444
+          ]
+        },
+        {
+          "budget": 0.6,
+          "point": [
+            -0.96,
+            0.24000000000000005
+          ],
+          "confidence": [
+            -1.1052234065325441,
+            0.3852234065325444
+          ]
+        }
+      ],
+      "note": "CI approximate from rounded published group data; only sampling uncertainty in D, deterministic externally calibrated nuisance bounds assumed; not a CI for S absent those bounds."
+    },
+    "counterexample": {
+      "Bpre": 0.46,
+      "Bpost": 0.82,
+      "positive_sensory_model": {
+        "S": 0.2,
+        "Cpre": 0.26,
+        "Cpost": 0.82,
+        "L": 0
+      },
+      "zero_sensory_model": {
+        "S": 0,
+        "Cpre": 0.46,
+        "Cpost": 0.82,
+        "L": 0
+      },
+      "negative_sensory_model": {
+        "S": -0.36,
+        "Cpre": 0.82,
+        "Cpost": 0.82,
+        "L": 0
+      },
+      "note": "Identical observed means; positive S feasible when delta >=0.56; zero feasible when delta>=0.36 with lambda=0."
+    },
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "constructive 21^3 grid, double precision, analytic bound and published summary reconstruction",
+      "code": "const D=.46-.82,se=Math.abs(D)/5.07,tc=2.045229642;const ci=[D-tc*se,D+tc*se];let count=0,maxErr=0;for(let i=0;i<=20;i++)for(let j=0;j<=20;j++)for(let k=0;k<=20;k++){const d=i/20,l=j/20,r=2*k/20-1,S=D+r*(d+l),Cd=-r*d,L=r*l,Cpost=.82-L,Cpre=Cpost+Cd;maxErr=Math.max(maxErr,Math.abs(S+Cpre-.46),Math.abs(L+Cpost-.82));count++;}console.log({count,maxErr,ci,dz:5.07/Math.sqrt(30)});",
+      "output": {
+        "count": 9261,
+        "maxErr": 4.996003610813204e-16,
+        "ci": [
+          -0.5052234065325443,
+          -0.2147765934674556
+        ],
+        "dz": 0.9256511221837308
+      },
+      "scope": "synthetic algebra consistency checks, not a physiological benchmark"
+    },
+    "secondary_aggregate": {
+      "source": "S4",
+      "mean_AIC_gaps_vs_fast_guess": [
+        296,
+        373
+      ],
+      "mean_BIC_gaps": [
+        270,
+        347
+      ],
+      "earnings_dz": 0.9624048404507727,
+      "note": "differences between reported rounded mean fit criteria, not participant-level data or likelihood ratios"
+    }
+  },
+  "control_axes": {
+    "measurement": "yes, behavior and EEG/fMRI proxies",
+    "modulation": "yes, joint task/payoff strategy",
+    "causal_effect": "randomized cue/payoff effect on choice in S4; component mediation not isolated",
+    "selectivity": "not established for biological mechanism",
+    "bidirectionality": "choice bias can be shifted in opposite directions; not independent physiological target control",
+    "retention_no_feedback": "not established",
+    "generalization": "limited; alternative model mechanisms across tasks"
+  },
+  "red_team": [
+    "Timing manipulation does not rule out post-stimulus working-memory reweighting or unequal decision policies. Neither delta nor lambda is empirically bounded in this round.",
+    "S is a signed contrast on criterion scale, not receptor activity or gain; additive model may fail under heterogeneous noise or cue-strength interaction.",
+    "Nonsignificant d-prime effects are not equivalence tests.",
+    "Small samples, selected participants, EEG/fMRI source ambiguity, arousal and motor confounds; no direct neurotransmitter or receptor measurement.",
+    "S2 and S3 differences are across tasks, not failed same-protocol replications. S4 fast-guess model is exploratory, model alternatives incomplete.",
+    "Publication bias not quantified. No raw human data analyzed, and no risk-bearing self-experiment proposed."
+  ],
+  "negative_null_findings": [
+    "S1: d-prime contrast difference p=.19, not proof of equality.",
+    "S3: no significant fitted drift change; scanner payoff accuracy effect not significant.",
+    "S4: fast-guess account challenges generality of starting-point/drift models under deadline pressure.",
+    "No new evidence for selective bidirectional persistent feedback-free physiological control; no validated sensory sign certificate."
+  ],
+  "next_frontier": "F06u",
+  "next_question": "Can payoff-cue timing and externally randomized response-signal time, together with held-out sensory localizer data, bound decision-policy mismatch and post-encoding leakage independently? Test starting-point, drift, fast-guess and time-dependent criterion models on the same open human data; prioritize trial-level accessible data and out-of-sample prediction.",
+  "decisions": [
+    "Selected timing-exclusion partial identification instead of assuming post cues isolate decision policy.",
+    "Used published aggregate statistics and exact constructive synthetic verification; did not claim raw data analysis.",
+    "No intervention recommendations or personal data."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only_run": true,
+    "checkpoint_update_separate": true,
+    "main_modified": false
+  }
+}
