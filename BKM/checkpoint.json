@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-104",
-  "last_path": "BKM/runs/20261208T111121Z-BKM-104.json",
-  "last_commit": "4bff1b9873ccb88fe84029b86733927819b83da2",
+  "last_run": "BKM-105",
+  "last_path": "BKM/runs/20261208T121121Z-BKM-105.json",
+  "last_commit": "fb9c129f57cb55464f9cd7ecd0d5bf5d1c08b24e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -444,9 +444,15 @@
     "10.1523/jneurosci.0572-07.2007",
     "10.1152/jn.91041.2008",
     "10.1523/eneuro.0249-21.2021",
-    "10.1113/jphysiol.1980.sp013400"
+    "10.1113/jphysiol.1980.sp013400",
+    "10.1113/jphysiol.1986.sp016115",
+    "10.1152/jn.00374.2016",
+    "10.1121/1.5079311",
+    "10.1121/1.5123391",
+    "10.3389/fnsys.2018.00042",
+    "10.3389/fnins.2026.1756386"
   ],
-  "next_frontier": "F06o",
+  "next_frontier": "F06p",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -659,7 +665,9 @@
     "F06m BKM-M0104: local h=C A, s=C G D yields exact spindle fold bound [(s/h)aL/dU,(s/h)aU/dL] only under independent calibrated positive bounds. Constant M-wave cannot constrain A; 25 synthetic parameter pairs reproduce both outputs, no physiological G estimate.",
     "Mrachacz-Kersting 2019: 14 consented vs 8+8 exposures with 3 overlaps implies 13 if all included; unresolved. 2 individuals succeed both directions. Hmax standing vs M1 sitting; M2 null not equivalence; historical comparator not independent. Morita differential probe sensitivity and Lin afferent threshold caveats. Dimitriou direct Ia recordings n7/9 units not isolated gamma command. No raw paired data, no independent long-term replication.",
     "F06n BKM-M0105: local two-feature probe contrast matrix rejects fixed common scalar gain if calibrated determinant interval excludes zero; synthetic [2.04,3.72]. Finite contrast rank two does not prove two latent commands (z,z^2 counterexample); local Jacobian with matched state required.",
-    "Papaioannou 8 Ia/6 humans prep suppression, not direct gamma or dynamic gain; Burke 12/13 unchanged in ankle anticipation, different task. Hospod 26 humans/32 units; Ribot-Ciscar 18 units task-dependent features; Ackerley n32 behavior and 7/9 units recording, no uncued neural comparator, EDA confound. No raw data or long-term independent replication; same-lab overlap unverified."
+    "Papaioannou 8 Ia/6 humans prep suppression, not direct gamma or dynamic gain; Burke 12/13 unchanged in ankle anticipation, different task. Hospod 26 humans/32 units; Ribot-Ciscar 18 units task-dependent features; Ackerley n32 behavior and 7/9 units recording, no uncued neural comparator, EDA confound. No raw data or long-term independent replication; same-lab overlap unverified.",
+    "F06o BKM-M0106: scalar LTI signal bottleneck forces rank<=1 at each common frequency, but rank-two finite-time step matrix occurs even with scalar bottleneck (T=1 det=-exp(-2)); require calibrated same-frequency sigma2>error norm to reject; no empirical matrix.",
+    "Ribot 1986 functionally identified six fusimotor fibers; reported voluntary cessation, no independent static/dynamic gamma access; Day ultrasound n5/15 units passive. Auditory positive-control SFOAE external elicitor eta2p .71487 vs attention .13420 p=.133, interaction p=.263 (different contrasts). Beim 2018 second cohort null, 2019 n45 systematic null, Francis motion noise confound, Steinebach 2026 n38 mixed feature-specific DPOAE effects with one channel excluded. No raw data or independent learning replication; code repository access failed."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1090,16 +1098,22 @@
     "17494703",
     "19036863",
     "35022185",
-    "6450832"
+    "6450832",
+    "3795058",
+    "28077660",
+    "30522315",
+    "31472524",
+    "30271329",
+    "41847227"
   ],
-  "next_question": "Can a common scalar fusimotor state explain task-specific static/dynamic tuning, or does a local independent two-feature command Jacobian survive matched ultrasound fascicle mechanics, EMG, arousal and history? Seek simultaneously calibrated feature probes and direct gamma recordings, independent datasets and negative controls; if unavailable pivot to another sensory modality rather than repeating summaries.",
+  "next_question": "Can published simultaneous OAE, auditory brainstem and cortical readouts with a calibrated acoustic positive control distinguish peripheral efferent access from central attention and movement artifact? Seek independent lab replication and directly accessible data; if no paired dataset, audit a different efferent sensory modality rather than repeat cochlear summaries.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
-    "distinct_primary_reports": 5,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_primary_reports": 6,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0105",
+    "mathematical_id": "BKM-M0106",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
