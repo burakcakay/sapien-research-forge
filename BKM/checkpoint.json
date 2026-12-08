@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-100",
-  "last_path": "BKM/runs/20261208T071121Z-BKM-100.json",
-  "last_commit": "cfb0b3d14f04a67d3afcc404576d64510620bd8a",
+  "last_run": "BKM-101",
+  "last_path": "BKM/runs/20261208T081121Z-BKM-101.json",
+  "last_commit": "d1e508345e6f73896abb2f34b987cf2aca0ce03d",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -424,9 +424,13 @@
     "10.1364/boe.6.004200",
     "10.1007/s00417-017-3770-2",
     "10.1016/s0042-6989(99)00200-x",
-    "10.1016/j.biopsycho.2021.108046"
+    "10.1016/j.biopsycho.2021.108046",
+    "10.1371/journal.pone.0078168",
+    "10.1155/2015/179542",
+    "10.1523/jneurosci.2433-16.2017",
+    "10.1016/j.isci.2026.115919"
   ],
-  "next_frontier": "F06k",
+  "next_frontier": "F06l",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -631,7 +635,9 @@
     "F06i BKM-M0100: pupil ratio sign requires independently calibrated multiplicative residual bound; aggregate artificial-eye near geometry threshold 2.7356% conditional only. Three-level light contrast slope does not identify direct iris command under hidden additive mediator.",
     "Hu baseline-specific attenuation and Kim reward/stimulus dissociation; Laeng direct constriction negative; no new raw human data or independent direct-control replication. Hayes OSF unavailable. F06j seek matched gaze/accommodation pupil data or pivot.",
     "F06j BKM-M0101: hybrid discrete pupil-vergence nuisance modes yield exact union of path-wise direct coefficient intervals under independent calibrated mode slopes, transition budget, and innovation errors; synthetic 3^8 paths, K<=6 excludes zero but K=7 admits zero. No empirically calibrated switch cap, unobserved intercept reset or direct-path proof.",
-    "Preserve Balaban n52 67/27/6% segment versus ~80/15% time denominators; opposite slope and aperture reset; Chirre n8 threshold dependence and NDE discrepancy, onset unit unresolved; Feil accommodation-only null, Hunter 12/17 trial null, Kooijman cognitive load survives distances, dataset DOI 10.4121/13721038 metadata only, DOI web inaccessible and DNS failed. No raw analysis or intervention replication."
+    "Preserve Balaban n52 67/27/6% segment versus ~80/15% time denominators; opposite slope and aperture reset; Chirre n8 threshold dependence and NDE discrepancy, onset unit unresolved; Feil accommodation-only null, Hunter 12/17 trial null, Kooijman cognitive load survives distances, dataset DOI 10.4121/13721038 metadata only, DOI web inaccessible and DNS failed. No raw analysis or intervention replication.",
+    "F06k BKM-M0102: opposite probe-conditioned contrast signs outside independent 2epsilon cell-error bounds reject a common additive latent shift under fixed monotone readout. Nonzero mixed contrast alone can arise through nonlinear saturation. Animal perturbation evidence is not voluntary control; no calibrated human switch cap.",
+    "Mathot public participant CSVs exp1 13/15 positive, exp2 11/15, dz 1.03265/1.08696, sign p .007385/.118469; overlap, no pooling, no raw waveforms. Yang visibility x attention interaction F(1,11)=8.87; awareness not isolated from sensory suppression; OSF inaccessible. Steinhauer absolute constriction contrasts and Ebitz two macaques archived. Pivot F06l to matched-reflex conditioning with retained control and independent input calibration."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1042,16 +1048,21 @@
     "26504666",
     "28815298",
     "10820614",
-    "33581231"
+    "33581231",
+    "24205144",
+    "26090217",
+    "28432136",
+    "42205707"
   ],
-  "next_question": "Can a held-out, synchronized pupil/vergence/refraction recording establish independently bounded switching rates and baseline resets before testing cue-conditioned direct residuals? If 4TU data remain inaccessible, move to open eye-tracking recordings with randomized visual probes or a different autonomic effector rather than repeating aggregate studies.",
+  "next_question": "Can a non-ocular effector with independently measured reflex input and randomized context (e.g., human spinal H-reflex conditioning with matched background EMG) show learned reflex-gain changes retained without feedback, rather than a cue-dependent sensory shift? Deduplicate against existing ledger before selecting; leave pupil literature unless synchronized new raw data become accessible.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
+    "new_dois": 4,
+    "new_pmids": 4,
     "primary_randomized_intervention_reports": 0,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0101",
+    "mathematical_id": "BKM-M0102",
     "raw_human_analysis": false,
+    "participant_summary_reanalysis": true,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
     "source_code_audit": false
