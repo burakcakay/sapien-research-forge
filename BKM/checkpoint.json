@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-092",
-  "last_path": "BKM/runs/20261207T231121Z-BKM-092.json",
-  "last_commit": "d43e7bb1f6e67067ba5068a1b8a634b5fcf77de4",
+  "last_run": "BKM-093",
+  "last_path": "BKM/runs/20261208T001121Z-BKM-093.json",
+  "last_commit": "583ffa624fee15669f5493f58b63ef55f0a4455b",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -389,9 +389,13 @@
     "10.13026/c28g6p",
     "10.1038/s41597-020-0535-2",
     "10.3390/s24165207",
-    "10.3389/fnhum.2014.00817"
+    "10.3389/fnhum.2014.00817",
+    "10.1038/nature09510",
+    "10.1093/brain/aww246",
+    "10.1016/j.clinph.2025.2111490",
+    "10.1002/hbm.70611"
   ],
-  "next_frontier": "F06c",
+  "next_frontier": "F06d",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -581,7 +585,8 @@
     "F06a: PhysioNet EEGMMIDB mirror S001 R04/08/12 pinned EDF blobs, 45 paired epochs, frozen 8–13Hz C3/C4 log double ratio. Held-out n30 trial pairs same person: L=-.014419, R=-.013766, contrast=-.000653, expected signs 16/30, 0/2 runs pass both signed means. No independent EMG/EOG, true neutral, verified feedback history or delayed retention. Common relative power gain cancels; differential drift/additive mixing do not.",
     "Preserve Kaya n13/CLA7 missing passive in one session; Stieger n62/598 sessions/269099 trials online; Peterson n10 MI/rest EMG exclusion, only one direction; Neo n46 LR58% good LR16%, classifier-dependent. Four paper DOI plus dataset DOI, no new intervention replication. F06b prioritize independent participants and matched neutral/EMG; do not tune on S001.",
     "F06b BKM-M0093: Peterson public tree EMG R4/R5 aliases for two subject codes, R5 outside supplied R1–R4 analysis; do not double-count. EMGdetect flags >50 of 100 windows >5 SD, so accepted gate alone cannot upper-bound mean envelope without cap; calibrated transfer and null-space coverage needed. No synchronized raw EEG/EMG analysis.",
-    "Smith n10 high gamma significant 9 right/8 left but spatial EEG/fMRI match both only 2; Mattei n11 published decoding on execution, no inference to imagery; Ma n25/22500 trials, independent EMG/EOG not verified. F06c artifact transfer calibration or direct neural recordings."
+    "Smith n10 high gamma significant 9 right/8 left but spatial EEG/fMRI match both only 2; Mattei n11 published decoding on execution, no inference to imagery; Ma n25/22500 trials, independent EMG/EOG not verified. F06c artifact transfer calibration or direct neural recordings.",
+    "F06c BKM-M0094: stable scalar c(k)=a/(1-b*k), same c(1)=1 with a approaching zero; two gains identify normalized a,b under stationary calibrated linear model, third gain falsifies; no human gain calibration. Cerf 596/864 real vs 31.2% replay decoder output, not neural direct effect. Corlier 4/6 relative gamma, 5/6 absolute increase and 1 decrease. Matsuhashi 5/7 vs 0/3 significance labels, descriptive Fisher two-sided .1667, side null not equivalence, pilot overlap unresolved. Syrjanen 0/20 theta, all >=2 features; public processed data candidate, no raw signals. F06d fixed duration physiological slopes under independent gain conditions."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -957,18 +962,22 @@
     "33786162",
     "32561769",
     "39204903",
-    "25360100"
+    "25360100",
+    "20981100",
+    "27797807",
+    "41453292",
+    "42458811"
   ],
-  "next_question": "Can independent calibration bound the EEG contribution of measured and unmeasured muscles, with subject-level holdout and an all-opportunity denominator? First obtain synchronized trial timestamps and calibrate a conservative transfer bound; if unavailable, treat artifact uncertainty as unbounded and pivot to direct neural recordings or multimodal negative controls.",
+  "next_question": "In independent fixed-duration cue-locked neural recordings, estimate physiological response (not decoder success) under two randomized feedback gains and a held-out zero-gain/replay condition; test whether reciprocal gain law survives, and whether target-specific effect transfers with no terminal reward. Examine Syrjanen public processed EEG data for feature specificity, not a gain intervention that it does not contain.",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
+    "new_dois": 4,
+    "new_pmids": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0093",
+    "mathematical_id": "BKM-M0094",
     "raw_human_analysis": false,
-    "aggregate_reanalysis": false,
+    "aggregate_reanalysis": true,
     "synthetic_computation": true,
-    "source_code_audit": true
+    "source_code_audit": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
