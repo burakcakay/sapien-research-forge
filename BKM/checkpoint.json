@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-114",
-  "last_path": "BKM/runs/20261208T211121Z-BKM-114.json",
-  "last_commit": "a62e16d4732a7b7fc19f8904457bf5b7f025a1b0",
+  "last_run": "BKM-115",
+  "last_path": "BKM/runs/20261208T221121Z-BKM-115.json",
+  "last_commit": "053788fb904fa678f517b7eb4b58a804d6561739",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -495,9 +495,14 @@
     "10.1016/j.cub.2013.04.039",
     "10.1038/s42003-022-03141-1",
     "10.7554/eLife.55365",
-    "10.7554/eLife.84045"
+    "10.7554/eLife.84045",
+    "10.1038/nn.4546",
+    "10.1016/j.neuroimage.2023.119895",
+    "10.1111/psyp.70020",
+    "10.1016/j.brs.2025.02.020",
+    "10.1371/journal.pbio.3001436"
   ],
-  "next_frontier": "F06y",
+  "next_frontier": "F06z",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -730,7 +735,9 @@
     "F06w BKM-M0114: arbitrary input/output time gains absorb scalar leak exactly for all mean pulse kernels, even randomized motor reversal. Independent encoding gain ratio bounds plus fixed readout yield sharp conditional leakage interval. Synthetic 384 comparisons, max error 8.88e-16; no human calibration.",
     "Wyart n15 EEG phase, Selen n4 reflexes, Tsetsos n6 mapping null, Carland pulse timing negative for tested perfect integrator, Trueblood model-derived 200–250 ms. OSF and OpenNeuro raw data inaccessible; prioritize independent gain calibration, holdout lag conditions and history-dependent kernel testing.",
     "F06x BKM-M0115: rectangular mean impulse kernel with all inputs before all outputs has rank <= fixed linear state dimension even for arbitrary scalar time-dependent gain/leak. Positive common-gain multi-exponential mixture yields negative log cross ratio; four log errors <= eta imply threshold 4 eta. Trial-level scalar rate heterogeneity can mimic multi-state rank. Need within-person neural measurement, state conditioning, simultaneous bounds.",
-    "Waskom public CSVs actually parsed: 14869 matched trials, 35327 pulses, five subjects, zero duplicate/orphan/invalid; 340 logistic fits, cross-context mean NLL perfect .348443, last .469992, single .345630, nested mixture .345323. Tiny mixture advantage not proof of modes; no uncertainty across subjects or neural fit. Kiani gap null; Ossmy contextual adaptation; Lisi separate temporal streams; Stine 1/6 prolonged integration unconfirmed; Hyafil secondary analysis."
+    "Waskom public CSVs actually parsed: 14869 matched trials, 35327 pulses, five subjects, zero duplicate/orphan/invalid; 340 logistic fits, cross-context mean NLL perfect .348443, last .469992, single .345630, nested mixture .345323. Tiny mixture advantage not proof of modes; no uncertainty across subjects or neural fit. Kiani gap null; Ossmy contextual adaptation; Lisi separate temporal streams; Stine 1/6 prolonged integration unconfirmed; Hyafil secondary analysis.",
+    "F06y BKM-M0116: symmetric signed probe variance contrast identifies random kernel covariance under invariant additive noise, even correlated baseline. Input-dependent noise gives full observational equivalent fixed kernel. Need calibrated noise and repeated readouts.",
+    "Wolff, Nakuci, Karabay, Uluç and Barbosa (correction retained) show trial variability and probe-specific decoding but no new proof of voluntary kernel control; previous five-subject heldout mixture advantage exploratory, no raw neural fit."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1212,17 +1219,22 @@
     "23684972",
     "35233079",
     "32338595",
-    "37140191"
+    "37140191",
+    "28414333",
+    "36717041",
+    "40013416",
+    "40024366",
+    "34673775"
   ],
-  "next_question": "Can a calibrated within-person rectangular impulse-response matrix, estimated across randomized pulse/readout times in a single context and with matched arousal, reject scalar-state rank one before aggregation? Compare state-conditioned scalar heterogeneity with genuinely multi-state dynamics using held-out time cells and simultaneous uncertainty.",
+  "next_question": "Can signed, randomized sensory probes with a frozen neural readout and independently bounded stimulus-dependent noise recover trialwise kernel covariance, and can repeated calibrated readouts distinguish a stable scalar switching state from a genuinely multistate stochastic model?",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "distinct_primary_reports": 5,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 4,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0115",
-    "raw_human_analysis": true,
+    "mathematical_id": "BKM-M0116",
+    "raw_human_analysis": false,
     "raw_neural_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
