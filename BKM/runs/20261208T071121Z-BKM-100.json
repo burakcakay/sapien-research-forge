@@ -1,0 +1,403 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-100",
+  "scheduled_slot_utc": "2026-12-08T07:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261208T061121Z-BKM-099.json",
+    "last_commit": "4642e561fa3a5c9952b0916368205ab0c49620ca",
+    "checkpoint_blob": "d841c04ad6c996e545d8eb7ea9eec9627f06359a"
+  },
+  "frontier": "F06j",
+  "source_ledger": [
+    {
+      "citation": "Balaban et al.",
+      "date": "2018-11-26",
+      "doi": "10.3389/fneur.2018.00990",
+      "pmid": "30534109",
+      "url": "https://www.frontiersin.org/journals/neurology/articles/10.3389/fneur.2018.00990/full",
+      "access": "full_text_methods_results",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 52,
+      "control": "conjugate pursuit and light calibration; disparity step and pursuit",
+      "measurement": "100 Hz pupil area and vergence angle",
+      "unit": "percent of calibrated pupil area range per degree; seconds",
+      "effect": {
+        "near_segments_percent": 67,
+        "opposite_segments_percent": 27,
+        "flat_segments_percent": 6,
+        "near_duration_s": 2.39,
+        "opposite_duration_s": 1.17,
+        "flat_duration_s": 1.38,
+        "opposite_slope": 15.5,
+        "near_time_percent_approx": 80,
+        "opposite_time_percent_approx": 15
+      },
+      "uncertainty": {
+        "opposite_slope_SE": 0.8,
+        "near_duration_reported_plus_minus": 0.06,
+        "opposite_duration_reported_plus_minus": 0.09,
+        "flat_duration_reported_plus_minus": 0.19
+      },
+      "confounders": [
+        "fuzzy segmentation defines modes from outputs",
+        "shared sensory drive",
+        "within-person repeated segments",
+        "baseline aperture reset",
+        "no independent direct-command or mode-speed calibration"
+      ]
+    },
+    {
+      "citation": "Chirre et al.",
+      "date": "2015-09-30",
+      "doi": "10.1364/boe.6.004200",
+      "pmid": "26504666",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4605075/",
+      "access": "full_text_methods_results",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 8,
+      "control": "binocular versus monocular dominant and nondominant eye",
+      "measurement": "25 Hz simultaneous wavefront refraction, pupil diameter, interpupillary distance",
+      "unit": "D; seconds",
+      "effect": {
+        "accommodation_threshold_s_binocular": 1.22,
+        "accommodation_threshold_s_monocular_DE": 2.2,
+        "accommodation_threshold_s_monocular_NDE_results": 2.22,
+        "exponential_tau_s_binocular": 0.283,
+        "exponential_tau_s_DE": 0.555,
+        "exponential_tau_s_NDE": 0.517,
+        "sensor_refraction_accuracy_D": 0.025
+      },
+      "uncertainty": {
+        "threshold_binocular_reported_plus_minus": 0.28,
+        "threshold_DE_reported_plus_minus": 0.67,
+        "threshold_NDE_reported_plus_minus": 0.58
+      },
+      "confounders": [
+        "small sample",
+        "threshold dependence",
+        "monocular blur and binocular disparity differ",
+        "reported onset delay unit 0.12 ms inconsistent with 25Hz sampling; not used",
+        "NDE conclusion 2.27±0.80 differs from results 2.22±0.58"
+      ]
+    },
+    {
+      "citation": "Feil et al.",
+      "date": "2017-08-16",
+      "doi": "10.1007/s00417-017-3770-2",
+      "pmid": "28815298",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28815298/",
+      "access": "abstract",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "full near response, far-to-far, isolated proximity/accommodation and combined convergence/accommodation",
+      "measurement": "infrared pupil diameter and vergence",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Accommodation alone did not yield significant constriction; combined accommodation and convergence did.",
+      "confounders": [
+        "sample and numerical effects not available in accessed abstract",
+        "null not equivalence",
+        "stimulus pathways potentially co-vary"
+      ]
+    },
+    {
+      "citation": "Hunter et al.",
+      "date": "2000",
+      "doi": "10.1016/s0042-6989(99)00200-x",
+      "pmid": "10820614",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10820614/",
+      "access": "abstract",
+      "type": "observational_human",
+      "species": "human",
+      "n": null,
+      "control": "open-loop, constant illumination and far fixation",
+      "measurement": "simultaneous pupil and lens accommodation fluctuations",
+      "unit": "trial count",
+      "effect": {
+        "trials": 17,
+        "no_detected_correlation": 12,
+        "remaining_no_observed_lag": 5
+      },
+      "uncertainty": null,
+      "confounders": [
+        "trial count not participant count",
+        "null correlation not equivalence",
+        "common drive and measurement sensitivity"
+      ]
+    },
+    {
+      "citation": "Kooijman et al.",
+      "date": "2021-02-10",
+      "doi": "10.1016/j.biopsycho.2021.108046",
+      "pmid": "33581231",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33581231/",
+      "access": "abstract_and_university_dataset_metadata",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "multiplication across distances; monocular depth cue task",
+      "measurement": "photorefractor pupil diameter, refraction and vergence angle",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Cognitive-load dilation persisted across tested distances; accommodation-related constriction did not override it.",
+      "confounders": [
+        "young student sample",
+        "no direct iris command",
+        "numeric estimates and denominators not extracted"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "independent_intervention_replications": 0,
+    "randomized_training_trials": 0,
+    "aggregate_reanalysis": {
+      "Balaban_opposite_to_near_duration_ratio": 0.48953974895397484,
+      "Chirre_monocular_DE_to_binocular_threshold_ratio": 1.8032786885245904,
+      "Hunter_no_correlation_trial_fraction": 0.7058823529411765
+    }
+  },
+  "data_access": {
+    "dataset_doi": "10.4121/13721038",
+    "metadata_url": "https://research.tudelft.nl/en/datasets/supplementary-data-for-the-paper-is-accommodation-a-confounder-in/",
+    "status": "metadata_only; DOI web inaccessible, direct DNS resolution failed",
+    "raw_human_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intention",
+      "visual_disparity",
+      "blur",
+      "vergence",
+      "accommodation",
+      "latent_mode",
+      "pupil",
+      "light",
+      "arousal",
+      "v_feedback",
+      "sensor"
+    ],
+    "edges": [
+      {
+        "from": "visual_disparity",
+        "to": "vergence",
+        "sign": "+",
+        "evidence": "Balaban; context-specific"
+      },
+      {
+        "from": "blur",
+        "to": "accommodation",
+        "sign": "+",
+        "evidence": "Chirre"
+      },
+      {
+        "from": "vergence",
+        "to": "pupil",
+        "sign": "mode-dependent",
+        "evidence": "Balaban association, not identified causal coefficient"
+      },
+      {
+        "from": "latent_mode",
+        "to": "pupil",
+        "sign": "mixed",
+        "evidence": "hypothesis motivated by Balaban"
+      },
+      {
+        "from": "u_intention",
+        "to": "pupil",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "arousal",
+        "to": "pupil",
+        "sign": "mixed",
+        "evidence": "Kooijman task load association"
+      },
+      {
+        "from": "light",
+        "to": "pupil",
+        "sign": "negative for luminance increase",
+        "evidence": "Balaban calibration"
+      },
+      {
+        "from": "pupil",
+        "to": "sensor",
+        "sign": "+",
+        "evidence": "instrument model"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(p,g,A,s) pupil deviation, vergence proxy, accommodation, latent regime",
+    "measurement": "y=H(x)+epsilon; calibrated p,g,A assumed in mathematical example",
+    "dynamics": "dp/dt=-lambda*p+a*u+b_s*g+c_s*A+beta*v+w; mode s switches; discrete exact illustrative innovation d_t=p[t+1]-r*p[t]=a*u[t]+b_s*g[t]+e[t] with other effects absorbed only if independently bounded",
+    "u": "assigned intended command",
+    "v": "external feedback",
+    "w": "light, arousal, unmodeled shifts; not necessarily bounded empirically"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0101",
+    "type": "conditional_analytic_result_and_synthetic_exhaustive_counterexample",
+    "assumptions": [
+      "fixed known r; exact calibrated p and g in example",
+      "finite known mode slopes b_s",
+      "known allowed transition graph and switch cap K",
+      "independent rectangular innovation error bounds, deterministic not statistical",
+      "constant direct coefficient a; nonzero signed u; other pathways bounded by error"
+    ],
+    "derivation": "For each allowed path s, intersect I_t(s)={a: |d_t-a*u_t-b_s*g_t|<=epsilon_t}. Union intersections over paths with <=K switches. Necessity follows from true path; sufficiency by selecting a path and setting each error equal to residual. If u=0, retain or reject entire coefficient line according to residual. Exact under assumptions; may be disconnected. Can propagate interval unions per (mode,switch count) instead of full enumeration.",
+    "falsification": "Empty set rejects joint model/calibration; 0 outside set rejects modeled no-direct-coefficient hypothesis only, not unmodeled indirect pathways. Held-out independent mode and reset bounds required. If new modes or reset offsets exceed errors, certificate invalid.",
+    "originality": "Application of known set-membership and hybrid systems concepts; no universal novelty claim.",
+    "computation": {
+      "language": "JavaScript",
+      "executed": true,
+      "method": "exhaustive enumeration; synthetic values r=.8,g=1,u alternating +/-1,e=.02, modes [-.2,0,.2]",
+      "reproduce": "Run inside a function: const u=Array.from({length:8},(_,i)=>i%2===0?1:-1), modes=[-.2,0,.2], e=.02, r=.8; const p=[0]; for(const t of u)p.push(r*p.at(-1)+.2*t); const d=u.map((_,i)=>p[i+1]-r*p[i]); const paths=[]; function visit(i,last,k,lo,hi){if(i===u.length){paths.push({k,lo,hi});return;}for(const b of modes){const center=(d[i]-b)/u[i];visit(i+1,b,k+(i>0&&last!==b?1:0),Math.max(lo,center-e),Math.min(hi,center+e));}}visit(0,null,0,-Infinity,Infinity);function union(k){const sorted=paths.filter(p=>p.k<=k&&p.lo<=p.hi+1e-12).sort((a,b)=>a.lo-b.lo);const out=[];for(const p of sorted){if(out.length&&p.lo<=out.at(-1)[1]+1e-12)out.at(-1)[1]=Math.max(out.at(-1)[1],p.hi);else out.push([p.lo,p.hi]);}return out.map(a=>a.map(v=>+v.toFixed(10)));}return {total_paths:paths.length,feasible_paths:paths.filter(p=>p.lo<=p.hi+1e-12).length,sets_by_switch_cap:Array.from({length:8},(_,k)=>({k,set:union(k)})),p,d};",
+      "output": {
+        "total_paths": 6561,
+        "feasible_paths": 3,
+        "sets_by_switch_cap": [
+          {
+            "k": 0,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 1,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 2,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 3,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 4,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 5,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 6,
+            "set": [
+              [
+                0.18,
+                0.22
+              ]
+            ]
+          },
+          {
+            "k": 7,
+            "set": [
+              [
+                -0.02,
+                0.02
+              ],
+              [
+                0.18,
+                0.22
+              ],
+              [
+                0.38,
+                0.42
+              ]
+            ]
+          }
+        ],
+        "p": [
+          0,
+          0.2,
+          -0.03999999999999998,
+          0.16800000000000004,
+          -0.06559999999999996,
+          0.14752000000000004,
+          -0.08198399999999997,
+          0.13441280000000003,
+          -0.09246975999999998
+        ],
+        "d": [
+          0.2,
+          -0.2,
+          0.2,
+          -0.2,
+          0.2,
+          -0.2,
+          0.2,
+          -0.2
+        ]
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "simultaneous pupil and ocular proxies supported",
+    "modulation": "sensory/cognitive context supported",
+    "causal": "stimulus manipulation, not independent iris access",
+    "selective": "not established",
+    "bidirectional": "not newly established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Mode classes derived from measured outcomes; no independent causal state labels or hard switch cap. Pupil area and diameter not interchangeable.",
+    "Arousal, light, accommodation, baseline aperture resets and correlated sensor errors may evade model.",
+    "Small samples, repeated segments not independent subjects; no pooled effect or publication bias assessment.",
+    "Synthetic switching is not biological intervention or recommended self-experiment."
+  ],
+  "negative_null_findings": [
+    "Feil accommodation-only null; Hunter 12/17 trials no measured correlation; Balaban conjugate pursuit no coordination and opposite regime; no proof of direct command or retention.",
+    "No raw data processed; no new intervention replication."
+  ],
+  "next_frontier": "F06k",
+  "next_question": "Can a held-out, synchronized pupil/vergence/refraction recording establish independently bounded switching rates and baseline resets before testing cue-conditioned direct residuals? If 4TU data remain inaccessible, move to open eye-tracking recordings with randomized visual probes or a different autonomic effector rather than repeating aggregate studies.",
+  "decisions": [
+    "Select regime-switching nuisance model rather than repeating static gain bounds; synthetic parameters illustrative only.",
+    "Include five independent reports, not five intervention replications; data record not counted as study DOI."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
