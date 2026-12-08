@@ -1,0 +1,550 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-103",
+  "scheduled_slot_utc": "2026-12-08T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-102",
+    "path": "BKM/runs/20261208T091121Z-BKM-102.json",
+    "commit": "0b4f3747ed8870b5ed2d77142d526dbab8b11f08",
+    "checkpoint_blob": "cc5782808108fe8ee0bf4f327fccd162742a1157"
+  },
+  "frontier": "F06m",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.1152/jn.00211.2019",
+      "pmid": "31166816",
+      "date": "2019-06-05",
+      "citation": "Mrachacz-Kersting et al., J Neurophysiol",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6689779/",
+      "access": "full-text methods/results",
+      "species": "human",
+      "type": "longitudinal controlled task, no sham or untrained arm",
+      "n": 14,
+      "n_note": "Methods report 14 consented, 3 in both directions, whereas 8+8 analyzed protocol participations imply 13 unique if all 3 overlaps included. Analyzed unique count not reconciled; 16 protocol participations, not 16 independent people.",
+      "comparator": "within-person baseline, target-feedback-free blocks; historical H-reflex cohort not independent concurrent control",
+      "measurement": "M1/M2 stretch-reflex EMG normalized to baseline; standing Hmax/Mmax recruitment, mV",
+      "effects": [
+        {
+          "measure": "M1 final responder up",
+          "value": 143,
+          "se": 15,
+          "unit": "% baseline",
+          "n": 5
+        },
+        {
+          "measure": "M1 final down",
+          "value": 62,
+          "se": 6,
+          "unit": "% baseline",
+          "n": 8
+        },
+        {
+          "measure": "M1up all 8 baseline vs last six sessions",
+          "p": 0.02,
+          "test": "one-sided paired t"
+        },
+        {
+          "measure": "M1down all 8",
+          "p_upper": 0.001
+        },
+        {
+          "measure": "M2 final up",
+          "value": 120,
+          "se": 32,
+          "p": 0.28,
+          "unit": "% baseline"
+        },
+        {
+          "measure": "M2 final down",
+          "value": 89,
+          "se": 10,
+          "p": 0.16,
+          "unit": "% baseline"
+        },
+        {
+          "measure": "Hmax down baseline/last block",
+          "values": [
+            2.7,
+            2.6
+          ],
+          "se": [
+            0.4,
+            0.5
+          ],
+          "unit": "mV"
+        },
+        {
+          "measure": "Mmax down baseline/last block",
+          "values": [
+            6.7,
+            6.7
+          ],
+          "se": [
+            0.9,
+            0.9
+          ],
+          "unit": "mV"
+        },
+        {
+          "measure": "control M1 down last six",
+          "value": 77.5,
+          "se": 5.5,
+          "unit": "% baseline"
+        },
+        {
+          "measure": "conditioned M1 down last six",
+          "value": 62.1,
+          "se": 7.1,
+          "unit": "% baseline"
+        }
+      ],
+      "uncertainty": "SE as reported; covariance for cross-probe ratio unavailable; null Hmax/Mmax change not equivalence",
+      "confounders": [
+        "responder selection",
+        "overlapping directions",
+        "H curve standing vs stretch sitting",
+        "fixed control-before-active block order",
+        "ongoing EMG feedback",
+        "no sham",
+        "different final averaging windows"
+      ]
+    },
+    {
+      "id": "S2",
+      "doi": "10.1152/jn.1998.80.2.610",
+      "pmid": "9705454",
+      "date": "1998-08",
+      "citation": "Morita et al., J Neurophysiol",
+      "url": "https://journals.physiology.org/doi/10.1152/jn.1998.80.2.610",
+      "access": "publisher methods/results indexed",
+      "species": "human",
+      "type": "within-person physiological perturbation",
+      "n": 17,
+      "comparator": "unconditioned reflex and mechanical/electrical probes",
+      "measurement": "soleus H, tendon T, short-latency stretch M1 reflex amplitudes",
+      "effects": [
+        {
+          "measure": "H vs T after conditioning nerve input",
+          "values": [
+            62.9,
+            91.4
+          ],
+          "sd": [
+            14.3,
+            13.4
+          ],
+          "unit": "% control",
+          "p_upper": 0.01
+        },
+        {
+          "measure": "H vs T after tendon conditioning",
+          "values": [
+            48,
+            92
+          ],
+          "sd": [
+            23,
+            8
+          ],
+          "unit": "% control"
+        },
+        {
+          "measure": "motor-unit excitation peak duration mechanical/electrical",
+          "values": [
+            5,
+            2.7
+          ],
+          "unit": "ms",
+          "n_units": 53
+        }
+      ],
+      "uncertainty": "paired covariance not extracted; subsets per contrast differ",
+      "confounders": [
+        "conditioning affects multiple pathways",
+        "temporal dispersion",
+        "afferent composition",
+        "biomechanics",
+        "no voluntary learning"
+      ]
+    },
+    {
+      "id": "S3",
+      "doi": "10.3200/jmbr.39.1.68-78",
+      "pmid": "17251172",
+      "date": "2007-01",
+      "citation": "Gruber et al., J Mot Behav",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17251172/",
+      "access": "abstract only",
+      "species": "human",
+      "type": "randomized active-comparator training",
+      "n": 21,
+      "comparator": "power vs balance training",
+      "measurement": "stretch EMG peak-to-peak; resting Hmax/Mmax ratio",
+      "effects": [
+        {
+          "measure": "both reflex metrics reduced only in balance arm",
+          "value": null,
+          "unit": null,
+          "p": null
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "different training tasks",
+        "not isolated reflex intent",
+        "arm sizes and interaction statistics not extracted"
+      ]
+    },
+    {
+      "id": "S4",
+      "doi": "10.1113/jphysiol.2002.026526",
+      "pmid": "12456841",
+      "date": "2002-12-01",
+      "citation": "Lin et al., J Physiol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12456841/",
+      "alternate_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290676/",
+      "access": "PubMed abstract and indexed PMC methods/results; direct PMC CAPTCHA",
+      "species": "human",
+      "type": "within-person electrophysiology",
+      "n": 11,
+      "comparator": "H-reflex vs direct motor response; rest vs voluntary contraction",
+      "measurement": "strength-duration time constant, microseconds",
+      "effects": [
+        {
+          "measure": "soleus H time constant at rest and two contraction conditions",
+          "values": [
+            632,
+            614,
+            627
+          ],
+          "unit": "us",
+          "n": 6
+        },
+        {
+          "measure": "median nerve cutaneous/H/motor time constants",
+          "values": [
+            605,
+            653,
+            417
+          ],
+          "unit": "us",
+          "n": 6
+        }
+      ],
+      "uncertainty": null,
+      "confounders": [
+        "indirect afferent excitability measure",
+        "small subsets",
+        "muscle and nerve differences",
+        "M-wave stability does not ensure sensory volley stability"
+      ]
+    },
+    {
+      "id": "S5",
+      "doi": "10.1523/jneurosci.2611-14.2014",
+      "pmid": "25297092",
+      "date": "2014-10-08",
+      "citation": "Dimitriou, J Neurosci",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608384/",
+      "access": "full-text methods/results",
+      "species": "human",
+      "type": "within-person microneurography and load perturbation",
+      "n": 7,
+      "comparator": "matched finger kinematics with different external loads",
+      "measurement": "9 Ia single afferents, standardized firing rate, EMG, kinematics",
+      "effects": [
+        {
+          "measure": "ensemble regression extensor/flexor EMG coefficients",
+          "values": [
+            0.55,
+            -0.48
+          ],
+          "unit": "reported beta",
+          "p_upper": 0.00001
+        },
+        {
+          "measure": "adjusted R2",
+          "value": 0.9,
+          "unit": "dimensionless"
+        }
+      ],
+      "uncertainty": "coefficient CI not extracted; ensemble/time regression not 9 independent subjects",
+      "confounders": [
+        "external load",
+        "alpha/gamma/beta drive not isolated",
+        "finger muscle vs soleus",
+        "no deliberate spindle-only training"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_studies": 5,
+    "independent_long_term_operant_replications": 0,
+    "mechanistic_independent_studies": 4,
+    "interpretation": "M1 operant conditioning changes target and can occur in both directions in two individuals; Hmax measured in another posture did not significantly change; M2 null, not equivalence. Morita shows differential sensitivity of probes. Lin invalidates constant M-wave as sufficient afferent calibration. Dimitriou supplies direct sensory measurement but not isolated voluntary spindle control. Gruber active comparison shows training specificity, not reflex-only control."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "APS publisher"
+    ],
+    "raw_human_data_processed": false,
+    "aggregate_reanalysis": true,
+    "limitations": "No matched paired individual pre/post H/M1 waveforms or covariance retrieved."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "c",
+        "type": "shared_spinal_output_gain"
+      },
+      {
+        "id": "a",
+        "type": "electrical_afferent_recruitment"
+      },
+      {
+        "id": "g",
+        "type": "spindle_gain"
+      },
+      {
+        "id": "d",
+        "type": "differential_transmission_and_mechanics"
+      },
+      {
+        "id": "h",
+        "type": "H_reflex"
+      },
+      {
+        "id": "s",
+        "type": "stretch_M1"
+      },
+      {
+        "id": "m",
+        "type": "direct_motor_M_wave"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "c",
+        "sign": "conditional",
+        "evidence": [
+          "S1"
+        ],
+        "condition": "hypothesized locus, combined feedback training"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "conditional",
+        "evidence": [
+          "S1"
+        ],
+        "condition": "task reinforcement"
+      },
+      {
+        "from": "u",
+        "to": "g",
+        "sign": "conditional",
+        "evidence": [
+          "S5"
+        ],
+        "condition": "active movement and load, not isolated intent"
+      },
+      {
+        "from": "a",
+        "to": "h",
+        "sign": "+",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "local ascending regime"
+      },
+      {
+        "from": "c",
+        "to": "h",
+        "sign": "+",
+        "evidence": [
+          "S2"
+        ],
+        "condition": "local model"
+      },
+      {
+        "from": "c",
+        "to": "s",
+        "sign": "+",
+        "evidence": [
+          "S2"
+        ],
+        "condition": "local model"
+      },
+      {
+        "from": "g",
+        "to": "s",
+        "sign": "+",
+        "evidence": [
+          "S5",
+          "S1"
+        ],
+        "condition": "fixed stretch and local monotone gain"
+      },
+      {
+        "from": "d",
+        "to": "s",
+        "sign": "conditional",
+        "evidence": [
+          "S2"
+        ],
+        "condition": "relative probe pathway effect"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "conditional",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "different sensory and motor excitability"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(log C,log A,log G,log D); positive fold factors relative to baseline",
+    "dynamics": "dx/dt=-diag(lambda)(x-x0)+Bu+Ev+w; phenomenological local model, not fit",
+    "measurement": "y=H(x)+epsilon; log normalized H=x_C+x_A; log normalized M1=x_C+x_G+x_D; normalized M-wave is a separate motor proxy, no A constraint without calibration",
+    "u": "voluntary command",
+    "v": "external feedback",
+    "w": "load, posture, arousal, recruitment, measurement noise"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0104",
+    "type": "analytical sharp partial-identification bound + executed constructive counterexample; application of known algebra, novelty not claimed",
+    "assumptions": [
+      "positive fold factors",
+      "matched probe state and local multiplicative separability",
+      "normalized electrical H=h=C A, stretch M1=s=C G D",
+      "A and D independent rectangular bounds if available; C unrestricted positive",
+      "M-wave calibration alone does not bound A"
+    ],
+    "derivation": "s/h=G D/A. Thus G=(s/h)A/D. With A in [aL,aU] and D in [dL,dU], exact set G=[(s/h)aL/dU,(s/h)aU/dL]. Endpoint attainment and all intermediate values follow continuity on connected positive rectangle; choose C=h/A. Log measurement matrix [[1,1,0,0],[1,0,1,1]] has rank 2 and nullity 2; increasing repeated observations at unchanged calibration cannot remove gauge freedom. Adding independent A and D observations gives full rank.",
+    "falsifier": "With independently calibrated A,D and matched H/M1 uncertainty, exclude G=1 only if the entire identified interval is above or below 1; if independent spindle recording falls outside interval, reject reduced model/calibration. Under positive interval h,s, replace s/h by [sL/hU,sU/hL].",
+    "code_language": "JavaScript",
+    "executed_code": "const H=0.8,S=0.6;\nconst models=[[0.8,1,0.75,1],[0.8,1,1,0.75],[1,0.8,0.6,1]];\nconst outputs=models.map(([C,A,G,D])=>[C*A,C*G*D,1]);\nconst grid=[0.5,0.75,1,1.25,1.5].flatMap(A=>[0.5,0.75,1,1.25,1.5].map(D=>({A,D,C:H/A,G:(S/H)*A/D})));\nconst maxError=Math.max(...grid.map(({A,D,C,G})=>Math.max(Math.abs(C*A-H),Math.abs(C*G*D-S))));\nconst bounds=(h,s,alo,ahi,dlo,dhi)=>[s/h*alo/dhi,s/h*ahi/dlo];\nconst empirical={HmaxFold:2.6/2.7,MmaxFold:6.7/6.7,controlM1Fold:0.775,activeM1Fold:0.621,controlRatio:0.775/(2.6/2.7),activeRatio:0.621/(2.6/2.7),moritaTtoH:91.4/62.9};\nreturn {models,outputs,gridCount:grid.length,maxError,bounds10pct:bounds(H,S,.9,1.1,.9,1.1),bounds20pct:bounds(H,S,.8,1.2,.8,1.2),empirical};",
+    "outputs": {
+      "models": [
+        [
+          0.8,
+          1,
+          0.75,
+          1
+        ],
+        [
+          0.8,
+          1,
+          1,
+          0.75
+        ],
+        [
+          1,
+          0.8,
+          0.6,
+          1
+        ]
+      ],
+      "outputs": [
+        [
+          0.8,
+          0.6000000000000001,
+          1
+        ],
+        [
+          0.8,
+          0.6000000000000001,
+          1
+        ],
+        [
+          0.8,
+          0.6,
+          1
+        ]
+      ],
+      "gridCount": 25,
+      "maxError": 1.1102230246251565e-16,
+      "bounds10pct": [
+        0.6136363636363635,
+        0.9166666666666666
+      ],
+      "bounds20pct": [
+        0.5,
+        1.1249999999999998
+      ],
+      "empirical": {
+        "HmaxFold": 0.9629629629629629,
+        "MmaxFold": 1,
+        "controlM1Fold": 0.775,
+        "activeM1Fold": 0.621,
+        "controlRatio": 0.8048076923076923,
+        "activeRatio": 0.6448846153846154,
+        "moritaTtoH": 1.453100158982512
+      }
+    },
+    "empirical_note": "Aggregate ratios are arithmetic descriptions only; Hmax standing and M1 seated, active M1 uses feedback, no matched individual covariance or equivalence margins. Morita ratio is not a calibration bound for conditioning.",
+    "limitations": "No identified numerical physiological spindle gain. Unknown probe-specific effects may be unbounded; nonlinear saturation and distinct motor pools violate factorization."
+  },
+  "control_axes": {
+    "measurability": "direct EMG and single afferent recording in different studies",
+    "modulation": "supported for M1",
+    "causal_effect": "training package supported longitudinally; no sham in S1",
+    "selectivity": "M2 and Hmax null, no equivalence",
+    "bidirectionality": "two reported individuals succeed in both M1 directions; not simultaneous independent pathways",
+    "feedback_free_retention": "within trained setting only; control block no target feedback but other feedback",
+    "generalization": "not demonstrated",
+    "full_admin_access": "not established"
+  },
+  "red_team": [
+    "No pooling across study populations or units",
+    "Outcome-selected means not intention-to-treat",
+    "M1 and H measured in differing postures; apparent differential gain not causal",
+    "Fixed block order and shared arousal",
+    "Publication bias unquantified",
+    "M-wave motor proxy cannot rule out afferent changes",
+    "Clinical research only; no self-intervention instructions"
+  ],
+  "negative_null_findings": [
+    "M2 change nonsignificant in both responder groups; Hmax/Mmax and background EMG changes nonsignificant, not equivalence",
+    "Three up-training exposures did not meet response criterion",
+    "No matched raw human data or independently calibrated D, A",
+    "S1 participant counts inconsistent if all reported overlap included; no invented unique n",
+    "No new independent long-term operant replication"
+  ],
+  "next_frontier": "F06n",
+  "next_question": "Can direct human spindle afferent recordings during preparation without movement, with matched kinematics and agonist/antagonist EMG, establish a sensory-gain command independent of motor execution? Prioritize microneurography, preparatory attention and negative controls; seek actual open individual data and independent cohorts rather than more H-reflex summaries.",
+  "decisions": [
+    "Use five nonduplicate primary sources, distinguish training from physiological perturbation",
+    "Move from H-reflex outputs to direct sensory afferent recordings next",
+    "Use multiplicative local model and synthetic bounds, not biological parameter estimates"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_modified": false
+  }
+}
