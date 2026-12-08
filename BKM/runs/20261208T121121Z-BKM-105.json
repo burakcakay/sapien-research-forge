@@ -1,0 +1,548 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-105",
+  "scheduled_slot_utc": "2026-12-08T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261208T111121Z-BKM-104.json",
+    "last_commit": "4bff1b9873ccb88fe84029b86733927819b83da2",
+    "checkpoint_blob": "7c95a2b50e5a995be4aebd4d23e7dafe470aa407"
+  },
+  "frontier": "F06o",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Ribot, Roll & Vedel",
+      "date": "1986-06",
+      "doi": "10.1113/jphysiol.1986.sp016115",
+      "pmid": "3795058",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1182757/",
+      "access": "PMC abstract and Wiley abstract; body scanned, not analyzed",
+      "n": null,
+      "n_units": 12,
+      "comparator": "skeletomotor versus putative fusimotor fibers; task and spontaneous activity",
+      "measurement": "single efferent discharge, EMG, tendon tension",
+      "unit": "fiber count; discharge rate numerical values not extracted",
+      "effect": {
+        "skeletomotor": 6,
+        "putative_fusimotor": 6,
+        "reported_voluntary_cessation": true,
+        "rate_delta": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "functional rather than anatomical fiber identification",
+        "number of people and successful command trials not extracted",
+        "arousal and motor coactivation",
+        "no verified independent static/dynamic gamma commands",
+        "no sham or training retention"
+      ],
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    },
+    {
+      "id": "S2",
+      "citation": "Day et al.",
+      "date": "2017-01-11",
+      "doi": "10.1152/jn.00374.2016",
+      "pmid": "28077660",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5376612/",
+      "access": "PMC HTML methods/results",
+      "n": 5,
+      "n_units": 15,
+      "comparator": "within-unit passive ankle rotation frequency/amplitude conditions; no intent manipulation",
+      "measurement": "spindle firing, ultrasound fascicle length, surface EMG",
+      "unit": "impulses/s, mm, mm/s, Hz",
+      "effect": {
+        "mean_sinusoidal_fit_R2": {
+          "firing": 0.46,
+          "length": 0.95,
+          "velocity": 0.94
+        },
+        "representative_trial": {
+          "firing_amplitude_imp_s": 7.7,
+          "length_amplitude_mm": 0.48,
+          "velocity_amplitude_mm_s": 0.55,
+          "peak_correlation": 0.94,
+          "phase_shift_s": 0.45
+        },
+        "sensitivity": "higher at small amplitudes"
+      },
+      "uncertainty": {
+        "representative_trial": "cycle means ± SE plotted; numeric SE not extracted",
+        "population_CI": null
+      },
+      "confounders": [
+        "units nested in five people",
+        "no unit tested all conditions",
+        "one tracked fascicle is not intrafusal strain",
+        "sinusoidal fits and phase correlation do not prove causal gain",
+        "passive setting only"
+      ],
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    },
+    {
+      "id": "S3",
+      "citation": "Beim, Oxenham & Wojtczak",
+      "date": "2018-11-20",
+      "doi": "10.1121/1.5079311",
+      "pmid": "30522315",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6246073/",
+      "access": "PMC HTML methods/results",
+      "n": 30,
+      "comparator": "within-person low/high auditory versus visual attention; two cohorts of 15",
+      "measurement": "SFOAE magnitude",
+      "unit": "dB",
+      "effect": {
+        "original_mean_dB": 5.4,
+        "pooled_mean_dB": 2.48,
+        "individual_significant": [
+          9,
+          3
+        ],
+        "individual_denominators": [
+          15,
+          15
+        ],
+        "original_attention_F": 9.37,
+        "df": [
+          2,
+          28
+        ],
+        "p": 0.001,
+        "replication": "no significant group effect",
+        "frequency_specific_AL_AH": "not significant"
+      },
+      "uncertainty": {
+        "posterior_95_HDI": "reported graph, numeric endpoints not extracted"
+      },
+      "confounders": [
+        "different recording instruments and unmatched recruitment cohorts",
+        "interindividual heterogeneity",
+        "proxy for cochlear gain, not MOC firing",
+        "individual bootstrap significance not a learning prevalence"
+      ],
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    },
+    {
+      "id": "S4",
+      "citation": "Beim, Oxenham & Wojtczak",
+      "date": "2019-08-29",
+      "doi": "10.1121/1.5123391",
+      "pmid": "31472524",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6715442/",
+      "access": "PMC HTML methods/results",
+      "n": 45,
+      "comparator": "within-person counterbalanced auditory/visual attention; experiment 2 with and without acoustic reflex elicitor",
+      "measurement": "SFOAE magnitude and phase, behavior, ear-canal noise",
+      "unit": "dB, F statistic",
+      "effect": {
+        "exp1_n": 30,
+        "exp1_attention": {
+          "F": 0.361,
+          "df": [
+            2,
+            58
+          ],
+          "p": 0.699
+        },
+        "exp2_n": 15,
+        "exp2_elicitor": {
+          "F": 35.1,
+          "df": [
+            1,
+            14
+          ],
+          "p_upper": 0.001
+        },
+        "exp2_attention": {
+          "F": 2.17,
+          "df": [
+            2,
+            28
+          ],
+          "p": 0.133
+        },
+        "exp2_interaction": {
+          "F": 1.4,
+          "df": [
+            2,
+            28
+          ],
+          "p": 0.263
+        }
+      },
+      "uncertainty": {
+        "numeric_CI": null
+      },
+      "confounders": [
+        "same lab as S3; not independent laboratory replication",
+        "screening on emission SNR",
+        "noise below 250 Hz not captured in noise analysis",
+        "elicitor can affect cochlear suppression by multiple pathways",
+        "null not equivalence"
+      ],
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    },
+    {
+      "id": "S5",
+      "citation": "Francis, Zhao & Guinan",
+      "date": "2018-09-13",
+      "doi": "10.3389/fnsys.2018.00042",
+      "pmid": "30271329",
+      "url": "https://www.frontiersin.org/journals/systems-neuroscience/articles/10.3389/fnsys.2018.00042/full",
+      "access": "publisher HTML methods/results; PMC browser challenge",
+      "n": 8,
+      "comparator": "within-person active discrimination vs passive listening; time-course changes within trials",
+      "measurement": "contralateral ear-canal noise, spontaneous OAEs, rejected noise spans",
+      "unit": "percent change, fraction",
+      "effect": {
+        "mean_active_minus_passive_noise_decrease_percent": 1.04,
+        "range_percent": [
+          -0.03,
+          2.5
+        ],
+        "seven_of_eight_more_decrease": true,
+        "spontaneous_OAE_subjects": 2,
+        "mean_active_rejected_fraction_decrease": 0.107
+      },
+      "uncertainty": {
+        "range_not_CI": true,
+        "CI": null
+      },
+      "confounders": [
+        "passive always first",
+        "probe refitting and stimulus differences across sessions",
+        "motion source inferred from noise time course rather than directly instrumented",
+        "small sample",
+        "two subjects had spontaneous emissions potentially affected by MOC"
+      ],
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    },
+    {
+      "id": "S6",
+      "citation": "Steinebach & Reichenbach",
+      "date": "2026-03-02",
+      "doi": "10.3389/fnins.2026.1756386",
+      "pmid": "41847227",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12989502/",
+      "access": "PMC HTML methods/results",
+      "n": 38,
+      "n_enrolled": 40,
+      "comparator": "within-person attention to female voice, male voice or visual text with concurrent stimuli; out-of-ear control",
+      "measurement": "speech-derived DPOAE complex-correlation amplitude and peak delay",
+      "unit": "dB, amplitude ratio, ms",
+      "effect": {
+        "female_resolved_attend_female_vs_male": {
+          "dB": -2.2,
+          "ratio_rounded": 0.8,
+          "p": 0.0003
+        },
+        "female_resolved_attend_female_vs_visual": {
+          "dB": -2.6,
+          "ratio_rounded": 0.7,
+          "p": 0.0003
+        },
+        "female_unresolved": "null across conditions",
+        "male_unresolved_attend_male_vs_female": {
+          "dB": 3.8,
+          "ratio_rounded": 1.5,
+          "p": 7e-7
+        },
+        "male_resolved": "excluded because low signal quality",
+        "peak_delay": "no significant attention differences"
+      },
+      "uncertainty": {
+        "numeric_CI": null
+      },
+      "confounders": [
+        "opposite-ear speech and derived emissions",
+        "male resolved channel excluded, preventing symmetric feature analysis",
+        "attention-dependent gaze/movement and muscle transfer not independently calibrated",
+        "OAE is a nonlinear proxy, not direct efferent activity",
+        "no arbitrary voluntary gain control or feedback-free retention"
+      ],
+      "public_code": "https://github.com/janna-stb/dpoae_attention_study.git",
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "E105-1",
+      "sources": [
+        "S1",
+        "S2"
+      ],
+      "finding": "Rare reported direct efferent recordings support possible fusimotor access, but not anatomically verified independent static/dynamic commands; paired ultrasound and afferent recordings support mechanical calibration without testing intent."
+    },
+    {
+      "id": "E105-2",
+      "sources": [
+        "S3",
+        "S4",
+        "S5",
+        "S6"
+      ],
+      "finding": "Auditory peripheral proxy modulates under some attention conditions, but replication nulls and ear-canal motion effects constrain interpretation. In S4 the external acoustic elicitor significantly changed SFOAE while attention did not: actuator responsiveness is not evidence of voluntary access."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Wiley",
+      "Frontiers"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "public_code_repository": "https://github.com/janna-stb/dpoae_attention_study",
+    "code_access": "web failed; GitHub README did not return readable content",
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_primary_reports": 6,
+    "cohort_overlap": "S3/S4 same lab; overlap not verified; no independent long-term learning replication",
+    "previous_run_read": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/task"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "g",
+        "type": "fusimotor state"
+      },
+      {
+        "id": "m",
+        "type": "fascicle mechanics/history"
+      },
+      {
+        "id": "ia",
+        "type": "afferent rate"
+      },
+      {
+        "id": "c",
+        "type": "MOC/cochlear amplifier state"
+      },
+      {
+        "id": "a",
+        "type": "acoustic elicitor"
+      },
+      {
+        "id": "n",
+        "type": "ear-canal movement/noise"
+      },
+      {
+        "id": "o",
+        "type": "measured OAE"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "g",
+        "sign": "context dependent",
+        "evidence": "S1 functional classification",
+        "conditions": "historical small human experiment"
+      },
+      {
+        "from": "m",
+        "to": "ia",
+        "sign": "state dependent",
+        "evidence": "S2",
+        "conditions": "passive movements"
+      },
+      {
+        "from": "g",
+        "to": "ia",
+        "sign": "state dependent",
+        "evidence": "S1 and previous BKM-104 indirect evidence",
+        "conditions": "not independently calibrated here"
+      },
+      {
+        "from": "u",
+        "to": "c",
+        "sign": "uncertain",
+        "evidence": "S3,S4,S6 mixed",
+        "conditions": "OAE proxy only"
+      },
+      {
+        "from": "a",
+        "to": "o",
+        "sign": "negative",
+        "evidence": "S4 exp2",
+        "conditions": "external stimulus, pathway not isolated"
+      },
+      {
+        "from": "u",
+        "to": "n",
+        "sign": "negative or variable",
+        "evidence": "S5",
+        "conditions": "task engagement, inferred motion"
+      },
+      {
+        "from": "n",
+        "to": "o",
+        "sign": "variable",
+        "evidence": "S5",
+        "conditions": "measurement contamination, estimator dependent"
+      },
+      {
+        "from": "c",
+        "to": "o",
+        "sign": "context dependent",
+        "evidence": "S4,S6",
+        "conditions": "nonlinear proxy"
+      }
+    ]
+  },
+  "model": {
+    "x": "latent physiological, mechanical and observation states",
+    "u": "vector of independently varied command signals, not assumed arbitrary",
+    "v": "feedback inputs",
+    "w": "mechanical history, acoustic elicitors, arousal, motion and disturbances",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local stable time-invariant linearization dx/dt=Ax+Bu+Ev+Dw",
+    "measurement": "y=H(x)+epsilon; local y=Cx+Ju+Nv+Mw+epsilon",
+    "caveat": "model only, no physiological parameter fit"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0106",
+    "type": "conditional frequency-domain bottleneck certificate with finite-time counterexample; standard LTI rank and singular-value perturbation application",
+    "assumptions": [
+      "local stable LTI at matched state/history and command frequency; independent randomized command inputs, fixed external feedback or included in model",
+      "all command effects pass through a single scalar signal z (not necessarily a one-state dynamical system); no bypass or unmodeled input-correlated nuisance",
+      "calibrated input/output transfer estimate with spectral-norm error at most delta"
+    ],
+    "derivation": "In Laplace/Fourier domain z=A(s)u with A a 1x2 row; y=B(s)z with B a 2x1 column, so G(s)=B(s)A(s), rank G(iw)<=1 at every common frequency. However sampling step responses at one time after different inputs integrates different kernels, which need not preserve rank. Explicit scalar bottleneck: dot a=-a+u2, z=u1+a, dot b=-b+z, y=(z,b). G(s)=[[1,1/(s+1)],[1/(s+1),1/(s+1)^2]], det identically zero; unit step columns at T give [[1,1-exp(-T)],[1-exp(-T),1-(1+T)exp(-T)]], determinant (1-T)exp(-T)-exp(-2T), at T=1 equals -exp(-2). By singular-value perturbation, sigma2(Ghat)>delta rejects all rank<=1 transfers in the norm ball (distance to rank one equals sigma2 by Eckart-Young).",
+    "computation": {
+      "language": "JavaScript",
+      "executed": true,
+      "code": "const T=1,q=1-Math.exp(-T),d=1-(1+T)*Math.exp(-T);const step=[[1,q],[q,d]],det=d-q*q;const mul=([a,b],[c,d])=>[a*c-b*d,a*d+b*c];const sub=([a,b],[c,d])=>[a-c,b-d];const inv=([a,b])=>[a/(a*a+b*b),-b/(a*a+b*b)];const checks=[0,.1,1,10,100].map(w=>{const a=inv([1,w]),G=[[ [1,0],a],[a,mul(a,a)]];return {w,det:sub(mul(G[0][0],G[1][1]),mul(G[0][1],G[1][0]))}});const eta=(F,a,b)=>F*a/(F*a+b);const eta2=[eta(9.37,2,28),eta(.361,2,58),eta(35.1,1,14),eta(2.17,2,28),eta(1.4,2,28)];console.log({step,det,checks,eta2});",
+      "output": {
+        "step": [
+          [
+            1,
+            0.6321205588285577
+          ],
+          [
+            0.6321205588285577,
+            0.26424111765711533
+          ]
+        ],
+        "det": -0.1353352832366127,
+        "checks": [
+          {
+            "w": 0,
+            "det": [
+              0,
+              0
+            ]
+          },
+          {
+            "w": 0.1,
+            "det": [
+              0,
+              0
+            ]
+          },
+          {
+            "w": 1,
+            "det": [
+              0,
+              0
+            ]
+          },
+          {
+            "w": 10,
+            "det": [
+              0,
+              0
+            ]
+          },
+          {
+            "w": 100,
+            "det": [
+              0,
+              0
+            ]
+          }
+        ],
+        "eta2": [
+          0.40094137783483097,
+          0.01229522155239944,
+          0.714867617107943,
+          0.13419913419913418,
+          0.0909090909090909
+        ]
+      },
+      "eta2_labels": [
+        "S3 original attention",
+        "S4 exp1 attention",
+        "S4 exp2 external elicitor",
+        "S4 exp2 attention",
+        "S4 exp2 interaction"
+      ],
+      "eta2_formula": "F*df1/(F*df1+df2); different terms and samples not directly comparable as causal pathway fractions",
+      "synthetic": true,
+      "raw_human_analysis": false
+    },
+    "falsification": "A replicated same-frequency sigma2 exceeding a pre-specified calibrated total error bound rejects the scalar bottleneck within the LTI/measurement assumptions; failure to exceed does not prove scalar mechanism. If state/history not fixed, nonlinearities, time-varying gain or parallel paths can also give rank two.",
+    "limits": "No empirical transfer matrix estimated; mathematical rank concerns independent signal channels at a frequency, not number of biological cells, anatomical gamma types, arbitrary reachability or consciousness. No novelty claim for rank theorem."
+  },
+  "control_axes": {
+    "measurement": "direct afferent and historical functionally identified efferent recordings; OAE proxy",
+    "modulation": "task dependent mixed auditory evidence; passive mechanics directly measured",
+    "causal": "external elicitor and task contrasts; pathway-specific voluntary effects unisolated",
+    "selective": "speech-derived feature-specific proxy evidence; no independently calibrated local two-command Jacobian",
+    "bidirectional": "not established for independently commanded channels",
+    "retention_without_feedback": "not evaluated",
+    "generalization": "null replication and task-specific effects limit generalization"
+  },
+  "red_team": [
+    "S1 report is not a proven gamma cell identity; no static/dynamic independent command data",
+    "S2 clustering and passive-only calibration",
+    "S3 same-lab replication failure; do not pool significance counts as learning prevalence",
+    "S4 positive control is an external elicitor, not voluntary; nonsignificant attention not equivalence",
+    "S5 motion mechanism plausible but not direct motion measurement",
+    "S6 DPOAE nonlinear and one channel excluded; task-specific effects not anatomical pathway isolation",
+    "publication bias not quantified; sources selected mechanistically, not systematic review",
+    "common arousal, gaze, movement, mechanical state, history and instrument transfer must be bounded independently",
+    "only supervised research designs, no risky self-experiment"
+  ],
+  "negative_null_findings": [
+    "No empirical independent static/dynamic command Jacobian or direct gamma calibration obtained",
+    "S3 second cohort null; S4 45 listeners no systematic attention effect, despite external elicitor positive control",
+    "S6 female unresolved null and male resolved unavailable",
+    "No raw human data analyzed; public code access unsuccessful",
+    "No new independent learning/retention replication"
+  ],
+  "next_frontier": "F06p",
+  "next_question": "Can published simultaneous OAE, auditory brainstem and cortical readouts with a calibrated acoustic positive control distinguish peripheral efferent access from central attention and movement artifact? Seek independent lab replication and directly accessible data; if no paired dataset, audit a different efferent sensory modality rather than repeat cochlear summaries.",
+  "decisions": [
+    "Close F06o as unresolved; pivot cross-modally to auditory efferent sensory gain because calibrated paired static/dynamic gamma data absent",
+    "Use frequency-domain bottleneck instead of additional static toy determinant; compute aggregate published F-derived effects, not a pooled meta-analysis",
+    "Record missing CIs as null"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_modified": false
+  }
+}
