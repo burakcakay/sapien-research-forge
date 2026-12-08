@@ -1,0 +1,446 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-098",
+  "scheduled_slot_utc": "2026-12-08T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-097",
+    "last_path": "BKM/runs/20261208T041121Z-BKM-097.json",
+    "last_commit": "e2395cf8c8fc25caf1cfd0ff2a6dc2edf5d6dc6a",
+    "checkpoint_blob": "956c68ce06706d5755f97134092ba4bbedadc0f2"
+  },
+  "frontier": "F06h",
+  "source_ledger": [
+    {
+      "id": "Keenan2004",
+      "doi": "10.1152/ajpendo.00167.2004",
+      "pmid": "15186998",
+      "date": "2004-06-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15186998/",
+      "publisher_url": "https://journals.physiology.org/doi/full/10.1152/ajpendo.00167.2004",
+      "access": "PubMed abstract and indexed publisher excerpts; direct publisher open failed",
+      "type": "observational human serial sampling and model fitting",
+      "species": "human",
+      "n": 32,
+      "control_group": null,
+      "measurement": "paired plasma ACTH and cortisol every 10 min for 24 h; estimated secretion, binding and disappearance",
+      "unit": "min; nmol/L/min; ng/L",
+      "effect_size": {
+        "total_cortisol_half_life": 49,
+        "free_elimination_half_life": 4.1,
+        "ACTH_half_life": 20,
+        "within_subject_feedforward_CV_percent": {
+          "efficacy": 140,
+          "potency": 38,
+          "sensitivity": 56
+        }
+      },
+      "uncertainty": {
+        "type": "SE",
+        "total_half_life": 2.4,
+        "free_elimination_half_life": 0.3,
+        "ACTH_half_life": 1.3
+      },
+      "confounders": [
+        "model dependent pulse timing, binding and biexponential assumptions",
+        "circadian variation",
+        "no randomized intent",
+        "10-min samples versus shorter fitted free half-life"
+      ],
+      "finding": "Endogenous ACTH-to-cortisol coupling varies within people; fitted free and total kinetics differ."
+    },
+    {
+      "id": "Jung2014",
+      "doi": "10.1186/1472-6823-14-91",
+      "pmid": "25425285",
+      "date": "2014-11-26",
+      "url": "https://link.springer.com/article/10.1186/1472-6823-14-91",
+      "access": "publisher HTML methods/results",
+      "type": "clinical pharmacokinetic study with within-person baseline and partial crossover",
+      "species": "human",
+      "n": 12,
+      "control_group": "same 12 endogenous baseline; 8 in each pharmacological condition, four overlap; saliva oral analysis excludes two",
+      "measurement": "plasma total cortisol every 30 min; saliva and urine hourly; calculated free plasma cortisol; immunoassay",
+      "unit": "nmol/L; L/h; Pearson r",
+      "effect_size": {
+        "endogenous_plasma_saliva_r": 0.62,
+        "r_after_one_outlier_removed": 0.73,
+        "oral_r": 0.83,
+        "iv_r": 0.94,
+        "oral_saliva_excluded_n": 2,
+        "oral_saliva_outliers_nmol_L": [
+          596,
+          2385
+        ],
+        "other_six_peak_range_nmol_L": [
+          58,
+          164
+        ],
+        "clearance_iv": 20,
+        "clearance_oral": 11
+      },
+      "uncertainty": {
+        "correlation_p": "<0.0001",
+        "clearance_SE_iv": 3,
+        "clearance_SE_oral": 2,
+        "clearance_comparison_p": 0.013
+      },
+      "confounders": [
+        "oral contamination",
+        "nonlinear binding and dose/route confounding",
+        "repeated samples and pooled correlations",
+        "detection limit substitution",
+        "free cortisol calculated rather than directly measured"
+      ],
+      "finding": "High correlations under exogenous exposure coexist with nonlinear mapping and contaminated saliva measurements; cannot identify physiological sensor pole."
+    },
+    {
+      "id": "Debono2016",
+      "doi": "10.1210/jc.2015-3694",
+      "pmid": "26812690",
+      "date": "2016-01-26",
+      "url": "https://academic.oup.com/jcem/article-abstract/101/4/1469/2804519",
+      "archive_url": "https://eprints.whiterose.ac.uk/id/eprint/101559/",
+      "access": "publisher abstract and university repository metadata; raw data not obtained",
+      "type": "prospective clinical crossover",
+      "species": "human",
+      "n": 14,
+      "control_group": "same men under physiological rhythm versus pharmacological exposure; no intent intervention",
+      "measurement": "paired serum/saliva cortisol and cortisone, free cortisol, albumin, CBG",
+      "unit": "nmol/L; correlation coefficient",
+      "effect_size": {
+        "salivary_cortisol_nondetection_serum_threshold_summary": 74,
+        "physiological_salivary_cortisone_serum_correlation": 0.91,
+        "exposure_correlation": 0.91,
+        "mixed_model_variation_explained": 0.94
+      },
+      "uncertainty": {
+        "threshold_SD": 29,
+        "physiological_correlation_CI95": [
+          0.89,
+          0.93
+        ],
+        "exposure_correlation_CI95": [
+          0.89,
+          0.92
+        ],
+        "p": "<0.001"
+      },
+      "confounders": [
+        "male-only small sample",
+        "serial dependence and shared circadian trend",
+        "oral contamination",
+        "no independently validated dynamic transfer or intent manipulation"
+      ],
+      "finding": "Salivary cortisone is a promising complementary readout, but correlation is not a dynamic transfer calibration."
+    }
+  ],
+  "new_evidence": {
+    "new_unique_dois": 3,
+    "new_unique_pmids": 3,
+    "independent_reports": 3,
+    "participant_overlap_across_reports": "not established; different teams/locations, no claim of independent intervention replication",
+    "independent_voluntary_control_replications": 0,
+    "primary_findings": [
+      "ACTH input is not secretion flux; inferred response gain varies over pulses.",
+      "Saliva cortisol can be contaminated and censored; cortisone is a useful complementary marker, not a proof of rate identity."
+    ]
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "APS indexed publisher",
+      "Springer Nature HTML",
+      "Oxford Academic abstract",
+      "White Rose university repository metadata"
+    ],
+    "raw_human_time_series": false,
+    "reason": "Search did not identify unrestricted matched plasma/ACTH/saliva machine-readable individual data with held-out condition; individual curves in Jung publication located but not digitized or linked to paired IDs.",
+    "next_data_priority": "Switch domain to direct calibrated physiological signals rather than repeat cortisol search."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "A",
+        "type": "ACTH_concentration"
+      },
+      {
+        "id": "S",
+        "type": "cortisol_secretion_flux"
+      },
+      {
+        "id": "X",
+        "type": "circulating_cortisol"
+      },
+      {
+        "id": "E",
+        "type": "elimination"
+      },
+      {
+        "id": "B",
+        "type": "binding_exchange"
+      },
+      {
+        "id": "Z",
+        "type": "saliva_cortisol"
+      },
+      {
+        "id": "C",
+        "type": "saliva_cortisone"
+      },
+      {
+        "id": "Y",
+        "type": "assay_output"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "A",
+        "sign": "unknown",
+        "evidence": "hypothesis only"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "model only"
+      },
+      {
+        "from": "w",
+        "to": "A",
+        "sign": "context dependent",
+        "evidence": "model disturbance"
+      },
+      {
+        "from": "A",
+        "to": "S",
+        "sign": "+",
+        "evidence": "Keenan2004",
+        "conditions": "time-varying gain, model-based"
+      },
+      {
+        "from": "S",
+        "to": "X",
+        "sign": "+",
+        "evidence": "mass balance model"
+      },
+      {
+        "from": "E",
+        "to": "X",
+        "sign": "-",
+        "evidence": "mass balance model"
+      },
+      {
+        "from": "X",
+        "to": "A",
+        "sign": "-",
+        "evidence": "physiological feedback assumption; not estimated here"
+      },
+      {
+        "from": "B",
+        "to": "X",
+        "sign": "context dependent",
+        "evidence": "Keenan2004",
+        "conditions": "free/bound exchange"
+      },
+      {
+        "from": "X",
+        "to": "Z",
+        "sign": "+",
+        "evidence": "Jung2014",
+        "conditions": "nonlinear, contamination and censoring"
+      },
+      {
+        "from": "X",
+        "to": "C",
+        "sign": "+",
+        "evidence": "Debono2016",
+        "conditions": "association, not dynamic calibration"
+      },
+      {
+        "from": "Z",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "Jung2014",
+        "conditions": "assay detection limits"
+      },
+      {
+        "from": "C",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "Debono2016",
+        "conditions": "separate assay channel"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(A,X,Z,C,B,...) ; reduced scalar X>0 is absolute concentration, not signed baseline deviation",
+    "input": "u voluntary, v external feedback, w disturbances",
+    "dynamics": "dX/dt=S(A,u,v,w,t;theta)-lambda X; other state dynamics unspecified; dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; direct plasma proxy calibrated for reduced X; salivary assay may include censoring and contamination"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0099",
+    "type": "analytic sharp set identification for scalar nonnegative bounded source; standard variation of constants applied to BKM; no originality claim",
+    "assumptions": [
+      "absolute positive concentration X at exact sampled endpoints",
+      "constant lambda>=0 and scalar first-order elimination",
+      "independent interval-wise measurable input S(t) with calibrated pointwise 0<=L_j<=S(t)<=U_j",
+      "no constraints linking secretion across intervals; no volume or hidden exchange dynamics"
+    ],
+    "derivation": "For duration d>0 define phi=(1-exp(-lambda*d))/lambda, phi(0)=d. Variation of constants gives Xnext in [Xstart exp(-lambda*d)+L*phi, Xstart exp(-lambda*d)+U*phi]. Necessary by nonnegative kernel, sufficient because any endpoint between extremes is realized by constant S=(Xnext-Xstart exp(-lambda*d))/phi. Each endpoint function is strictly decreasing in lambda for positive Xstart and nonnegative fixed S (integral representation). Hence each admissible set is an interval or empty, intersection is sharp. With L=0 and no finite upper bound, lambda>=max(0,max_j ln(Xj/Xj+1)/d_j) is necessary and sufficient; arbitrarily large lambda is feasible with compensating positive secretion. Continuous exact trajectory similarly permits S_lambda=Xdot+lambda X, provided bounds hold; ACTH measured without gain bounds does not solve this. Finite U gives upper root for each interval if feasible. If lower/upper roots do not exist, check inequalities at lambda=0 and infinity; do not assume feasibility. Example code restricted to descending positive endpoints and L=0, not general solver.",
+    "falsification": "Independent calibrated secretion bounds and plasma endpoints yielding empty intersection reject scalar model or calibration; held-out interval must intersect prior set. Independent measured lambda outside computed interval falsifies joint assumptions. No self-experiment instructions.",
+    "code": "function solve(){\nconst x=[100,80,70,50],dt=[10,10,10],L=[0,0,0],U=[5,5,5];\nconst pred=(a,s,d,k)=>a*Math.exp(-k*d)+s*(k===0?d:-Math.expm1(-k*d)/k);\nconst root=(a,b,s,d)=>{if(pred(a,s,d,0)<b)return null;let lo=0,hi=1;while(pred(a,s,d,hi)>b)hi*=2;for(let j=0;j<80;j++){let m=(lo+hi)/2;if(pred(a,s,d,m)>b)lo=m;else hi=m;}return (lo+hi)/2;};\nconst intervals=dt.map((d,j)=>[Math.max(0,Math.log(x[j]/x[j+1])/d),root(x[j],x[j+1],U[j],d)]);\nconst lo=Math.max(...intervals.map(a=>a[0])),hi=Math.min(...intervals.map(a=>a[1]));\nconst witnesses=[lo,(lo+hi)/2,hi,.2].map(k=>{const s=dt.map((d,j)=>(x[j+1]-x[j]*Math.exp(-k*d))*k/(-Math.expm1(-k*d)));return {k,s,max_endpoint_error:Math.max(...dt.map((d,j)=>Math.abs(pred(x[j],s[j],d,k)-x[j+1]))),bounded:s.every(v=>v>=-1e-10&&v<=5+1e-10)}});\nreturn {x,dt,L,U,intervals,intersection:[lo,hi],half_life_min_range:[Math.log(2)/hi,Math.log(2)/lo],witnesses,unbounded_upper_without_U:true,keenan:{total_to_free_elimination_half_life_ratio:49/4.1},jung:{excluded_fraction:2/8,correlation_difference_after_outlier_removal:.73-.62}}}",
+    "output": {
+      "x": [
+        100,
+        80,
+        70,
+        50
+      ],
+      "dt": [
+        10,
+        10,
+        10
+      ],
+      "L": [
+        0,
+        0,
+        0
+      ],
+      "U": [
+        5,
+        5,
+        5
+      ],
+      "intervals": [
+        [
+          0.022314355131420976,
+          0.07891936253102286
+        ],
+        [
+          0.013353139262452258,
+          0.08071615933425672
+        ],
+        [
+          0.03364722366212129,
+          0.12061293119331837
+        ]
+      ],
+      "intersection": [
+        0.03364722366212129,
+        0.07891936253102286
+      ],
+      "half_life_min_range": [
+        8.782979972595092,
+        20.60042717106145
+      ],
+      "witnesses": [
+        {
+          "k": 0.03364722366212129,
+          "s": [
+            1.0094167098636384,
+            1.5141250647954576,
+            0
+          ],
+          "max_endpoint_error": 0,
+          "bounded": true
+        },
+        {
+          "k": 0.056283293096572075,
+          "s": [
+            3.0129762251315007,
+            3.1949869054629128,
+            1.3244774322343384
+          ],
+          "max_endpoint_error": 0,
+          "bounded": true
+        },
+        {
+          "k": 0.07891936253102286,
+          "s": [
+            4.999999999999998,
+            4.867580875930685,
+            2.632419124069312
+          ],
+          "max_endpoint_error": 0,
+          "bounded": true
+        },
+        {
+          "k": 0.2,
+          "s": [
+            15.373929429001336,
+            13.686964714500668,
+            9.373929429001336
+          ],
+          "max_endpoint_error": 7.105427357601002e-15,
+          "bounded": false
+        }
+      ],
+      "unbounded_upper_without_U": true,
+      "keenan": {
+        "total_to_free_elimination_half_life_ratio": 11.951219512195124
+      },
+      "jung": {
+        "excluded_fraction": 0.25,
+        "correlation_difference_after_outlier_removal": 0.10999999999999999
+      }
+    },
+    "empirical_status": "synthetic endpoint example, arithmetic from published summary only; no human rate estimated"
+  },
+  "control_axes": {
+    "measurability": "plasma and saliva distinct assays; partial",
+    "modulation": "not tested for intent",
+    "causal_effect": "pharmacological and endogenous studies, not voluntary effect",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "input bounds cannot be inferred from ACTH correlation or population averages alone",
+    "absolute concentration positivity excludes baseline-subtracted states",
+    "measurement noise and latent binding would widen or invalidate interval; exact endpoints assumed",
+    "sample overlap across reports not formally audited",
+    "clinical pharmacological data are not evidence of voluntary control",
+    "outlier exclusions and repeated-sample correlation may exaggerate performance",
+    "publication bias and common arousal/circadian drive unresolved",
+    "no clinical or risky self-experiment"
+  ],
+  "negative_null_findings": [
+    "no unrestricted matched raw data processed",
+    "no calibrated observation pole or secretion bound",
+    "no new retained selective or bidirectional voluntary control",
+    "higher correlation does not prove accurate dynamics; low saliva cortisol may be undetectable"
+  ],
+  "next_frontier": "F06i",
+  "next_question": "Pivot to noninvasive pupillometry with independent luminance and gaze/accommodation calibration and separate direct light reflex dynamics: can externally calibrated perturbation-response identify voluntary input versus sensory pathway change? Seek open trial-level pupil traces and a negative control; avoid repetition of cortisol-only fitting.",
+  "decisions": [
+    "selected three distinct reports after DOI/PMID dedup",
+    "used absolute scalar mass balance with bounded source as new conditional certificate, not a cortisol kinetic fit",
+    "pivot domain due to unresolved data bottleneck"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261208T051121Z-BKM-098.json",
+      "BKM/checkpoint.json"
+    ],
+    "no_main_merge_release": true
+  }
+}
