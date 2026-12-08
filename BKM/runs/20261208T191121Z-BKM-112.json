@@ -1,0 +1,373 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-112",
+  "scheduled_slot_utc": "2026-12-08T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-111",
+    "last_path": "BKM/runs/20261208T181121Z-BKM-111.json",
+    "last_commit": "e6f51863c509a2f43dcef4d23f47653e108d43ca",
+    "checkpoint_blob_sha": "eadabe5453506f8aeeac14200e2f8162b4d39e7d",
+    "bootstrap_blob_sha": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F06v",
+  "source_ledger": [
+    {
+      "doi": "10.1523/JNEUROSCI.2551-20.2021",
+      "pmid": "34035140",
+      "date": "2021-06-30",
+      "citation": "Yau et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8244970/",
+      "type": "controlled_human",
+      "population": "human volunteers",
+      "n": 74,
+      "n_eeg": 57,
+      "comparator": "easy vs ambiguous face morphs, early vs late responders; urgency vs no-urgency models",
+      "measurement": "EEG CPP; model regression coefficient",
+      "unit": "model coefficient, scale as reported",
+      "effect": {
+        "urgency_beta": 43.74,
+        "ci95": [
+          6.17,
+          81.33
+        ],
+        "p": 0.023,
+        "no_urgency_beta": 7.155,
+        "no_urgency_ci95": [
+          -30.07,
+          44.38
+        ],
+        "no_urgency_p": 0.706,
+        "model_mse_Wilcoxon_z": -6.657
+      },
+      "uncertainty": "reported CIs; 17 EEG exclusions",
+      "confounders": [
+        "model fit not causal",
+        "urgency and arousal",
+        "group selection",
+        "boundary adjustments alternative"
+      ],
+      "access": "PMC full text methods/results"
+    },
+    {
+      "doi": "10.1038/s41562-024-01971-z",
+      "pmid": "39242928",
+      "date": "2024-09-06",
+      "citation": "Frömer et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11576515/",
+      "type": "controlled_human_and_reanalysis",
+      "population": "humans",
+      "n": 39,
+      "n_second_study": 39,
+      "comparator": "stimulus-locked versus response-locked EEG; joint regression vs conventional alignment",
+      "measurement": "EEG event-related potentials",
+      "unit": "EEG amplitude",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "9 of 48 excluded in main study",
+        "RT alignment",
+        "model assumptions about fixed event-locked kernels",
+        "four reused studies not new cohorts"
+      ],
+      "access": "indexed methods/results; direct PMC and publisher open blocked",
+      "finding": "Separate stimulus/response signals can mimic accumulation; reanalysis of four prior studies loses conventional response-locked signatures under joint modeling."
+    },
+    {
+      "doi": "10.1038/s41467-024-48342-w",
+      "pmid": "38773117",
+      "date": "2024-05-21",
+      "citation": "Xie et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11109249/",
+      "type": "controlled_human_intracranial_observation",
+      "population": "humans undergoing epilepsy monitoring",
+      "n": 8,
+      "sessions": 13,
+      "comparator": "reversed stimulus-effector mapping, saccade vs button press, evidence terciles",
+      "measurement": "broadband gamma versus modeled decision variable",
+      "unit": "Spearman R",
+      "effect": {
+        "both_effector_selected_electrodes_n": 12,
+        "R_saccade": 0.17,
+        "R_button": -0.15,
+        "p_saccade": 4.3e-13,
+        "p_button": 7.8e-12,
+        "valid_trials_percent": 55.2,
+        "valid_trials_sd": 18.1
+      },
+      "uncertainty": "session dependence and trial pooling; no subject-level CI extracted",
+      "confounders": [
+        "clinical cohort",
+        "electrode selection",
+        "incorrect trials excluded",
+        "confidence/urgency may explain activity",
+        "unmeasured regions"
+      ],
+      "access": "indexed methods/results; direct open blocked",
+      "finding": "Gamma remained graded around choice; not a universal fixed-level readout."
+    },
+    {
+      "doi": "10.1016/j.cogpsych.2020.101321",
+      "pmid": "32592971",
+      "date": "2020-06-24",
+      "citation": "Kohl et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32592971/",
+      "type": "controlled_human",
+      "population": "human",
+      "n": null,
+      "comparator": "nonstationary sensory evidence and probabilistic bias in two experiments",
+      "measurement": "CPP waveform compared to behavioral model",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "model-dependent mapping",
+        "cross-context invariance not established"
+      ],
+      "access": "abstract and publisher preview",
+      "finding": "Behavioral model predictions resembled EEG but single model across tasks remains uncertain."
+    },
+    {
+      "doi": "10.1162/IMAG.a.60",
+      "pmid": "40800858",
+      "date": "2025-06-24",
+      "citation": "O'Connell et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12319789/",
+      "type": "methodological_commentary_simulation",
+      "population": "simulation; no new human cohort",
+      "n": null,
+      "comparator": "known simulated accumulation vs deconvolution",
+      "measurement": "recovery of simulated signal",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "simulation assumptions",
+        "not independent intervention replication"
+      ],
+      "access": "indexed full-text sections and PubMed abstract",
+      "finding": "Fixed event-locking deconvolution can remove genuine variable-duration accumulator signals; disappearance is not proof of artifact."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "primary_reports": 4,
+    "methodological_commentaries": 1,
+    "independent_intervention_replications": 0,
+    "distinct_confirmed_primary_cohorts": null,
+    "summary": "Neural readout alone does not fix decision-coordinate gauge; overlap and urgency introduce competing explanations. Genuine variable-duration accumulation can also be absorbed by event regressors."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Nature indexed HTML",
+      "GitHub public README"
+    ],
+    "verified_readme": "https://github.com/froemero/Common_Neural_Choice_Signals_emerge_artifactually",
+    "data_links": [
+      "https://osf.io/b24dv/",
+      "https://openneuro.org/datasets/ds002734/versions/1.0.2",
+      "https://osf.io/hdxvb/"
+    ],
+    "raw_human_analysis": false,
+    "reason": "README and repository listing verified; no trial-level binaries downloaded or fitted in this run. Xie full recordings conditional on institutional approval."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "evidence_s",
+      "accumulator_x",
+      "urgency_a",
+      "motor_response_R",
+      "stimulus_kernel",
+      "response_kernel",
+      "EEG_y",
+      "arousal_w",
+      "feedback_v"
+    ],
+    "edges": [
+      {
+        "from": "evidence_s",
+        "to": "accumulator_x",
+        "sign": "context-dependent",
+        "evidence": [
+          "Kohl",
+          "Xie"
+        ],
+        "conditions": "model-associated not direct causal calibration"
+      },
+      {
+        "from": "urgency_a",
+        "to": "EEG_y",
+        "sign": "positive conditional",
+        "evidence": [
+          "Yau"
+        ],
+        "conditions": "model fit"
+      },
+      {
+        "from": "stimulus_kernel",
+        "to": "EEG_y",
+        "sign": "mixed",
+        "evidence": [
+          "Frömer"
+        ],
+        "conditions": "temporal superposition"
+      },
+      {
+        "from": "response_kernel",
+        "to": "EEG_y",
+        "sign": "mixed",
+        "evidence": [
+          "Frömer"
+        ],
+        "conditions": "joint regression"
+      },
+      {
+        "from": "accumulator_x",
+        "to": "motor_response_R",
+        "sign": "context-dependent",
+        "evidence": [
+          "Xie"
+        ],
+        "conditions": "association"
+      },
+      {
+        "from": "intent_u",
+        "to": "accumulator_x",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis"
+      },
+      {
+        "from": "arousal_w",
+        "to": "urgency_a",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "potential confound"
+      },
+      {
+        "from": "feedback_v",
+        "to": "intent_u",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "future study"
+      }
+    ]
+  },
+  "model": {
+    "state": [
+      "accumulator x",
+      "urgency a",
+      "event kernels s,r"
+    ],
+    "dynamics": "dx/dt=mu(evidence,u,v,t)-lambda*x+w_x; da/dt=F_a(a,u,v,w;theta); R first passage or externally imposed",
+    "measurement": "y(t)=H(x,a,s,r,R)+epsilon = g*x(t)+s(t)+r(t-R)+epsilon, with optional urgency interaction; g may vary by context",
+    "u": "intent or assigned strategy",
+    "v": "external feedback",
+    "w": "arousal, movement, noise",
+    "limits": "not physiologically fitted; event kernels may depend on task and RT"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0113",
+    "type": "linear_identifiability_and_counterexample_not_novel_general_theorem",
+    "claim": "For fixed finite-support additive stimulus/response kernels, varied RT can restore full column rank and improve held-out waveform recovery. But full rank within a restricted model cannot establish absence of genuine accumulation.",
+    "proof": "With RT fixed, overlapping columns are identical. Two different shifts, full observation, finite support: S+shift_d1 R=0 and S+shift_d2 R=0 imply R equals its nonzero translation, so finite-support R=0 and S=0. Counterexample true integrator from time 0, stopped at R: x_R(t)=min(t,R)=t-max(t-R,0) for t>=0; exactly decomposed into onset ramp and response-locked correction on observed interval. This is distinct from the finite-support toy calibration model and illustrates model misspecification.",
+    "assumptions": [
+      "linear additive fixed kernels for rank theorem",
+      "full observation of shifted supports",
+      "known RT and common kernels",
+      "counterexample constant input integrator stopped at response and held at value"
+    ],
+    "falsification": "For matched R, exogenous signed evidence pulse changes genuine integrator after pulse; fixed event-only model with invariant kernels predicts no pulse-dependent change. Need pulse-specific evoked transient calibration and held-out evidence histories, independent signed readout, selection bias control; does not uniquely identify all mechanisms.",
+    "computation": {
+      "language": "Python/NumPy",
+      "code": "import numpy as np\nL=12; T=28\ns=np.exp(-.5*((np.arange(L)-8)/2)**2); r=.35*np.exp(-.5*((np.arange(L)-6)/1.5)**2); theta=np.r_[s,r]\ndef X(rt):\n t=np.arange(T)[:,None]; k=np.arange(L)[None,:]; return np.c_[t==k,t==k+rt-6].astype(float)\nfor rtset in [[10,10],[10,11],[10,14],[10,18]]:\n rng=np.random.default_rng(20261208); A=np.vstack([X(d) for d in rtset]); sv=np.linalg.svd(A,compute_uv=False); err=[]; params=[]\n for i in range(200):\n  y=A@theta+rng.normal(0,.02,len(A)); fit=np.linalg.lstsq(A,y,rcond=None)[0]; err.append(np.sqrt(np.mean((X(12)@(fit-theta))**2))); params.append(np.sqrt(np.mean((fit-theta)**2)))\n print(rtset,np.linalg.matrix_rank(A),round(sv[0]/sv[-1],5) if sv[-1]>1e-12 else None,np.mean(err),np.mean(params))\nprint('ramp_identity_error', max(abs(min(t,R)-(t-max(t-R,0))) for R in range(1,21) for t in range(28)))",
+      "output": [
+        {
+          "rt": [
+            10,
+            10
+          ],
+          "rank": 16,
+          "condition": null,
+          "heldout_rmse": 0.114346716065067,
+          "parameter_rmse": 0.22099606766891736
+        },
+        {
+          "rt": [
+            10,
+            11
+          ],
+          "rank": 24,
+          "condition": 10.79172,
+          "heldout_rmse": 0.01898176661622418,
+          "parameter_rmse": 0.028304138078052182
+        },
+        {
+          "rt": [
+            10,
+            14
+          ],
+          "rank": 24,
+          "condition": 3.07768,
+          "heldout_rmse": 0.016444046471656492,
+          "parameter_rmse": 0.017804583866406983
+        },
+        {
+          "rt": [
+            10,
+            18
+          ],
+          "rank": 24,
+          "condition": 1.73205,
+          "heldout_rmse": 0.014026336191018611,
+          "parameter_rmse": 0.015274420503330877
+        }
+      ],
+      "ramp_identity_max_error": 0,
+      "identity_checks": 560,
+      "method": "800 fits, 200 paired-seed Gaussian-noise replicates per design, equal 56 observations, held-out RT=12 noiseless target; arbitrary normalized units, not human data. Wider design improves accuracy in this constructed case only."
+    }
+  },
+  "control_axes": {
+    "measurement": "EEG and intracranial gamma measurable",
+    "modulation": "task/evidence associated",
+    "causal_effect": "task effects not independent physiological control",
+    "selective": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "cross-mapping partial; universal calibrated readout not established"
+  },
+  "red_team": [
+    "Observational association and model fit not physiological causal access",
+    "CPP is composite proxy; urgency, confidence, motor activity and arousal confound",
+    "Clinical sample eight, 13 nonindependent sessions",
+    "Publication bias not estimated",
+    "No raw data or held-out human intervention",
+    "Synthetic model recovery tests restricted model, not a general benchmark",
+    "Conditioning on observed RT can introduce collider bias; exogenously assigned timing is preferable",
+    "No clinical or self-experiment guidance"
+  ],
+  "negative_null_findings": [
+    "Frömer overlap alternative and O'Connell countercritique both retained",
+    "No verified raw human model comparison",
+    "No new selective bidirectional retained voluntary control",
+    "No universal signed coordinate calibration"
+  ],
+  "next_frontier": "F06w",
+  "next_question": "Can externally randomized evidence pulses, with motor mapping reversal and matched response timing, discriminate true evidence integration from event-locked mixture and urgency, using held-out trial-level data? Require an independently calibrated signed neural readout; prioritize OpenNeuro ds002734 and OSF b24dv, and model recovery with variable-duration signals.",
+  "decisions": [
+    "Chose event-overlap identification and equal-budget simulation after previous gauge result",
+    "Retain commentary as separate non-primary report",
+    "No personal data"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "other_projects": false
+  }
+}
