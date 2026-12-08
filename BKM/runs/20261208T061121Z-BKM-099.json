@@ -1,0 +1,504 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-099",
+  "scheduled_slot_utc": "2026-12-08T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-098",
+    "last_path": "BKM/runs/20261208T051121Z-BKM-098.json",
+    "last_commit": "fabf918ab5f0988625a15c0c664ce52e9142f5ce",
+    "checkpoint_blob": "2302284cbc17a4562aed279d2f3557c5cbb96931"
+  },
+  "frontier": "F06i",
+  "source_ledger": [
+    {
+      "id": "Binda2013",
+      "doi": "10.1523/JNEUROSCI.3440-12.2013",
+      "pmid": "23365255",
+      "date": "2013-01-30",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23365255/",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6619119/",
+      "access": "PubMed and indexed PMC methods/results; direct PMC open blocked",
+      "type": "controlled within-subject attention experiment",
+      "species": "human",
+      "n": 10,
+      "control_group": "overt fixation and covert attention; experiment 1 n=4",
+      "measurement": "infrared pupil diameter",
+      "unit": "relative contrast ratio",
+      "effect_size": {
+        "covert_to_overt_contrast": 0.37,
+        "t": 4.84
+      },
+      "uncertainty": {
+        "p": "<0.05",
+        "CI": null
+      },
+      "confounders": [
+        "small sample",
+        "three authors among total participants",
+        "attention is indirect",
+        "gaze and accommodation not independently identified"
+      ],
+      "finding": "Covert selection of brightness changes pupil size under the same physical display."
+    },
+    {
+      "id": "Hu2022",
+      "doi": "10.1167/jov.22.7.7",
+      "pmid": "35758900",
+      "date": "2022-06-27",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9248750/",
+      "access": "PMC methods/results",
+      "type": "controlled within-subject factorial experiments",
+      "species": "human",
+      "n": 21,
+      "control_group": "easy/difficult task and bright/dark stimuli; experiments 2 and 3 reuse 19 participants",
+      "measurement": "baseline-dependent pupil diameter contrasts",
+      "unit": "mm",
+      "effect_size": {
+        "effort_easy": 0.24,
+        "effort_difficult": 0.15,
+        "brightness_dark": 0.11,
+        "brightness_bright": 0.04,
+        "F_effort": 19.105,
+        "F_brightness": 19.866,
+        "df": [
+          1,
+          18
+        ]
+      },
+      "uncertainty": {
+        "p_effort": "<0.001",
+        "p_brightness": "<0.001",
+        "BF_effort": 7.832,
+        "BF_brightness": 0.598,
+        "BF_cross_effort": 0.261,
+        "BF_cross_brightness": 0.257,
+        "CI": null
+      },
+      "confounders": [
+        "repeated participants",
+        "baseline preparation",
+        "adaptation",
+        "task effort not direct iris command",
+        "classical/Bayesian disagreement for brightness interaction"
+      ],
+      "finding": "History alters same-modality response; cross-modality interactions not established."
+    },
+    {
+      "id": "Kim2023",
+      "doi": "10.1523/ENEURO.0005-23.2023",
+      "pmid": "37699706",
+      "date": "2023-09-12",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10585606/",
+      "access": "PMC methods/results",
+      "type": "controlled visual stimulus and reward experiment",
+      "species": "human",
+      "n": 70,
+      "n_analyzed": 56,
+      "n_primary_contrast": 41,
+      "control_group": "within-subject null stimulus trials and high/low reward",
+      "measurement": "template regression amplitude of z-scored pupil time series",
+      "unit": "template amplitude; not mm",
+      "effect_size": {
+        "reward_task": 0.0846,
+        "reward_stimulus": 0.0078,
+        "mean_R2": 0.361
+      },
+      "uncertainty": {
+        "task_CI95": [
+          0.0547,
+          0.1145
+        ],
+        "stimulus_CI95": [
+          -0.0187,
+          0.0343
+        ],
+        "p_task": 0.00000117,
+        "p_stimulus": 0.554
+      },
+      "confounders": [
+        "14 technical exclusions",
+        "reward proxy for arousal",
+        "template model leaves variance",
+        "different display configurations"
+      ],
+      "finding": "At fixed mean luminance, contrast and spatial frequency modulate pupil; reward-related task response differs from stimulus-related response."
+    },
+    {
+      "id": "HayesPetrov2016",
+      "doi": "10.3758/s13428-015-0588-x",
+      "pmid": "25953668",
+      "date": "2015-05-08",
+      "issue_date": "2016-06",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637269/",
+      "access": "PMC methods/results and author site; OSF link inaccessible",
+      "type": "physical sensor calibration",
+      "species": "artificial_eye_not_human_or_animal",
+      "n": 3,
+      "control_group": "fixed artificial pupil size across three layouts; nine maps",
+      "measurement": "normalized diameter maps and RMSE; Table 2 aggregated maps",
+      "unit": "dimensionless diameter ratio",
+      "effect_size": {
+        "RMSE_reduction_geometry_percent": 82.5,
+        "RMSE_reduction_optimized_percent": 97.5,
+        "near_raw": [
+          0.913,
+          1.056
+        ],
+        "near_geometry": [
+          0.987,
+          1.014
+        ],
+        "near_optimized": [
+          0.998,
+          1.002
+        ],
+        "medium_geometry": [
+          0.993,
+          1.009
+        ],
+        "far_geometry": [
+          0.992,
+          1.008
+        ],
+        "layout_scale": [
+          10.07,
+          9.65,
+          8.43
+        ]
+      },
+      "uncertainty": {
+        "CI": null,
+        "range_type": "observed aggregate map extrema; not validated human error bounds"
+      },
+      "confounders": [
+        "artificial eye lacks corneal refraction",
+        "optimized fit on calibration data",
+        "aggregate maps hide individual extrema",
+        "tracker-specific"
+      ],
+      "finding": "Camera geometry changes apparent diameter of fixed pupils; correction reduces but does not eliminate residual."
+    },
+    {
+      "id": "LaengSulutvedt2014",
+      "doi": "10.1177/0956797613503556",
+      "pmid": "24285432",
+      "date": "2013-11-27",
+      "issue_date": "2014-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24285432/",
+      "access": "PubMed and publisher abstract; restricted full text",
+      "type": "controlled imagery experiments",
+      "species": "human",
+      "n": null,
+      "control_group": "within-subject bright/dark imagined content and complexity",
+      "measurement": "infrared pupil diameter",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "imagery strength",
+        "effort",
+        "accommodation not independently calibrated in accessible abstract"
+      ],
+      "finding": "Imagined brightness changes pupil despite reported inability of participants to voluntarily constrict on command; indirect route is not direct iris access."
+    }
+  ],
+  "new_evidence": [
+    {
+      "source_id": "Binda2013",
+      "claim": "Covert selection of brightness changes pupil size under the same physical display.",
+      "scope": "controlled within-subject attention experiment"
+    },
+    {
+      "source_id": "Hu2022",
+      "claim": "History alters same-modality response; cross-modality interactions not established.",
+      "scope": "controlled within-subject factorial experiments"
+    },
+    {
+      "source_id": "Kim2023",
+      "claim": "At fixed mean luminance, contrast and spatial frequency modulate pupil; reward-related task response differs from stimulus-related response.",
+      "scope": "controlled visual stimulus and reward experiment"
+    },
+    {
+      "source_id": "HayesPetrov2016",
+      "claim": "Camera geometry changes apparent diameter of fixed pupils; correction reduces but does not eliminate residual.",
+      "scope": "physical sensor calibration"
+    },
+    {
+      "source_id": "LaengSulutvedt2014",
+      "claim": "Imagined brightness changes pupil despite reported inability of participants to voluntarily constrict on command; indirect route is not direct iris access.",
+      "scope": "controlled imagery experiments"
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "hayes_osf": "https://osf.io/6vsrf/ inaccessible",
+    "kim_code": "https://github.com/elimerriam/pupilArousal.git",
+    "kim_data": "available on request, not acquired",
+    "kay2022": "existing DOI 10.7554/eLife.72484 not counted"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned voluntary command"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "L",
+        "type": "calibrated luminance probe"
+      },
+      {
+        "id": "A",
+        "type": "arousal/effort"
+      },
+      {
+        "id": "I",
+        "type": "imagery/attention"
+      },
+      {
+        "id": "N",
+        "type": "near response/accommodation"
+      },
+      {
+        "id": "P",
+        "type": "pupil diameter"
+      },
+      {
+        "id": "g",
+        "type": "camera geometry"
+      },
+      {
+        "id": "Y",
+        "type": "measured diameter"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "I",
+        "sign": "context dependent",
+        "evidence": "Binda2013; LaengSulutvedt2014"
+      },
+      {
+        "from": "u",
+        "to": "A",
+        "sign": "context dependent",
+        "evidence": "Hu2022"
+      },
+      {
+        "from": "I",
+        "to": "P",
+        "sign": "brightness dependent",
+        "evidence": "Binda2013; LaengSulutvedt2014"
+      },
+      {
+        "from": "L",
+        "to": "P",
+        "sign": "-",
+        "evidence": "Binda2013"
+      },
+      {
+        "from": "A",
+        "to": "P",
+        "sign": "+ in task contrast",
+        "evidence": "Kim2023; Hu2022"
+      },
+      {
+        "from": "N",
+        "to": "P",
+        "sign": "-",
+        "evidence": "physiology model, not measured here"
+      },
+      {
+        "from": "u",
+        "to": "P",
+        "sign": "unknown",
+        "evidence": "hypothesized direct path"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "w",
+        "to": "A",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "P",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "HayesPetrov2016"
+      },
+      {
+        "from": "g",
+        "to": "Y",
+        "sign": "geometry dependent",
+        "evidence": "HayesPetrov2016"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(P,A,I,N,...)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local illustrative dP/dt=-lambda(P-q)+alpha*u+beta*I+gamma*A-delta*N-k(L,u)*L+w_P; internal mediator dynamics unspecified",
+    "measurement": "y=H(x)+epsilon=g(gaze,camera)*P+epsilon; log-ratio analysis assumes negligible additive error or separately bounded error",
+    "inputs": "u assigned command, v external feedback, w disturbances; L externally randomized probe"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0100",
+    "type": "sharp multiplicative error bound and factorial partial identification; known elementary interval algebra, no novelty claim",
+    "assumptions": [
+      "positive diameter and calibrated multiplicative residual g in [l,h] independently possible per condition",
+      "no additive error in ratio example",
+      "for separate factorial example contrast D(L)=a+bL+m+e(L), constant hidden additive m with |m|<=M, symmetric centered probes L=-1,0,1 and |e|<=e0; not a calibrated physiology model"
+    ],
+    "derivation": "Robs=(g1/g0)Rtrue; Rtrue in [Robs*l/h,Robs*h/l], endpoints attainable; positive change guaranteed iff Robs>h/l. Reported aggregate calibration extrema are used only as hypothetical bounds for a matching setup, not human guarantees. For factorial contrast, b=(D(+1)-D(-1)-e(+1)+e(-1))/2; a+m=D(0)-e(0). A nonzero slope rejects constant contrast under calibrated noise, not direct motor access. Three-level affine model requires |D(+1)-2D(0)+D(-1)|<=4e0 (necessary and sufficient for affine feasibility). For arbitrary observed D, intersect all strips |D_i-a-m-bL_i|<=e0 to obtain sharp joint region; simple marginal intervals can be conservative generally; for symmetric collinear example they are sharp. Direct a is still confounded with m, and without a finite bound on m is unbounded. Here M=.04 is illustrative only.",
+    "falsification": "Held-out calibrated geometry residual outside assumed bound invalidates ratio certificate. Second difference exceeding 4e0 rejects affine contrast model. Independent effort/imagery/accommodation calibration or an exclusion restriction is needed to isolate direct pathway; randomizing command and light alone estimates total effects.",
+    "code": "function calc(){const ranges={raw:[.913,1.056],geometry:[.987,1.014],optimized:[.998,1.002],medium:[.993,1.009],far:[.992,1.008]};const result=Object.fromEntries(Object.entries(ranges).map(([k,[lo,hi]])=>[k,{unchanged_apparent_ratio:[lo/hi,hi/lo],true_ratio_given_observed_1_02:[1.02*lo/hi,1.02*hi/lo],min_observed_increase_percent:100*(hi/lo-1)}]));const L=[-1,0,1],D=[.01,.03,.05],e=.004,M=.04;return {calibration:result,hu:{effort_attenuation:1-.15/.24,brightness_attenuation:1-.04/.11,eta_effort:19.105/(19.105+18),eta_brightness:19.866/(19.866+18)},kim:{paired_dz_task:5.72/Math.sqrt(41),paired_dz_stim:.596/Math.sqrt(41)},synthetic:{L,D,e,intercept_range:[D[1]-e,D[1]+e],slope_range:[(D[2]-D[0]-2*e)/2,(D[2]-D[0]+2*e)/2],second_difference:D[2]-2*D[1]+D[0],second_difference_max_abs:4*e,direct_effect_range_with_hidden_additive_bound:[D[1]-e-M,D[1]+e+M]}}}\nconsole.log(JSON.stringify(calc()));",
+    "output": {
+      "calibration": {
+        "raw": {
+          "unchanged_apparent_ratio": [
+            0.8645833333333334,
+            1.1566265060240963
+          ],
+          "true_ratio_given_observed_1_02": [
+            0.8818750000000001,
+            1.1797590361445784
+          ],
+          "min_observed_increase_percent": 15.662650602409634
+        },
+        "geometry": {
+          "unchanged_apparent_ratio": [
+            0.9733727810650887,
+            1.027355623100304
+          ],
+          "true_ratio_given_observed_1_02": [
+            0.9928402366863905,
+            1.04790273556231
+          ],
+          "min_observed_increase_percent": 2.735562310030404
+        },
+        "optimized": {
+          "unchanged_apparent_ratio": [
+            0.9960079840319361,
+            1.0040080160320641
+          ],
+          "true_ratio_given_observed_1_02": [
+            1.015928143712575,
+            1.0240881763527054
+          ],
+          "min_observed_increase_percent": 0.4008016032064132
+        },
+        "medium": {
+          "unchanged_apparent_ratio": [
+            0.9841427155599605,
+            1.0161127895266866
+          ],
+          "true_ratio_given_observed_1_02": [
+            1.0038255698711598,
+            1.0364350453172206
+          ],
+          "min_observed_increase_percent": 1.61127895266866
+        },
+        "far": {
+          "unchanged_apparent_ratio": [
+            0.9841269841269841,
+            1.0161290322580645
+          ],
+          "true_ratio_given_observed_1_02": [
+            1.003809523809524,
+            1.0364516129032257
+          ],
+          "min_observed_increase_percent": 1.6129032258064502
+        }
+      },
+      "hu": {
+        "effort_attenuation": 0.375,
+        "brightness_attenuation": 0.6363636363636364,
+        "eta_effort": 0.5148901765260746,
+        "eta_brightness": 0.5246395183013786
+      },
+      "kim": {
+        "paired_dz_task": 0.8933139180028267,
+        "paired_dz_stim": 0.09307956208560922
+      },
+      "synthetic": {
+        "L": [
+          -1,
+          0,
+          1
+        ],
+        "D": [
+          0.01,
+          0.03,
+          0.05
+        ],
+        "e": 0.004,
+        "intercept_range": [
+          0.026,
+          0.034
+        ],
+        "slope_range": [
+          0.016,
+          0.024
+        ],
+        "second_difference": 5.204170427930421e-18,
+        "second_difference_max_abs": 0.016,
+        "direct_effect_range_with_hidden_additive_bound": [
+          -0.014000000000000002,
+          0.07400000000000001
+        ]
+      }
+    },
+    "empirical_status": "arithmetic from published aggregate data plus explicitly synthetic factorial example; no individual human data or calibrated human error bound"
+  },
+  "control_axes": {
+    "measurement": "pupil diameter measurable with calibration",
+    "modulation": "cognitive modulation supported",
+    "causal": "controlled attention/visual/reward contrasts; direct path not identified",
+    "selectivity": "not proven",
+    "bidirectionality": "imagery contrasts not signed direct neutral-referenced control",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "fixed screen luminance does not fix retinal illumination, gaze, spatial frequency or subjective brightness",
+    "artificial-eye aggregate extrema are not a guarantee for human trials",
+    "Bayesian and classical brightness interaction disagree; no equivalence claim",
+    "null stimulus reward response not proof of zero effect",
+    "unmeasured accommodation, effort, autonomic coactivation, publication bias, technical exclusions and small sample",
+    "clinical/self-experiment instructions excluded"
+  ],
+  "negative_null_findings": [
+    "Laeng/Sulutvedt report inability to voluntarily constrict despite imagery effect",
+    "Kim stimulus reward effect CI includes zero",
+    "no new direct selective bidirectional or retained access evidence",
+    "no raw pupil traces analyzed"
+  ],
+  "next_frontier": "F06j",
+  "next_question": "Can an independent matched pupil response dataset with gaze and accommodation measures plus randomized light and effort probes distinguish direct command from latent imagery/attention? Prioritize obtaining actual trial data or calibrated multiple-channel response; if inaccessible, pivot to accommodation or independent autonomic effector rather than repeating aggregate pupil papers.",
+  "decisions": [
+    "pivot from endocrine to pupillometry",
+    "use published physical calibration extrema as conditional example, not transfer to human",
+    "factorial model chosen for causal contrast; no human parameters fit"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "main_modified": false
+  }
+}
