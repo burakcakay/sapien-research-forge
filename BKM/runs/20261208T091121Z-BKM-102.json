@@ -1,0 +1,567 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-102",
+  "scheduled_slot_utc": "2026-12-08T09:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-101",
+    "last_path": "BKM/runs/20261208T081121Z-BKM-101.json",
+    "last_commit": "d1e508345e6f73896abb2f34b987cf2aca0ce03d",
+    "checkpoint_blob": "71c2374929e85caefbf560421a930f48576071ac"
+  },
+  "frontier": "F06l",
+  "source_ledger": [
+    {
+      "doi": "10.1523/JNEUROSCI.4326-08.2009",
+      "pmid": "19420246",
+      "date": "2009-05-06",
+      "citation": "Thompson, Chen, Wolpaw",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2696311/",
+      "access": "indexed full-text methods/results/Table 1; direct PMC open captcha",
+      "type": "randomized direction assignment, longitudinal within-person",
+      "species": "human",
+      "n": 15,
+      "n_protocol_exposures": 17,
+      "comparator": "up versus down; no untreated arm; two people participated in both",
+      "measurement": "soleus H-reflex amplitude, background EMG and M-wave",
+      "unit": "percent of respective baseline, EMG microvolts",
+      "effect": {
+        "up_success": [
+          6,
+          8
+        ],
+        "down_success": [
+          8,
+          9
+        ],
+        "conditioned_mean_SE_up": [
+          140,
+          12
+        ],
+        "down": 20,
+        "control_mean_SE_up": [
+          127,
+          7
+        ],
+        "control_down": [
+          84,
+          6
+        ],
+        "followup_control_effect_relative_attenuation_up_approx_pct": 45
+      },
+      "uncertainty": "reported SE, responder-only endpoints; repeated participants",
+      "confounders": [
+        "context and block order",
+        "early background soleus EMG up-group rose 10%, p=.02",
+        "feedback at follow-up conditioning blocks",
+        "no independent afferent input calibration"
+      ]
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.3968-12.2013",
+      "pmid": "23392666",
+      "date": "2013-02-06",
+      "citation": "Thompson, Pomerantz, Wolpaw",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3579496/",
+      "access": "indexed full-text methods/results; direct PMC captcha",
+      "type": "randomized controlled human",
+      "species": "human",
+      "n": 13,
+      "comparator": "9 down-conditioning vs 4 measurement-only",
+      "measurement": "soleus H-reflex, surface EMG, M-wave, locomotion",
+      "unit": "percent baseline",
+      "effect": {
+        "responders": [
+          6,
+          9
+        ],
+        "control_responders": [
+          0,
+          4
+        ],
+        "responder_conditioned_mean_SE": [
+          69,
+          11
+        ],
+        "responder_control_mean_SE": [
+          76,
+          9
+        ],
+        "task_difference_mean_SE": [
+          -7,
+          3
+        ],
+        "measurement_only_mean_SE": [
+          116,
+          7
+        ],
+        "followup_conditioned_n": 4,
+        "followup_1month_mean_SE": [
+          65,
+          10
+        ],
+        "followup_3month_mean_SE": [
+          58,
+          10
+        ]
+      },
+      "uncertainty": "small randomized groups; responder estimates conditional; follow-up attrition",
+      "confounders": [
+        "feedback and reward not sham matched",
+        "fixed block order",
+        "background EMG feedback continues in control trials",
+        "SCI clinical sample",
+        "follow-up conditioned measurements include feedback"
+      ]
+    },
+    {
+      "doi": "10.1152/jn.00225.2014",
+      "pmid": "24944216",
+      "date": "2014-06-18",
+      "citation": "Makihara et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24944216/",
+      "access": "abstract",
+      "type": "longitudinal human intervention",
+      "species": "human",
+      "n": null,
+      "comparator": "baseline; synergist muscles",
+      "measurement": "soleus, medial and lateral gastrocnemius H-reflex; locomotion",
+      "unit": "percentage change from baseline",
+      "effect": {
+        "soleus_change": -27.2,
+        "soleus_task": -13.2,
+        "soleus_across": -14,
+        "medial_change": -14.5,
+        "medial_task": -13.4,
+        "lateral_long_term": "not demonstrated",
+        "locomotor_consistent_change": "not detected"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "responder selection",
+        "sample size not verified",
+        "cohort overlap not verified",
+        "no equivalence margin"
+      ]
+    },
+    {
+      "doi": "10.3389/fresc.2022.859724",
+      "pmid": "36188979",
+      "date": "2022-07-22",
+      "citation": "Thompson et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9397863/",
+      "access": "indexed full-text methods/results/Table 2; publisher indexed and Duke repository abstract",
+      "type": "single-arm longitudinal chronic stroke",
+      "species": "human",
+      "n": 12,
+      "n_enrolled": 13,
+      "comparator": "within-person baseline; post hoc 6 responders vs 6 nonresponders; historical SCI reused, not independent",
+      "measurement": "soleus H-reflex, background EMG, M-wave; walking speed",
+      "unit": "percent baseline, m/s",
+      "effect": {
+        "responders": [
+          6,
+          12
+        ],
+        "final_responder_conditioned_mean_SE": [
+          70,
+          7
+        ],
+        "late_sessions_25_30": {
+          "responders": {
+            "conditioned": [
+              73.2,
+              6.5
+            ],
+            "control": [
+              87.2,
+              6.3
+            ],
+            "within": [
+              -14,
+              3.3
+            ]
+          },
+          "nonresponders": {
+            "conditioned": [
+              103.6,
+              2.1
+            ],
+            "control": [
+              115.5,
+              5
+            ],
+            "within": [
+              -10.1,
+              2.8
+            ]
+          }
+        },
+        "walking_speed_responder_mean_change": 0.14,
+        "nonresponder": 0
+      },
+      "uncertainty": "reported SE; nonresponder within contrast not significant as reported; subgroup outcome-defined",
+      "confounders": [
+        "no parallel comparator",
+        "one exclusion medication change",
+        "post-selection",
+        "daily activity not measured",
+        "lesion heterogeneity"
+      ]
+    },
+    {
+      "doi": "10.1152/jn.00188.2022",
+      "pmid": "36791051",
+      "date": "2023-02-15",
+      "citation": "Johnson, Petrie, Shields (University of Iowa)",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10010925/",
+      "access": "indexed full-text methods/results; publisher direct open failed",
+      "type": "single-session within-person human intervention",
+      "species": "human",
+      "n": 18,
+      "comparator": "preconditioning baseline; responder classification >12% increase; no randomized sham",
+      "measurement": "soleus H-reflex normalized to control or Mmax",
+      "unit": "percentage change",
+      "effect": {
+        "responders": [
+          10,
+          18
+        ],
+        "responder_mean_SD": [
+          52.1,
+          43.9
+        ],
+        "nonresponder_mean_SD": [
+          -2.1,
+          13.6
+        ],
+        "group_phase_interaction_p": 0.03,
+        "stepwise_predictor_R2": 0.6
+      },
+      "uncertainty": "reported dispersion; response-defined groups, exploratory predictors",
+      "confounders": [
+        "small women-only sample",
+        "no independent validation of stepwise model",
+        "short exposure",
+        "hormonal association not causal"
+      ]
+    },
+    {
+      "doi": "10.1002/mus.23620",
+      "pmid": "23281107",
+      "date": "2012-12-21",
+      "citation": "Thompson, Chen, Wolpaw",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3608758/",
+      "access": "indexed full-text methods/results",
+      "type": "secondary recruitment-curve analysis",
+      "species": "human",
+      "n": 12,
+      "comparator": "pre/post; selected subset of 2009 cohort",
+      "measurement": "H-reflex vs M-wave recruitment curve",
+      "unit": "normalized EMG amplitude",
+      "effect": {
+        "up_vertical": [
+          5,
+          6
+        ],
+        "down_vertical": [
+          3,
+          6
+        ],
+        "up_horizontal": [
+          1,
+          6
+        ],
+        "down_horizontal": [
+          3,
+          6
+        ]
+      },
+      "uncertainty": "counts, no independent cohort; average fit R2 .61/.62",
+      "confounders": [
+        "selection on control and conditioned responses",
+        "M-wave not direct afferent volley measurement",
+        "parametric curve fitting"
+      ],
+      "independent_cohort": false
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_confirmed_primary_cohorts": 4,
+    "additional_primary_cohort_overlap_unverified": 1,
+    "secondary_same_cohort": 1,
+    "randomized_controlled_study_vs_measurement_only": 1,
+    "randomized_direction_study": 1,
+    "independent_lab_acute_partial_replication": 1,
+    "independent_long_term_replication": 0,
+    "summary": "Target H-reflex conditioning shows bidirectional group-specific adaptation and slow changes without target feedback in the trained test context. Stroke nonresponders can show opposing within-session and across-session changes, so endpoint alone masks components. The Iowa group provides distinct acute up-conditioning evidence, not long-term replication."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed article sections",
+      "APS publisher indexed",
+      "Frontiers indexed",
+      "Duke institutional repository"
+    ],
+    "raw_human_data": false,
+    "aggregate_reanalysis": true,
+    "limitations": "Direct PMC captcha for several sources; no waveform access. No individual clinical data copied."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_target_feedback",
+      "c_context",
+      "slow_state_P",
+      "descending_state_A",
+      "Ia_afferent_input",
+      "spinal_reflex_excitability",
+      "motor_EMG_H",
+      "M_wave",
+      "background_EMG",
+      "w_activity_arousal"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "descending_state_A",
+        "sign": "context dependent",
+        "evidence": "2009/2023 joint instruction+feedback; not isolated"
+      },
+      {
+        "from": "v_target_feedback",
+        "to": "descending_state_A",
+        "sign": "unknown",
+        "evidence": "2013 training bundle randomized, feedback contribution not isolated"
+      },
+      {
+        "from": "descending_state_A",
+        "to": "spinal_reflex_excitability",
+        "sign": "bidirectional by protocol",
+        "evidence": "inferred from H response, pathway localization uncertain"
+      },
+      {
+        "from": "c_context",
+        "to": "descending_state_A",
+        "sign": "unknown",
+        "evidence": "countermodel hypothesis"
+      },
+      {
+        "from": "slow_state_P",
+        "to": "spinal_reflex_excitability",
+        "sign": "positive or negative",
+        "evidence": "2009/2022 across-session contrast, anatomical locus not isolated"
+      },
+      {
+        "from": "Ia_afferent_input",
+        "to": "spinal_reflex_excitability",
+        "sign": "+",
+        "evidence": "physiological model"
+      },
+      {
+        "from": "spinal_reflex_excitability",
+        "to": "motor_EMG_H",
+        "sign": "+ locally",
+        "evidence": "measurement model; recruitment nonlinear"
+      },
+      {
+        "from": "w_activity_arousal",
+        "to": "descending_state_A",
+        "sign": "unknown",
+        "evidence": "potential confound"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(P,A,reflex excitability)",
+    "dynamics": "dP/dt=f(P,u,v,w;theta); dA/dt=g(A,u,v,c,w;theta); dx/dt=F(x,u,v,w;theta,c)",
+    "observation": "y=H(x,I,M,EMG)+epsilon; I=afferent probe input, M=motor recruitment proxy",
+    "local_contrast": "Y_post(C,u,v)=100+P+c*C+a*u+b*v+d*u*v in normalized percentage units; C trained context indicator, u command, v target feedback availability/history. Baseline 100 assumed equal after calibration. Not a fitted biological model."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0103",
+    "type": "conditional identifiability counterexample and factorial contrast; known linear algebra application, no novelty claim",
+    "assumptions": [
+      "fixed baseline calibration; binary command and target-feedback context; v is block-level availability/history, not future feedback causing current response",
+      "additive local context term; no context interactions in illustrative model",
+      "matched probe, nuisance and order; independent randomization for causal interpretation"
+    ],
+    "derivation": "Observed trained-context cells (C=1,u=v=0) and (C=1,u=v=1) determine only P+c and a+b+d. For any t,s, replacing P by P+t, c by c-t, a by a+s and d by d-s preserves these observations. P is identified by neutral-context cell Y(0,0,0)-100 under model assumptions; feedback-free command contrast Y(C,1,0)-Y(C,0,0)=a. With all four u,v cells the interaction equals Y11-Y10-Y01+Y00. Matched pre/post neutral context and randomized training comparison needed for causal persistence, not anatomical localization.",
+    "falsifier": "If feedback-free command contrast differs across contexts, reject context-independent a. A calibrated neutral-context post-pre change rules out pure trained-context model if no other drift. A null contrast is not equivalence without prespecified margin.",
+    "calculation": {
+      "language": "JavaScript",
+      "code": "(n,k)=>{if(k<0||k>n)return 0;let a=1;for(let i=1;i<=k;i++)a=a*(n-i+1)/i;return a}\n(a,b,c,d)=>{let n=a+b+c+d,r=a+b,k=a+c;let p=x=>choose(r,x)*choose(n-r,k-x)/choose(n,k);let obs=p(a);return Array.from({length:k+1},(_,x)=>p(x)).filter(x=>x<=obs+1e-12).reduce((a,b)=>a+b,0)}\n(x,n)=>{let p=x/n,z=1.95996398454,d=1+z*z/n,m=(p+z*z/(2*n))/d,h=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/d;return [m-h,m+h]}\n(p,c,a,b,d,C,u,v)=>100+p+c*C+a*u+b*v+d*u*v;\nconst models=[[-24,0,-7,0,0],[0,-24,0,0,-7],[0,-24,-7,0,0]], cells=[[1,0,0],[1,1,1],[1,1,0],[0,0,0],[0,1,0]]; console.log(models.map(m=>cells.map(q=>y(...m,...q))),fisher(6,3,0,4),[[6,9],[0,4],[6,12],[10,18],[6,8],[8,9]].map(q=>wilson(...q)),(73.2+103.6)/2,(87.2+115.5)/2,87.2-115.5,-14+10.1,Math.hypot(6.3,5),Math.hypot(3.3,2.8));",
+      "output": {
+        "fisher_two_sided": 0.06993006993006994,
+        "wilson_95": [
+          {
+            "x": 6,
+            "n": 9,
+            "ci": [
+              0.3542021355804034,
+              0.8794161816130857
+            ]
+          },
+          {
+            "x": 0,
+            "n": 4,
+            "ci": [
+              0,
+              0.48989083645458353
+            ]
+          },
+          {
+            "x": 6,
+            "n": 12,
+            "ci": [
+              0.2537815976337112,
+              0.7462184023662888
+            ]
+          },
+          {
+            "x": 10,
+            "n": 18,
+            "ci": [
+              0.33716415642043296,
+              0.7544048187299394
+            ]
+          },
+          {
+            "x": 6,
+            "n": 8,
+            "ci": [
+              0.40927543031017727,
+              0.9285207872478887
+            ]
+          },
+          {
+            "x": 8,
+            "n": 9,
+            "ci": [
+              0.5650002944233536,
+              0.9801091123614543
+            ]
+          }
+        ],
+        "stroke_late_equal_subgroup_weighted_conditioned": 88.4,
+        "stroke_late_equal_subgroup_weighted_control": 101.35,
+        "control_subgroup_difference": -28.299999999999997,
+        "task_subgroup_difference": -3.9000000000000004,
+        "approx_independent_SE_control": 8.043009387039158,
+        "approx_independent_SE_task": 4.32781700167648,
+        "model_parameters": [
+          [
+            -24,
+            0,
+            -7,
+            0,
+            0
+          ],
+          [
+            0,
+            -24,
+            0,
+            0,
+            -7
+          ],
+          [
+            0,
+            -24,
+            -7,
+            0,
+            0
+          ]
+        ],
+        "model_cells_C_u_v": [
+          [
+            1,
+            0,
+            0
+          ],
+          [
+            1,
+            1,
+            1
+          ],
+          [
+            1,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            0
+          ],
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "model_outputs": [
+          [
+            76,
+            69,
+            69,
+            76,
+            69
+          ],
+          [
+            76,
+            69,
+            76,
+            100,
+            100
+          ],
+          [
+            76,
+            69,
+            69,
+            100,
+            93
+          ]
+        ]
+      },
+      "executed": true
+    },
+    "empirical_application": "2013 responder aggregates 76 and 69 used only as numerical anchors. Three distinct synthetic mechanisms yield these same cells. Stroke Table 2 group means reanalyzed, no participant-level inference; source conditioned/control contrasts may have distinct denominators, use reported within-session contrasts rather than reconstructing them."
+  },
+  "control_axes": {
+    "measurement": "surface evoked EMG with matched motor recruitment and background EMG, not direct Ia calibration",
+    "modulation": "supported",
+    "causal_effect": "randomized bundle evidence limited; no isolated intent effect",
+    "selective_control": "some muscle-specific evidence, not independent channels",
+    "bidirectionality": "different direction groups, two crossover individuals; arbitrary within-individual command switching untested",
+    "retention_without_feedback": "target-feedback-free control blocks in trained context support slow change; EMG feedback remains, follow-up conditioned tests reintroduce target feedback",
+    "generalization": "limited; neutral context and spontaneous behavior not established"
+  },
+  "red_team": [
+    "Fisher exact comparison exploratory, no proof of null at .05; response definitions vary and small sample",
+    "2009 15 people not 17 independent; 2013 recruitment paper reuses 12, stroke paper historical SCI data reused",
+    "responder analyses condition on outcome; no causal subgroup comparison",
+    "fixed block order, posture, expectation, reward, arousal and probe recruitment remain confounders",
+    "M-wave matched does not independently identify sensory afferent input; EMG is proxy not synaptic gain",
+    "publication bias not quantified",
+    "no clinical self-experiment; supervised research only"
+  ],
+  "negative_null_findings": [
+    "6/12 stroke participants did not show significant endpoint decrease; late control response rose while reported within-session mean was negative",
+    "Makihara found no consistent locomotor transfer and no demonstrated long-term synergist H-reflex change",
+    "8/18 Iowa participants failed acute responder threshold",
+    "no new raw physiological analysis or direct proof of feedback-free intentional bidirectional reflex control"
+  ],
+  "next_frontier": "F06m",
+  "next_question": "Can matched H-reflex/M-wave recruitment curves and mechanically evoked stretch-reflex measurements distinguish learned afferent recruitment changes from spinal excitability and trained-context recall? Prioritize independent laboratory and neutral-context target-feedback-free transfer data; avoid reusing the 2009 subset as replication.",
+  "decisions": [
+    "pivot from pupil to spinal reflex",
+    "select factorial context countermodel rather than another generic gain simulation",
+    "count four distinct primary cohorts conservatively, Makihara overlap unverified, secondary recruitment no new participants",
+    "nominal slot follows existing hourly filename sequence"
+  ],
+  "sync_scope": "Only append this file and update BKM/checkpoint.json on bkm-research-20261204."
+}
