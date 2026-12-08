@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-096",
-  "last_path": "BKM/runs/20261208T031121Z-BKM-096.json",
-  "last_commit": "bf1e6378afe1dc8fdbbcda9022a143f56272e682",
+  "last_run": "BKM-097",
+  "last_path": "BKM/runs/20261208T041121Z-BKM-097.json",
+  "last_commit": "e2395cf8c8fc25caf1cfd0ff2a6dc2edf5d6dc6a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -407,9 +407,13 @@
     "10.1007/s10484-014-9243-z",
     "10.1016/j.cpnec.2020.100020",
     "10.1016/j.psyneuen.2011.02.018",
-    "10.1038/s41597-025-06362-1"
+    "10.1038/s41597-025-06362-1",
+    "10.1016/j.psyneuen.2017.12.019",
+    "10.1016/j.psyneuen.2012.10.016",
+    "10.1016/j.psyneuen.2018.10.015",
+    "10.1016/j.psyneuen.2012.12.013"
   ],
-  "next_frontier": "F06g",
+  "next_frontier": "F06h",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -606,7 +610,9 @@
     "F06e BKM-M0096: replicate baseline covariance ratio identifies effective affine initial-state coefficient B, conditional on independent errors and fixed calibrated context; A and B distinguish initial-state retention from equilibrium shift; same mean endpoint countermodel, no empirical calibration. Weak B near 1; baseline-dependent policy can mimic dynamics.",
     "Grosselin 48 group-session p=.030; Uslu 60 slope interaction .064 SE .022 but resting model p=.10; Zhou 40 group-block p=.022 versus group-day p=.924; Matsuo 15 alpha adjusted p=.07 vs ratio .02 and unequal artifact rejection. No raw human data or delayed signed transfer. F06f change domain if no independent calibrated data.",
     "F06f BKM-M0097: equal-window arithmetic mean differences identify scalar decay r under constant affine observation and unforced single-mode dynamics; sharp vertex ratio interval with fixed denominator sign; fourth window falsification. Nonlinear RMSSD and lagged salivary biomarkers do not automatically satisfy model.",
-    "Preserve Hunter sAA main p=.03 but time interaction p=.92; partial eta2 .053785 versus .001217; cortisol .31 and stress .24. Plans 75 recovery RMSSD contrast 26.02 ms vs passive, HR .08; Whited n27 recovery null; Mikkelsen between cortisol g=-.05 p=.48; Engert lag association not causality. Nian n371 open descriptor only, no raw file. No new retained selective control or calibrated rate."
+    "Preserve Hunter sAA main p=.03 but time interaction p=.92; partial eta2 .053785 versus .001217; cortisol .31 and stress .24. Plans 75 recovery RMSSD contrast 26.02 ms vs passive, HR .08; Whited n27 recovery null; Mikkelsen between cortisol g=-.05 p=.48; Engert lag association not causality. Nian n371 open descriptor only, no raw file. No new retained selective control or calibrated rate.",
+    "F06g BKM-M0098: zero-state two-compartment cortisol/observation cascade has pole-swap symmetry with unknown gain; equal measured trajectories despite fourfold biological half-life. Shared invariant observation pole across conditions could resolve labels only if distinct visible poles and invariance independently justified; no calibration yet.",
+    "Nian 371 descriptor: per-session sums 240 stress/131 control versus abstract 241/130; unresolved. T4 near peak, T3–T5 cognitive filler, two stress-only sessions, nominal not actual timestamps. OSF API inaccessible and DNS failed. SAM timestamped data restricted. Trifonova 84% concordance, Miller modeled secretion and delay, Bae AUC not rate, Smyth timing bias; no raw analysis or new control."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1000,15 +1006,19 @@
     "24526291",
     "35754452",
     "21470780",
-    "41360799"
+    "41360799",
+    "29370954",
+    "23246325",
+    "30408721",
+    "23312064"
   ],
-  "next_question": "Can timestamped cortisol/sAA stress and control trajectories identify an observation-delay-adjusted return-rate contrast with independent calibration? Prioritize actual open data, separately test whether post-stress observations are in a free-decay phase; no learned-control inference from stress-only data.",
+  "next_question": "Can independently paired plasma/ACTH/saliva time series identify the observation pole and distinguish ongoing secretion from elimination, with a held-out condition? Seek unrestricted downloadable matched data or published individual curves; if access fails, pivot to a different physiological system with direct sensor calibration rather than repeat saliva-only fits.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "primary_randomized_intervention_reports": 3,
+    "new_dois": 4,
+    "new_pmids": 4,
+    "primary_randomized_intervention_reports": 0,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0097",
+    "mathematical_id": "BKM-M0098",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
