@@ -1,0 +1,59 @@
+{
+  "source_sha256": "a8c3451a54367f02935daa701518e2fe675df98ac7a616158613d1f9341b130b",
+  "source_path": "/workspace/scratch/d84a1d03fd69/repo/sapien-research-forge/projects/xi-glitch/R002/core/certified_poisson.py",
+  "mpmath_dps": 220,
+  "checks": {
+    "log_enclosures": {
+      "cases": 74,
+      "all_220_digit_references_enclosed": true,
+      "maximum_width": "0.0000000000000000000000000000003946230456049446262911698804356516075684570277193330412046634592115879058837890625"
+    },
+    "factorial_and_pi": {
+      "factorial_cases": [
+        "0",
+        "1",
+        "2",
+        "42",
+        "254",
+        "255",
+        "256",
+        "257",
+        "511",
+        "1000",
+        "10000",
+        "1000000",
+        "9007199254740995",
+        "9223372036854775807",
+        "100000000000000000000000000000000000000000000000000"
+      ],
+      "all_references_enclosed": true,
+      "pi_enclosed": true,
+      "robbins_switch_255_256_tested": true
+    },
+    "exact_schur_psd": {
+      "independent_rational_cases": 32,
+      "accepted": 18,
+      "all_classifications_agree": true,
+      "zero_pivot_nonzero_row_rejected": true
+    },
+    "fenchel_joint_cells": {
+      "high_precision_formula_enclosed": true,
+      "observed_zero_weight_contribution": "-3.485491608030754619060156647113408686487169219588670236278025053173944418757367296175381054253981834108597323172540147225413106298075997236599180625505293669395020554242572000497262501939273759755148295188235431035218654",
+      "a_equals_zero_boundary_tested": true,
+      "negative_a_returns_none": true
+    },
+    "large_count_scale_domain": {
+      "exact_count": "9007199254740995",
+      "float_count_integer": "9007199254740996",
+      "returned_scale": "9007199254740995",
+      "exact_domain_slack": "0",
+      "domain_valid": true,
+      "final_bound_is_none": false,
+      "sound_rejection_guard_preserved": true
+    },
+    "oversized_count_input": {
+      "exception_type": "ValueError",
+      "message": "Counts must be exact nonnegative integers within int64 range"
+    }
+  }
+}

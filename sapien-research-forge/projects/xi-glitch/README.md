@@ -1,5 +1,33 @@
 # Ξ-GLITCH research archive
 
+## Current checkpoint: R002 / v0.3.0
+
+The current research package is [R002](R002/README.md), with the complete
+[v0.3.0 canon](R002/XI_GLITCH_CANON_v0.3.0.md). It adds an exact sparse
+calibration/uncertainty frontier, weak-infeasibility counterexamples and a
+certified sequential Poisson count-to-geometry exclusion operator.
+
+The R002 snapshot has 62 hashed payload files and eight successfully executed
+computation/audit/plot scripts. Its observations are synthetic. The independent
+arithmetic and statistical reviews, assumptions, corrected implementation bug
+and preserved failures are in the package. See
+[CURRENT_CHECKPOINT.json](CURRENT_CHECKPOINT.json) for the sealed manifest hash
+and continuation target. A downloadable review snapshot is provided under
+`exports/`; it is not a scientific release or a claim of empirical discovery.
+
+Verify R002 before reproducing it in an isolated directory:
+
+```bash
+python sapien-research-forge/projects/xi-glitch/R002/verify_archive.py
+python sapien-research-forge/projects/xi-glitch/R002/run_all.py --output-dir /tmp/xi-glitch-r002-reproduction
+```
+
+The public review draft is https://github.com/burakcakay/sapien-research-forge/pull/28 .
+Neither this snapshot nor its draft publication authorizes automatic merging
+or promotes conditional proofs to physical findings.
+
+## Preserved checkpoint: R001 / v0.2.0
+
 The R001 research snapshot contains the v0.2.0 canon, conditional mathematical
 results, source code, synthetic raw data, negative controls, and verification
 records. Its scientific limits and evidence levels are documented in

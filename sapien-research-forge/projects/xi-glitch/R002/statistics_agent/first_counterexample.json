@@ -1,0 +1,31 @@
+{
+  "status": "DETERMINISTIC_PROBABILITY_COMPUTATION_WITH_TAIL_BOUND",
+  "single_95pct_interval_error_at_lambda1_T1": 0.018988156876153812,
+  "100_independent_channels_selected_after_observation_error": 0.8529635404530488,
+  "repeated_fixed_95pct_intervals": [
+    {
+      "exposure": 10,
+      "crossing_probability_upper": 0.10769770896364894,
+      "truncation_error_bound": 4.618047461027221e-34
+    },
+    {
+      "exposure": 100,
+      "crossing_probability_upper": 0.2849057005223147,
+      "truncation_error_bound": 4.618047461027221e-33
+    },
+    {
+      "exposure": 1000,
+      "crossing_probability_upper": 0.4562426491751892,
+      "truncation_error_bound": 4.6180474610272214e-32
+    }
+  ],
+  "zero_count_probability_at_rate_1e-9_T1": 0.999999999,
+  "zero_count_clipping_example": {
+    "rate_mle": 0,
+    "pseudo_count": 0.5,
+    "reported_log_rate": -0.6931471805599453,
+    "true_log_rate": -20.72326583694641
+  },
+  "real_data": false,
+  "seed": null
+}

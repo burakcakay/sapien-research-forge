@@ -1,0 +1,56 @@
+{
+  "schema": "xi-glitch-public-sync-receipt-1",
+  "project": "XI-GLITCH",
+  "round": "R001",
+  "state": "PUBLIC_BRANCH_AND_DRAFT_PR_CREATED",
+  "repository": "burakcakay/sapien-research-forge",
+  "repository_visibility": "public",
+  "branch": "research/xi-glitch-r001-v020",
+  "remote_commit_sha": "81f5a34695a5f8c35ab91558ad34a46aac91fafa",
+  "remote_tree_sha": "995fc0f209629d3d1015391bee7952cbc06316e8",
+  "remote_parent_sha": "9af0a9bf576cb29ac30a8d037caf255628a4bfe9",
+  "pr_url": "https://github.com/burakcakay/sapien-research-forge/pull/28",
+  "pr_number": 28,
+  "pr_draft": true,
+  "pr_merged": false,
+  "pr_changed_files": 73,
+  "original_local_commit": "c4ccb5c202385c30e62f587c4b593bfb342d6e38",
+  "original_local_tree": "d13865c669c1bc88f21a3c53941858daae3aacfc",
+  "local_HEAD_or_branch_modified": false,
+  "R001_worktree_or_archived_manifest_modified": false,
+  "R002_published": false,
+  "transport": {
+    "mode": "lossless_binary_split",
+    "original_blob_omitted_from_git_tree_only": true,
+    "all_original_bytes_present_in_parts": true,
+    "details": {
+      "target_relative_path": "R001/benchmark_agent/raw_data.npz",
+      "original_bytes": 13424771,
+      "original_sha256": "1fdee0762f80a0b26b963c56ea80f8118a7855072d88e96e9ead1109b96d09fa",
+      "original_git_blob_sha1": "cafeb419f20afb38df8c972f9844500fd9ecdd4a",
+      "parts": [
+        {
+          "relative_path": "transport/R001_raw_data.npz.part001",
+          "bytes": 8388608,
+          "sha256": "d80c74aab69800435e6ba20d6944619d91f53d39c916e4a760fa5f7762020667",
+          "git_blob_sha1": "5e39b5e5eb13c343f9a4c23b20d1328d097a64b3"
+        },
+        {
+          "relative_path": "transport/R001_raw_data.npz.part002",
+          "bytes": 5036163,
+          "sha256": "901fa1a8999df3127ebb164330e216c7b59f2800f85edab1d24477397c88d714",
+          "git_blob_sha1": "a5c5f24a4ce6c8be49d0ef4f1ce5acf22a3d4196"
+        }
+      ]
+    },
+    "all_remote_part_blob_SHAs_verified": true,
+    "independently_constructed_transport_tree_matched_remote": true,
+    "restoration_verified_original_R001_git_blobs": 67,
+    "original_manifest_verified_payload_files": 65,
+    "restore_command": "python sapien-research-forge/projects/xi-glitch/restore_large_files.py --verify-archive"
+  },
+  "publication_method": "Authenticated GitHub connector Git-object API; API-created commit differs from original local commit.",
+  "historical_status": "The earlier BLOCKED_BY_AUTOMATIC_APPROVAL_REVIEW status inside immutable R001 remains a historical record and is superseded by this receipt.",
+  "next_sync_constraint": "Read current remote branch head and base new transport-tree changes on it; do not assume the local c4ccb5... branch fast-forwards to the API-created remote commit.",
+  "created_at": "2026-12-08T09:15:20Z"
+}

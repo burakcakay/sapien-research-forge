@@ -1,0 +1,47 @@
+{
+  "status": "PASS_STATED_MAIN_STATISTICAL_GUARANTEE",
+  "audit_kind": "Independent AI source and assumption review; no new benchmarks",
+  "date": "2026-12-08",
+  "files": [
+    {
+      "path": "core/certified_poisson.py",
+      "sha256": "a8c3451a54367f02935daa701518e2fe675df98ac7a616158613d1f9341b130b"
+    },
+    {
+      "path": "core/run_certified_counts.py",
+      "sha256": "66a21d989d2a40f930466afb31d2d241dead07aef24ef67ba6fe54127e544ed7"
+    },
+    {
+      "path": "core/experiment_plan.json",
+      "sha256": "dd319731bed97b3ccfaa45b71a7d56224797829abca054687895576281765b34"
+    },
+    {
+      "path": "benchmark_agent/poisson_intervals.py",
+      "sha256": "f5651e1ba6b5a1ed2177156713645837efa9f5aa35a713b308eaf94cd0329e67"
+    }
+  ],
+  "main_error_budget": {
+    "streams": 4,
+    "per_stream": "1/80",
+    "family_upper_bound": "1/20",
+    "declared_family": "1/20",
+    "within_stream_looks": 3,
+    "extra_main_penalty_for_looks": false,
+    "extra_main_penalty_for_same_numerator_witnesses_and_calibration_families": false
+  },
+  "baseline_error_budget": {
+    "per_look": "1/240",
+    "per_stream_union": "1/80",
+    "combined_OR_rule_with_main_not_authorized_by_this_budget": true
+  },
+  "boundary_convention": "Strict confidence set Phi < log(1/alpha); certified lower >= threshold upper soundly excludes it, including equality",
+  "material_statistical_issues_found": [],
+  "scope_conditions": [
+    "stationary conditional Poisson likelihood",
+    "predictable or predetermined exposures and edge selection",
+    "same globally fixed predictive numerator and every observed likelihood term",
+    "external gain bounds valid or calibration coverage separately accounted",
+    "family guarantee limited to declared four main streams",
+    "not proof-assistant or human-peer-reviewed"
+  ]
+}

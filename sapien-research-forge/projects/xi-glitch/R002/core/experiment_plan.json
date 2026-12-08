@@ -1,0 +1,18 @@
+{
+  "schema": "xi-r002-certified-count-plan-1",
+  "date_local": "2026-12-08",
+  "timezone": "Europe/Istanbul",
+  "seed": 2026120803,
+  "evidence": "SYNTHETIC_VERIFICATION_ONLY",
+  "design_status": "Frozen before this scripted run; follows a separately disclosed exploratory three-budget calculation. Not an external preregistration.",
+  "family_alpha": "1/20",
+  "stream_alpha": "1/80",
+  "four_streams": ["four_cycle_incompatible_H0", "four_cycle_valid_H0", "directed_cycle_incompatible_unbounded_gains", "one_way_cycle_incompatible_H0"],
+  "cumulative_exposure_per_observed_cell": [100, 1000, 10000],
+  "joint_predictive_distribution": "Independent Gamma(1,1) priors fixed on every possible directed offdiagonal cell before observations",
+  "primary_operator": "Certified Fenchel lower bound for all observed cells, optimized over a scale of a fixed exact dual witness",
+  "baselines": ["all supported pairwise rank-one witnesses on the four-cycle", "simultaneous Garwood boxes with alpha split across the three predetermined looks"],
+  "calibration_control": "Reuse incompatible four-cycle counts with H=3/16; the same exact center is then a valid collinear model",
+  "decision_rule": "Reject a model family only if the rational lower endpoint of its log evidence bound is at least the rational upper endpoint of log(80)",
+  "performance_claims": "No estimated general power, success percentage or human/physical discovery is inferred from these four streams"
+}

@@ -1,0 +1,1271 @@
+{
+  "plan_sha256": "dd319731bed97b3ccfaa45b71a7d56224797829abca054687895576281765b34",
+  "seed": 2026120803,
+  "evidence_class": "VERIFIED",
+  "data_type": "SYNTHETIC",
+  "family_alpha": "1/20",
+  "stream_alpha": "1/80",
+  "records": [
+    {
+      "stream": "four_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 100,
+      "total_exposure": 800,
+      "total_count": 361,
+      "result": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "407161/200000",
+        "witness": [
+          [
+            "407161/300000",
+            "-407161/200000",
+            "0",
+            "407161/600000"
+          ],
+          [
+            "-407161/200000",
+            "407161/100000",
+            "-407161/200000",
+            "0"
+          ],
+          [
+            "0",
+            "-407161/200000",
+            "407161/100000",
+            "-407161/200000"
+          ],
+          [
+            "407161/600000",
+            "0",
+            "-407161/200000",
+            "407161/300000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "407161/300000",
+            "407161/400000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 2.035805960575402,
+          "float_objective": -21.16000233561876,
+          "scale_maximum": 48.0
+        },
+        "lower_bound": {
+          "lower_rational": "-13733626706727810437113643331925575/649037107316853453566312041152512",
+          "upper_rational": "-54934506826911241748454573327699599/2596148429267413814265248164610048",
+          "lower_display": -21.160002335618678,
+          "upper_display": -21.160002335618678,
+          "width_display": 1.0403873559579848e-30
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -25.54202897029256,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": 4.424146746755795,
+        "status": "INCONCLUSIVE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -27.115912289286427
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -27.115912289286427
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -27.115912289286427
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -27.115912289286427
+        }
+      ],
+      "same_counts_relaxed_calibration": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "35713/62500",
+        "witness": [
+          [
+            "35713/93750",
+            "-35713/62500",
+            "0",
+            "35713/187500"
+          ],
+          [
+            "-35713/62500",
+            "35713/31250",
+            "-35713/62500",
+            "0"
+          ],
+          [
+            "0",
+            "-35713/62500",
+            "35713/31250",
+            "-35713/62500"
+          ],
+          [
+            "35713/187500",
+            "0",
+            "-35713/62500",
+            "35713/93750"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "35713/93750",
+            "35713/125000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 0.571408510842634,
+          "float_objective": -22.336170280860888,
+          "scale_maximum": 48.0
+        },
+        "lower_bound": {
+          "lower_rational": "-115976026781012446328220972944587661/5192296858534827628530496329220096",
+          "upper_rational": "-57988013390506223164110486472291211/2596148429267413814265248164610048",
+          "lower_display": -22.336170280860788,
+          "upper_display": -22.336170280860788,
+          "width_display": 1.0089946978644729e-30
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -26.71819691553467,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      }
+    },
+    {
+      "stream": "four_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 1000,
+      "total_exposure": 8000,
+      "total_count": 3660,
+      "result": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "9417231/500000",
+        "witness": [
+          [
+            "3139077/250000",
+            "-9417231/500000",
+            "0",
+            "3139077/500000"
+          ],
+          [
+            "-9417231/500000",
+            "9417231/250000",
+            "-9417231/500000",
+            "0"
+          ],
+          [
+            "0",
+            "-9417231/500000",
+            "9417231/250000",
+            "-9417231/500000"
+          ],
+          [
+            "3139077/500000",
+            "0",
+            "-9417231/500000",
+            "3139077/250000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "3139077/250000",
+            "9417231/1000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 18.83446267190759,
+          "float_objective": -22.963704505446962,
+          "scale_maximum": 574.0
+        },
+        "lower_bound": {
+          "lower_rational": "-119234371348957144600505517860034347/5192296858534827628530496329220096",
+          "upper_rational": "-59617185381784213612156981553796697/2596148429267413814265248164610048",
+          "lower_display": -22.963704618114406,
+          "upper_display": -22.96370450537264,
+          "width_display": 1.1274176599012439e-07
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -27.345731252788287,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": 0.9668324958951284,
+        "status": "INCONCLUSIVE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -35.92872078036273
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -35.92872078036273
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -35.92872078036273
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -35.92872078036273
+        }
+      ],
+      "same_counts_relaxed_calibration": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "1280379/1000000",
+        "witness": [
+          [
+            "426793/500000",
+            "-1280379/1000000",
+            "0",
+            "426793/1000000"
+          ],
+          [
+            "-1280379/1000000",
+            "1280379/500000",
+            "-1280379/1000000",
+            "0"
+          ],
+          [
+            "0",
+            "-1280379/1000000",
+            "1280379/500000",
+            "-1280379/1000000"
+          ],
+          [
+            "426793/1000000",
+            "0",
+            "-1280379/1000000",
+            "426793/500000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "426793/500000",
+            "1280379/2000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 1.28037974772441,
+          "float_objective": -31.445965271966667,
+          "scale_maximum": 574.0
+        },
+        "lower_bound": {
+          "lower_rational": "-40819196820057262662279812322236291/1298074214633706907132624082305024",
+          "upper_rational": "-163276786694840333272927694536505203/5192296858534827628530496329220096",
+          "lower_display": -31.44596538463381,
+          "upper_display": -31.445965271892042,
+          "width_display": 1.1274176599012439e-07
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -35.827992019307686,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      }
+    },
+    {
+      "stream": "four_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 10000,
+      "total_exposure": 80000,
+      "total_count": 36435,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "4337031/25000",
+        "witness": [
+          [
+            "1445677/12500",
+            "-4337031/25000",
+            "0",
+            "1445677/25000"
+          ],
+          [
+            "-4337031/25000",
+            "4337031/12500",
+            "-4337031/25000",
+            "0"
+          ],
+          [
+            "0",
+            "-4337031/25000",
+            "4337031/12500",
+            "-4337031/25000"
+          ],
+          [
+            "1445677/25000",
+            "0",
+            "-4337031/25000",
+            "1445677/12500"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "1445677/12500",
+            "4337031/50000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 173.48124066435022,
+          "float_objective": 28.134174026390326,
+          "scale_maximum": 6025.0
+        },
+        "lower_bound": {
+          "lower_rational": "73040491704448493754008673146610989/2596148429267413814265248164610048",
+          "upper_rational": "9130061463423872140365618194166133/324518553658426726783156020576256",
+          "lower_display": 28.13417402527297,
+          "upper_display": 28.134174026406374,
+          "width_display": 1.1334033662114565e-09
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 23.752147390599088,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -0.2519028501029218,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -44.911112618370666
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -44.911112618370666
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -44.911112618370666
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -44.911112618370666
+        }
+      ],
+      "same_counts_relaxed_calibration": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "0",
+        "witness": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 0.0,
+          "float_objective": -40.52908598257926,
+          "scale_maximum": 6025.0
+        },
+        "lower_bound": {
+          "lower_rational": "-52609761458109184765685720411428443/1298074214633706907132624082305024",
+          "upper_rational": "-105219522913275886162455168416137723/2596148429267413814265248164610048",
+          "lower_display": -40.52908598369679,
+          "upper_display": -40.52908598256338,
+          "width_display": 1.1334033662114565e-09
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -44.911112618370666,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      }
+    },
+    {
+      "stream": "four_cycle_valid_H0",
+      "cumulative_exposure_per_cell": 100,
+      "total_exposure": 800,
+      "total_count": 327,
+      "result": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "50267/500000",
+        "witness": [
+          [
+            "50267/750000",
+            "-50267/500000",
+            "0",
+            "50267/1500000"
+          ],
+          [
+            "-50267/500000",
+            "50267/250000",
+            "-50267/500000",
+            "0"
+          ],
+          [
+            "0",
+            "-50267/500000",
+            "50267/250000",
+            "-50267/500000"
+          ],
+          [
+            "50267/1500000",
+            "0",
+            "-50267/500000",
+            "50267/750000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "50267/750000",
+            "50267/1000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 0.10053410946619191,
+          "float_objective": -21.03213589598665,
+          "scale_maximum": 49.0
+        },
+        "lower_bound": {
+          "lower_rational": "-54602546570504280173174426973319729/2596148429267413814265248164610048",
+          "upper_rational": "-853164790164129377705850421458083/40564819207303340847894502572032",
+          "lower_display": -21.032135895986553,
+          "upper_display": -21.032135895986553,
+          "width_display": 9.309945351167898e-31
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -25.414162530660434,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": 5.4251431413664175,
+        "status": "INCONCLUSIVE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -25.448379397831822
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -25.448379397831822
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -25.448379397831822
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -25.448379397831822
+        }
+      ]
+    },
+    {
+      "stream": "four_cycle_valid_H0",
+      "cumulative_exposure_per_cell": 1000,
+      "total_exposure": 8000,
+      "total_count": 3695,
+      "result": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "0",
+        "witness": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 0.0,
+          "float_objective": -29.725379441604936,
+          "scale_maximum": 576.0
+        },
+        "lower_bound": {
+          "lower_rational": "-77171497436967501016246480333106819/2596148429267413814265248164610048",
+          "upper_rational": "-38585748573256691659369670947591611/1298074214633706907132624082305024",
+          "lower_display": -29.725379553411706,
+          "upper_display": -29.72537944153285,
+          "width_display": 1.1187885654884071e-07
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -34.10740618808559,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": 1.529782904003587,
+        "status": "INCONCLUSIVE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -34.10740618808559
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -34.10740618808559
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -34.10740618808559
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -34.10740618808559
+        }
+      ]
+    },
+    {
+      "stream": "four_cycle_valid_H0",
+      "cumulative_exposure_per_cell": 10000,
+      "total_exposure": 80000,
+      "total_count": 36747,
+      "result": {
+        "status": "INCONCLUSIVE",
+        "alpha": "1/80",
+        "scale": "0",
+        "witness": [
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 0.0,
+          "float_objective": -39.08381404926314,
+          "scale_maximum": 5977.0
+        },
+        "lower_bound": {
+          "lower_rational": "-25366845614155554844556908335527119/649037107316853453566312041152512",
+          "upper_rational": "-101467382453699740264825892174070955/2596148429267413814265248164610048",
+          "lower_display": -39.08381405036017,
+          "upper_display": -39.08381404923447,
+          "width_display": 1.1256980072693347e-09
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": -43.465840685034046,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": 0.5018126161355723,
+        "status": "INCONCLUSIVE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      },
+      "all_supported_pairwise_witnesses": [
+        {
+          "edge": [
+            0,
+            1
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -43.465840685034046
+        },
+        {
+          "edge": [
+            1,
+            2
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -43.465840685034046
+        },
+        {
+          "edge": [
+            2,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -43.465840685034046
+        },
+        {
+          "edge": [
+            0,
+            3
+          ],
+          "status": "INCONCLUSIVE",
+          "certified_margin": -43.465840685034046
+        }
+      ]
+    },
+    {
+      "stream": "directed_cycle_incompatible_unbounded_gains",
+      "cumulative_exposure_per_cell": 100,
+      "total_exposure": 600,
+      "total_count": 672,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "51318799/1000000",
+        "witness": [
+          [
+            "0",
+            "-51318799/1000000",
+            "51318799/1000000"
+          ],
+          [
+            "51318799/1000000",
+            "0",
+            "-51318799/1000000"
+          ],
+          [
+            "-51318799/1000000",
+            "51318799/1000000",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 51.31879945843534,
+          "float_objective": 58.97077425843274,
+          "scale_maximum": 144.0
+        },
+        "lower_bound": {
+          "lower_rational": "153096882963713580709398371895191213/2596148429267413814265248164610048",
+          "upper_rational": "38274220740928395177349592973799031/649037107316853453566312041152512",
+          "lower_display": 58.97077425843281,
+          "upper_display": 58.97077425843281,
+          "width_display": 1.891648391377143e-30
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 54.58874762375893,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -0.9100026976211546,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "No gain bound needed by this pure skew witness; alpha split over three looks"
+      }
+    },
+    {
+      "stream": "directed_cycle_incompatible_unbounded_gains",
+      "cumulative_exposure_per_cell": 1000,
+      "total_exposure": 6000,
+      "total_count": 6742,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "533710037/1000000",
+        "witness": [
+          [
+            "0",
+            "-533710037/1000000",
+            "533710037/1000000"
+          ],
+          [
+            "533710037/1000000",
+            "0",
+            "-533710037/1000000"
+          ],
+          [
+            "-533710037/1000000",
+            "533710037/1000000",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 533.7100378180415,
+          "float_objective": 770.5062862597192,
+          "scale_maximum": 1604.0
+        },
+        "lower_bound": {
+          "lower_rational": "1000174342319241430666637175990342567/1298074214633706907132624082305024",
+          "upper_rational": "4000697369627883916925906174040305281/5192296858534827628530496329220096",
+          "lower_display": 770.5062861921747,
+          "upper_display": 770.5062862597591,
+          "width_display": 6.758438583543935e-08
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 766.1242595575009,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -2.4338974605428367,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "No gain bound needed by this pure skew witness; alpha split over three looks"
+      }
+    },
+    {
+      "stream": "directed_cycle_incompatible_unbounded_gains",
+      "cumulative_exposure_per_cell": 10000,
+      "total_exposure": 60000,
+      "total_count": 67135,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "2552865439/500000",
+        "witness": [
+          [
+            "0",
+            "-2552865439/500000",
+            "2552865439/500000"
+          ],
+          [
+            "2552865439/500000",
+            "0",
+            "-2552865439/500000"
+          ],
+          [
+            "-2552865439/500000",
+            "2552865439/500000",
+            "0"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 0,
+          "positive_pivots": []
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 5105.730878448902,
+          "float_objective": 7226.071192963831,
+          "scale_maximum": 16191.0
+        },
+        "lower_bound": {
+          "lower_rational": "37519906754772216089228252767947656209/5192296858534827628530496329220096",
+          "upper_rational": "4689988344346943339852827522960749083/649037107316853453566312041152512",
+          "lower_display": 7226.071192963273,
+          "upper_display": 7226.071192963915,
+          "width_display": 6.414559269454519e-10
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 7221.689166328599,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -2.745950658195979,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "No gain bound needed by this pure skew witness; alpha split over three looks"
+      }
+    },
+    {
+      "stream": "one_way_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 100,
+      "total_exposure": 300,
+      "total_count": 516,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "35918333/500000",
+        "witness": [
+          [
+            "35918333/500000",
+            "-35918333/500000",
+            "0"
+          ],
+          [
+            "0",
+            "35918333/500000",
+            "-35918333/500000"
+          ],
+          [
+            "-35918333/500000",
+            "0",
+            "35918333/500000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "35918333/500000",
+            "107754999/2000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 71.83666677223874,
+          "float_objective": 55.13324786965715,
+          "scale_maximum": 165.0
+        },
+        "lower_bound": {
+          "lower_rational": "143134094857221239060384161456779523/2596148429267413814265248164610048",
+          "upper_rational": "143134094857221239060384161456783197/2596148429267413814265248164610048",
+          "lower_display": 55.13324786965709,
+          "upper_display": 55.13324786965709,
+          "width_display": 1.4151733231357409e-30
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 50.751221234983205,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -0.8562678740198761,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      }
+    },
+    {
+      "stream": "one_way_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 1000,
+      "total_exposure": 3000,
+      "total_count": 4959,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "163247419/250000",
+        "witness": [
+          [
+            "163247419/250000",
+            "-163247419/250000",
+            "0"
+          ],
+          [
+            "0",
+            "163247419/250000",
+            "-163247419/250000"
+          ],
+          [
+            "-163247419/250000",
+            "0",
+            "163247419/250000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "163247419/250000",
+            "489742257/1000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 652.9896766247997,
+          "float_objective": 521.5302882773252,
+          "scale_maximum": 1648.0
+        },
+        "lower_bound": {
+          "lower_rational": "1353970038706770172997354357396400793/2596148429267413814265248164610048",
+          "upper_rational": "84623127420410252144095914916531109/162259276829213363391578010288128",
+          "lower_display": 521.5302882697027,
+          "upper_display": 521.530288277327,
+          "width_display": 7.624318041694462e-09
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 517.1482616350288,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -1.2681096765425837,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      }
+    },
+    {
+      "stream": "one_way_cycle_incompatible_H0",
+      "cumulative_exposure_per_cell": 10000,
+      "total_exposure": 30000,
+      "total_count": 49303,
+      "result": {
+        "status": "REJECT_MODEL_FAMILY",
+        "alpha": "1/80",
+        "scale": "6433187193/1000000",
+        "witness": [
+          [
+            "6433187193/1000000",
+            "-6433187193/1000000",
+            "0"
+          ],
+          [
+            "0",
+            "6433187193/1000000",
+            "-6433187193/1000000"
+          ],
+          [
+            "-6433187193/1000000",
+            "0",
+            "6433187193/1000000"
+          ]
+        ],
+        "dual_check": {
+          "valid": true,
+          "symmetric_rank": 2,
+          "positive_pivots": [
+            "6433187193/1000000",
+            "19299561579/4000000"
+          ]
+        },
+        "search": {
+          "status": "CANDIDATE_ONLY",
+          "float_scale": 6433.187193068852,
+          "float_objective": 5173.52794786343,
+          "scale_maximum": 16226.0
+        },
+        "lower_bound": {
+          "lower_rational": "6715623227808287695540492199415414805/1298074214633706907132624082305024",
+          "upper_rational": "13431246455616775696462354518394170313/2596148429267413814265248164610048",
+          "lower_display": 5173.527947863378,
+          "upper_display": 5173.527947863455,
+          "width_display": 7.715482640052369e-11
+        },
+        "threshold": {
+          "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+          "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+          "lower_display": 4.382026634673881,
+          "upper_display": 4.382026634673881,
+          "width_display": 1.3481509610710651e-33
+        },
+        "certified_margin": 5169.145921228704,
+        "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+        "arithmetic": "rational outward enclosures; not proof-assistant verified"
+      },
+      "garwood_box": {
+        "worst_case_score": -1.4150457781581256,
+        "status": "FLOAT64_NEGATIVE_CANDIDATE",
+        "calibration": "Fixed-look baseline alpha split over three looks; quantiles not outward certified"
+      }
+    }
+  ],
+  "all_zero_count_control": {
+    "status": "INCONCLUSIVE",
+    "alpha": "1/80",
+    "scale": "0",
+    "witness": [
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      [
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    ],
+    "dual_check": {
+      "valid": true,
+      "symmetric_rank": 0,
+      "positive_pivots": []
+    },
+    "search": {
+      "status": "CANDIDATE_ONLY",
+      "float_scale": 0.0,
+      "float_objective": -36.92096413473008,
+      "scale_maximum": 0.0
+    },
+    "lower_bound": {
+      "lower_rational": "-11981537880677250746496738660441489/324518553658426726783156020576256",
+      "upper_rational": "-23963075761354501492993477320882971/649037107316853453566312041152512",
+      "lower_display": -36.92096413473008,
+      "upper_display": -36.92096413473008,
+      "width_display": 1.0785207688568521e-32
+    },
+    "threshold": {
+      "lower_rational": "22752783129233138263231978012022559/5192296858534827628530496329220096",
+      "upper_rational": "11376391564616569131615989006011283/2596148429267413814265248164610048",
+      "lower_display": 4.382026634673881,
+      "upper_display": 4.382026634673881,
+      "width_display": 1.3481509610710651e-33
+    },
+    "certified_margin": -41.302990769403955,
+    "numerator": "fixed independent Gamma(1,1) priors, all observed offdiagonal cells",
+    "arithmetic": "rational outward enclosures; not proof-assistant verified"
+  },
+  "cpu_wall_seconds": 2.3114147839999077,
+  "gpu_used": false,
+  "limits": [
+    "No general power estimate",
+    "No physical or human observations",
+    "Poisson/stationarity/calibration assumptions are premises",
+    "INCONCLUSIVE is not model feasibility or truth"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "xi-negative-branches-0.3.0",
+  "entries": [
+    {
+      "id": "STRICT_SEPARATOR_COMPLETENESS",
+      "status": "REFUTED",
+      "preserved_in": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I7"
+    },
+    {
+      "id": "RANK_ONE_SUFFICIENCY",
+      "status": "REFUTED",
+      "preserved_in": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I3"
+    },
+    {
+      "id": "BASIS_INTERVAL_SUFFICIENCY",
+      "status": "REFUTED",
+      "preserved_in": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I6"
+    },
+    {
+      "id": "FIXED_INTERVAL_OPTIONAL_STOPPING",
+      "status": "REFUTED",
+      "preserved_in": "statistics_agent/exact_selection_results.json"
+    },
+    {
+      "id": "FLOAT_COUNT_FINAL_CLAMP",
+      "status": "FIXED_AND_REGRESSION_VERIFIED",
+      "exact_count": 9007199254740995,
+      "old_float_then_int": 9007199254740996,
+      "old_conjugate_slack": -1,
+      "effect": "False INCONCLUSIVE; final rational validator prevented false rejection",
+      "repair": "Keep original validated integer counts in exact scale clamp; reject out-of-int64 before cast",
+      "preserved_in": "proofs_agent/ROOT_OPERATOR_AUDIT.md"
+    },
+    {
+      "id": "DIRECT_GIT_PUSH_TRANSPORT",
+      "status": "RESOLVED_BY_AUTHENTICATED_CONNECTOR",
+      "reason": "CLI had no credentials; no permission denial after explicit approval"
+    },
+    {
+      "id": "OVERSIZE_GITHUB_BLOB",
+      "status": "RESOLVED_LOSSLESS_SPLIT",
+      "reason": "16MiB request cap exceeded by base64",
+      "preserved_in": "benchmark_agent/R001_PUBLIC_SYNC_RECEIPT.json"
+    }
+  ]
+}

@@ -1,0 +1,377 @@
+{
+  "schema": "xi-glitch-claims-0.3.0",
+  "round": "R002",
+  "date": "2026-12-08",
+  "evidence_classes": [
+    "THEOREM",
+    "VERIFIED",
+    "EMPIRICAL",
+    "HYPOTHESIS",
+    "REFUTED"
+  ],
+  "formal_verification": false,
+  "real_world_empirical_results": [],
+  "inherited_claims": "../R001/CLAIMS.json",
+  "claims": [
+    {
+      "result_id": "XI-R002-I1",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Finite upper self-log bounds reduce interval feasibility exactly to maximal-diagonal symmetry/PSD feasibility.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension",
+        "Externally justified H"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I1",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Rank constraints make the problem nonconvex",
+        "Unbounded missing logs can yield nonclosed projections"
+      ],
+      "priority": "Consequence of PSD monotonicity; no priority claim",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I2",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "All complete-model nonnegative linear multipliers are W centered on both sides with sym(W) PSD; a negative supported interval support bound excludes every admissible model.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I2",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Strict separators need not be complete",
+        "Infinite endpoints require zero/sign-compatible coefficients"
+      ],
+      "priority": "Standard conic duality specialized and proved here",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I3",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "For the stated reciprocal four-cycle, interval feasibility holds iff 20*eta+16*delta>=3; rank-one supported PSD parts cannot exclude the nominal data but a rank-two witness does.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension",
+        "Path logs -1/2; closing log -6",
+        "Each observed direction has half-width eta>=0",
+        "All self-logs at most delta>=0"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I3",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Specific explicit family; not every model or observation law"
+      ],
+      "priority": "Independently derived sharp example using classical distance/PSD mathematics; global novelty unclaimed",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I4",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "For connected positive graph Laplacian L and b=e_s-e_t, L-b*b^T/(b^T L^+ b) is centered PSD of rank n-2.",
+      "assumptions": [
+        "Connected graph",
+        "Positive conductances",
+        "Distinct terminals"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I4",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Coordinates/physical electrical mechanism not identified"
+      ],
+      "priority": "Established effective-resistance energy inequality; sparse channel application",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I5",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "The mixed dual I-P excludes one-way cycle data when sum lower logs exceeds sum gain upper bounds.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension",
+        "Observed directed cycle"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I5",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Depends on valid gain calibration"
+      ],
+      "priority": "Direct summation/PSD argument; no priority claim",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I6",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "Reciprocal box skew-feasibility is equivalent to absence of a negative difference-constraint cycle.",
+      "assumptions": [
+        "Independent per-entry interval constraints"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I6",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Does not establish PSD geometry"
+      ],
+      "priority": "Classical difference constraints applied to channel skew",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-BASIS-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Independently passing every fundamental-cycle interval does not imply joint interval skew-feasibility.",
+      "assumptions": [
+        "Intervals share uncertain entries across cycles"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I6",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Fixed exact-valued cycle bases remain valid"
+      ],
+      "priority": "Explicit shared-choice counterexample",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-I7",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "The explicit impossible three-node sparse log input is a limit of finite valid observed inputs and admits no strict finite supported separator.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension",
+        "H=0",
+        "Observed L01=L10=L02=0,L12=1",
+        "Reverse entries20,21 missing"
+      ],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I7",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "A separate forced-face argument proves impossibility",
+        "No generic facial-reduction engine implemented"
+      ],
+      "priority": "Established weak-infeasibility phenomenon with explicit channel construction",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-NO-WITNESS-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Failure to find a negative witness does not establish model feasibility.",
+      "assumptions": [],
+      "derivation": "proofs_agent/SPARSE_INTERVAL_THEOREMS.md I7",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json"
+      ],
+      "limitations": [
+        "Use INCONCLUSIVE unless a finite primal realization is checked"
+      ],
+      "priority": "Follows from explicit weak-infeasible example and incomplete search",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-S2",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "The fixed full-catalogue Gamma-Poisson likelihood mixture is one joint martingale under predictable Poisson acquisition, giving simultaneous-in-time confidence regions.",
+      "assumptions": [
+        "Fixed true rates",
+        "Correct conditional Poisson/product likelihood",
+        "Predictable cells/exposures",
+        "Fixed mixture and units",
+        "All observed cells retained"
+      ],
+      "derivation": "statistics_agent/STATISTICS_R002.md S2-S4",
+      "evidence": [
+        "statistics_agent/exact_selection_results.json",
+        "statistics_agent/statistics_verification.json"
+      ],
+      "limitations": [
+        "Arbitrary marginal dependence insufficient",
+        "No post-data numerator retuning"
+      ],
+      "priority": "Established mixture/Ville/universal-inference ingredients; joint channel application",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-COUNT-CONE",
+      "evidence_class": "THEOREM",
+      "status": "ANALYTIC_PROOF_CANDIDATE",
+      "precise_claim": "A certified lower bound B(W)=-sum f_e*(W_e)-sum Z_ii H_i reaching log(1/alpha) soundly rejects the channel family at any time.",
+      "assumptions": [
+        "Positive separable-gain Gaussian intensities",
+        "Finite normalized Euclidean coordinates",
+        "Unrestricted ambient dimension",
+        "R002-S2 assumptions",
+        "Valid external H",
+        "Valid supported conic dual",
+        "All observed likelihood terms retained"
+      ],
+      "derivation": "core/COUNT_TO_CONE_THEOREM.md sections2-4",
+      "evidence": [
+        "proofs_agent/exact_interval_certificates.py",
+        "proofs_agent/exact_interval_results.json",
+        "core/certified_count_results.json",
+        "statistics_agent/INDEPENDENT_CORE_STATISTICAL_AUDIT.json"
+      ],
+      "limitations": [
+        "One-sided incomplete rejection operator",
+        "Random calibration needs error accounting",
+        "Not a physical discovery"
+      ],
+      "priority": "Project-specific synthesis of classical conjugacy, martingales and conic duality",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-ARITHMETIC",
+      "evidence_class": "VERIFIED",
+      "status": "VERIFIED",
+      "precise_claim": "Rational log enclosures, exact Schur validation and domain checks reproduced the saved decision certificates and passed independent arithmetic audit.",
+      "assumptions": [
+        "Python integer/Fraction arithmetic",
+        "Exact integer counts within int64 range"
+      ],
+      "derivation": "proofs_agent/ROOT_OPERATOR_AUDIT.md",
+      "evidence": [
+        "proofs_agent/root_operator_audit_results.json",
+        "core/certified_count_results.json"
+      ],
+      "limitations": [
+        "Not proof-assistant verification",
+        "Float search only proposes candidate"
+      ],
+      "priority": "Reusable implementation; no numerical novelty claim",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-COUNTS",
+      "evidence_class": "VERIFIED",
+      "status": "VERIFIED",
+      "precise_claim": "A 192-design synthetic baseline, four main synthetic count streams and their negative controls were generated and checked.",
+      "assumptions": [
+        "Recorded seeds/design/Poisson generators"
+      ],
+      "derivation": "benchmark_agent/FINITE_COUNT_BENCHMARK.md",
+      "evidence": [
+        "benchmark_agent/count_results.json",
+        "benchmark_agent/count_raw_data.npz",
+        "core/certified_count_raw.npz",
+        "verification/RUN_SUMMARY.json"
+      ],
+      "limitations": [
+        "No general power percentage",
+        "No real-world empirical evidence",
+        "Baseline quantiles not outward certified"
+      ],
+      "priority": "Implementation evidence, not proof of physical mechanism",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-OPTIONAL-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Repeated fixed 95% Garwood intervals can exclude a true unit rate by time10 with probability0.107697708963649..., above0.05.",
+      "assumptions": [
+        "Unit-rate Poisson process",
+        "Unit exposures",
+        "Look after each exposure through10"
+      ],
+      "derivation": "statistics_agent/STATISTICS_R002.md S1",
+      "evidence": [
+        "statistics_agent/exact_selection_counterexamples.py",
+        "statistics_agent/exact_selection_results.json"
+      ],
+      "limitations": [
+        "Counterexample to inference procedure, not biological effect"
+      ],
+      "priority": "Classical optional-stopping pitfall with exact independently calculated example",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-R002-SELECTION-FAIL",
+      "evidence_class": "REFUTED",
+      "status": "REFUTED",
+      "precise_claim": "Selecting a failed fixed interval among100 independent channels at exposure1 yields family failure1-[(8/3)*exp(-1)]^100≈0.85296354.",
+      "assumptions": [
+        "Independent unit-rate channels",
+        "Fixed95% equal-tail intervals"
+      ],
+      "derivation": "statistics_agent/STATISTICS_R002.md S1",
+      "evidence": [
+        "statistics_agent/exact_selection_results.json"
+      ],
+      "limitations": [
+        "Different dependence changes this exact expression"
+      ],
+      "priority": "Classical multiplicity pitfall; exact example",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    },
+    {
+      "result_id": "XI-ONTOLOGY-R002",
+      "evidence_class": "HYPOTHESIS",
+      "status": "HYPOTHESIS",
+      "precise_claim": "Carrier-independent specific information, developmental anomalous access and subjective continuity remain distinct unestablished hypotheses.",
+      "assumptions": [],
+      "derivation": "XI_GLITCH_CANON_v0.3.0.md sections19-20,30",
+      "evidence": [],
+      "limitations": [
+        "No physical/biological/human data in this round",
+        "Gaussian-family rejection cannot identify an ontology"
+      ],
+      "priority": "No priority or empirical confirmation claim",
+      "formal_proof_assistant_checked": false,
+      "human_peer_reviewed": false
+    }
+  ]
+}
