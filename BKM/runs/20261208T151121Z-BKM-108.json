@@ -1,0 +1,482 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-108",
+  "scheduled_slot_utc": "2026-12-08T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-107",
+    "last_path": "BKM/runs/20261208T141121Z-BKM-107.json",
+    "last_commit": "4b5b59d4c5ff418c843378cd7b5b036ff3119dd0",
+    "checkpoint_blob": "ebb88757b20e9a680f67100380557bafc4455c0b"
+  },
+  "frontier": "F06r",
+  "source_ledger": [
+    {
+      "doi": "10.7554/eLife.42888",
+      "pmid": "31738161",
+      "date": "2019-11-18",
+      "citation": "Kilteni, Houborg & Ehrsson",
+      "url": "https://elifesciences.org/articles/42888",
+      "access": "indexed methods/results and publisher figure/author-response tables; direct raw unavailable",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 90,
+      "cohorts": [
+        30,
+        30,
+        30
+      ],
+      "control": "within-subject 0 vs 100 ms exposure/test delay; passive baseline; separate exposure-dose and tickle experiments",
+      "measurement": "PSE of 2 N test, N; delays ms; tickle rating",
+      "effect": {
+        "corrected_p_immediate_shift": 0.0187905579,
+        "corrected_p_delayed_shift": 0.0060769889,
+        "corrected_p_delayed_vs_baseline": 0.079912476,
+        "corrected_p_immediate_after_delay_vs_baseline": 0.0818924114
+      },
+      "uncertainty": "author-response table 1 multiplicity-corrected p; magnitude/CI of main paired contrast not extracted",
+      "finding": "Repeated systematic delay redistributed attenuation across test times; relative contrasts supported, new delayed response not significantly below passive baseline after correction.",
+      "confounders": [
+        "implicit adaptation vs intentional command",
+        "prediction width/amplitude/decision criterion not separately calibrated",
+        "short-term test with ongoing sensory exposure"
+      ],
+      "data_url": "https://elifesciences.org/articles/42888/figures"
+    },
+    {
+      "doi": "10.1016/j.isci.2022.104077",
+      "pmid": "35372807",
+      "date": "2022-03-14",
+      "citation": "Kilteni & Ehrsson",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8968059/",
+      "access": "indexed methods/results; direct PMC challenge",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 24,
+      "control": "within-subject factorial self/external touch x moving/still receiving limb",
+      "measurement": "PSE and JND, N",
+      "effect": {
+        "self_vs_external_rest_PSE_t": -5.908,
+        "df": 23,
+        "p": "<0.001",
+        "PSE_CI95_N": [
+          -0.332,
+          -0.16
+        ],
+        "self_vs_external_rest_JND_t": 0.331,
+        "JND_p": 0.744,
+        "JND_CI95_N": [
+          -0.034,
+          0.047
+        ],
+        "JND_BF01": 4.432,
+        "moving_vs_rest_external_JND_t": 3.134,
+        "moving_JND_p": 0.005,
+        "moving_JND_CI95_N": [
+          0.019,
+          0.093
+        ],
+        "JND_interaction_p": 0.809
+      },
+      "uncertainty": "paired reported CIs, no raw covariance",
+      "finding": "Self-generated origin mainly shifts perceived magnitude; receiving-limb movement mainly reduces discrimination precision, with a small PSE effect too.",
+      "confounders": [
+        "psychophysical reporting",
+        "movement kinematics differed",
+        "non-significance not equivalence"
+      ],
+      "data_url": null
+    },
+    {
+      "doi": "10.1177/09567976211017505",
+      "pmid": "34878943",
+      "date": "2021-12-08",
+      "issue_date": "2022-01",
+      "citation": "Thomas, Yon, de Lange & Press",
+      "url": "https://journals.sagepub.com/doi/10.1177/09567976211017505",
+      "access": "abstract and publisher open-practices statement; restricted full text",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "active/passive, contact/no-contact, expected/unexpected across 3 experiments",
+      "measurement": "perceived force intensity; units not verified",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Reported enhancement of expected relative to unexpected touch, and stronger perception when active-finger contact removed; rival to generalized attenuation hypothesis.",
+      "confounders": [
+        "reference condition",
+        "motor inhibition and tactile masking",
+        "not preregistered",
+        "raw data not public"
+      ]
+    },
+    {
+      "doi": "10.7554/eLife.90912",
+      "pmid": "38099521",
+      "date": "2023-12",
+      "citation": "Job & Kilteni",
+      "url": "https://elifesciences.org/articles/90912",
+      "access": "indexed methods/results; direct publisher challenge",
+      "type": "preregistered_controlled_human",
+      "species": "human",
+      "n": 90,
+      "cohorts": [
+        30,
+        30,
+        30
+      ],
+      "control": "pure external baseline, contact, no-contact and NOGO; expectation context",
+      "measurement": "PSE/JND, N",
+      "effect": {
+        "exp2_no_contact_vs_baseline_t": 0.45,
+        "df": 29,
+        "p": 0.658,
+        "CI95_N": [
+          -0.05,
+          0.07
+        ],
+        "BF01": 4.69,
+        "exp2_baseline_minus_nogo_no_contact_t": 4.44,
+        "CI95_N_nogo": [
+          0.05,
+          0.13
+        ],
+        "p_nogo": "<0.001",
+        "exp2_nogo_minus_active_t": -2.98,
+        "p_relative": 0.006,
+        "CI95_N_relative": [
+          -0.12,
+          -0.02
+        ],
+        "exp3_baseline_minus_no_contact_t": 4.45,
+        "p_exp3": "<0.001",
+        "CI95_N_exp3": [
+          0.07,
+          0.2
+        ]
+      },
+      "uncertainty": "reported paired contrasts and CIs; direction per named contrast",
+      "finding": "Apparent enhancement relative to inhibited action disappeared against pure external baseline; expected contact followed by missed contact still attenuated.",
+      "confounders": [
+        "different task contexts across experiments",
+        "no-contact timing differences",
+        "response bias and anticipation",
+        "not direct neural or peripheral recording"
+      ]
+    },
+    {
+      "doi": "10.1016/j.isci.2024.111643",
+      "pmid": "39898028",
+      "date": "2024-12-19",
+      "issue_date": "2025-02-21",
+      "citation": "Cemeljic, Job & Kilteni",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11787602/",
+      "access": "indexed methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 85,
+      "recruited": 90,
+      "cohorts": [
+        29,
+        29,
+        27
+      ],
+      "control": "self-touch vs no-self-touch reaching; trial timings and baseline",
+      "measurement": "normalized PSE, dimensionless; motion timing ms",
+      "effect": {
+        "group_by_trial_F": 7.072,
+        "df1": 3.27,
+        "df2": 176.33,
+        "p": "<0.001",
+        "eta_p2": 0.116,
+        "target_rank_biserial": -0.67,
+        "target_CI95": [
+          -0.286,
+          -0.123
+        ],
+        "early_d": -0.091,
+        "early_p_FDR": 0.737,
+        "early_CI95": [
+          -0.105,
+          0.075
+        ]
+      },
+      "uncertainty": "reported CIs and FDR-adjusted pairwise p; no raw time series",
+      "finding": "Attenuation developed across movement toward anticipated self-touch, not in comparable no-self-touch reaching.",
+      "confounders": [
+        "5 exclusions",
+        "timing binning",
+        "kinematic control not exact",
+        "shared research group"
+      ]
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.0889-25.2026",
+      "pmid": "42493413",
+      "date": "2026-09-02",
+      "citation": "Moran, Hogendoorn & Landau",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13540616/",
+      "access": "indexed methods/results",
+      "type": "controlled_human_EEG",
+      "species": "human",
+      "n": 35,
+      "recruited": 39,
+      "control": "passive unpredictable stimulation, active expected and 20% omission trials; block order counterbalanced",
+      "measurement": "EEG cross-decoding accuracy and timing, ms",
+      "effect": {
+        "active_trained_omission_decoding_window_ms": [
+          120,
+          250
+        ],
+        "passive_trained_omission": "near chance overall; exploratory order dependence",
+        "accuracy": null
+      },
+      "uncertainty": "exact decoding effect size/CI unavailable; four excluded by passive decoding threshold",
+      "finding": "Expected stimulus location decodable in omission trials using active training; passive-trained generalization largely null, so prediction is not necessarily identical to afferent representation.",
+      "confounders": [
+        "fixed location per block confounds spatial attention",
+        "early stimulus artifact excluded",
+        "classifier selection",
+        "prediction vs prediction error unresolved"
+      ],
+      "data_url": "https://osf.io/yw8sa/"
+    }
+  ],
+  "new_evidence": {
+    "distinct_new_dois": 6,
+    "distinct_new_pmids": 6,
+    "distinct_confirmed_primary_cohorts": null,
+    "independent_intentional_control_replications": 0,
+    "summary": "Temporal retuning of tactile prediction is supported under experimental adaptation; magnitude, precision and neutral reference must be separated. EEG omission provides prediction-related neural evidence, not command access."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed indexed",
+      "PMC indexed",
+      "eLife indexed",
+      "SAGE abstract",
+      "OSF direct attempt",
+      "OpenSciCode indexed"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "notes": "2019 publisher source-data DOCX links listed but files not analyzed; 2022 gating data not publicly shareable; 2022 Thomas no public data; OSF yw8sa direct access failed, OpenSciCode reported HTTP 401 in September. No joint calibrated paired afferent and neural data acquired."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u: task/action",
+      "v: external sensory contingency",
+      "motor prediction",
+      "peripheral afference",
+      "central sensory estimate",
+      "decision criterion",
+      "receiving-limb movement",
+      "discrimination noise",
+      "PSE",
+      "JND",
+      "EEG feature"
+    ],
+    "edges": [
+      {
+        "from": "u: task/action",
+        "to": "motor prediction",
+        "sign": "context_dependent",
+        "evidence": [
+          "10.1016/j.isci.2024.111643",
+          "10.1523/JNEUROSCI.0889-25.2026"
+        ],
+        "condition": "learned action-effect coupling"
+      },
+      {
+        "from": "v: external sensory contingency",
+        "to": "motor prediction",
+        "sign": "retuning",
+        "evidence": [
+          "10.7554/eLife.42888"
+        ],
+        "condition": "systematic temporal mismatch"
+      },
+      {
+        "from": "peripheral afference",
+        "to": "central sensory estimate",
+        "sign": "+",
+        "evidence": [],
+        "condition": "model assumption"
+      },
+      {
+        "from": "motor prediction",
+        "to": "central sensory estimate",
+        "sign": "negative_or_context_dependent",
+        "evidence": [
+          "10.1177/09567976211017505",
+          "10.7554/eLife.90912"
+        ],
+        "condition": "self-touch and reference controlled; competing explanation"
+      },
+      {
+        "from": "decision criterion",
+        "to": "PSE",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "measurement model nuisance"
+      },
+      {
+        "from": "receiving-limb movement",
+        "to": "discrimination noise",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.isci.2022.104077"
+        ],
+        "condition": "movement of stimulated limb"
+      },
+      {
+        "from": "discrimination noise",
+        "to": "JND",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.isci.2022.104077"
+        ],
+        "condition": "logistic psychometric model"
+      },
+      {
+        "from": "motor prediction",
+        "to": "EEG feature",
+        "sign": "unknown",
+        "evidence": [
+          "10.1523/JNEUROSCI.0889-25.2026"
+        ],
+        "condition": "omission decoding, not causal anatomical isolation"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(tau,log_sigma,log_A,criterion,log_noise)",
+    "u": "intent/action and task context",
+    "v": "external feedback contingency incl delay",
+    "w": "arousal, attention, kinematics, criterion drift and noise",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative d tau/dt=alpha*(v_delay-tau)+w_tau; other components unspecified, no empirical calibration",
+    "measurement": "y=H(x)+epsilon; K(t)=A exp(-(t-tau)^2/(2 sigma^2)); PSE(t)=PSE_neutral(t)-K(t)+criterion_drift; Pr(comparison stronger)=logistic((comparison-PSE)/s); JND=s log(3)",
+    "units": {
+      "tau": "ms",
+      "sigma": "ms",
+      "A": "N or normalized PSE units consistently",
+      "t": "ms"
+    },
+    "assumptions": "neutral reference matched, drift removed; K strictly positive; single Gaussian is a testable hypothesis, not established physiology"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0109",
+    "type": "analytic_identifiability_and_counterexample_known_log_quadratic_algebra_application",
+    "assumptions": [
+      "single positive Gaussian attenuation kernel",
+      "matched neutral baseline and calibrated stable criterion",
+      "equal probe spacing h>0, fixed state across probes",
+      "strictly positive attenuation estimates"
+    ],
+    "derivation": "l_i=log K(t0+i h), D=l_- -2l_0+l_+=-h^2/sigma^2. If D<0, sigma^2=-h^2/D, tau=t0+sigma^2*(l_+-l_-)/(2h), A=exp(l_0+(t0-tau)^2/(2sigma^2)). Two samples identify only log ratio: tau=(t1+t2)/2+sigma^2 log(K2/K1)/(t2-t1); A adjusts to K1, so infinite solutions. A temporal sign exchange in delta K rejects a uniform positive scaling of a fixed nonnegative kernel, but not mixtures or criterion drift.",
+    "robustness": "If absolute log errors <= eta independently, curvature error <=4 eta. Dhat+4 eta<0 certifies finite negative curvature; Dhat-4 eta>0 rejects Gaussian; otherwise inconclusive. Positive calibrated K and log error bounds required.",
+    "falsification": "At least a fourth independent probe to test log-quadratic fit; log second differences must agree within 8 eta for disjoint stencils (conservative bound), or reject model; do not infer biology from fit alone. Two-time sign reversal cannot identify shift vs width or mixture. Neutral PSE and decision effects must be checked.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "const h=50,t0=50;\nconst K=(A,tau,sigma,t)=>A*Math.exp(-((t-tau)**2)/(2*sigma*sigma));\nconst fit=ys=>{const [a,b,c]=ys.map(Math.log),D=a-2*b+c,s2=-h*h/D,tau=t0+s2*(c-a)/(2*h);return {A:Math.exp(b+(t0-tau)**2/(2*s2)),tau,sigma:Math.sqrt(s2)}};\nlet maxError=0,n=0;\nfor(const A of [.1,.2,.3,.4,.5])for(const tau of [-50,0,50,100,150])for(const sigma of [30,45,60,80,100]){const f=fit([0,50,100].map(t=>K(A,tau,sigma,t)));maxError=Math.max(maxError,Math.abs(f.A-A),Math.abs(f.tau-tau),Math.abs(f.sigma-sigma));n++}\nconst first=[0,50,100].map(t=>K(.3,0,60,t)),s=100,tau=50+s*s*Math.log(first[2]/first[0])/100,A=first[0]*Math.exp(tau*tau/(2*s*s)),second=[0,50,100].map(t=>K(A,tau,s,t)),post=[0,50,100].map(t=>K(.3,100,60,t));\nconst effects=[-5.908/Math.sqrt(24),.331/Math.sqrt(24),3.134/Math.sqrt(24),.45/Math.sqrt(30),4.44/Math.sqrt(30),-2.98/Math.sqrt(30)];\nconsole.log({n,maxError,first,second,alternate:{A,tau,sigma:s},post,midDifference:first[1]-second[1],effects,eta:7.072*3.27/(7.072*3.27+176.33)});",
+      "output": {
+        "n": 125,
+        "max_abs_numeric_parameter_error_mixed_units": 1.4210854715202004e-13,
+        "probe_times_ms": [
+          0,
+          50,
+          100
+        ],
+        "model_A": {
+          "A": 0.3,
+          "tau": 0,
+          "sigma": 60,
+          "values": [
+            0.3,
+            0.21199448335731486,
+            0.07480566263318886
+          ]
+        },
+        "model_B": {
+          "A": 0.4453427467208333,
+          "tau": -88.88888888888889,
+          "sigma": 100,
+          "values": [
+            0.30000000000000004,
+            0.1697519120362268,
+            0.07480566263318886
+          ]
+        },
+        "mid_difference": 0.04224257132108805,
+        "post_shift_values": [
+          0.07480566263318886,
+          0.21199448335731486,
+          0.3
+        ],
+        "aggregate_dz": [
+          -1.2059654500302515,
+          0.06756509207176933,
+          0.6397250711568734,
+          0.08215838362577492,
+          0.8106293851076459,
+          -0.544071073788465
+        ],
+        "aggregate_dz_order": [
+          "2022 PSE self vs external rest",
+          "2022 JND self vs external rest",
+          "2022 JND moving vs rest external",
+          "2023 no-contact vs baseline",
+          "2023 baseline minus no-contact NOGO",
+          "2023 NOGO minus active"
+        ],
+        "eta_p2_Cemeljic": 0.11594288929898328
+      },
+      "interpretation": "synthetic parameter recovery only; aggregate reanalysis of t and F statistics not raw data; mixed-units numerical error is a computational diagnostic only"
+    }
+  },
+  "control_axes": {
+    "measurement": "psychophysics plus independent EEG omission representation",
+    "modulation": "task-dependent",
+    "causal_effect": "controlled contingency at protocol level",
+    "selective_control": "timing and context dependence, not isolated voluntary tuning of biological operator",
+    "bidirectional_control": "relative learning/unlearning effects at two timings, not independent on-demand commands",
+    "retention_without_feedback": "not demonstrated long-term",
+    "generalization": "not established",
+    "full_access": "not established"
+  },
+  "red_team": [
+    "reference condition can create apparent enhancement",
+    "PSE confounded by decision criterion and comparison noise",
+    "JND not a direct receptor or firing measure",
+    "null not equivalence",
+    "EEG decoding not direct anatomy or controllability",
+    "shared research group and possible cohort overlap; no count of independent replication",
+    "publication bias unquantified",
+    "Gaussian is deliberately restrictive; mixtures and state changes can mimic it",
+    "no self-experiment or clinical advice"
+  ],
+  "negative_null_findings": [
+    "2019 delayed vs passive baseline corrected p=.079912476, despite relative retuning",
+    "2022 JND self/external rest BF01=4.432; no reliable change",
+    "Thomas opposing enhancement report; Job pure external baseline contradicts general enhancement",
+    "Moran passive-trained omission decoding mostly chance",
+    "raw human data unavailable; no joint neural and psychophysical identification"
+  ],
+  "next_frontier": "F06s",
+  "next_question": "Can randomized active/passive and omission trials with a neutral sensory baseline and matched cue-only attention distinguish a prediction template from a decision-criterion shift or prediction-error signal? Prioritize open EEG/MEG plus paired psychophysics and cross-context holdout, not another uncalibrated PSE-only fit.",
+  "decisions": [
+    "Moved to tactile attenuation per prior checkpoint fallback because no joint paired vestibular data obtained",
+    "Used Gaussian log-curvature as falsifiable reduced model, not physiological assumption",
+    "Included 2026 EEG study and rival enhancement report",
+    "No raw analysis or individual physiology claims"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main": false,
+    "merge": false,
+    "release": false
+  }
+}
