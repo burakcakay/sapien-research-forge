@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-103",
-  "last_path": "BKM/runs/20261208T101121Z-BKM-103.json",
-  "last_commit": "70374931d4894c745cd3e331ed61ac4fad0fe8fa",
+  "last_run": "BKM-104",
+  "last_path": "BKM/runs/20261208T111121Z-BKM-104.json",
+  "last_commit": "4bff1b9873ccb88fe84029b86733927819b83da2",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -439,9 +439,14 @@
     "10.1152/jn.1998.80.2.610",
     "10.3200/jmbr.39.1.68-78",
     "10.1113/jphysiol.2002.026526",
-    "10.1523/jneurosci.2611-14.2014"
+    "10.1523/jneurosci.2611-14.2014",
+    "10.1126/sciadv.abe0401",
+    "10.1523/jneurosci.0572-07.2007",
+    "10.1152/jn.91041.2008",
+    "10.1523/eneuro.0249-21.2021",
+    "10.1113/jphysiol.1980.sp013400"
   ],
-  "next_frontier": "F06n",
+  "next_frontier": "F06o",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -652,7 +657,9 @@
     "F06l BKM-M0103: trained-context target-feedback-free control plus active conditioning identifies only P+c and a+b+d, not context-independent retention or unsupported command; three synthetic models anchored to SCI 76/69 reproduce both cells. Neutral context + randomized command/feedback and matched probe required; anatomical locus still unresolved.",
     "Stroke Table 2 late nonresponders control 115.5±5.0 vs conditioned 103.6±2.1, reported within-session -10.1±2.8; responders control 87.2±6.3, conditioned 73.2±6.5, within -14±3.3. Outcome-selected contrasts descriptive only. SCI randomized 6/9 vs 0/4 Fisher .06993; Iowa 10/18 acute. 2009 n15 unique/17 exposures, 2013 recruitment curve n12 subset not independent, Makihara overlap and n unverified. No raw waveform or independent long-term replication.",
     "F06m BKM-M0104: local h=C A, s=C G D yields exact spindle fold bound [(s/h)aL/dU,(s/h)aU/dL] only under independent calibrated positive bounds. Constant M-wave cannot constrain A; 25 synthetic parameter pairs reproduce both outputs, no physiological G estimate.",
-    "Mrachacz-Kersting 2019: 14 consented vs 8+8 exposures with 3 overlaps implies 13 if all included; unresolved. 2 individuals succeed both directions. Hmax standing vs M1 sitting; M2 null not equivalence; historical comparator not independent. Morita differential probe sensitivity and Lin afferent threshold caveats. Dimitriou direct Ia recordings n7/9 units not isolated gamma command. No raw paired data, no independent long-term replication."
+    "Mrachacz-Kersting 2019: 14 consented vs 8+8 exposures with 3 overlaps implies 13 if all included; unresolved. 2 individuals succeed both directions. Hmax standing vs M1 sitting; M2 null not equivalence; historical comparator not independent. Morita differential probe sensitivity and Lin afferent threshold caveats. Dimitriou direct Ia recordings n7/9 units not isolated gamma command. No raw paired data, no independent long-term replication.",
+    "F06n BKM-M0105: local two-feature probe contrast matrix rejects fixed common scalar gain if calibrated determinant interval excludes zero; synthetic [2.04,3.72]. Finite contrast rank two does not prove two latent commands (z,z^2 counterexample); local Jacobian with matched state required.",
+    "Papaioannou 8 Ia/6 humans prep suppression, not direct gamma or dynamic gain; Burke 12/13 unchanged in ankle anticipation, different task. Hospod 26 humans/32 units; Ribot-Ciscar 18 units task-dependent features; Ackerley n32 behavior and 7/9 units recording, no uncued neural comparator, EDA confound. No raw data or long-term independent replication; same-lab overlap unverified."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1078,15 +1085,21 @@
     "9705454",
     "17251172",
     "12456841",
-    "25297092"
+    "25297092",
+    "33627426",
+    "17494703",
+    "19036863",
+    "35022185",
+    "6450832"
   ],
-  "next_question": "Can direct human spindle afferent recordings during preparation without movement, with matched kinematics and agonist/antagonist EMG, establish a sensory-gain command independent of motor execution? Prioritize microneurography, preparatory attention and negative controls; seek actual open individual data and independent cohorts rather than more H-reflex summaries.",
+  "next_question": "Can a common scalar fusimotor state explain task-specific static/dynamic tuning, or does a local independent two-feature command Jacobian survive matched ultrasound fascicle mechanics, EMG, arousal and history? Seek simultaneously calibrated feature probes and direct gamma recordings, independent datasets and negative controls; if unavailable pivot to another sensory modality rather than repeating summaries.",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
-    "distinct_confirmed_primary_cohorts": 5,
+    "distinct_primary_reports": 5,
+    "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0104",
+    "mathematical_id": "BKM-M0105",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
