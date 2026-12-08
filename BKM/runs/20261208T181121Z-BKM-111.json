@@ -1,0 +1,448 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-111",
+  "scheduled_slot_utc": "2026-12-08T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-110",
+    "last_path": "BKM/runs/20261208T171121Z-BKM-110.json",
+    "last_commit": "acb2d35a710e1b474e2d4632606423a1ddea765b",
+    "checkpoint_blob": "70017d73a3ba5f126dd3117a67b3767699aa264a"
+  },
+  "frontier": "F06u",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.cogpsych.2005.10.002",
+      "pmid": "16890214",
+      "date": "2006-08-04",
+      "citation": "Ratcliff, Modeling response signal and response time data",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2397556/",
+      "access": "full text, methods and table 1",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 7,
+      "comparator": "free response speed/accuracy vs randomized response signals 50,100,200,400,800,1800 ms",
+      "measurement": "choice, RT and model fit",
+      "unit": "ms, chi-square, BIC",
+      "effect": {
+        "mean_chi_square_RT_only": {
+          "diffusion": 341,
+          "LCA": 335
+        },
+        "joint": {
+          "diffusion_partial": 421,
+          "diffusion_guess": 425,
+          "LCA_partial": 661,
+          "LCA_guess": 561
+        },
+        "mean_BIC": {
+          "diffusion_partial": 31789,
+          "diffusion_guess": 31799
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small intensively sampled cohort",
+        "task order",
+        "different criteria across tasks",
+        "in-sample fit, not held-out"
+      ]
+    },
+    {
+      "doi": "10.3758/bf03193669",
+      "pmid": "16773893",
+      "date": "2006-02",
+      "citation": "Diederich & Busemeyer, Modeling the effects of payoff on response bias",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16773893/",
+      "access": "abstract",
+      "type": "controlled_human_model_comparison",
+      "species": "human",
+      "n": null,
+      "comparator": "three payoffs and three response deadlines",
+      "measurement": "choice probability and RT",
+      "unit": "probability, time",
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Two-stage model fit better; drift-change model had difficulty predicting choice probability by deadline.",
+      "confounders": [
+        "deadline anticipation",
+        "model family restrictions",
+        "published comment PMID 18372746 not adjudicated"
+      ]
+    },
+    {
+      "doi": "10.1038/s41598-021-95833-7",
+      "pmid": "34417478",
+      "date": "2021-08-20",
+      "citation": "Thakur et al., Implicit and explicit learning of Bayesian priors",
+      "url": "https://www.nature.com/articles/s41598-021-95833-7",
+      "access": "indexed methods and results; direct PMC challenge",
+      "type": "controlled_human_learning",
+      "species": "human",
+      "n": 108,
+      "n_by_experiment": [
+        67,
+        41
+      ],
+      "comparator": "implicit, partially explicit and informed groups; color-specific orientation priors",
+      "measurement": "choice and reaction time, fitted DDM",
+      "unit": "probability, ms",
+      "effect": {
+        "experiment2_model_predicted_choice_negative_positive_prior": {
+          "implicit": [
+            0.448,
+            0.55
+          ],
+          "explicit": [
+            0.318,
+            0.646
+          ]
+        }
+      },
+      "uncertainty": null,
+      "confounders": [
+        "32 participants excluded for accuracy",
+        "awareness classified by retrospective questionnaire",
+        "pooled parameter fits",
+        "effects are model predictions, not raw choice proportions"
+      ]
+    },
+    {
+      "doi": "10.7554/eLife.46331",
+      "pmid": "31264959",
+      "date": "2019-07-02",
+      "citation": "Urai et al., Choice history biases subsequent evidence accumulation",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6606080/",
+      "access": "indexed full-text results and data availability; direct eLife challenge",
+      "type": "human_multidataset_secondary_analysis",
+      "species": "human",
+      "n": null,
+      "comparator": "six existing datasets, history-dependent vs baseline DDM",
+      "measurement": "choice repetition, RT, model fit",
+      "unit": "dataset count, correlation",
+      "effect": {
+        "both_biases_best_AIC_datasets": 5,
+        "total_datasets": 6,
+        "drift_correlation_stronger_datasets": 5
+      },
+      "uncertainty": {
+        "mean_parameter_correlation_rho": -0.2884,
+        "range": [
+          -0.413,
+          -0.0757
+        ],
+        "BF10": 0.0473
+      },
+      "confounders": [
+        "cohort reuse",
+        "previous choice not independently randomized",
+        "restricted DDM family",
+        "arousal",
+        "two tasks lack trial outcome feedback but no retention intervention"
+      ]
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.5613-10.2011",
+      "pmid": "21525274",
+      "date": "2011-04-27",
+      "citation": "Hanks et al., Elapsed decision time affects weighting of prior probability",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3356114/",
+      "access": "indexed full-text results and abstract",
+      "type": "controlled_human_and_animal",
+      "species": "human and rhesus macaque",
+      "n": {
+        "human": 2,
+        "macaque": 4
+      },
+      "comparator": "neutral vs biased prior, stimulus reliability variation",
+      "measurement": "choice, RT, macaque LIP activity",
+      "unit": "probability, time, fitted prior scaling",
+      "effect": {
+        "human_prior_scaling": [
+          0.88,
+          0.85
+        ],
+        "macaque_mean": 0.88
+      },
+      "uncertainty": {
+        "macaque_reported_plus_minus": 0.01,
+        "type": null
+      },
+      "confounders": [
+        "two humans",
+        "species extrapolation",
+        "endogenous RT depends on evidence reliability",
+        "LIP association does not prove causal site"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/j.cogpsych.2005.10.002",
+      "evidence_class": "controlled_human_within_subject",
+      "finding": {
+        "mean_chi_square_RT_only": {
+          "diffusion": 341,
+          "LCA": 335
+        },
+        "joint": {
+          "diffusion_partial": 421,
+          "diffusion_guess": 425,
+          "LCA_partial": 661,
+          "LCA_guess": 561
+        },
+        "mean_BIC": {
+          "diffusion_partial": 31789,
+          "diffusion_guess": 31799
+        }
+      }
+    },
+    {
+      "doi": "10.3758/bf03193669",
+      "evidence_class": "controlled_human_model_comparison",
+      "finding": "Two-stage model fit better; drift-change model had difficulty predicting choice probability by deadline."
+    },
+    {
+      "doi": "10.1038/s41598-021-95833-7",
+      "evidence_class": "controlled_human_learning",
+      "finding": {
+        "experiment2_model_predicted_choice_negative_positive_prior": {
+          "implicit": [
+            0.448,
+            0.55
+          ],
+          "explicit": [
+            0.318,
+            0.646
+          ]
+        }
+      }
+    },
+    {
+      "doi": "10.7554/eLife.46331",
+      "evidence_class": "human_multidataset_secondary_analysis",
+      "finding": {
+        "both_biases_best_AIC_datasets": 5,
+        "total_datasets": 6,
+        "drift_correlation_stronger_datasets": 5
+      }
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.5613-10.2011",
+      "evidence_class": "controlled_human_and_animal",
+      "finding": {
+        "human_prior_scaling": [
+          0.88,
+          0.85
+        ],
+        "macaque_mean": 0.88
+      }
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Nature indexed text",
+      "eLife indexed text"
+    ],
+    "open_data": [
+      {
+        "url": "https://github.com/DobyRahnev/pre_post_cues",
+        "status": "public listing located; raw not processed"
+      },
+      {
+        "url": "https://doi.org/10.6084/m9.figshare.7268558",
+        "status": "article reports CC BY 4.0 data; raw not processed"
+      }
+    ],
+    "blockers": [
+      "container DNS failed for GitHub and Figshare APIs",
+      "publisher challenge"
+    ],
+    "raw_human_analysis": false,
+    "held_out_human_model_comparison": false,
+    "aggregate_reanalysis": {
+      "partial_better": 3,
+      "guess_better": 3,
+      "ties": 1,
+      "RT_diffusion_better": 5,
+      "RT_LCA_better": 2,
+      "thakur_model_predicted_contrast": {
+        "implicit": 0.10200000000000004,
+        "explicit": 0.328
+      }
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "instruction_or_intent"
+      },
+      {
+        "id": "s",
+        "type": "physical_evidence"
+      },
+      {
+        "id": "x",
+        "type": "latent_accumulator"
+      },
+      {
+        "id": "c",
+        "type": "decision_boundary"
+      },
+      {
+        "id": "y",
+        "type": "choice_and_RT"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "noise_arousal_history"
+      }
+    ],
+    "edges": [
+      {
+        "from": "s",
+        "to": "x",
+        "sign": "signed",
+        "evidence": "Ratcliff 2006 model"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "Thakur 2021 model; not direct neural actuation"
+      },
+      {
+        "from": "u",
+        "to": "c",
+        "sign": "context-dependent",
+        "evidence": "candidate equivalent explanation"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "threshold-dependent",
+        "evidence": "sequential sampling model"
+      },
+      {
+        "from": "c",
+        "to": "y",
+        "sign": "threshold-dependent",
+        "evidence": "model"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "Urai 2019 history association"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis; not calibrated"
+      }
+    ]
+  },
+  "model": {
+    "state": "x latent accumulator; optional c boundary center",
+    "input": "u instruction/intent",
+    "feedback": "v external feedback",
+    "disturbances": "w diffusion noise, arousal, history",
+    "dynamics": "dx/dt=mu(s,t)+b(u,v,t)+w(t), interpreted as SDE dx=[mu+b]dt+sigma dW; c(t) may vary",
+    "measurement": "y=H(x,c)+epsilon; choice/RT from first crossing of c(t)±a(t); forced choice sign(x-c) at independent response signal; separate neural localizer optional"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0112",
+    "type": "analytic_pathwise_counterexample_and_synthetic_check_not_novel_general_theorem",
+    "claim": "For arbitrary deterministic differentiable h(t) with h(0)=0, translation x'=x-h and c'=c-h with drift b'=b-dh/dt preserves signed distance x-c at all times and thus first-passage choice/time and forced response for identical noise. Starting offset can also be moved if initial coordinate translated consistently.",
+    "proof": "x'-c'=x-c identically. Both upper and lower boundary crossing inequalities coincide pathwise; any exogenous response time sees identical sign. Hence randomizing response time alone cannot separate drift bias from time-dependent boundary center when both are free.",
+    "assumptions": [
+      "same noise and sensory input",
+      "same boundary width a(t)>0",
+      "translation applied consistently to initial state and both bounds",
+      "readout depends on x-c; no independent absolute measurement"
+    ],
+    "falsification": "For a fixed candidate h, independently calibrated neural measurement of x (stable gain and offset across cues) or independent boundary center constraints that contradict h reject this equivalence for that model; choices alone cannot. Held-out neural predictions or experimental boundary calibration required.",
+    "limitations": [
+      "not a claim that all biological decision mechanisms equivalent",
+      "fixed symmetric boundary models can distinguish restricted drifts",
+      "fast-guess mixtures not compared on raw data",
+      "no biological calibration"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "let seed=123456789; const rng=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed;}; let mismatches=0,maxerr=0,forcedChecks=0,forcedMismatch=0,paths=0; for(let p=0;p<10000;p++){let x=0,z=0,hitA=0,hitB=0,ta=0,tb=0; const a=(p%7)-3,b=(p%5)-2; let h=0; for(let t=1;t<=100;t++){const noise=(rng()%11)-5; const hn=a*t+Math.trunc(b*t*t/50); x+=noise+hn-h;z+=noise;h=hn;maxerr=Math.max(maxerr,Math.abs(x-z-h));if(!hitA&&Math.abs(x)>=30){hitA=Math.sign(x);ta=t;}if(!hitB&&(z>=30-h||z<=-30-h)){hitB=z>=30-h?1:-1;tb=t;}if(t%10===0){forcedChecks++;if(Math.sign(x)!==Math.sign(z+h))forcedMismatch++;}} if(hitA!==hitB||ta!==tb)mismatches++;paths++;} return {paths,mismatches,maxerr,forcedChecks,forcedMismatch};",
+      "output": {
+        "paths": 10000,
+        "mismatches": 0,
+        "maxerr": 0,
+        "forcedChecks": 100000,
+        "forcedMismatch": 0
+      },
+      "method": "seeded integer random walks, discrete first-passage analog, 100 steps each, forced readouts every 10 steps; exact integer arithmetic"
+    },
+    "aggregate_reanalysis": {
+      "source": "Ratcliff table 1 and Thakur experiment 2 model predictions",
+      "code": "partial=[409,494,459,365,424,289,505]; guess=[406,557,468,324,424,297,503]; count pairwise comparisons; RT-only arrays [350,428,375,272,374,199,395] and [353,389,423,297,271,202,413]; differences .550-.448 and .646-.318",
+      "output": {
+        "partial_better": 3,
+        "guess_better": 3,
+        "ties": 1,
+        "RT_diffusion_better": 5,
+        "RT_LCA_better": 2,
+        "thakur_model_predicted_contrast": {
+          "implicit": 0.10200000000000004,
+          "explicit": 0.328
+        }
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "behavioral choice and RT measured; absolute accumulator not independently calibrated",
+    "modulation": "prior and instruction influence behavior",
+    "causal_effect": "task manipulation supported, latent mechanism not uniquely causal",
+    "selectivity": "unidentified",
+    "bidirectional": "behavioral biases across cues only, not independent physiological control",
+    "retention_without_feedback": "not tested as trained retention",
+    "generalization": "multi-task history association, no universal policy"
+  },
+  "red_team": [
+    "model equivalence exact only under translated observation",
+    "small samples and pooled fitting",
+    "in-sample AIC/BIC not mechanistic evidence",
+    "RT selection/endogeneity",
+    "arousal and motor preparation may confound neural proxy",
+    "post-hoc awareness and exclusions",
+    "publication bias unquantified",
+    "no clinical or self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "No raw human trial comparison completed",
+    "Ratcliff reports partial vs guessing diffusion not distinguishable by goodness of fit",
+    "Diederich constant drift model struggled with deadline effects",
+    "No new selective bidirectional retained voluntary physiological access"
+  ],
+  "next_frontier": "F06v",
+  "next_question": "Can independently calibrated neural readouts anchor accumulator coordinates across payoff and response-signal contexts, and can a held-out intervention discriminate dynamic boundary translation from drift bias? Prioritize open trial-level neural and choice data or registered studies, then assess arousal/motor calibration.",
+  "decisions": [
+    "Selected dynamic translation counterexample and integer random walk as extension of F06s/F06t",
+    "Did not equate model prediction with observed physiological effect",
+    "Retained raw data analysis as unresolved"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "allowed_paths": [
+      "BKM/runs/20261208T181121Z-BKM-111.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
