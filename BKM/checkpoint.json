@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-094",
-  "last_path": "BKM/runs/20261208T011121Z-BKM-094.json",
-  "last_commit": "a0986121a49548e48b720ec0774e77b3a6eb76b6",
+  "last_run": "BKM-095",
+  "last_path": "BKM/runs/20261208T021121Z-BKM-095.json",
+  "last_commit": "a7144dbae2470b5e08f3e6bcd4a922b09c1befb7",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -397,9 +397,13 @@
     "10.1186/1743-0003-7-34",
     "10.1523/eneuro.0498-18.2019",
     "10.1016/j.clinph.2008.11.015",
-    "10.1109/iembs.2011.6091560"
+    "10.1109/iembs.2011.6091560",
+    "10.1038/s41598-021-96893-5",
+    "10.3389/fnhum.2023.1077039",
+    "10.1038/s41539-024-00242-w",
+    "10.3390/brainsci16080886"
   ],
-  "next_frontier": "F06e",
+  "next_frontier": "F06f",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -592,7 +596,9 @@
     "Smith n10 high gamma significant 9 right/8 left but spatial EEG/fMRI match both only 2; Mattei n11 published decoding on execution, no inference to imagery; Ma n25/22500 trials, independent EMG/EOG not verified. F06c artifact transfer calibration or direct neural recordings.",
     "F06c BKM-M0094: stable scalar c(k)=a/(1-b*k), same c(1)=1 with a approaching zero; two gains identify normalized a,b under stationary calibrated linear model, third gain falsifies; no human gain calibration. Cerf 596/864 real vs 31.2% replay decoder output, not neural direct effect. Corlier 4/6 relative gamma, 5/6 absolute increase and 1 decrease. Matsuhashi 5/7 vs 0/3 significance labels, descriptive Fisher two-sided .1667, side null not equivalence, pilot overlap unresolved. Syrjanen 0/20 theta, all >=2 features; public processed data candidate, no raw signals. F06d fixed duration physiological slopes under independent gain conditions.",
     "F06d BKM-M0095: shared baseline null slope -E Var(X|p)/(Var(p)+E Var(X|p)); independent Z removes this coupling under conditional independence; exact binomial enumeration, no raw study reanalysis. Gain-dependent policy can mimic reciprocal gain at all k; independent policy/effort calibration needed.",
-    "Preserve Barbero n11 overall null and shared-baseline moderator risk; Biswas n24 separate constant-trial slope, 6/24 Bonferroni and pretraining null; Neuper 23/20, group accuracy null, 14 classifier revisions; Gonzalez-Franco abstract only n null and HRV co-change. Zenodo CSV failed; no raw physiological gain data or new delayed control."
+    "Preserve Barbero n11 overall null and shared-baseline moderator risk; Biswas n24 separate constant-trial slope, 6/24 Bonferroni and pretraining null; Neuper 23/20, group accuracy null, 14 classifier revisions; Gonzalez-Franco abstract only n null and HRV co-change. Zenodo CSV failed; no raw physiological gain data or new delayed control.",
+    "F06e BKM-M0096: replicate baseline covariance ratio identifies effective affine initial-state coefficient B, conditional on independent errors and fixed calibrated context; A and B distinguish initial-state retention from equilibrium shift; same mean endpoint countermodel, no empirical calibration. Weak B near 1; baseline-dependent policy can mimic dynamics.",
+    "Grosselin 48 group-session p=.030; Uslu 60 slope interaction .064 SE .022 but resting model p=.10; Zhou 40 group-block p=.022 versus group-day p=.924; Matsuo 15 alpha adjusted p=.07 vs ratio .02 and unequal artifact rejection. No raw human data or delayed signed transfer. F06f change domain if no independent calibrated data."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -976,14 +982,18 @@
     "20659350",
     "31375473",
     "19121977",
-    "22255784"
+    "22255784",
+    "34531416",
+    "36733608",
+    "38637595",
+    "42651194"
   ],
-  "next_question": "Can independently measured pre-assignment baseline and randomized contingency/gain jointly predict physiological response without shared-baseline coupling, using held-out participants and matched replay? Seek public trial-level fixed-duration data with independent moderator and physiological (not decoder) endpoint; separately measure effort and arousal, delayed no-feedback.",
+  "next_question": "Can a public, repeated-measure human dataset with calibrated preassignment replicate baselines and fixed-duration trajectories support participant-level estimation of A,B with uncertainty? If unavailable, leave alpha synthesis and examine independently measured disturbance recovery in non-EEG biofeedback, distinguishing return-rate from target shift; no synthetic-only loop.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0095",
+    "mathematical_id": "BKM-M0096",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
