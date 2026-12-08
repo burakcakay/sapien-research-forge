@@ -1,0 +1,371 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-094",
+  "scheduled_slot_utc": "2026-12-08T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-093",
+    "last_path": "BKM/runs/20261208T001121Z-BKM-093.json",
+    "last_commit": "583ffa624fee15669f5493f58b63ef55f0a4455b",
+    "checkpoint_blob": "708680b8c41487c5d9f4e64ef978c1eceb8ae16f"
+  },
+  "frontier": "F06d",
+  "source_ledger": [
+    {
+      "citation": "Barbero & Grosse-Wentrup, 2010",
+      "date": "2010-07-27",
+      "doi": "10.1186/1743-0003-7-34",
+      "pmid": "20659350",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2927905/",
+      "access": "full text PMC",
+      "type": "controlled_human; pseudo-randomized within-session feedback distortions",
+      "species": "human",
+      "n": 11,
+      "comparator": "unbiased feedback; four positive/negative distortion conditions",
+      "measurement": "undistorted EEG decoder accuracy",
+      "unit": "percent correct",
+      "effect_size": {
+        "unbiased": 68.21,
+        "strong_positive": 68.06,
+        "weak_positive": 67.44,
+        "weak_negative": 67.9,
+        "strong_negative": 66.82
+      },
+      "uncertainty": {
+        "participant_level_ci": null,
+        "reported_strong_positive_baseline_change_association_p": 0.0045,
+        "reported_strong_negative_p": 0.0057
+      },
+      "confounders": [
+        "four good performers selected for extra sessions",
+        "shared noisy baseline in predictor and change",
+        "within-person dependence",
+        "decoder not physical physiological amplitude"
+      ],
+      "finding": "Mean accuracy approximately 68% across conditions; apparent baseline-dependent sign reversal requires independent baseline audit."
+    },
+    {
+      "citation": "Biswas & Ray, 2019",
+      "date": "2019-08-02",
+      "doi": "10.1523/ENEURO.0498-18.2019",
+      "pmid": "31375473",
+      "url": "https://www.eneuro.org/content/6/4/ENEURO.0498-18.2019",
+      "access": "indexed publisher methods/results and figure captions; direct PMC and publisher open blocked; not complete full text",
+      "type": "controlled_human within-person",
+      "species": "human",
+      "n": 24,
+      "comparator": "valid tone vs replay from previous valid trial vs constant tone",
+      "measurement": "occipital alpha power and within-trial temporal slope",
+      "unit": null,
+      "effect_size": {
+        "significant_valid_vs_invalid_after_bonferroni": 6,
+        "denominator": 24,
+        "reported_regression_slope": -7.668,
+        "reported_slope_se": 1.591
+      },
+      "uncertainty": {
+        "reported_regression_p": 0.0000822,
+        "participant_level_ci": null
+      },
+      "confounders": [
+        "eyes-closed saturation hypothesis",
+        "short trial times",
+        "shared session calibration",
+        "within-person dependence",
+        "no delayed no-feedback endpoint"
+      ],
+      "finding": "No enhancement beyond pretraining eyes-closed state; valid feedback may sustain declining alpha. Constant-trial slope is a separate condition rather than the same baseline subtracted from valid-minus-invalid contrast; this design reduces the specific mathematical coupling examined here, not all confounding."
+    },
+    {
+      "citation": "Neuper et al., 2009",
+      "date": "2009-01-03",
+      "doi": "10.1016/j.clinph.2008.11.015",
+      "pmid": "19121977",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19121977/",
+      "secondary_url": "https://www.academia.edu/14831238/Motor_imagery_and_action_observation_Modulation_of_sensorimotor_brain_rhythms_during_mental_control_of_a_brain_computer_interface",
+      "access": "PubMed indexed abstract, full article text via HTML author-copy mirror; TU Graz institutional bibliographic record",
+      "type": "randomized_human matched allocation after screening",
+      "species": "human",
+      "n": 23,
+      "n_analyzed": 20,
+      "comparator": "10 abstract vs 10 realistic feedback after exclusions",
+      "measurement": "sensorimotor ERD/ERS and online classifier accuracy",
+      "unit": "percent",
+      "effect_size": {
+        "abstract_session_means": [
+          68.6,
+          67.2,
+          67.5
+        ],
+        "realistic_session_means": [
+          69.6,
+          70.8,
+          69.9
+        ],
+        "session_main_effect_ERD_F": 5.49,
+        "df": [
+          3,
+          54
+        ]
+      },
+      "uncertainty": {
+        "abstract_session_sd": [
+          11.4,
+          10.4,
+          11.3
+        ],
+        "realistic_session_sd": [
+          9.4,
+          9.2,
+          6.5
+        ],
+        "exact_group_accuracy_p": null,
+        "ERD_session_p": "<0.05"
+      },
+      "confounders": [
+        "no-feedback screening always first",
+        "classifier revised in 14/20",
+        "three EEG quality exclusions",
+        "visual observation and imagery overlap",
+        "offline and online classifier estimates not directly comparable"
+      ],
+      "finding": "No significant group accuracy advantage; feedback-period ERD increased and became more spatially diffuse, not necessarily more selective."
+    },
+    {
+      "citation": "González-Franco et al., 2011",
+      "date": "2011",
+      "doi": "10.1109/IEMBS.2011.6091560",
+      "pmid": "22255784",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22255784/",
+      "secondary_url": "https://www.microsoft.com/en-us/research/publication/motor-imagery-based-brain-computer-interface-a-study-of-the-effect-of-positive-and-negative-feedback/",
+      "access": "indexed PubMed abstract and Microsoft Research abstract; full text not verified",
+      "type": "controlled_human; conference paper",
+      "species": "human",
+      "n": null,
+      "comparator": "fake feedback independent of actual performance: 80% vs 30% positive trials",
+      "measurement": "EEG mu asymmetry and HRV",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "sample size, allocation and order not verified",
+        "affect and arousal",
+        "no independent neutral gain condition"
+      ],
+      "finding": "Mu asymmetry became more prominent after negative feedback only; HRV also higher in negative condition; contingency-independent pathway plausible."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1186/1743-0003-7-34",
+      "finding": "Mean accuracy approximately 68% across conditions; apparent baseline-dependent sign reversal requires independent baseline audit."
+    },
+    {
+      "doi": "10.1523/ENEURO.0498-18.2019",
+      "finding": "No enhancement beyond pretraining eyes-closed state; valid feedback may sustain declining alpha. Constant-trial slope is a separate condition rather than the same baseline subtracted from valid-minus-invalid contrast; this design reduces the specific mathematical coupling examined here, not all confounding."
+    },
+    {
+      "doi": "10.1016/j.clinph.2008.11.015",
+      "finding": "No significant group accuracy advantage; feedback-period ERD increased and became more spatially diffuse, not necessarily more selective."
+    },
+    {
+      "doi": "10.1109/IEMBS.2011.6091560",
+      "finding": "Mu asymmetry became more prominent after negative feedback only; HRV also higher in negative condition; contingency-independent pathway plausible."
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "zenodo": {
+      "doi": "10.5281/zenodo.18266174",
+      "url": "https://zenodo.org/records/18266174",
+      "access": "catalog only; alphaClusters CSV URL failed; 56.8MB aggregate ZIP and 29.2GB processed archive not downloaded; no randomized gain conditions documented",
+      "count_as_new_study": false
+    },
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "eNeuro indexed article",
+      "TU Graz",
+      "Academia HTML mirror",
+      "Microsoft Research",
+      "Zenodo",
+      "Swedish Research Data Catalogue"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "cue_u",
+      "latent_skill_s",
+      "feedback_v",
+      "expectation_arousal_r",
+      "neural_state_x",
+      "EEG_y",
+      "decoder_score",
+      "randomized_feedback_condition_k",
+      "measurement_error"
+    ],
+    "edges": [
+      {
+        "from": "cue_u",
+        "to": "neural_state_x",
+        "sign": "target-dependent",
+        "evidence": "Neuper, conditional proxy"
+      },
+      {
+        "from": "randomized_feedback_condition_k",
+        "to": "feedback_v",
+        "sign": "design-dependent",
+        "evidence": "Barbero; Biswas; Gonzalez-Franco"
+      },
+      {
+        "from": "feedback_v",
+        "to": "expectation_arousal_r",
+        "sign": "unknown",
+        "evidence": "hypothesis; Gonzalez-Franco HRV co-change"
+      },
+      {
+        "from": "expectation_arousal_r",
+        "to": "neural_state_x",
+        "sign": "unknown",
+        "evidence": "hypothesis, not isolated"
+      },
+      {
+        "from": "latent_skill_s",
+        "to": "neural_state_x",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "neural_state_x",
+        "to": "EEG_y",
+        "sign": "measurement-dependent",
+        "evidence": "EEG proxy"
+      },
+      {
+        "from": "EEG_y",
+        "to": "decoder_score",
+        "sign": "decoder-dependent",
+        "evidence": "Barbero, Neuper"
+      },
+      {
+        "from": "decoder_score",
+        "to": "feedback_v",
+        "sign": "condition-dependent",
+        "evidence": "contingent conditions only"
+      },
+      {
+        "from": "measurement_error",
+        "to": "EEG_y",
+        "sign": "unknown",
+        "evidence": "measurement model"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural state, cognitive policy/skill s, arousal r)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local neural component dx_neural/dt=-lambda*x_neural+alpha(s)*u+beta*v+gamma*r+w; ds/dt=G(s,u,v,r,w); dr/dt=J(r,u,v,w)",
+    "measurement": "y=H(x)+epsilon; decoder score d=D(y), distinct from neural response; v=k*d+bias+replay",
+    "inputs": {
+      "u": "command",
+      "v": "external feedback",
+      "w": "disturbances"
+    },
+    "limits": "gains and policy uncalibrated; no physiological parameter estimates"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0095",
+    "type": "analytic counterexample and exact finite-binomial enumeration; standard mathematical coupling/regression to mean, not new general theorem",
+    "assumptions": [
+      "latent p per person; X,Y,Z independent unbiased score estimates conditional on p, all three use equal n for enumeration",
+      "zero true feedback effect, no carryover; independent baseline Z measured separately",
+      "for gain witness stable scalar response, policy gain allowed to depend on assigned condition"
+    ],
+    "derivation": [
+      "Write X=p+e0, Y=p+e1, Z=p+e2. Cov(X,Y-X)=-E Var(X|p) by conditional independence and equal conditional means. Var(X)=Var(p)+E Var(X|p). Therefore population OLS slope = -noise variance/(between-person variance + noise variance). Cov(Z,Y-X)=0. This is a mathematical null, not an explanation proven for any particular paper.",
+      "Under heterogeneous true effect delta(p), Cov(X,Y-X)=Cov(p,delta(p))-E Var(X|p); with independent Z the covariance is Cov(p,delta(p)), under same assumptions. Independent predictor still has attenuation in regression slope.",
+      "A feedback-amplified plant response c(k)=.2/(1-.8k) and a plant with beta=0 but gain-dependent effective policy alpha(k)/lambda=.2/(1-.8k) are observationally equivalent even at zero and third gain; fixed command does not guarantee fixed internal effort. Zero gain estimates total response in that context, not a structural pathway."
+    ],
+    "test": "Use a separate pre-assignment baseline block for moderator; pre-register physiological score, randomize gain and replay, independently assess effort/arousal, preserve all assigned trials and cluster by participant. Estimate condition-by-baseline interaction without subtracting moderator itself. Fixed duration and delayed no-reward test.",
+    "falsifier": "Independent held-out baseline moderation outside uncertainty rejects zero-effect independent-noise model (not necessarily all artifacts); direct independently calibrated policy/effort contradicts policy-only gain witness if invariant; third gain alone cannot distinguish mechanisms.",
+    "code_language": "JavaScript",
+    "code": "function calculate(){\n  const n=36;const probs=[.55,.75];let moments={w:0,x:0,z:0,d:0,xx:0,zz:0,xd:0,zd:0,dd:0}, strata={low:{w:0,d:0},high:{w:0,d:0}};\n  const bin=(p)=>{const a=[(1-p)**n];for(let k=0;k<n;k++)a.push(a[k]*(n-k)/(k+1)*p/(1-p));return a};\n  for(const p of probs){const a=bin(p);for(let i=0;i<=n;i++)for(let j=0;j<=n;j++)for(let k=0;k<=n;k++){const w=.5*a[i]*a[j]*a[k],x=i/n,z=k/n,d=(j-i)/n;moments.w+=w;moments.x+=w*x;moments.z+=w*z;moments.d+=w*d;moments.xx+=w*x*x;moments.zz+=w*z*z;moments.xd+=w*x*d;moments.zd+=w*z*d;moments.dd+=w*d*d;const s=x<=.5?strata.low:x>=.8?strata.high:null;if(s){s.w+=w;s.d+=w*d}}}\n  const m=moments;return {weighted_outcomes:2*(n+1)**3,total_mass:m.w,shared_baseline_slope:(m.xd-m.x*m.d)/(m.xx-m.x*m.x),independent_baseline_slope:(m.zd-m.z*m.d)/(m.zz-m.z*m.z),low_observed_baseline_conditional_difference:strata.low.d/strata.low.w,high_observed_baseline_conditional_difference:strata.high.d/strata.high.w,analytic_shared_slope:-((.55*.45+.75*.25)/2/n)/(.01+(.55*.45+.75*.25)/2/n),neuper_session_mean_difference_pp:((69.6+70.8+69.9)-(68.6+67.2+67.5))/3,barbero_bias_minus_unbiased_pp:[68.06,67.44,67.90,66.82].map(x=>x-68.21),gain_witness:[0,.25,.75,1].map(k=>({k,feedback_plant:.2/(1-.8*k),gain_dependent_policy:.2/(1-.8*k)}))};\n}",
+    "outputs": {
+      "weighted_outcomes": 101306,
+      "total_mass": 0.9999999999999561,
+      "shared_baseline_slope": -0.3766233766227415,
+      "independent_baseline_slope": 2.4550067614505166e-15,
+      "low_observed_baseline_conditional_difference": 0.09231873869258053,
+      "high_observed_baseline_conditional_difference": -0.08511652170143426,
+      "analytic_shared_slope": -0.3766233766233766,
+      "neuper_session_mean_difference_pp": 2.3333333333333237,
+      "barbero_bias_minus_unbiased_pp": [
+        -0.14999999999999147,
+        -0.769999999999996,
+        -0.30999999999998806,
+        -1.3900000000000006
+      ],
+      "gain_witness": [
+        {
+          "k": 0,
+          "feedback_plant": 0.2,
+          "gain_dependent_policy": 0.2
+        },
+        {
+          "k": 0.25,
+          "feedback_plant": 0.25,
+          "gain_dependent_policy": 0.25
+        },
+        {
+          "k": 0.75,
+          "feedback_plant": 0.5000000000000001,
+          "gain_dependent_policy": 0.5000000000000001
+        },
+        {
+          "k": 1,
+          "feedback_plant": 1.0000000000000002,
+          "gain_dependent_policy": 1.0000000000000002
+        }
+      ]
+    },
+    "computation_status": "executed exact weighted enumeration and aggregate arithmetic, no raw human signal computation"
+  },
+  "control_axes": {
+    "measurement": "EEG proxy and classifier, not molecular state",
+    "modulation": "human context-dependent modulation supported",
+    "causal_effect": "feedback conditions manipulate cues; structural neural pathway unidentifiable",
+    "selectivity": "not established; diffuse ERD counterevidence",
+    "bidirectionality": "not demonstrated against independent neutral",
+    "retention_without_feedback": "not demonstrated",
+    "generalization": "not established; moderation requires independent replication"
+  },
+  "red_team": [
+    "Shared baseline mathematical coupling can generate apparent benefit in poor performers and harm in good performers without true feedback effect; not a reanalysis of Barbero raw data.",
+    "Repeated trials not independent people; four additional-session selections; publication bias not quantified.",
+    "Biswas constant condition is a better moderator design but common normalization, fatigue and measurement error remain.",
+    "Fake feedback can alter expectation/arousal; randomized gain is not a pure intervention on biological feedback coefficient.",
+    "No risky interventions or clinical instructions; research models only."
+  ],
+  "negative_null_findings": [
+    "No verified randomized physiological gain series with held-out zero gain in new sources.",
+    "Barbero overall accuracy around 68% under all biases; no claim of equivalence.",
+    "Biswas no enhancement above pretraining eyes-closed alpha; Neuper group accuracy null.",
+    "No new selective, bidirectional, delayed feedback-free biological control evidence.",
+    "Zenodo individual files not obtained."
+  ],
+  "next_frontier": "F06e",
+  "next_question": "Can independently measured pre-assignment baseline and randomized contingency/gain jointly predict physiological response without shared-baseline coupling, using held-out participants and matched replay? Seek public trial-level fixed-duration data with independent moderator and physiological (not decoder) endpoint; separately measure effort and arousal, delayed no-feedback.",
+  "decisions": [
+    "Prioritized moderator bias and gain-dependent cognitive policy after finding no adequate gain series.",
+    "Used synthetic two-point latent accuracy mixture with 36 trials per condition inspired by Barbero protocol, not fitted human data.",
+    "Kept González-Franco sample and effect magnitude null; Zenodo catalog not counted as independent study."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_separate": true,
+    "other_branches": false
+  }
+}
