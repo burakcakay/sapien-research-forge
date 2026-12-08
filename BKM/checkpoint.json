@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-101",
-  "last_path": "BKM/runs/20261208T081121Z-BKM-101.json",
-  "last_commit": "d1e508345e6f73896abb2f34b987cf2aca0ce03d",
+  "last_run": "BKM-102",
+  "last_path": "BKM/runs/20261208T091121Z-BKM-102.json",
+  "last_commit": "0b4f3747ed8870b5ed2d77142d526dbab8b11f08",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -428,9 +428,15 @@
     "10.1371/journal.pone.0078168",
     "10.1155/2015/179542",
     "10.1523/jneurosci.2433-16.2017",
-    "10.1016/j.isci.2026.115919"
+    "10.1016/j.isci.2026.115919",
+    "10.1523/jneurosci.4326-08.2009",
+    "10.1523/jneurosci.3968-12.2013",
+    "10.1152/jn.00225.2014",
+    "10.3389/fresc.2022.859724",
+    "10.1152/jn.00188.2022",
+    "10.1002/mus.23620"
   ],
-  "next_frontier": "F06l",
+  "next_frontier": "F06m",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -637,7 +643,9 @@
     "F06j BKM-M0101: hybrid discrete pupil-vergence nuisance modes yield exact union of path-wise direct coefficient intervals under independent calibrated mode slopes, transition budget, and innovation errors; synthetic 3^8 paths, K<=6 excludes zero but K=7 admits zero. No empirically calibrated switch cap, unobserved intercept reset or direct-path proof.",
     "Preserve Balaban n52 67/27/6% segment versus ~80/15% time denominators; opposite slope and aperture reset; Chirre n8 threshold dependence and NDE discrepancy, onset unit unresolved; Feil accommodation-only null, Hunter 12/17 trial null, Kooijman cognitive load survives distances, dataset DOI 10.4121/13721038 metadata only, DOI web inaccessible and DNS failed. No raw analysis or intervention replication.",
     "F06k BKM-M0102: opposite probe-conditioned contrast signs outside independent 2epsilon cell-error bounds reject a common additive latent shift under fixed monotone readout. Nonzero mixed contrast alone can arise through nonlinear saturation. Animal perturbation evidence is not voluntary control; no calibrated human switch cap.",
-    "Mathot public participant CSVs exp1 13/15 positive, exp2 11/15, dz 1.03265/1.08696, sign p .007385/.118469; overlap, no pooling, no raw waveforms. Yang visibility x attention interaction F(1,11)=8.87; awareness not isolated from sensory suppression; OSF inaccessible. Steinhauer absolute constriction contrasts and Ebitz two macaques archived. Pivot F06l to matched-reflex conditioning with retained control and independent input calibration."
+    "Mathot public participant CSVs exp1 13/15 positive, exp2 11/15, dz 1.03265/1.08696, sign p .007385/.118469; overlap, no pooling, no raw waveforms. Yang visibility x attention interaction F(1,11)=8.87; awareness not isolated from sensory suppression; OSF inaccessible. Steinhauer absolute constriction contrasts and Ebitz two macaques archived. Pivot F06l to matched-reflex conditioning with retained control and independent input calibration.",
+    "F06l BKM-M0103: trained-context target-feedback-free control plus active conditioning identifies only P+c and a+b+d, not context-independent retention or unsupported command; three synthetic models anchored to SCI 76/69 reproduce both cells. Neutral context + randomized command/feedback and matched probe required; anatomical locus still unresolved.",
+    "Stroke Table 2 late nonresponders control 115.5±5.0 vs conditioned 103.6±2.1, reported within-session -10.1±2.8; responders control 87.2±6.3, conditioned 73.2±6.5, within -14±3.3. Outcome-selected contrasts descriptive only. SCI randomized 6/9 vs 0/4 Fisher .06993; Iowa 10/18 acute. 2009 n15 unique/17 exposures, 2013 recruitment curve n12 subset not independent, Makihara overlap and n unverified. No raw waveform or independent long-term replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1052,17 +1060,27 @@
     "24205144",
     "26090217",
     "28432136",
-    "42205707"
+    "42205707",
+    "19420246",
+    "23392666",
+    "24944216",
+    "36188979",
+    "36791051",
+    "23281107"
   ],
-  "next_question": "Can a non-ocular effector with independently measured reflex input and randomized context (e.g., human spinal H-reflex conditioning with matched background EMG) show learned reflex-gain changes retained without feedback, rather than a cue-dependent sensory shift? Deduplicate against existing ledger before selecting; leave pupil literature unless synchronized new raw data become accessible.",
+  "next_question": "Can matched H-reflex/M-wave recruitment curves and mechanically evoked stretch-reflex measurements distinguish learned afferent recruitment changes from spinal excitability and trained-context recall? Prioritize independent laboratory and neutral-context target-feedback-free transfer data; avoid reusing the 2009 subset as replication.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "primary_randomized_intervention_reports": 0,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_confirmed_primary_cohorts": 4,
+    "additional_primary_cohort_overlap_unverified": 1,
+    "secondary_same_cohort": 1,
+    "primary_randomized_intervention_reports": 2,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0102",
+    "independent_lab_acute_partial_replication": 1,
+    "mathematical_id": "BKM-M0103",
     "raw_human_analysis": false,
-    "participant_summary_reanalysis": true,
+    "participant_summary_reanalysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
     "source_code_audit": false
