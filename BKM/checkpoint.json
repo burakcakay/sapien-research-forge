@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-099",
-  "last_path": "BKM/runs/20261208T061121Z-BKM-099.json",
-  "last_commit": "4642e561fa3a5c9952b0916368205ab0c49620ca",
+  "last_run": "BKM-100",
+  "last_path": "BKM/runs/20261208T071121Z-BKM-100.json",
+  "last_commit": "cfb0b3d14f04a67d3afcc404576d64510620bd8a",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -419,9 +419,14 @@
     "10.1167/jov.22.7.7",
     "10.1523/eneuro.0005-23.2023",
     "10.3758/s13428-015-0588-x",
-    "10.1177/0956797613503556"
+    "10.1177/0956797613503556",
+    "10.3389/fneur.2018.00990",
+    "10.1364/boe.6.004200",
+    "10.1007/s00417-017-3770-2",
+    "10.1016/s0042-6989(99)00200-x",
+    "10.1016/j.biopsycho.2021.108046"
   ],
-  "next_frontier": "F06j",
+  "next_frontier": "F06k",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -624,7 +629,9 @@
     "F06h BKM-M0099: exact scalar positive concentration endpoint feasibility interval under independent bounded nonnegative secretion; without upper source bound elimination rate has no finite upper bound. ACTH concentration alone not flux. Synthetic interval [.0336472,.0789194] min^-1, no human calibration.",
     "Keenan n32 estimated total/free kinetics differ and gain CV; Jung n12 8/8 with four overlap, two oral saliva exclusions, endogenous r .62 to .73 after outlier; Debono n14 cortisone rho .91 but cortisol nondetection/contamination. No raw matched data, no new voluntary control. F06i pivot to calibrated pupil signals.",
     "F06i BKM-M0100: pupil ratio sign requires independently calibrated multiplicative residual bound; aggregate artificial-eye near geometry threshold 2.7356% conditional only. Three-level light contrast slope does not identify direct iris command under hidden additive mediator.",
-    "Hu baseline-specific attenuation and Kim reward/stimulus dissociation; Laeng direct constriction negative; no new raw human data or independent direct-control replication. Hayes OSF unavailable. F06j seek matched gaze/accommodation pupil data or pivot."
+    "Hu baseline-specific attenuation and Kim reward/stimulus dissociation; Laeng direct constriction negative; no new raw human data or independent direct-control replication. Hayes OSF unavailable. F06j seek matched gaze/accommodation pupil data or pivot.",
+    "F06j BKM-M0101: hybrid discrete pupil-vergence nuisance modes yield exact union of path-wise direct coefficient intervals under independent calibrated mode slopes, transition budget, and innovation errors; synthetic 3^8 paths, K<=6 excludes zero but K=7 admits zero. No empirically calibrated switch cap, unobserved intercept reset or direct-path proof.",
+    "Preserve Balaban n52 67/27/6% segment versus ~80/15% time denominators; opposite slope and aperture reset; Chirre n8 threshold dependence and NDE discrepancy, onset unit unresolved; Feil accommodation-only null, Hunter 12/17 trial null, Kooijman cognitive load survives distances, dataset DOI 10.4121/13721038 metadata only, DOI web inaccessible and DNS failed. No raw analysis or intervention replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1030,15 +1037,20 @@
     "35758900",
     "37699706",
     "25953668",
-    "24285432"
+    "24285432",
+    "30534109",
+    "26504666",
+    "28815298",
+    "10820614",
+    "33581231"
   ],
-  "next_question": "Can an independent matched pupil response dataset with gaze and accommodation measures plus randomized light and effort probes distinguish direct command from latent imagery/attention? Prioritize obtaining actual trial data or calibrated multiple-channel response; if inaccessible, pivot to accommodation or independent autonomic effector rather than repeating aggregate pupil papers.",
+  "next_question": "Can a held-out, synchronized pupil/vergence/refraction recording establish independently bounded switching rates and baseline resets before testing cue-conditioned direct residuals? If 4TU data remain inaccessible, move to open eye-tracking recordings with randomized visual probes or a different autonomic effector rather than repeating aggregate studies.",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
     "primary_randomized_intervention_reports": 0,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0100",
+    "mathematical_id": "BKM-M0101",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true,
