@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-106",
-  "last_path": "BKM/runs/20261208T131121Z-BKM-106.json",
-  "last_commit": "864dbff5ab176aa9f6245131c049fcecccc8ebfd",
+  "last_run": "BKM-107",
+  "last_path": "BKM/runs/20261208T141121Z-BKM-107.json",
+  "last_commit": "4b5b59d4c5ff418c843378cd7b5b036ff3119dd0",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -454,9 +454,14 @@
     "10.1371/journal.pbio.3003407",
     "10.1121/10.0025137",
     "10.1523/JNEUROSCI.4861-13.2014",
-    "10.1007/s10162-017-0641-9"
+    "10.1007/s10162-017-0641-9",
+    "10.1371/journal.pone.0124532",
+    "10.1038/s41598-021-87485-4",
+    "10.1016/j.heares.2025.109466",
+    "10.1523/jneurosci.22-11-j0002.2002",
+    "10.1523/jneurosci.3988-03.2004"
   ],
-  "next_frontier": "F06q",
+  "next_frontier": "F06r",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -673,7 +678,9 @@
     "F06o BKM-M0106: scalar LTI signal bottleneck forces rank<=1 at each common frequency, but rank-two finite-time step matrix occurs even with scalar bottleneck (T=1 det=-exp(-2)); require calibrated same-frequency sigma2>error norm to reject; no empirical matrix.",
     "Ribot 1986 functionally identified six fusimotor fibers; reported voluntary cessation, no independent static/dynamic gamma access; Day ultrasound n5/15 units passive. Auditory positive-control SFOAE external elicitor eta2p .71487 vs attention .13420 p=.133, interaction p=.263 (different contrasts). Beim 2018 second cohort null, 2019 n45 systematic null, Francis motion noise confound, Steinebach 2026 n38 mixed feature-specific DPOAE effects with one channel excluded. No raw data or independent learning replication; code repository access failed.",
     "F06p BKM-M0107: exact projected ball feasibility ||r-pq||<=eps+|p|delta under known nuisance space and common target signature; gross positive control may have zero target-identifying projection. Synthetic interval .15-.375; not physiologically calibrated.",
-    "Stoll 2025 matched speech cortical positive, early null (diotic ABR size BF0+ 5.7), passive acoustic ratios 1.24/1.86; Faubion 2024 acoustic perturbation CAP null and EFR/OAE correlation null; Holmes low/high rate contrast; Wittekindt intermodal DPOAE small effect. Raw OpenNeuro CSV inaccessible via mirror; no joint intent/calibration dataset or independent training replication."
+    "Stoll 2025 matched speech cortical positive, early null (diotic ABR size BF0+ 5.7), passive acoustic ratios 1.24/1.86; Faubion 2024 acoustic perturbation CAP null and EFR/OAE correlation null; Holmes low/high rate contrast; Wittekindt intermodal DPOAE small effect. Raw OpenNeuro CSV inaccessible via mirror; no joint intent/calibration dataset or independent training replication.",
+    "F06q BKM-M0108: closed-loop probe ratio Td/Tj=g and -Tq/Tj=f only under independent calibrated inputs and common feedback denominator. Unknown probe scale gives gb/c; q latent and no joint human calibration.",
+    "Heroux n8 coherent vs noncoherent conditioning; method/figure n discrepancy (5 vs 8); Hannan n45 no walking-to-standing carryover; Abubacker n30 cognitive cVEMP confounds; Cullen/Minor 24 afferent null and Roy/Cullen conditional central gating animal evidence, cohort overlap unknown. USU archive listing verified but README unavailable, no raw analysis."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1114,22 +1121,28 @@
     "41052102",
     "38445988",
     "25057201",
-    "28971333"
+    "28971333",
+    "25894558",
+    "33854124",
+    "41183445",
+    "12040085",
+    "14999061"
   ],
-  "next_question": "In a distinct efferent sensory modality, can vestibular or somatosensory readouts with source-specific calibration distinguish upstream sensory gain from downstream reweighting? Prioritize an actual accessible paired dataset and report failure rather than repeating acoustic proxy claims.",
+  "next_question": "Can a small public paired dataset with independent mechanical and neural probes, preferably including intentional task and EMG or afferent calibration, identify peripheral gain separately from predictive cancellation? If unavailable move to somatosensory attenuation using matched self-generated and external stimulation with open trial-level data.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "distinct_primary_reports": 4,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 5,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0107",
+    "mathematical_id": "BKM-M0108",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
-    "pmlr-v204-tebjou23a"
+    "pmlr-v204-tebjou23a",
+    "10.26078/beqj-ye69"
   ]
 }
