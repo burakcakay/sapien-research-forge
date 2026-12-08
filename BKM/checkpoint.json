@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-102",
-  "last_path": "BKM/runs/20261208T091121Z-BKM-102.json",
-  "last_commit": "0b4f3747ed8870b5ed2d77142d526dbab8b11f08",
+  "last_run": "BKM-103",
+  "last_path": "BKM/runs/20261208T101121Z-BKM-103.json",
+  "last_commit": "70374931d4894c745cd3e331ed61ac4fad0fe8fa",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -434,9 +434,14 @@
     "10.1152/jn.00225.2014",
     "10.3389/fresc.2022.859724",
     "10.1152/jn.00188.2022",
-    "10.1002/mus.23620"
+    "10.1002/mus.23620",
+    "10.1152/jn.00211.2019",
+    "10.1152/jn.1998.80.2.610",
+    "10.3200/jmbr.39.1.68-78",
+    "10.1113/jphysiol.2002.026526",
+    "10.1523/jneurosci.2611-14.2014"
   ],
-  "next_frontier": "F06m",
+  "next_frontier": "F06n",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -645,7 +650,9 @@
     "F06k BKM-M0102: opposite probe-conditioned contrast signs outside independent 2epsilon cell-error bounds reject a common additive latent shift under fixed monotone readout. Nonzero mixed contrast alone can arise through nonlinear saturation. Animal perturbation evidence is not voluntary control; no calibrated human switch cap.",
     "Mathot public participant CSVs exp1 13/15 positive, exp2 11/15, dz 1.03265/1.08696, sign p .007385/.118469; overlap, no pooling, no raw waveforms. Yang visibility x attention interaction F(1,11)=8.87; awareness not isolated from sensory suppression; OSF inaccessible. Steinhauer absolute constriction contrasts and Ebitz two macaques archived. Pivot F06l to matched-reflex conditioning with retained control and independent input calibration.",
     "F06l BKM-M0103: trained-context target-feedback-free control plus active conditioning identifies only P+c and a+b+d, not context-independent retention or unsupported command; three synthetic models anchored to SCI 76/69 reproduce both cells. Neutral context + randomized command/feedback and matched probe required; anatomical locus still unresolved.",
-    "Stroke Table 2 late nonresponders control 115.5±5.0 vs conditioned 103.6±2.1, reported within-session -10.1±2.8; responders control 87.2±6.3, conditioned 73.2±6.5, within -14±3.3. Outcome-selected contrasts descriptive only. SCI randomized 6/9 vs 0/4 Fisher .06993; Iowa 10/18 acute. 2009 n15 unique/17 exposures, 2013 recruitment curve n12 subset not independent, Makihara overlap and n unverified. No raw waveform or independent long-term replication."
+    "Stroke Table 2 late nonresponders control 115.5±5.0 vs conditioned 103.6±2.1, reported within-session -10.1±2.8; responders control 87.2±6.3, conditioned 73.2±6.5, within -14±3.3. Outcome-selected contrasts descriptive only. SCI randomized 6/9 vs 0/4 Fisher .06993; Iowa 10/18 acute. 2009 n15 unique/17 exposures, 2013 recruitment curve n12 subset not independent, Makihara overlap and n unverified. No raw waveform or independent long-term replication.",
+    "F06m BKM-M0104: local h=C A, s=C G D yields exact spindle fold bound [(s/h)aL/dU,(s/h)aU/dL] only under independent calibrated positive bounds. Constant M-wave cannot constrain A; 25 synthetic parameter pairs reproduce both outputs, no physiological G estimate.",
+    "Mrachacz-Kersting 2019: 14 consented vs 8+8 exposures with 3 overlaps implies 13 if all included; unresolved. 2 individuals succeed both directions. Hmax standing vs M1 sitting; M2 null not equivalence; historical comparator not independent. Morita differential probe sensitivity and Lin afferent threshold caveats. Dimitriou direct Ia recordings n7/9 units not isolated gamma command. No raw paired data, no independent long-term replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1066,24 +1073,23 @@
     "24944216",
     "36188979",
     "36791051",
-    "23281107"
+    "23281107",
+    "31166816",
+    "9705454",
+    "17251172",
+    "12456841",
+    "25297092"
   ],
-  "next_question": "Can matched H-reflex/M-wave recruitment curves and mechanically evoked stretch-reflex measurements distinguish learned afferent recruitment changes from spinal excitability and trained-context recall? Prioritize independent laboratory and neutral-context target-feedback-free transfer data; avoid reusing the 2009 subset as replication.",
+  "next_question": "Can direct human spindle afferent recordings during preparation without movement, with matched kinematics and agonist/antagonist EMG, establish a sensory-gain command independent of motor execution? Prioritize microneurography, preparatory attention and negative controls; seek actual open individual data and independent cohorts rather than more H-reflex summaries.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "distinct_confirmed_primary_cohorts": 4,
-    "additional_primary_cohort_overlap_unverified": 1,
-    "secondary_same_cohort": 1,
-    "primary_randomized_intervention_reports": 2,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_confirmed_primary_cohorts": 5,
     "independent_intervention_replications": 0,
-    "independent_lab_acute_partial_replication": 1,
-    "mathematical_id": "BKM-M0103",
+    "mathematical_id": "BKM-M0104",
     "raw_human_analysis": false,
-    "participant_summary_reanalysis": false,
     "aggregate_reanalysis": true,
-    "synthetic_computation": true,
-    "source_code_audit": false
+    "synthetic_computation": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
