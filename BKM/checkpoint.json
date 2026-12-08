@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-108",
-  "last_path": "BKM/runs/20261208T151121Z-BKM-108.json",
-  "last_commit": "c22e02258c8552df86c5a0986406709f3e4b754f",
+  "last_run": "BKM-109",
+  "last_path": "BKM/runs/20261208T161121Z-BKM-109.json",
+  "last_commit": "b4d90d92e21797337f91aefd9c3b8815196cf75f",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -465,9 +465,14 @@
     "10.1177/09567976211017505",
     "10.7554/eLife.90912",
     "10.1016/j.isci.2024.111643",
-    "10.1523/JNEUROSCI.0889-25.2026"
+    "10.1523/JNEUROSCI.0889-25.2026",
+    "10.1002/hbm.26550",
+    "10.1073/pnas.1705652114",
+    "10.1016/j.neuropsychologia.2016.12.030",
+    "10.1523/JNEUROSCI.1125-16.2016",
+    "10.1016/j.neuroimage.2018.09.014"
   ],
-  "next_frontier": "F06s",
+  "next_frontier": "F06t",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -688,7 +693,9 @@
     "F06q BKM-M0108: closed-loop probe ratio Td/Tj=g and -Tq/Tj=f only under independent calibrated inputs and common feedback denominator. Unknown probe scale gives gb/c; q latent and no joint human calibration.",
     "Heroux n8 coherent vs noncoherent conditioning; method/figure n discrepancy (5 vs 8); Hannan n45 no walking-to-standing carryover; Abubacker n30 cognitive cVEMP confounds; Cullen/Minor 24 afferent null and Roy/Cullen conditional central gating animal evidence, cohort overlap unknown. USU archive listing verified but README unavailable, no raw analysis.",
     "F06r BKM-M0109: single Gaussian attenuation kernel identifiable from three positive calibrated equally spaced probes via log curvature, two probes leave width/center/amplitude confounded. Fourth independent probe tests shape; log curvature uncertainty <=4 eta. Synthetic 125 exact recoveries, not biological fit.",
-    "Kilteni 2019 relative delay retuning survives multiplicity correction but delayed vs passive baseline p=.0799; 2022 n24 PSE/JND dissociation; Thomas opposite effect and Job n90 neutral baseline/NOGO contrast; Cemeljic n85 temporal interaction; Moran 2026 n35 omission active-trained signal vs passive-trained null; no calibrated paired raw data, OSF inaccessible, no independent intentional access replication."
+    "Kilteni 2019 relative delay retuning survives multiplicity correction but delayed vs passive baseline p=.0799; 2022 n24 PSE/JND dissociation; Thomas opposite effect and Job n90 neutral baseline/NOGO contrast; Cemeljic n85 temporal interaction; Moran 2026 n35 omission active-trained signal vs passive-trained null; no calibrated paired raw data, OSF inaccessible, no independent intentional access replication.",
+    "F06s BKM-M0110: signed prediction error s-p is collinear with sensory input and expectation; factorial omission data cannot identify three mixing coefficients, and report additive offset is gauge-equivalent to decision criterion. Independent calibrated signature needed; exact integer checks 8750.",
+    "Dercksen n30 oN2 50% vs motor BF01 5.025, Kok n23 cross-localizer r=.44 with contrast null, Chennu n20 attention modulates omission but unattended effect persists; Craddock spontaneous alpha and false reports; Andersen passive omission. Raw data unavailable; no independent intentional control replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1140,16 +1147,21 @@
     "34878943",
     "38099521",
     "39898028",
-    "42493413"
+    "42493413",
+    "38050773",
+    "28900010",
+    "28041948",
+    "27511005",
+    "30213774"
   ],
-  "next_question": "Can randomized active/passive and omission trials with a neutral sensory baseline and matched cue-only attention distinguish a prediction template from a decision-criterion shift or prediction-error signal? Prioritize open EEG/MEG plus paired psychophysics and cross-context holdout, not another uncalibrated PSE-only fit.",
+  "next_question": "Can an independently calibrated, signed prediction-error measurement or a randomized decision-payoff manipulation break the sensory-template/criterion gauge in held-out human data? Seek preregistered multi-intensity signal-detection and independent neural localizers; test cross-context invariance rather than interpreting decoding alone.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "distinct_primary_reports": 6,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 5,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0109",
+    "mathematical_id": "BKM-M0110",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
