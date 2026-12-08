@@ -1,0 +1,524 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-104",
+  "scheduled_slot_utc": "2026-12-08T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261208T101121Z-BKM-103.json",
+    "last_commit": "70374931d4894c745cd3e331ed61ac4fad0fe8fa",
+    "checkpoint_blob": "c97af7eef4f2491aa8be137f1a11e6ec9ae60aec"
+  },
+  "frontier": "F06n",
+  "source_ledger": [
+    {
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false,
+      "id": "S1",
+      "citation": "Papaioannou & Dimitriou",
+      "date": "2021-02-24",
+      "doi": "10.1126/sciadv.abe0401",
+      "pmid": "33627426",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904268/",
+      "access": "indexed methods/results; direct PMC and university PDF blocked",
+      "n": 6,
+      "n_units": 8,
+      "additional_cohorts": "two separate robotic perturbation experiments; one n=14 per authors' commentary https://doi.org/10.1113/JP281338; other n unverified",
+      "comparator": "within-unit prepare stretch vs shorten, pre-cue baseline",
+      "measurement": "Ia tonic firing, hand kinematics, surface EMG; reflex EMG in separate cohorts",
+      "unit": "impulses/s; reflex units not extracted",
+      "effect": {
+        "direction": "relative Ia suppression during preparation for stretch",
+        "onset_ms_approx": 80,
+        "absolute_delta": null
+      },
+      "uncertainty": {
+        "figure": "SEM time traces, 95% CI epoch means",
+        "numeric": null
+      },
+      "confounders": [
+        "small clustered sample",
+        "tonic firing not directly dynamic gain",
+        "surface EMG detection limit",
+        "visual target and intention coupled",
+        "reflex cohorts not simultaneous with afferent recording"
+      ]
+    },
+    {
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false,
+      "id": "S2",
+      "citation": "Hospod et al.",
+      "date": "2007-05-09",
+      "doi": "10.1523/jneurosci.0572-07.2007",
+      "pmid": "17494703",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6672388/",
+      "access": "full HTML methods/results",
+      "n": 26,
+      "n_units": 32,
+      "comparator": "passive trajectory recognition vs unattended imposed trajectory",
+      "measurement": "Ia/II firing pattern and recognition",
+      "unit": "unit fraction; recognition percent",
+      "effect": {
+        "Ia_units": 26,
+        "II_units": 6,
+        "Ia_modified_percent": 58,
+        "recognition_modified_percent": 63,
+        "recognition_unmodified_percent": 48
+      },
+      "uncertainty": null,
+      "confounders": [
+        "unit clustering",
+        "attention/arousal",
+        "relaxation-selected volunteers",
+        "association not mediation",
+        "heterogeneous response metrics"
+      ]
+    },
+    {
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false,
+      "id": "S3",
+      "citation": "Ribot-Ciscar et al.",
+      "date": "2009-02",
+      "doi": "10.1152/jn.91041.2008",
+      "pmid": "19036863",
+      "url": "https://journals.physiology.org/doi/abs/10.1152/jn.91041.2008",
+      "access": "indexed publisher results and PubMed abstract",
+      "n": null,
+      "n_units": 18,
+      "comparator": "rank speed or final position vs passive control",
+      "measurement": "dynamic index (peak-minus-hold), hold rate, feature discrimination",
+      "unit": "impulses/s; F statistic",
+      "effect": {
+        "speed_DI": {
+          "F": 10.7,
+          "df": [
+            1,
+            13
+          ],
+          "p": 0.006,
+          "partial_eta2": 0.45147679324894513
+        },
+        "speed_HR": {
+          "F": 10.44,
+          "df": [
+            1,
+            13
+          ],
+          "p": 0.007,
+          "partial_eta2": 0.4453924914675768
+        },
+        "position_DI_interaction": {
+          "F": 6.2,
+          "df": [
+            2,
+            22
+          ],
+          "p": 0.008,
+          "partial_eta2": 0.3604651162790698
+        },
+        "position_HR_interaction": {
+          "F": 3.8,
+          "df": [
+            2,
+            22
+          ],
+          "p": 0.04,
+          "partial_eta2": 0.25675675675675674
+        },
+        "speed_units": 14,
+        "position_units": 12
+      },
+      "uncertainty": {
+        "CI": null
+      },
+      "confounders": [
+        "within-unit overlap",
+        "same lab as S2 and S4; cohort overlap unverified",
+        "task difficulty/arousal",
+        "no direct gamma efferent measurement"
+      ]
+    },
+    {
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false,
+      "id": "S4",
+      "citation": "Ackerley et al.",
+      "date": "2022-01-28",
+      "doi": "10.1523/eneuro.0249-21.2021",
+      "pmid": "35022185",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8805769/",
+      "access": "indexed methods/results and peer review; direct PMC challenge",
+      "n": 32,
+      "additional_cohort": {
+        "enrolled": 9,
+        "analyzed": 7,
+        "units": 7
+      },
+      "comparator": "behavior cued 16 vs uncued 16; recording cohort all cued, fixed order baseline/discrimination/recognition",
+      "measurement": "uncertainty range; directional tuning amplitude of dynamic and static firing indices; EDA",
+      "unit": "degrees; impulses/s; correlation",
+      "effect": {
+        "behavior_cued": [
+          24,
+          17
+        ],
+        "behavior_control": [
+          22,
+          24
+        ],
+        "behavior_cued_CI": [
+          [
+            17,
+            30
+          ],
+          [
+            12,
+            23
+          ]
+        ],
+        "behavior_control_CI": [
+          [
+            17,
+            26
+          ],
+          [
+            18,
+            29
+          ]
+        ],
+        "behavior_cued_p": 0.008,
+        "behavior_control_p": 0.659,
+        "descriptive_difference_in_differences_deg": -9,
+        "dynamic": [
+          10.9,
+          12.7,
+          13.4
+        ],
+        "dynamic_CI": [
+          [
+            6.3,
+            15.5
+          ],
+          [
+            8.3,
+            17.2
+          ],
+          [
+            9.2,
+            17.6
+          ]
+        ],
+        "dynamic_baseline_recognition_p": 0.008,
+        "dynamic_change_percent": 22.935779816513758,
+        "static": [
+          10.5,
+          10.3,
+          11.3
+        ],
+        "static_CI": [
+          [
+            6.3,
+            14.6
+          ],
+          [
+            6.3,
+            14.2
+          ],
+          [
+            6.3,
+            14.3
+          ]
+        ],
+        "static_omnibus_p": 0.62,
+        "EDA_correlation_r": -0.01,
+        "EDA_correlation_CI": [
+          -0.44,
+          0.42
+        ],
+        "EDA_correlation_p": 0.955,
+        "excluded_EMG_trials": 3,
+        "total_trials": 315
+      },
+      "uncertainty": "published marginal CIs; paired change CI and group interaction unavailable",
+      "confounders": [
+        "recording group lacks uncued control",
+        "fixed task sequence",
+        "training vs attention/arousal confounded",
+        "2 lost units",
+        "behavior and afferent cohorts separate",
+        "dynamic index definition differs from S3"
+      ]
+    },
+    {
+      "species": "human",
+      "type": "controlled_human",
+      "raw_data_processed": false,
+      "id": "S5",
+      "citation": "Burke et al.",
+      "date": "1980-09",
+      "doi": "10.1113/jphysiol.1980.sp013400",
+      "pmid": "6450832",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6450832/",
+      "access": "abstract",
+      "n": null,
+      "n_units": 13,
+      "comparator": "warning vs no warning before ankle perturbation; no detectable muscle contraction subgroup",
+      "measurement": "single/multi-unit spindle firing, EMG onset",
+      "unit": "unit count; ms",
+      "effect": {
+        "no_detectable_change_units": 12,
+        "total_single_units": 13,
+        "exception_warning_responses": 3,
+        "exception_warning_trials": 23,
+        "reflex_EMG_with_warning_ms": [
+          46,
+          76
+        ],
+        "long_latency_without_warning_ms": [
+          107,
+          200
+        ],
+        "dynamic_response_change": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "different limb/task from S1",
+        "single-unit sensitivity",
+        "undetected low-threshold muscle contraction",
+        "null not equivalence",
+        "participant count not verified"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 5,
+    "unique_pmids": 5,
+    "distinct_primary_reports": 5,
+    "independent_exact_intervention_replications": 0,
+    "independent_cohort_count": null,
+    "conclusion": "Goal and attention can modulate afferent firing before voluntary movement or during passive movement. Task-specific dynamic/static feature tuning is supported; direct independent gamma commands and feedback-free retained training not established."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "APS publisher",
+      "Umea institutional archive search"
+    ],
+    "raw_human_analysis": false,
+    "open_raw_data_found": false,
+    "blocked": [
+      "direct PMC for S1/S4",
+      "university PDF direct fetch"
+    ],
+    "note": "S1 indexed repository data-availability snippet indicates data/code on request; no raw files acquired. No PDF analyzed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_attention"
+      },
+      {
+        "id": "q",
+        "type": "task_cue"
+      },
+      {
+        "id": "g",
+        "type": "latent_fusimotor_state"
+      },
+      {
+        "id": "m",
+        "type": "muscle_mechanical_state"
+      },
+      {
+        "id": "r",
+        "type": "Ia_discharge"
+      },
+      {
+        "id": "k",
+        "type": "reflex_gain"
+      },
+      {
+        "id": "a",
+        "type": "arousal"
+      },
+      {
+        "id": "p",
+        "type": "perceptual_accuracy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "q",
+        "to": "u",
+        "sign": "contextual",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "cued tasks"
+      },
+      {
+        "from": "u",
+        "to": "g",
+        "sign": "contextual",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "conditions": "inferred, not directly recorded"
+      },
+      {
+        "from": "g",
+        "to": "r",
+        "sign": "contextual",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "static/dynamic distinction, inferred"
+      },
+      {
+        "from": "m",
+        "to": "r",
+        "sign": "contextual",
+        "evidence": [
+          "S2",
+          "S4"
+        ],
+        "conditions": "imposed movement"
+      },
+      {
+        "from": "r",
+        "to": "k",
+        "sign": "positive_local",
+        "evidence": [
+          "S1",
+          "S5"
+        ],
+        "conditions": "not exclusive mechanism"
+      },
+      {
+        "from": "a",
+        "to": "r",
+        "sign": "unknown",
+        "evidence": [
+          "S4"
+        ],
+        "conditions": "alternative explanation; EDA proxy insufficient"
+      },
+      {
+        "from": "r",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S4"
+        ],
+        "conditions": "hypothesized mediation, separate cohorts in S4"
+      }
+    ]
+  },
+  "model": {
+    "x": [
+      "gamma_static",
+      "gamma_dynamic",
+      "muscle_fascicle_state",
+      "arousal",
+      "slow_learning_state"
+    ],
+    "u": "intent/attention vector",
+    "v": "external feedback",
+    "w": "mechanical history, covert contraction, shared arousal and probe",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); locally g_dot= -Lambda(g-g0)+Bu+Dv+Ew",
+    "measurement": "y=H(x,w)+epsilon; locally r=b(u)+g_L(u)*L+g_V(u)*V+eta",
+    "units": "L length, V velocity, r impulses/s; normalized synthetic features in rank example"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0105",
+    "type": "conditional linear algebra certificate and nonlinear counterexample; not novel general theorem",
+    "assumptions": [
+      "local affine sensor response in independently calibrated centered probe features L,V",
+      "same local operating point and time window",
+      "two command contrasts against neutral; bounded entrywise errors include mechanical and arousal nuisance",
+      "fixed response map, common scalar gain null assumes collinear local changes"
+    ],
+    "derivation": "For probe z=±d_i e_i, central difference S_i(u)=[r(u,+d_i e_i)-r(u,-d_i e_i)]/(2d_i) cancels offset b(u). Form M_ij=S_i(u_j)-S_i(u0). Under fixed common scalar gain, M=c a^T hence det=0. Each measured M entry error <= e_ij (if four means each bounded by epsilon, measurement-only e_ij=2epsilon/d_i). Determinant is multi-affine on a rectangular box, hence min/max occur at the 16 vertices. If interval excludes zero, rank-one fixed-direction null impossible under assumptions.",
+    "counterexample": "A single nonlinear latent scalar z mapped to (z,z^2) gives contrasts at z=+1,-1 relative to zero: [[1,-1],[1,1]], determinant 2. Thus finite rank-two contrast does not prove two independent latent commands; local Jacobian rank under infinitesimal independent inputs is needed. Unmeasured biomechanics can also change slopes.",
+    "computation": {
+      "language": "JavaScript",
+      "executed": true,
+      "code": "const M=[[2,.4],[.3,1.5]],e=.2;let vals=[];for(let i=0;i<16;i++){let a=M.flat().map((v,j)=>v+((i>>j)&1?e:-e));vals.push(a[0]*a[3]-a[1]*a[2]);}console.log(Math.min(...vals),Math.max(...vals));",
+      "synthetic_matrix": [
+        [
+          2,
+          0.4
+        ],
+        [
+          0.3,
+          1.5
+        ]
+      ],
+      "error_each": 0.2,
+      "det": 2.88,
+      "det_range": [
+        2.04,
+        3.72
+      ],
+      "corner_count": 16,
+      "nonlinear_scalar_det": 2,
+      "aggregate_reanalysis": {
+        "dynamic_delta": 2.5,
+        "dynamic_percent": 22.935779816513758,
+        "static_delta": 0.8,
+        "behavior_DID_deg": -9,
+        "eta_formula": "F*df1/(F*df1+df2)"
+      },
+      "limits": "No empirical M available. No uncertainty for paired difference derived from marginal CIs."
+    },
+    "falsification": "If calibrated paired probe contrasts include zero determinant, rank-one null is not excluded. A reproducible rank-two local Jacobian with nuisance controlled rejects a smooth one-dimensional mediator at the common state; does not establish arbitrary controllability. Test matching muscle fascicle state, history and arousal; use neutral and two matched attention commands and crossed probes only in supervised research."
+  },
+  "control_axes": {
+    "measurement": "direct Ia firing, indirect gamma",
+    "modulation": "supported context-dependent",
+    "causal": "task manipulation supports total effect; mediator not identified",
+    "selective": "feature-specific support, independent gamma command unproven",
+    "bidirectional": "contextual directions, no arbitrary command",
+    "retention_without_feedback": "unproven; acute post-training only",
+    "generalization": "multiple tasks/labs; conflicting anticipation result; no common replication protocol"
+  },
+  "red_team": [
+    "No movement/EMG is not proof of constant fascicle mechanics or zero alpha drive",
+    "S1 tonic firing is not a direct gain derivative",
+    "S4 separate cohorts and fixed order cannot distinguish learning from concurrent state; non-significant EDA correlation not exclusion",
+    "S3 dynamic index definition differs from S4; no pooled effect",
+    "Nested unit counts not independent humans; same-lab cohort overlap not verified",
+    "No meta-analysis or quantitative publication bias assessment",
+    "No risky self-experiment or clinical advice; invasive recordings require specialist supervision"
+  ],
+  "negative_null_findings": [
+    "S5: 12/13 units unchanged in no detected contraction condition; reflex change without detected spindle gain change; different paradigm not direct failed replication.",
+    "S4 static index p=.620, EDA association p=.955; neither proves absence.",
+    "No new raw human data or independent retained voluntary control replication."
+  ],
+  "next_frontier": "F06o",
+  "next_question": "Can a common scalar fusimotor state explain task-specific static/dynamic tuning, or does a local independent two-feature command Jacobian survive matched ultrasound fascicle mechanics, EMG, arousal and history? Seek simultaneously calibrated feature probes and direct gamma recordings, independent datasets and negative controls; if unavailable pivot to another sensory modality rather than repeating summaries.",
+  "decisions": [
+    "Prioritized direct afferent data and feature-selectivity rather than reflex proxy",
+    "Selected local model and synthetic calibration limits; not human parameter values",
+    "Used next nominal slot following BKM-103; exact path checked absent"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_modified": false
+  }
+}
