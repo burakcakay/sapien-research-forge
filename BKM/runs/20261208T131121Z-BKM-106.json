@@ -1,0 +1,461 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-106",
+  "scheduled_slot_utc": "2026-12-08T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-105",
+    "path": "BKM/runs/20261208T121121Z-BKM-105.json",
+    "commit": "fb9c129f57cb55464f9cd7ecd0d5bf5d1c08b24e",
+    "checkpoint_blob": "fbad4dae646aa72b4af15d31ffa2a9657e3c6363"
+  },
+  "frontier": "F06p",
+  "source_ledger": [
+    {
+      "citation": "Stoll et al., PLoS Biology",
+      "date": "2025-10-06",
+      "doi": "10.1371/journal.pbio.3003407",
+      "pmid": "41052102",
+      "url": "https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3003407",
+      "access": "publisher methods/results",
+      "species": "human",
+      "type": "controlled within-subject selective attention and separate passive acoustic-confound experiment",
+      "n": {
+        "diotic": 28,
+        "cap_subset": 12,
+        "dichotic": 24,
+        "passive": 14,
+        "unique_total": null
+      },
+      "control": "identical speech attended vs ignored; passive different-story comparison",
+      "measure": "CAP, ABR wave V, cortical EEG, cross-correlation peak ratio",
+      "unit": "ratio, ms, Bayes factor",
+      "effect": {
+        "diotic_ratio": 1.02,
+        "diotic_ratio_sem": 0.02,
+        "diotic_ratio_p_one_sided": 0.23,
+        "ABR_size_BF0plus": 5.7,
+        "dichotic_ABR_latency_BF01": 4.2,
+        "passive_male_ratio": 1.24,
+        "passive_male_sem": 0.12,
+        "passive_female_ratio": 1.86,
+        "passive_female_sem": 0.21,
+        "passive_male_p": 0.034,
+        "passive_female_p": 0.0009,
+        "cortical_significant_window_ms": [
+          38,
+          271
+        ]
+      },
+      "uncertainty": "CAP BF inconclusive; ratio SEM reported rounded; directional Bayes factors depend on prior; no OAE collected",
+      "confounders": [
+        "stimulus identity in earlier work",
+        "EEG source mixture",
+        "CAP sample smaller",
+        "passive paradigm differs from active paradigm",
+        "no direct efferent recording"
+      ],
+      "dataset": "https://doi.org/10.18112/openneuro.ds006434.v1.2.0"
+    },
+    {
+      "citation": "Faubion et al., JASA",
+      "date": "2024-03-01",
+      "doi": "10.1121/10.0025137",
+      "pmid": "38445988",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38445988/",
+      "access": "abstract; PMC full-text opening blocked",
+      "species": "human",
+      "type": "controlled acoustic perturbation",
+      "n": null,
+      "control": "within-person contralateral acoustic stimulation vs no stimulation across conditions",
+      "measure": "simultaneous OAE, CAP, EFR",
+      "unit": null,
+      "effect": {
+        "EFR_40Hz": "suppressed without ipsilateral noise",
+        "EFR_98Hz": "enhanced without ipsilateral noise",
+        "CAP": "no significant effect including slower-rate followup",
+        "OAE_EFR_suppression_correlation": "not significant",
+        "numeric_effect": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "acoustic perturbation can engage multiple pathways",
+        "rate-dependent EFR source mixing",
+        "neural adaptation",
+        "no volitional manipulation"
+      ]
+    },
+    {
+      "citation": "Wittekindt et al., J Neurosci",
+      "date": "2014-07-23",
+      "doi": "10.1523/JNEUROSCI.4861-13.2014",
+      "pmid": "25057201",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6608308/",
+      "access": "indexed methods/results plus PubMed abstract; direct PMC opening blocked",
+      "species": "human",
+      "type": "controlled within-subject intermodal attention",
+      "n": 23,
+      "control": "auditory vs visual cue with within-trial precue baseline",
+      "measure": "DPOAE level and simultaneous ASSR/alpha EEG",
+      "unit": "dB, standardized paired effect",
+      "effect": {
+        "visual_DPOAE_change_db_approx": -0.2,
+        "visual_p": 0.0427,
+        "auditory_p": 0.4239,
+        "condition_paired_t": 2.8,
+        "df": 22,
+        "p": 0.0103,
+        "baseline_effect_r": -0.77
+      },
+      "uncertainty": "raw paired SD/CI not extracted; ~0.2 dB visual change approximate",
+      "confounders": [
+        "small acoustic effect",
+        "18.83% average trial rejection for atypical noise",
+        "baseline association",
+        "intermodal task differs from competing speech",
+        "indirect OAE measure",
+        "movement/arousal not independently isolated"
+      ]
+    },
+    {
+      "citation": "Holmes et al., JARO",
+      "date": "2017-10-02",
+      "issue_year": 2018,
+      "doi": "10.1007/s10162-017-0641-9",
+      "pmid": "28971333",
+      "url": "https://link.springer.com/article/10.1007/s10162-017-0641-9",
+      "access": "publisher methods/results and UCL repository summary",
+      "species": "human",
+      "type": "controlled attention experiments with artifact check",
+      "n": {
+        "exp1_analyzed": 24,
+        "exp2_analyzed": 12,
+        "exp1_recruited": 30,
+        "exp2_recruited": 14
+      },
+      "control": "attend high/low stream vs visual task with matched acoustics; artifact check",
+      "measure": "EFR SNR and phase coherence",
+      "unit": "Hz, F, partial omega squared",
+      "effect": {
+        "low_rates_Hz": [
+          93,
+          109
+        ],
+        "high_rates_Hz": [
+          217,
+          233
+        ],
+        "low_SNR_interaction_F": 18.81,
+        "low_df": [
+          1,
+          23
+        ],
+        "low_omega2p": 0.42,
+        "high_SNR_interaction_F_lt": 0.01,
+        "high_df": [
+          1,
+          11
+        ],
+        "high_p": 0.95,
+        "cross_exp_SNR_interaction_F": 6.95,
+        "cross_exp_df": [
+          1,
+          34
+        ],
+        "cross_exp_p": 0.013,
+        "cross_exp_omega2p": 0.14
+      },
+      "uncertainty": "high-rate null not an equivalence result; rates may probe different circuits",
+      "confounders": [
+        "cortical contributions at lower rates",
+        "rate-specific neural generators",
+        "exclusions for task performance",
+        "between-cohort differences"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 4,
+    "unique_pmids": 4,
+    "distinct_primary_reports": 4,
+    "distinct_confirmed_primary_cohorts": null,
+    "independent_training_replications": 0,
+    "mechanism": "The combination of positive cortical responses with task-specific early auditory nulls and nonspecific acoustic positive control distinguishes measurement sensitivity from localization. Earlier intermodal OAE findings not directly contradicted by competing speech ABR findings."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed sections",
+      "PLOS Biology",
+      "Springer",
+      "UCL repository",
+      "University of Utah publication index",
+      "GitHub OpenNeuro mirror"
+    ],
+    "dataset": "https://doi.org/10.18112/openneuro.ds006434.v1.2.0",
+    "attempts": [
+      "GitHub fetch_file at tag 1.2.0 for code/Results/exp1Diotic/mags+lats.csv returned unreadable",
+      "raw mirror fetch rejected unsupported symlink",
+      "web raw URL unavailable"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_reanalysis": true,
+    "full_joint_intent_OAE_CAP_ABR_cortex_and_positive_control_dataset": null
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "w_acoustics",
+      "w_movement_arousal",
+      "p_cochlear_gain",
+      "n_auditory_nerve",
+      "b_brainstem",
+      "c_cortex",
+      "y_OAE",
+      "y_CAP",
+      "y_EFR_ABR",
+      "y_EEG"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "c_cortex",
+        "sign": "context-dependent",
+        "evidence": [
+          "Stoll",
+          "Wittekindt"
+        ],
+        "condition": "attention task"
+      },
+      {
+        "from": "c_cortex",
+        "to": "p_cochlear_gain",
+        "sign": "unknown",
+        "evidence": [
+          "Wittekindt",
+          "Stoll"
+        ],
+        "condition": "hypothesized descending mechanism, not isolated"
+      },
+      {
+        "from": "w_acoustics",
+        "to": "p_cochlear_gain",
+        "sign": "context-dependent",
+        "evidence": [
+          "Faubion"
+        ],
+        "condition": "acoustic reflex"
+      },
+      {
+        "from": "w_acoustics",
+        "to": "b_brainstem",
+        "sign": "context-dependent",
+        "evidence": [
+          "Faubion",
+          "Stoll"
+        ],
+        "condition": "direct stimulus and possible noncochlear routes"
+      },
+      {
+        "from": "p_cochlear_gain",
+        "to": "n_auditory_nerve",
+        "sign": "context-dependent",
+        "evidence": [
+          "Faubion"
+        ],
+        "condition": "hypothesized local gain mapping, no simple proportionality demonstrated"
+      },
+      {
+        "from": "n_auditory_nerve",
+        "to": "b_brainstem",
+        "sign": "positive local feedforward approximation",
+        "evidence": [
+          "Stoll"
+        ],
+        "condition": "model"
+      },
+      {
+        "from": "b_brainstem",
+        "to": "c_cortex",
+        "sign": "context-dependent",
+        "evidence": [
+          "Stoll"
+        ],
+        "condition": "model"
+      },
+      {
+        "from": "p_cochlear_gain",
+        "to": "y_OAE",
+        "sign": "context-dependent",
+        "evidence": [
+          "Wittekindt"
+        ],
+        "condition": "proxy"
+      },
+      {
+        "from": "n_auditory_nerve",
+        "to": "y_CAP",
+        "sign": "local positive approximation",
+        "evidence": [
+          "Stoll"
+        ],
+        "condition": "proxy"
+      },
+      {
+        "from": "b_brainstem",
+        "to": "y_EFR_ABR",
+        "sign": "mixed",
+        "evidence": [
+          "Holmes",
+          "Stoll"
+        ],
+        "condition": "source depends on measure/rate"
+      },
+      {
+        "from": "c_cortex",
+        "to": "y_EFR_ABR",
+        "sign": "mixed",
+        "evidence": [
+          "Holmes"
+        ],
+        "condition": "EFR only, not asserted for localized ABR wave V"
+      },
+      {
+        "from": "c_cortex",
+        "to": "y_EEG",
+        "sign": "mixed",
+        "evidence": [
+          "Stoll"
+        ],
+        "condition": "EEG"
+      },
+      {
+        "from": "w_movement_arousal",
+        "to": "y_OAE",
+        "sign": "unknown",
+        "evidence": [
+          "Wittekindt"
+        ],
+        "condition": "possible nuisance"
+      },
+      {
+        "from": "v_feedback",
+        "to": "u_intent",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "not studied"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(p,n,b,c)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local illustrative F=A x+B_u u+B_v v+B_w w",
+    "measurement": "y=H(x)+epsilon; local matched contrasts d=a*p+B*z+e, where p is scalar target effect, B nuisance signature matrix, z nuisance coefficients; standardized channel units required",
+    "caution": "contrast model not anatomical fit; acoustic calibration is not automatically selective"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0107",
+    "type": "analytic conditional identification and synthetic computation; application of linear projection and norm balls, no universal novelty claim",
+    "assumptions": [
+      "local matched contrasts",
+      "fixed known nuisance column space B",
+      "unrestricted nuisance coefficients",
+      "Euclidean bounded projected error eps",
+      "calibrated projected target signature within delta of q; arbitrary ball, independent of error",
+      "common target signature across calibration and intent independently validated"
+    ],
+    "derivation": "P=I-B B^+; r=P d; q=P a_hat. Necessity and sufficiency for p: ||r-p q||<=eps+|p|delta, since the Minkowski sum of two centered Euclidean balls is a ball with summed radii, and residual in col(B) can be absorbed by z. In particular p=0 feasible iff ||r||<=eps. When ||q||>delta, triangle inequalities bound |p| between max(0,(||r||-eps)/(||q||+delta)) and (||r||+eps)/(||q||-delta). These norm bounds need not be sharp in a noncollinear case; the feasibility inequality is exact under assumptions.",
+    "counterexample": "A large positive control entirely in col(B) has Pq=0; it calibrates gross responsiveness but cannot identify target access. An unmodeled nuisance outside col(B) can produce false certificate.",
+    "falsification": "If no p satisfies inequality, reject shared-signature/known-nuisance/error model. If projected calibration norm <= delta, finite upper bound may fail. If r in error ball, do not reject zero access. Require held-out calibration, acoustic identity, motion and arousal checks; do not infer anatomical directness from projection alone.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "orthogonal projection for explicitly orthogonal synthetic nuisance vectors; 20001 point scalar grid; published summary arithmetic",
+      "code": "const dot=(a,b)=>a.reduce((s,x,i)=>s+x*b[i],0);\nconst norm=a=>Math.sqrt(dot(a,a));\nconst B=[[0,0,1,2],[1,0,0,0]];\nconst P=a=>B.reduce((r,b)=>r.map((x,i)=>x-dot(r,b)/dot(b,b)*b[i]),a.slice());\nconst q=P([1,.5,.3,.6]), r=P([.7,.12,.4,.8]), eps=.03,delta=.1;\nconst bounds=[Math.max(0,(norm(r)-eps)/(norm(q)+delta)),(norm(r)+eps)/(norm(q)-delta)];\nconst compatible=p=>norm(r.map((x,i)=>x-p*q[i]))<=eps+Math.abs(p)*delta+1e-12;\nconst grid=Array.from({length:20001},(_,i)=>(i-10000)/10000).filter(compatible);\nconst ci=(mean,se,t)=>[mean-t*se,mean+t*se];\nreturn {projected_calibration:q,projected_intent:r,bounds,grid_interval:[grid[0],grid.at(-1)],grid_count:grid.length,zero_feasible:compatible(0),endpoints_compatible:bounds.map(compatible),nonspecific_positive_control_projection_norm:norm(P([1,0,.3,.6])),stoll_ratio_CI95_approx:ci(1.02,.02,2.05183),passive_male_CI95_approx:ci(1.24,.12,2.16037),passive_female_CI95_approx:ci(1.86,.21,2.16037),wittekindt_dz:2.8/Math.sqrt(23),holmes_low_eta2p:18.81/(18.81+23),holmes_high_eta2p_upper:.01/(.01+11),holmes_cross_eta2p:6.95/(6.95+34)};",
+      "output": {
+        "projected_calibration": [
+          0,
+          0.5,
+          0,
+          0
+        ],
+        "projected_intent": [
+          0,
+          0.12,
+          0,
+          0
+        ],
+        "bounds": [
+          0.15,
+          0.37499999999999994
+        ],
+        "grid_interval": [
+          0.15,
+          0.375
+        ],
+        "grid_count": 2251,
+        "zero_feasible": false,
+        "endpoints_compatible": [
+          true,
+          true
+        ],
+        "nonspecific_positive_control_projection_norm": 0,
+        "stoll_ratio_CI95_approx": [
+          0.9789634,
+          1.0610366
+        ],
+        "passive_male_CI95_approx": [
+          0.9807556,
+          1.4992444
+        ],
+        "passive_female_CI95_approx": [
+          1.4063223000000002,
+          2.3136777
+        ],
+        "wittekindt_dz": 0.5838403593598094,
+        "holmes_low_eta2p": 0.4498923702463525,
+        "holmes_high_eta2p_upper": 0.0009082652134423252,
+        "holmes_cross_eta2p": 0.1697191697191697
+      },
+      "synthetic_units": "dimensionless, not calibrated to humans",
+      "aggregate_CI_caution": "t intervals from rounded published means/SEM, not a reanalysis of raw samples and not multiplicity-adjusted. Passive and active samples not pooled."
+    }
+  },
+  "control_axes": {
+    "measurability": "OAE/CAP/ABR/EEG available in different combinations",
+    "modulation": "positive intermodal DPOAE and cortical attention; competing speech subcortical null",
+    "causal_effect": "task contrast supported at cortical level, acoustic intervention not selective efferent instrument",
+    "selectivity": "feature/level dependent, independent peripheral control unproven",
+    "bidirectionality": "not established for voluntary target",
+    "retention_without_feedback": "not tested",
+    "generalization": "task-dependent; not established"
+  },
+  "red_team": [
+    "Proxy changes do not identify efferent firing",
+    "positive control may activate central and peripheral mechanisms",
+    "acoustic identity must be matched, motion/arousal residual can violate B",
+    "sample and trial exclusion, measurement noise, source leakage, task differences, unknown cross-study overlap, publication bias not quantified",
+    "Bayes factor depends on model and priors; null not universal absence",
+    "no individual raw data or physiological calibration; no clinical advice or risky self-experiment"
+  ],
+  "negative_null_findings": [
+    "No common full-layer voluntary and acoustic calibration dataset retrieved",
+    "Stoll CAP null inconclusive; ABR directional BF supports absence of enhancement under tested task",
+    "Faubion acoustic CAP and OAE/EFR correlation null; no simple MOC-only interpretation",
+    "Holmes higher-rate attention interaction null despite measurable EFR",
+    "No new learned selective or retained access replication"
+  ],
+  "next_frontier": "F06q",
+  "next_question": "In a distinct efferent sensory modality, can vestibular or somatosensory readouts with source-specific calibration distinguish upstream sensory gain from downstream reweighting? Prioritize an actual accessible paired dataset and report failure rather than repeating acoustic proxy claims.",
+  "decisions": [
+    "chose nuisance-projected calibration model and published aggregate reanalysis",
+    "move to different sensory modality after repeated cochlear access limitations"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "no_main_merge_release": true
+  }
+}
