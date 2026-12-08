@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-110",
-  "last_path": "BKM/runs/20261208T171121Z-BKM-110.json",
-  "last_commit": "acb2d35a710e1b474e2d4632606423a1ddea765b",
+  "last_run": "BKM-111",
+  "last_path": "BKM/runs/20261208T181121Z-BKM-111.json",
+  "last_commit": "e6f51863c509a2f43dcef4d23f47653e108d43ca",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -474,9 +474,14 @@
     "10.1038/s41598-017-16885-2",
     "10.7554/eLife.37321",
     "10.1523/JNEUROSCI.4156-11.2012",
-    "10.1523/JNEUROSCI.0017-15.2015"
+    "10.1523/JNEUROSCI.0017-15.2015",
+    "10.1016/j.cogpsych.2005.10.002",
+    "10.3758/bf03193669",
+    "10.1038/s41598-021-95833-7",
+    "10.7554/eLife.46331",
+    "10.1523/JNEUROSCI.5613-10.2011"
   ],
-  "next_frontier": "F06u",
+  "next_frontier": "F06v",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -701,7 +706,9 @@
     "F06s BKM-M0110: signed prediction error s-p is collinear with sensory input and expectation; factorial omission data cannot identify three mixing coefficients, and report additive offset is gauge-equivalent to decision criterion. Independent calibrated signature needed; exact integer checks 8750.",
     "Dercksen n30 oN2 50% vs motor BF01 5.025, Kok n23 cross-localizer r=.44 with contrast null, Chennu n20 attention modulates omission but unattended effect persists; Craddock spontaneous alpha and false reports; Andersen passive omission. Raw data unavailable; no independent intentional control replication.",
     "F06t BKM-M0111: Bpre=S+Cpre, Bpost=L+Cpost; sharp S interval D±(delta+lambda) if independently bounded decision mismatch and post-cue leakage. Bang n30 aggregate D=-.36 approximate 95% CI [-.5052,-.2148], nuisance budget must be <.2148 to certify negative S at nominal level. No physiological bounds measured; 9261 synthetic constructive cases.",
-    "Bang post-cue effect .82 vs .46 pre; d-prime contrast p=.19, non-equivalence; Kloosterman n16 drift bias, Mulder n20 starting point with null drift, Noorbaloochi n13 fast guess better fits under deadline. Public Bang MAT directory (30 files) and MATLAB analysis script verified but raw data not analyzed. Need held-out calibration and competing dynamic models."
+    "Bang post-cue effect .82 vs .46 pre; d-prime contrast p=.19, non-equivalence; Kloosterman n16 drift bias, Mulder n20 starting point with null drift, Noorbaloochi n13 fast guess better fits under deadline. Public Bang MAT directory (30 files) and MATLAB analysis script verified but raw data not analyzed. Need held-out calibration and competing dynamic models.",
+    "F06u BKM-M0112: deterministic time-varying translation x'=x-h, c'=c-h and b'=b-h' preserves first passage time, choice and forced response pathwise. Random response timing cannot separate unrestricted moving boundary center from drift. 10000 discrete paths and 100000 forced readouts, no mismatches; not biological calibration.",
+    "Ratcliff n7 partial vs guess joint fit individual chi-square 3/3/1; Diederich two-stage vs drift deadline failure; Thakur 67+41 pooled fit awareness confounds; Urai six reused datasets; Hanks 2 human/4 macaque. Raw data DNS blocked; no held-out comparison or new physiological access proof. Need independent readout anchor."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1162,16 +1169,21 @@
     "29213117",
     "30724733",
     "22396408",
-    "26245962"
+    "26245962",
+    "16890214",
+    "16773893",
+    "34417478",
+    "31264959",
+    "21525274"
   ],
-  "next_question": "Can payoff-cue timing and externally randomized response-signal time, together with held-out sensory localizer data, bound decision-policy mismatch and post-encoding leakage independently? Test starting-point, drift, fast-guess and time-dependent criterion models on the same open human data; prioritize trial-level accessible data and out-of-sample prediction.",
+  "next_question": "Can independently calibrated neural readouts anchor accumulator coordinates across payoff and response-signal contexts, and can a held-out intervention discriminate dynamic boundary translation from drift bias? Prioritize open trial-level neural and choice data or registered studies, then assess arousal/motor calibration.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
+    "new_dois": 5,
+    "new_pmids": 5,
     "distinct_primary_reports": 4,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0111",
+    "mathematical_id": "BKM-M0112",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
