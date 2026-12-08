@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-112",
-  "last_path": "BKM/runs/20261208T191121Z-BKM-112.json",
-  "last_commit": "1c4939ae8dc4f7bac18f38db7882d5a0b14c24d9",
+  "last_run": "BKM-113",
+  "last_path": "BKM/runs/20261208T201121Z-BKM-113.json",
+  "last_commit": "b302f3a5c32e20838b12900219f948c42eedbfaa",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -484,9 +484,14 @@
     "10.1038/s41562-024-01971-z",
     "10.1038/s41467-024-48342-w",
     "10.1016/j.cogpsych.2020.101321",
-    "10.1162/IMAG.a.60"
+    "10.1162/IMAG.a.60",
+    "10.1016/j.neuron.2012.09.015",
+    "10.1523/JNEUROSCI.5273-11.2012",
+    "10.1371/journal.pone.0129473",
+    "10.1152/jn.00264.2015",
+    "10.1037/rev0000255"
   ],
-  "next_frontier": "F06w",
+  "next_frontier": "F06x",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -715,7 +720,9 @@
     "F06u BKM-M0112: deterministic time-varying translation x'=x-h, c'=c-h and b'=b-h' preserves first passage time, choice and forced response pathwise. Random response timing cannot separate unrestricted moving boundary center from drift. 10000 discrete paths and 100000 forced readouts, no mismatches; not biological calibration.",
     "Ratcliff n7 partial vs guess joint fit individual chi-square 3/3/1; Diederich two-stage vs drift deadline failure; Thakur 67+41 pooled fit awareness confounds; Urai six reused datasets; Hanks 2 human/4 macaque. Raw data DNS blocked; no held-out comparison or new physiological access proof. Need independent readout anchor.",
     "F06v BKM-M0113: fixed event kernels with finite supports and full observation identifiable under two distinct RT shifts; matched 56-row synthetic designs rank 16/24 vs 24/24; held-out RMSE .11435 vs .01403 at wider shift. True stopped accumulator min(t,R) also admits onset/response decomposition, so full rank and deconvolution are not biological proof.",
-    "Frömer 2024 overlap alternative and O'Connell 2025 methodological rebuttal both retained. Yau urgency model, Xie intracranial gamma graded, Kohl context uncertainty. Verified public data README; raw human model fit not performed. Need randomized evidence history and variable-duration competing models."
+    "Frömer 2024 overlap alternative and O'Connell 2025 methodological rebuttal both retained. Yau urgency model, Xie intracranial gamma graded, Kohl context uncertainty. Verified public data README; raw human model fit not performed. Need randomized evidence history and variable-duration competing models.",
+    "F06w BKM-M0114: arbitrary input/output time gains absorb scalar leak exactly for all mean pulse kernels, even randomized motor reversal. Independent encoding gain ratio bounds plus fixed readout yield sharp conditional leakage interval. Synthetic 384 comparisons, max error 8.88e-16; no human calibration.",
+    "Wyart n15 EEG phase, Selen n4 reflexes, Tsetsos n6 mapping null, Carland pulse timing negative for tested perfect integrator, Trueblood model-derived 200–250 ms. OSF and OpenNeuro raw data inaccessible; prioritize independent gain calibration, holdout lag conditions and history-dependent kernel testing."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1186,17 +1193,21 @@
     "39242928",
     "38773117",
     "32592971",
-    "40800858"
+    "40800858",
+    "23177968",
+    "22396403",
+    "26068458",
+    "26609110",
+    "32852976"
   ],
-  "next_question": "Can externally randomized evidence pulses, with motor mapping reversal and matched response timing, discriminate true evidence integration from event-locked mixture and urgency, using held-out trial-level data? Require an independently calibrated signed neural readout; prioritize OpenNeuro ds002734 and OSF b24dv, and model recovery with variable-duration signals.",
+  "next_question": "Can independent early sensory calibration bound pulse encoding gain across time, while a delayed motor mapping and independently calibrated signed neural measurement test the residual memory kernel? Compare finite-rank and multi-exponential kernels using held-out lag conditions; reject common-gain assumptions if interaction contrasts fail.",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
-    "distinct_primary_reports": 4,
-    "methodological_commentaries": 1,
+    "distinct_primary_reports": 5,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0113",
+    "mathematical_id": "BKM-M0114",
     "raw_human_analysis": false,
     "aggregate_reanalysis": false,
     "synthetic_computation": true
