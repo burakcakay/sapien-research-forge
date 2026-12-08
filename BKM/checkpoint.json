@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-105",
-  "last_path": "BKM/runs/20261208T121121Z-BKM-105.json",
-  "last_commit": "fb9c129f57cb55464f9cd7ecd0d5bf5d1c08b24e",
+  "last_run": "BKM-106",
+  "last_path": "BKM/runs/20261208T131121Z-BKM-106.json",
+  "last_commit": "864dbff5ab176aa9f6245131c049fcecccc8ebfd",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -450,9 +450,13 @@
     "10.1121/1.5079311",
     "10.1121/1.5123391",
     "10.3389/fnsys.2018.00042",
-    "10.3389/fnins.2026.1756386"
+    "10.3389/fnins.2026.1756386",
+    "10.1371/journal.pbio.3003407",
+    "10.1121/10.0025137",
+    "10.1523/JNEUROSCI.4861-13.2014",
+    "10.1007/s10162-017-0641-9"
   ],
-  "next_frontier": "F06p",
+  "next_frontier": "F06q",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -667,7 +671,9 @@
     "F06n BKM-M0105: local two-feature probe contrast matrix rejects fixed common scalar gain if calibrated determinant interval excludes zero; synthetic [2.04,3.72]. Finite contrast rank two does not prove two latent commands (z,z^2 counterexample); local Jacobian with matched state required.",
     "Papaioannou 8 Ia/6 humans prep suppression, not direct gamma or dynamic gain; Burke 12/13 unchanged in ankle anticipation, different task. Hospod 26 humans/32 units; Ribot-Ciscar 18 units task-dependent features; Ackerley n32 behavior and 7/9 units recording, no uncued neural comparator, EDA confound. No raw data or long-term independent replication; same-lab overlap unverified.",
     "F06o BKM-M0106: scalar LTI signal bottleneck forces rank<=1 at each common frequency, but rank-two finite-time step matrix occurs even with scalar bottleneck (T=1 det=-exp(-2)); require calibrated same-frequency sigma2>error norm to reject; no empirical matrix.",
-    "Ribot 1986 functionally identified six fusimotor fibers; reported voluntary cessation, no independent static/dynamic gamma access; Day ultrasound n5/15 units passive. Auditory positive-control SFOAE external elicitor eta2p .71487 vs attention .13420 p=.133, interaction p=.263 (different contrasts). Beim 2018 second cohort null, 2019 n45 systematic null, Francis motion noise confound, Steinebach 2026 n38 mixed feature-specific DPOAE effects with one channel excluded. No raw data or independent learning replication; code repository access failed."
+    "Ribot 1986 functionally identified six fusimotor fibers; reported voluntary cessation, no independent static/dynamic gamma access; Day ultrasound n5/15 units passive. Auditory positive-control SFOAE external elicitor eta2p .71487 vs attention .13420 p=.133, interaction p=.263 (different contrasts). Beim 2018 second cohort null, 2019 n45 systematic null, Francis motion noise confound, Steinebach 2026 n38 mixed feature-specific DPOAE effects with one channel excluded. No raw data or independent learning replication; code repository access failed.",
+    "F06p BKM-M0107: exact projected ball feasibility ||r-pq||<=eps+|p|delta under known nuisance space and common target signature; gross positive control may have zero target-identifying projection. Synthetic interval .15-.375; not physiologically calibrated.",
+    "Stoll 2025 matched speech cortical positive, early null (diotic ABR size BF0+ 5.7), passive acoustic ratios 1.24/1.86; Faubion 2024 acoustic perturbation CAP null and EFR/OAE correlation null; Holmes low/high rate contrast; Wittekindt intermodal DPOAE small effect. Raw OpenNeuro CSV inaccessible via mirror; no joint intent/calibration dataset or independent training replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1104,16 +1110,20 @@
     "30522315",
     "31472524",
     "30271329",
-    "41847227"
+    "41847227",
+    "41052102",
+    "38445988",
+    "25057201",
+    "28971333"
   ],
-  "next_question": "Can published simultaneous OAE, auditory brainstem and cortical readouts with a calibrated acoustic positive control distinguish peripheral efferent access from central attention and movement artifact? Seek independent lab replication and directly accessible data; if no paired dataset, audit a different efferent sensory modality rather than repeat cochlear summaries.",
+  "next_question": "In a distinct efferent sensory modality, can vestibular or somatosensory readouts with source-specific calibration distinguish upstream sensory gain from downstream reweighting? Prioritize an actual accessible paired dataset and report failure rather than repeating acoustic proxy claims.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "distinct_primary_reports": 6,
+    "new_dois": 4,
+    "new_pmids": 4,
+    "distinct_primary_reports": 4,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0106",
+    "mathematical_id": "BKM-M0107",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
