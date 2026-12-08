@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-115",
-  "last_path": "BKM/runs/20261208T221121Z-BKM-115.json",
-  "last_commit": "053788fb904fa678f517b7eb4b58a804d6561739",
+  "last_run": "BKM-116",
+  "last_path": "BKM/runs/20261208T231121Z-BKM-116.json",
+  "last_commit": "1839aab8c88fd8196609175870932046b4f2b03d",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -500,9 +500,15 @@
     "10.1016/j.neuroimage.2023.119895",
     "10.1111/psyp.70020",
     "10.1016/j.brs.2025.02.020",
-    "10.1371/journal.pbio.3001436"
+    "10.1371/journal.pbio.3001436",
+    "10.1038/nn.3711",
+    "10.1038/nn.2501",
+    "10.1523/JNEUROSCI.1671-16.2016",
+    "10.1016/j.neuroimage.2021.118160",
+    "10.1016/j.neuroimage.2014.05.055",
+    "10.1007/s10548-025-01143-w"
   ],
-  "next_frontier": "F06z",
+  "next_frontier": "F07a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -737,7 +743,9 @@
     "F06x BKM-M0115: rectangular mean impulse kernel with all inputs before all outputs has rank <= fixed linear state dimension even for arbitrary scalar time-dependent gain/leak. Positive common-gain multi-exponential mixture yields negative log cross ratio; four log errors <= eta imply threshold 4 eta. Trial-level scalar rate heterogeneity can mimic multi-state rank. Need within-person neural measurement, state conditioning, simultaneous bounds.",
     "Waskom public CSVs actually parsed: 14869 matched trials, 35327 pulses, five subjects, zero duplicate/orphan/invalid; 340 logistic fits, cross-context mean NLL perfect .348443, last .469992, single .345630, nested mixture .345323. Tiny mixture advantage not proof of modes; no uncertainty across subjects or neural fit. Kiani gap null; Ossmy contextual adaptation; Lisi separate temporal streams; Stine 1/6 prolonged integration unconfirmed; Hyafil secondary analysis.",
     "F06y BKM-M0116: symmetric signed probe variance contrast identifies random kernel covariance under invariant additive noise, even correlated baseline. Input-dependent noise gives full observational equivalent fixed kernel. Need calibrated noise and repeated readouts.",
-    "Wolff, Nakuci, Karabay, Uluç and Barbosa (correction retained) show trial variability and probe-specific decoding but no new proof of voluntary kernel control; previous five-subject heldout mixture advantage exploratory, no raw neural fit."
+    "Wolff, Nakuci, Karabay, Uluç and Barbosa (correction retained) show trial variability and probe-specific decoding but no new proof of voluntary kernel control; previous five-subject heldout mixture advantage exploratory, no raw neural fit.",
+    "F06z BKM-M0117: cross-view signed covariance cancels heteroscedastic private errors under conditional zero means and cross-error covariance bound; shared nuisance exactly mimics switching. Scalar nonlinear z gives rank-2 kernel covariance; no dimension proof.",
+    "Churchland input-dependent shared variance, Wolff prestimulus state, Arazi ERP null, Goris shared gain, Dubarry/Kleeva modality artifacts; independent calibrated nuisance bound and within-trial heldout model test pending; no new raw neural data."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1224,19 +1232,24 @@
     "36717041",
     "40013416",
     "40024366",
-    "34673775"
+    "34673775",
+    "24777419",
+    "20173745",
+    "28053033",
+    "34058331",
+    "24862073",
+    "41042404"
   ],
-  "next_question": "Can signed, randomized sensory probes with a frozen neural readout and independently bounded stimulus-dependent noise recover trialwise kernel covariance, and can repeated calibrated readouts distinguish a stable scalar switching state from a genuinely multistate stochastic model?",
+  "next_question": "Can independently calibrated artifact reference channels and within-trial paired probe histories bound stimulus-dependent common-mode contamination and discriminate nonlinear scalar switching from multi-state dynamics out of sample?",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
-    "distinct_primary_reports": 4,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_primary_reports": 6,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0116",
+    "mathematical_id": "BKM-M0117",
     "raw_human_analysis": false,
     "raw_neural_analysis": false,
-    "aggregate_reanalysis": true,
     "synthetic_computation": true
   },
   "seen_other_ids": [
