@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-107",
-  "last_path": "BKM/runs/20261208T141121Z-BKM-107.json",
-  "last_commit": "4b5b59d4c5ff418c843378cd7b5b036ff3119dd0",
+  "last_run": "BKM-108",
+  "last_path": "BKM/runs/20261208T151121Z-BKM-108.json",
+  "last_commit": "c22e02258c8552df86c5a0986406709f3e4b754f",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -459,9 +459,15 @@
     "10.1038/s41598-021-87485-4",
     "10.1016/j.heares.2025.109466",
     "10.1523/jneurosci.22-11-j0002.2002",
-    "10.1523/jneurosci.3988-03.2004"
+    "10.1523/jneurosci.3988-03.2004",
+    "10.7554/eLife.42888",
+    "10.1016/j.isci.2022.104077",
+    "10.1177/09567976211017505",
+    "10.7554/eLife.90912",
+    "10.1016/j.isci.2024.111643",
+    "10.1523/JNEUROSCI.0889-25.2026"
   ],
-  "next_frontier": "F06r",
+  "next_frontier": "F06s",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -680,7 +686,9 @@
     "F06p BKM-M0107: exact projected ball feasibility ||r-pq||<=eps+|p|delta under known nuisance space and common target signature; gross positive control may have zero target-identifying projection. Synthetic interval .15-.375; not physiologically calibrated.",
     "Stoll 2025 matched speech cortical positive, early null (diotic ABR size BF0+ 5.7), passive acoustic ratios 1.24/1.86; Faubion 2024 acoustic perturbation CAP null and EFR/OAE correlation null; Holmes low/high rate contrast; Wittekindt intermodal DPOAE small effect. Raw OpenNeuro CSV inaccessible via mirror; no joint intent/calibration dataset or independent training replication.",
     "F06q BKM-M0108: closed-loop probe ratio Td/Tj=g and -Tq/Tj=f only under independent calibrated inputs and common feedback denominator. Unknown probe scale gives gb/c; q latent and no joint human calibration.",
-    "Heroux n8 coherent vs noncoherent conditioning; method/figure n discrepancy (5 vs 8); Hannan n45 no walking-to-standing carryover; Abubacker n30 cognitive cVEMP confounds; Cullen/Minor 24 afferent null and Roy/Cullen conditional central gating animal evidence, cohort overlap unknown. USU archive listing verified but README unavailable, no raw analysis."
+    "Heroux n8 coherent vs noncoherent conditioning; method/figure n discrepancy (5 vs 8); Hannan n45 no walking-to-standing carryover; Abubacker n30 cognitive cVEMP confounds; Cullen/Minor 24 afferent null and Roy/Cullen conditional central gating animal evidence, cohort overlap unknown. USU archive listing verified but README unavailable, no raw analysis.",
+    "F06r BKM-M0109: single Gaussian attenuation kernel identifiable from three positive calibrated equally spaced probes via log curvature, two probes leave width/center/amplitude confounded. Fourth independent probe tests shape; log curvature uncertainty <=4 eta. Synthetic 125 exact recoveries, not biological fit.",
+    "Kilteni 2019 relative delay retuning survives multiplicity correction but delayed vs passive baseline p=.0799; 2022 n24 PSE/JND dissociation; Thomas opposite effect and Job n90 neutral baseline/NOGO contrast; Cemeljic n85 temporal interaction; Moran 2026 n35 omission active-trained signal vs passive-trained null; no calibrated paired raw data, OSF inaccessible, no independent intentional access replication."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1126,16 +1134,22 @@
     "33854124",
     "41183445",
     "12040085",
-    "14999061"
+    "14999061",
+    "31738161",
+    "35372807",
+    "34878943",
+    "38099521",
+    "39898028",
+    "42493413"
   ],
-  "next_question": "Can a small public paired dataset with independent mechanical and neural probes, preferably including intentional task and EMG or afferent calibration, identify peripheral gain separately from predictive cancellation? If unavailable move to somatosensory attenuation using matched self-generated and external stimulation with open trial-level data.",
+  "next_question": "Can randomized active/passive and omission trials with a neutral sensory baseline and matched cue-only attention distinguish a prediction template from a decision-criterion shift or prediction-error signal? Prioritize open EEG/MEG plus paired psychophysics and cross-context holdout, not another uncalibrated PSE-only fit.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
-    "distinct_primary_reports": 5,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_primary_reports": 6,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0108",
+    "mathematical_id": "BKM-M0109",
     "raw_human_analysis": false,
     "aggregate_reanalysis": true,
     "synthetic_computation": true
