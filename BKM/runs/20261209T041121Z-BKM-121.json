@@ -1,0 +1,487 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-121",
+  "scheduled_slot_utc": "2026-12-09T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-120",
+    "last_path": "BKM/runs/20261209T031121Z-BKM-120.json",
+    "last_commit": "838548519e96ee53d411f365cc3c4acacbde5dc3",
+    "checkpoint_blob": "846dab76676b9955787063f84988c81044036e23"
+  },
+  "frontier": "F07e",
+  "source_ledger": [
+    {
+      "doi": "10.1016/s0301-0511(03)00073-5",
+      "pmid": "12853169",
+      "date": "2003-07",
+      "citation": "McFarland et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12853169/",
+      "access": "abstract",
+      "type": "controlled_human within-subject task comparison",
+      "species": "human",
+      "n": 8,
+      "comparator": "2–5 targets, 1–4 s movement durations",
+      "measurement": "EEG mu/beta control accuracy and bit rate",
+      "unit": "bits/min; seconds",
+      "effect": {
+        "four_targets_best_n": 6,
+        "n": 8,
+        "optimal_duration_range_s": [
+          2,
+          4
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "target geometry",
+        "duration",
+        "individual strategy"
+      ],
+      "finding": "Task design changes achieved throughput; four targets optimized rate in six of eight users."
+    },
+    {
+      "doi": "10.1109/7333.948456",
+      "pmid": "11561664",
+      "date": "2001-09",
+      "citation": "Obermaier et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11561664/",
+      "access": "abstract",
+      "type": "comparative human EEG classification",
+      "species": "human",
+      "n": 3,
+      "comparator": "subsets of 2–5 mental tasks",
+      "measurement": "estimated information transfer per trial",
+      "unit": "bits/trial",
+      "effect": {
+        "reported_range": [
+          0.42,
+          0.81
+        ],
+        "best_task_count": 3
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small cohort",
+        "individual task selection",
+        "offline classification not necessarily online control"
+      ],
+      "finding": "Adding classes did not maximize information; three tasks best in these subjects, not a universal physiological ceiling."
+    },
+    {
+      "doi": "10.1038/s41598-019-44166-7",
+      "pmid": "31222030",
+      "date": "2019-06-20",
+      "citation": "Willett et al.",
+      "url": "https://www.nature.com/articles/s41598-019-44166-7",
+      "access": "indexed full-text methods/results excerpts; direct PMC blocked",
+      "type": "controlled_human plus simulation",
+      "species": "human",
+      "n": 3,
+      "comparator": "gain, smoothing and target geometry changes; held-out conditions",
+      "measurement": "online cursor movement performance",
+      "unit": "movement time; decoder gain/smoothing",
+      "effect": {
+        "nonlinear_speed_transform_improved_participants": 2,
+        "nonlinear_speed_transform_tested": 2
+      },
+      "uncertainty": null,
+      "confounders": [
+        "feedback adaptation",
+        "task geometry",
+        "decoder tuning",
+        "BrainGate cohort overlap"
+      ],
+      "finding": "Holding feature projection fixed while changing decoder dynamics changes performance; offline optimization can fail online."
+    },
+    {
+      "doi": "10.1038/s41591-026-04414-6",
+      "pmid": "42297978",
+      "date": "2026-06-15",
+      "citation": "Card et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42297978/",
+      "secondary_url": "https://openscicode.org/paper/doi_10.1038_s41591-026-04414-6/?path=README.md",
+      "access": "PubMed indexed abstract and indexed methods/results excerpts",
+      "type": "longitudinal single-participant human case",
+      "species": "human",
+      "n": 1,
+      "comparator": null,
+      "measurement": "home speech/cursor use; structured grid throughput",
+      "unit": "hours, words/min, bits/s",
+      "effect": {
+        "home_hours_lower_bound": 3800,
+        "words_per_minute": 56,
+        "structured_grid_throughput_bits_s": 2.9,
+        "grid_sd": 0.16,
+        "home_sentence_mostly_correct_self_rating_fraction": 0.92
+      },
+      "uncertainty": "grid SD 0.16 bits/s, not CI; home ground truth unavailable",
+      "confounders": [
+        "language model and context",
+        "ongoing calibration",
+        "self-report accuracy",
+        "single participant"
+      ],
+      "finding": "Long-term practical independent operation with external equipment; not independent physiological control without feedback."
+    },
+    {
+      "doi": "10.1109/tnsre.2003.814451",
+      "pmid": "12899273",
+      "date": "2003-06",
+      "citation": "Taylor et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12899273/",
+      "access": "abstract",
+      "type": "comparative animal BCI",
+      "species": "rhesus macaque",
+      "n": null,
+      "comparator": "virtual cursor versus robotic arm",
+      "measurement": "target information in trajectories; eight targets; 30-ms samples",
+      "unit": "bits/s",
+      "effect": {
+        "peak_instantaneous_cursor_rate_range": [
+          4.8,
+          5.5
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "robot dynamics/noise",
+        "temporal redundancy",
+        "instantaneous not sustained throughput"
+      ],
+      "finding": "Physical output dynamics change information transfer; most information appeared during first second."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_reports": 5,
+    "human_reports": 4,
+    "animal_reports": 1,
+    "independent_intervention_replications": 0,
+    "notes": "Unique in read checkpoint; no claim of independent new cohorts relative to all earlier runs. BrainGate overlap possible."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "indexed PMC",
+      "Nature indexed sections",
+      "Open Science Code Registry",
+      "GitHub"
+    ],
+    "candidate": "https://github.com/fwillett/bciSim/tree/master/Sample%20Dataset",
+    "candidate_file": "T8.2015.03.24.mat",
+    "bytes": 7085167,
+    "listing_verified": true,
+    "download": "DNS resolution failed from compute environment; GitHub connector does not support binary download",
+    "raw_neural_analysis": false,
+    "decoder_state_fields_verified": false,
+    "raw_human_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "T",
+        "type": "randomized target"
+      },
+      {
+        "id": "u",
+        "type": "voluntary input"
+      },
+      {
+        "id": "x",
+        "type": "physiological state"
+      },
+      {
+        "id": "Z",
+        "type": "neural measurement history"
+      },
+      {
+        "id": "C",
+        "type": "non-neural decoder context incl initial memory and task priors"
+      },
+      {
+        "id": "Y",
+        "type": "decoder output history"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "T",
+        "to": "u",
+        "sign": "task-dependent",
+        "evidence": "McFarland 2003; instructed task",
+        "conditions": "participant sees target"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "variable",
+        "evidence": "Obermaier 2001; association with instructed tasks",
+        "conditions": "voluntary versus cue-evoked not independently isolated"
+      },
+      {
+        "from": "T",
+        "to": "x",
+        "sign": "variable",
+        "evidence": "countermodel; passive sensory response",
+        "conditions": "possible unblocked path"
+      },
+      {
+        "from": "x",
+        "to": "Z",
+        "sign": "measurement-dependent",
+        "evidence": "Willett 2019",
+        "conditions": "calibrated recording"
+      },
+      {
+        "from": "Z",
+        "to": "Y",
+        "sign": "decoder-dependent",
+        "evidence": "Willett 2019",
+        "conditions": "fixed decoder"
+      },
+      {
+        "from": "C",
+        "to": "Y",
+        "sign": "decoder-dependent",
+        "evidence": "Card 2026; modeling hypothesis for information pathways",
+        "conditions": "external context accessible"
+      },
+      {
+        "from": "Y",
+        "to": "v",
+        "sign": "variable",
+        "evidence": "Willett 2019",
+        "conditions": "closed loop"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "variable",
+        "evidence": "Willett 2019",
+        "conditions": "feedback response"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "model disturbance",
+        "conditions": "unmeasured"
+      }
+    ]
+  },
+  "model": {
+    "state_equation": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "Z_t=H(x_t)+epsilon_t",
+    "decoder": "h_{t+1}=G(h_t,Z_t,C_t); Y_t=D(h_t,Z_t,C_t); v_t=V(Y_t)",
+    "units": "information per trial in bits; no physiological units assigned to abstract states"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0122",
+    "classification": "analytic application of conditional data processing and Fano inequality, not novel theorem",
+    "assumptions": [
+      "finite randomized target T, full neural history Z, all exogenous non-neural decoder context C including initial memory and independent random seeds if relevant",
+      "P(Y|T,Z,C)=P(Y|Z,C); no unlogged target side-channel",
+      "context fixed before target dependent feedback or entire exogenous context specified; do not condition on arbitrary endogenous outputs as baseline",
+      "context c restricts T to known support size m_c; decoder prediction in that support, m=1 implies zero error; error e_c measured on held-out trials"
+    ],
+    "derivation": [
+      "I(T;Z|C)>=I(T;Y|C) by conditional data processing",
+      "For prediction from Y,C, H(T|Y,C)<=H(T|prediction,C)<=E_c[h2(e_c)+e_c log2(m_c-1)] (zero term when m_c=1). Thus lower bound L=max(0,H(T|C)-E_c[h2(e_c)+e_c log2(m_c-1)]).",
+      "If only global error e and upper bound b on I(T;C) are known, L0=max(0,H(T)-b-h2(e)-e log2(M-1)).",
+      "Uniform within-group symmetric channel attains the stratified bound: C=floor(T/m), Z=Y mod m; Y determined by C,Z. For eight uniform targets and e=.125, conditional info is 0.4564356, 1.2583152, 2.1055162 bits for m=2,4,8."
+    ],
+    "countermodels": [
+      "Context-only noisy target label C, Y=C, Z constant: accuracy .875, marginal I(T;Y)=2.105516 bits, conditional neural info=0.",
+      "Target-blind software alone is insufficient for voluntary control: Z=T from passive stimulus response, Y=Z yields perfect target decoding without u exerting any influence.",
+      "A target-independent one-time pad C can enable decoding T from Z=T XOR C even though I(T;Z)=0; conditional rather than marginal information is relevant. Neither constitutes intrinsic physiology reachability."
+    ],
+    "falsification": "Inspect held-out random targets, fully logged exogenous context and decoder state; compare stratified bound with direct conditional MI estimates and uncertainty. Violation of proven inequality signals invalid assumptions, estimates or leakage. Test passive viewing versus instructed control with same cues, target-blind decoder and negative controls. Offline replay cannot infer counterfactual adapted neural behavior.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "enumeration of finite probability distributions, no Monte Carlo",
+      "code": "const h=p=>p===0||p===1?0:-p*Math.log2(p)-(1-p)*Math.log2(1-p);\nfunction H(rows,keys){const d=new Map();for(const r of rows){const k=keys.map(k=>r[k]).join(\"|\");d.set(k,(d.get(k)||0)+r.p)}return [...d.values()].reduce((s,p)=>s-(p>0?p*Math.log2(p):0),0)}\nconst out=[];for(const m of [2,4,8])for(const e of [0,.05,.125,.25,.5]){const rows=[];for(let t=0;t<8;t++)for(let y=0;y<8;y++)if(Math.floor(y/m)===Math.floor(t/m)){const p=(t===y?1-e:e/(m-1))/8;if(p)rows.push({t,y,c:Math.floor(t/m),z:y%m,p})}const info=H(rows,[\"t\",\"c\"])+H(rows,[\"y\",\"c\"])-H(rows,[\"c\"])-H(rows,[\"t\",\"y\",\"c\"]);const bound=Math.log2(m)-h(e)-e*Math.log2(m-1);const coarse=Math.max(0,Math.log2(m)-h(e)-e*Math.log2(7));out.push({m,e,info,bound,coarse,global:H(rows,[\"t\"])+H(rows,[\"y\"])-H(rows,[\"t\",\"y\"])})}\nconst leak=[];for(let t=0;t<8;t++)for(let c=0;c<8;c++)leak.push({t,c,y:c,z:0,p:(t===c?.875:.125/7)/8});\nconsole.log(JSON.stringify({out,max_error:Math.max(...out.map(x=>Math.abs(x.info-x.bound))),n:out.length,leak:{global:H(leak,[\"t\"])+H(leak,[\"y\"])-H(leak,[\"t\",\"y\"]),conditional:H(leak,[\"t\",\"c\"])+H(leak,[\"y\",\"c\"])-H(leak,[\"c\"])-H(leak,[\"t\",\"y\",\"c\"])}}));",
+      "output": {
+        "out": [
+          {
+            "m": 2,
+            "e": 0,
+            "info": 1,
+            "bound": 1,
+            "coarse": 1,
+            "global": 3
+          },
+          {
+            "m": 2,
+            "e": 0.05,
+            "info": 0.713603042884043,
+            "bound": 0.7136030428840437,
+            "coarse": 0.5732352967811636,
+            "global": 2.713603042884043
+          },
+          {
+            "m": 2,
+            "e": 0.125,
+            "info": 0.45643555680040393,
+            "bound": 0.4564355568004036,
+            "coarse": 0.10551619154320308,
+            "global": 2.456435556800404
+          },
+          {
+            "m": 2,
+            "e": 0.25,
+            "info": 0.1887218755408675,
+            "bound": 0.18872187554086717,
+            "coarse": 0,
+            "global": 2.1887218755408675
+          },
+          {
+            "m": 2,
+            "e": 0.5,
+            "info": 0,
+            "bound": 0,
+            "coarse": 0,
+            "global": 2
+          },
+          {
+            "m": 4,
+            "e": 0,
+            "info": 2,
+            "bound": 2,
+            "coarse": 2,
+            "global": 3
+          },
+          {
+            "m": 4,
+            "e": 0.05,
+            "info": 1.6343549178479844,
+            "bound": 1.6343549178479861,
+            "coarse": 1.5732352967811636,
+            "global": 2.6343549178479844
+          },
+          {
+            "m": 4,
+            "e": 0.125,
+            "info": 1.2583152442102574,
+            "bound": 1.258315244210259,
+            "coarse": 1.105516191543203,
+            "global": 2.2583152442102574
+          },
+          {
+            "m": 4,
+            "e": 0.25,
+            "info": 0.7924812503605771,
+            "bound": 0.792481250360578,
+            "coarse": 0.486883145026466,
+            "global": 1.7924812503605771
+          },
+          {
+            "m": 4,
+            "e": 0.5,
+            "info": 0.20751874963942019,
+            "bound": 0.20751874963942196,
+            "coarse": 0,
+            "global": 1.2075187496394202
+          },
+          {
+            "m": 8,
+            "e": 0,
+            "info": 3,
+            "bound": 3,
+            "coarse": 3,
+            "global": 3
+          },
+          {
+            "m": 8,
+            "e": 0.05,
+            "info": 2.573235296781167,
+            "bound": 2.5732352967811636,
+            "coarse": 2.5732352967811636,
+            "global": 2.573235296781167
+          },
+          {
+            "m": 8,
+            "e": 0.125,
+            "info": 2.105516191543208,
+            "bound": 2.105516191543203,
+            "coarse": 2.105516191543203,
+            "global": 2.1055161915432064
+          },
+          {
+            "m": 8,
+            "e": 0.25,
+            "info": 1.4868831450264715,
+            "bound": 1.4868831450264661,
+            "coarse": 1.4868831450264661,
+            "global": 1.4868831450264723
+          },
+          {
+            "m": 8,
+            "e": 0.5,
+            "info": 0.5963225389712017,
+            "bound": 0.5963225389711979,
+            "coarse": 0.5963225389711979,
+            "global": 0.5963225389712026
+          }
+        ],
+        "max_error": 5.329070518200751e-15,
+        "n": 15,
+        "leak": {
+          "global": 2.1055161915432064,
+          "conditional": 4.440892098500626e-16
+        }
+      },
+      "scope": "synthetic sharpness demonstration, not general benchmark or human data"
+    }
+  },
+  "control_axes": {
+    "measurability": "supported for neural signals and task throughput",
+    "modulation": "learned task-related EEG/BCI modulation supported",
+    "causal_effect": "decoder and task perturbation supported; voluntary-specific physiological pathway not isolated",
+    "selective_control": "not established beyond task-specific BCI commands",
+    "bidirectional": "not newly established for physiological target",
+    "retention_without_feedback": "not tested; home use is with external decoder and feedback",
+    "generalization": "limited held-out decoder/task settings, single-participant long-term case"
+  },
+  "red_team": [
+    "Target cue sensory coding and shared arousal may mimic voluntary intent.",
+    "Conditional information requires all exogenous side information; unlogged gaze, task labels or initial decoder memory invalidate attribution.",
+    "Conditioning on endogenous feedback can cause selection bias; offline replay cannot identify closed-loop intervention effect.",
+    "Accuracy-based bound uses population quantities; finite-sample errors need confidence bounds, session-level dependence and independent validation.",
+    "Information in bits per trial is not simultaneous rank, semantic intent or intrinsic physiological controllability.",
+    "Small cohorts and overlapping BrainGate samples; publication bias not quantified; no raw data acquired.",
+    "No self-experiment instructions; supervised clinical research only."
+  ],
+  "negative_null_findings": [
+    "Obermaier: adding classes did not always improve ITR.",
+    "Willett: offline calibration does not guarantee optimal online performance.",
+    "Taylor: robot dynamics reduced throughput relative to cursor.",
+    "Card: home accuracy lacks independent ground truth; no feedback-free retention test.",
+    "No new direct evidence of selective bidirectional durable internal physiological control."
+  ],
+  "next_frontier": "F07f",
+  "next_question": "With identical randomized cues, can an active-control versus passive/yoked-feedback contrast and frozen target-blind decoder distinguish voluntary causal information from automatic sensory information, using session-level held-out log-loss and all pre-target context logged?",
+  "decisions": [
+    "Chose conditional target-information bound to extend F07d projection and F07e question.",
+    "Selected four human reports and one animal comparator; no claim of five independent replications.",
+    "Chose exact finite distributions with eight targets and group sizes 2,4,8; no empirical estimates."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T041121Z-BKM-121.json",
+      "BKM/checkpoint.json"
+    ],
+    "no_main_merge_release": true
+  }
+}
