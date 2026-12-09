@@ -1,0 +1,439 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-124",
+  "scheduled_slot_utc": "2026-12-09T07:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-123",
+    "path": "BKM/runs/20261209T061121Z-BKM-123.json",
+    "commit": "33e920975ed1a75b633b55981d0af34033b91c88",
+    "checkpoint_blob": "e3e40925ebd0966cd8e0c538e11899857c22542a"
+  },
+  "frontier": "F07h",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.pnpbp.2026.111918",
+      "pmid": "42710733",
+      "citation": "Tsang et al.",
+      "date_online": "2026-09-08",
+      "date_issue": "2026-10-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42710733/",
+      "access": "indexed abstract",
+      "type": "randomized double-blind parallel human trial",
+      "population": "healthy young adults",
+      "n": 60,
+      "control": "yoked sham feedback; common cognitive reappraisal training",
+      "measurement": [
+        "individualized lateral PFC fNIRS activity",
+        "subjective stress",
+        "pain",
+        "anxiety"
+      ],
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Active feedback increased measured lateral PFC activity; reported stress and post-training anxiety lower, pain not lower. Baseline and maintenance runs lacked feedback; abstract does not separately quantify neural maintenance.",
+      "confounders": [
+        "systemic hemodynamics",
+        "strategy and expectation",
+        "subjective outcomes",
+        "long-term retention not established"
+      ],
+      "independent_cohort": true
+    },
+    {
+      "doi": "10.1117/1.NPh.13.1.015012",
+      "pmid": "41710030",
+      "citation": "Lemaire et al.",
+      "date_online": "2026-02-17",
+      "date_issue": "2026-01",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12912286/",
+      "access": "indexed full-text methods/results/discussion excerpts and PubMed",
+      "type": "within-subject human measurement-method comparison",
+      "population": "healthy adults",
+      "n": 16,
+      "control": "same data processed using ten short-channel regression strategies; passive audiovisual conditions and baseline",
+      "measurement": [
+        "HbO/HbR GLM contrasts",
+        "channels with expected response",
+        "Bayes factors"
+      ],
+      "unit": "channel count; dimensionless BF",
+      "effect_size": {
+        "HbO_expected_direction_no_SC": 0,
+        "HbO_occipital_visual_full_SC_PCA": 7,
+        "HbO_occipital_AV_full_SC_PCA": 7,
+        "BF_threshold": 3
+      },
+      "uncertainty": "BF threshold reported; individual effect magnitudes/CI not extracted",
+      "finding": "No HbO channels met expected-direction criterion without short-channel regressors; pooled PCA regressors recovered expected stimulus contrasts. Channel counts are not independent participants.",
+      "confounders": [
+        "pipeline selection",
+        "expected direction as validation proxy",
+        "shared neural and systemic variance",
+        "no intervention on volitional pathway"
+      ],
+      "data_url": "https://github.com/yanndavlem/nirs_article",
+      "independent_cohort": true
+    },
+    {
+      "doi": "10.1016/j.jad.2026.121669",
+      "pmid": "41903763",
+      "citation": "Sang et al.",
+      "date_online": "2026-03-27",
+      "date_issue": "2026-08-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41903763/",
+      "access": "indexed abstract; OpenAlex metadata",
+      "type": "randomized human perturbation study",
+      "population": "healthy adults",
+      "n": 55,
+      "control": "no-rTMS comparator; not verified sham",
+      "measurement": [
+        "fNIRS hemodynamic trajectories",
+        "self-reported negative affect",
+        "functional connectivity"
+      ],
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Distraction and reappraisal reduced negative affect but differed in hemodynamic profiles. External rTMS changed recovery dynamics; this is not voluntary control evidence.",
+      "confounders": [
+        "no-rTMS instead of verified sham",
+        "systemic hemodynamics",
+        "expectation",
+        "strategy-dependent response"
+      ],
+      "independent_cohort": true
+    },
+    {
+      "doi": "10.1177/09622802231181230",
+      "pmid": "37338976",
+      "citation": "Penning de Vries & Groenwold",
+      "date_online": "2023-06-20",
+      "date_issue": "2023-08",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10515451/",
+      "access": "indexed full-text excerpts and PubMed abstract",
+      "type": "methodological review",
+      "population": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Negative controls can miss bias or falsely indicate it when assumptions fail; partial identification can be preferable to exact correction.",
+      "confounders": [
+        "shared bias structure not guaranteed",
+        "measurement error",
+        "rank/completeness assumptions"
+      ],
+      "independent_cohort": false
+    },
+    {
+      "doi": "10.1093/ije/dyag163",
+      "pmid": "42667681",
+      "citation": "Bots et al.",
+      "date_online": "2026-08-29 (publisher); PubMed lists 2026-08-18",
+      "date_issue": "2026-10",
+      "url": "https://doi.org/10.1093/ije/dyag163",
+      "access": "publisher indexed full-text guidance excerpts and PubMed",
+      "type": "methodological guidance",
+      "population": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Negative control choice requires causal exclusion and relevant shared bias structure for bias detection; null can reflect low power or cancelling biases.",
+      "confounders": [
+        "selection",
+        "misclassification",
+        "heterogeneous bias",
+        "multiple controls with opposing directions"
+      ],
+      "independent_cohort": false
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 5,
+    "primary_human_reports": 3,
+    "methodological_reports": 2,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "independent_target_intervention_replications": 0,
+    "summary": "Separate subjective stress transfer from pain, sensor-specific measurement validity, strategy-specific physiology; no empirical pathway-off bridge bound."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed indexed records",
+      "PMC indexed methods/results",
+      "Oxford Academic",
+      "OpenAlex"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "open_data_candidate": "https://github.com/yanndavlem/nirs_article",
+    "data_downloaded": false,
+    "excluded_previously_seen": [
+      "42833463",
+      "42232075",
+      "42466050",
+      "41905438",
+      "42565919",
+      "41742172",
+      "37585456",
+      "36248616",
+      "40115048",
+      "33029548",
+      "35350556",
+      "32995361"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_strategy"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "x",
+        "type": "target_neural_state"
+      },
+      {
+        "id": "w",
+        "type": "joint_nuisance_state"
+      },
+      {
+        "id": "y",
+        "type": "hemodynamic_measurement"
+      },
+      {
+        "id": "z",
+        "type": "negative_control_proxy"
+      },
+      {
+        "id": "s",
+        "type": "subjective_stress"
+      },
+      {
+        "id": "p",
+        "type": "pain"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "41903763",
+          "42710733"
+        ],
+        "conditions": "strategy not isolated pathway"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "+ measured",
+        "evidence": [
+          "42710733"
+        ],
+        "conditions": "feedback group contrast; true neural attribution uncertain"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": [
+          "41710030"
+        ],
+        "conditions": "systemic blood flow and measurement"
+      },
+      {
+        "from": "w",
+        "to": "z",
+        "sign": "calibration-dependent",
+        "evidence": [
+          "41710030"
+        ],
+        "conditions": "short-channel reference is proxy not automatically valid negative control"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": [
+          "41710030"
+        ],
+        "conditions": "hemodynamic coupling"
+      },
+      {
+        "from": "v",
+        "to": "s",
+        "sign": "-",
+        "evidence": [
+          "42710733"
+        ],
+        "conditions": "short-term subjective outcome; not isolated mediation"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "null_detected",
+        "evidence": [
+          "42710733"
+        ],
+        "conditions": "not equivalence"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural state, systemic physiological state, learned strategy state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; z=K(w)+xi",
+    "inputs": {
+      "u": "volitional instruction/strategy",
+      "v": "external feedback",
+      "w": "disturbances and nuisance state"
+    },
+    "causal_design": "Randomize context/instruction where feasible, use baseline-defined strata or randomized nuisance probes; do not condition on downstream subjective success or post-treatment colliders. Negative controls are measured outcomes for auditing, not automatic adjustment variables."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0125",
+    "type": "analytic transport certificate and nonidentification counterexample; elementary TV duality and approximate linear bridge, no novelty priority claim",
+    "definitions": {
+      "p": "joint latent nuisance distribution in active pathway-off context",
+      "q": "joint latent nuisance distribution in calibration context",
+      "r": "calibration pathway-off conditional binary success risk vector",
+      "rA": "active pathway-off risk vector",
+      "K": "matrix whose rows are calibrated conditional negative-control expectations given nuisance state",
+      "b": "simultaneous upper bounds on |K(p-q)|",
+      "delta": "independent bound ||rA-r||_infinity",
+      "rho": "uniform approximation residual ||r-c*1-K^T lambda||_infinity",
+      "tau": "|rA^T p-r^T q|"
+    },
+    "assumptions": [
+      "finite joint nuisance states; well-defined path-off intervention",
+      "invariance/calibrated error bounds for K in both path-off contexts; measurements in observed active condition cannot substitute without justified exclusion",
+      "risk in [0,1]; independent residual bounds; pre-treatment or interventional nuisance distributions, not collider-conditioned distributions",
+      "if K differs across contexts add calibrated drift to b; if no independent bounds report vacuous result"
+    ],
+    "derivation": [
+      "tau <= delta+|r^T(p-q)|",
+      "constant term cancels because 1^T(p-q)=0; substitute r=c*1+K^T lambda+e",
+      "tau <= min(1,delta+sum_j |lambda_j| b_j+2*rho*TV(p,q)); if TV unknown use 1; also tau<=min(1,delta+TV(p,q))",
+      "If r belongs to span{1,rows K}, exact bridge exists. Otherwise, there is d in kernel of stacked [1^T;K] with r^T d !=0; split positive/negative parts and normalize to obtain two distributions with identical negative-control moments but different success. Thus moment sufficiency for all distributions iff span condition.",
+      "If active success lower bound p1_L and calibration risk upper rC_U hold jointly, helped fraction >= max(0,p1_L-min(1,rC_U+tau_U))."
+    ],
+    "counterexample": {
+      "states": [
+        "00",
+        "01",
+        "10",
+        "11"
+      ],
+      "p": [
+        0.5,
+        0,
+        0,
+        0.5
+      ],
+      "q": [
+        0,
+        0.5,
+        0.5,
+        0
+      ],
+      "r": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "K_marginals": [
+        [
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ]
+      ],
+      "negative_control_means_both": [
+        0.5,
+        0.5
+      ],
+      "TV": 1,
+      "tau": 1,
+      "parity_proxy": "K3=indicator equality recovers tau; noisy parity with sensitivity=specificity=.75 has gain .5, lambda=2, doubles moment-error budget."
+    },
+    "uncertainty": "For independent bounded participant-level summaries Z_j in [0,1] in two groups, use union bound Hoeffding radii sqrt(log(4*m/alpha)/(2*nA))+sqrt(log(4*m/alpha)/(2*nC)) per moment; paired differences in [-1,1] radius sqrt(2*log(2*m/alpha)/n). Add observed absolute differences and calibration drift. Allocate alpha jointly across p1,rC, moment and bridge calibration. Do not count trials/channels as independent participants. These are conservative and not fitted to studies.",
+    "falsification": "On held-out randomized calibration states, reject claimed residual or K invariance if simultaneous uncertainty excludes budgets. Without physiologically defined pathway-off target and independent residual drift, no positive certificate. Joint reference signals may be altered by true target: exclusion then fails.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function audit(){\n const N=6,ps=[];for(let a=0;a<=N;a++)for(let b=0;b<=N-a;b++)for(let c=0;c<=N-a-b;c++)ps.push([a,b,c,N-a-b-c]);\n let cases=0,viol=0,zeroMarg=0,hidden=0,maxHidden=0,parityViol=0,exactBridgeViol=0,noisyBridgeViol=0;\n for(const p of ps)for(const q of ps){const d=p.map((v,i)=>v-q[i]),a=d[2]+d[3],b=d[1]+d[3],e=d[0]+d[3],tv=d.reduce((s,x)=>s+Math.abs(x),0)/2;\n if(a===0&&b===0){zeroMarg++;if(e!==0)hidden++;maxHidden=Math.max(maxHidden,Math.abs(e)/N)}\n if(Math.abs(e)>tv)parityViol++;\n for(let m=0;m<16;m++){const R=[0,1,2,3].map(i=>(m>>i)&1),v=Math.abs(R.reduce((s,x,i)=>s+x*d[i],0));\n const k=R[0]+R[3]-R[1]-R[2],l1=2*(R[2]-R[0])+k,l2=2*(R[1]-R[0])+k;\n const ub=Math.min(2*tv,Math.abs(l1*a)+Math.abs(l2*b)+Math.abs(k*e));\n if(2*v>ub)viol++;\n if(2*v>Math.abs(l1*a)+Math.abs(l2*b)+Math.abs(k*e))exactBridgeViol++;\n // noisy parity indicator with sensitivity=specificity=.75: mean difference e/(2N). scaled by 4N.\n if(4*v>2*Math.abs(l1*a)+2*Math.abs(l2*b)+Math.abs(2*k*e))noisyBridgeViol++;\n cases++;\n }}return {N,distributions:ps.length,pairs:ps.length**2,binary_risks:16,cases,viol,zeroMarg,hidden,maxHidden,parityViol,exactBridgeViol,noisyBridgeViol};\n}\nconsole.log(audit());",
+      "output": {
+        "N": 6,
+        "distributions": 84,
+        "pairs": 7056,
+        "binary_risks": 16,
+        "cases": 112896,
+        "viol": 0,
+        "zeroMarg": 176,
+        "hidden": 92,
+        "maxHidden": 1,
+        "parityViol": 0,
+        "exactBridgeViol": 0,
+        "noisyBridgeViol": 0
+      },
+      "scope": "Exact integer grid with six mass units, four joint states, all 16 binary risk vectors; no human data, no general benchmark."
+    }
+  },
+  "control_axes": {
+    "measurement": "fNIRS systemic contamination directly demonstrated",
+    "modulation": "short-term feedback-group support",
+    "causal_effect": "randomized feedback package effect, isolated volitional mediation not identified",
+    "selective_control": "stress versus pain dissociation but no direct between-outcome selectivity test",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not established by accessible results",
+    "generalization": "short-term task transfer reported for subjective stress; no long-term or clinical generalization"
+  },
+  "red_team": [
+    "negative controls may be downstream of intention or target and violate exclusion",
+    "same marginal nuisance distributions can hide joint shift",
+    "short-channel correction can remove neural signal; expected response is not independent ground truth",
+    "no-rTMS comparison susceptible to expectation; fNIRS hemodynamics are proxy",
+    "sample sizes limited, no independent replication of same intervention, publication bias not quantified",
+    "abstract-only effect sizes and CIs left null; no empirical delta/rho/K drift estimated",
+    "no dangerous self-experiment instructions or clinical claims"
+  ],
+  "negative_null_findings": [
+    "Tsang pain improvement not detected",
+    "Lemaire no expected-direction HbO responses without short-channel correction",
+    "null negative-control moment does not imply transport invariance; exact counterexample",
+    "no new raw analysis or direct evidence of selective bidirectional feedback-free control"
+  ],
+  "next_frontier": "F07i",
+  "next_question": "Can a prespecified, held-out multimodal negative-control bridge (short-channel hemodynamics plus independent physiology) bound residual transport error using subject-level uncertainty, and does the remaining target-control effect persist after feedback withdrawal?",
+  "decisions": [
+    "Shift to measurement-method fNIRS and epidemiologic negative controls to address joint transport uncertainty",
+    "Use finite-state exact certificate, not assumed biological calibration",
+    "Select 3 distinct empirical cohorts and 2 methodological papers; distinguish count from replications"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
