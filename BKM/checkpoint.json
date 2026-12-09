@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-119",
-  "last_path": "BKM/runs/20261209T021121Z-BKM-119.json",
-  "last_commit": "48781268b95fa232f56d628f5bfc736c014899e6",
+  "last_run": "BKM-120",
+  "last_path": "BKM/runs/20261209T031121Z-BKM-120.json",
+  "last_commit": "838548519e96ee53d411f365cc3c4acacbde5dc3",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -521,9 +521,14 @@
     "10.1038/s41598-024-51617-3",
     "10.1038/s41591-024-03341-8",
     "10.1038/s41467-026-75213-3",
-    "10.1080/2326263x.2015.1080961"
+    "10.1080/2326263x.2015.1080961",
+    "10.1038/s42256-025-01090-y",
+    "10.1038/s41551-025-01536-z",
+    "10.1038/s41591-026-04530-3",
+    "10.3390/s24165253",
+    "10.3389/fnhum.2025.1718713"
   ],
-  "next_frontier": "F07d",
+  "next_frontier": "F07e",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -766,7 +771,9 @@
     "F07b BKM-M0119: posterior contamination e bounds spurious rank; symmetric de-mixing amplification 1/(1-2e), calibration error bound (eta+rho D)/(1-2ehat); outcome decoding is not latent-mode purity; heldout conditional means alone cannot distinguish switching.",
     "Parajuli n=4 task-specific state association; Zębrowski n=255/471 sessions and object-task null, Benwell objective null, Hoxha cue generalization, Kayser sensory/choice split; no raw data fit, latent mode gold standard or voluntary control proof.",
     "F07c BKM-M0120: four independent same-state Jacobian views yield unbiased squared minors; arbitrary rank-one mixtures no longer inflate expected rank statistic; common noise and state drift remain fatal confounds.",
-    "BCI motor evidence: Bashford, Deo/Willsey same cohort, Jia dual-task P300 suppression, Milovanovic sequential strategy; no raw data analysis or direct internal selective physiological control proof."
+    "BCI motor evidence: Bashford, Deo/Willsey same cohort, Jia dual-task P300 suppression, Milovanovic sequential strategy; no raw data analysis or direct internal selective physiological control proof.",
+    "F07d M0121: projected decoder Jacobian rank bound requires independent nuisance calibration; same-state four-view dataset remains unverified; projector can erase genuine axes.",
+    "Lee/Dillen/Douglas assistance versus biological control; Wilson/Hahn overlapping BrainGate; exact paired-margin McNemar bounds; raw data not acquired."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1274,17 +1281,22 @@
     "38238386",
     "39833405",
     "42393084",
-    "27148554"
+    "27148554",
+    "41221369",
+    "41361599",
+    "43099185",
+    "39204948",
+    "41625544"
   ],
-  "next_question": "Can a registered motor/BCI open dataset support same-state multi-view derivative estimates with calibrated cross-view dependence, and can decoder-mediated rank be separated from biological rank? If no valid four views, quantify partial-identification bound instead.",
+  "next_question": "Can a public closed-loop BCI dataset with logged decoder state, task context, and neural features support independent nuisance-subspace calibration and held-out rank or conditional-information tests; if not, can a target-blind decoder replay separate side-information contributions?",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
     "distinct_reports": 5,
-    "distinct_confirmed_primary_cohorts": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0120",
+    "mathematical_id": "BKM-M0121",
     "raw_human_analysis": false,
+    "aggregate_human_reanalysis": true,
     "raw_neural_analysis": false,
     "synthetic_computation": true
   },
