@@ -1,0 +1,373 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-138",
+  "scheduled_slot_utc": "2026-12-09T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261209T201121Z-BKM-137.json",
+    "commit": "4a0d3d700ede72877b32e9c51ee65d89329d889b",
+    "checkpoint_blob": "43770ed32278966de01c942060aedbcf6994d67b"
+  },
+  "frontier": "F07v",
+  "source_ledger": {
+    "new": [
+      {
+        "doi": "10.1016/j.dcn.2022.101140",
+        "pmid": "35926469",
+        "date": "2022-07-19",
+        "citation": "Monachino et al., HAPPE+ER",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9356149/",
+        "access": "indexed full-text methods/results and PubMed metadata; direct PMC challenge",
+        "type": "human EEG plus simulated VEP injection, paired offline method comparison",
+        "population": "developmental EEG, age 2–36 months",
+        "n": null,
+        "n_units": {
+          "paired_30s_files": 16,
+          "full_length_files": 20
+        },
+        "control": "same baseline EEG with/without added artifact components, wavelet vs manual and automated ICA",
+        "measurement": "mean relative deviation of peak or peak-to-peak ERP amplitudes from known injected waveform across 18 component-condition-region combinations",
+        "unit": "percent",
+        "effect": {
+          "wavelet": 3.1,
+          "manual_ICA": 7.2,
+          "MARA": 32.5,
+          "iMARA": 18.1,
+          "ICLabel": 22.6,
+          "wavelet_closest": 16,
+          "components": 18
+        },
+        "uncertainty": null,
+        "confounders": [
+          "same simulated waveform added across channels; artifact IC selection; thresholds optimized; no independent prospective transfer test"
+        ],
+        "data_url": "https://zenodo.org/record/5172962"
+      },
+      {
+        "doi": "10.1111/psyp.14511",
+        "pmid": "38165059",
+        "date": "2024-01-02",
+        "citation": "Zhang et al., Evaluating the effectiveness of artifact correction and rejection in event-related potential research",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11021170/",
+        "access": "full-text HTML methods and indexed results; PubMed",
+        "type": "human public EEG reanalysis",
+        "population": "neurotypical young adults",
+        "n": 40,
+        "n_ERN": 39,
+        "control": "five processing strategies including no correction/rejection; within-record comparison",
+        "measurement": "blink differences, residual bipolar VEOG, standardized measurement error of amplitude and latency for five ERP components",
+        "unit": "microvolt or millisecond by score",
+        "effect": null,
+        "uncertainty": null,
+        "confounders": [
+          "VEOG also contains volume-conducted neural signal; behavioral selection; exploratory rejection thresholds; no clean neural ground truth"
+        ],
+        "finding": "ICA reduced but generally did not abolish blink confounding; extreme-value rejection improved precision despite fewer trials.",
+        "data_url": "https://osf.io/vpb79/",
+        "related_preprint": "10.1101/2023.09.16.558075"
+      },
+      {
+        "doi": "10.1109/EMBC.2015.7319296",
+        "pmid": "26737196",
+        "date": "2015",
+        "citation": "Winkler et al., On the influence of high-pass filtering on ICA-based artifact reduction in EEG-ERP",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/26737196/",
+        "access": "abstract only",
+        "type": "human offline method comparison",
+        "population": "auditory oddball participants",
+        "n": 21,
+        "control": "no removal, EOG regression, ICA/MARA with different training filters",
+        "measurement": "SNR, single-trial classification accuracy, near-dipolar component fraction",
+        "unit": "mixed; numerical estimates unavailable",
+        "effect": null,
+        "uncertainty": null,
+        "confounders": [
+          "task-specific cohort; SNR/classification not absolute amplitude; abstract-only"
+        ],
+        "finding": "ICA improved SNR and classification relative to no correction; EOG regression did not show the same significant improvement."
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2019.116117",
+        "pmid": "31689537",
+        "date": "2019-11-02",
+        "citation": "Dimigen, Optimizing the ICA-based removal of ocular EEG artifacts from free viewing experiments",
+        "url": "https://doi.org/10.1016/j.neuroimage.2019.116117",
+        "access": "publisher methods/discussion and PubMed",
+        "type": "human EEG/eye-tracking offline method comparison",
+        "population": "free-viewing visual search and reading",
+        "n": 24,
+        "n_basis": "19200 processed variants divided by 800 per participant; analyzed variants, not independent observations",
+        "control": "standard vs optimized ICA and multiple-source eye correction",
+        "measurement": "residual saccadic ocular artifacts and distortion in eye-movement-free intervals",
+        "unit": null,
+        "effect": null,
+        "uncertainty": null,
+        "confounders": [
+          "condition-dependent tuning; eye tracking does not establish absence of all artifacts; no absolute neural source ground truth"
+        ],
+        "finding": "Common settings left residual artifacts and distorted neurogenic activity; optimized settings reduced both."
+      }
+    ],
+    "excluded": [
+      {
+        "doi": "10.1088/1741-2552/ac2bf8",
+        "reason": "already in checkpoint"
+      },
+      {
+        "doi": "10.1038/s41598-023-27528-0",
+        "reason": "already in checkpoint"
+      },
+      {
+        "doi": "10.1101/2023.09.16.558075",
+        "reason": "same study as journal publication; not independent"
+      }
+    ],
+    "secondary_same_dataset": [
+      {
+        "url": "https://bci.report/datasets/phantom/",
+        "date": "2026-09-22",
+        "type": "public third-party aggregate engineering benchmark, not independently reproduced or established peer reviewed",
+        "dataset": "ds004784",
+        "method": "fixed multi-output ridge regression",
+        "metrics": {
+          "brain": {
+            "r": 0.761,
+            "R2": 0.567
+          },
+          "eyes": {
+            "r": 0.492,
+            "R2": -33.612
+          },
+          "walking": {
+            "r": 0.549,
+            "R2": -795.772
+          },
+          "neck": {
+            "r": 0.31,
+            "R2": -596.82
+          },
+          "facial": {
+            "r": 0.143,
+            "R2": -164.313
+          },
+          "all": {
+            "r": 0.115,
+            "R2": -142.832
+          }
+        },
+        "uncertainty": null,
+        "notes": "Same phantom as prior round; not a new independent cohort or primary DOI. R2 normalization interpretation conditional on standard definition and same target aggregation."
+      }
+    ]
+  },
+  "new_evidence": [
+    "Known injected ERP amplitude can discriminate preprocessing methods even when no clean endogenous EEG ground truth is available.",
+    "In real ERP CORE reanalysis blink correction generally left residual confounding; rejecting blink trials near stimulus can also alter sensory exposure, not merely noise.",
+    "Eye tracking can identify low-oculomotor windows for detecting overcorrection; cannot guarantee absence of all contaminants.",
+    "Third-party fixed ridge on the previously identified phantom reports positive correlation but strongly negative predictive R2 across artifact conditions; not locally reproduced."
+  ],
+  "data_access": {
+    "phantom": {
+      "url": "https://github.com/OpenNeuroDatasets/ds004784",
+      "metadata": "six contexts; repository README read via web",
+      "mirror": "https://nemar.org/dataset/on004784",
+      "raw_retrieved": false
+    },
+    "attempts": [
+      {
+        "url": "https://data.nemar.org/on004784/v1.0.0/manifest.json",
+        "result": "container DNS resolution failure"
+      },
+      {
+        "url": "https://physionet.org/files/motion-artifact/1.0.0/",
+        "result": "container DNS resolution failure"
+      }
+    ],
+    "human_raw_retrieved": false,
+    "alternative": "HAPPE Zenodo 5172962 and ERP CORE OSF vpb79 identified, not downloaded"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "x",
+        "type": "neural_state"
+      },
+      {
+        "id": "m",
+        "type": "ocular/motion state"
+      },
+      {
+        "id": "y",
+        "type": "sensor output"
+      },
+      {
+        "id": "z",
+        "type": "processed output"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "p",
+        "type": "known phantom/injected signal"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": null,
+        "evidence": "hypothesis; not tested"
+      },
+      {
+        "from": "u",
+        "to": "m",
+        "sign": null,
+        "evidence": "task-linked blink difference; intent-specific causal effect untested",
+        "condition": "ERP tasks"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": null,
+        "evidence": "EEG measurement; volume conduction"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": null,
+        "evidence": "Zhang, Dimigen",
+        "condition": "ocular artifacts"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "sign": null,
+        "evidence": "Monachino, Winkler, Dimigen",
+        "condition": "algorithm and context dependent"
+      },
+      {
+        "from": "z",
+        "to": "v",
+        "sign": null,
+        "evidence": "conceptual feedback loop"
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": null,
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "m",
+        "sign": null,
+        "evidence": "conceptual"
+      },
+      {
+        "from": "p",
+        "to": "y",
+        "sign": null,
+        "evidence": "Monachino digital injection; prior phantom physical injection"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural targets, ocular/motor state, latent arousal)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon",
+    "processing": "z=C_s(y); local frozen target transfer f_s(p)=h_s+a_s*p1+b_s*p2+q_s*p1*p2+r_s(p)",
+    "roles": {
+      "u": "intent/behavior",
+      "v": "external feedback",
+      "w": "disturbances",
+      "s": "artifact context",
+      "p": "known calibration probe in normalized coordinates, not human intervention"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0139",
+    "status": "analytic application of factorial contrasts, bilinear interpolation and bounded-error minimax; no novelty claim",
+    "assumptions": [
+      "scalar output, frozen operator/context, exact bilinear on [-1,1]^2 unless residual bound stated",
+      "four independent observations with deterministic |e|<=epsilon",
+      "normalized probe coordinates; physical equal-energy axes at ±sqrt(2)e_i vs four corners (±1,±1); equal count and squared norm, peak per-axis amplitudes differ; no physical cost model"
+    ],
+    "derivation": [
+      "For f=h+a*x+b*y+q*x*y, axis measurements have x*y=0 and cannot distinguish q from -q, even noiseless. The minimax corner prediction error is unbounded if q unbounded; at least Q if |q|<=Q.",
+      "Four corner measurements Y_st identify q_hat=(Y++ - Y+- - Y-+ + Y--)/4. Likewise h,a,b via Hadamard contrasts. |q_hat-q|<=epsilon; sharp by e_st=epsilon*s*t.",
+      "Predict f_hat(x,y)=sum_{s,t in {-1,1}} ((1+s*x)(1+t*y)/4)Y_st. Weights nonnegative sum to one on square, reproducing bilinear f exactly; uniform error <=epsilon, sharp under all e=epsilon. This is minimax over unrestricted intercept because two constant functions separated by 2epsilon can yield identical measurements.",
+      "If true calibration f=f_bilinear+r, ||r||_inf<=delta and independent test-context drift ||f_test-f_cal||_inf<=rho on square, then ||f_hat-f_test||_inf<=epsilon+2delta+rho; delta/rho must be estimated independently, not from four corners.",
+      "Corner-only design cannot identify arbitrary nonlinearities: lambda*(x^2-1) vanishes at all corners but changes interior. Axes and corners together still cannot identify unrestricted smooth residual; no unconditional human transfer."
+    ],
+    "falsification": "Held-out known mixed/interior probes whose observed residual exceeds epsilon+2delta+rho plus independent test readout error reject the stated model/budgets. Test frozen across contexts with predeclared tolerances.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer enumeration with common denominator 64; 3^3*7 coefficient choices, 16 corner error sign combinations, 9x9 test grid; endpoints sufficient for convex error in bounded box",
+      "code": "function audit(){\n const corners=[[-1,-1],[-1,1],[1,-1],[1,1]];\n let configurations=0,points=0,violations=0,maxErrorNumerator=0,interactionViolations=0,axisBlindPairs=0;\n // All quantities in integer units. Test grid x=i/4,y=j/4. Bilinear interpolation denominator 64.\n for(let h=-1;h<=1;h++)for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let q=-3;q<=3;q++){\n  const ideal=corners.map(([x,y])=>h+a*x+b*y+q*x*y);\n  for(let mask=0;mask<16;mask++){\n   const obs=ideal.map((v,k)=>v+((mask>>k)&1?1:-1));configurations++;\n   const q4=obs.reduce((s,v,k)=>s+v*corners[k][0]*corners[k][1],0);\n   if(Math.abs(q4-4*q)>4)interactionViolations++;\n   for(let i=-4;i<=4;i++)for(let j=-4;j<=4;j++){\n    const estimate64=obs.reduce((s,v,k)=>s+v*(4+corners[k][0]*i)*(4+corners[k][1]*j),0);\n    const truth64=64*h+16*a*i+16*b*j+4*q*i*j;\n    const err=Math.abs(estimate64-truth64);points++;maxErrorNumerator=Math.max(maxErrorNumerator,err);if(err>64)violations++;\n   }\n  }\n  // Equal-energy axes ±sqrt(2) e_i: x*y is exactly zero. Opposite q gives identical data.\n  if(q>0)axisBlindPairs++;\n }\n return {configurations,points,violations,maxErrorNumerator,denominator:64,interactionViolations,axisBlindPairs,sharp: maxErrorNumerator===64,\n external_summary:{wavelet_vs_manual_absolute_pp:7.2-3.1,wavelet_vs_MARA_absolute_pp:32.5-3.1,third_party_all_R2:-142.832,third_party_all_normalized_RMSE:Math.sqrt(1+142.832),third_party_brain_R2:.567,third_party_brain_normalized_RMSE:Math.sqrt(1-.567)}};\n}",
+      "output": {
+        "configurations": 3024,
+        "points": 244944,
+        "violations": 0,
+        "maxErrorNumerator": 64,
+        "denominator": 64,
+        "interactionViolations": 0,
+        "axisBlindPairs": 81,
+        "sharp": true,
+        "external_summary": {
+          "wavelet_vs_manual_absolute_pp": 4.1,
+          "wavelet_vs_MARA_absolute_pp": 29.4,
+          "third_party_all_R2": -142.832,
+          "third_party_all_normalized_RMSE": 11.992997957141492,
+          "third_party_brain_R2": 0.567,
+          "third_party_brain_normalized_RMSE": 0.6580273550544841
+        }
+      }
+    },
+    "resource_comparison": "4 probes each, same squared Euclidean input norm; axes cannot see interaction; corner design is not universally superior outside bilinear model or under peak/cost constraints. No raw physiological compute benchmark."
+  },
+  "control_axes": {
+    "measurement": "known injected signal amplitude measurable; true human sources not fully observable",
+    "modulation": "not new evidence of volitional modulation",
+    "causal_effect": "offline algorithm manipulation causally changes measured waveform; not causal intent-to-physiology evidence",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "cross-context fixed-regression negative aggregate; no new independent replication"
+  },
+  "red_team": [
+    "Task-linked ocular activity and shared arousal can confound biological targets; correcting measurements does not remove sensory interruption due to blink.",
+    "Waveform injection may bypass physical sensor distortions and lacks full neural covariance; one phantom not human generalization.",
+    "Source studies have condition tuning, cohort restrictions and nonuniform scoring; no pooled effect or publication bias estimate.",
+    "Four corners can hide pure quadratic curvature; drift and residual bounds not empirically estimated.",
+    "No risky self-experiment or clinical intervention; supervised research only."
+  ],
+  "negative_null_findings": [
+    "No raw waveform analysis, no empirical equal-cost superiority, no independent human session validation.",
+    "No new selective, bidirectional or feedback-free retained intent control evidence.",
+    "Axis-probe transfer certificate insufficient under mixed nonlinear terms; corner certificate conditional."
+  ],
+  "next_frontier": "F07w",
+  "next_question": "Can an independently held-out mixed/interior probe set falsify a frozen bilinear transfer map on real phantom or digital ERP-injection data, and can the minimum number of extra probes bound pure curvature and context drift without assuming identical neural and artifact sources?",
+  "decisions": [
+    "Selected mixed factorial probes after affine signed probes, rather than more affine synthetic trials.",
+    "Used secondary BCI Report only as a negative lead, not a new independent study; raw access failed.",
+    "Compared probe count and squared norm, not physical time, energy or peak limits."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261209T211121Z-BKM-138.json",
+    "checkpoint": "BKM/checkpoint.json"
+  }
+}
