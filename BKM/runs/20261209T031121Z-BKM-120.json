@@ -1,0 +1,565 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-120",
+  "scheduled_slot_utc": "2026-12-09T03:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-119",
+    "path": "BKM/runs/20261209T021121Z-BKM-119.json",
+    "commit": "48781268b95fa232f56d628f5bfc736c014899e6"
+  },
+  "frontier": "F07d",
+  "source_ledger": [
+    {
+      "author": "Lee et al.",
+      "date": "2025-09-01",
+      "doi": "10.1038/s42256-025-01090-y",
+      "pmid": "41221369",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12599856/",
+      "access": "full-text HTML methods/results excerpts",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 4,
+      "groups": "3 healthy overt movement, 1 paralysis attempted movement; copilot on/off",
+      "measurement": "goal acquisition rate ratio; median dial-in seconds",
+      "effect": {
+        "healthy_rate_ratio": 2.1,
+        "paralysis_rate_ratio": 3.9,
+        "paralysis_dial_in_s": [
+          4.15,
+          0.05
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small cohort",
+        "overt movement vs attempted movement",
+        "decoder adaptation",
+        "goal-aware assistance"
+      ],
+      "data": "https://doi.org/10.5281/zenodo.15165133"
+    },
+    {
+      "author": "Wilson et al.",
+      "date": "2025-12-08",
+      "issue": "2026-07",
+      "doi": "10.1038/s41551-025-01536-z",
+      "pmid": "41361599",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13375652/",
+      "access": "full-text HTML methods/results excerpts",
+      "type": "human within-subject decoder comparison plus retrospective and simulation",
+      "species": "human",
+      "n": 2,
+      "groups": "one closed-loop participant, second offline personal-use analysis; fixed decoder, FA stabilization, PRI-T",
+      "measurement": "open-loop correlation, trial duration seconds",
+      "effect": {
+        "second_week_correlation_gain": 0.14,
+        "fixed_decoder_day14_mean_s": 6.83,
+        "fixed_decoder_day28_mean_s": 3.61
+      },
+      "uncertainty": {
+        "reported_correlation_gain_plusminus": 0.078,
+        "correlation_plusminus_type": null,
+        "day14_sd_s": 3.03,
+        "day28_sd_s": 2.12
+      },
+      "confounders": [
+        "BrainGate cohort overlap with Hahn",
+        "neural drift",
+        "task structure prior",
+        "session dependence"
+      ],
+      "negative": "FA often failed to beat fixed decoder; all three offline methods failed across widely separated pairs; fixed decoder partially recovered",
+      "data": "https://doi.org/10.5061/dryad.1jwstqk6g"
+    },
+    {
+      "author": "Hahn et al.",
+      "date": "2026-11-26",
+      "doi": "10.1038/s41591-026-04530-3",
+      "pmid": "43099185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43099185/",
+      "access": "abstract plus indexed publisher methods/results; direct publisher open failed",
+      "type": "retrospective human clinical cohort",
+      "species": "human",
+      "n": 14,
+      "groups": "20 arrays; 9 participants/14 arrays decoding subset; able-bodied mouse reference",
+      "measurement": "electrode spike yield percent; decoding SNR",
+      "effect": {
+        "sessions": 2289,
+        "mean_yield_pct": 35.6,
+        "yield_decline_percentage_points": 7,
+        "arrays_median_dsnr_gt1": 11,
+        "arrays_decoding_subset": 14,
+        "arrays_gt70pct_mouse_reference": 3
+      },
+      "uncertainty": null,
+      "confounders": [
+        "retrospective selection",
+        "heterogeneous tasks",
+        "arrays not independent subjects",
+        "BrainGate overlap"
+      ],
+      "data": "https://doi.org/10.5061/dryad.x0k6djj1h"
+    },
+    {
+      "author": "Dillen et al.",
+      "date": "2024-08-14",
+      "doi": "10.3390/s24165253",
+      "pmid": "39204948",
+      "url": "https://www.mdpi.com/1424-8220/24/16/5253",
+      "access": "full-text HTML methods/results",
+      "type": "human usability comparator",
+      "species": "human",
+      "n": 20,
+      "groups": "3/5/12 across phases; eye tracking vs BCI within later phases",
+      "measurement": "task success fraction, online decoding accuracy, time",
+      "effect": {
+        "phase3_success_bci": 0.83,
+        "eye_tracking_success": 1,
+        "online_bci_accuracy": 0.52
+      },
+      "uncertainty": {
+        "completion_time_p_lt": 0.001,
+        "intermediate_fatigue_p": 0.04
+      },
+      "confounders": [
+        "confirmation step",
+        "different modalities",
+        "missing timing records",
+        "fatigue",
+        "iterative prototype changes"
+      ],
+      "negative": "eye tracking faster and more reliable; task success exceeds decoder accuracy due to decision strategy"
+    },
+    {
+      "author": "Douglas et al.",
+      "date": "2026-01-15",
+      "doi": "10.3389/fnhum.2025.1718713",
+      "pmid": "41625544",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2025.1718713/full",
+      "access": "full-text HTML methods/results table 3",
+      "type": "randomized order within-pair human robotics comparison",
+      "species": "human",
+      "n": 30,
+      "groups": "15 pairs, each tested assisted teleoperation (AT), shared autonomy (SA), full automation (FA); EEG/EMG/gaze",
+      "measurement": "pair task success counts, interaction time seconds",
+      "effect": {
+        "AT_success": 2,
+        "SA_success": 12,
+        "FA_success": 10,
+        "pairs": 15,
+        "interaction_mean_s": [
+          249.5,
+          142.9,
+          17.1
+        ],
+        "EEG_test_accuracy": 0.59,
+        "EMG_test_accuracy": 0.96
+      },
+      "uncertainty": {
+        "interaction_sd_s": [
+          84.9,
+          53.3,
+          18.5
+        ],
+        "EEG_test_sd": 0.11,
+        "EMG_test_sd": 0.09,
+        "SA_FA_bonferroni_p": 1
+      },
+      "confounders": [
+        "multimodal not EEG-only",
+        "different robot control policies and initial state constraints",
+        "small pair sample",
+        "task-specific"
+      ],
+      "negative": "shared vs full autonomy task success not significantly different"
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1038/s42256-025-01090-y",
+      "claim": {
+        "healthy_rate_ratio": 2.1,
+        "paralysis_rate_ratio": 3.9,
+        "paralysis_dial_in_s": [
+          4.15,
+          0.05
+        ]
+      },
+      "limits": [
+        "small cohort",
+        "overt movement vs attempted movement",
+        "decoder adaptation",
+        "goal-aware assistance"
+      ]
+    },
+    {
+      "doi": "10.1038/s41551-025-01536-z",
+      "claim": {
+        "second_week_correlation_gain": 0.14,
+        "fixed_decoder_day14_mean_s": 6.83,
+        "fixed_decoder_day28_mean_s": 3.61
+      },
+      "limits": [
+        "BrainGate cohort overlap with Hahn",
+        "neural drift",
+        "task structure prior",
+        "session dependence"
+      ]
+    },
+    {
+      "doi": "10.1038/s41591-026-04530-3",
+      "claim": {
+        "sessions": 2289,
+        "mean_yield_pct": 35.6,
+        "yield_decline_percentage_points": 7,
+        "arrays_median_dsnr_gt1": 11,
+        "arrays_decoding_subset": 14,
+        "arrays_gt70pct_mouse_reference": 3
+      },
+      "limits": [
+        "retrospective selection",
+        "heterogeneous tasks",
+        "arrays not independent subjects",
+        "BrainGate overlap"
+      ]
+    },
+    {
+      "doi": "10.3390/s24165253",
+      "claim": {
+        "phase3_success_bci": 0.83,
+        "eye_tracking_success": 1,
+        "online_bci_accuracy": 0.52
+      },
+      "limits": [
+        "confirmation step",
+        "different modalities",
+        "missing timing records",
+        "fatigue",
+        "iterative prototype changes"
+      ]
+    },
+    {
+      "doi": "10.3389/fnhum.2025.1718713",
+      "claim": {
+        "AT_success": 2,
+        "SA_success": 12,
+        "FA_success": 10,
+        "pairs": 15,
+        "interaction_mean_s": [
+          249.5,
+          142.9,
+          17.1
+        ],
+        "EEG_test_accuracy": 0.59,
+        "EMG_test_accuracy": 0.96
+      },
+      "limits": [
+        "multimodal not EEG-only",
+        "different robot control policies and initial state constraints",
+        "small pair sample",
+        "task-specific"
+      ]
+    }
+  ],
+  "data_access": {
+    "zenodo": {
+      "url": "https://zenodo.org/records/15165133",
+      "archive_size": "7.6 GB",
+      "metadata_read": true,
+      "readme_fetch_failed": true,
+      "raw_download": false
+    },
+    "dryad": [
+      {
+        "doi": "10.5061/dryad.1jwstqk6g",
+        "access": "link documented, direct open failed"
+      },
+      {
+        "doi": "10.5061/dryad.x0k6djj1h",
+        "access": "link documented, direct open failed"
+      }
+    ],
+    "same_state_four_views_verified": false,
+    "raw_human_analysis": false,
+    "aggregate_human_reanalysis": true,
+    "notes": "Zenodo description quotes 4.3x from earlier version; use peer-reviewed 3.9x. No claim of independent four-view noise calibration."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "x_neural_state",
+      "z_measured_neural",
+      "h_decoder_memory",
+      "c_task_context",
+      "v_feedback",
+      "y_effector",
+      "w_disturbance"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "x_neural_state",
+        "sign": "unknown/task-dependent",
+        "evidence": "hypothesis, motor BCI indirect"
+      },
+      {
+        "from": "x_neural_state",
+        "to": "z_measured_neural",
+        "sign": "mixed",
+        "evidence": "Lee/Hahn, recorded signals"
+      },
+      {
+        "from": "z_measured_neural",
+        "to": "y_effector",
+        "sign": "decoder-dependent",
+        "evidence": "Lee, Dillen"
+      },
+      {
+        "from": "c_task_context",
+        "to": "y_effector",
+        "sign": "task-dependent",
+        "evidence": "Lee goal-aware copilot; Douglas automation"
+      },
+      {
+        "from": "h_decoder_memory",
+        "to": "y_effector",
+        "sign": "task-dependent",
+        "evidence": "Wilson HMM recalibration"
+      },
+      {
+        "from": "y_effector",
+        "to": "v_feedback",
+        "sign": "task-dependent",
+        "evidence": "closed-loop tasks"
+      },
+      {
+        "from": "v_feedback",
+        "to": "x_neural_state",
+        "sign": "unknown",
+        "evidence": "model assumption"
+      },
+      {
+        "from": "w_disturbance",
+        "to": "z_measured_neural",
+        "sign": "mixed",
+        "evidence": "Hahn/Wilson drift"
+      }
+    ]
+  },
+  "model": {
+    "state": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "z=H(x)+epsilon; y=D(z,h,c); h_next=G(h,z,c,y)",
+    "definitions": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbances",
+      "h": "decoder history",
+      "c": "task context"
+    },
+    "local": "J_y=A J_z+N+R; A=partial_z D; N=contribution of history/context pathways; R=remaining derivative error"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0121",
+    "type": "conditional analytic rank bound, known chain rule and singular-value perturbation application",
+    "assumptions": [
+      "fixed operating point, no trial averaging",
+      "differentiable local maps",
+      "orthogonal projector P chosen independently from calibrated nuisance subspace",
+      "||P(N+R)||_2 <= eta",
+      "independent causal input variations, not observational regression",
+      "z is measured neural channel, not total neural state"
+    ],
+    "derivation": "P J_y=P A J_z+P(N+R). For rank(J_z)<=d, rank(P A J_z)<=d, so Weyl gives sigma_(d+1)(P J_y)<=eta. More generally sigma_k(J_z)>=(sigma_k(P J_y)-eta)_+/||P A|| when denominator positive. If ||P A||=0 no inference. Unknown nuisance can be full rank; no positive bound without calibration.",
+    "falsification": "Observed sigma_(d+1)>eta with valid independent calibration rejects rank<=d for measured neural response. Failure to reject does not establish low rank. Test projected response on held-out randomized context and fixed decoder history; audit direct paths and time multiplexing.",
+    "counterexamples": [
+      "z=u1, c=u2, y=(z,c) yields rank 2 despite rank(J_z)=1",
+      "one scalar command each of two time slots stored by decoder yields two-dimensional final output despite instantaneous scalar command",
+      "projector can remove real biological dimensions if nuisance overlaps neural output subspace"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "function compute(){\nlet seed=715120;const rand=()=>{seed=(Math.imul(seed,1664525)+1013904223)>>>0;return seed/4294967296};\nconst sig=M=>{let a=0,b=0,d=0;for(const [x,y] of M){a+=x*x;b+=x*y;d+=y*y}return Math.sqrt(Math.max(0,(a+d-Math.hypot(a-d,2*b))/2))};\nconst out={};for(const r of [0,0.02,0.05,0.1,0.25,0.5]){let raw=0,robust=0,projected=0,violations=0;for(let i=0;i<1000;i++){const t=rand()*2*Math.PI,k=rand()*2*Math.PI;const J=[[Math.cos(t),Math.sin(t)],[-r*Math.sin(t),r*Math.cos(t)],[.8*Math.cos(k),.8*Math.sin(k)]];let E=Array.from({length:3},()=>[rand()*2-1,rand()*2-1]);const n=Math.hypot(...E.flat());const M=J.map((row,j)=>row.map((x,l)=>x+.03*E[j][l]/n));const a=sig(M),p=sig(M.slice(0,2));raw+=+(a>.03);robust+=+(a>.83);projected+=+(p>.03);violations+=+(Math.max(0,p-.03)>r+1e-10)}out[r]={naive:raw,unprojected_valid:robust,projected_valid:projected,lower_bound_violations:violations,n:1000}}\nfunction choose(n,k){let a=1;for(let i=1;i<=k;i++)a=a*(n-i+1)/i;return a}\nfunction paired(a,b,N){let z=[];for(let k=Math.max(0,a+b-N);k<=Math.min(a,b);k++){let x=a-k,y=b-k,m=x+y,p=0;for(let j=0;j<=Math.min(x,y);j++)p+=choose(m,j)/2**m;z.push({overlap:k,discordant:[x,y],p:Math.min(1,2*p)})}return z}\nreturn {seed:715120,sim:out,paired_AT_SA:paired(2,12,15),paired_SA_FA:paired(12,10,15),exact_counterexamples:{biological_rank1_with_side_channel:[[1,0],[0,1]],scalar_time_multiplex_two_steps:[[1,0],[0,1]],projection_blind_to_aligned_biological_axis:[[1,0],[0,0]]}}}\nconsole.log(JSON.stringify(compute()));",
+      "results": {
+        "seed": 715120,
+        "sim": {
+          "0": {
+            "naive": 969,
+            "unprojected_valid": 0,
+            "projected_valid": 0,
+            "lower_bound_violations": 0,
+            "n": 1000
+          },
+          "0.02": {
+            "naive": 982,
+            "unprojected_valid": 0,
+            "projected_valid": 259,
+            "lower_bound_violations": 0,
+            "n": 1000
+          },
+          "0.05": {
+            "naive": 1000,
+            "unprojected_valid": 0,
+            "projected_valid": 965,
+            "lower_bound_violations": 0,
+            "n": 1000
+          },
+          "0.1": {
+            "naive": 1000,
+            "unprojected_valid": 0,
+            "projected_valid": 1000,
+            "lower_bound_violations": 0,
+            "n": 1000
+          },
+          "0.25": {
+            "naive": 1000,
+            "unprojected_valid": 45,
+            "projected_valid": 1000,
+            "lower_bound_violations": 0,
+            "n": 1000
+          },
+          "0.5": {
+            "naive": 1000,
+            "unprojected_valid": 215,
+            "projected_valid": 1000,
+            "lower_bound_violations": 0,
+            "n": 1000
+          }
+        },
+        "paired_AT_SA": [
+          {
+            "overlap": 0,
+            "discordant": [
+              2,
+              12
+            ],
+            "p": 0.012939453125
+          },
+          {
+            "overlap": 1,
+            "discordant": [
+              1,
+              11
+            ],
+            "p": 0.00634765625
+          },
+          {
+            "overlap": 2,
+            "discordant": [
+              0,
+              10
+            ],
+            "p": 0.001953125
+          }
+        ],
+        "paired_SA_FA": [
+          {
+            "overlap": 7,
+            "discordant": [
+              5,
+              3
+            ],
+            "p": 0.7265625
+          },
+          {
+            "overlap": 8,
+            "discordant": [
+              4,
+              2
+            ],
+            "p": 0.6875
+          },
+          {
+            "overlap": 9,
+            "discordant": [
+              3,
+              1
+            ],
+            "p": 0.625
+          },
+          {
+            "overlap": 10,
+            "discordant": [
+              2,
+              0
+            ],
+            "p": 0.5
+          }
+        ],
+        "exact_counterexamples": {
+          "biological_rank1_with_side_channel": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "scalar_time_multiplex_two_steps": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "projection_blind_to_aligned_biological_axis": [
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        }
+      },
+      "method": "same 3x2 observations for all estimators; nuisance in third row; Frobenius error 0.03; nuisance norm 0.8; six fixed biological second singular values, 1000 random rotations/noise each; compare raw threshold 0.03 (invalid), valid unprojected threshold 0.83, valid projected threshold 0.03; exact two-sided conditional binomial McNemar p for all feasible pair overlaps from Douglas table 3",
+      "empirical_limits": "no raw neural data; simulation not general benchmark; paired p ranges unadjusted, assume independent user pairs and exchangeability under null; not causal neural effect"
+    }
+  },
+  "control_axes": {
+    "measurement": "supported for motor BCI",
+    "modulation": "motor intention and decoder combined",
+    "causal_effect": "assistance condition changes task performance; internal physiological causality not isolated",
+    "selective_control": "not established for independent internal states",
+    "bidirectional": "external motor commands only, no new internal evidence",
+    "retention_without_feedback": "not tested",
+    "generalization": "task and cohort limited"
+  },
+  "red_team": [
+    "common arousal, EMG, gaze, and feedback can create shared effects",
+    "projection calibration on same outcome data can leak signal; use independent calibration",
+    "rank of averaged Jacobians can inflate, prior BKM-119 restriction remains",
+    "nonlinear dynamics and state drift limit local certificate",
+    "small samples and overlapping BrainGate cohorts",
+    "publication bias not quantified",
+    "no hazardous self-experiment or clinical protocol"
+  ],
+  "negative_null_findings": [
+    "no four independent same-state views verified",
+    "no raw dataset fit",
+    "no new evidence of feedback-free selective physiological control",
+    "Dillen BCI slower than gaze; Wilson fixed decoder recovery and FA failures; Douglas SA vs FA null"
+  ],
+  "next_frontier": "F07e",
+  "next_question": "Can a public closed-loop BCI dataset with logged decoder state, task context, and neural features support independent nuisance-subspace calibration and held-out rank or conditional-information tests; if not, can a target-blind decoder replay separate side-information contributions?",
+  "decisions": [
+    "used projected Jacobian and aggregate paired-margin analysis instead of pretending same-state raw data access",
+    "selected fixed synthetic nuisance geometry and bounded error; not a physiological calibration"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T031121Z-BKM-120.json",
+      "BKM/checkpoint.json"
+    ],
+    "main_modified": false
+  }
+}
