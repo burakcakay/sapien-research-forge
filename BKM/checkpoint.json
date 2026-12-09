@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-118",
-  "last_path": "BKM/runs/20261209T011121Z-BKM-118.json",
-  "last_commit": "aa5ef60475e5ee65aa2207e99189900d8cef781f",
+  "last_run": "BKM-119",
+  "last_path": "BKM/runs/20261209T021121Z-BKM-119.json",
+  "last_commit": "48781268b95fa232f56d628f5bfc736c014899e6",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -516,9 +516,14 @@
     "10.1038/s41467-023-41406-3",
     "10.1523/ENEURO.0182-17.2017",
     "10.1016/j.neuropsychologia.2026.109486",
-    "10.1073/pnas.1524087113"
+    "10.1073/pnas.1524087113",
+    "10.1088/1741-2552/aadf3d",
+    "10.1038/s41598-024-51617-3",
+    "10.1038/s41591-024-03341-8",
+    "10.1038/s41467-026-75213-3",
+    "10.1080/2326263x.2015.1080961"
   ],
-  "next_frontier": "F07c",
+  "next_frontier": "F07d",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -759,7 +764,9 @@
     "F07a BKM-M0118: local Jacobian rank bound via fixed-state smooth bottleneck; finite difference curvature, endpoint noise and reference residual budget; scalar nonlinear and state-mixture counterexamples. No human calibration.",
     "Wolff cross-modal transfer null, Mostert gaze confound, Kabir replicated state-associated response, Makkinayeri HMM state association, 2022 low-dimensional fMRI perturbation; raw neural data not processed. Independent pre-state and artifact calibration remain open.",
     "F07b BKM-M0119: posterior contamination e bounds spurious rank; symmetric de-mixing amplification 1/(1-2e), calibration error bound (eta+rho D)/(1-2ehat); outcome decoding is not latent-mode purity; heldout conditional means alone cannot distinguish switching.",
-    "Parajuli n=4 task-specific state association; Zębrowski n=255/471 sessions and object-task null, Benwell objective null, Hoxha cue generalization, Kayser sensory/choice split; no raw data fit, latent mode gold standard or voluntary control proof."
+    "Parajuli n=4 task-specific state association; Zębrowski n=255/471 sessions and object-task null, Benwell objective null, Hoxha cue generalization, Kayser sensory/choice split; no raw data fit, latent mode gold standard or voluntary control proof.",
+    "F07c BKM-M0120: four independent same-state Jacobian views yield unbiased squared minors; arbitrary rank-one mixtures no longer inflate expected rank statistic; common noise and state drift remain fatal confounds.",
+    "BCI motor evidence: Bashford, Deo/Willsey same cohort, Jia dual-task P300 suppression, Milovanovic sequential strategy; no raw data analysis or direct internal selective physiological control proof."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1262,16 +1269,21 @@
     "37696880",
     "29255794",
     "42070681",
-    "27071110"
+    "27071110",
+    "30303130",
+    "38238386",
+    "39833405",
+    "42393084",
+    "27148554"
   ],
-  "next_question": "Can independently calibrated repeated readouts of joint probes, with state-label error bounds and controlled process/measurement covariance, reject a two-mode scalar mixture rather than merely fit its conditional mean?",
+  "next_question": "Can a registered motor/BCI open dataset support same-state multi-view derivative estimates with calibrated cross-view dependence, and can decoder-mediated rank be separated from biological rank? If no valid four views, quantify partial-identification bound instead.",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
     "distinct_reports": 5,
-    "distinct_confirmed_primary_cohorts": null,
+    "distinct_confirmed_primary_cohorts": 4,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0119",
+    "mathematical_id": "BKM-M0120",
     "raw_human_analysis": false,
     "raw_neural_analysis": false,
     "synthetic_computation": true
