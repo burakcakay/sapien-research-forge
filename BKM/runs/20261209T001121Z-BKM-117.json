@@ -1,0 +1,445 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-117",
+  "scheduled_slot_utc": "2026-12-09T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-116",
+    "last_path": "BKM/runs/20261208T231121Z-BKM-116.json",
+    "last_commit": "1839aab8c88fd8196609175870932046b4f2b03d",
+    "checkpoint_blob": "100fbf0df1e5997b059ab5f38137e4a43f5b7ff9"
+  },
+  "frontier": "F07a",
+  "source_ledger": [
+    {
+      "citation": "Wolff et al., J Neurosci, 2020",
+      "date": "2020-01-15",
+      "doi": "10.1523/JNEUROSCI.1194-19.2019",
+      "pmid": "31754009",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6961985/",
+      "access": "full text methods/results",
+      "type": "controlled_human",
+      "population": "human",
+      "n": {
+        "auditory": 30,
+        "visual": 28,
+        "excluded_eye_movement": [
+          3,
+          8
+        ]
+      },
+      "control": "within-task cued vs uncued and auditory vs visual neutral impulses",
+      "measurement": "EEG multivariate memory decoding 100–400 ms",
+      "unit": "Bayes factor / p (not effect size)",
+      "effect_size": null,
+      "uncertainty": {
+        "auditory_memory_auditory_BF": 11462.607,
+        "auditory_memory_visual_BF": 85.843,
+        "visual_memory_auditory_BF": 0.236,
+        "visual_memory_auditory_p": 0.417,
+        "visual_memory_visual_BF": 1695.823
+      },
+      "finding": "Auditory memory decodable after either impulse, visual memory only after visual impulse; cross-impulse auditory decoding failed to generalize (BF 0.267, p .417).",
+      "confounders": [
+        "different cohorts and modalities",
+        "attention",
+        "eye movement exclusion",
+        "decoding is not state dimension",
+        "serial probe may alter state"
+      ]
+    },
+    {
+      "citation": "Mostert et al., eNeuro, 2018",
+      "date": "2018-07-18 (publisher); PubMed electronic date 2018-10-10",
+      "doi": "10.1523/ENEURO.0401-17.2018",
+      "pmid": "30310862",
+      "url": "https://www.eneuro.org/content/5/4/ENEURO.0401-17.2018",
+      "access": "indexed full text methods/discussion; direct open blocked",
+      "type": "controlled_human_methodological_negative",
+      "population": "human",
+      "n": {
+        "screened": 36,
+        "selected": 24,
+        "MEG": 21,
+        "eye_tracking": 17
+      },
+      "control": "independent sensory localizer vs original WM/imagery decoder",
+      "measurement": "MEG decoding and gaze position",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Systematic small eye movements can reproduce apparent memory decoding; independent localizer proposed as mitigation.",
+      "confounders": [
+        "ocular magnetic artifacts",
+        "retinal displacement and genuine gaze-related brain activity",
+        "selected sample",
+        "localizer transfer"
+      ]
+    },
+    {
+      "citation": "Kabir et al., J Neurosci, 2024",
+      "date": "2024-08-20",
+      "doi": "10.1523/JNEUROSCI.0782-24.2024",
+      "pmid": "39164105",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11426374/",
+      "access": "full text methods/results",
+      "type": "controlled_human_and_secondary_replication",
+      "population": "human",
+      "n": {
+        "recruited_dataset1": 35,
+        "independent_dataset2": 17,
+        "sham_paired": 12,
+        "repeat_session": 23
+      },
+      "control": "prestimulus microstates, active/sham subset, repeated session, independent dataset",
+      "measurement": "early local mean field amplitude (LMFA)",
+      "unit": "microvolt",
+      "effect_size": {
+        "contrast": "C vs A, dataset1",
+        "MD": 0.57
+      },
+      "uncertainty": {
+        "SE": 0.11,
+        "p": "<0.001"
+      },
+      "finding": "Pre-existing global states predict early evoked response; same contrast in independent dataset MD .76 µV, SE .22, p .006. Sham also shows other microstate associations; specific active pattern not proof of active-sham interaction.",
+      "confounders": [
+        "microstate not randomly assigned",
+        "sensory artifacts",
+        "target localization differences",
+        "arousal",
+        "trial dependence"
+      ]
+    },
+    {
+      "citation": "Focal neural perturbations reshape low-dimensional trajectories, Nat Commun, 2022",
+      "date": "2022-01-10",
+      "doi": "10.1038/s41467-021-26978-2",
+      "pmid": "35013147",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35013147/",
+      "access": "abstract and indexed methods; direct publisher/PMC blocked",
+      "type": "controlled_human",
+      "population": "human",
+      "n": {
+        "participants": 17,
+        "sessions": 51
+      },
+      "control": "baseline and counterbalanced iPS vs S1 perturbation",
+      "measurement": "fMRI low-dimensional trajectories and n-back performance",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Task-related trajectories reorganized with local perturbation; low-dimensional embedding not necessarily minimal dynamical state.",
+      "confounders": [
+        "BOLD temporal filtering",
+        "embedding choice",
+        "stimulation order",
+        "task performance proxy"
+      ]
+    },
+    {
+      "citation": "Makkinayeri et al., Brain Stimul, 2025",
+      "date": "2025-03-30",
+      "doi": "10.1016/j.brs.2025.03.020",
+      "pmid": "40169093",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40169093/",
+      "access": "indexed abstract; direct open blocked",
+      "type": "human_state_association_under_external_perturbation",
+      "population": "human",
+      "n": 20,
+      "control": "prestimulus HMM state contrasts within participants",
+      "measurement": "motor evoked potential amplitude",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Larger responses associated with sensorimotor-network dominated baseline.",
+      "confounders": [
+        "state not randomized",
+        "model-dependent HMM segmentation",
+        "shared arousal",
+        "muscle state"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1523/JNEUROSCI.1194-19.2019",
+      "claim": "Auditory memory decodable after either impulse, visual memory only after visual impulse; cross-impulse auditory decoding failed to generalize (BF 0.267, p .417)."
+    },
+    {
+      "doi": "10.1523/ENEURO.0401-17.2018",
+      "claim": "Systematic small eye movements can reproduce apparent memory decoding; independent localizer proposed as mitigation."
+    },
+    {
+      "doi": "10.1523/JNEUROSCI.0782-24.2024",
+      "claim": "Pre-existing global states predict early evoked response; same contrast in independent dataset MD .76 µV, SE .22, p .006. Sham also shows other microstate associations; specific active pattern not proof of active-sham interaction."
+    },
+    {
+      "doi": "10.1038/s41467-021-26978-2",
+      "claim": "Task-related trajectories reorganized with local perturbation; low-dimensional embedding not necessarily minimal dynamical state."
+    },
+    {
+      "doi": "10.1016/j.brs.2025.03.020",
+      "claim": "Larger responses associated with sensorimotor-network dominated baseline."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "eNeuro indexed publisher",
+      "Nature indexed publisher",
+      "UCL repository metadata"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "open_data_lead": "Moffa et al. 10.1038/s41597-022-01820-6 (referenced by Kabir; not downloaded or counted)"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "feedback_v",
+      "probe_a",
+      "latent_initial_context",
+      "state_x",
+      "future_readout",
+      "ocular_common_artifact",
+      "artifact_reference",
+      "corrected_readout",
+      "behavior"
+    ],
+    "edges": [
+      {
+        "from": "probe_a",
+        "to": "state_x",
+        "sign": "context-dependent",
+        "evidence": "10.1523/JNEUROSCI.1194-19.2019",
+        "conditions": "external sensory probe, not voluntary access"
+      },
+      {
+        "from": "latent_initial_context",
+        "to": "future_readout",
+        "sign": "context-dependent",
+        "evidence": "10.1523/JNEUROSCI.0782-24.2024",
+        "conditions": "prestimulus association"
+      },
+      {
+        "from": "state_x",
+        "to": "future_readout",
+        "sign": "mixed",
+        "evidence": "10.1523/JNEUROSCI.1194-19.2019",
+        "conditions": "model proxy"
+      },
+      {
+        "from": "ocular_common_artifact",
+        "to": "future_readout",
+        "sign": "mixed",
+        "evidence": "10.1523/ENEURO.0401-17.2018",
+        "conditions": "gaze confounding"
+      },
+      {
+        "from": "artifact_reference",
+        "to": "corrected_readout",
+        "sign": "subtractive",
+        "evidence": "model hypothesis",
+        "conditions": "independent calibration and target preservation"
+      },
+      {
+        "from": "intent_u",
+        "to": "state_x",
+        "sign": "unknown",
+        "evidence": "not established",
+        "conditions": "voluntary control untested"
+      }
+    ]
+  },
+  "model": {
+    "state": "x in R^d",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x,t)a(t)",
+    "measurement": "y=H(x)+L c+epsilon; r=M c+nu; ycorr=y-Qr",
+    "inputs": {
+      "u": "voluntary intent",
+      "v": "external feedback",
+      "w": "disturbance",
+      "a": "randomized probe history",
+      "c": "common nuisance"
+    },
+    "readout": "fix initial context and a cutoff after all probes; concatenate future readouts at fixed future inputs; x_cut=Phi(a), Y=Psi(x_cut)"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0118",
+    "status": "conditional chain-rule rank and singular-value perturbation certificate; known mathematics application, no novelty claim",
+    "assumptions": [
+      "smooth finite dimensional Markov state, fixed initial state/context and fixed future inputs; no direct history-to-readout path bypassing cutoff",
+      "deterministic or conditioned fixed disturbances; not generally valid for averages over heterogeneous states",
+      "vector readouts with independent calibration; residual nuisance derivative norm <= kappa, not inferred merely from reference availability",
+      "each corrected endpoint mean has simultaneous Euclidean error <= delta; third directional derivative vector norm <= L_j on segment"
+    ],
+    "derivation": "J=D_a Y=D_x Psi D_a Phi, rank(J)<=d. Central column estimates (Y(a+h e_j)-Y(a-h e_j))/(2h) differ from true J by <= L_j h^2/6 + delta/h. For p columns, operator norm <= sqrt(sum_j (L_j h^2/6+delta/h)^2)+kappa (or sqrt(sum_j(L_j h^2/6)^2)+sqrt(p)delta/h+kappa). Weyl implies sigma_(d+1)(Jhat)>bound excludes the assumed d-state bottleneck. For 2 inputs in test, L=(6,48), threshold=sqrt(65)h^2+sqrt(2)delta/h+kappa. Minimize bound h=(sqrt(2)delta/(2sqrt(65)))^(1/3).",
+    "counterexamples": [
+      "scalar z=a1+2a2, H=(z,z^3): finite difference Jhat has rank 2 for h>0 though exact J rank 1",
+      "unremoved common artifact a2 added to second readout yields apparent rank 2",
+      "50/50 mixture of scalar systems Y=(a1,0) or (0,a2) gives mean J=.5 I; even infinitesimal rank not individual dimension"
+    ],
+    "falsification": "Estimate error and nuisance bounds on independent reference calibration, stratify/reset initial state, fix future inputs, check multi-h and held-out joint probes; if rank threshold fails, report inconclusive. Nonzero residual on held-out probes may falsify factorization or calibration, not prove dimension alone. No human intervention instructions.",
+    "code": "function experiment(){\nlet seed=117;const rand=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};const sig=m=>{let s=m.flat().reduce((a,b)=>a+b*b,0),d=m[0][0]*m[1][1]-m[0][1]*m[1][0];return Math.abs(d)/Math.sqrt(Math.max(1e-30,(s+Math.sqrt(Math.max(0,s*s-4*d*d)))/2))};\nconst res=[];const delta=.002,kappa=.02;\nfor(const h of [.025,.05,.1,.2,.4]){let cnt={scalar_raw:0,scalar_corrected:0,two_corrected:0,mixture_corrected:0};let means={scalar_raw:0,scalar_corrected:0,two_corrected:0,mixture_corrected:0};const threshold=Math.sqrt(65)*h*h+Math.sqrt(2)*delta/h+kappa;\nfor(let n=0;n<200;n++){const noise=Array.from({length:4},()=>{let theta=rand()*2*Math.PI,r=delta*Math.sqrt(rand());return [r*Math.cos(theta),r*Math.sin(theta)]});for(const name of Object.keys(cnt)){const y=(a,b,i)=>{let z=a+2*b;let out=name===\"mixture_corrected\"?[a/2,b/2]:[z,z*z*z+(name===\"two_corrected\"?b:0)];let artifact=(name===\"scalar_raw\"?1:.02)*b;return [out[0]+noise[i][0],out[1]+artifact+noise[i][1]]};let p=y(h,0,0),m=y(-h,0,1),q=y(0,h,2),r=y(0,-h,3);let s=sig([[ (p[0]-m[0])/(2*h),(q[0]-r[0])/(2*h)],[(p[1]-m[1])/(2*h),(q[1]-r[1])/(2*h)]]);means[name]+=s/200;cnt[name]+=+(s>threshold)}}\nres.push({h,threshold,rejections:cnt,mean_sigma2:means})}\nreturn {seed:117,delta,kappa,replicates_per_h:200,measurements_per_fit:4,results:res,exact_scalar_J:[[1,2],[0,0]],exact_two_J:[[1,2],[0,1]],exact_mixture_J:[[.5,0],[0,.5]],optimal_h_bound:Math.cbrt(Math.sqrt(2)*delta/(2*Math.sqrt(65)))}\n}",
+    "output": {
+      "seed": 117,
+      "delta": 0.002,
+      "kappa": 0.02,
+      "replicates_per_h": 200,
+      "measurements_per_fit": 4,
+      "results": [
+        {
+          "h": 0.025,
+          "threshold": 0.1381759960825342,
+          "rejections": {
+            "scalar_raw": 200,
+            "scalar_corrected": 0,
+            "two_corrected": 200,
+            "mixture_corrected": 200
+          },
+          "mean_sigma2": {
+            "scalar_raw": 0.4150930776789714,
+            "scalar_corrected": 0.024938017732525464,
+            "two_corrected": 0.42207492124953466,
+            "mixture_corrected": 0.4813904133207616
+          }
+        },
+        {
+          "h": 0.05,
+          "threshold": 0.09672418686567019,
+          "rejections": {
+            "scalar_raw": 200,
+            "scalar_corrected": 0,
+            "two_corrected": 200,
+            "mixture_corrected": 200
+          },
+          "mean_sigma2": {
+            "scalar_raw": 0.4176768134503668,
+            "scalar_corrected": 0.01656655320060453,
+            "two_corrected": 0.42465785343253876,
+            "mixture_corrected": 0.49404689780083494
+          }
+        },
+        {
+          "h": 0.1,
+          "threshold": 0.1289068487304474,
+          "rejections": {
+            "scalar_raw": 200,
+            "scalar_corrected": 0,
+            "two_corrected": 200,
+            "mixture_corrected": 200
+          },
+          "mean_sigma2": {
+            "scalar_raw": 0.43349499899185745,
+            "scalar_corrected": 0.0357935803614153,
+            "two_corrected": 0.44028751601039023,
+            "mixture_corrected": 0.4983501358489788
+          }
+        },
+        {
+          "h": 0.2,
+          "threshold": 0.35663244555567297,
+          "rejections": {
+            "scalar_raw": 200,
+            "scalar_corrected": 0,
+            "two_corrected": 200,
+            "mixture_corrected": 200
+          },
+          "mean_sigma2": {
+            "scalar_raw": 0.48586951210626467,
+            "scalar_corrected": 0.11488500105851748,
+            "two_corrected": 0.4919251307418318,
+            "mixture_corrected": 0.4994449043341691
+          }
+        },
+        {
+          "h": 0.4,
+          "threshold": 1.3170323075396335,
+          "rejections": {
+            "scalar_raw": 0,
+            "scalar_corrected": 0,
+            "two_corrected": 0,
+            "mixture_corrected": 0
+          },
+          "mean_sigma2": {
+            "scalar_raw": 0.6248622482808798,
+            "scalar_corrected": 0.38219715954436073,
+            "two_corrected": 0.6284623628948576,
+            "mixture_corrected": 0.4997308363128145
+          }
+        }
+      ],
+      "exact_scalar_J": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "exact_two_J": [
+        [
+          1,
+          2
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "exact_mixture_J": [
+        [
+          0.5,
+          0
+        ],
+        [
+          0,
+          0.5
+        ]
+      ],
+      "optimal_h_bound": 0.0559782657857667
+    },
+    "benchmark_scope": "synthetic bounded noise, same four endpoint evaluations and noise draws; compares uncorrected versus corrected, assumes known exact artifact gain except bounded residual; no empirical resource superiority"
+  },
+  "control_axes": {
+    "measurement": "supported for evoked response / gaze",
+    "modulation": "external probe supported",
+    "causal_effect": "external perturbation only; state association observational",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "specific external-state association replicated, decoding transfer null"
+  },
+  "red_team": [
+    "Randomization of probe does not randomize initial latent state; averaging can increase rank.",
+    "Reference may remove true neural signal or fail to observe common nuisance; residual bound unverified in humans.",
+    "Local rank is lower bound only under smooth bottleneck; no upper bound from null; saturation and nonlinear switching may hide states.",
+    "Finite sample uncertainty and repeated trials require simultaneous subject-level error bounds.",
+    "Arousal, eye movements, motor preparation, BOLD filtering, and publication bias not quantitatively calibrated.",
+    "No clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Cross-modal visual memory readout via auditory probe not supported; cross-probe auditory decoding transfer null.",
+    "Eye movement related confound invalidates naive decoder interpretation.",
+    "No new human raw analysis or voluntary physiological access evidence; no general benchmark claim."
+  ],
+  "next_frontier": "F07b",
+  "next_question": "Can independent pre-state decoding and held-out joint-probe predictions bound residual heterogeneity tightly enough for a local Jacobian rank certificate, or do state-dependent neural responses remain observationally equivalent?",
+  "decisions": [
+    "selected local differential rank instead of global covariance rank",
+    "bounded deterministic synthetic noise and five h values chosen analytically",
+    "counted distinct DOI reports, not independent voluntary intervention replications"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main": false,
+    "merge": false,
+    "release": false
+  }
+}
