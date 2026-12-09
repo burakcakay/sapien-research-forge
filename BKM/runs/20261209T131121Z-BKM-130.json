@@ -1,0 +1,433 @@
+{
+  "schema": "bkm.research.run.v1",
+  "project": "BKM",
+  "run_id": "BKM-130",
+  "scheduled_slot_utc": "2026-12-09T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261209T121121Z-BKM-129.json",
+    "last_commit": "dfb0ffe541a5c1b9769dcba836fa5fd4a4e6bd08",
+    "checkpoint_blob": "8a398c6354e61617970ce52bd4bbabceb6f686c7"
+  },
+  "frontier": "F07n",
+  "source_ledger": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "PNAS publisher",
+      "Oxford Academic abstract",
+      "public laboratory GitHub"
+    ],
+    "new_dois": 6,
+    "new_pmids": 6,
+    "distinct_primary_human_reports": 5,
+    "methodology_reports": 1,
+    "independent_voluntary_control_replications": 0,
+    "dedup": "case-insensitive DOI and string PMID compared to current checkpoint; no preprint counted separately; cohort overlap between Spitschan and McAdams not independently established"
+  },
+  "new_evidence": [
+    {
+      "citation": "Myers, Gannon & Stark, 1993",
+      "date": "1993",
+      "doi": "10.1007/BF00224857",
+      "pmid": "8452892",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/8452892/",
+      "access": "indexed abstract, truncated",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "different mean illumination and temporal frequencies; accommodation comparison",
+      "measurement": "phase lag and equivalent delay",
+      "unit": "ms per log light unit",
+      "effect_size": -60,
+      "uncertainty": null,
+      "finding": "Delay decreased with increasing mean illumination; size of effect diminished at higher frequencies and illumination.",
+      "confounders": [
+        "state-dependent nonlinear afferent transfer",
+        "sample and uncertainty not retrieved"
+      ],
+      "limitations": "Not voluntary modulation; no transferable bound on phase drift."
+    },
+    {
+      "citation": "Zangemeister, Gronow & Grzyska, 2009",
+      "date": "2009-11-16",
+      "doi": "10.4081/ni.2009.e19",
+      "pmid": "21577356",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21577356/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3093222/",
+      "access": "PubMed abstract and indexed PMC methods excerpt",
+      "type": "controlled_human_nonrandomized",
+      "species": "human",
+      "n": 73,
+      "control": "52 diabetic patients, 21 controls; neuropathy subgroup",
+      "measurement": "pupil reflex gain and phase lag at 0.1, 0.3, 0.7, 1.3 Hz",
+      "unit": "phase angle; gain scale not extracted",
+      "effect_size": null,
+      "uncertainty": {
+        "reported_p": "<0.001 for phase comparison in neuropathy subgroup; exact test not extracted"
+      },
+      "finding": "Lower-frequency gain was reduced in diabetes; direction of phase difference in neuropathy reversed between lower and higher tested frequencies.",
+      "confounders": [
+        "age",
+        "disease severity",
+        "baseline pupil size",
+        "subgroup selection"
+      ],
+      "limitations": "Clinical observational comparison; no causal pathway isolation or voluntary gain."
+    },
+    {
+      "citation": "Barrionuevo et al., 2014",
+      "date": "2014-02-04",
+      "doi": "10.1167/iovs.13-13252",
+      "pmid": "24408974",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24408974/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3915766/",
+      "access": "indexed PMC methods and results plus abstract; direct PMC access blocked",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 3,
+      "control": "within-observer photoreceptor-directed conditions and steady-background noise",
+      "measurement": "pupil first-harmonic amplitude and phase",
+      "unit": "mm, relative amplitude, degrees",
+      "effect_size": {
+        "peak_frequency_hz": 1,
+        "minimum_combined_response_cone_phase_deg": [
+          135,
+          180
+        ]
+      },
+      "uncertainty": {
+        "figure_error_bars": "SE; numeric values not extracted"
+      },
+      "finding": "Vector summation accounts for combined response patterns better than a winner-takes-all mechanism; response near cancellation at opposite phases.",
+      "confounders": [
+        "three investigators as participants",
+        "melanopsin not held constant by four-primary apparatus",
+        "ordered luminance levels",
+        "spectral calibration and linear extrapolation"
+      ],
+      "limitations": "Small sample; optical input, not voluntary input."
+    },
+    {
+      "citation": "Spitschan et al., 2014",
+      "date": "2014-10-13",
+      "doi": "10.1073/pnas.1400942111",
+      "pmid": "25313040",
+      "url": "https://doi.org/10.1073/pnas.1400942111",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4217411/",
+      "access": "indexed publisher and PMC methods/results; direct PMC CAPTCHA",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 16,
+      "control": "counterbalanced photoreceptor-directed modulations; 4 additional observers excluded; 2 examined at more frequencies",
+      "measurement": "pupil fundamental complex amplitude; percent change and phase",
+      "unit": "percent, degrees, Hz",
+      "effect_size": {
+        "qualitative_phase": "L+M and melanopsin approximately in phase at 0.5 Hz, quadrature at 0.05 Hz; S-cones mostly opponent"
+      },
+      "uncertainty": null,
+      "finding": "Distinct photoreceptor temporal responses and opposing contributions; one observer showed different low-frequency S phase.",
+      "confounders": [
+        "individual spectral sensitivity",
+        "ocular filtering",
+        "blink exclusions",
+        "stimulus-locked noise not corrected",
+        "model-based isolation"
+      ],
+      "limitations": "Retinal photoreceptor perturbation is external, not conscious control; no NE/ACh inference."
+    },
+    {
+      "citation": "McAdams et al., 2018",
+      "date": "2018-11-01",
+      "doi": "10.1167/iovs.18-25219",
+      "pmid": "30481278",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30481278/",
+      "full_text_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6262648/",
+      "access": "indexed PMC methods/results/discussion and abstract; preregistration links from lab GitHub",
+      "type": "controlled_human_repeat_session",
+      "species": "human",
+      "n": 30,
+      "control": "within-subject stimuli, 24 repeated after 54–175 days; higher-radiance session",
+      "measurement": "group average normalized pupil time course, amplitude difference and Pearson shape correlation",
+      "unit": "percent baseline-normalized response scale; dimensionless correlation",
+      "effect_size": {
+        "group_max_absolute_amplitude_difference": [
+          1.47,
+          1.64,
+          2.24,
+          1.74
+        ],
+        "group_waveform_r": [
+          0.999,
+          0.995,
+          0.998,
+          0.999
+        ],
+        "order": [
+          "LMS",
+          "melanopsin",
+          "red",
+          "blue"
+        ]
+      },
+      "uncertainty": null,
+      "finding": "Group averages reproduced well; original individual-difference reliability was limited by within-session noise, and primary report focused on non-preregistered group-level analyses.",
+      "confounders": [
+        "within-session noise",
+        "retention/attrition",
+        "instrument drift",
+        "group aggregation",
+        "gamut limitations"
+      ],
+      "limitations": "Group average stability is not person-specific phase/gain stability or learned retention.",
+      "preregistration": [
+        "https://osf.io/k6qag/",
+        "https://osf.io/z2vj7/",
+        "https://osf.io/angyu/"
+      ],
+      "lab_ledger": "https://github.com/gkaguirrelab/preregistrations"
+    },
+    {
+      "citation": "Holland-Letz, Dette & Pepelyshev, 2011",
+      "date": "2010-10-12 online; 2011-03 issue",
+      "doi": "10.1111/j.1467-9868.2010.00757.x",
+      "pmid": "21643483",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21643483/",
+      "access": "publisher and PubMed abstract",
+      "type": "mathematical_methodology",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "c-optimal experimental design with correlated observations",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Extends classical geometric optimal-design characterization to correlated repeated measurements.",
+      "confounders": [],
+      "limitations": "Prior art; not a physiological control study."
+    }
+  ],
+  "data_access": {
+    "supplement": "Spitschan Dataset S2, pnas.1400942111.sd02.xlsx, 60.6 KB listed in indexed PMC",
+    "raw_access": "Direct PMC CAPTCHA; attempted download in compute environment failed DNS resolution; no raw data processed",
+    "raw_human_analysis": false,
+    "aggregate_summary_computation": true,
+    "preregistration": "lab ledger retrieved; OSF registration documents not independently inspected"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "exogenous_context_arousal_light"
+      },
+      {
+        "id": "retinal",
+        "type": "photoreceptor_pathways"
+      },
+      {
+        "id": "iris",
+        "type": "autonomic_effector"
+      },
+      {
+        "id": "y",
+        "type": "pupil_observation"
+      },
+      {
+        "id": "z",
+        "type": "complex_command_contrast"
+      }
+    ],
+    "edges": [
+      {
+        "from": "w",
+        "to": "retinal",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1073/pnas.1400942111",
+          "10.1167/iovs.13-13252"
+        ],
+        "conditions": "externally directed retinal modulation"
+      },
+      {
+        "from": "retinal",
+        "to": "iris",
+        "sign": "opposing or additive, depends on channel and frequency",
+        "evidence": [
+          "10.1073/pnas.1400942111"
+        ],
+        "conditions": "photopic conditions"
+      },
+      {
+        "from": "iris",
+        "to": "y",
+        "sign": "positive for dilation, negative for constriction",
+        "evidence": [
+          "10.1167/iovs.18-25219"
+        ],
+        "conditions": "pupil diameter measurement"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "state/frequency dependent",
+        "evidence": [
+          "10.1007/BF00224857",
+          "10.4081/ni.2009.e19"
+        ],
+        "conditions": "light/disease comparisons; not direct causal arousal identification"
+      },
+      {
+        "from": "u",
+        "to": "iris",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis; not established in this run"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "feedback learning hypothesis"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "sign": "not applicable",
+        "evidence": [
+          "10.1073/pnas.1400942111"
+        ],
+        "conditions": "complex harmonic estimation; command contrast extension hypothetical"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(retinal pathway activity, central/autonomic state, iris mechanical state, learning state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local linearization only in independently validated context",
+    "measurement": "y=H(x)+epsilon; z_j=H_j x_j + error; scalar a_j^T theta+b_j+e_j after independent nuisance projection",
+    "inputs": {
+      "u": "voluntary",
+      "v": "external feedback",
+      "w": "disturbances including optical drive and shared arousal"
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0131",
+    "type": "known convex optimization/c-optimal design and Cauchy-Schwarz application with bounded bias; novelty not established",
+    "assumptions": [
+      "Fixed target c^T theta; frequency-specific gain g_j=a_j^T theta, not constant across bands; basis independently validated or residual bounded in d_j.",
+      "Scalar band observation after independent calibrated nuisance elimination: z_j=a_j^T theta+b_j+e_j; |b_j|<=d_j, sigma_j>0.",
+      "Positive recording budget T; t_j>=0, sum t_j=T, w_j=0 if t_j=0; additive errors satisfy simultaneous ellipsoid sum(t_j*e_j^2/sigma_j^2)<=kappa^2; independent box and ellipsoid uncertainty sets.",
+      "No unmodeled correlated errors, adaptation or overhead; sigma_j and d_j fixed and independently calibrated; continuous time allocation, no minimum block length."
+    ],
+    "derivation": "For unbiased nominal target require A^T w=c. Worst-case absolute error exactly sum d_j |w_j| + kappa sqrt(sum sigma_j^2 w_j^2/t_j), because independent symmetric error sets allow aligned extremizers. Cauchy-Schwarz yields sum sigma_j^2 w_j^2/t_j >= (sum sigma_j |w_j|)^2/T; equality at t_j=T sigma_j |w_j|/sum sigma_i |w_i|. Thus joint minimax linear estimator reduces to LP min_{A^T w=c} sum (d_j+kappa sigma_j/sqrt(T))|w_j|. Dual max c^T h subject to |a_j^T h|<=d_j+kappa sigma_j/sqrt(T). Strong duality provides checkable optimality certificate whenever feasible. If c not in row space, target is not identifiable under unbounded theta. For fully independent band gains A=I, w=c fixed; a missing band with nonzero c_j cannot be replaced by other frequencies. Repeating observations only suppresses ellipsoid term; systematic d floor remains. This is an optimality claim only among linear estimators with stated uncertainty and budget, not physiological gain proof.",
+    "counterexamples": [
+      "Arbitrary independent band gains: g=(1,0) and (1,100) give identical first-band observation but different mean; increasing sampling at that band cannot identify the mean.",
+      "Bias floor: z=g+b, |b|<=d. Even infinitely many noiseless repetitions cannot distinguish g=z-d from g=z+d.",
+      "Common-mode drift violates diagonal recording-time ellipsoid; an apparently precise multiband estimate can be biased."
+    ],
+    "falsification": "Reserve subjects and sessions; validate basis and simultaneous residual/noise coverage, nuisance projections and phase drift; compare equal total recording plus calibration time, including minimum cycles, against equal-time GLS, noise-only and unrestricted frequency models. Invalidate certificate if held-out errors exceed stated bounds or the model cannot transfer. Randomize commands with no feedback and separate physiological pathways before claiming voluntary control.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function benchmark(){\n const x=[-1,0,1,2],T=100,kappa=2;\n const sum=a=>a.reduce((s,v)=>s+v,0);\n const dot=(a,b)=>sum(a.map((v,i)=>v*b[i]));\n const cand=[[0,1,0,0]];\n for(let i=0;i<4;i++)for(let j=i+1;j<4;j++){\n  const w=[0,0,0,0];w[i]=x[j]/(x[j]-x[i]);w[j]=-x[i]/(x[j]-x[i]);cand.push(w);\n }\n const err=(w,s,d,t)=>dot(w.map(Math.abs),d)+kappa*Math.sqrt(sum(w.map((v,i)=>v===0?0:v*v*s[i]*s[i]/t[i])));\n const optTime=(w,s)=>{const a=w.map((v,i)=>Math.abs(v)*s[i]),z=sum(a);return a.map(v=>T*v/z);};\n const choose=(cost)=>cand.reduce((best,w)=>dot(w.map(Math.abs),cost)<dot(best.map(Math.abs),cost)-1e-12?w:best,cand[0]);\n function dual(cost){\n  let best=0;\n  for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)for(const a of [-1,1])for(const b of [-1,1]){\n   const v1=(b*cost[j]-a*cost[i])/(x[j]-x[i]),v0=a*cost[i]-x[i]*v1;\n   if(x.every((z,l)=>Math.abs(v0+z*v1)<=cost[l]+1e-10))best=Math.max(best,v0);\n  }return best;\n }\n function calc(s,d){\n  const cost=s.map((v,i)=>d[i]+kappa*v/Math.sqrt(T)),w=choose(cost),t=optTime(w,s),E=err(w,s,d,t);\n  const wn=choose(s),tn=optTime(wn,s),En=err(wn,s,d,tn);\n  const te=[25,25,25,25],a=s.map((v,i)=>te[i]/(v*v)),A=sum(a),B=dot(a,x),C=dot(a,x.map(v=>v*v)),det=A*C-B*B;\n  const we=a.map((v,i)=>v*(C-B*x[i])/det),Ee=err(we,s,d,te);\n  const bestEqualPair=Math.min(...cand.map(w=>{const n=w.filter(v=>Math.abs(v)>1e-12).length;return err(w,s,d,w.map(v=>v===0?0:T/n));}));\n  return {w,t,E,noiseOnly:En,equalGLS:Ee,bestEqualPair,single:cost[1],dual:dual(cost),noiseWeights:wn,equalGLSWeights:we};\n }\n let count=0,violations=0,strictNoise=0,strictGLS=0,strictSingle=0,strictPair=0,maxGap=0;\n for(let n=0;n<6561;n++){\n  let q=n;const s=[],d=[];\n  for(let i=0;i<4;i++){s.push([.5,1,2][q%3]);q=Math.floor(q/3);}\n  for(let i=0;i<4;i++){d.push([0,.1,.3][q%3]);q=Math.floor(q/3);}\n  const r=calc(s,d);count++;maxGap=Math.max(maxGap,Math.abs(r.E-r.dual));\n  if(Math.abs(r.E-r.dual)>1e-9||r.E>Math.min(r.noiseOnly,r.equalGLS,r.single,r.bestEqualPair)+1e-9||Math.abs(sum(r.t)-T)>1e-9||Math.abs(sum(r.w)-1)>1e-9||Math.abs(dot(r.w,x))>1e-9)violations++;\n  if(r.E+1e-9<r.noiseOnly)strictNoise++;if(r.E+1e-9<r.equalGLS)strictGLS++;if(r.E+1e-9<r.single)strictSingle++;if(r.E+1e-9<r.bestEqualPair)strictPair++;\n }\n return {count,violations,maxGap,strictNoise,strictGLS,strictSingle,strictPair,example:calc([1,.6,1.4,1],[.02,.35,.02,.2]),published_group_summary:{max_amplitude_difference_percent_scale:Math.max(1.47,1.64,2.24,1.74),minimum_waveform_correlation:Math.min(.999,.995,.998,.999),note:\"Summary extrema only, not individual-level reanalysis or calibration bound.\"}};\n}\nconsole.log(benchmark());",
+      "output": {
+        "count": 6561,
+        "violations": 0,
+        "maxGap": 1.1102230246251565e-16,
+        "strictNoise": 1987,
+        "strictGLS": 6561,
+        "strictSingle": 3481,
+        "strictPair": 2401,
+        "example": {
+          "w": [
+            0.5,
+            0,
+            0.5,
+            0
+          ],
+          "t": [
+            41.66666666666667,
+            0,
+            58.333333333333336,
+            0
+          ],
+          "E": 0.25999999999999995,
+          "noiseOnly": 0.47,
+          "equalGLS": 0.4059383714094073,
+          "bestEqualPair": 0.2633105012119288,
+          "single": 0.47,
+          "dual": 0.26,
+          "noiseWeights": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "equalGLSWeights": [
+            0.2613981762917933,
+            0.5699088145896656,
+            0.07598784194528878,
+            0.09270516717325228
+          ]
+        },
+        "published_group_summary": {
+          "max_amplitude_difference_percent_scale": 2.24,
+          "minimum_waveform_correlation": 0.995,
+          "note": "Summary extrema only, not individual-level reanalysis or calibration bound."
+        }
+      },
+      "scope": "6561 deterministic synthetic 4-band scenarios; two-parameter affine basis x=-1,0,1,2, target intercept; T=100 dimensionless time, kappa=2. Enumerates feasible one/two support extreme points and independently checks dual polygon vertices. Equal recording time, no calibration overhead; float tolerance 1e-9; no biological benchmark. Published group summary merely extrema from four reported values, not raw reanalysis."
+    }
+  },
+  "control_axes": {
+    "measurability": "complex pupil response supported in human optical paradigms",
+    "modulation": "external optical modulation supported",
+    "causal_effect": "external stimulus contrast effects under laboratory conditions, no voluntary-path isolation",
+    "selective_control": "external photoreceptor-directed isolation limited by calibration; voluntary not established",
+    "bidirectional": "opposing optical effects; voluntary bidirectionality not established",
+    "retention_without_feedback": "group repeatability not learned control retention; not established",
+    "generalization": "limited to tested protocols; individual reliability and clinical state transfer not established"
+  },
+  "red_team": [
+    "Correlation/causal pathway ambiguity: pupil mixes retinal, autonomic and iris mechanical contributions.",
+    "Group-average waveforms do not bound individual gain or phase drift; individual reliability negative in McAdams.",
+    "Small sample in Barrionuevo; overlapping investigator teams do not establish independent cohort replication.",
+    "Publication bias not quantified; no meta-analysis.",
+    "State and frequency drift in Myers/Zangemeister; no human NE/ACh-specific calibration.",
+    "Noise ellipse may fail under correlated epochs; uncertainty budgets hypothetical.",
+    "Fixed basis may conceal independent band effects; must estimate held-out residual.",
+    "Continuous allocation ignores minimum cycles, switching and calibration overhead.",
+    "No risky self-experiment or intervention instructions; clinical work requires supervision."
+  ],
+  "negative_null_findings": [
+    "No new independent voluntary physiological control replication.",
+    "No physiological phase drift or gain budget calibrated; individual repeatability remains uncertain.",
+    "No raw physiological data analyzed; DNS and access barriers.",
+    "No new selective, bidirectional, feedback-free retained control demonstrated."
+  ],
+  "next_frontier": "F07o",
+  "next_question": "Can subject-level held-out complex transfer data bound frequency-basis approximation error and correlated drift jointly, and do those calibrated bounds survive a randomized feedback-free command test? Compare an unconstrained per-frequency model against a low-dimensional basis with equal total calibration and acquisition time.",
+  "decisions": [
+    "Use retinal photoreceptor separation as mechanistic analogue, not evidence of voluntary NE/ACh control.",
+    "Select bounded-bias minimax linear design and dimensionless 4-band affine basis; compare noise-only, equal-time GLS, equal-time best pair and single target band.",
+    "Count five primary human reports and one methodology publication; do not count as independent voluntary-control replications.",
+    "Use expected next append-only slot path from checkpoint sequence; directory listing failed, exact expected path 404 checked twice; create-only API prevents overwrite."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T131121Z-BKM-130.json",
+      "BKM/checkpoint.json"
+    ],
+    "main_release_merge": "not touched",
+    "verification": "post-write verification performed separately; run does not self-reference own commit SHA"
+  }
+}
