@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-121",
-  "last_path": "BKM/runs/20261209T041121Z-BKM-121.json",
-  "last_commit": "694f82151334e2354d864ade9a2fb71c72c4dea9",
+  "last_run": "BKM-122",
+  "last_path": "BKM/runs/20261209T051121Z-BKM-122.json",
+  "last_commit": "932cb0f097bac5fa47b53281e7b48550e0a3f8fa",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -531,9 +531,14 @@
     "10.1109/7333.948456",
     "10.1038/s41598-019-44166-7",
     "10.1038/s41591-026-04414-6",
-    "10.1109/tnsre.2003.814451"
+    "10.1109/tnsre.2003.814451",
+    "10.1152/jn.00467.2013",
+    "10.1109/embc.2019.8857093",
+    "10.1109/tnsre.2023.3275572",
+    "10.64898/2026.03.13.26348353",
+    "10.1038/s42003-026-11335-0"
   ],
-  "next_frontier": "F07f",
+  "next_frontier": "F07g",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -780,7 +785,9 @@
     "F07d M0121: projected decoder Jacobian rank bound requires independent nuisance calibration; same-state four-view dataset remains unverified; projector can erase genuine axes.",
     "Lee/Dillen/Douglas assistance versus biological control; Wilson/Hahn overlapping BrainGate; exact paired-margin McNemar bounds; raw data not acquired.",
     "F07e M0122: conditional Fano bound with exogenous decoder context and stratified target alphabet; equal accuracy can hide zero neural contribution. Passive cue countermodel means target-blind decoder does not prove volition.",
-    "McFarland/Obermaier/Willett/Card/Taylor: throughput is task/decoder-dependent; 7 MB bciSim MAT sample listed but binary access failed; no raw neural replay."
+    "McFarland/Obermaier/Willett/Card/Taylor: throughput is task/decoder-dependent; 7 MB bciSim MAT sample listed but binary access failed; no raw neural replay.",
+    "F07f M0123: sharp Frechet lower bound max(0,p1-p0-epsilon) on pathway-helped trials only with independent nuisance calibration and well-defined intervention. Fixed-decoder log-loss difference does not imply mutual information increase; equal-MI polarity countermodel.",
+    "Ramos/Schembri/Wang/Johnson preprint/Fujimaki: passive signals and feedback-specific beta regulation vs nonspecific excitability; no raw neural analysis or independently calibrated epsilon."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1298,15 +1305,19 @@
     "11561664",
     "31222030",
     "42297978",
-    "12899273"
+    "12899273",
+    "25810484",
+    "31946881",
+    "37171929",
+    "41891008"
   ],
-  "next_question": "With identical randomized cues, can an active-control versus passive/yoked-feedback contrast and frozen target-blind decoder distinguish voluntary causal information from automatic sensory information, using session-level held-out log-loss and all pre-target context logged?",
+  "next_question": "Can an independently randomized nuisance calibration (attention/proprioception and feedback contingency) plus session-held-out target-blind decoding supply a defensible upper bound epsilon for the hypothetical no-volition active condition, or is the pathway intervention unidentifiable even with these controls?",
   "last_delta": {
     "new_dois": 5,
-    "new_pmids": 5,
+    "new_pmids": 4,
     "distinct_reports": 5,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0122",
+    "mathematical_id": "BKM-M0123",
     "raw_human_analysis": false,
     "aggregate_human_reanalysis": false,
     "raw_neural_analysis": false,
