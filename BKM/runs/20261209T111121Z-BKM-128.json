@@ -1,0 +1,476 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-128",
+  "scheduled_slot_utc": "2026-12-09T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-127",
+    "path": "BKM/runs/20261209T101121Z-BKM-127.json",
+    "commit": "da939a681ab1f98d100f727e4e618cd029b868e4",
+    "checkpoint_blob": "08b76022be8779829983885ba941cee48b94b8c6"
+  },
+  "frontier": "F07l",
+  "source_ledger": [
+    {
+      "author": "Reimer et al.",
+      "date": "2016-11-08",
+      "doi": "10.1038/ncomms13289",
+      "pmid": "27824036",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5105162/",
+      "access": "indexed full-text methods/results; publisher direct access failed",
+      "type": "animal_or_in_vitro",
+      "species": "mouse",
+      "n": null,
+      "n_detail": "ACh axonal imaging: 6 mice; NE: 3 mice; CNiFER release assay: 12 animals; LC stimulation: 3 animals; unique total not established",
+      "control": "quiet versus locomotion, autofluorescent blebs, adjacent-site stimulation comparator",
+      "measurement": "pupil diameter, axonal calcium fluorescence, receptor-based fluorescent reporter",
+      "unit": "seconds; Hz; normalized fluorescence",
+      "effect": [
+        {
+          "metric": "peak cross-correlation lead before dilation NE",
+          "value": 0.98,
+          "uncertainty": 0.04,
+          "uncertainty_type": "reported plus/minus; figure bars 68% bootstrap CI",
+          "unit": "s"
+        },
+        {
+          "metric": "ACh lead",
+          "value": 0.52,
+          "uncertainty": 0.13,
+          "uncertainty_type": "reported plus/minus; figure bars 68% bootstrap CI",
+          "unit": "s"
+        },
+        {
+          "metric": "LC stimulation pupil dilation lag",
+          "value": 1.1,
+          "uncertainty": 0.1,
+          "uncertainty_type": null,
+          "unit": "s"
+        }
+      ],
+      "finding": "Pupil diameter tracks overlapping NE and ACh signals at different timescales; during walking NE tracks derivative more than sustained diameter.",
+      "confounders": [
+        "movement",
+        "calcium/reporter kinetics",
+        "nested ROI observations",
+        "shared upstream driver",
+        "species"
+      ],
+      "data": "author request"
+    },
+    {
+      "author": "Turner et al.",
+      "date": "2022-12-14",
+      "issue_date": "2023-02-08",
+      "doi": "10.1523/JNEUROSCI.1244-22.2022",
+      "pmid": "36517240",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9908322/",
+      "access": "indexed full-text methods/results; direct PMC challenge",
+      "type": "animal_or_in_vitro",
+      "species": "mouse",
+      "n": null,
+      "control": "within-animal spontaneous awake rest, alert, NREM, REM",
+      "measurement": "pupil diameter and cortical HbT cross-correlation; LFP gamma; arousal state",
+      "unit": "dimensionless correlation; seconds",
+      "effect": [
+        {
+          "metric": "HbT-pupil extrema rest",
+          "value": -0.37,
+          "uncertainty": 0.25,
+          "uncertainty_type": "SD",
+          "lag_s": 1.13
+        },
+        {
+          "metric": "NREM",
+          "value": -0.56,
+          "uncertainty": 0.08,
+          "uncertainty_type": "SD",
+          "lag_s": 0.73
+        },
+        {
+          "metric": "REM",
+          "value": 0.24,
+          "uncertainty": 0.11,
+          "uncertainty_type": "SD",
+          "lag_s": 1.97
+        },
+        {
+          "metric": "alert",
+          "value": 0.1,
+          "uncertainty": 0.21,
+          "uncertainty_type": "SD",
+          "lag_s": -0.43
+        }
+      ],
+      "finding": "Sign and lag of pupil-neurovascular association differ across states; no common invariant positive proxy.",
+      "confounders": [
+        "whisking",
+        "sleep physiology",
+        "state scoring",
+        "selected lag extrema",
+        "not blinded",
+        "nested hemispheres"
+      ],
+      "data": "https://doi.org/10.5061/dryad.05qfttf5w",
+      "code": "https://github.com/DrewLab/Turner-JNeurosci2022"
+    },
+    {
+      "author": "Lloyd et al.",
+      "date": "2023-06-27",
+      "doi": "10.7554/eLife.84822",
+      "pmid": "37367220",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37367220/",
+      "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10299825/",
+      "access": "PubMed abstract and indexed PMC methods/data; direct eLife challenge",
+      "type": "observational",
+      "species": "human",
+      "n": 74,
+      "n_detail": "70 participants and 126 sessions in pupil analysis; 2 technical and 15 low-quality sessions excluded",
+      "control": "resting state, constant luminance, six nuclei; no intervention or matched task comparator",
+      "measurement": "pupil and multi-echo BOLD",
+      "unit": "seconds",
+      "effect": [
+        {
+          "metric": "optimal pupil-BOLD lag all six nuclei",
+          "value": [
+            0,
+            2
+          ],
+          "uncertainty": null,
+          "unit": "s",
+          "note": "pupil time series shifted back 1 s in analysis; not causal latency"
+        }
+      ],
+      "finding": "Pupil covaries with multiple arousal nuclei, not unique LC activity.",
+      "confounders": [
+        "physiological noise",
+        "BOLD vascular proxy",
+        "ROI localization",
+        "shared arousal",
+        "time shifting",
+        "observational"
+      ],
+      "data": "https://doi.org/10.5061/dryad.7m0cfxpzn",
+      "code": "https://github.com/bethlloyd/Lloyd_etal_rsBOLD_pupil"
+    },
+    {
+      "author": "Meyer-Baese et al.",
+      "date": "2024-06-19",
+      "doi": "10.1523/JNEUROSCI.0298-23.2024",
+      "pmid": "38769007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38769007/",
+      "fulltext_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11209646/",
+      "access": "PubMed and indexed PMC methods/results; direct PMC challenge",
+      "type": "animal_or_in_vitro",
+      "species": "mouse",
+      "n": null,
+      "n_detail": "validation subset 2 awake mice; overall unique n not verified",
+      "control": "within-animal stillness versus orofacial motion; optical signal separation",
+      "measurement": "widefield voltage, hemodynamics, pupil",
+      "unit": "dimensionless correlation and Hz",
+      "effect": [
+        {
+          "metric": "peak global voltage-pupil correlation",
+          "value": 0.5,
+          "uncertainty": null
+        },
+        {
+          "metric": "peak global hemodynamics-pupil correlation",
+          "value": 0.25,
+          "uncertainty": null
+        },
+        {
+          "metric": "coherence strongest below",
+          "value": 0.15,
+          "unit": "Hz",
+          "uncertainty": null
+        }
+      ],
+      "finding": "Prefrontal voltage correlation positive but hemodynamic relation slightly negative; movement drives much of coupling.",
+      "confounders": [
+        "movement",
+        "optical absorption separation assumption",
+        "state-dependent neurovascular coupling",
+        "species"
+      ],
+      "data": "DANDI publication stated; dataset identifier not verified"
+    },
+    {
+      "author": "Chang et al.",
+      "date": "2024-11-12",
+      "issue_date": "2025-01",
+      "doi": "10.1111/psyp.14726",
+      "pmid": "39533166",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39533166/",
+      "publisher": "https://onlinelibrary.wiley.com/doi/10.1111/psyp.14726",
+      "access": "abstract and publisher data statement only",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "congruent vs incongruent face-word Stroop; positive vs negative valence within subject",
+      "measurement": "pupil, ECG, EDA, PPG, respiration",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Incongruent trials had larger pupil dilation and lower HR at condition level; trial-level larger dilation correlated with higher HR and other autonomic indices. Different estimands, not a statistical contradiction.",
+      "confounders": [
+        "common arousal",
+        "task difficulty",
+        "baseline and time window",
+        "within-subject dependence",
+        "no isolated voluntary pathway"
+      ],
+      "data": "https://osf.io/txjqf/"
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 5,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "primary_human_reports": 2,
+    "primary_animal_reports": 3,
+    "independent_voluntary_control_replications": 0,
+    "duplicate_exclusions": [
+      {
+        "doi": "10.7554/eLife.70510",
+        "reason": "already indexed; LC-pupil session drift negative evidence"
+      },
+      {
+        "doi": "10.3389/fneur.2018.01029",
+        "reason": "already indexed; tonic vs evoked GSR association differs"
+      }
+    ],
+    "platforms": [
+      "PubMed",
+      "indexed PMC",
+      "Wiley",
+      "Dryad",
+      "OSF attempted"
+    ]
+  },
+  "data_access": {
+    "raw_analysis": false,
+    "dryad_lloyd": {
+      "url": "https://doi.org/10.5061/dryad.7m0cfxpzn",
+      "catalog_verified": true,
+      "latest_listed_archive_gb": 20.36,
+      "downloaded": false
+    },
+    "osf_chang": {
+      "url": "https://osf.io/txjqf/",
+      "access": "failed"
+    },
+    "turner_catalog": "cited by paper; not downloaded"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "s",
+        "type": "prestate"
+      },
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "g",
+        "type": "target_path"
+      },
+      {
+        "id": "q",
+        "type": "automatic_path"
+      },
+      {
+        "id": "Y",
+        "type": "target_outcome"
+      },
+      {
+        "id": "N",
+        "type": "auxiliary_outcome"
+      },
+      {
+        "id": "NE",
+        "type": "neuromodulatory_activity"
+      },
+      {
+        "id": "ACh",
+        "type": "neuromodulatory_activity"
+      },
+      {
+        "id": "P",
+        "type": "pupil"
+      },
+      {
+        "id": "HbT",
+        "type": "hemodynamic_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "s",
+        "to": "N",
+        "sign": "state-dependent loading",
+        "evidence": "model assumption motivated by Turner/Meyer-Baese"
+      },
+      {
+        "from": "u",
+        "to": "g",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "g",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "q",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "g",
+        "to": "Y",
+        "sign": "+1",
+        "conditions": "normalized contrast model only"
+      },
+      {
+        "from": "q",
+        "to": "Y",
+        "sign": "+1",
+        "conditions": "normalized contrast model only"
+      },
+      {
+        "from": "q",
+        "to": "N",
+        "sign": "alpha_s",
+        "conditions": "independent calibration needed"
+      },
+      {
+        "from": "g",
+        "to": "N",
+        "sign": "beta_s",
+        "conditions": "independent calibration needed"
+      },
+      {
+        "from": "NE",
+        "to": "P",
+        "sign": "positive association; LC stimulation supports causal pupil response in mice",
+        "evidence": "10.1038/ncomms13289",
+        "conditions": "time scale and state matter"
+      },
+      {
+        "from": "ACh",
+        "to": "P",
+        "sign": "positive association, not causal",
+        "evidence": "10.1038/ncomms13289",
+        "conditions": "sustained walking"
+      },
+      {
+        "from": "s",
+        "to": "HbT",
+        "sign": "state-dependent",
+        "evidence": "10.1523/JNEUROSCI.1244-22.2022",
+        "conditions": "observational mouse neurovascular dynamics"
+      },
+      {
+        "from": "P",
+        "to": "HbT",
+        "sign": "association only, not causal arrow",
+        "evidence": "10.1523/JNEUROSCI.1244-22.2022",
+        "conditions": "negative NREM/rest, positive REM extrema"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,x_g,x_q,x_autonomic); s pre-command stratum; x_g target and x_q nuisance latent",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unspecified physiological dynamics; no fitted parameters",
+    "measurement": "y=H_s(x)+epsilon; normalized randomized contrasts Y_s=g_s+q_s, N_s=beta_s*g_s+alpha_s*q_s+e_s",
+    "u": "randomized requested direction is proxy for intentional input; compliance not assumed",
+    "v": "external feedback; zero in future transfer tests",
+    "w": "arousal, movement, sensory input, vascular dynamics, measurement artifacts",
+    "theta": "unknown and state-dependent"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0129",
+    "type": "sharp box partial identification for state-specific auxiliary loadings; elementary linear fractional optimization application, not novelty-certified",
+    "assumptions": [
+      "prestate measured correctly or independently unmixed with known invertible state mixture; no post-command selection",
+      "Y_s,N_s exact population contrasts (sample uncertainty can be included as joint boxes)",
+      "alpha_s in [a_s,A_s], beta_s in [b_s,B_s], a_s>B_s, |e_s|<=R_s; rectangular independent calibration sets; signed unrestricted g_s,q_s",
+      "normalization of target coefficients to +1 in each state must preserve same scale/units; cross-state physiological comparability is not assumed without validation"
+    ],
+    "derivation": "g_s=(alpha_s Y_s-N_s+e_s)/(alpha_s-beta_s). With positive denominator, for any fixed other coordinates the linear-fractional expression is monotone or constant in one coordinate. Extrema therefore occur at the eight box vertices. Continuous image of connected box is the entire interval [L_s,U_s]; any feasible g is realized by q_s=Y_s-g_s. Independent state boxes give sharp difference [L_H-U_L,U_H-L_L]; certify positive ordering iff L_H>U_L. Joint constraints may tighten but never widen this outer interval. If alpha-beta can vanish, denominator may yield unbounded gain or nonidentification; do not use vertex rule across singularity.",
+    "counterexample": {
+      "observations": "Y_L=Y_H=1,N_L=.6,N_H=.4",
+      "pooled": "alpha=1,beta=0,e=0 => g_L=.4,g_H=.6, difference +.2",
+      "drift": "L:alpha=1,beta=.5; H:alpha=.5,beta=0; e=0 => g_L=.8,g_H=.2, difference -.6",
+      "conclusion": "All alpha>beta in both models. State-dependent proxy drift reverses ordering with identical observations."
+    },
+    "falsification": "Preregister state-specific calibration and simultaneous subject-level uncertainty sets (e.g. familywise Bonferroni or validated cluster bootstrap); evaluate on held-out sessions, compare interval sign, report overlap/weak separation as nonidentification. Reject measurement model if independent validation violates bounds or target scaling changes; failure to certify is not zero effect. Randomized instructions identify assignment effect, not isolated conscious mechanism absent exclusion.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function bounds(y,n,a0,a1,b0,b1,R){\n let v=[];for(const a of [a0,a1])for(const b of [b0,b1])for(const r of [-R,R])v.push([a*y-n+r,a-b]);\n v.sort((p,q)=>p[0]*q[1]-q[0]*p[1]);return [v[0],v[v.length-1]];\n}\nfunction cmp(p,q){return p[0]*q[1]-q[0]*p[1]}\nlet cases=0,violations=0,obs=new Map();\nfor(let g=-3;g<=3;g++)for(let q=-3;q<=3;q++)for(let a=2;a<=4;a++)for(let b=0;b<=1;b++)for(let r=-1;r<=1;r++){\n let y=g+q,n=b*g+a*q+r,B=bounds(y,n,2,4,0,1,1);\n cases++;if(cmp([g,1],B[0])<0||cmp([g,1],B[1])>0)violations++;\n let key=y+','+n;if(!obs.has(key))obs.set(key,{y,n,B,gs:new Set()});obs.get(key).gs.add(g);\n}\nlet pairs=0,cert=0,falsecert=0,naive=0,naivePossibleWrong=0;\nfor(const L of obs.values())for(const H of obs.values()){\n pairs++;let ok=cmp(H.B[0],L.B[1])>0;\n let wrong=Math.min(...H.gs)<=Math.max(...L.gs);\n if(ok){cert++;if(wrong)falsecert++}\n if(4*(H.y-L.y)-(H.n-L.n)>0){naive++;if(wrong)naivePossibleWrong++}\n}\nreturn {cases,violations,distinct_observations:obs.size,pairs,positive_certificates:cert,false_certificates:falsecert,naive_positive:naive,naive_positive_with_admissible_discrete_nonpositive_gain:naivePossibleWrong,turner_REM_minus_NREM_correlation_extrema:0.24-(-0.56),lloyd_pupil_analysis_exclusion_fraction:4/74};",
+      "output": {
+        "cases": 882,
+        "violations": 0,
+        "distinct_observations": 219,
+        "pairs": 47961,
+        "positive_certificates": 8364,
+        "false_certificates": 0,
+        "naive_positive": 23246,
+        "naive_positive_with_admissible_discrete_nonpositive_gain": 8055,
+        "turner_REM_minus_NREM_correlation_extrema": 0.8,
+        "lloyd_pupil_analysis_exclusion_fraction": 0.05405405405405406
+      },
+      "scope": "exact integer rational comparisons for finite grid; a,b,r,n are scaled by four; 47,961 ordered observation pairs, not independent biological trials. Two aggregate descriptive calculations from published values; no paired confidence intervals or raw data."
+    }
+  },
+  "control_axes": {
+    "measurability": "supported for listed proxies in sampled settings, not selective latent readout",
+    "modulation": "animal state-associated modulation; no new voluntary physiological modulation",
+    "causal_effect": "LC stimulation in mouse supports pathway effect on pupil; not conscious control",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established; evidence for state and species dependence"
+  },
+  "red_team": [
+    "correlations are not causal loadings; Turner extrema at different lags are not same-lag slopes",
+    "human BOLD and peripheral measures are indirect; movement and shared arousal can induce correlations",
+    "small animal cohorts, nested measurements, unverified n for some reports, no human control replication",
+    "no multiple-comparison or publication bias quantification; no raw data analysis",
+    "calibration bounds and latent-state separation not physiologically estimated; box independence idealized; no conditioning on post-command proxy",
+    "no clinical intervention or self-experiment; physiological studies require appropriate ethical supervision"
+  ],
+  "negative_null_findings": [
+    "A fixed positive pupil-HbT association fails across observed mouse sleep/awake states; no inference that causal gain reverses.",
+    "Meyer-Baese prefrontal voltage and vascular associations differ in sign; near-zero coherence above 1 Hz.",
+    "Already indexed Megemont: limited moment-to-moment LC prediction and session drift; not counted again.",
+    "No new evidence for independent, selective, bidirectional, persistent feedback-free voluntary physiological control."
+  ],
+  "next_frontier": "F07m",
+  "next_question": "Can state-specific calibration be made less fragile by jointly measuring temporal transfer kernels and using independently validated frequency-band constraints, and does target gain ranking remain identifiable when state mixing and lag uncertainty occur together?",
+  "decisions": [
+    "Used state-specific scalar contrast boxes and exact vertex bounds before literature synthesis; selected neuromodulatory and neurovascular proxy studies to challenge invariance; no inferred unique sample n where not verified.",
+    "Run identifier and nominal slot follow prior checkpoint sequence; directory and exact path checked before append."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main": false,
+    "merge": false,
+    "release": false
+  }
+}
