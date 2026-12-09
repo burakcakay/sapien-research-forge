@@ -1,0 +1,343 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-133",
+  "scheduled_slot_utc": "2026-12-09T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-132",
+    "path": "BKM/runs/20261209T151121Z-BKM-132.json",
+    "commit": "e409bc821b834430cabecde0f0111887e292a81a",
+    "checkpoint_blob": "d0f406b307c8c0072db8bf29260f1db89268cd64"
+  },
+  "frontier": "F07q",
+  "source_ledger": [
+    {
+      "citation": "Neagu et al., Trends Hear",
+      "date": "2023-02-22",
+      "doi": "10.1177/23312165231153288",
+      "pmid": null,
+      "pmcid": "PMC9947699",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9947699/",
+      "access": "full text methods and results, tables 3 and 4",
+      "type": "repeated-measures human study",
+      "organism": "human",
+      "n_enrolled": 35,
+      "n": 31,
+      "n_third_visit": 11,
+      "control": "within-person repeated visits, five signal-to-noise conditions",
+      "measurement": "peak and mean pupil dilation; absolute-agreement ICC",
+      "units": "ICC dimensionless; SNR dB",
+      "effects": {
+        "baseline_corrected_all_snr_ICC": {
+          "PPD": 0.65,
+          "MPD": 0.73
+        },
+        "baseline_range_all_snr_ICC": {
+          "PPD": 0.88,
+          "MPD": 0.9
+        },
+        "baseline_range_per_snr_ICC_PPD_MPD": [
+          0.98,
+          0.98,
+          0.98,
+          0.98,
+          0.99
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "shared range fit across all visits, not held-out prediction",
+        "fatigue, lighting, arousal, task familiarity",
+        "same sentences/condition order across visits",
+        "attrition"
+      ],
+      "finding": "Joint normalization changes reported reliability. It is retrospective, not proof of prospective calibration value."
+    },
+    {
+      "citation": "Yoon et al., J Refract Surg",
+      "date": "2007-03",
+      "doi": "10.3928/1081-597X-20070301-09",
+      "pmid": "17385292",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17385292/",
+      "access": "indexed abstract",
+      "type": "repeated-measures agreement human study",
+      "organism": "human",
+      "n": 69,
+      "control": "two examiners, same examiner after 1 and 24 hours; mesopic/scotopic conditions",
+      "measurement": "pupil diameter difference >0.5 mm",
+      "units": "mm, reported probability",
+      "effects": {
+        "within_0_5mm_between_examiners": [
+          0.99,
+          0.97
+        ],
+        "greater_0_5mm_1h": [
+          0.15,
+          0.09
+        ],
+        "greater_0_5mm_24h": [
+          0.31,
+          0.21
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "natural physiological variation",
+        "time, illumination",
+        "manual measurement and examiner effects"
+      ],
+      "finding": "High interobserver agreement does not imply stability across time."
+    },
+    {
+      "citation": "Stribos et al., Behav Res Methods",
+      "date": "2026-03-30",
+      "doi": "10.3758/s13428-026-02980-8",
+      "pmid": "41912993",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035544/",
+      "access": "full text methods; abstract effect estimate",
+      "type": "within-person measurement-method comparison, two experiments same subjects",
+      "organism": "human",
+      "n": 5,
+      "control": "uncorrected versus corrected pupil recording, two tracker setups",
+      "measurement": "estimated pupil foreshortening error after one saccade",
+      "units": "relative reduction, percent",
+      "effects": {
+        "estimated_reduction_percent": [
+          71,
+          81
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "three participants were authors",
+        "not preregistered",
+        "saccades can change true pupil size",
+        "same participants in both experiments"
+      ],
+      "data": "https://osf.io/nu75x",
+      "code": "https://github.com/koertstribos/snipandstitch",
+      "finding": "Geometry-dependent artifacts can be reduced; correction can remove true physiology, and no general individual-control inference follows."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 3,
+    "new_pmids": 2,
+    "distinct_reports": 3,
+    "independent_intervention_replications": 0,
+    "primary_human_reports": 3,
+    "negative": "Neagu normalization fitted across all visits; not independent session prediction. Yoon reports substantial 24h variation. Stribos corrections may remove true physiological change."
+  },
+  "data_access": {
+    "priority": "https://osf.io/gj7xa/",
+    "attempts": [
+      "web OSF API inaccessible",
+      "container requests DNS resolution failed"
+    ],
+    "alternative": "Neagu public full-text aggregate tables; no participant-level repeated-session data retrieved; Stribos OSF identified only",
+    "raw_human_analysis": false,
+    "processed_subject_level_analysis": false,
+    "aggregate_summary_audit": true,
+    "independent_session_holdout": false,
+    "prior_art_excluded": [
+      {
+        "doi": "10.3758/s13428-015-0588-x",
+        "reason": "already in ledger"
+      },
+      {
+        "doi": "10.1038/s41598-026-46731-3",
+        "reason": "already in ledger"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "arousal_and_context"
+      },
+      {
+        "id": "x",
+        "type": "true_pupil_state"
+      },
+      {
+        "id": "b",
+        "type": "subject_specific_geometry_artifact"
+      },
+      {
+        "id": "a",
+        "type": "sensor_geometry_loading"
+      },
+      {
+        "id": "y",
+        "type": "recorded_pupil"
+      },
+      {
+        "id": "n",
+        "type": "shared_normalization"
+      },
+      {
+        "id": "z",
+        "type": "normalized_output"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "hypothesis, not identified",
+        "conditions": "task and subject"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "model only",
+        "conditions": "feedback learning"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "variable",
+        "evidence": "Neagu and Yoon, observational/context",
+        "conditions": "session"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+",
+        "evidence": "measurement model",
+        "conditions": "positive calibrated gain"
+      },
+      {
+        "from": "b",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "Stribos 2026; prior Hayes 2016",
+        "conditions": "geometry loading a"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "Stribos 2026",
+        "conditions": "camera and eye angle"
+      },
+      {
+        "from": "y",
+        "to": "n",
+        "sign": "variable",
+        "evidence": "Neagu methods",
+        "conditions": "all visits if retrospective normalization"
+      },
+      {
+        "from": "n",
+        "to": "z",
+        "sign": "variable",
+        "evidence": "mathematical counterexample",
+        "conditions": "shared transform"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "sign": "+",
+        "evidence": "definition",
+        "conditions": "positive scale"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(true pupil dynamics, arousal, learned controller state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); no fitted biological dynamics",
+    "measurement": "y=H_c(x)+a_c b+epsilon; after independent unit-gain calibration and task contrast D_c=g+a_c b+e_c",
+    "inputs": {
+      "u": "voluntary intent/behavior",
+      "v": "external feedback",
+      "w": "disturbances, illumination, arousal"
+    },
+    "scope": "linear contrast approximation, not universal eye model"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0134",
+    "status": "analytical conditional result and exact integer synthetic audit; standard linear inverse problem, no novelty priority claim",
+    "assumptions": [
+      "two geometries observe the same true task contrast g in common calibrated units",
+      "one stable nuisance amplitude b with |b|<=B",
+      "known nominal loadings a1!=a2 and independent absolute loading errors <=d1,d2",
+      "bounded measurement errors |e_i|<=E_i",
+      "same task state or randomized matched sessions; no post-outcome selection"
+    ],
+    "derivation": "D_i=g+(a_i+delta_i)b+e_i. Multiply D1 by a2 and D2 by a1, subtract and divide by a2-a1. ghat=(a2 D1-a1 D2)/(a2-a1). |ghat-g| <= [|a2|(E1+B d1)+|a1|(E2+B d2)]/|a2-a1|. Sharp over rectangular error bounds with signed b and errors. If a1=a2 nonzero, g and b not separately identified; if both zero, g directly observed. Multiple unmodeled nuisances or state drift invalidate the bound.",
+    "normalization_counterexample": "True target contrast is identically zero. Independent session-specific reference extrema (-a,b),(-c,d) with a,b,c,d independently uniform {1,2}. Joint normalization of zero uses max(a,c)/(max(a,c)+max(b,d)) in both sessions, producing correlation 1 solely through preprocessing. Even freezing first-session transform gives correlation 1 here because the shared transform carries an individual offset. Independent transforms give correlation 0. A fixed reference/common physical output scale and an independent outcome are required; frozen preprocessing prevents future leakage but alone cannot prove physiological validity.",
+    "test_criterion": "Use subject/session holdout; fit all transforms and loading intervals on calibration only. Verify signed geometry changes on independent calibration and residual coverage; compare physical-unit contrast error against group-mean/no-calibration and standard correction under equal cost; abstain when interval includes zero.",
+    "falsification": "A calibrated held-out residual outside error envelope falsifies the stated model/budgets, not the possibility of all control. State-dependent g or extra latent nuisance breaks common-contrast assumption.",
+    "code": "function audit(){\n let n=0,viol=0,maxSlackUsed=0,rawWrong=0,certWrong=0,cert=0;\n // Integer units: actual gains a_i=(A_i+d_i)/4, |d_i|<=1; |b|<=2; |noise_i|<=1/4. Y_i*4=4*g+(A_i+d_i)*b+e_i.\n for(let A=-4;A<=4;A++)for(let C=A+1;C<=4;C++)for(let g=-2;g<=2;g++)for(let b=-2;b<=2;b++)for(let da=-1;da<=1;da++)for(let dc=-1;dc<=1;dc++)for(let e=-1;e<=1;e++)for(let f=-1;f<=1;f++){\n  const y=4*g+(A+da)*b+e,z=4*g+(C+dc)*b+f;\n  const num=C*y-A*z,den=4*(C-A),bound=3*(Math.abs(C)+Math.abs(A));\n  const err=Math.abs(num-den*g);n++;if(err>bound)viol++;maxSlackUsed=Math.max(maxSlackUsed,err/bound);\n  if(y>0&&g<=0)rawWrong++;if(num>bound){cert++;if(g<=0)certWrong++}\n }\n // Null biological target, independent random reference extrema in each session; joint extrema normalization leaks common person-specific transform.\n const shared=[],frozen=[],separate=[];\n for(let a=1;a<=2;a++)for(let b=1;b<=2;b++)for(let c=1;c<=2;c++)for(let d=1;d<=2;d++){\n   const lo=Math.max(a,c),hi=Math.max(b,d),v=lo/(lo+hi);\n   shared.push([v,v]);frozen.push([a/(a+b),a/(a+b)]);separate.push([a/(a+b),c/(c+d)]);\n }\n function corr(p){let x=p.reduce((s,a)=>s+a[0],0)/p.length,y=p.reduce((s,a)=>s+a[1],0)/p.length;let xx=0,yy=0,xy=0;for(const [a,b] of p){xx+=(a-x)**2;yy+=(b-y)**2;xy+=(a-x)*(b-y)}return xy/Math.sqrt(xx*yy)}\n return {grid:{n,viol,maxSlackUsed,rawWrong,cert,certWrong},normalization_null:{n:shared.length,shared_correlation:corr(shared),frozen_correlation:corr(frozen),independent_correlation:corr(separate)},published_summary_audit:{PPD_ICC_difference:0.88-0.65,MPD_ICC_difference:0.90-0.73,mesopic_24h_minus_1h:0.31-0.15,scotopic_24h_minus_1h:0.21-0.09}}\n}\nconsole.log(JSON.stringify(audit()));",
+    "output": {
+      "grid": {
+        "n": 72900,
+        "viol": 0,
+        "maxSlackUsed": 1,
+        "rawWrong": 8532,
+        "cert": 19250,
+        "certWrong": 0
+      },
+      "normalization_null": {
+        "n": 16,
+        "shared_correlation": 1,
+        "frozen_correlation": 1,
+        "independent_correlation": 1.5612511283791292e-17
+      },
+      "published_summary_audit": {
+        "PPD_ICC_difference": 0.22999999999999998,
+        "MPD_ICC_difference": 0.17000000000000004,
+        "mesopic_24h_minus_1h": 0.16,
+        "scotopic_24h_minus_1h": 0.12
+      }
+    }
+  },
+  "control_axes": {
+    "observability": "pupil measurement yes; unique physiological component only conditional",
+    "modulation": "context and task related, not new voluntary control",
+    "causal_effect": "measurement geometry changes observed output; voluntary causal gain unestablished",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not established",
+    "generalization": "not established; independent session prediction unavailable"
+  },
+  "red_team": [
+    "ICC is not predictive accuracy nor validity; shared normalization is legitimate for descriptive agreement but cannot be used as prospective evidence",
+    "counterexample is synthetic and not a diagnosis of bias in published estimates",
+    "same-session geometry changes may alter actual physiology",
+    "calibration loading rank, common units, independent reference and error budgets need verification",
+    "small convenience sample and publication bias unquantified",
+    "no new individual data, confidence intervals not extracted; no clinical advice or self-experiment protocol"
+  ],
+  "negative_null_findings": [
+    "no independent session data downloaded",
+    "no new validated voluntary-control access",
+    "no actual physical cost measurement",
+    "no superiority over group mean established"
+  ],
+  "next_frontier": "F07r",
+  "next_question": "Can independently calibrated measurement geometries or modalities with different known nuisance loadings yield a prospectively validated physiological task contrast after all preprocessing is frozen, with session-level joint residual coverage and actual calibration cost? Prioritize public raw repeated-session data, independent reference/phantom and cross-geometry calibration; do not mistake retrospective normalized ICC or normalized-coordinate prediction for physiology.",
+  "decisions": [
+    "chose measurement geometry and preprocessing audit after OSF failure",
+    "used exact integer test plus published aggregate arithmetic; no claim of real-data benchmark"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "only_paths": [
+      "BKM/runs/20261209T161121Z-BKM-133.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
