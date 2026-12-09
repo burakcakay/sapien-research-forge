@@ -1,0 +1,385 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-118",
+  "scheduled_slot_utc": "2026-12-09T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261209T001121Z-BKM-117.json",
+    "commit": "b02dae062753887e6cd3a5bf4a8b0d35bb356a5e",
+    "checkpoint_blob": "4d2178e967bdb3bc874aafa9a9954197a84f5ae0"
+  },
+  "frontier": "F07b",
+  "source_ledger": [
+    {
+      "author": "Zębrowski et al.",
+      "date": "2026-08-24",
+      "doi": "10.1093/cercor/bhag117",
+      "pmid": "42636474",
+      "url": "https://academic.oup.com/cercor/article/36/8/bhag117/8769750",
+      "access": "indexed methods/results and abstract; direct HTML blocked",
+      "type": "controlled human visual tasks with observational prestimulus predictor; pooled analysis",
+      "population": "human",
+      "n": 255,
+      "n_sessions": 471,
+      "comparator": "within task, trialwise prestimulus spectral power and objective vs subjective responses",
+      "measurement": "EEG alpha power 7–14 Hz, identification accuracy and perceptual awareness scale",
+      "effect_size": null,
+      "units": null,
+      "uncertainty": null,
+      "findings": "Lower prestimulus power predicts identification in several paradigms, but object recognition in experiment 4 has no detected association with either outcome. Participant overlap across sessions; four paradigms not four independent cohorts.",
+      "confounders": [
+        "state not randomized",
+        "attention/arousal",
+        "repeated participants",
+        "task dependence"
+      ],
+      "data_url": "https://osf.io/54zqj/"
+    },
+    {
+      "author": "Parajuli et al.",
+      "date": "2023-09-11",
+      "doi": "10.1038/s41467-023-41406-3",
+      "pmid": "37696880",
+      "url": "https://www.nature.com/articles/s41467-023-41406-3",
+      "access": "indexed methods/results and abstract; direct HTML blocked",
+      "type": "within-subject human intracranial observational state analysis",
+      "population": "human intracranial research participants",
+      "n": 4,
+      "comparator": "high vs low prestimulus power ratio, detection vs discrimination",
+      "measurement": "intracranial field potentials, performance, Fisher LDA for trial correctness",
+      "effect_size": {
+        "detection_decoder_accuracy": 67.38,
+        "discrimination_decoder_accuracy": 61.42,
+        "desynchronized_evoked_difference": 0.21,
+        "synchronized_evoked_difference": -0.09
+      },
+      "units": {
+        "accuracy": "percent",
+        "evoked_difference": "dB"
+      },
+      "uncertainty": {
+        "detection_SEM_pp": 6.39,
+        "discrimination_SEM_pp": 4.7,
+        "detection_bootstrap_p": 0.003,
+        "discrimination_bootstrap_p": 0.007,
+        "evoked_difference_SEM_dB": 0.02,
+        "evoked_comparison_p": 0.02
+      },
+      "findings": "State association reverses with task; correctness classifier is not a classifier of latent physiological mode.",
+      "confounders": [
+        "small cohort",
+        "indirect population measure",
+        "volume conduction",
+        "state not randomized",
+        "task"
+      ],
+      "data_url": "https://zenodo.org/record/8241829",
+      "raw_data_public": false
+    },
+    {
+      "author": "Benwell et al.",
+      "date": "2017-12-12",
+      "doi": "10.1523/ENEURO.0182-17.2017",
+      "pmid": "29255794",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5732016/",
+      "access": "indexed methods and abstract; direct HTML blocked",
+      "type": "within-subject human EEG psychophysics",
+      "population": "human",
+      "n": null,
+      "n_recruited": 14,
+      "comparator": "forced choice discrimination versus awareness ratings across spontaneous EEG fluctuations",
+      "measurement": "prestimulus power 3–28 Hz and phase; visual discrimination accuracy and awareness ratings",
+      "effect_size": null,
+      "units": null,
+      "uncertainty": null,
+      "findings": "Power predicted awareness ratings but not discrimination accuracy; no phase association detected for either outcome.",
+      "confounders": [
+        "small sample",
+        "subjective report criteria",
+        "state not randomized",
+        "null does not establish equivalence"
+      ]
+    },
+    {
+      "author": "Hoxha et al.",
+      "date": "2026-05-01",
+      "issue_date": "2026-08-13",
+      "doi": "10.1016/j.neuropsychologia.2026.109486",
+      "pmid": "42070681",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42070681/",
+      "access": "PubMed abstract and Zenodo dataset metadata",
+      "type": "human EEG anticipatory cue experiment",
+      "population": "human",
+      "n": null,
+      "comparator": "informative cue versus uncued trials, auditory vs visual stimuli",
+      "measurement": "single-trial EEG classification and diffusion decision model",
+      "effect_size": null,
+      "units": null,
+      "uncertainty": null,
+      "findings": "Authors report decoding modality-specific anticipation and relation to decision strategy, including uncued trials; latent-state confusion matrix unavailable.",
+      "confounders": [
+        "decoder target not actual latent physiology",
+        "cue and attention",
+        "model dependence"
+      ],
+      "data_url": "https://zenodo.org/records/19595833",
+      "data_doi": "10.5281/zenodo.19595833",
+      "dataset_bytes_display": "9.9 GB",
+      "code_url": "https://github.com/IsabHox/AnticipatoryModality"
+    },
+    {
+      "author": "Kayser et al.",
+      "date": "2016-04-11",
+      "doi": "10.1073/pnas.1524087113",
+      "pmid": "27071110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27071110/",
+      "access": "PubMed abstract and indexed article excerpt",
+      "type": "within-subject human auditory EEG experiment",
+      "population": "human",
+      "n": null,
+      "comparator": "two acoustic discrimination tasks, auditory vs later frontoparietal components",
+      "measurement": "single-trial EEG decoding, power, phase, choice",
+      "effect_size": null,
+      "units": null,
+      "uncertainty": null,
+      "findings": "Early auditory power associated with sensory encoding; later frontoparietal phase associated with choice without sensory evidence in model. No direct auditory phase influence on choice reported.",
+      "confounders": [
+        "source/component separation",
+        "task-specific bands",
+        "observational state",
+        "model dependence"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 5,
+    "unique_pmids": 5,
+    "distinct_reports": 5,
+    "distinct_confirmed_primary_cohorts": null,
+    "independent_intervention_replications": 0,
+    "summary": "Prestimulus predictors show task-specific association, not calibrated latent-state labels; objective performance results conflict across tasks."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed excerpts",
+      "Nature indexed excerpts",
+      "OUP indexed excerpts",
+      "Zenodo metadata",
+      "OSCR indexed OSF metadata"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "notes": "Raw Hoxha EEG archive 9.9 GB identified but not downloaded; Parajuli raw data not public; OSF derivatives link identified but not processed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "latent_prestate Z",
+      "prestate_proxy R",
+      "randomized_sensory_probe a",
+      "biological_state x",
+      "neural_readout Y",
+      "task T",
+      "arousal w",
+      "report"
+    ],
+    "edges": [
+      {
+        "from": "latent_prestate Z",
+        "to": "prestate_proxy R",
+        "sign": "unknown",
+        "evidence": [
+          "10.1038/s41467-023-41406-3",
+          "10.1016/j.neuropsychologia.2026.109486"
+        ],
+        "conditions": "proxy not gold-standard label"
+      },
+      {
+        "from": "latent_prestate Z",
+        "to": "neural_readout Y",
+        "sign": "task-dependent",
+        "evidence": [
+          "10.1038/s41467-023-41406-3",
+          "10.1073/pnas.1524087113"
+        ],
+        "conditions": "association, not identified causal edge"
+      },
+      {
+        "from": "randomized_sensory_probe a",
+        "to": "biological_state x",
+        "sign": "model-dependent",
+        "evidence": [],
+        "conditions": "hypothesized controlled input"
+      },
+      {
+        "from": "biological_state x",
+        "to": "neural_readout Y",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "calibration required"
+      },
+      {
+        "from": "arousal w",
+        "to": "prestate_proxy R",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "potential confounder"
+      },
+      {
+        "from": "arousal w",
+        "to": "report",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "potential confounder"
+      },
+      {
+        "from": "task T",
+        "to": "report",
+        "sign": "task-dependent",
+        "evidence": [
+          "10.1093/cercor/bhag117",
+          "10.1523/ENEURO.0182-17.2017"
+        ],
+        "conditions": "different tasks and outcome definitions"
+      }
+    ]
+  },
+  "model": {
+    "state": "x in R^d, Z latent initial mode; R pre-input proxy",
+    "dynamics": "dx/dt=F_Z(x,u,v,a,w;theta), u voluntary input, v external feedback, a external randomized sensory probe, w disturbances",
+    "measurement": "Y=H_Z(x)+epsilon, R=G(Z,w0)+xi; future input fixed; no bypass; conditional endpoint derivative J_Z",
+    "assumptions": "probe randomized independently conditional on pre-input stratum; no post-treatment conditioning; same mode-specific maps in strata"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0119",
+    "status": "conditional analytic bounds and countermodel; known matrix mixing/inversion and singular value perturbation applied to BKM; no originality claim",
+    "assumptions": [
+      "binary fixed latent modes A,B with Jacobians J_A,J_B, each rank <=d under null",
+      "within each stratum, mixing weights independent of randomized probe; no direct proxy-to-output effects except through modes",
+      "for symmetric mixing, P(B|R=A)=P(A|R=B)=e<1/2, calibrated against independent ground truth, not correctness prediction",
+      "each observed matrix operator-norm error <=eta, including finite difference and reference residual"
+    ],
+    "derivation": "M_A=(1-e)J_A+e J_B; M_B=e J_A+(1-e)J_B. With calibrated e, J_A=((1-e)M_A-e M_B)/(1-2e), similarly J_B. Error <=eta/(1-2e), sharp for opposite perturbations. If estimate ehat differs by <=rho, then recovered J_A-J_A=(e-ehat)(J_B-J_A)/(1-2ehat)+weighted matrix errors, so bound (eta+rho*D)/(1-2ehat) for independently bounded D>=||J_B-J_A||. Weyl: sigma_(d+1)(J_Ahat)>bound excludes rank<=d for that mode. Without inversion, if contamination <=e and ||J_B||<=M, sigma_(d+1)(M_Ahat)<=e M+eta because (1-e)J_A rank<=d. For >2 modes use sum of contamination norms. These are sufficient not necessary certificates. If e=1/2 inversion impossible.",
+    "counterexamples": [
+      "A=diag(1,0), B=diag(0,1) gives M_A=diag(1-e,e), full rank for any 0<e<1; unconditioned mean rank misleading.",
+      "All conditional joint-probe means can be reproduced by deterministic vector map: mode A Y=(a1+.2*a1*a2,0), mode B Y=(0,a2-.1*a1*a2); conditional mean with weight p equals deterministic 2D map for all a. Mean holdout alone cannot disambiguate.",
+      "High accuracy for predicting report or correctness does not bound posterior contamination of a latent mode: proxy may perfectly predict report via separate variable while independent of Z."
+    ],
+    "falsification": "Independently validate posterior label confusion with uncertainty, ensure same latent modes across strata and no post-input leakage; verify heldout joint means and calibrated covariance or within-trial repeatability. Reject rank null only with simultaneous norm error bound. Reject two-mode common-map mixture if conditional Jacobians from >=3 strata depart from an affine line beyond independently bounded errors; does not reject arbitrary mode mixtures.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function experiment(){\n const rows=[]; let maxError=0,maxBoundViolation=0,checks=0;\n for(const e of [0,.02,.05,.1,.2,.35,.45,.49]){\n  const a=1-e,b=e,d=1-2*e,eta=.002;\n  const recovered=[((1-e)*a-e*b)/d,((1-e)*b-e*a)/d];\n  maxError=Math.max(maxError,Math.abs(recovered[0]-1),Math.abs(recovered[1]));\n  // errors E0=diag(0,+eta), E1=diag(0,-eta), attain the worst-case bound\n  const perturbed=((1-e)*(b+eta)-e*(a-eta))/d;\n  rows.push({e,observed_sigma2:e,recovered_sigma2:Math.abs(recovered[1]),error_amplification:1/d,eta_recovered:eta/d,actual_perturbed_error:Math.abs(perturbed)});\n  for(const offset of [-.015,-.005,0,.005,.015]){\n   const est=e+offset;if(est<0||est>=.5)continue;\n   for(const q0 of [-eta,0,eta])for(const q1 of [-eta,0,eta]){\n    const s=((1-est)*(b+q0)-est*(a+q1))/(1-2*est);\n    const bound=(Math.abs(e-est)+eta)/(1-2*est); // diagonal example, ||B-A||=1\n    maxBoundViolation=Math.max(maxBoundViolation,Math.abs(s)-bound);checks++;\n   }\n  }\n }\n // All joint-probe means of two scalar modes and a deterministic 2D conditional mean coincide.\n let maxMeanDifference=0,jointChecks=0;\n for(const p of [.1,.3,.5,.7,.9])for(let i=-5;i<=5;i++)for(let j=-5;j<=5;j++){\n  const x=i/5,y=j/5,fa=x+.2*x*y,fb=y-.1*x*y;\n  const mixture=[p*fa+(1-p)*0,p*0+(1-p)*fb];\n  const deterministic=[p*fa,(1-p)*fb];\n  maxMeanDifference=Math.max(maxMeanDifference,...mixture.map((v,k)=>Math.abs(v-deterministic[k])));jointChecks++;\n }\n return {rows,maxError,maxBoundViolation,checks,jointChecks,maxMeanDifference};\n}",
+      "output": {
+        "rows": [
+          {
+            "e": 0,
+            "observed_sigma2": 0,
+            "recovered_sigma2": 0,
+            "error_amplification": 1,
+            "eta_recovered": 0.002,
+            "actual_perturbed_error": 0.002
+          },
+          {
+            "e": 0.02,
+            "observed_sigma2": 0.02,
+            "recovered_sigma2": 0,
+            "error_amplification": 1.0416666666666667,
+            "eta_recovered": 0.0020833333333333333,
+            "actual_perturbed_error": 0.0020833333333333316
+          },
+          {
+            "e": 0.05,
+            "observed_sigma2": 0.05,
+            "recovered_sigma2": 0,
+            "error_amplification": 1.1111111111111112,
+            "eta_recovered": 0.0022222222222222222,
+            "actual_perturbed_error": 0.002222222222222224
+          },
+          {
+            "e": 0.1,
+            "observed_sigma2": 0.1,
+            "recovered_sigma2": 0,
+            "error_amplification": 1.25,
+            "eta_recovered": 0.0025,
+            "actual_perturbed_error": 0.0025000000000000022
+          },
+          {
+            "e": 0.2,
+            "observed_sigma2": 0.2,
+            "recovered_sigma2": 0,
+            "error_amplification": 1.6666666666666667,
+            "eta_recovered": 0.0033333333333333335,
+            "actual_perturbed_error": 0.0033333333333333366
+          },
+          {
+            "e": 0.35,
+            "observed_sigma2": 0.35,
+            "recovered_sigma2": 0,
+            "error_amplification": 3.333333333333333,
+            "eta_recovered": 0.006666666666666666,
+            "actual_perturbed_error": 0.006666666666666671
+          },
+          {
+            "e": 0.45,
+            "observed_sigma2": 0.45,
+            "recovered_sigma2": 0,
+            "error_amplification": 10.000000000000002,
+            "eta_recovered": 0.020000000000000004,
+            "actual_perturbed_error": 0.02000000000000002
+          },
+          {
+            "e": 0.49,
+            "observed_sigma2": 0.49,
+            "recovered_sigma2": 0,
+            "error_amplification": 49.99999999999996,
+            "eta_recovered": 0.09999999999999991,
+            "actual_perturbed_error": 0.09999999999999862
+          }
+        ],
+        "maxError": 6.661338147750939e-16,
+        "maxBoundViolation": 9.43689570931383e-16,
+        "checks": 333,
+        "jointChecks": 605,
+        "maxMeanDifference": 0
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "proxy predictive associations; actual latent labels uncalibrated",
+    "modulation": "task-specific spontaneous modulation, not learned voluntary modulation",
+    "causal_effect": "randomized sensory task only; causal latent state effect not isolated",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "some across cues/paradigms, not control transfer"
+  },
+  "red_team": [
+    "Pooled sessions not independent people",
+    "small intracranial n=4; accuracy predicts correctness not mode purity",
+    "heterogeneous effects and nulls, no publication bias estimate",
+    "posterior contamination differs from marginal classification error; symmetric two-mode mixing is a restrictive model",
+    "common arousal, signal leakage, response criterion and latent noise can create proxy associations",
+    "no human intervention, no safety or root-access claim; simulated units only"
+  ],
+  "negative_null_findings": [
+    "Benwell objective accuracy and phase null; Zębrowski experiment 4 object task null; neither proves equivalence",
+    "No new voluntary selective/bidirectional retention evidence",
+    "No raw human or neural reanalysis, no physiologically calibrated eta,rho,D,e",
+    "Held-out conditional mean alone cannot separate scalar switching from deterministic vector state"
+  ],
+  "next_frontier": "F07c",
+  "next_question": "Can independently calibrated repeated readouts of joint probes, with state-label error bounds and controlled process/measurement covariance, reject a two-mode scalar mixture rather than merely fit its conditional mean?",
+  "decisions": [
+    "Selected two-mode posterior contamination analysis and exact symmetric inversion as tractable extension of F07b",
+    "Used published aggregate results and synthetic calculations; did not infer mode purity from outcome classifier accuracy"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_write": false,
+    "merge": false,
+    "release": false
+  }
+}
