@@ -1,0 +1,318 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-137",
+  "scheduled_slot_utc": "2026-12-09T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-136",
+    "last_path": "BKM/runs/20261209T191121Z-BKM-136.json",
+    "last_commit": "9e9313470175224fb50f289acaed3bcc651e6e74",
+    "checkpoint_blob": "d78b910cabf641b3db7dcc7643a4f4717e70904c"
+  },
+  "frontier": "F07u",
+  "source_ledger": [
+    {
+      "citation": "Downey & Ferris, Sensors 2023",
+      "date": "2023-10-01",
+      "doi": "10.3390/s23198214",
+      "pmid": "37837044",
+      "url": "https://www.mdpi.com/1424-8220/23/19/8214",
+      "access": "full text publisher and PubMed",
+      "type": "physical phantom comparative benchmark",
+      "species": "nonliving electrical phantom",
+      "n_human": 0,
+      "n_phantom": 1,
+      "comparator": "uncleaned, ASR, Auto-CCA, adaptive filtering; brain-only condition",
+      "measurement": "data quality score based on R-squared and minimum source VAF retention ratio",
+      "unit": "percent score",
+      "effect": {
+        "all_artifact_raw": 15.7,
+        "iCanClean": 55.9,
+        "ASR": 27.6,
+        "autoCCA": 27.2,
+        "adaptive": 32.9,
+        "brain_only_raw": 57.2,
+        "brain_only_iCanClean": 59.1,
+        "brain_only_adaptive": 59.5
+      },
+      "uncertainty": null,
+      "confounders": [
+        "best parameters selected separately per condition from large sweep; no independent session comparison established",
+        "single phantom; not human neural control",
+        "score invariant to nonzero common scaling of all output channels in exact arithmetic; not absolute amplitude calibration",
+        "inventor patent interest declared"
+      ],
+      "data": "https://doi.org/10.18112/openneuro.ds004784.v1.0.4"
+    },
+    {
+      "citation": "Sweeney et al., IEEE Trans Inf Technol Biomed 2012",
+      "date": "2012-07-10",
+      "doi": "10.1109/TITB.2012.2207400",
+      "pmid": "22801522",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22801522/",
+      "access": "abstract; associated PhysioNet data documentation inspected",
+      "type": "empirical reference measurement methodology",
+      "species": "human",
+      "n_human": null,
+      "comparator": "nearby undisturbed transducer; motion-contaminated paired transducer; accelerometers",
+      "measurement": "EEG and fNIRS signal comparison",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "adjacent transducers measure similar but not necessarily identical signals",
+        "motion-free reference is approximate physiological truth",
+        "23 EEG trials and 9 fNIRS trials are not participant counts"
+      ],
+      "data": "https://doi.org/10.13026/C2988P"
+    },
+    {
+      "citation": "Yang et al., Scientific Data 2026",
+      "date": "2026-04-09",
+      "doi": "10.1038/s41597-026-07120-7",
+      "pmid": "41957382",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13223301/",
+      "access": "full text PMC; PubMed",
+      "type": "human dataset and classifier benchmark",
+      "species": "human",
+      "n_human": 30,
+      "comparator": "rest baseline vs artifact task; nested subject-grouped five outer/three inner folds",
+      "measurement": "artifact detection/classification accuracy and class precision recall F1",
+      "unit": "percent accuracy; F1 dimensionless",
+      "effect": {
+        "binary_accuracy": 95.4,
+        "multiclass_accuracy": 79.7,
+        "tongue_eyebrow_F1": 0.241
+      },
+      "uncertainty": {
+        "tongue_eyebrow_F1_fold_sd": 0.226,
+        "accuracy_CI": null
+      },
+      "confounders": [
+        "single-site young healthy cohort",
+        "artifact labels not artifact-free neural ground truth",
+        "shared EMG signatures",
+        "overlapping windows within participant, grouped split mitigates leakage"
+      ],
+      "data": "https://doi.org/10.18112/openneuro.ds006386.v1.0.1"
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 3,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "independent_volitional_control_replications": 0,
+    "primary_human_or_methodology_reports": 2,
+    "phantom_reports": 1
+  },
+  "data_access": {
+    "sources": [
+      "PubMed",
+      "PMC",
+      "MDPI",
+      "PhysioNet",
+      "NEMAR"
+    ],
+    "raw_human_analysis": false,
+    "raw_phantom_analysis": false,
+    "attempt": "Direct PhysioNet URL via Python failed with temporary DNS resolution error. Inspected dataset documentation, no waveforms retrieved.",
+    "targets": [
+      {
+        "url": "https://nemar.org/dataset/on004784",
+        "size": "10.8 GB",
+        "license": "CC0",
+        "note": "mirror of same OpenNeuro phantom dataset; not a separate study"
+      },
+      {
+        "url": "https://physionet.org/content/motion-artifact/1.0.0/",
+        "note": "23 EEG trials, 9 fNIRS trials; nearby reference plus accelerometer, 21.1 MB first EEG binary; not retrieved"
+      },
+      {
+        "url": "https://doi.org/10.18112/openneuro.ds006386.v1.0.1",
+        "note": "30 subjects with annotations; no clean neural ground truth"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "x",
+        "type": "latent_neural_state"
+      },
+      {
+        "id": "m",
+        "type": "artifact_state"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "y",
+        "type": "primary_sensor"
+      },
+      {
+        "id": "r",
+        "type": "reference_sensor"
+      },
+      {
+        "id": "z",
+        "type": "cleaned_output"
+      },
+      {
+        "id": "p",
+        "type": "known_phantom_probe"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis in this round",
+        "conditions": "task dependent"
+      },
+      {
+        "from": "u",
+        "to": "m",
+        "sign": "unknown",
+        "evidence": "task-linked movement plausible; Yang artifact tasks",
+        "conditions": "not necessarily independent"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "matrix",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "m",
+        "to": "y",
+        "sign": "matrix",
+        "evidence": "all three reports"
+      },
+      {
+        "from": "m",
+        "to": "r",
+        "sign": "matrix",
+        "evidence": "Sweeney and Downey"
+      },
+      {
+        "from": "x",
+        "to": "r",
+        "sign": "unknown",
+        "evidence": "possible leakage, not estimated"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "sign": "positive identity",
+        "evidence": "linear model"
+      },
+      {
+        "from": "r",
+        "to": "z",
+        "sign": "negative matrix W",
+        "evidence": "subtraction model"
+      },
+      {
+        "from": "p",
+        "to": "y",
+        "sign": "matrix",
+        "evidence": "Downey phantom only"
+      },
+      {
+        "from": "z",
+        "to": "v",
+        "sign": "unknown",
+        "evidence": "hypothetical closed loop"
+      }
+    ]
+  },
+  "model": {
+    "state": "x neural target, m motion nuisance",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); dm/dt=J(m,u,w;theta_m)",
+    "measurement": "y=H(x,m)+epsilon; local linear y=T x+A m+e; r=B x+C m+f",
+    "cleaning": "z=y-Wr; frozen W; z=(T-WB)x+(A-WC)m+e-Wf",
+    "normalization": "for preservation test use fixed calibrated coordinates and target I on d-dimensional target subspace; otherwise replace I by known desired transfer P"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0138",
+    "type": "conditional linear algebra result and counterexample; known operator norm and finite difference, no novelty priority claim",
+    "assumptions": [
+      "linear affine map z=Kx+h for fixed nuisance and frozen filter within a matched pair",
+      "known signed unit orthonormal probes e_j span target space",
+      "matched baseline h across each pair",
+      "each output perturbation norm <= eta",
+      "independent validation context drift ||K_test-K_cal||_2 <= rho",
+      "common calibrated output coordinates with target identity"
+    ],
+    "derivation": [
+      "(z(+e_j)-z(-e_j))/2 = K e_j for exact matched pair; mean equals h. With bounded observation errors, estimated column error <= eta by triangle inequality.",
+      "Let Ehat=Khat-I. Frobenius bound on estimation error gives ||Ktest-I||_2 <= ||Ehat||_2+sqrt(d)*eta+rho. For any target x, ||Ktest x-x|| <= bound*||x||. This concerns transfer distortion; nuisance offset needs separate absolute bound.",
+      "If probes span a proper subspace, choose unit q orthogonal to probe span, K=I-t*q*q^T: every probe passes yet q is erased at t=1.",
+      "Individual column tolerance does not guarantee joint tolerance: E=[[.2,.2],[0,0]] has both column norms .2 but spectral norm .2*sqrt(2).",
+      "For a 2x2 E=A/10, threshold .2 iff 4I-A^T A positive semidefinite: p<=4,q<=4,(4-p)(4-q)>=r^2, where p,q column squared norms and r dot product.",
+      "Correlation and regression VAF remain unchanged under nonzero uniform scaling of output with unconstrained refit; a near-zero scaled signal can keep score and lose absolute gain."
+    ],
+    "falsification": "Prespecify amplitude and residual tolerances, freeze W before holdout, measure independent probe directions and actual target errors; violation of bound falsifies calibration or model assumptions. Mismatched nuisance, nonlinear saturation and post-acquisition injection cannot validate physical sensor transfer.",
+    "cost": "2d signed probes plus separate nuisance/validation and acquisition costs. No measured equal-total-cost advantage; same 2 columns used for all synthetic checks.",
+    "code": "(function audit(){\nlet total=0,columnPass=0,spectralPass=0,falseColumn=0,frobeniusPass=0,frobeniusMiss=0;\nfor(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++)for(let c=-3;c<=3;c++)for(let d=-3;d<=3;d++){\n total++;let p=a*a+c*c,q=b*b+d*d,r=a*b+c*d;\n let col=p<=4&&q<=4, spec=col&&(4-p)*(4-q)>=r*r, frob=p+q<=4;\n columnPass+=+col;spectralPass+=+spec;falseColumn+=+(col&&!spec);frobeniusPass+=+frob;frobeniusMiss+=+(spec&&!frob);\n}\nlet pairChecks=0,pairFailures=0;\nfor(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++)for(let c=-3;c<=3;c++)for(let d=-3;d<=3;d++)for(let h=-2;h<=2;h++)for(let j=-2;j<=2;j++){\n const A=[[a,b],[c,d]],offset=[h,j];\n for(let k=0;k<2;k++){pairChecks++;let plus=offset.map((x,i)=>x+A[i][k]),minus=offset.map((x,i)=>x-A[i][k]);if(plus.some((x,i)=>x-minus[i]!==2*A[i][k]))pairFailures++;}\n}\nreturn {total,columnPass,spectralPass,falseColumn,frobeniusPass,frobeniusMiss,pairChecks,pairFailures,phantom_reported_score_gain_pp:55.9-15.7,phantom_gap_closed_fraction:(55.9-15.7)/(57.2-15.7),best_comparator_gap_pp:55.9-32.9};\n})()",
+    "execution": "JavaScript executed in current research round; exact small integer PSD and paired difference checks; reported-score arithmetic floating point",
+    "results": {
+      "total": 2401,
+      "columnPass": 169,
+      "spectralPass": 113,
+      "falseColumn": 56,
+      "frobeniusPass": 89,
+      "frobeniusMiss": 24,
+      "pairChecks": 120050,
+      "pairFailures": 0,
+      "phantom_reported_score_gain_pp": 40.2,
+      "phantom_gap_closed_fraction": 0.9686746987951808,
+      "best_comparator_gap_pp": 23
+    }
+  },
+  "control_axes": {
+    "measurability": "phantom known source measurable; human reference approximate",
+    "modulation": "artifact-related physiological task differences, not proof of neural modulation",
+    "causal_effect": "physical phantom injection identifies local frozen linear transfer, no new human intent causal effect",
+    "selective_control": "not established",
+    "bidirectional": "not established; signed phantom probes not voluntary control",
+    "feedback_free_retention": "not tested",
+    "generalization": "subject-grouped artifact classifier validation only; neural preservation not established"
+  },
+  "red_team": [
+    "Artifact recognition accuracy is not neural signal recovery accuracy.",
+    "Phantom parameter maxima are condition-optimized, not frozen out-of-session performance.",
+    "Brain-only comparator adaptive filtering slightly higher score than iCanClean; visual assessment suggests loss of brain activity in adaptive filtering.",
+    "VAF and squared-correlation score can mask global scale distortion; no claim the reported algorithm actually scales signals this way.",
+    "Shared arousal/task-linked movement, reference leakage, nonlinear/temporal drift and residual offsets remain unquantified.",
+    "One phantom, human cohort limited, no independent replications of intent control, publication bias not quantified.",
+    "Only simulation and existing public research; no human intervention instructions."
+  ],
+  "negative_null_findings": [
+    "No raw phantom or human waveform access; DNS failure.",
+    "No empirical frozen vs task-fit vs raw comparison this round; no equal-total-resource superiority.",
+    "56 of 169 per-column passes are false certificates for worst-direction error on the chosen synthetic matrix grid; not a physiological frequency.",
+    "No selective, bidirectional or retained feedback-free control evidence."
+  ],
+  "next_frontier": "F07v",
+  "next_question": "Can frozen amplitude-preserving transfer maps estimated from paired known-signal probes generalize to independent phantom artifact contexts and then to matched human reference sessions? Compare absolute error and worst-direction singular value against correlation/VAF at fixed probe budget; quantify drift and nonlinear residual, including calibration costs.",
+  "decisions": [
+    "Selected a signed-probe operator-norm certificate rather than adding more scalar minimax simulations.",
+    "Used dimension-two exact integer benchmark solely as a counterexample audit.",
+    "Treated dataset mirrors as same study and recorded dataset identifiers without counting them as independent research."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261209T201121Z-BKM-137.json",
+    "checkpoint": "BKM/checkpoint.json"
+  }
+}
