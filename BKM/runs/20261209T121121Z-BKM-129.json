@@ -1,0 +1,368 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-129",
+  "scheduled_slot_utc": "2026-12-09T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-128",
+    "path": "BKM/runs/20261209T111121Z-BKM-128.json",
+    "commit": "952644c7d9af9ed476e2dc326ab4f6427e52816a",
+    "checkpoint_blob": "95c65c92b727dc540d5d1090c2a29ec584a63a20"
+  },
+  "frontier": "F07m",
+  "source_ledger": {
+    "sources": [
+      {
+        "id": "BKM-129-E1",
+        "doi": "10.1016/j.resp.2018.07.005",
+        "pmid": "30021125",
+        "date": "2019-07 (online 2018-07-17)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30021125/",
+        "access": "abstract",
+        "species": "human",
+        "type": "within-subject cognitive task",
+        "n": null,
+        "control": "delay versus discrimination epoch",
+        "measurement": "pupil size and ECG R-R intervals",
+        "unit": null,
+        "effect_size": null,
+        "uncertainty": null,
+        "confounders": [
+          "task engagement",
+          "respiratory coupling",
+          "epoch differences"
+        ],
+        "finding": "Respiratory pupil fluctuations detected in delay epoch but not discrimination epoch, while R-R fluctuations persisted. Null does not establish exact absence."
+      },
+      {
+        "id": "BKM-129-E2",
+        "doi": "10.1523/JNEUROSCI.1801-21.2022",
+        "pmid": "35361704",
+        "date": "2022-05-04",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9087718/",
+        "access": "indexed methods and abstract; not complete extraction",
+        "species": "human",
+        "type": "observational resting MEG",
+        "n": 41,
+        "control": "two samples, fixation dot 26 versus no dot 15",
+        "measurement": "MEG band amplitude and pupil temporal associations",
+        "unit": "Hz",
+        "effect_size": null,
+        "uncertainty": null,
+        "confounders": [
+          "resting correlations",
+          "unknown neuromodulator specificity",
+          "fixation condition",
+          "possible reused earlier data"
+        ],
+        "finding": "Different cortical networks had distinct temporal/spectral associations; frontoparietal amplitude coupling near 16 Hz predicted pupil dynamics, not a transmitter-specific causal gain."
+      },
+      {
+        "id": "BKM-129-E3",
+        "doi": "10.1523/JNEUROSCI.0898-25.2025",
+        "pmid": "41330637",
+        "date": "2026-01-21 (online 2025-12-02)",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12828892/",
+        "access": "indexed methods and results; direct DOI open failed",
+        "species": "mouse",
+        "type": "controlled animal optogenetics and EEG",
+        "n": null,
+        "control": "within animal stimulation versus spontaneous sessions; spontaneous versus evoked pupil events",
+        "measurement": "normalized EEG spectral power and pupil; NE sensor subgroup n=2",
+        "unit": "Hz; normalized PSD",
+        "effect_size": null,
+        "uncertainty": {
+          "p_low_gamma_normalized": 0.005,
+          "p_high_gamma_normalized": 0.0000054,
+          "p_theta": 0.019,
+          "p_alpha": 0.000068,
+          "ci": null
+        },
+        "confounders": [
+          "LC activates other circuits indirectly",
+          "normalization",
+          "repeated sessions",
+          "noncausal offline filter",
+          "movement/arousal",
+          "overall animal n not verified"
+        ],
+        "finding": "LC evoked and spontaneous pupil dilations had distinct EEG dynamics. Stimulation vs control normalized power changed in multiple bands; raw EEG comparison significant only in high gamma. Not a voluntary intervention."
+      },
+      {
+        "id": "BKM-129-E4",
+        "doi": "10.64898/2026.07.14.738598",
+        "pmid": "42999291",
+        "date": "2026-10-16 (PubMed preprint version)",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42999291/",
+        "access": "abstract plus indexed eLife reviewed preprint methods/results",
+        "species": "monkey",
+        "type": "secondary analysis; reviewed preprint",
+        "n": 2,
+        "control": "baseline vs auditory-evoked epochs; same animals",
+        "measurement": "LC single-unit firing and pupil; 105 units in 83 sessions",
+        "unit": "spikes/s; pupil z scores",
+        "effect_size": null,
+        "uncertainty": null,
+        "confounders": [
+          "only two animals",
+          "reused Joshi 2016 dataset",
+          "auditory task",
+          "within-unit dependencies",
+          "limited trials"
+        ],
+        "finding": "Baseline pupil did not reliably predict evoked LC nor vice versa, despite same-epoch associations; pooled analyses also failed to support cross-epoch prediction.",
+        "related_versions": [
+          {
+            "doi": "10.7554/eLife.112525",
+            "url": "https://elifesciences.org/reviewed-preprints/112525",
+            "date": "2026-10-02",
+            "note": "Same report family, counted once; earlier version may differ in author list."
+          }
+        ],
+        "data_url": "https://github.com/lwthompson2/Thompson2026_LCPupilAnalysis.git"
+      }
+    ],
+    "distinct_reports": 4,
+    "primary_human_reports": 2,
+    "primary_animal_reports": 1,
+    "secondary_animal_reports": 1,
+    "new_dois_count_policy": "one canonical DOI per report family; alias retained in source object",
+    "excluded_already_seen": [
+      "10.7554/eLife.70510",
+      "10.1523/JNEUROSCI.1173-24.2024"
+    ],
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "eLife reviewed preprints",
+      "J Neurosci indexed publisher text"
+    ],
+    "cohort_independence": "Three distinct primary reports; reuse of earlier datasets may exist, Thompson explicitly reuses Joshi data. No independent replication of voluntary control."
+  },
+  "new_evidence": [
+    {
+      "id": "BKM-129-E1",
+      "doi": "10.1016/j.resp.2018.07.005",
+      "finding": "Respiratory pupil fluctuations detected in delay epoch but not discrimination epoch, while R-R fluctuations persisted. Null does not establish exact absence."
+    },
+    {
+      "id": "BKM-129-E2",
+      "doi": "10.1523/JNEUROSCI.1801-21.2022",
+      "finding": "Different cortical networks had distinct temporal/spectral associations; frontoparietal amplitude coupling near 16 Hz predicted pupil dynamics, not a transmitter-specific causal gain."
+    },
+    {
+      "id": "BKM-129-E3",
+      "doi": "10.1523/JNEUROSCI.0898-25.2025",
+      "finding": "LC evoked and spontaneous pupil dilations had distinct EEG dynamics. Stimulation vs control normalized power changed in multiple bands; raw EEG comparison significant only in high gamma. Not a voluntary intervention."
+    },
+    {
+      "id": "BKM-129-E4",
+      "doi": "10.64898/2026.07.14.738598",
+      "finding": "Baseline pupil did not reliably predict evoked LC nor vice versa, despite same-epoch associations; pooled analyses also failed to support cross-epoch prediction."
+    }
+  ],
+  "data_access": {
+    "raw_analysis": false,
+    "code_repository": "https://github.com/lwthompson2/Thompson2026_LCPupilAnalysis.git",
+    "repository_status": "publisher-linked, not downloaded or independently inspected",
+    "full_text_limit": "Some direct opens blocked, indexed portions used."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "assigned_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance_arousal_respiration"
+      },
+      {
+        "id": "g",
+        "type": "candidate_intent_path"
+      },
+      {
+        "id": "q",
+        "type": "automatic_path"
+      },
+      {
+        "id": "s",
+        "type": "prestate"
+      },
+      {
+        "id": "lc",
+        "type": "neural_population"
+      },
+      {
+        "id": "pupil",
+        "type": "peripheral_proxy"
+      },
+      {
+        "id": "eeg",
+        "type": "central_proxy"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "g",
+        "sign": null,
+        "evidence": "hypothesis",
+        "conditions": "not proven by sources"
+      },
+      {
+        "from": "v",
+        "to": "g",
+        "sign": null,
+        "evidence": "model hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "q",
+        "sign": null,
+        "evidence": "E1",
+        "conditions": "task epoch dependent"
+      },
+      {
+        "from": "s",
+        "to": "pupil",
+        "sign": null,
+        "evidence": "E1,E4",
+        "conditions": "state-dependent coupling, not an isolated causal edge"
+      },
+      {
+        "from": "lc",
+        "to": "pupil",
+        "sign": "+",
+        "evidence": "E3",
+        "conditions": "animal external stimulation"
+      },
+      {
+        "from": "lc",
+        "to": "eeg",
+        "sign": "band-dependent",
+        "evidence": "E3",
+        "conditions": "animal stimulation; indirect pathways possible"
+      },
+      {
+        "from": "q",
+        "to": "pupil",
+        "sign": null,
+        "evidence": "E1,E2",
+        "conditions": "proxy mixture"
+      },
+      {
+        "from": "g",
+        "to": "pupil",
+        "sign": null,
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "eeg",
+        "sign": null,
+        "evidence": "E2,E3",
+        "conditions": "arousal associations"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(x_g,x_q,s); candidate local dynamics only",
+    "dynamics": "dx/dt=F_s(x,u,v,w;theta); local linearization dx/dt=A_s x+B_s u+C_s v+D_s w",
+    "measurement": "y=H_s(x)+epsilon; local complex command-locked contrast z_s=g_s exp(i theta_gs)+q_s exp(i(phi+theta_qs))",
+    "frequency_model": "real signed gains at one frequency under known template phase; not arbitrary complex source spectra",
+    "inputs": {
+      "u": "randomized assignment, not directly observed pure intention",
+      "v": "external feedback, fixed or absent in test",
+      "w": "respiration, motion, automatic arousal etc."
+    }
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0130",
+    "type": "known linear inverse/triangle inequality application; BKM phase-contrast certificate, novelty not established",
+    "assumptions": [
+      "single frequency and coherent complex command contrast, known nominal templates 1 and exp(i phi), 0<phi<pi",
+      "signed real g_s,q_s; independently bounded |g_s|+|q_s|<=B for each state",
+      "each phase deviation |theta|<=j<=pi, independently calibrated; other loading changes absent or budgeted",
+      "symmetric known precommand state mixing M with diagonal (1+m)/2, m>0, same for all channels/paths; no post-treatment selection",
+      "stacked real/imag observed two-state additive errors have Euclidean norm <=eps; simultaneous population or valid sampling error bound; common target units"
+    ],
+    "derivation": "w=(1,-cot(phi)), norm=1/sin(phi); w dot nominal target=1, w dot nominal nuisance=0. True contrast z_H-z_L differs from nominal by norm <=4B sin(j/2), since per-state phase error <=2B sin(j/2). Observed contrast d=m(z_H-z_L)+e_H-e_L. Noise contrast norm <=sqrt(2) eps. Estimate Dhat=w dot d/m, target D=g_H-g_L. |Dhat-D| <= [4B sin(j/2)+sqrt(2)eps/m]/sin(phi). Certify D>0 iff Dhat>E as sufficient condition, not claimed sharp for all joint uncertainty. If m only known in [m0,m1] with m0>0, sufficient sign criterion w dot d > (4 m1 B sin(j/2)+sqrt(2)eps)/sin(phi). If frequency angular omega, timing bound delta_t implies j<=min(pi,abs(omega)*delta_t) for chord bound. General stacked real design A: target c^T g identifiable iff c belongs row space A; choose minimum-norm dual w satisfying A^T w=c for isotropic additive error. For arbitrary complex independent gains, one complex channel has nontrivial nullspace; extra frequencies help only with cross-frequency constraints or independent channels.",
+    "counterexamples": [
+      {
+        "type": "power_only",
+        "example": "g=1,q=0 and g=0,q=1 both |z|^2=1 at every frequency for unit-magnitude templates. Phase distinguishes only under the real-gain template assumption."
+      },
+      {
+        "type": "arbitrary_complex",
+        "example": "For any complex a, g'=g+a, q'=q-a exp(-i phi) gives identical z."
+      },
+      {
+        "type": "state_mixing",
+        "example": "m=0 erases all true state differences; no amount of phase calibration restores them."
+      }
+    ],
+    "falsification": "Fit phase and amplitude calibration independently, reserve whole participants/sessions for evaluation; test predicted complex responses and simultaneous error coverage; abandon model if real-gain restriction, state mixing, gain budget or phase intervals fail. Without pathway exclusion, assignment effect does not prove conscious control.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function run(){\nlet cases=0,violations=0,cert=0,wrong=0,naivePos=0,naiveWrong=0,maxRatio=0,positiveTruth=0,unboundedPos=0,unboundedWrong=0;\nfor(const phi of [Math.PI/12,Math.PI/6,Math.PI/3,Math.PI/2])for(const m of [.2,.5,1])for(const jitter of [0,.025,.1,.25])for(const eps of [0,.03,.1])\nfor(const gL of [-1,0,1])for(const qL of [-1,0,1])for(const gH of [-1,0,1])for(const qH of [-1,0,1])\nfor(const sL of [-1,1])for(const sH of [-1,1])for(const noiseSign of [-1,1]){\n const B=2,wR=1,wI=-Math.cos(phi)/Math.sin(phi),wn=1/Math.sin(phi);\n const z=(g,q,s)=>[g*Math.cos(s*jitter)+q*Math.cos(phi-s*jitter),g*Math.sin(s*jitter)+q*Math.sin(phi-s*jitter)];\n let L=z(gL,qL,sL),H=z(gH,qH,sH),nr=noiseSign*Math.SQRT2*eps*wR/wn,ni=noiseSign*Math.SQRT2*eps*wI/wn;\n let dr=m*(H[0]-L[0])+nr,di=m*(H[1]-L[1])+ni;\n let est=(wR*dr+wI*di)/m,truth=gH-gL;\n let bound=(4*B*Math.sin(jitter/2)+Math.SQRT2*eps/m)*wn;\n cases++;if(truth>0)positiveTruth++;\n if(Math.abs(est-truth)>bound+1e-10)violations++;\n if(bound>1e-10)maxRatio=Math.max(maxRatio,Math.abs(est-truth)/bound);\n if(est-bound>1e-10){cert++;if(truth<=0)wrong++}\n if(dr/m>1e-10){naivePos++;if(truth<=0)naiveWrong++}\n if(est>1e-10){unboundedPos++;if(truth<=0)unboundedWrong++}\n}\nreturn {cases,violations,positiveTruth,cert,wrong,naivePos,naiveWrong,unboundedPos,unboundedWrong,maxRatio,example_error_phi90_m1_jitter025_eps003:(8*Math.sin(.025/2)+Math.SQRT2*.03),example_error_phi15_m02_jitter025_eps003:(8*Math.sin(.025/2)+Math.SQRT2*.03/.2)/Math.sin(Math.PI/12)};\n}\nconsole.log(run());",
+      "output": {
+        "cases": 93312,
+        "violations": 0,
+        "positiveTruth": 31104,
+        "cert": 21607,
+        "wrong": 0,
+        "naivePos": 44916,
+        "naiveWrong": 15893,
+        "unboundedPos": 44316,
+        "unboundedWrong": 14689,
+        "maxRatio": 1.0000000000000069,
+        "example_error_phi90_m1_jitter025_eps003": 0.14242380272487115,
+        "example_error_phi15_m02_jitter025_eps003": 1.2059755111375403
+      },
+      "scope": "93312 deterministic grid cases; floating-point with 1e-10 tolerance; restricted opposite phase jitters within states and adversarial aligned measurement noise, not exhaustive continuous proof. Equal observed synthetic contrast for three methods, no calibration costs included. No empirical sensitivity or general benchmark claim."
+    }
+  },
+  "control_axes": {
+    "measurement": "pupil and EEG measurable, transmitter-specific gain not established",
+    "modulation": "animal external LC intervention and human task-dependent proxy associations",
+    "causal_effect": "external LC perturbation supports animal effect; human voluntary isolated path not established",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Different spectral signatures can result from common input or filtering; causal source labels require independent intervention.",
+    "Power-only analyses discard phase; neural carrier frequency (e.g. 16 Hz) is not the same as frequency of command modulation.",
+    "Phase estimation is unstable near collinearity, weak state discrimination or low SNR.",
+    "Prestate mixture model may fail for nonlinear or time-varying states; no post-command conditioning.",
+    "Published p values are not effect sizes; repeated samples and multiple comparisons need auditing.",
+    "Publication bias not quantified; n missing where unverified; animal effects not human volition.",
+    "No raw analysis, no clinical intervention, no unsafe self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Nakamura: task epoch respiratory pupil fluctuation absent by reported test, ECG coupling persisted.",
+    "Thompson: cross-epoch LC-pupil predictions unreliable; two animals, secondary analysis.",
+    "Weiss: raw EEG significance only high gamma for stimulation vs controls; normalized power results not equivalent.",
+    "No new evidence of selective bidirectional feedback-free voluntary physiological control."
+  ],
+  "next_frontier": "F07n",
+  "next_question": "Can independent calibration provide a nontrivial bound on phase drift and gain budget in held-out human sessions, and can multi-frequency dual weights reduce certified error under equal recording time without assuming constant gain across bands?",
+  "decisions": [
+    "Chose phase-aware signed gain model, symmetric state mixture, finite grid and respiratory/MEG/animal validation literature.",
+    "Counted preprint versions as one report, retained alternate DOI as alias.",
+    "Canonical novelty not asserted, no real-data calibration."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261209T121121Z-BKM-129.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "other_paths": false
+  }
+}
