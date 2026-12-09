@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-135",
-  "last_path": "BKM/runs/20261209T181121Z-BKM-135.json",
-  "last_commit": "a393456d6e1b41aba7d1b520df0c1bacd650bd72",
+  "last_run": "BKM-136",
+  "last_path": "BKM/runs/20261209T191121Z-BKM-136.json",
+  "last_commit": "9e9313470175224fb50f289acaed3bcc651e6e74",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -11,6 +11,7 @@
     "10.1002/brb3.3217",
     "10.1002/hbm.20758",
     "10.1002/hbm.23228",
+    "10.1002/hbm.24396",
     "10.1002/hbm.26447",
     "10.1002/hbm.26550",
     "10.1002/hbm.70127",
@@ -43,6 +44,7 @@
     "10.1007/s10484-024-09674-x",
     "10.1007/s10484-026-09803-8",
     "10.1007/s10484-026-09816-3",
+    "10.1007/s10548-017-0606-7",
     "10.1007/s10548-025-01143-w",
     "10.1007/s10633-026-10169-9",
     "10.1007/s10802-021-00858-1",
@@ -541,6 +543,7 @@
     "10.3389/fnhum.2023.1077039",
     "10.3389/fnhum.2024.1279183",
     "10.3389/fnhum.2025.1718713",
+    "10.3389/fnimg.2022.968363",
     "10.3389/fnins.2012.00147",
     "10.3389/fnins.2014.00376",
     "10.3389/fnins.2020.579353",
@@ -595,7 +598,7 @@
     "10.7554/eLife.90912",
     "10.7554/elife.78717"
   ],
-  "next_frontier": "F07t",
+  "next_frontier": "F07u",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -867,7 +870,8 @@
     "Bényei/Aminihajibashi/Hershaw/Wong: temporal reliability is not validity; metric and context dependence; OSF gj7xa identified, not retrieved; no independent intervention replication.",
     "F07q M0134: shared normalization null counterexample; crossed geometry conditional sharp error envelope. Neagu joint normalization ICC descriptive, Yoon temporal variation, Stribos PFE correction risks. OSF gj7xa inaccessible; no independent session data or physical costs. Need external reference and frozen transforms with held-out joint residual coverage.",
     "F07r M0135: device may alter target itself; common anchor offset creates irreducible ambiguity. Davidova LoA exceed tolerance; OpenNeuro derivatives not retrieved. Need independent reference and task-by-device crossover.",
-    "F07s M0136: neutral-context contrast extrapolation has sharp curvature Qab + common C + weighted residual bound; unknown curvature outside observed doses defeats identification. Actual source audit Jorge Fig 5: mean pulse/motion/neural+residual 86.17/7.83/6%; Fellner motion confounding, Chun context effects, Sun correction. OpenNeuro task timing fetched but derivatives inaccessible. No individual data or physical cost validation; next independent motion reference held-out tests."
+    "F07s M0136: neutral-context contrast extrapolation has sharp curvature Qab + common C + weighted residual bound; unknown curvature outside observed doses defeats identification. Actual source audit Jorge Fig 5: mean pulse/motion/neural+residual 86.17/7.83/6%; Fellner motion confounding, Chun context effects, Sun correction. OpenNeuro task timing fetched but derivatives inaccessible. No individual data or physical cost validation; next independent motion reference held-out tests.",
+    "F07t M0137: frozen reference subtraction has sharp worst-case bound B(b)=M(|a0-b|+d)+|b|(LG+F)+E; correct only when M>LG+F under equal error budgets. Task-fit OLS can erase correlated true signal with perfect motion reference. Kraljic within-person VEP caveat; Daniel <5Hz residual; Steyrl published SNR paired audit +3.77 dB, no raw session data, OSF 2ey74 inaccessible. Validate leakage/drift independently and compare equal total cost."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1049,6 +1053,7 @@
     "29088358",
     "29100939",
     "29106374",
+    "29124547",
     "29188096",
     "29213117",
     "29255794",
@@ -1078,6 +1083,7 @@
     "30310862",
     "30325349",
     "30339299",
+    "30339731",
     "30342062",
     "30408721",
     "30471996",
@@ -1253,6 +1259,7 @@
     "37414829",
     "37468766",
     "37516756",
+    "37555133",
     "37585456",
     "37594145",
     "37658406",
@@ -1446,27 +1453,30 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can independently measured motion/artifact channels, trained only on separate calibration runs, bound residual task-coupled motion on held-out multimodal EEG-fMRI data without suppressing genuine neural signal? Use subject/session-held-out negative controls; audit reference drift and equal total cost. Obtain individual derivative files or switch to a smaller verified dataset.",
+  "next_question": "Can a genuinely independent reference and known-signal injection or matched no-feedback blocks calibrate joint leakage/drift budgets, and does a held-out individual signal-preservation endpoint justify the cost of correction? Prioritize accessible smaller EEG phantom or dual-layer datasets and compare task-fitted, frozen, no-subtraction methods at equal total cost.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "distinct_reports": 4,
-    "primary_human_reports": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "distinct_reports": 3,
+    "primary_human_reports": 2,
+    "phantom_plus_human_source_reports": 1,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0136",
+    "mathematical_id": "BKM-M0137",
     "raw_human_analysis": false,
     "processed_subject_level_analysis": false,
-    "aggregate_summary_audit": true,
+    "published_participant_summary_audit": true,
     "synthetic_computation": true,
     "independent_session_holdout": false,
     "grid": {
-      "n": 28350,
-      "viol": 0,
-      "naiveWrong": 6185,
-      "cert": 730,
-      "certWrong": 0,
-      "sharp": 10,
-      "maxErr": 30
+      "configurations": 5760,
+      "weights": 51840,
+      "endpoint_checks": 3317760,
+      "bound_violations": 0,
+      "sharpness_failures": 0,
+      "optimum_failures": 0,
+      "frozen_strictly_better_than_raw": 2760,
+      "raw_strictly_better_than_frozen": 1488,
+      "tie": 1512
     }
   },
   "seen_other_ids": [
