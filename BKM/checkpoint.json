@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-117",
-  "last_path": "BKM/runs/20261209T001121Z-BKM-117.json",
-  "last_commit": "b02dae062753887e6cd3a5bf4a8b0d35bb356a5e",
+  "last_run": "BKM-118",
+  "last_path": "BKM/runs/20261209T011121Z-BKM-118.json",
+  "last_commit": "aa5ef60475e5ee65aa2207e99189900d8cef781f",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -511,9 +511,14 @@
     "10.1523/ENEURO.0401-17.2018",
     "10.1523/JNEUROSCI.0782-24.2024",
     "10.1038/s41467-021-26978-2",
-    "10.1016/j.brs.2025.03.020"
+    "10.1016/j.brs.2025.03.020",
+    "10.1093/cercor/bhag117",
+    "10.1038/s41467-023-41406-3",
+    "10.1523/ENEURO.0182-17.2017",
+    "10.1016/j.neuropsychologia.2026.109486",
+    "10.1073/pnas.1524087113"
   ],
-  "next_frontier": "F07b",
+  "next_frontier": "F07c",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -752,7 +757,9 @@
     "F06z BKM-M0117: cross-view signed covariance cancels heteroscedastic private errors under conditional zero means and cross-error covariance bound; shared nuisance exactly mimics switching. Scalar nonlinear z gives rank-2 kernel covariance; no dimension proof.",
     "Churchland input-dependent shared variance, Wolff prestimulus state, Arazi ERP null, Goris shared gain, Dubarry/Kleeva modality artifacts; independent calibrated nuisance bound and within-trial heldout model test pending; no new raw neural data.",
     "F07a BKM-M0118: local Jacobian rank bound via fixed-state smooth bottleneck; finite difference curvature, endpoint noise and reference residual budget; scalar nonlinear and state-mixture counterexamples. No human calibration.",
-    "Wolff cross-modal transfer null, Mostert gaze confound, Kabir replicated state-associated response, Makkinayeri HMM state association, 2022 low-dimensional fMRI perturbation; raw neural data not processed. Independent pre-state and artifact calibration remain open."
+    "Wolff cross-modal transfer null, Mostert gaze confound, Kabir replicated state-associated response, Makkinayeri HMM state association, 2022 low-dimensional fMRI perturbation; raw neural data not processed. Independent pre-state and artifact calibration remain open.",
+    "F07b BKM-M0119: posterior contamination e bounds spurious rank; symmetric de-mixing amplification 1/(1-2e), calibration error bound (eta+rho D)/(1-2ehat); outcome decoding is not latent-mode purity; heldout conditional means alone cannot distinguish switching.",
+    "Parajuli n=4 task-specific state association; Zębrowski n=255/471 sessions and object-task null, Benwell objective null, Hoxha cue generalization, Kayser sensory/choice split; no raw data fit, latent mode gold standard or voluntary control proof."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1250,16 +1257,21 @@
     "30310862",
     "39164105",
     "35013147",
-    "40169093"
+    "40169093",
+    "42636474",
+    "37696880",
+    "29255794",
+    "42070681",
+    "27071110"
   ],
-  "next_question": "Can independent pre-state decoding and held-out joint-probe predictions bound residual heterogeneity tightly enough for a local Jacobian rank certificate, or do state-dependent neural responses remain observationally equivalent?",
+  "next_question": "Can independently calibrated repeated readouts of joint probes, with state-label error bounds and controlled process/measurement covariance, reject a two-mode scalar mixture rather than merely fit its conditional mean?",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
-    "distinct_primary_reports": 5,
+    "distinct_reports": 5,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0118",
+    "mathematical_id": "BKM-M0119",
     "raw_human_analysis": false,
     "raw_neural_analysis": false,
     "synthetic_computation": true
