@@ -1,0 +1,403 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-125",
+  "scheduled_slot_utc": "2026-12-09T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-124",
+    "last_path": "BKM/runs/20261209T071121Z-BKM-124.json",
+    "last_commit": "a9e7141d37530cb377d28730991ad872fb92e7f1",
+    "checkpoint_blob": "c46ff84a34ae2f4589573654975fe9acafc45931"
+  },
+  "frontier": "F07i",
+  "source_ledger": [
+    {
+      "citation": "Hellrung et al., NeuroImage",
+      "date": "2017-10-31",
+      "issue_date": "2018-02-01",
+      "doi": "10.1016/j.neuroimage.2017.10.031",
+      "pmid": "29100939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29100939/",
+      "additional_url": "https://pure.mpg.de/pubman/item/item_2496140_9/component/file_2636208/Hellrung_Dietrich_2017.pdf",
+      "access": "PubMed abstract and indexed repository methods/results excerpts; direct PDF failed",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 49,
+      "n_definition": "enrolled men per indexed methods; analyzed n not established",
+      "control": "continuous vs intermittent feedback vs no feedback",
+      "measurement": "left amygdala BOLD percent signal change; training and immediate transfer",
+      "unit": "percent BOLD",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Intermittent feedback yielded better regulation than continuous feedback; no learning effect in no-feedback training group. Indexed discussion reports improved transfer versus control.",
+      "confounders": [
+        "task engagement",
+        "hemodynamic delay",
+        "different feedback schedules",
+        "no-feedback comparator not matched sham",
+        "male-only sample",
+        "immediate transfer not long-term retention"
+      ]
+    },
+    {
+      "citation": "Herwig et al., NeuroImage",
+      "date": "2018-10-01",
+      "issue_date": "2019-01-01",
+      "doi": "10.1016/j.neuroimage.2018.09.068",
+      "pmid": "30287300",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30287300/",
+      "access": "PubMed abstract",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 26,
+      "control": "15 feedback, 11 emotion regulation without feedback",
+      "measurement": "amygdala fMRI activity during emotion regulation",
+      "unit": "standardized Cohen d",
+      "effect_size": {
+        "within_feedback_d": 0.93,
+        "between_group_d": 1.12
+      },
+      "uncertainty": {
+        "within_p": 0.003,
+        "between_p": 0.014,
+        "ci": null
+      },
+      "finding": "Greater amygdala downregulation after four weekly sessions in feedback group; task-specific connectivity changes.",
+      "confounders": [
+        "no sham",
+        "cognitive strategy",
+        "expectancy",
+        "BOLD proxy",
+        "feedback-free delayed transfer not established from abstract"
+      ]
+    },
+    {
+      "citation": "Boukrina et al., Stroke",
+      "date": "2026-04-10",
+      "issue_date": "2026-06",
+      "doi": "10.1161/STROKEAHA.125.054877",
+      "pmid": "41958417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41958417/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13288261/",
+      "registry": "https://clinicaltrials.gov/study/NCT04875936",
+      "related_preprint": {
+        "doi": "10.1101/2025.01.03.25319980",
+        "pmid": "39802782",
+        "count_as_distinct": false
+      },
+      "access": "PubMed abstract and indexed PMC methods/results; direct PMC blocked; registry shell only",
+      "type": "randomized_human_feasibility",
+      "species": "human",
+      "n": 11,
+      "control": "7 stroke randomized: 4 contingent, 3 noncontingent; 4 healthy contingent normative reference",
+      "measurement": "left supramarginal BOLD, transfer fMRI, RCBA-2 reading comprehension, reading aloud",
+      "unit": "RCBA-2 points; z statistic for imaging",
+      "effect_size": {
+        "reading_change_difference_contingent_vs_noncontingent": 11.42,
+        "training_z": 4.7,
+        "group_session_eta2_reported": 0.67
+      },
+      "uncertainty": {
+        "reading_difference_ci95": [
+          1.12,
+          21.71
+        ],
+        "t": 2.85,
+        "df": 5,
+        "training_cluster_corrected_p": 0.05
+      },
+      "finding": "Reading comprehension improved in contingent vs noncontingent stroke group, but reading aloud did not; indexed transfer section reports no significant activation increases for contingent stroke group; noncontingent group had widespread changes.",
+      "confounders": [
+        "very small sample",
+        "subacute spontaneous recovery",
+        "practice",
+        "education imbalance",
+        "multiple outcomes",
+        "BOLD vascular proxy",
+        "no significant activation change not equivalence"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/j.neuroimage.2017.10.031",
+      "mechanism": "Intermittent feedback yielded better regulation than continuous feedback; no learning effect in no-feedback training group. Indexed discussion reports improved transfer versus control."
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2018.09.068",
+      "mechanism": "Greater amygdala downregulation after four weekly sessions in feedback group; task-specific connectivity changes."
+    },
+    {
+      "doi": "10.1161/STROKEAHA.125.054877",
+      "mechanism": "Reading comprehension improved in contingent vs noncontingent stroke group, but reading aloud did not; indexed transfer section reports no significant activation increases for contingent stroke group; noncontingent group had widespread changes."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "indexed PMC",
+      "Max Planck repository indexed excerpts",
+      "ClinicalTrials.gov registry shell"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "related_preprint_not_counted": true,
+    "duplicates_excluded": [
+      "41993140",
+      "42833463",
+      "30699438",
+      "21931738",
+      "38479461",
+      "41750167",
+      "10.1159/000528377",
+      "10.3389/fnhum.2016.00183"
+    ],
+    "prior_evidence_context": "Previously indexed Zhang review PMID 41993140 reports physiology recording in 18.1% of 227 studies and no systematic effect-size reduction with online correction; not a new source or proof of absence of artifacts."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "l",
+        "type": "learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "target_neural_state"
+      },
+      {
+        "id": "w",
+        "type": "nuisance_and_arousal"
+      },
+      {
+        "id": "z",
+        "type": "multimodal_reference"
+      },
+      {
+        "id": "y",
+        "type": "BOLD_proxy"
+      },
+      {
+        "id": "b",
+        "type": "behavior"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2017.10.031"
+        ],
+        "conditions": "feedback schedule affects training, not isolated mechanism"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "task-dependent",
+        "evidence": [
+          "10.1016/j.neuroimage.2018.09.068"
+        ],
+        "conditions": "proxy evidence only"
+      },
+      {
+        "from": "l",
+        "to": "x",
+        "sign": "hypothesized",
+        "evidence": [],
+        "conditions": "feedback-free command dependence unverified"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [
+          "10.1162/IMAG.a.1215"
+        ],
+        "conditions": "vascular or motion pathways"
+      },
+      {
+        "from": "w",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "independent calibration required"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": [],
+        "conditions": "neurovascular coupling"
+      },
+      {
+        "from": "x",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": [
+          "10.1161/STROKEAHA.125.054877"
+        ],
+        "conditions": "behavior and transfer BOLD dissociate; mediation not established"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(n,l,h), neural state n, learned policy l, slow carryover h",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative dl/dt=alpha(v,u,w)-beta*l; dh/dt=-k*h+g(v,w); dn/dt=f(n,l*u,h,w)",
+    "measurement": "y=H(x)+G(w)+epsilon; z=K(w)+xi; nonlinear BOLD proxy; no fitted parameters",
+    "input": "u randomized target direction/instruction in conceptual supervised research, not a self-experiment",
+    "feedback": "v=0 in transfer tests",
+    "disturbances": "w includes attention, expectancy, motion, systemic physiology and initial state"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0126",
+    "type": "analytic sharp residual budget bound, fractional knapsack / linear programming application; no novelty priority claim",
+    "definitions": {
+      "p": "pathway-off nuisance distribution in target context",
+      "q": "pathway-off nuisance distribution in comparator context",
+      "s": "independent held-out calibration distribution",
+      "d": "p-q",
+      "r": "conditional success risk",
+      "e": "residual r-c-K^T lambda",
+      "rho": "independent uniform residual cap",
+      "R": "independent upper bound on sum s_i |e_i| from calibration",
+      "b": "simultaneous moment error bound",
+      "delta": "mechanism drift bound"
+    },
+    "assumptions": [
+      "finite nuisance states; calibrated K and fixed bridge before holdout; well-defined pathway-off risks",
+      "p,q,s known for derivation, in applications bound their uncertainty jointly",
+      "residual sign unconstrained for envelope; probability risk and extra model restrictions may tighten it",
+      "holdout participant-level loss bounded and representative of s; access to pathway-off labels or independent validated surrogate required"
+    ],
+    "derivation": [
+      "tau <= delta+sum |lambda_j| b_j+U(d,s,R,rho), clipped at 1",
+      "U=max sum |d_i| a_i subject to 0<=a_i<=rho and sum s_i a_i<=R",
+      "For s_i=0, allocate rho at no calibration cost. For positive s_i order descending |d_i|/s_i; allocate remaining residual budget until exhausted. Exchange argument: move cost from lower to higher ratio increases objective until saturation. Choose e_i=sign(d_i)*a_i; attains residual envelope.",
+      "Equivalent dual U=min_{t>=0} [t R+rho sum_i max(0,|d_i|-t*s_i)]. Follows LP duality; no claim all risk vectors attain envelope with fixed bridge.",
+      "U<=min(rho*||d||_1,R*max_i |d_i|/s_i) if support overlap; zero support invalidates second bound.",
+      "For independent bounded participant mean losses L in [0,rho], R_U=min(rho,mean(L)+rho sqrt(log(1/alpha)/(2n))) via one-sided Hoeffding; no trial-level pseudo-replication; multiple bounds require joint alpha allocation. If labels noisy add validated error bound. No calibration of rho assumed from holdout alone."
+    ],
+    "example": {
+      "p": [
+        0.5,
+        0.25,
+        0.25,
+        0
+      ],
+      "q": [
+        0,
+        0.5,
+        0.5,
+        0
+      ],
+      "s": [
+        0.25,
+        0.25,
+        0.25,
+        0.25
+      ],
+      "rho": 0.5,
+      "R": 0.1875,
+      "sharp_residual_bound": 0.3125,
+      "simple_bound_min": 0.375,
+      "attaining_e": [
+        0.5,
+        -0.25,
+        0,
+        0
+      ]
+    },
+    "counterexamples": [
+      {
+        "kind": "support_failure",
+        "s": [
+          1,
+          0
+        ],
+        "p": [
+          0,
+          1
+        ],
+        "q": [
+          1,
+          0
+        ],
+        "e": [
+          0,
+          0.5
+        ],
+        "R": 0,
+        "rho": 0.5,
+        "transport_error": 0.5
+      },
+      {
+        "kind": "retention_not_control",
+        "description": "At fixed post-feedback time, y=h0*exp(-kt) can equal y=l*u for constant u, despite zero current command effect in first system. Randomize balanced U in {-1,+1} independently of pre-cue state. E[U*y]=0 for cue-independent carryover, equals l in linear learned model; cue-induced nuisance w=U can mimic same contrast unless independently bounded."
+      }
+    ],
+    "falsification": "Reject calibration budget if held-out participant-level residual exceeds prespecified simultaneous confidence budget; reject overlap-based transport claim when support fails. A robust nonzero cue contrast under v=0 after subtracting calibrated nuisance is required for command-dependent retention; delayed tests and sham comparison required for training attribution. No null result proves equivalence.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function audit(){const N=4,ps=[];for(let a=0;a<=N;a++)for(let b=0;b<=N-a;b++)for(let c=0;c<=N-a-b;c++)ps.push([a,b,c,N-a-b-c]);let cases=0,viol=0,strict=0,sharp=0;for(const p of ps)for(const q of ps){const d=p.map((v,i)=>Math.abs(v-q[i])).sort((a,b)=>b-a);for(let B=0;B<=8;B++){let left=B,ub=0;for(const v of d){let k=Math.min(2,left);ub+=k*v;left-=k}let best=0;for(let a=0;a<=2;a++)for(let b=0;b<=2;b++)for(let c=0;c<=2;c++)for(let f=0;f<=2;f++){if(a+b+c+f>B)continue;best=Math.max(best,a*d[0]+b*d[1]+c*d[2]+f*d[3]);cases++}if(best>ub)viol++;if(best===ub)sharp++;if(ub<Math.min(2*d.reduce((s,x)=>s+x,0),B*d[0]))strict++}}return{N,distributions:ps.length,pairs:ps.length**2,budgets:9,feasible_residual_cases:cases,violations:viol,sharp_configurations:sharp,strictly_improved_over_min_of_simple_bounds:strict}}\nconsole.log(audit());",
+      "output": {
+        "N": 4,
+        "distributions": 35,
+        "pairs": 1225,
+        "budgets": 9,
+        "feasible_residual_cases": 496125,
+        "violations": 0,
+        "sharp_configurations": 11025,
+        "strictly_improved_over_min_of_simple_bounds": 2272
+      },
+      "scope": "exact integer arithmetic, p/q masses in quarters, residual magnitudes in quarters capped at 2/4, s uniform, total magnitude budget B/4. Objective scaled by 16; R=B/16. Enumeration tests residual envelope, not physiological benchmark."
+    }
+  },
+  "control_axes": {
+    "measurability": "BOLD and behavioral proxies supported",
+    "modulation": "controlled evidence during training",
+    "causal_effect": "randomized training package evidence in feasibility studies; pathway specific unestablished",
+    "selectivity": "not established independently of physiology",
+    "bidirectionality": "not established in same system by these studies",
+    "retention_without_feedback": "immediate transfer positive in Hellrung, null activation transfer in Boukrina; durable command-specific control not established",
+    "generalizability": "limited, task dependent"
+  },
+  "red_team": [
+    "Sham and no-feedback controls differ; no-feedback effects can reflect expectation, attention, repeated practice or carryover.",
+    "BOLD is vascular proxy; negative control channels may also carry target signal.",
+    "No independent subject-level calibration, overlap or mechanism drift measurement; bounds conditional and may be vacuous.",
+    "Publication bias not quantified; small samples and no independent replication of same intervention.",
+    "No raw data analysis; indexed text access incomplete. No risky self-experiment, clinical decisions require expert supervision."
+  ],
+  "negative_null_findings": [
+    "Boukrina contingent group no significant transfer activation increase and no reading aloud improvement; no equivalence conclusion.",
+    "No new direct evidence of selective, bidirectional, durable independent physiological control.",
+    "Zero held-out loss does not guarantee transport without support overlap; carryover can mimic retention."
+  ],
+  "next_frontier": "F07j",
+  "next_question": "Can target-direction randomized feedback-free probes, held-out subject-level calibration and explicit overlap diagnostics separate retained command-dependent modulation from slowly decaying state carryover and cue-evoked nuisance, with a nonvacuous joint error budget?",
+  "decisions": [
+    "Chose held-out L1 residual budget plus uniform cap; used finite-state exact enumeration and randomized cue thought experiment.",
+    "Counted published Boukrina paper once; preprint recorded as related identifier, not a separate source.",
+    "Scheduled path fixed to current slot; no personal data."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T081121Z-BKM-125.json",
+      "BKM/checkpoint.json"
+    ],
+    "main": false,
+    "merge": false,
+    "release": false
+  }
+}
