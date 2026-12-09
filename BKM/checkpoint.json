@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-120",
-  "last_path": "BKM/runs/20261209T031121Z-BKM-120.json",
-  "last_commit": "838548519e96ee53d411f365cc3c4acacbde5dc3",
+  "last_run": "BKM-121",
+  "last_path": "BKM/runs/20261209T041121Z-BKM-121.json",
+  "last_commit": "694f82151334e2354d864ade9a2fb71c72c4dea9",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -526,9 +526,14 @@
     "10.1038/s41551-025-01536-z",
     "10.1038/s41591-026-04530-3",
     "10.3390/s24165253",
-    "10.3389/fnhum.2025.1718713"
+    "10.3389/fnhum.2025.1718713",
+    "10.1016/s0301-0511(03)00073-5",
+    "10.1109/7333.948456",
+    "10.1038/s41598-019-44166-7",
+    "10.1038/s41591-026-04414-6",
+    "10.1109/tnsre.2003.814451"
   ],
-  "next_frontier": "F07e",
+  "next_frontier": "F07f",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -773,7 +778,9 @@
     "F07c BKM-M0120: four independent same-state Jacobian views yield unbiased squared minors; arbitrary rank-one mixtures no longer inflate expected rank statistic; common noise and state drift remain fatal confounds.",
     "BCI motor evidence: Bashford, Deo/Willsey same cohort, Jia dual-task P300 suppression, Milovanovic sequential strategy; no raw data analysis or direct internal selective physiological control proof.",
     "F07d M0121: projected decoder Jacobian rank bound requires independent nuisance calibration; same-state four-view dataset remains unverified; projector can erase genuine axes.",
-    "Lee/Dillen/Douglas assistance versus biological control; Wilson/Hahn overlapping BrainGate; exact paired-margin McNemar bounds; raw data not acquired."
+    "Lee/Dillen/Douglas assistance versus biological control; Wilson/Hahn overlapping BrainGate; exact paired-margin McNemar bounds; raw data not acquired.",
+    "F07e M0122: conditional Fano bound with exogenous decoder context and stratified target alphabet; equal accuracy can hide zero neural contribution. Passive cue countermodel means target-blind decoder does not prove volition.",
+    "McFarland/Obermaier/Willett/Card/Taylor: throughput is task/decoder-dependent; 7 MB bciSim MAT sample listed but binary access failed; no raw neural replay."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1286,17 +1293,22 @@
     "41361599",
     "43099185",
     "39204948",
-    "41625544"
+    "41625544",
+    "12853169",
+    "11561664",
+    "31222030",
+    "42297978",
+    "12899273"
   ],
-  "next_question": "Can a public closed-loop BCI dataset with logged decoder state, task context, and neural features support independent nuisance-subspace calibration and held-out rank or conditional-information tests; if not, can a target-blind decoder replay separate side-information contributions?",
+  "next_question": "With identical randomized cues, can an active-control versus passive/yoked-feedback contrast and frozen target-blind decoder distinguish voluntary causal information from automatic sensory information, using session-level held-out log-loss and all pre-target context logged?",
   "last_delta": {
     "new_dois": 5,
     "new_pmids": 5,
     "distinct_reports": 5,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0121",
+    "mathematical_id": "BKM-M0122",
     "raw_human_analysis": false,
-    "aggregate_human_reanalysis": true,
+    "aggregate_human_reanalysis": false,
     "raw_neural_analysis": false,
     "synthetic_computation": true
   },
