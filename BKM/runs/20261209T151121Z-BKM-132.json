@@ -1,0 +1,441 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-132",
+  "scheduled_slot_utc": "2026-12-09T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-131",
+    "path": "BKM/runs/20261209T141121Z-BKM-131.json",
+    "commit": "91db6159ab943a73524eb8e20a1e0947c0ac1966",
+    "checkpoint_blob": "6427d910d70a0e166cc29898a914b115553f3f61"
+  },
+  "frontier": "F07p",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Bényei & Pajkossy, 2026",
+      "doi": "10.1038/s41598-026-46731-3",
+      "pmid": "41965881",
+      "date": "2026-04-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41965881/",
+      "access": "abstract and indexed full-text introduction; direct PMC/publisher methods retrieval blocked",
+      "type": "human repeated-session task experiments",
+      "organism": "human",
+      "n": null,
+      "control": "two variants of n-back; repeat sessions over weeks; no sham control",
+      "measurement": "tonic/phasic pupil metrics and performance; test-retest association",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "subject-specific camera/eye anatomy and movement artefacts",
+        "task design",
+        "arousal"
+      ],
+      "finding": "Both pupil measures had good reported temporal reliability; phasic but not tonic measures were associated with performance.",
+      "data_url": "https://osf.io/gj7xa/",
+      "data_access": "availability statement verified via OpenSciCode; data not retrieved"
+    },
+    {
+      "id": "S2",
+      "citation": "Aminihajibashi et al., 2020",
+      "doi": "10.1016/j.biopsycho.2020.107945",
+      "pmid": "32889001",
+      "date": "2020-09-01",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32889001/",
+      "access": "indexed PubMed abstract and OpenAlex metadata; direct PubMed page empty",
+      "type": "human controlled task demand with individual-difference associations",
+      "organism": "human",
+      "n": 116,
+      "control": "multiple object tracking demand levels, performance and cognitive ability measures",
+      "measurement": "pretrial and task-evoked pupil sizes, working memory capacity and fluid intelligence",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "motivation",
+        "age",
+        "arousal",
+        "task performance",
+        "methodological variability"
+      ],
+      "finding": "General cognitive ability did not predict pupil size metrics; task performance interacted with task demand."
+    },
+    {
+      "id": "S3",
+      "citation": "Hershaw & Ettenhofer, 2018",
+      "doi": "10.1016/j.ijpsycho.2018.10.008",
+      "pmid": "30342062",
+      "date": "2018-10-17",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30342062/",
+      "access": "PubMed abstract",
+      "type": "human comparative repeated task load; observational clinical group",
+      "organism": "human",
+      "n": 38,
+      "control": "23 uninjured controls vs 15 chronic mild TBI; three load levels",
+      "measurement": "raw diameter-derived pupil metrics, internal consistency and bootstrapped replicability",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "clinical group differences",
+        "metric selection",
+        "small groups",
+        "bootstrap not independent replication"
+      ],
+      "finding": "Metrics differed in sensitivity; peak metrics had higher estimated replicability than mean/ratio metrics."
+    },
+    {
+      "id": "S4",
+      "citation": "Wong & Epps, 2016",
+      "doi": "10.1016/j.cmpb.2016.08.017",
+      "pmid": "28110740",
+      "date": "2016-12",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28110740/",
+      "access": "indexed PubMed abstract and OpenAlex metadata",
+      "type": "human within-task cognitive load experiment",
+      "organism": "human",
+      "n": null,
+      "control": "digit span variants: loading rate and sustained vs drop in load",
+      "measurement": "pupil transient slope and exponential decay time constant",
+      "unit": "seconds for decay constant",
+      "effect": {
+        "time_constant_approx_range_s": [
+          1,
+          5
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "task timing",
+        "model fit",
+        "arousal",
+        "unverified sample size"
+      ],
+      "finding": "Loading rate changed slope even at constant task demands; transient relaxation was on the order of seconds."
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "S1",
+      "evidence_class": "controlled_human",
+      "finding": "Both pupil measures had good reported temporal reliability; phasic but not tonic measures were associated with performance.",
+      "control_status": "task modulation or association, not isolated voluntary control"
+    },
+    {
+      "source": "S2",
+      "evidence_class": "controlled_human",
+      "finding": "General cognitive ability did not predict pupil size metrics; task performance interacted with task demand.",
+      "control_status": "task modulation or association, not isolated voluntary control"
+    },
+    {
+      "source": "S3",
+      "evidence_class": "controlled_human",
+      "finding": "Metrics differed in sensitivity; peak metrics had higher estimated replicability than mean/ratio metrics.",
+      "control_status": "task modulation or association, not isolated voluntary control"
+    },
+    {
+      "source": "S4",
+      "evidence_class": "controlled_human",
+      "finding": "Loading rate changed slope even at constant task demands; transient relaxation was on the order of seconds.",
+      "control_status": "task modulation or association, not isolated voluntary control"
+    }
+  ],
+  "data_access": {
+    "url": "https://github.com/kei-kanari-hub/OKN_Pupil_Data",
+    "doi": "10.3390/jemr18020011",
+    "archive": "dataset.zip",
+    "git_blob_sha": "aecdba67f295a764ec142821579242d9810168c1",
+    "access": "Direct download DNS failed; GitHub base64 retrieval worked, JS DEFLATE and CRC32 verified four CSVs.",
+    "data_kind": "same processed participant-averaged cohort as BKM-131; no new subjects, raw trials or independent session holdout",
+    "n": 27,
+    "original_n": 28,
+    "privacy": "aggregate only, no participant data copied"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_task",
+      "w_luminance",
+      "w_arousal",
+      "autonomic_drive",
+      "iris",
+      "pupil",
+      "subject_optical_bias",
+      "observed_pupil",
+      "gaze_feature_X",
+      "attention_feature_Y",
+      "task_performance"
+    ],
+    "edges": [
+      {
+        "from": "u_task",
+        "to": "autonomic_drive",
+        "sign": "context dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "conditions": "assigned task association; pathway not isolated"
+      },
+      {
+        "from": "w_arousal",
+        "to": "autonomic_drive",
+        "sign": "mixed",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "potential common cause"
+      },
+      {
+        "from": "w_luminance",
+        "to": "iris",
+        "sign": "context dependent",
+        "evidence": [
+          "BKM-131"
+        ],
+        "conditions": "retinal stimulus"
+      },
+      {
+        "from": "autonomic_drive",
+        "to": "iris",
+        "sign": "mixed",
+        "evidence": [
+          "BKM-131"
+        ],
+        "conditions": "latent physiological pathway"
+      },
+      {
+        "from": "iris",
+        "to": "pupil",
+        "sign": "state dependent",
+        "evidence": [
+          "BKM-131"
+        ],
+        "conditions": "iris mechanics"
+      },
+      {
+        "from": "pupil",
+        "to": "observed_pupil",
+        "sign": "positive nominal",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "conditions": "camera and preprocessing"
+      },
+      {
+        "from": "subject_optical_bias",
+        "to": "observed_pupil",
+        "sign": "mixed",
+        "evidence": [
+          "S1"
+        ],
+        "conditions": "possible stable measurement artefact"
+      },
+      {
+        "from": "observed_pupil",
+        "to": "gaze_feature_X",
+        "sign": "complex linear",
+        "evidence": [
+          "BKM-M0132"
+        ],
+        "conditions": "gaze task DFT"
+      },
+      {
+        "from": "observed_pupil",
+        "to": "attention_feature_Y",
+        "sign": "complex linear",
+        "evidence": [
+          "BKM-M0132"
+        ],
+        "conditions": "attention task DFT"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(autonomic drive, iris mechanical state, attention state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; subject-specific optical bias may persist across sessions",
+    "u": "assigned task/voluntary behavior; latent intent not isolated",
+    "v": "feedback not varied",
+    "w": "illumination, arousal, gaze, order, measurement artefacts",
+    "predictive": "Y_j = muY_j + g_j (X_j-muX_j)+e_j; pooled or bandwise ridge; not a causal model"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0133",
+    "status": "known conditional-expectation projection identity and decision-theoretic cost applied to BKM; no original theorem priority claim",
+    "assumptions": [
+      "Square-integrable complex target vector Y and calibration X; training/context C fixed or conditioned on; squared loss averaged over J bands; acquisition charge k in same loss units; oracle conditional means, not finite-sample models."
+    ],
+    "derivation": "Let m0=E[Y|C], m1=E[Y|X,C]. By orthogonality E[(Y-m1)^*(m1-m0)|C]=0. Thus conditional Bayes risk improvement E[||Y-m0||²-||Y-m1||²|C]/J = E[||m1-m0||²|C]/J. Calibration is worth acquiring for an oracle iff this improvement exceeds k. For fitted f1, excess approximation/estimation risk E||f1-m1||²/J subtracts from the oracle gain (relative to oracle m0); estimated baseline also has error. Finite-sample CV negative does not prove oracle gain zero.",
+    "counterexample": "X1=X2=B, a stable subject-specific optical bias with Var(B)>0, independent of Y: perfect retest reliability, zero oracle value for predicting Y. If Y itself includes the same B, prediction can improve without any true physiological control.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function analyze(read){\n const N=1350,J=6,load=(c,s)=>{let a=read(\"dataset/Pupil/\"+c+\"/\"+c+\"_\"+s+\".csv\").trim().split(/\\r?\\n/).map(l=>l.split(\",\"));return {ids:a[0],rows:a.slice(1).map(l=>l.map(v=>v.trim()===\"\"?NaN:Number(v)))}};\n const f=[load(\"gaze\",\"BW\"),load(\"gaze\",\"BB\"),load(\"att\",\"BW\"),load(\"att\",\"BB\")],ids=f[0].ids.filter(id=>f.every(a=>a.ids.includes(id)));\n const feat=(a,b,id)=>{let ai=a.ids.indexOf(id),bi=b.ids.indexOf(id),z=Array.from({length:N},(_,i)=>a.rows[N+i][ai]-b.rows[N+i][bi]);if(z.some(v=>!Number.isFinite(v)))return null;return Array.from({length:J},(_,j)=>{let r=0,m=0;for(let i=0;i<N;i++){let w=2*Math.PI*(j+1)*i/N;r+=z[i]*Math.cos(w);m-=z[i]*Math.sin(w)}return [r/N,m/N]})};\n const data=ids.map(id=>({x:feat(f[0],f[1],id),y:feat(f[2],f[3],id)})).filter(d=>d.x&&d.y),n=data.length;\n const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],sub=(a,b)=>[a[0]-b[0],a[1]-b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],conj=a=>[a[0],-a[1]],scale=(a,s)=>[a[0]*s,a[1]*s],sq=a=>a[0]**2+a[1]**2,cs=a=>a.reduce(add,[0,0]),sum=a=>a.reduce((s,x)=>s+x,0),mean=a=>scale(cs(a),1/a.length),bands=Array.from({length:J},(_,j)=>j);\n const grid=[{kind:\"mean\",lambda:0},...[\"pooled\",\"bandwise\"].flatMap(kind=>[0,.01,.1,1,10,100].map(lambda=>({kind,lambda})))];\n function fit(tr,m){const mx=bands.map(j=>mean(tr.map(d=>d.x[j]))),my=bands.map(j=>mean(tr.map(d=>d.y[j])));if(m.kind===\"mean\")return ()=>my;\n const den=bands.map(j=>sum(tr.map(d=>sq(sub(d.x[j],mx[j]))))),num=bands.map(j=>cs(tr.map(d=>mul(conj(sub(d.x[j],mx[j])),sub(d.y[j],my[j]))))),D=sum(den);\n const g=m.kind===\"pooled\"?bands.map(()=>scale(cs(num),1/(D*(1+m.lambda)))):bands.map(j=>scale(num[j],1/(den[j]+m.lambda*D/J)));\n return d=>bands.map(j=>add(my[j],mul(g[j],sub(d.x[j],mx[j]))))}\n const loss=(y,p)=>sum(y.map((v,j)=>sq(sub(v,p[j]))))/J, costs=[0,.0001,.0005,.001],results={};\n let meanLoss=0;const fixed=grid.map(m=>({model:m,loss:0}));\n for(let h=0;h<n;h++){const tr=data.filter((_,i)=>i!==h),te=data[h];meanLoss+=loss(te.y,fit(tr,grid[0])(te));grid.forEach((m,k)=>fixed[k].loss+=loss(te.y,fit(tr,m)(te)))}\n for(const cost of costs){let mse=0,utility=0,wins=0,uses=0,counts={};for(let h=0;h<n;h++){const tr=data.filter((_,i)=>i!==h),te=data[h];let inner=grid.map(m=>sum(tr.map((d,k)=>loss(d.y,fit(tr.filter((_,i)=>i!==k),m)(d))))/tr.length+(m.kind===\"mean\"?0:cost));let k=inner.indexOf(Math.min(...inner)),m=grid[k],l=loss(te.y,fit(tr,m)(te)),base=loss(te.y,fit(tr,grid[0])(te)),charge=m.kind===\"mean\"?0:cost;mse+=l;utility+=l+charge;uses+=Number(charge>0||m.kind!==\"mean\");wins+=Number(l+charge<base-1e-14);let key=m.kind+\":\"+m.lambda;counts[key]=(counts[key]||0)+1}results[cost]={mse:mse/n,loss_plus_cost:utility/n,uses_gaze:uses,strict_wins:wins,selected_counts:counts}}\n return {n,matched:ids.length,baseline_mse:meanLoss/n,fixed_models:fixed.map(a=>({...a,loss:a.loss/n})),nested:results,frequency_hz:bands.map(j=>(j+1)*500/N)}\n}\nconst fs=require(\"node:fs\"); console.log(JSON.stringify(analyze(p=>fs.readFileSync(p,\"utf8\")),null,2));",
+      "execution": "analyze function executed on four CRC-verified CSVs in JS; Node wrapper for reproduction not independently run. Output fixed_models rows flattened for archive.",
+      "reproduce": "Unzip pinned dataset.zip, save code to analyze.cjs, run node analyze.cjs in extracted directory. No raw data included.",
+      "output": {
+        "n": 27,
+        "matched": 28,
+        "baseline_mse": 0.010111198593469036,
+        "fixed_models": [
+          {
+            "kind": "mean",
+            "lambda": 0,
+            "loss": 0.010111198593469036
+          },
+          {
+            "kind": "pooled",
+            "lambda": 0,
+            "loss": 0.010530621228574158
+          },
+          {
+            "kind": "pooled",
+            "lambda": 0.01,
+            "loss": 0.01052512516611371
+          },
+          {
+            "kind": "pooled",
+            "lambda": 0.1,
+            "loss": 0.010481166569999801
+          },
+          {
+            "kind": "pooled",
+            "lambda": 1,
+            "loss": 0.010286650793488075
+          },
+          {
+            "kind": "pooled",
+            "lambda": 10,
+            "loss": 0.010138002595822882
+          },
+          {
+            "kind": "pooled",
+            "lambda": 100,
+            "loss": 0.01011400792972354
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 0,
+            "loss": 0.01063839690484989
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 0.01,
+            "loss": 0.010632743090995768
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 0.1,
+            "loss": 0.010606075315137395
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 1,
+            "loss": 0.010486940874935092
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 10,
+            "loss": 0.01022586120302591
+          },
+          {
+            "kind": "bandwise",
+            "lambda": 100,
+            "loss": 0.010125177963595924
+          }
+        ],
+        "nested": {
+          "0": {
+            "mse": 0.010186698450646956,
+            "loss_plus_cost": 0.010186698450646956,
+            "uses_gaze": 1,
+            "strict_wins": 0,
+            "selected_counts": {
+              "mean:0": 26,
+              "bandwise:10": 1
+            }
+          },
+          "0.0001": {
+            "mse": 0.010111198593469036,
+            "loss_plus_cost": 0.010111198593469036,
+            "uses_gaze": 0,
+            "strict_wins": 0,
+            "selected_counts": {
+              "mean:0": 27
+            }
+          },
+          "0.0005": {
+            "mse": 0.010111198593469036,
+            "loss_plus_cost": 0.010111198593469036,
+            "uses_gaze": 0,
+            "strict_wins": 0,
+            "selected_counts": {
+              "mean:0": 27
+            }
+          },
+          "0.001": {
+            "mse": 0.010111198593469036,
+            "loss_plus_cost": 0.010111198593469036,
+            "uses_gaze": 0,
+            "strict_wins": 0,
+            "selected_counts": {
+              "mean:0": 27
+            }
+          }
+        },
+        "frequency_hz": [
+          0.37037037037037035,
+          0.7407407407407407,
+          1.1111111111111112,
+          1.4814814814814814,
+          1.8518518518518519,
+          2.2222222222222223
+        ]
+      },
+      "scope": "13 fixed candidate models: no-gaze mean plus pooled and bandwise centered complex ridge, lambda grid 0,.01,.1,1,10,100. Nested outer LOSO 26 training/1 test; inner LOSO 25 training/1 validation. Cost charged to any gaze-dependent candidate in inner selection and outer utility. Same six bins as prior. Cost values hypothetical in MSE units; no real acquisition cost measured."
+    },
+    "falsification": "Independent multi-session cohort and prespecified identical pipeline; test incremental predictive utility against no-gaze baseline with actual acquisition costs; held-out joint residual coverage. If improvement and uncertainty support positive net utility, reject null usefulness for that context; no inference to physiological control."
+  },
+  "control_axes": {
+    "measurability": "supported for processed pupil traces",
+    "modulation": "task-context modulation reported",
+    "causal_effect": "isolated intent pathway not identified",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested; test-retest metric reliability is not retained control",
+    "generalization": "nested participant holdout in same cohort only; no tested external session transfer"
+  },
+  "red_team": [
+    "One complete-case exclusion; processed averages, differing correct-trial selection and within-trial normalization inherited from prior run.",
+    "Outer folds overlap; no independent CI or statistical equivalence claim. This is retrospective follow-up on same cohort, not preregistered or independent replication.",
+    "No independent session holdout or joint residual envelope; OSF data link identified but not downloaded. Full texts partly inaccessible; unverified values null.",
+    "Candidate class is diagonal complex linear; nonlinear or better measurements could add value; no proof individual calibration is universally useless.",
+    "Common arousal and participant-specific optical bias may drive correlations; reliability is not validity or causal control.",
+    "Acquisition costs are hypothetical loss units, not seconds, joules or clinical resources; no measured resource savings. No clinical intervention or self-experiment."
+  ],
+  "negative_null_findings": [
+    "All 12 fixed gaze-using candidates had higher outer LOSO MSE than no-gaze mean; nested selection at zero cost increased MSE, used gaze in 1/27 and produced zero strict wins; positive cost scenarios selected mean in all 27.",
+    "No new independent intervention replication; no new raw or independent session data; no evidence of selective/bidirectional retained voluntary control.",
+    "Hu et al DOI 10.1167/jov.22.7.7 already present and excluded from new source count."
+  ],
+  "next_frontier": "F07q",
+  "next_question": "Can independent repeated-session data separate stable subject-specific measurement bias from task-specific physiological response and show positive incremental prediction value beyond no-calibration mean? Prioritize Bényei & Pajkossy OSF gj7xa; if unavailable use an alternative public repeated-session dataset; preregister subject/session split and evaluate joint residual coverage.",
+  "decisions": [
+    "Reuse exact BKM-131 cohort and spectral features to directly audit negative result; choose centered complex intercept/ridge grid and nested LOSO before running this follow-up, not public preregistration.",
+    "Use hypothetical calibration cost grid in target MSE units, not physical budget.",
+    "Sources PubMed, indexed PMC, Nature, OpenAlex, OpenSciCode; no OSF data retrieval or trial registry retrieval.",
+    "Exact slot path checked twice; no overwrite."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T151121Z-BKM-132.json",
+      "BKM/checkpoint.json"
+    ],
+    "main_release_merge": "not touched"
+  }
+}
