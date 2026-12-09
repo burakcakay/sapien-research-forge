@@ -1,0 +1,512 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-119",
+  "scheduled_slot_utc": "2026-12-09T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261209T011121Z-BKM-118.json",
+    "last_commit": "aa5ef60475e5ee65aa2207e99189900d8cef781f",
+    "checkpoint_blob": "ff6275ab6973c6e91ccb7d460e61281ffed2aabf"
+  },
+  "frontier": "F07c",
+  "source_ledger": [
+    {
+      "citation": "Bashford et al., J Neural Eng",
+      "date": "2018-10-10",
+      "doi": "10.1088/1741-2552/aadf3d",
+      "pmid": "30303130",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30303130/",
+      "access": "abstract",
+      "species": "human",
+      "design": "within-subject feasibility",
+      "n": 3,
+      "control": "concurrent overt finger movement and ECoG-controlled orthogonal cursor axis",
+      "measurement": "70–90 Hz ECoG power, 2D cursor",
+      "unit": "Hz; cursor performance",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Concurrent control demonstrated in three subjects with partial dissociation of movement-related signal.",
+      "confounders": [
+        "feedback",
+        "small selected cohort",
+        "time multiplexing not excluded by endpoint performance"
+      ]
+    },
+    {
+      "citation": "Deo et al., Sci Rep",
+      "date": "2024-01-18",
+      "doi": "10.1038/s41598-024-51617-3",
+      "pmid": "38238386",
+      "url": "https://www.nature.com/articles/s41598-024-51617-3",
+      "access": "indexed methods/results and PubMed abstract; PMC direct access blocked",
+      "species": "human",
+      "design": "single-participant intracortical BCI plus simulations",
+      "n": 1,
+      "control": "unimanual versus bimanual; temporally augmented versus original training data",
+      "measurement": "two cursor acquisition time, angular error",
+      "unit": "s; angle",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Simultaneous two-cursor control demonstrated after data augmentation; offline decoder performance did not transfer reliably before augmentation.",
+      "confounders": [
+        "decoder temporal priors",
+        "day-specific calibration",
+        "feedback",
+        "same participant as Willsey 2025"
+      ]
+    },
+    {
+      "citation": "Willsey et al., Nat Med",
+      "date": "2025-01-20",
+      "doi": "10.1038/s41591-024-03341-8",
+      "pmid": "39833405",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39833405/",
+      "access": "abstract plus indexed publisher methods/results",
+      "species": "human",
+      "design": "single-participant closed-loop feasibility",
+      "n": 1,
+      "control": "two versus four decoded degrees of freedom; single finger-group cued blocks",
+      "measurement": "target acquisition rate and completion time",
+      "unit": "targets/min; s",
+      "effect_size": {
+        "rate": 76,
+        "completion_time": 1.58
+      },
+      "uncertainty": {
+        "completion_time_reported_plus_minus": 0.06
+      },
+      "finding": "Four decoded motor degrees of freedom and virtual quadcopter control; 524 four-DOF and 529 two-DOF trials reported for comparison.",
+      "confounders": [
+        "same participant as Deo 2024; not independent cohort",
+        "decoder and feedback",
+        "trials not independent participants"
+      ],
+      "open_data": "https://doi.org/10.5061/dryad.1jwstqk4f"
+    },
+    {
+      "citation": "Jia et al., Nat Commun",
+      "date": "2026-07-02",
+      "doi": "10.1038/s41467-026-75213-3",
+      "pmid": "42393084",
+      "url": "https://www.nature.com/articles/s41467-026-75213-3",
+      "access": "indexed publisher methods/results, PubMed abstract; direct publisher open failed",
+      "species": "human",
+      "design": "three-day counterbalanced within-subject single/dual task",
+      "n": 10,
+      "control": "BCI alone versus BCI with natural bimanual movement",
+      "measurement": "P300 command recognition success; peak amplitude",
+      "unit": "percentage points; microvolt",
+      "effect_size": {
+        "dual_day3_minus_day1_pp": 16.56,
+        "day3_single_success_pct": 79.1,
+        "day3_dual_success_pct": 69.7,
+        "day3_single_amplitude_uV": 7.2,
+        "day3_dual_amplitude_uV": 4.7
+      },
+      "uncertainty": {
+        "dual_improvement_95ci_pp": [
+          1.84,
+          31.28
+        ],
+        "dual_improvement_p": 0.028,
+        "day3_success_difference_p": 0.058,
+        "day3_amplitude_difference_p_upper": 0.01
+      },
+      "finding": "Dual-task recognition improved; day-3 success difference not significant, but P300 amplitude remained lower. Four selectable commands are not four simultaneous independent analog inputs.",
+      "confounders": [
+        "practice",
+        "decoder recalibration",
+        "attention/sensory gating",
+        "non-significance not equivalence"
+      ],
+      "open_data": "https://doi.org/10.5281/zenodo.17306307",
+      "code": "https://github.com/jty940529/Tactile_P300_BCI"
+    },
+    {
+      "citation": "Milovanovic et al., Brain Comput Interfaces",
+      "date": "2015-09-14",
+      "doi": "10.1080/2326263X.2015.1080961",
+      "pmid": "27148554",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27148554/",
+      "access": "abstract plus indexed PMC result excerpts; direct PMC blocked",
+      "species": "nonhuman primate",
+      "design": "single trained monkey, within-subject",
+      "n": 1,
+      "control": "naturally correlated versus decoupled target directions; tuned versus untuned units",
+      "measurement": "cursor path efficiency",
+      "unit": "percent",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Tuned-unit control was less efficient in directions requiring decoupling; sequential orthogonal movements sometimes substituted for simultaneous dissociation.",
+      "confounders": [
+        "one animal",
+        "selected units",
+        "motor coupling and feedback"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 5,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_human_cohorts": 3,
+    "animal_cohorts": 1,
+    "independent_intervention_replications": 0,
+    "cohort_overlap": "Deo and Willsey share participant T5 in the published research; no personal records included.",
+    "key_mechanism": "Closed-loop motor output control can be partially dissociated from natural movements; discrete selection, decoder memory, sequential strategies and genuine simultaneous biological control are different mechanisms."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "indexed PMC",
+      "indexed Nature publisher",
+      "university archive abstract"
+    ],
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "open_data_links_identified": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent",
+      "motor cortical state",
+      "attention",
+      "P300",
+      "overt movement",
+      "decoder state",
+      "device output",
+      "feedback",
+      "shared arousal",
+      "measurement"
+    ],
+    "edges": [
+      {
+        "from": "intent",
+        "to": "motor cortical state",
+        "sign": "task-dependent",
+        "evidence": "Bashford, Deo, Willsey",
+        "conditions": "supervised BCI"
+      },
+      {
+        "from": "attention",
+        "to": "P300",
+        "sign": "positive target association",
+        "evidence": "Jia",
+        "conditions": "tactile oddball"
+      },
+      {
+        "from": "overt movement",
+        "to": "P300",
+        "sign": "negative association",
+        "evidence": "Jia",
+        "conditions": "dual task; causal mediation unisolated"
+      },
+      {
+        "from": "motor cortical state",
+        "to": "decoder state",
+        "sign": "mapping-dependent",
+        "evidence": "Deo, Willsey",
+        "conditions": "trained decoder"
+      },
+      {
+        "from": "decoder state",
+        "to": "device output",
+        "sign": "mapping-dependent",
+        "evidence": "Deo",
+        "conditions": "closed loop"
+      },
+      {
+        "from": "device output",
+        "to": "feedback",
+        "sign": "positive information",
+        "evidence": "all BCI reports",
+        "conditions": "external display"
+      },
+      {
+        "from": "feedback",
+        "to": "intent",
+        "sign": "context-dependent",
+        "evidence": "hypothesis",
+        "conditions": "learning"
+      },
+      {
+        "from": "shared arousal",
+        "to": "measurement",
+        "sign": "unknown",
+        "evidence": "potential confound",
+        "conditions": "not calibrated"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural state, optional decoder state separated)",
+    "dynamics": "dx_bio/dt=F(x_bio,u,v,w;theta); dx_decoder/dt=G(x_decoder,H(x_bio),v); y=H(x_bio)+epsilon",
+    "u": "voluntary task intention",
+    "v": "external feedback",
+    "w": "process disturbances including arousal and switching",
+    "measurement": "Y_r=J+E_r for repeated locally calibrated derivative estimates of the same biological state; not asserted available in cited studies"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0120",
+    "status": "conditional analytic result; polarization, independent replicate products and minors are known mathematics; no priority claim",
+    "assumptions": [
+      "2x2 local input-output Jacobian J of a smooth fixed-state bottleneck, same J across four measurement views; no direct bypass",
+      "E[E_r|J]=0 and conditional independence across views, allowing correlated entries within one view",
+      "finite second moments for each view; bounded observations needed for Hoeffding",
+      "for inference across trials, independent experimental units or correctly clustered analysis"
+    ],
+    "derivation": "Define B(A,B)=(A11 B22+B11 A22-A12 B21-B12 A21)/2. B(J,J)=det J. Conditional independent views imply E[B(Y1,Y2)|J]=det J, even with correlated entries within views. Disjoint pairs imply E[B(Y1,Y2) B(Y3,Y4)|J]=(det J)^2. Average over the three disjoint pairings to symmetrize. Thus E[T]=E[det(J)^2]>=0; zero iff rank(J)<=1 almost surely, under assumptions. No latent-state labels or mixing proportions required. Unlike det(E[J]), this survives arbitrary mixtures of rank-one local responses, and unlike E[det J], opposite orientations cannot cancel. For bounded |T|<=M, independent n trial units and known absolute bias <=b, reject rank-one null if mean(T)>b+M sqrt(2 log(1/alpha)/n) (one-sided Hoeffding). Not a claim of controllability over time or physiological availability of four simultaneous independent derivative measurements.",
+    "counterexamples": [
+      "Mixture J=diag(1,0) or diag(0,1) equiprobably and deterministic J=I/2 have same mean. True squared determinant is respectively 0 and 1/16.",
+      "Common zero-mean error E_r=Z I shared across views violates independence and produces false positive expected squared determinant even if J is rank one.",
+      "If sequential probes alter J, four-view factorization fails; rapid switching within the measurement window can inflate the effective rank.",
+      "Even true local rank 2 for decoded output may reflect decoder state rather than biological state; state/input identifiability required."
+    ],
+    "falsification": "Preregister simultaneous independent readout calibration, bounded residual bias and same-state test; use four-view statistic on held-out joint probes. Reject rank<=1 only if lower confidence bound exceeds residual bias. Reject applicability if common artefact or state drift breaks calibrated conditional factorization. Test actual biological output separately from decoder.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "Exact enumeration of sign-noise outcomes, not Monte Carlo; equal four views per condition; within-view noise perfectly correlated on diagonal; compare independent versus shared noise; no human data",
+      "code": "function experiment(){\n const det=a=>a[0]*a[3]-a[1]*a[2];\n const mix=(a,b)=>(a[0]*b[3]+b[0]*a[3]-a[1]*b[2]-b[1]*a[2])/2;\n const models={switching:[[1,0,0,0],[0,0,0,1]],simultaneous:[[.5,0,0,.5]],rotated_rank1:[[.5,.5,.5,.5],[.5,-.5,-.5,.5]]};\n let rows=[],checks=0;\n for(const [model,states] of Object.entries(models))for(const s of [.1,.25,.5])for(const common of [false,true]){\n  let n=0,sum=0,sum2=0,naive=0,mean=[0,0,0,0],truth=0;\n  for(const J of states){\n   truth+=det(J)**2/states.length;\n   for(let b=0;b<(common?2:16);b++){\n    const v=Array.from({length:4},(_,k)=>{const e=s*(b&(1<<(common?0:k))?1:-1);return J.map((x,i)=>x+((i===0||i===3)?e:0));});\n    const t=(mix(v[0],v[1])*mix(v[2],v[3])+mix(v[0],v[2])*mix(v[1],v[3])+mix(v[0],v[3])*mix(v[1],v[2]))/3;\n    const avg=J.map((_,i)=>v.reduce((a,x)=>a+x[i],0)/4);\n    n++;checks++;sum+=t;sum2+=t*t;naive+=det(avg)**2;avg.forEach((x,i)=>mean[i]+=x);\n   }\n  }\n  const expected=sum/n;rows.push({model,sigma:s,common_noise:common,configurations:n,true_mean_det_squared:truth,cross_view_expectation:expected,cross_view_sd:Math.sqrt(Math.max(0,sum2/n-expected**2)),naive_mean_det_squared:naive/n,det_of_pooled_mean:det(mean.map(x=>x/n))});\n }\n return {checks,rows,max_independent_error:Math.max(...rows.filter(x=>!x.common_noise).map(x=>Math.abs(x.cross_view_expectation-x.true_mean_det_squared)))};\n}\nconsole.log(experiment());",
+      "output": {
+        "checks": 270,
+        "rows": [
+          {
+            "model": "switching",
+            "sigma": 0.1,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": -1.0842021724855044e-19,
+            "cross_view_sd": 0.004204362813395947,
+            "naive_mean_det_squared": 0.0025156250000000005,
+            "det_of_pooled_mean": 0.2500000000000001
+          },
+          {
+            "model": "switching",
+            "sigma": 0.1,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.010100000000000003,
+            "cross_view_sd": 0.002000000000000004,
+            "naive_mean_det_squared": 0.010100000000000001,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "switching",
+            "sigma": 0.25,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 8.673617379884035e-19,
+            "cross_view_sd": 0.030173516214209554,
+            "naive_mean_det_squared": 0.0162353515625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "switching",
+            "sigma": 0.25,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.06640625,
+            "cross_view_sd": 0.03125,
+            "naive_mean_det_squared": 0.06640625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "switching",
+            "sigma": 0.5,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0,
+            "cross_view_sd": 0.17305466381079324,
+            "naive_mean_det_squared": 0.072265625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "switching",
+            "sigma": 0.5,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.3125,
+            "cross_view_sd": 0.25,
+            "naive_mean_det_squared": 0.3125,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.1,
+            "common_noise": false,
+            "configurations": 16,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.0625,
+            "cross_view_sd": 0.02575868785478018,
+            "naive_mean_det_squared": 0.066265625,
+            "det_of_pooled_mean": 0.24999999999999994
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.1,
+            "common_noise": true,
+            "configurations": 2,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.0776,
+            "cross_view_sd": 0.05199999999999999,
+            "naive_mean_det_squared": 0.0776,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.25,
+            "common_noise": false,
+            "configurations": 16,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.0625,
+            "cross_view_sd": 0.0750366121574162,
+            "naive_mean_det_squared": 0.0865478515625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.25,
+            "common_noise": true,
+            "configurations": 2,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.16015625,
+            "cross_view_sd": 0.15625,
+            "naive_mean_det_squared": 0.16015625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.5,
+            "common_noise": false,
+            "configurations": 16,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.0625,
+            "cross_view_sd": 0.24206145913796356,
+            "naive_mean_det_squared": 0.166015625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "simultaneous",
+            "sigma": 0.5,
+            "common_noise": true,
+            "configurations": 2,
+            "true_mean_det_squared": 0.0625,
+            "cross_view_expectation": 0.5,
+            "cross_view_sd": 0.5,
+            "naive_mean_det_squared": 0.5,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.1,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": -1.0842021724855044e-19,
+            "cross_view_sd": 0.004204362813395944,
+            "naive_mean_det_squared": 0.002515625,
+            "det_of_pooled_mean": 0.24999999999999994
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.1,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.010099999999999996,
+            "cross_view_sd": 0.001999999999999997,
+            "naive_mean_det_squared": 0.010099999999999996,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.25,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 8.673617379884035e-19,
+            "cross_view_sd": 0.030173516214209554,
+            "naive_mean_det_squared": 0.0162353515625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.25,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.06640625,
+            "cross_view_sd": 0.03125,
+            "naive_mean_det_squared": 0.06640625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.5,
+            "common_noise": false,
+            "configurations": 32,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0,
+            "cross_view_sd": 0.17305466381079324,
+            "naive_mean_det_squared": 0.072265625,
+            "det_of_pooled_mean": 0.25
+          },
+          {
+            "model": "rotated_rank1",
+            "sigma": 0.5,
+            "common_noise": true,
+            "configurations": 4,
+            "true_mean_det_squared": 0,
+            "cross_view_expectation": 0.3125,
+            "cross_view_sd": 0.25,
+            "naive_mean_det_squared": 0.3125,
+            "det_of_pooled_mean": 0.25
+          }
+        ],
+        "max_independent_error": 8.673617379884035e-19
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "supported for specific neural and device signals",
+    "modulation": "supported in motor/BCI tasks",
+    "causal_effect": "task-to-device control demonstrated; selective biological pathway attribution unresolved",
+    "selective_control": "partial functional dissociation, not direct internal multi-state proof",
+    "bidirectional": "motor commands in task-specific device space, not general physiology",
+    "retention_without_feedback": "not established",
+    "generalization": "limited; offline-online gap and task/decoder dependence"
+  },
+  "red_team": [
+    "Repeated trials and sessions not independent people; overlapping cohort explicitly accounted for",
+    "P300 null p=.058 is not equivalence; amplitude suppression persists",
+    "Device state may implement apparent added degrees of freedom; discrete choices and sequential orthogonal moves not concurrent analog rank",
+    "Four independent same-state unbiased derivative readouts not established in humans; common arousal, sensor artefacts and process noise may violate assumptions",
+    "No raw data processed; publication bias unquantified; no safety or general root-access inference",
+    "Only simulated units; no self-experiment or clinical guidance"
+  ],
+  "negative_null_findings": [
+    "No new evidence for feedback-free persistent selective internal physiological control",
+    "Offline high accuracy not sufficient for online use (Deo)",
+    "Dual-task amplitude reduction despite recognition training (Jia)",
+    "Shared-noise countermodel produces false positive"
+  ],
+  "next_frontier": "F07d",
+  "next_question": "Can a registered motor/BCI open dataset support same-state multi-view derivative estimates with calibrated cross-view dependence, and can decoder-mediated rank be separated from biological rank? If no valid four views, quantify partial-identification bound instead.",
+  "decisions": [
+    "Move from noisy label inversion to label-free squared minor statistic; select motor BCI as a mechanistic comparison, not autonomic evidence.",
+    "Exact finite sign-noise enumeration chosen to expose bias rather than claim general benchmark.",
+    "No personal details, full text or raw patient records committed."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_separate": true
+  }
+}
