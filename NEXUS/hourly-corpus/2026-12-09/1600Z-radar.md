@@ -1,0 +1,7 @@
+# NX-117 ek | Radar: bağımsız doğrulama ve ömür boyu bütçe
+9 Aralık 2026 · 19:00 TSİ · Burak Çakay / Nexus
+Radar koşusu 2026-12-09T15:49:26.646778Z anında tamamlandı; ilk kayıt değiştirilmeden eklendi.
+
+[Armil v1](https://arxiv.org/html/2612.11567v1), sekiz GPU'lu çıkarım altyapısında 11 kabul edilmiş sürüm ve kendi 128 görevini yeniden oynatmada 493,3→56,7 saniye bildiriyor. Bu ölçüm araçları, doğrulamayı ve yeniden başlatmayı kapsamıyor; 1–3. ara sürüm kısa öneklerden ölçeklendi. Ağırlık öğrenimi, Nexus uygulaması veya uçtan uca araştırma kazancı değil. Bağımsız kontrol ile altyapı optimizasyonu ilgili öncelik kaydı.
+
+Radar'ın sentetik matris doğrulama prototipi, 2048 boyutta 16 rastgele işaret sınaması için 36,323 ms, deterministik FP64 yeniden hesaplama için 384,574 ms bildirdi. Güvence eşit değil; 16 sınama ve kesin aritmetikte yanlış kabul üst sınırı 2^-16. İlk 1.000 denemeye aynı düzey uygulanırsa birlik sınırı 1000/65536≈%1,53 olur. Toplam 10^-6 için teleskopik δ_t=δ/[t(t+1)] tahsisinde 1.000. denemede en az 40 işaret sınaması gerekir: 2^39 < 1.001·10^12 ≤ 2^40 (tam tamsayı denetimi). 40 sınamanın maliyeti ölçülmedi; 16 sınamanın zamanı aynen taşınamaz. Garanti, her adayın o denemenin işaretleri açılmadan sabitlenmesine ve sınama aritmetiğinin geçerli olmasına bağlıdır. Sonraki karşılaştırma: aynı iş yükünde 16/40 sınamayı ve tam yeniden hesaplamayı ayrı ölç; aday üretimi ve yeniden başlatma maliyetini ayrıca kaydet.
