@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-132",
-  "last_path": "BKM/runs/20261209T151121Z-BKM-132.json",
-  "last_commit": "e409bc821b834430cabecde0f0111887e292a81a",
+  "last_run": "BKM-133",
+  "last_path": "BKM/runs/20261209T161121Z-BKM-133.json",
+  "last_commit": "0c5548ce10a1b5b57e478ac22bca958805df4c18",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -426,6 +426,7 @@
     "10.1177/0962280216666111",
     "10.1177/09622802231181230",
     "10.1177/11795972261463516",
+    "10.1177/23312165231153288",
     "10.1186/1472-6823-14-91",
     "10.1186/1743-0003-7-34",
     "10.1186/1744-9081-3-35",
@@ -559,6 +560,8 @@
     "10.3390/sports14070305",
     "10.3758/bf03193669",
     "10.3758/s13428-015-0588-x",
+    "10.3758/s13428-026-02980-8",
+    "10.3928/1081-597X-20070301-09",
     "10.4081/ni.2009.e19",
     "10.52202/085713-5020",
     "10.5334/joc.454",
@@ -582,7 +585,7 @@
     "10.7554/eLife.90912",
     "10.7554/elife.78717"
   ],
-  "next_frontier": "F07q",
+  "next_frontier": "F07r",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -851,7 +854,8 @@
     "F07o M0132: complex pooled vs per-frequency LS bias-variance tradeoff; subject-held-out reanalysis of public processed pupil traces, 27/28 complete. Pooled 2 vs 12 real coefficients, MSE 0.01061785 vs 0.01071391, but no-gaze mean 0.01011120 better. No acquisition savings or external validation. Need nested session holdout, intercept and shrinkage, joint residual envelope, cost accounting.",
     "Kanari/Rabadan/Giovannangeli/Hung: gaze vs attention latency null, cognitive/illumination dissociation, iris viscoelastic model and simulated state-dependent filtering. Selection, preprocessing, correlated residuals and proxy specificity unresolved. No voluntary-control replication.",
     "F07p M0133: actual same-cohort 27 subject nested LOSO; all 12 centered ridge gaze models worse than mean; nested zero cost 0.01018669845 vs mean 0.01011119859, one gaze selection and zero wins; positive hypothetical costs always choose mean. Oracle conditional-expectation value is not finite-sample utility. Need independent repeated sessions, actual costs, joint residual envelope and prespecified analysis.",
-    "Bényei/Aminihajibashi/Hershaw/Wong: temporal reliability is not validity; metric and context dependence; OSF gj7xa identified, not retrieved; no independent intervention replication."
+    "Bényei/Aminihajibashi/Hershaw/Wong: temporal reliability is not validity; metric and context dependence; OSF gj7xa identified, not retrieved; no independent intervention replication.",
+    "F07q M0134: shared normalization null counterexample; crossed geometry conditional sharp error envelope. Neagu joint normalization ICC descriptive, Yoon temporal variation, Stribos PFE correction risks. OSF gj7xa inaccessible; no independent session data or physical costs. Need external reference and frozen transforms with held-out joint residual coverage."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -876,6 +880,7 @@
     "16890214",
     "17251172",
     "17363274",
+    "17385292",
     "17494703",
     "17519979",
     "17655749",
@@ -1351,6 +1356,7 @@
     "41891008",
     "41903763",
     "41905438",
+    "41912993",
     "41927003",
     "41928425",
     "41943417",
@@ -1418,24 +1424,27 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can independent repeated-session data separate stable subject-specific measurement bias from task-specific physiological response and show positive incremental prediction value beyond no-calibration mean? Prioritize Bényei & Pajkossy OSF gj7xa; if unavailable use an alternative public repeated-session dataset; preregister subject/session split and evaluate joint residual coverage.",
+  "next_question": "Can independently calibrated measurement geometries or modalities with different known nuisance loadings yield a prospectively validated physiological task contrast after all preprocessing is frozen, with session-level joint residual coverage and actual calibration cost? Prioritize public raw repeated-session data, independent reference/phantom and cross-geometry calibration; do not mistake retrospective normalized ICC or normalized-coordinate prediction for physiology.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "distinct_reports": 4,
-    "primary_human_reports": 4,
+    "new_dois": 3,
+    "new_pmids": 2,
+    "distinct_reports": 3,
+    "primary_human_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0133",
+    "mathematical_id": "BKM-M0134",
     "raw_human_analysis": false,
-    "raw_neural_analysis": false,
-    "processed_subject_level_analysis": true,
-    "subject_n": 27,
-    "new_subject_n": 0,
-    "synthetic_computation": false,
-    "baseline_mse": 0.010111198593469036,
-    "nested_zero_cost_mse": 0.010186698450646956,
-    "positive_cost_gaze_selections": 0,
-    "independent_session_holdout": false
+    "processed_subject_level_analysis": false,
+    "aggregate_summary_audit": true,
+    "synthetic_computation": true,
+    "independent_session_holdout": false,
+    "grid": {
+      "n": 72900,
+      "viol": 0,
+      "maxSlackUsed": 1,
+      "rawWrong": 8532,
+      "cert": 19250,
+      "certWrong": 0
+    }
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
