@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-138",
-  "last_path": "BKM/runs/20261209T211121Z-BKM-138.json",
-  "last_commit": "9e130b5e6eb83776e89b4d4030df9c36879d0858",
+  "last_run": "BKM-139",
+  "last_path": "BKM/runs/20261209T221121Z-BKM-139.json",
+  "last_commit": "424fea31b68966efe8aae4070907bf9af6e7d50b",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -285,6 +285,7 @@
     "10.1088/1741-2552/ae10e1",
     "10.1088/1741-2552/ae5b26",
     "10.1088/1741-2552/aeb0ce",
+    "10.1088/1741-2552/aec595",
     "10.1088/1741-2552/aec66d",
     "10.1088/1741-2560/10/2/026009",
     "10.1088/1741-2560/11/1/016008",
@@ -318,6 +319,7 @@
     "10.1109/7333.948456",
     "10.1109/EMBC.2015.7319296",
     "10.1109/EMBC.2019.8857713",
+    "10.1109/JBHI.2026.3759803",
     "10.1109/TBME.2019.2930186",
     "10.1109/TBME.2025.3589970",
     "10.1109/TITB.2012.2207400",
@@ -557,6 +559,7 @@
     "10.3389/fnins.2022.803297",
     "10.3389/fnins.2022.828283",
     "10.3389/fnins.2026.1756386",
+    "10.3389/fnins.2026.1865301",
     "10.3389/fnrgo.2026.1804143",
     "10.3389/fnsys.2018.00042",
     "10.3389/fnsys.2022.786200",
@@ -605,7 +608,7 @@
     "10.7554/eLife.90912",
     "10.7554/elife.78717"
   ],
-  "next_frontier": "F07w",
+  "next_frontier": "F07x",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -880,7 +883,9 @@
     "F07s M0136: neutral-context contrast extrapolation has sharp curvature Qab + common C + weighted residual bound; unknown curvature outside observed doses defeats identification. Actual source audit Jorge Fig 5: mean pulse/motion/neural+residual 86.17/7.83/6%; Fellner motion confounding, Chun context effects, Sun correction. OpenNeuro task timing fetched but derivatives inaccessible. No individual data or physical cost validation; next independent motion reference held-out tests.",
     "F07t M0137: frozen reference subtraction has sharp worst-case bound B(b)=M(|a0-b|+d)+|b|(LG+F)+E; correct only when M>LG+F under equal error budgets. Task-fit OLS can erase correlated true signal with perfect motion reference. Kraljic within-person VEP caveat; Daniel <5Hz residual; Steyrl published SNR paired audit +3.77 dB, no raw session data, OSF 2ey74 inaccessible. Validate leakage/drift independently and compare equal total cost.",
     "F07u M0138: signed matched probes identify frozen affine transfer on spanned target subspace. Operator norm plus column error/drift bounds preserves worst-direction amplitude; individual column checks insufficient (56 false passes of 169 on 2401 integer matrices). Downey condition-wise optimum not independent holdout; correlation/VAF scale invariant, Sweeney nearby reference approximate, Yang labels not clean ground truth. DNS blocked waveforms; no actual cost benchmark. Need frozen independent phantom and human reference sessions.",
-    "F07v M0139: equal-count/equal-squared-norm corner vs axis probes; mixed interaction invisible on axes, corner interpolation sharp epsilon under bilinear, epsilon+2delta+rho with bounded residual/drift. Corners blind to pure curvature. Monachino amplitude distortion, Zhang residual blink confounding, Winkler EOG-regression null, Dimigen overcorrection. BCI Report fixed ridge negative R2 on same phantom secondary only. DNS blocked raw data; no physical cost or independent intent replication."
+    "F07v M0139: equal-count/equal-squared-norm corner vs axis probes; mixed interaction invisible on axes, corner interpolation sharp epsilon under bilinear, epsilon+2delta+rho with bounded residual/drift. Corners blind to pure curvature. Monachino amplitude distortion, Zhang residual blink confounding, Winkler EOG-regression null, Dimigen overcorrection. BCI Report fixed ridge negative R2 on same phantom secondary only. DNS blocked raw data; no physical cost or independent intent replication.",
+    "F07w M0140: four corners plus two orthogonal edge midpoints are rank-minimal for pure quadratic curvature; joint coefficient l_inf error <=2epsilon and global minimax lower bound via ±epsilon(2s²−1). Center-only misses opposite curvature. Conditional deterministic bounded errors, not stochastic or physical cost claim; raw data unavailable. Need independently calibrated residual/drift and source-separated known-input tests.",
+    "Blanco/Tou/Bindra: channel and task dependence, spurious alpha in CNN, nonuniversal reconstruction-to-downstream utility; no independent intervention replication. Zenodo inaccessible, direct DNS failed."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1430,6 +1435,7 @@
     "42493413",
     "42506848",
     "42565919",
+    "42602229",
     "42635839",
     "42636474",
     "42651194",
@@ -1448,11 +1454,13 @@
     "42915317",
     "42919911",
     "42999291",
+    "43071989",
     "43076992",
     "43077836",
     "43079174",
     "43085280",
     "43099185",
+    "43123735",
     "43139649",
     "465579",
     "534667",
@@ -1469,34 +1477,27 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can an independently held-out mixed/interior probe set falsify a frozen bilinear transfer map on real phantom or digital ERP-injection data, and can the minimum number of extra probes bound pure curvature and context drift without assuming identical neural and artifact sources?",
+  "next_question": "Can source-separated clean-input and mixed-artifact held-out probes estimate a useful independent residual/drift budget, and can a frozen denoiser be rejected for hallucinated neural features even when reconstruction metrics improve? Prioritize accessible raw signal or public source-separated benchmark before more synthetic extensions.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "distinct_reports": 4,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "distinct_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0139",
+    "mathematical_id": "BKM-M0140",
     "raw_human_analysis": false,
     "raw_phantom_analysis": false,
     "synthetic_computation": true,
     "published_summary_audit": true,
     "grid": {
-      "configurations": 3024,
-      "points": 244944,
+      "cases": 129600,
       "violations": 0,
-      "maxErrorNumerator": 64,
-      "denominator": 64,
-      "interactionViolations": 0,
-      "axisBlindPairs": 81,
-      "sharp": true,
-      "external_summary": {
-        "wavelet_vs_manual_absolute_pp": 4.1,
-        "wavelet_vs_MARA_absolute_pp": 29.4,
-        "third_party_all_R2": -142.832,
-        "third_party_all_normalized_RMSE": 11.992997957141492,
-        "third_party_brain_R2": 0.567,
-        "third_party_brain_normalized_RMSE": 0.6580273550544841
-      }
+      "maxC2": 4,
+      "maxD2": 4,
+      "sharpJoint": true,
+      "centerBlind": 324,
+      "witnessPoints": 4225,
+      "witnessViolations": 0,
+      "epsilon": 1
     }
   },
   "seen_other_ids": [
