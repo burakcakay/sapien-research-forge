@@ -1,0 +1,387 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-136",
+  "scheduled_slot_utc": "2026-12-09T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-135",
+    "path": "BKM/runs/20261209T181121Z-BKM-135.json",
+    "commit": "a393456d6e1b41aba7d1b520df0c1bacd650bd72",
+    "checkpoint_blob": "42d211c975046455aa8999fec1542ca07c5d871a"
+  },
+  "frontier": "F07t",
+  "source_ledger": [
+    {
+      "doi": "10.3389/fnimg.2022.968363",
+      "pmid": "37555133",
+      "citation": "Kraljič et al., Frontiers in Neuroimaging",
+      "date": "2022-08-29",
+      "url": "https://www.frontiersin.org/journals/neuroimaging/articles/10.3389/fnimg.2022.968363/full",
+      "access": "full HTML methods/results",
+      "type": "controlled within-subject measurement-method comparison",
+      "population": "human healthy young adults",
+      "n": 16,
+      "n_analyzed": {
+        "rest": 12,
+        "VEP": 12,
+        "tapping": 13
+      },
+      "control": "outside-scanner EEG and alternative inside-scanner correction pipelines",
+      "measurement": "EEG spectral power, ERP amplitudes, standardized effects and SNR",
+      "unit": "PSD/ERP/effect size; exact numeric posterior intervals not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Carbon-wire reference regression recovered movement-related alpha/beta changes missed by conventional average artifact subtraction and optimal basis set. However the first VEP difference peak had smaller within-person effect size with CWL than with AAS/OBS despite higher group-level effect size and SNR.",
+      "confounders": [
+        "fixed outside-before-inside order",
+        "different body posture, acoustics, illumination and vigilance",
+        "missing/excluded data",
+        "outside reference not simultaneous ground truth"
+      ],
+      "data_url": "https://osf.io/2ey74/"
+    },
+    {
+      "doi": "10.1002/hbm.24396",
+      "pmid": "30339731",
+      "citation": "Daniel et al., Human Brain Mapping",
+      "date": "2018-10-19",
+      "issue_date": "2019-02",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6492138/",
+      "access": "indexed full-text methods/results excerpts; direct open blocked",
+      "type": "physical head phantom plus superimposed human EEG method comparison",
+      "population": "phantom + one human source recording",
+      "n": 1,
+      "n_unit": "human EEG source; two phantom motion datasets",
+      "control": "known added human EEG and three simultaneous motion sensor types, multiple regression pipelines",
+      "measurement": "recovery of alpha and evoked signals, residual spectral artifact",
+      "unit": "Hz; numeric effect magnitude not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Reference-layer recordings plus multichannel recursive least squares performed best; residual artifact below 5 Hz remained even with the best correction, and head nod and shake differed. All tested methods retained the signal but residual noise could preclude accurate detection.",
+      "confounders": [
+        "additive offline mixture not full biological interaction",
+        "single human signal source",
+        "motion types and amplitudes",
+        "reference geometry and feasibility"
+      ]
+    },
+    {
+      "doi": "10.1007/s10548-017-0606-7",
+      "pmid": "29124547",
+      "citation": "Steyrl et al., Brain Topography",
+      "date": "2017-11-09",
+      "issue_date": "2018-01",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5772120/",
+      "publisher_url": "https://link.springer.com/article/10.1007/s10548-017-0606-7",
+      "access": "indexed full-text methods/results and Table 2 plus publisher HTML",
+      "type": "within-subject EEG method comparison",
+      "population": "human healthy young men",
+      "n": 7,
+      "n_analyzed": 6,
+      "control": "online AAS, offline AAS, outside-scanner EEG",
+      "measurement": "occipital visual evoked potential SNR, alpha amplitude ratio, NRMSD",
+      "unit": "SNR dB (20 log10 amplitude ratio)",
+      "effect_size": {
+        "reported_relative_SNR_db_number_improvement_percent": [
+          25,
+          63
+        ],
+        "note": "authors' percentages refer to numeric dB metric; use dB difference or linear amplitude ratio instead"
+      },
+      "uncertainty": null,
+      "finding": "Online AAS+RLAF improved SNR in all six analyzed participants versus online AAS; outside EEG remained higher for all. No inferential comparison by authors because sample small.",
+      "confounders": [
+        "one withdrawal",
+        "outside-first order",
+        "selection of channels by outside response",
+        "unstable pulse artifact detection",
+        "small all-male sample"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "BKM-136-E1",
+      "doi": "10.3389/fnimg.2022.968363",
+      "claim": "Group SNR and individual task effect can diverge; physical artifact reference improves some but not all outcomes.",
+      "evidence": "controlled_human",
+      "control_status": "measurement only"
+    },
+    {
+      "id": "BKM-136-E2",
+      "doi": "10.1002/hbm.24396",
+      "claim": "Known-signal phantom mixture demonstrates incomplete removal even after reference correction.",
+      "evidence": "phantom_plus_human_signal",
+      "control_status": "measurement only"
+    },
+    {
+      "id": "BKM-136-E3",
+      "doi": "10.1007/s10548-017-0606-7",
+      "claim": "Online reference filtering improved published VEP SNR in six participants; direct outside reference still better.",
+      "evidence": "controlled_human",
+      "control_status": "measurement only"
+    }
+  ],
+  "data_access": {
+    "OSF": "https://osf.io/2ey74/",
+    "status": "web landing and API inaccessible; container curl DNS failure",
+    "raw_human_analysis": false,
+    "independent_session_holdout": false,
+    "published_participant_summary_audit": true,
+    "excluded_duplicate": "10.1109/TNSRE.2020.3000971 already in checkpoint",
+    "platforms": [
+      "PubMed index",
+      "PMC index",
+      "Frontiers HTML",
+      "Springer HTML",
+      "OSF attempted"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "x_neural",
+      "m_motion",
+      "y_EEG",
+      "r_reference",
+      "b_frozen_weight",
+      "y_corrected",
+      "v_feedback",
+      "w_disturbance"
+    ],
+    "edges": [
+      {
+        "from": "u_intent",
+        "to": "x_neural",
+        "sign": "unknown",
+        "evidence": "hypothesis; task effect not exclusive intentional control"
+      },
+      {
+        "from": "u_intent",
+        "to": "m_motion",
+        "sign": "unknown",
+        "evidence": "task-linked motion; Kraljic"
+      },
+      {
+        "from": "m_motion",
+        "to": "y_EEG",
+        "sign": "variable",
+        "evidence": "Daniel, Kraljic"
+      },
+      {
+        "from": "m_motion",
+        "to": "r_reference",
+        "sign": "positive by normalized convention",
+        "evidence": "physical reference design"
+      },
+      {
+        "from": "x_neural",
+        "to": "r_reference",
+        "sign": "unknown",
+        "evidence": "hypothetical leakage to calibrate"
+      },
+      {
+        "from": "r_reference",
+        "to": "y_corrected",
+        "sign": "-b",
+        "evidence": "algebraic subtraction"
+      },
+      {
+        "from": "x_neural",
+        "to": "y_EEG",
+        "sign": "positive by normalization",
+        "evidence": "model"
+      },
+      {
+        "from": "v_feedback",
+        "to": "x_neural",
+        "sign": "unknown",
+        "evidence": "not tested"
+      },
+      {
+        "from": "w_disturbance",
+        "to": "m_motion",
+        "sign": "unknown",
+        "evidence": "pulse/movement confounds"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural state, movement state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u=voluntary input, v=external feedback, w=disturbances; no dynamic parameter estimated",
+    "measurement": "y=H(x)+epsilon; normalized task contrast Y=g+(a0+delta)m+e, R=m+ell*g+f",
+    "target": "g neural task contrast, not proof of independent intentional control",
+    "assumptions": [
+      "scalar linear additive contrast; unit target loading",
+      "a0 independently calibrated and frozen",
+      "|delta|<=d, |m|<=M, |g|<=G, |ell|<=L, |e|<=E, |f|<=F, independent rectangular deterministic uncertainty, all bounds nonnegative",
+      "same normalized units across sessions; no sampling distribution assumed"
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0137",
+    "type": "conditional theorem / application of known weighted absolute-deviation minimax algebra, novelty not established",
+    "derivation": [
+      "estimate g_hat=Y-bR; error=(a0+delta-b)m-b*ell*g+e-b*f",
+      "triangle inequality gives B(b)=M(|a0-b|+d)+|b|(LG+F)+E; independent corners align signs, hence supremum equals B(b)",
+      "minimizer lies between 0 and a0 (projection cannot increase either absolute term), where B is affine; choose b=a0 if M>LG+F, b=0 if M<LG+F, any point on segment when equal",
+      "B*=Md+E+|a0|min(M,LG+F); raw bound uses b=0, improvement=max(0,|a0|(M-LG-F))",
+      "if equal total cost changes E or bounds, recompute and compare with raw E_raw; no empirical cost assumed"
+    ],
+    "falsification": "Calibrate coefficients and bounds on separate physical phantom and human validation blocks; freeze b; held-out joint coverage of task contrast residual and known-signal recovery, test against no subtraction and task-fitted regression at equal total acquisition time. Bound failure falsifies assumptions or calibration coverage, not algebra.",
+    "counterexample": "Even R=m with zero neural leakage, if g=m and Y=2m, task-fitted OLS b=2 erases all genuine neural signal, while independently calibrated a0=1 recovers it. Held-out predictive fit alone may reproduce this error.",
+    "execution": {
+      "language": "JavaScript",
+      "code": "function compute(){\nlet grid={configurations:0,weights:0,endpoint_checks:0,bound_violations:0,sharpness_failures:0,optimum_failures:0,frozen_strictly_better_than_raw:0,raw_strictly_better_than_frozen:0,tie:0};\nfor(const a of [-2,-1,0,1,2])for(const d of [0,1,2])for(const M of [0,1,2,3])for(const G of [0,1,2,3])for(const L of [0,1,2,4])for(const E of [0,1])for(const F of [0,1,2]){\n grid.configurations++;let best=Infinity;\n const bound=b=>4*M*(Math.abs(a-b)+d)+Math.abs(b)*(G*L+F)+E;\n for(let b=-4;b<=4;b++){grid.weights++;const B=bound(b);let mx=0;for(const ds of [-d,d])for(const m of [-M,M])for(const g of [-G,G])for(const l of [-L,L])for(const e of [-E,E])for(const f of [-F,F]){\n const err=Math.abs(4*(a+ds-b)*m-b*l*g+e-b*f);grid.endpoint_checks++;if(err>B)grid.bound_violations++;mx=Math.max(mx,err);\n }if(mx!==B)grid.sharpness_failures++;best=Math.min(best,mx);}\n const raw=bound(0),frozen=bound(a),chosen=4*M>G*L+F?frozen:raw;if(chosen!==best)grid.optimum_failures++;\n if(frozen<raw)grid.frozen_strictly_better_than_raw++;else if(raw<frozen)grid.raw_strictly_better_than_frozen++;else grid.tie++;\n}\nconst table=[[20.7,10.2,6.9,8.6],[13.7,5.7,3.6,6.6],[20.1,15.5,12.4,17.4],[24.2,14.7,8.9,14.5],[23.1,15.5,12,15.5],[23.6,11.5,7.3,11.1]];\nconst dif=table.map(r=>r[3]-r[2]);const mean=x=>x.reduce((s,v)=>s+v,0)/x.length;const avg=mean(dif);const sd=Math.sqrt(dif.reduce((s,x)=>s+(x-avg)**2,0)/(dif.length-1));\nreturn {grid,published_table_audit:{source:\"Steyrl et al. Table 2 (CC BY 4.0), columns outside/offline AAS/online AAS/online AAS+RLAF, dB\",table,paired_difference_db:dif,mean_db:avg,sd_db:sd,descriptive_t95:[avg-2.570582*sd/Math.sqrt(6),avg+2.570582*sd/Math.sqrt(6)],geometric_amplitude_ratio:10**(avg/20),mean_residual_gap_to_outside_db:mean(table.map(r=>r[0]-r[3])),improved_n:dif.filter(x=>x>0).length,interpretation:\"Reanalysis of rounded published summary values, not raw EEG or new trial; t interval exploratory, no multiplicity adjustment; cannot infer neural preservation or time savings.\"},counterexample:{m:[-2,-1,1,2],g:[-2,-1,1,2],y:[-4,-2,2,4],r:[-2,-1,1,2],task_ols:2,frozen_physical_a:1,task_fit_residual:[0,0,0,0],frozen_residual:[-2,-1,1,2]}}\n}\nconsole.log(JSON.stringify(compute()));",
+      "method": "Integer scaled by four: ell=L/4, errors E/4,F/4; enumerate independent endpoint signs and integer weights -4..4; analytic proof extends to all real weights; table audit uses floating point.",
+      "output": {
+        "grid": {
+          "configurations": 5760,
+          "weights": 51840,
+          "endpoint_checks": 3317760,
+          "bound_violations": 0,
+          "sharpness_failures": 0,
+          "optimum_failures": 0,
+          "frozen_strictly_better_than_raw": 2760,
+          "raw_strictly_better_than_frozen": 1488,
+          "tie": 1512
+        },
+        "published_table_audit": {
+          "source": "Steyrl et al. Table 2 (CC BY 4.0), columns outside/offline AAS/online AAS/online AAS+RLAF, dB",
+          "table": [
+            [
+              20.7,
+              10.2,
+              6.9,
+              8.6
+            ],
+            [
+              13.7,
+              5.7,
+              3.6,
+              6.6
+            ],
+            [
+              20.1,
+              15.5,
+              12.4,
+              17.4
+            ],
+            [
+              24.2,
+              14.7,
+              8.9,
+              14.5
+            ],
+            [
+              23.1,
+              15.5,
+              12,
+              15.5
+            ],
+            [
+              23.6,
+              11.5,
+              7.3,
+              11.1
+            ]
+          ],
+          "paired_difference_db": [
+            1.6999999999999993,
+            2.9999999999999996,
+            4.999999999999998,
+            5.6,
+            3.5,
+            3.8
+          ],
+          "mean_db": 3.766666666666666,
+          "sd_db": 1.400952057233461,
+          "descriptive_t95": [
+            2.296457554014718,
+            5.2368757793186145
+          ],
+          "geometric_amplitude_ratio": 1.5428842060004095,
+          "mean_residual_gap_to_outside_db": 8.616666666666667,
+          "improved_n": 6,
+          "interpretation": "Reanalysis of rounded published summary values, not raw EEG or new trial; t interval exploratory, no multiplicity adjustment; cannot infer neural preservation or time savings."
+        },
+        "counterexample": {
+          "m": [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "g": [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "y": [
+            -4,
+            -2,
+            2,
+            4
+          ],
+          "r": [
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "task_ols": 2,
+          "frozen_physical_a": 1,
+          "task_fit_residual": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "frozen_residual": [
+            -2,
+            -1,
+            1,
+            2
+          ]
+        }
+      }
+    }
+  },
+  "control_axes": {
+    "measurability": "supported conditionally; individual reliability remains limited",
+    "modulation": "task-associated EEG changes, not new selective learned control",
+    "causal_effect": "instrumental correction effects only; intentional neural causal attribution not isolated",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "not established; independent session data inaccessible"
+  },
+  "red_team": [
+    "Reference leakage and calibration drift require physical validation, not task regression.",
+    "Task-locked genuine activity can correlate with motion; OLS prediction is not source recovery.",
+    "Rectangular bounds may be overly conservative; if estimated from same task they invalidate certification.",
+    "SNR, group effects and individual signal preservation are different endpoints; outside EEG changes context.",
+    "Small sample, nonrandom order, selection, publication bias not quantified; no independent intervention replication.",
+    "Cost of sensors and calibration not measured; no risky self-experiment or clinical recommendation."
+  ],
+  "negative_null_findings": [
+    "No independent human session data retrieved; no new actual physiological control or retention evidence.",
+    "CWL did not uniformly improve individual ERP effects despite SNR benefit; residual <5 Hz artifacts in phantom comparison.",
+    "Frozen correction is not minimax-beneficial when leakage plus reference noise exceeds motion budget; task-fitted correction can erase all target activity even with perfect physical reference.",
+    "No empirical resource saving or general performance superiority."
+  ],
+  "next_frontier": "F07u",
+  "next_question": "Can a genuinely independent reference and known-signal injection or matched no-feedback blocks calibrate joint leakage/drift budgets, and does a held-out individual signal-preservation endpoint justify the cost of correction? Prioritize accessible smaller EEG phantom or dual-layer datasets and compare task-fitted, frozen, no-subtraction methods at equal total cost.",
+  "decisions": [
+    "Selected scalar minimax abstention threshold and independent calibration transfer",
+    "Selected three distinct source reports and reanalyzed published rounded participant SNR summaries rather than inaccessible OSF raw data",
+    "Selected synthetic integer grid only as algebra audit; not biological benchmark"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "other_projects": false
+  }
+}
