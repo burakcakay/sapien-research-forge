@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-116",
-  "last_path": "BKM/runs/20261208T231121Z-BKM-116.json",
-  "last_commit": "1839aab8c88fd8196609175870932046b4f2b03d",
+  "last_run": "BKM-117",
+  "last_path": "BKM/runs/20261209T001121Z-BKM-117.json",
+  "last_commit": "b02dae062753887e6cd3a5bf4a8b0d35bb356a5e",
   "seen_dois": [
     "10.1523/JNEUROSCI.0688-16.2017",
     "10.1093/brain/awab370",
@@ -506,9 +506,14 @@
     "10.1523/JNEUROSCI.1671-16.2016",
     "10.1016/j.neuroimage.2021.118160",
     "10.1016/j.neuroimage.2014.05.055",
-    "10.1007/s10548-025-01143-w"
+    "10.1007/s10548-025-01143-w",
+    "10.1523/JNEUROSCI.1194-19.2019",
+    "10.1523/ENEURO.0401-17.2018",
+    "10.1523/JNEUROSCI.0782-24.2024",
+    "10.1038/s41467-021-26978-2",
+    "10.1016/j.brs.2025.03.020"
   ],
-  "next_frontier": "F07a",
+  "next_frontier": "F07b",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -745,7 +750,9 @@
     "F06y BKM-M0116: symmetric signed probe variance contrast identifies random kernel covariance under invariant additive noise, even correlated baseline. Input-dependent noise gives full observational equivalent fixed kernel. Need calibrated noise and repeated readouts.",
     "Wolff, Nakuci, Karabay, Uluç and Barbosa (correction retained) show trial variability and probe-specific decoding but no new proof of voluntary kernel control; previous five-subject heldout mixture advantage exploratory, no raw neural fit.",
     "F06z BKM-M0117: cross-view signed covariance cancels heteroscedastic private errors under conditional zero means and cross-error covariance bound; shared nuisance exactly mimics switching. Scalar nonlinear z gives rank-2 kernel covariance; no dimension proof.",
-    "Churchland input-dependent shared variance, Wolff prestimulus state, Arazi ERP null, Goris shared gain, Dubarry/Kleeva modality artifacts; independent calibrated nuisance bound and within-trial heldout model test pending; no new raw neural data."
+    "Churchland input-dependent shared variance, Wolff prestimulus state, Arazi ERP null, Goris shared gain, Dubarry/Kleeva modality artifacts; independent calibrated nuisance bound and within-trial heldout model test pending; no new raw neural data.",
+    "F07a BKM-M0118: local Jacobian rank bound via fixed-state smooth bottleneck; finite difference curvature, endpoint noise and reference residual budget; scalar nonlinear and state-mixture counterexamples. No human calibration.",
+    "Wolff cross-modal transfer null, Mostert gaze confound, Kabir replicated state-associated response, Makkinayeri HMM state association, 2022 low-dimensional fMRI perturbation; raw neural data not processed. Independent pre-state and artifact calibration remain open."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1238,16 +1245,21 @@
     "28053033",
     "34058331",
     "24862073",
-    "41042404"
+    "41042404",
+    "31754009",
+    "30310862",
+    "39164105",
+    "35013147",
+    "40169093"
   ],
-  "next_question": "Can independently calibrated artifact reference channels and within-trial paired probe histories bound stimulus-dependent common-mode contamination and discriminate nonlinear scalar switching from multi-state dynamics out of sample?",
+  "next_question": "Can independent pre-state decoding and held-out joint-probe predictions bound residual heterogeneity tightly enough for a local Jacobian rank certificate, or do state-dependent neural responses remain observationally equivalent?",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "distinct_primary_reports": 6,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "distinct_primary_reports": 5,
     "distinct_confirmed_primary_cohorts": null,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0117",
+    "mathematical_id": "BKM-M0118",
     "raw_human_analysis": false,
     "raw_neural_analysis": false,
     "synthetic_computation": true
