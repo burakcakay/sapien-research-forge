@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-139",
-  "last_path": "BKM/runs/20261209T221121Z-BKM-139.json",
-  "last_commit": "424fea31b68966efe8aae4070907bf9af6e7d50b",
+  "last_run": "BKM-140",
+  "last_path": "BKM/runs/20261209T231121Z-BKM-140.json",
+  "last_commit": "1863d32455146d302cbaef2b5d89198d73a6f0b6",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -319,6 +319,8 @@
     "10.1109/7333.948456",
     "10.1109/EMBC.2015.7319296",
     "10.1109/EMBC.2019.8857713",
+    "10.1109/EMBC53108.2024.10782132",
+    "10.1109/JBHI.2025.3535592",
     "10.1109/JBHI.2026.3759803",
     "10.1109/TBME.2019.2930186",
     "10.1109/TBME.2025.3589970",
@@ -579,6 +581,7 @@
     "10.3390/s24082630",
     "10.3390/s24165207",
     "10.3390/s24165253",
+    "10.3390/s26092581",
     "10.3390/s26175539",
     "10.3390/sports14070305",
     "10.3758/bf03193669",
@@ -608,7 +611,7 @@
     "10.7554/eLife.90912",
     "10.7554/elife.78717"
   ],
-  "next_frontier": "F07x",
+  "next_frontier": "F07y",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -885,7 +888,8 @@
     "F07u M0138: signed matched probes identify frozen affine transfer on spanned target subspace. Operator norm plus column error/drift bounds preserves worst-direction amplitude; individual column checks insufficient (56 false passes of 169 on 2401 integer matrices). Downey condition-wise optimum not independent holdout; correlation/VAF scale invariant, Sweeney nearby reference approximate, Yang labels not clean ground truth. DNS blocked waveforms; no actual cost benchmark. Need frozen independent phantom and human reference sessions.",
     "F07v M0139: equal-count/equal-squared-norm corner vs axis probes; mixed interaction invisible on axes, corner interpolation sharp epsilon under bilinear, epsilon+2delta+rho with bounded residual/drift. Corners blind to pure curvature. Monachino amplitude distortion, Zhang residual blink confounding, Winkler EOG-regression null, Dimigen overcorrection. BCI Report fixed ridge negative R2 on same phantom secondary only. DNS blocked raw data; no physical cost or independent intent replication.",
     "F07w M0140: four corners plus two orthogonal edge midpoints are rank-minimal for pure quadratic curvature; joint coefficient l_inf error <=2epsilon and global minimax lower bound via ±epsilon(2s²−1). Center-only misses opposite curvature. Conditional deterministic bounded errors, not stochastic or physical cost claim; raw data unavailable. Need independently calibrated residual/drift and source-separated known-input tests.",
-    "Blanco/Tou/Bindra: channel and task dependence, spurious alpha in CNN, nonuniversal reconstruction-to-downstream utility; no independent intervention replication. Zenodo inaccessible, direct DNS failed."
+    "Blanco/Tou/Bindra: channel and task dependence, spurious alpha in CNN, nonuniversal reconstruction-to-downstream utility; no independent intervention replication. Zenodo inaccessible, direct DNS failed.",
+    "F07x M0141: source-separated EEGdenoiseNet row-holdout real preprocessed waveform audit, 256 train/128 cal/256 test. Per-bin LS at 0dB improves MSE 1 -> .2892, but 10Hz signed paired error .016665 -> .018495, 2Hz target gain .39536; frozen 0dB null threshold yields 152/256 false positives at -5dB 2Hz vs 5/256 at 0dB. Scalar gain .5; method-specific recalibrated thresholds cancel gain and do not fix detection. Exact even/odd signed pair identity; real human control not established. Need cross-artifact, subject/session provenance, phase and physical cost."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1342,6 +1346,8 @@
     "39981599",
     "40013416",
     "40024366",
+    "40031339",
+    "40039138",
     "40046718",
     "40096591",
     "40115048",
@@ -1416,6 +1422,7 @@
     "41965881",
     "41993140",
     "42070681",
+    "42122304",
     "42126024",
     "42156977",
     "42201954",
@@ -1477,27 +1484,302 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can source-separated clean-input and mixed-artifact held-out probes estimate a useful independent residual/drift budget, and can a frozen denoiser be rejected for hallucinated neural features even when reconstruction metrics improve? Prioritize accessible raw signal or public source-separated benchmark before more synthetic extensions.",
+  "next_question": "Can a fixed denoiser maintain signed target amplitude and frozen null threshold when artifact type changes from EOG to EMG or mixed, with source/subject/session independence and a comparison to equally resourced baselines? Use same stored blob provenance and add phase-sensitive tests.",
   "last_delta": {
     "new_dois": 3,
     "new_pmids": 3,
     "distinct_reports": 3,
     "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0140",
+    "mathematical_id": "BKM-M0141",
     "raw_human_analysis": false,
+    "preprocessed_human_waveform_analysis": true,
     "raw_phantom_analysis": false,
-    "synthetic_computation": true,
-    "published_summary_audit": true,
-    "grid": {
-      "cases": 129600,
-      "violations": 0,
-      "maxC2": 4,
-      "maxD2": 4,
-      "sharpJoint": true,
-      "centerBlind": 324,
-      "witnessPoints": 4225,
-      "witnessViolations": 0,
-      "epsilon": 1
+    "synthetic_injection": true,
+    "training_rows": 256,
+    "calibration_rows": 128,
+    "test_rows": 256,
+    "results": {
+      "sample_rate_hz": 256,
+      "target_hz": [
+        2,
+        10,
+        30
+      ],
+      "train": 256,
+      "cal": 128,
+      "test": 256,
+      "global": 0.5000000000000003,
+      "gain_targets": [
+        0.3953556552653243,
+        0.9935394033958018,
+        0.9791807116590044
+      ],
+      "methods": {
+        "raw": [
+          {
+            "snr_db": 0,
+            "mse": 0.999999999999998,
+            "clean_mse": 0,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.5892196389635662,
+                "null_gt_02": 191,
+                "null_gt_frozen95": 5,
+                "plus_detect": 84,
+                "minus_detect": 86,
+                "even_abs": 0.3433827481887858,
+                "odd_abs_error": 3.361026734705064e-17,
+                "worst_pair_abs": 0.34338274818878584,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.05765631506949011,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 5,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.01666467143272474,
+                "odd_abs_error": 0,
+                "worst_pair_abs": 0.01666467143272474,
+                "identity_max_error": 1.3877787807814457e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.01700345582756848,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 1,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.0029672438156255745,
+                "odd_abs_error": 0,
+                "worst_pair_abs": 0.0029672438156255745,
+                "identity_max_error": 0
+              }
+            ]
+          },
+          {
+            "snr_db": -5,
+            "mse": 3.1622776601684035,
+            "clean_mse": 0,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.5892196389635662,
+                "null_gt_02": 216,
+                "null_gt_frozen95": 152,
+                "plus_detect": 104,
+                "minus_detect": 99,
+                "even_abs": 0.6106304708666979,
+                "odd_abs_error": 4.163336342344337e-17,
+                "worst_pair_abs": 0.6106304708666979,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.05765631506949011,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 31,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.02963444208387823,
+                "odd_abs_error": 0,
+                "worst_pair_abs": 0.02963444208387823,
+                "identity_max_error": 2.7755575615628914e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.01700345582756848,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 8,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.005276588581892288,
+                "odd_abs_error": 0,
+                "worst_pair_abs": 0.005276588581892288,
+                "identity_max_error": 0
+              }
+            ]
+          }
+        ],
+        "scalar": [
+          {
+            "snr_db": 0,
+            "mse": 0.49777604853236485,
+            "clean_mse": 0.24999999999999353,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.29460981948178333,
+                "null_gt_02": 115,
+                "null_gt_frozen95": 5,
+                "plus_detect": 84,
+                "minus_detect": 86,
+                "even_abs": 0.17169137409439297,
+                "odd_abs_error": 0.1499999999999992,
+                "worst_pair_abs": 0.32169137409439297,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.028828157534745075,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 5,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.008332335716362372,
+                "odd_abs_error": 0.1499999999999992,
+                "worst_pair_abs": 0.1583323357163623,
+                "identity_max_error": 2.7755575615628914e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.008501727913784245,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 1,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.0014836219078127886,
+                "odd_abs_error": 0.1499999999999992,
+                "worst_pair_abs": 0.15148362190781264,
+                "identity_max_error": 0
+              }
+            ]
+          },
+          {
+            "snr_db": -5,
+            "mse": 1.0366146079382779,
+            "clean_mse": 0.24999999999999353,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.29460981948178333,
+                "null_gt_02": 183,
+                "null_gt_frozen95": 152,
+                "plus_detect": 104,
+                "minus_detect": 99,
+                "even_abs": 0.30531523543334904,
+                "odd_abs_error": 0.14999999999999922,
+                "worst_pair_abs": 0.455315235433349,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.028828157534745075,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 31,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.01481722104193912,
+                "odd_abs_error": 0.1499999999999992,
+                "worst_pair_abs": 0.16481722104193897,
+                "identity_max_error": 2.7755575615628914e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.008501727913784245,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 8,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.002638294290946146,
+                "odd_abs_error": 0.1499999999999992,
+                "worst_pair_abs": 0.15263829429094602,
+                "identity_max_error": 0
+              }
+            ]
+          }
+        ],
+        "spectral": [
+          {
+            "snr_db": 0,
+            "mse": 0.28921684452395946,
+            "clean_mse": 0.09574866552170479,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.23295131645763853,
+                "null_gt_02": 51,
+                "null_gt_frozen95": 5,
+                "plus_detect": 84,
+                "minus_detect": 86,
+                "even_abs": 0.1357583114169853,
+                "odd_abs_error": 0.18139330342040214,
+                "worst_pair_abs": 0.31715161483738796,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.05728382087614158,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 5,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.0165570077130564,
+                "odd_abs_error": 0.0019381789812594752,
+                "worst_pair_abs": 0.01849518669431589,
+                "identity_max_error": 1.3877787807814457e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.01664945597790095,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 1,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.0029054679110500276,
+                "odd_abs_error": 0.006245786502298678,
+                "worst_pair_abs": 0.00915125441334871,
+                "identity_max_error": 0
+              }
+            ]
+          },
+          {
+            "snr_db": -5,
+            "mse": 0.7101612159477201,
+            "clean_mse": 0.09574866552170479,
+            "target": [
+              {
+                "hz": 2,
+                "threshold_cal_0dB": 0.23295131645763853,
+                "null_gt_02": 170,
+                "null_gt_frozen95": 152,
+                "plus_detect": 104,
+                "minus_detect": 99,
+                "even_abs": 0.2414162099344769,
+                "odd_abs_error": 0.18139330342040214,
+                "worst_pair_abs": 0.4228095133548795,
+                "identity_max_error": 5.551115123125783e-17
+              },
+              {
+                "hz": 10,
+                "threshold_cal_0dB": 0.05728382087614158,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 31,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.02944298590798384,
+                "odd_abs_error": 0.0019381789812594752,
+                "worst_pair_abs": 0.031381164889243314,
+                "identity_max_error": 1.3877787807814457e-17
+              },
+              {
+                "hz": 30,
+                "threshold_cal_0dB": 0.01664945597790095,
+                "null_gt_02": 0,
+                "null_gt_frozen95": 8,
+                "plus_detect": 256,
+                "minus_detect": 256,
+                "even_abs": 0.005166733762749067,
+                "odd_abs_error": 0.006245786502298678,
+                "worst_pair_abs": 0.011412520265047747,
+                "identity_max_error": 0
+              }
+            ]
+          }
+        ]
+      }
     }
   },
   "seen_other_ids": [
