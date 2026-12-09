@@ -1,0 +1,435 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-134",
+  "scheduled_slot_utc": "2026-12-09T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261209T161121Z-BKM-133.json",
+    "last_commit": "0c5548ce10a1b5b57e478ac22bca958805df4c18",
+    "checkpoint_blob": "41d18c2d08c90271c70589768d29f0c6e1dfe673"
+  },
+  "frontier": "F07r",
+  "source_ledger": [
+    {
+      "citation": "Martinez-Alberquilla et al., Ophthalmic Physiol Opt",
+      "date": "2025-04-09",
+      "doi": "10.1111/opo.13507",
+      "pmid": "40202542",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40202542/",
+      "access": "PubMed abstract",
+      "n": 80,
+      "species": "human",
+      "study_type": "prospective paired comparison",
+      "control": "four devices, two lighting settings, three repeats",
+      "measurement": "pupil diameter and repeatability/ agreement",
+      "units": "mm",
+      "effect": {
+        "best_low_photopic_R": 0.52,
+        "best_mesopic_R": 0.68,
+        "similar_design_mesopic_LoA_approx": 2
+      },
+      "uncertainty": null,
+      "confounders": [
+        "open/closed field",
+        "lighting",
+        "no independent ground truth"
+      ]
+    },
+    {
+      "citation": "Davidova et al., Graefes Arch Clin Exp Ophthalmol",
+      "date": "2026-09-29",
+      "doi": "10.1007/s00417-026-07509-5",
+      "pmid": "42809009",
+      "url": "https://link.springer.com/article/10.1007/s00417-026-07509-5",
+      "access": "publisher full HTML and PubMed metadata",
+      "n": 37,
+      "species": "human",
+      "study_type": "prospective randomized device order",
+      "control": "Pentacam, MS-39, PupilX",
+      "measurement": "pupil diameter, paired difference, ICC",
+      "units": "mm",
+      "effect": {
+        "best_pair_mean": 0.07,
+        "SD": 0.33,
+        "LoA": [
+          -0.58,
+          0.72
+        ],
+        "p": 0.204,
+        "second_pair_mean": 0.23,
+        "second_pair_SD": 0.7,
+        "second_pair_LoA": [
+          -1.14,
+          1.6
+        ],
+        "predefined_acceptance": [
+          -0.5,
+          0.5
+        ],
+        "ICC_reported_above": 0.95
+      },
+      "uncertainty": {
+        "type": "SD and individual agreement limits, not mean CI",
+        "n": 37
+      },
+      "confounders": [
+        "illumination spectra and intensities",
+        "accommodation/fixation",
+        "different rooms",
+        "monocular/binocular",
+        "single session",
+        "healthy sample"
+      ]
+    },
+    {
+      "citation": "McKay et al., Concussion",
+      "date": "2020-10-28",
+      "doi": "10.2217/cnc-2020-0016",
+      "pmid": "33204494",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33204494/",
+      "access": "PubMed abstract and indexed PMC methods; direct PMC challenged",
+      "n": 70,
+      "species": "human",
+      "study_type": "30 simultaneous and 40 additional serial participants",
+      "control": "smartphone versus portable infrared",
+      "measurement": "failure and dynamic agreement",
+      "units": "proportion of attempts",
+      "effect": {
+        "smartphone_failure": 0.3,
+        "infrared_failure": 0.04,
+        "fisher_p": 0.0001,
+        "simultaneous_n": 30,
+        "serial_n": 40,
+        "dynamic_disagreement": true
+      },
+      "uncertainty": null,
+      "confounders": [
+        "different eyes",
+        "consensual reflex assumption",
+        "illumination and segmentation",
+        "nonrandom missingness"
+      ]
+    },
+    {
+      "citation": "Kazanci et al., Doc Ophthalmol",
+      "date": "2026-11-24",
+      "doi": "10.1007/s10633-026-10169-9",
+      "pmid": "43079174",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43079174/",
+      "access": "PubMed and Springer indexed abstract",
+      "n": 68,
+      "species": "human",
+      "study_type": "same-session preoperative measurement analysis",
+      "control": "two monocular closed-field devices versus binocular Metrovision",
+      "measurement": "pupil diameter, ICC and paired agreement",
+      "units": "mm",
+      "effect": {
+        "metrovision_MS39_ICC_photopic": 0.84,
+        "mesopic": 0.827,
+        "scotopic": 0.786,
+        "mesopic_bias": 0.18,
+        "metrovision_Pentacam_photopic_bias": -0.65,
+        "photopic_p_lt": 0.001
+      },
+      "uncertainty": null,
+      "confounders": [
+        "refractive surgery candidates",
+        "illumination/fixation",
+        "no neutral gold standard",
+        "non-significance not equivalence"
+      ]
+    },
+    {
+      "citation": "Bondi et al., NeuroImage",
+      "date": "2025-06-06",
+      "doi": "10.1016/j.neuroimage.2025.121311",
+      "pmid": "40484327",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40484327/",
+      "access": "PubMed abstract/figure legends; indexed PMC discussion",
+      "n": 17,
+      "species": "human",
+      "study_type": "concurrent EEG-fMRI task analysis",
+      "control": "motor imagery/execution, rest, lateralized tasks",
+      "measurement": "alpha ERD versus contralateral sensorimotor BOLD t-statistics",
+      "units": "dimensionless",
+      "effect": {
+        "r": -0.49,
+        "p_lt": 0.05,
+        "n_for_reported_r": 17,
+        "integrated_maps_n": 10
+      },
+      "uncertainty": null,
+      "confounders": [
+        "fixed-effects group maps",
+        "common task timing",
+        "hemodynamic model",
+        "movement/arousal",
+        "not independent causal selectivity"
+      ]
+    },
+    {
+      "citation": "Lioi et al., Scientific Data",
+      "date": "2020-06-10",
+      "doi": "10.1038/s41597-020-0498-3",
+      "pmid": "32523031",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32523031/",
+      "access": "PubMed and indexed publisher/PMC methods/data records",
+      "n": 30,
+      "species": "human",
+      "study_type": "data descriptor; not independent intervention replication",
+      "control": "unimodal and bimodal motor imagery NF",
+      "measurement": "simultaneous EEG/fMRI and NF scores",
+      "units": "microvolt and BOLD-derived scores",
+      "effect": {
+        "public_n": 27,
+        "XP1_n": 10,
+        "XP2_n": 17,
+        "XP1_GB": 18,
+        "XP2_GB_approx": 26
+      },
+      "uncertainty": null,
+      "confounders": [
+        "consent selection",
+        "distinct protocols",
+        "possible overlap with archived intervention studies",
+        "MRI/EEG artifacts"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "source": "10.1007/s00417-026-07509-5",
+      "finding": "Device illumination and fixation may change actual pupil state, not just readout bias. Near-zero paired mean coexists with individual agreement limits outside tolerance."
+    },
+    {
+      "source": "10.1111/opo.13507",
+      "finding": "Within-device repeatability does not establish interchangeability."
+    },
+    {
+      "source": "10.2217/cnc-2020-0016",
+      "finding": "Simultaneous dynamic disagreement and differential measurement failure."
+    },
+    {
+      "source": "10.1007/s10633-026-10169-9",
+      "finding": "Agreement depends on lighting and device design."
+    },
+    {
+      "source": "10.1016/j.neuroimage.2025.121311",
+      "finding": "Electrical and hemodynamic task-related inverse covariation, not unique target identification."
+    },
+    {
+      "source": "10.1038/s41597-020-0498-3",
+      "finding": "Public paired multimodal data identified; no new effect estimate."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "Springer full HTML",
+      "indexed PMC/Nature",
+      "OpenNeuro landing pages"
+    ],
+    "public_datasets": [
+      {
+        "id": "ds002336",
+        "url": "https://doi.org/10.18112/openneuro.ds002336.v2.0.0",
+        "n": 10
+      },
+      {
+        "id": "ds002338",
+        "url": "https://doi.org/10.18112/openneuro.ds002338.v2.0.0",
+        "n": 17
+      }
+    ],
+    "limitations": "Direct PMC challenge; Nature direct open failed; indexed content available. OpenNeuro pages no readable lines. Container retrieval of GitHub dataset_description.json failed DNS. No individual files analyzed.",
+    "raw_human_analysis": false,
+    "aggregate_summary_audit": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent/task command"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "d",
+        "type": "device context"
+      },
+      {
+        "id": "x",
+        "type": "physiological target"
+      },
+      {
+        "id": "w",
+        "type": "disturbance/arousal"
+      },
+      {
+        "id": "b",
+        "type": "artifact"
+      },
+      {
+        "id": "y",
+        "type": "readout"
+      },
+      {
+        "id": "z",
+        "type": "anchor"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "10.1016/j.neuroimage.2025.121311",
+        "conditions": "task association, not isolated intent"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "10.1038/s41597-020-0498-3",
+        "conditions": "NF context"
+      },
+      {
+        "from": "d",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": "10.1007/s00417-026-07509-5",
+        "conditions": "illumination and fixation; task interaction not measured"
+      },
+      {
+        "from": "d",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "10.1111/opo.13507",
+        "conditions": "state and readout effects not separately identified"
+      },
+      {
+        "from": "b",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "bias"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "arousal"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "calibrated",
+        "evidence": "model",
+        "conditions": "common target units"
+      },
+      {
+        "from": "d",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "proposed",
+        "conditions": "reference estimates device-by-task interaction"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y_d=H_d(x)+b_d+epsilon_d",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+P_d(x,u,w;theta)",
+    "definitions": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbance",
+      "d": "measurement context",
+      "P_d": "device-induced physical perturbation"
+    },
+    "estimand": "g=E[x|do(u=1),d=neutral]-E[x|do(u=0),d=neutral] in fixed units and matched reference states"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0135",
+    "status": "conditional sharp set-identification via elementary interval algebra; known partial identification, no novelty claim",
+    "assumptions": [
+      "D_d=g+h_d+e_d; h_d actual device-by-command interaction; e_d bounded readout contrast error",
+      "Z_d=h_d+c+f_d; independent anchor estimates same interaction; common offset |c|<=C",
+      "|e_d|<=E_d, |f_d|<=F_d; rectangular independent feasible errors, h_d unrestricted; common calibrated units",
+      "bounds fixed before holdout; neutral reference defined; no post-treatment selection"
+    ],
+    "derivation": "R_d=D_d-Z_d=g-c+e_d-f_d. L=max_d(R_d-E_d-F_d), U=min_d(R_d+E_d+F_d). L>U rejects model. Otherwise exact set g in [L-C,U+C]. Sharp: choose t in [L,U], c in [-C,C], split each R_d-t into feasible e_d-f_d, set h_d=Z_d-c-f_d; reproduce D,Z. If C unbounded g unbounded despite any number of sensors. Width U-L+2C>=2C. Positive certificate iff L>C; negative iff U<-C. For all sensors D=1,Z=0 can mean g=1,h=0,c=0 or g=0,h=1,c=-1 with zero error. Baseline agreement cannot identify interaction.",
+    "falsification": "Held-out empty intersection or independently validated reference contrast outside interval rejects stated budgets/model. Anchor must estimate interaction independently; cross-sensor agreement alone does not establish nonperturbing reference.",
+    "test_criterion": "Predefine neutral target and tolerance; randomized task-by-device crossover in supervised research; validated reference; fit training only, compare held-out coverage, width and total cost to naive pooling. No intervention instructions.",
+    "code": "function audit(){\nlet n=0,viol=0,cert=0,certWrong=0,rawWrong=0,agreeWrong=0,agree=0,naiveBad=0,naiveCert=0;\nfor(let g=-2;g<=2;g++)for(let c=-1;c<=1;c++)for(let h1=-2;h1<=2;h1++)for(let h2=-2;h2<=2;h2++)for(let d1=-1;d1<=1;d1++)for(let d2=-1;d2<=1;d2++)for(let z1=-1;z1<=1;z1++)for(let z2=-1;z2<=1;z2++){\nconst D1=g+h1+d1,D2=g+h2+d2,Z1=h1+c+z1,Z2=h2+c+z2,R1=D1-Z1,R2=D2-Z2,L=Math.max(R1-2,R2-2),U=Math.min(R1+2,R2+2);\nn++;if(L>U||g<L-1||g>U+1)viol++;if(L>1){cert++;if(g<=0)certWrong++}if(D1>0&&D2>0&&g<=0)rawWrong++;if(D1===D2&&D1>0){agree++;if(g<=0)agreeWrong++}if(L>0){naiveCert++;if(g<=0)naiveBad++}\n}\nconst mean=.07,sd=.33,N=37,t=2.028094,half=t*sd/Math.sqrt(N);\nreturn {grid:{n,viol,cert,certWrong,rawWrong,agree,agreeWrong,naiveCert,naiveBad},published_summary:{mean_difference_mm:mean,approx_95pct_mean_CI_mm:[mean-half,mean+half],reported_individual_LoA_mm:[-.58,.72],predefined_acceptance_mm:[-.5,.5],lower_excess_mm:.08,upper_excess_mm:.22,LoA_span_mm:1.30,acceptance_span_mm:1,McKay_failure_difference_percentage_points:26,McKay_failure_ratio:7.5}};\n}\nconsole.log(JSON.stringify(audit()));",
+    "output": {
+      "grid": {
+        "n": 30375,
+        "viol": 0,
+        "cert": 1975,
+        "certWrong": 0,
+        "rawWrong": 1242,
+        "agree": 2025,
+        "agreeWrong": 540,
+        "naiveCert": 5325,
+        "naiveBad": 425
+      },
+      "published_summary": {
+        "mean_difference_mm": 0.07,
+        "approx_95pct_mean_CI_mm": [
+          -0.04002747792082352,
+          0.18002747792082352
+        ],
+        "reported_individual_LoA_mm": [
+          -0.58,
+          0.72
+        ],
+        "predefined_acceptance_mm": [
+          -0.5,
+          0.5
+        ],
+        "lower_excess_mm": 0.08,
+        "upper_excess_mm": 0.22,
+        "LoA_span_mm": 1.3,
+        "acceptance_span_mm": 1,
+        "McKay_failure_difference_percentage_points": 26,
+        "McKay_failure_ratio": 7.5
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "context-specific readouts supported; individual interchangeability not established",
+    "modulation": "device-related pupil differences and task-related EEG/BOLD; intention specificity unknown",
+    "causal_effect": "randomized device order does not isolate voluntary pathway or device physical perturbation",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not established",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Illumination can change biological state itself; discrepancy not necessarily measurement error.",
+    "Common anchor bias exactly confounded with g.",
+    "Paired nonsignificance not individual equivalence; LoA not deterministic bounds or mean CI.",
+    "McKay rates per attempt, unknown denominators; no CI reconstruction.",
+    "Bondi correlation does not distinguish shared arousal/task timing from causal pathway; fixed effects limit generalization.",
+    "Small/selected cohorts, unknown missingness, publication bias unquantified; no individual raw data.",
+    "Public evidence and simulation only; no clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Davidova best-pair LoA outside tolerance despite p=0.204.",
+    "McKay simultaneous dynamic disagreement and higher smartphone failure.",
+    "Common anchor uncertainty yields irreducible 2C width.",
+    "No raw data or independent session verification.",
+    "No confirmed physiological capacity gain."
+  ],
+  "next_frontier": "F07s",
+  "next_question": "Can randomized task-by-device crossover and physically independent reference bound shared anchor drift and device-induced physiological interactions at equal total cost? On public simultaneous EEG-fMRI derivatives first audit task-related agreement versus held-out residual prediction; distinguish readout from perturbation and causal pathway. If anchor not identified, report partial identification.",
+  "decisions": [
+    "Metrology and neurovascular extension; bounded common-anchor model and integer grid chosen for this round; mean CI approximate; not preregistered.",
+    "Six DOI/PMID new against checkpoint, five empirical reports plus one data descriptor, zero independent intervention replications. Yakovlev already present; Bondi preprint not separately counted."
+  ],
+  "sync_scope": "Only BKM/runs and BKM/checkpoint on bkm-research-20261204"
+}
