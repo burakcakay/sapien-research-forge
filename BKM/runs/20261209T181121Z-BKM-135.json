@@ -1,0 +1,379 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-135",
+  "scheduled_slot_utc": "2026-12-09T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-134",
+    "path": "BKM/runs/20261209T171121Z-BKM-134.json",
+    "commit": "47d1d40e8e1976f8fc23fab0df2e85e8008415e6"
+  },
+  "frontier": "F07s",
+  "source_ledger": {
+    "new_dois": [
+      "10.1016/j.neuroimage.2016.03.031",
+      "10.1016/j.neuroimage.2015.07.020",
+      "10.1016/j.jneumeth.2016.05.011",
+      "10.1002/hbm.20758"
+    ],
+    "new_pmids": [
+      "27012498",
+      "26169325",
+      "27172845",
+      "19365799"
+    ],
+    "excluded_seen": [
+      "10.1016/j.neuroimage.2015.04.020",
+      "10.1002/hbm.70127"
+    ],
+    "platforms": [
+      "PubMed",
+      "PMC indexed content",
+      "University of Nottingham and Birmingham repositories",
+      "CIBM PDF",
+      "OpenNeuro GitHub"
+    ],
+    "distinct_primary_reports": 4,
+    "independent_voluntary_intervention_replications": 0
+  },
+  "new_evidence": [
+    {
+      "author": "Fellner et al.",
+      "date": "2016-03-21",
+      "doi": "10.1016/j.neuroimage.2016.03.031",
+      "pmid": "27012498",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27012498/",
+      "additional_url": "https://nottingham-repository.worktribe.com/output/796891",
+      "access": "abstract plus indexed manuscript methods/results excerpts; direct manuscript access failed",
+      "type": "controlled observational comparison of independent cohorts",
+      "species": "human",
+      "n": 41,
+      "n_detail": "19 in scanner of 25; 22 outside of 30; indexed manuscript methods",
+      "control": "same memory encoding task outside scanner, different cohort",
+      "measurement": "EEG theta power, BOLD, motion",
+      "unit": "Hz; mm",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Task-correlated movement below 0.2 mm can create apparent EEG-BOLD associations and task EEG effects. Indexed manuscript reports opposite theta effects across settings.",
+      "confounders": [
+        "different cohorts",
+        "motion covaries with task success",
+        "scanner context",
+        "selection/exclusion"
+      ]
+    },
+    {
+      "author": "Jorge et al.",
+      "date": "2015-07-11",
+      "doi": "10.1016/j.neuroimage.2015.07.020",
+      "pmid": "26169325",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26169325/",
+      "additional_url": "https://cibm.ch/wp-content/uploads/1-s2.0-S1053811915006291-main.pdf",
+      "access": "full paper available, abstract and figure 5 visually checked",
+      "type": "within-recording method comparison",
+      "species": "human",
+      "n": 6,
+      "control": "gradient/pulse correction alone vs motion correction and ICA in same recordings",
+      "measurement": "EEG signal power fractions and visual evoked potential trial consistency",
+      "unit": "percent",
+      "effect_size": {
+        "pulse_range": [
+          81,
+          93
+        ],
+        "motion_range": [
+          4,
+          13
+        ],
+        "neural_plus_residual_range": [
+          3,
+          9
+        ],
+        "motion_correction_power_reduction": 61,
+        "trial_consistency_increase": 62,
+        "combined_power_reduction": 74,
+        "combined_trial_consistency_increase": 86
+      },
+      "uncertainty": null,
+      "finding": "Independent induction-sensitive electrodes revealed substantial movement-related signal power. Fractions are estimates from correction, not ground truth neuronal signal.",
+      "confounders": [
+        "small sample",
+        "correction-derived partition",
+        "7T specific",
+        "possible neural signal removal"
+      ]
+    },
+    {
+      "author": "Chun et al.",
+      "date": "2016-05-09",
+      "doi": "10.1016/j.jneumeth.2016.05.011",
+      "pmid": "27172845",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27172845/",
+      "access": "indexed abstract",
+      "type": "within-subject four-setting comparison",
+      "species": "human",
+      "n": 6,
+      "control": "classic and controlled scanner settings vs standard and modified outside settings",
+      "measurement": "N1P/P300 ERP latency, reaction time, N1P amplitude",
+      "unit": "ms; amplitude unit unverified",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Context delayed ERP and reaction times, reduced N1P amplitude; no electromagnetic field effect on latency prolongation was reported. N1P latency was sensitive to stimulus presentation.",
+      "confounders": [
+        "small n",
+        "posture",
+        "presentation apparatus",
+        "order not verified"
+      ]
+    },
+    {
+      "author": "Sun and Hinrichs",
+      "date": "2009-10",
+      "doi": "10.1002/hbm.20758",
+      "pmid": "19365799",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19365799/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6870712/",
+      "access": "indexed abstract; PMC indexed excerpt",
+      "type": "human recordings and phantom methodological validation",
+      "species": "human and phantom",
+      "n": 6,
+      "control": "movement-adapted artifact templates vs standard template correction",
+      "measurement": "residual gradient artifact spectral power",
+      "unit": "percent",
+      "effect_size": {
+        "reduction_range": [
+          20,
+          50
+        ],
+        "predominant_frequency_hz_lower": 30
+      },
+      "uncertainty": null,
+      "finding": "Movement-adapted correction reduced residual artifact power; not a validation of causal physiological modulation.",
+      "confounders": [
+        "motion extent",
+        "phantom-to-human transfer",
+        "frequency dependence",
+        "correction can alter true signal"
+      ]
+    }
+  ],
+  "data_access": {
+    "dataset": "https://github.com/OpenNeuroDatasets/ds002336",
+    "second_dataset": "https://github.com/OpenNeuroDatasets/ds002338",
+    "metadata": {
+      "path": "task-eegfmriNF_events.tsv",
+      "blob_sha": "ac049c8e07169b43ee45efe165af49aed99d3f89",
+      "rest_blocks": 10,
+      "task_blocks": 10,
+      "block_seconds": 20,
+      "recording_task_seconds": 400
+    },
+    "derivatives_directory": "connector action failed for both repositories; web tree inaccessible",
+    "raw_or_subject_analysis": false,
+    "warning": "Task schedule is not biological data; no held-out prediction or agreement audit possible."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_task",
+      "neural_state",
+      "context_device",
+      "movement",
+      "pulse",
+      "EEG",
+      "BOLD",
+      "induction_reference",
+      "feedback"
+    ],
+    "edges": [
+      {
+        "from": "intent_task",
+        "to": "neural_state",
+        "sign": "unknown",
+        "evidence": "hypothesis; task contrast not selective control"
+      },
+      {
+        "from": "intent_task",
+        "to": "movement",
+        "sign": "context-dependent",
+        "evidence": "10.1016/j.neuroimage.2016.03.031"
+      },
+      {
+        "from": "movement",
+        "to": "EEG",
+        "sign": "frequency/context-dependent",
+        "evidence": "10.1016/j.neuroimage.2016.03.031"
+      },
+      {
+        "from": "movement",
+        "to": "BOLD",
+        "sign": "context-dependent",
+        "evidence": "10.1016/j.neuroimage.2016.03.031"
+      },
+      {
+        "from": "pulse",
+        "to": "EEG",
+        "sign": "variable",
+        "evidence": "10.1016/j.neuroimage.2015.07.020"
+      },
+      {
+        "from": "movement",
+        "to": "induction_reference",
+        "sign": "geometry-dependent",
+        "evidence": "10.1016/j.neuroimage.2015.07.020"
+      },
+      {
+        "from": "context_device",
+        "to": "neural_state",
+        "sign": "unknown",
+        "evidence": "10.1016/j.jneumeth.2016.05.011"
+      },
+      {
+        "from": "neural_state",
+        "to": "EEG",
+        "sign": "variable",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "neural_state",
+        "to": "BOLD",
+        "sign": "variable",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "feedback",
+        "to": "intent_task",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural,vascular,motion,pulse,learning)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+P(x,d,u;theta)",
+    "measurement": "y=H_d(x)+A_d m+epsilon; reference z=J_d m+eta",
+    "u": "assigned intention/task",
+    "v": "external feedback",
+    "w": "disturbance",
+    "d": "abstract device/context perturbation coordinate; not MRI field strength prescription"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0136",
+    "type": "conditional sharp extrapolation bound; standard interpolation remainder and bounded errors, not novel universal theorem",
+    "target": "g=D_true(0), zero-device task contrast, not direct voluntary mechanism",
+    "assumptions": [
+      "0<a<b, same calibrated outcome scale",
+      "randomized task/context contrasts target same population; no carryover or interference",
+      "D_true twice differentiable on [0,b], |D_true''|<=2Q globally",
+      "D_obs(d)=D_true(d)+c+e_d; |c|<=C, |e_d|<=E_d, independent rectangular deterministic uncertainty",
+      "d=0 is a defined hypothetical neutral environment, not necessarily physically attainable"
+    ],
+    "derivation": "g_hat=(b D_obs(a)-a D_obs(b))/(b-a). Lagrange remainder gives |D_true(0)-interpolant(0)|<=Qab. Common c survives because weights sum to 1. Thus |g_hat-g|<=Qab+C+(b E_a+a E_b)/(b-a). Sharp by quadratic D_true=g+kd+q d^2 with q=+/-Q, aligned c,e signs, free intercept/slope. Observational equivalence via adding t(d-a)(d-b) changes g by tab but preserves both observed values. Smooth bump supported in [0,a) shows unbounded uncertainty without external curvature bound, even with arbitrarily many observed doses >=a.",
+    "falsification": "Independently calibrated third-dose secant slope difference exceeding curvature envelope rejects model; neutral-reference held-out discrepancy exceeding bound rejects assumptions. Passing measured doses does not verify curvature on unobserved [0,a).",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function check(){let n=0,viol=0,naiveWrong=0,cert=0,certWrong=0,sharp=0,maxErr=0;for(let a=1;a<=4;a++)for(let b=a+1;b<=5;b++){let pairMax=0;const den=b-a,B=a*b*den+den+b+a;for(let g=-3;g<=3;g++)for(let k=-2;k<=2;k++)for(let q=-1;q<=1;q++)for(let c=-1;c<=1;c++)for(let e1=-1;e1<=1;e1++)for(let e2=-1;e2<=1;e2++){const A=g+k*a+q*a*a+c+e1,Z=g+k*b+q*b*b+c+e2,N=b*A-a*Z,err=Math.abs(N-g*den);n++;if(err>B)viol++;pairMax=Math.max(pairMax,err);if(N>0&&g<=0)naiveWrong++;if(N>B){cert++;if(g<=0)certWrong++;}maxErr=Math.max(maxErr,err/den);}if(pairMax===B)sharp++;}return {n,viol,naiveWrong,cert,certWrong,sharp,maxErr};}\nfunction design(Q,C){let best=null;for(let a=1;a<=4;a++)for(let b=a+1;b<=5;b++)for(let n=1;n<60;n++){let E=Q*a*b+C+(b/Math.sqrt(n)+a/Math.sqrt(60-n))/(b-a);if(!best||E<best.E)best={a,b,n1:n,n2:60-n,E};}return {Q,C,best,direct:{n:13,E:C+1/Math.sqrt(13)}};}\nfunction audit(){const pulse=[93,84,86,81,83,90],motion=[4,10,7,13,8,5],residual=[3,6,7,6,9,5];const mean=a=>a.reduce((x,y)=>x+y,0)/a.length;return {mean_percent:[mean(pulse),mean(motion),mean(residual)],motion_ge_residual:motion.filter((x,i)=>x>=residual[i]).length};}\nreturn {grid:check(),designs:[design(0,0.05),design(0.05,0.05),design(0.2,0.05)],published_figure_audit:audit()};",
+      "output": {
+        "grid": {
+          "n": 28350,
+          "viol": 0,
+          "naiveWrong": 6185,
+          "cert": 730,
+          "certWrong": 0,
+          "sharp": 10,
+          "maxErr": 30
+        },
+        "designs": [
+          {
+            "Q": 0,
+            "C": 0.05,
+            "best": {
+              "a": 1,
+              "b": 5,
+              "n1": 45,
+              "n2": 15,
+              "E": 0.30088872056177274
+            },
+            "direct": {
+              "n": 13,
+              "E": 0.32735009811261456
+            }
+          },
+          {
+            "Q": 0.05,
+            "C": 0.05,
+            "best": {
+              "a": 1,
+              "b": 4,
+              "n1": 43,
+              "n2": 17,
+              "E": 0.5341766354555839
+            },
+            "direct": {
+              "n": 13,
+              "E": 0.32735009811261456
+            }
+          },
+          {
+            "Q": 0.2,
+            "C": 0.05,
+            "best": {
+              "a": 1,
+              "b": 2,
+              "n1": 37,
+              "n2": 23,
+              "E": 0.9873123886677893
+            },
+            "direct": {
+              "n": 13,
+              "E": 0.32735009811261456
+            }
+          }
+        ],
+        "published_figure_audit": {
+          "mean_percent": [
+            86.16666666666667,
+            7.833333333333333,
+            6
+          ],
+          "motion_ge_residual": 5
+        }
+      },
+      "design_notes": "Illustrative normalized budget 60: exposed unit costs 1; direct reference setup 20 and unit cost 3, n=floor(40/3)=13. Error budgets 1/sqrt(n) assumed; not deterministic consequence of sample size; no actual cost estimates. Same C for both. Grid uses Q=C=Ea=Eb=1; integer numerator comparisons."
+    }
+  },
+  "control_axes": {
+    "measurement": "artifact contamination and correction evidence",
+    "modulation": "task-related outputs; not isolated intention",
+    "causality": "randomization would identify assigned-task total effect only under stated assumptions",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Shared movement can cause both signals, so correlation or held-out prediction alone does not establish neural source.",
+    "Reference sensors may contain neural leakage, pulse residual or geometry dependence.",
+    "Task-affected motion is a mediator/collider candidate; no naive post-treatment conditioning.",
+    "Crossover requires order/carryover checks and common measurement scale.",
+    "Curvature bound near unobserved zero cannot be inferred by positive-dose fit; common calibration bias survives.",
+    "Small samples, publication bias unquantified, no clinical self-experiments; device setting abstraction is mathematical only."
+  ],
+  "negative_null_findings": [
+    "No individual EEG-fMRI derivatives retrieved; no new real subject-level benchmark.",
+    "No new selective, bidirectional, retained voluntary control evidence.",
+    "No physical cost or physiological curvature calibration, no claimed resource savings."
+  ],
+  "next_frontier": "F07t",
+  "next_question": "Can independently measured motion/artifact channels, trained only on separate calibration runs, bound residual task-coupled motion on held-out multimodal EEG-fMRI data without suppressing genuine neural signal? Use subject/session-held-out negative controls; audit reference drift and equal total cost. Obtain individual derivative files or switch to a smaller verified dataset.",
+  "decisions": [
+    "Selected scanner context and independent artifact sensors as mechanism",
+    "Selected smooth abstract perturbation coordinate and illustrative costs",
+    "Excluded previously seen studies"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_separate": true
+  }
+}
