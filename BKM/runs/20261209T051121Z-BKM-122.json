@@ -1,0 +1,347 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-122",
+  "scheduled_slot_utc": "2026-12-09T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-121",
+    "last_path": "BKM/runs/20261209T041121Z-BKM-121.json",
+    "last_commit": "694f82151334e2354d864ade9a2fb71c72c4dea9",
+    "checkpoint_blob": "08972a5154fd8722147314c2ff4fabe7eb7a665c"
+  },
+  "frontier": "F07f",
+  "source_ledger": [
+    {
+      "citation": "Ramos-Murguialday & Birbaumer",
+      "date": "2015-03-25",
+      "doi": "10.1152/jn.00467.2013",
+      "pmid": "25810484",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25810484/",
+      "access": "abstract plus indexed PMC excerpt; direct PMC blocked",
+      "type": "controlled within-subject human",
+      "species": "human",
+      "n": 9,
+      "comparator": "rest, imagery without feedback, active and passive movement, contingent orthosis BCI",
+      "measurement": "EEG sensorimotor ERD/ERS time-frequency power",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "All movement conditions showed desynchronization; BCI and active/passive patterns differed in temporal and narrow-band features.",
+      "confounders": [
+        "proprioception",
+        "visual feedback",
+        "muscle contraction",
+        "small sample"
+      ]
+    },
+    {
+      "citation": "Schembri et al.",
+      "date": "2019-07",
+      "doi": "10.1109/EMBC.2019.8857093",
+      "pmid": "31946881",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31946881/",
+      "access": "indexed abstract",
+      "type": "comparative human conference study",
+      "species": "human",
+      "n": 5,
+      "comparator": "active vs passive visual oddball response",
+      "measurement": "P300 amplitude and latency",
+      "unit": "amplitude and time; numeric units not verified",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Active task had larger peak; latency difference not discriminable; passive response retained similar morphology.",
+      "confounders": [
+        "attention",
+        "low fidelity EEG",
+        "small sample"
+      ]
+    },
+    {
+      "citation": "Wang et al.",
+      "date": "2023-05-12",
+      "doi": "10.1109/TNSRE.2023.3275572",
+      "pmid": "37171929",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37171929/",
+      "additional_url": "https://www.researchgate.net/publication/370730043_Motor_imagery_and_action_observation_induced_electroencephalographic_activations_to_guide_subject-specific_training_paradigm_a_pilot_study",
+      "access": "abstract and author article text via ResearchGate HTML, methods and qualitative results",
+      "type": "within-subject pilot",
+      "species": "human",
+      "n": 26,
+      "comparator": "observation, imagery, combined observation+imagery; 40 trials per condition",
+      "measurement": "64-channel EEG ERD/ERSP, alpha and beta bands",
+      "unit": "Hz for frequency; quantitative effect not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "In subgroup with weak imagery-related EEG modulation, observation produced stronger modulation; subgroup with stronger imagery features benefited from combined condition.",
+      "confounders": [
+        "post hoc grouping on signal",
+        "visual video vs text in imagery condition",
+        "attention",
+        "healthy students"
+      ]
+    },
+    {
+      "citation": "Johnson et al.",
+      "date": "2026-03-16",
+      "doi": "10.64898/2026.03.13.26348353",
+      "pmid": "41891008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41891008/",
+      "additional_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13015654/",
+      "access": "abstract and indexed methods/results; PMC direct blocked",
+      "type": "preprint, intracortical observational task comparison",
+      "species": "human",
+      "n": 2,
+      "comparator": "identical visual input, imagined vs active vs externally moved limb with imagery",
+      "measurement": "cross-condition neural velocity decoder and target classification",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": "imagery-to-movement generalization lower in both participants, reported Mann-Whitney p<0.001 each",
+      "finding": "Active/passive movement decoders generalized reciprocally; imagery did not transfer comparably. Passive condition included imagined engagement; not a pure involuntary control.",
+      "confounders": [
+        "proprioceptive feedback",
+        "residual limb movement",
+        "n=2",
+        "preprint",
+        "trial dependence"
+      ]
+    },
+    {
+      "citation": "Fujimaki et al.",
+      "date": "2026-12-07",
+      "doi": "10.1038/s42003-026-11335-0",
+      "pmid": null,
+      "url": "https://www.nature.com/articles/s42003-026-11335-0",
+      "access": "publisher indexed accepted article abstract; direct open failed",
+      "type": "double-blind randomized yoked-sham human study, accepted early version",
+      "species": "human",
+      "n": null,
+      "comparator": "veritable vs yoked-sham sensorimotor beta neurofeedback",
+      "measurement": "beta regulation, resting corticospinal excitability, simple reaction time",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Both conditions increased resting excitability; veritable feedback improved target beta regulation but did not change reaction time; sham may prolong reaction time.",
+      "confounders": [
+        "single session",
+        "sham incongruence and engagement",
+        "sample/effect not verified",
+        "possible nonspecific excitability change"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 5,
+    "new_dois": 5,
+    "new_pmids": 4,
+    "preprints": 1,
+    "independent_replications_of_selective_internal_control": 0,
+    "summary": "Passive observation/proprioception can drive target-related signals; feedback-specific neural regulation and nonspecific excitability dissociate."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed excerpts",
+      "ResearchGate article HTML",
+      "Nature indexed accepted article"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_human_reanalysis": false,
+    "raw_neural_analysis": false,
+    "limitations": "No raw data acquired. PMC reCAPTCHA and direct Nature access failure. Johnson preprint repository/data not acquired."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "A",
+        "type": "randomized instruction"
+      },
+      {
+        "id": "u",
+        "type": "voluntary command"
+      },
+      {
+        "id": "S",
+        "type": "sensory cue"
+      },
+      {
+        "id": "N",
+        "type": "attention/arousal/proprioception nuisance"
+      },
+      {
+        "id": "x",
+        "type": "latent physiological state"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "z",
+        "type": "neural observation"
+      },
+      {
+        "id": "Y",
+        "type": "frozen decoder output"
+      },
+      {
+        "id": "T",
+        "type": "target"
+      }
+    ],
+    "edges": [
+      {
+        "from": "A",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "compliance"
+      },
+      {
+        "from": "A",
+        "to": "N",
+        "sign": "unknown",
+        "evidence": "plausible confound; active/passive contrasts"
+      },
+      {
+        "from": "S",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1152/jn.00467.2013",
+          "10.1109/embc.2019.8857093",
+          "10.1109/tnsre.2023.3275572"
+        ]
+      },
+      {
+        "from": "N",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": [
+          "10.64898/2026.03.13.26348353"
+        ]
+      },
+      {
+        "from": "v",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "10.1038/s42003-026-11335-0"
+        ]
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "target pathway to identify"
+      },
+      {
+        "from": "x",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "z",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "fixed software map"
+      },
+      {
+        "from": "T",
+        "to": "S",
+        "sign": "not applicable",
+        "evidence": "design target cue"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target physiological state, sensory representation, arousal, proprioception)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "z=H(x)+epsilon; Y=D_frozen(z,C); B=1{Y=T}",
+    "u": "intended voluntary input",
+    "v": "external feedback",
+    "w": "arousal, attention, proprioception, noncompliance, drift and artifacts",
+    "context": "C must exclude target leakage, include pre-target context; randomization of instruction A is not randomization of actual volition."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0123",
+    "type": "sharp partial-identification bound; known Frechet bounds and total variation sensitivity applied to BKM, novelty not claimed",
+    "definitions": "B1=correct under active instruction, B0=correct under passive instruction, BW=correct under hypothetical active instruction with designated volitional pathway disabled but other pathways retained. p1=E B1, p0=E B0, q=E BW. Independent calibration bounds |q-p0|<=epsilon (sufficient if TV of nuisance-only and passive conditional output laws <=epsilon, with matched target/context).",
+    "assumptions": [
+      "well-defined counterfactual pathway intervention and common target distribution",
+      "randomized active/passive assignment, consistency, no interference, positivity, no unmodeled carryover",
+      "frozen target-blind decoder and matched pre-target covariates",
+      "epsilon independently justified; cannot infer it from matching visual stimuli alone"
+    ],
+    "derivation": "P(B1=1,BW=0)=p1-P(B1=1,BW=1)>=p1-min(p1,q)>=max(0,p1-p0-epsilon). Sharp: choose q=min(1,p0+epsilon) and nested success events with overlap min(p1,q). This bounds proportion of trials causally helped by the designated pathway under the counterfactual model, not an identified individual responder fraction, information rate or neural dimension. Randomization identifies p1-p0 total instruction effect only. If pathway intervention is ill-defined, report only total effect.",
+    "falsification": "If calibration yields epsilon>=p1-p0, positive lower bound disappears. Independent negative-control perturbation or a measured violation of nuisance bound invalidates pathway attribution. Preregister session/participant-level uncertainty; conservative L=max(0,LCB(p1)-UCB(p0)-UCB(epsilon)) with simultaneous coverage. Use held-out sessions, matched cue and yoked feedback with equivalent engagement and independent EMG/EOG/attention references; these do not by themselves establish epsilon.",
+    "counterexamples": [
+      "Same p0=.6,p1=.8 with q=.8 and no volitional effect when nuisance-only attention gain raises accuracy; visually identical cue insufficient.",
+      "T uniform binary, Z is a binary symmetric channel with accuracy .8 active and .2 passive (label polarity reversed). Frozen decoder predicts Z with confidence .8. Both have equal mutual information, yet accuracy differs .6 and held-out log-loss differs 1.2 bits. This is not additional biological information; decoder calibration and representation geometry matter."
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "method": "exhaustive enumeration of integer joint Bernoulli tables on denominator 20; no human data; grid tests sharpness, analytic proof continuous",
+      "code": "let cases=0,violations=0,sharp=0,outer=0;for(let p0=0;p0<=20;p0++)for(let p1=0;p1<=20;p1++)for(let e=0;e<=20;e++){let L=Math.max(0,p1-p0-e),min=Infinity;for(let q=Math.max(0,p0-e);q<=Math.min(20,p0+e);q++)for(let joint=Math.max(0,p1+q-20);joint<=Math.min(p1,q);joint++){let gain=p1-joint;cases++;if(gain<L)violations++;min=Math.min(min,gain)}outer++;if(min===L)sharp++}const h=p=>-p*Math.log2(p)-(1-p)*Math.log2(1-p);let ll=(p,q)=>-p*Math.log2(q)-(1-p)*Math.log2(1-q); console.log({cases,violations,sharp,outer,active_mi:1-h(.2),passive_mi:1-h(.8),active_logloss:ll(.8,.8),passive_logloss:ll(.2,.8)});",
+      "output": {
+        "grid_denominator": 20,
+        "feasible_joint_tables": 543697,
+        "outer_configs": 9261,
+        "violations": 0,
+        "sharp": 9261,
+        "example": {
+          "passive": 0.6,
+          "active": 0.8,
+          "epsilon": 0.05,
+          "lower": 0.15
+        },
+        "decoder_counterexample": {
+          "active_accuracy": 0.8,
+          "passive_accuracy": 0.2,
+          "active_mi": 0.2780719051126377,
+          "passive_mi": 0.2780719051126377,
+          "active_logloss": 0.7219280948873623,
+          "passive_logloss": 1.9219280948873627,
+          "difference": 1.2000000000000004
+        }
+      }
+    }
+  },
+  "control_axes": {
+    "observability": "supported, nonspecific signal",
+    "modulation": "task and contingent feedback effects supported",
+    "causal_effect": "randomized feedback effect on target beta regulation reported; not isolated pathway",
+    "selective_control": "limited target regulation, independent physiological selectivity not demonstrated",
+    "bidirectional_control": "not demonstrated",
+    "feedback_free_retention": "not established",
+    "generalization": "negative transfer across limb state reported; small preprint sample"
+  },
+  "red_team": [
+    "Surrogate EEG not pathway-specific; passive task can include imagery.",
+    "Yoked sham changes agency, attention and frustration; not an inert placebo.",
+    "No independent physiological nuisance calibration, hence no nonzero empirical bound.",
+    "No participant-level uncertainty estimate or independent replication of pathway claim.",
+    "Publication bias not quantified; n=2 preprint and small studies.",
+    "Frozen decoder cross-condition score mixes information and decoder calibration; no biological information rate inferred.",
+    "No clinical or self-experiment advice; supervised research only."
+  ],
+  "negative_null_findings": [
+    "Fujimaki: real neurofeedback did not shorten simple reaction time; both groups increased resting excitability.",
+    "Schembri: no discriminable latency difference.",
+    "Johnson: negative imagery-to-movement transfer; active/passive similarity is not proof of absence of intention.",
+    "No empirical bound on independent voluntary pathway or new durable bidirectional control."
+  ],
+  "next_frontier": "F07g",
+  "next_question": "Can an independently randomized nuisance calibration (attention/proprioception and feedback contingency) plus session-held-out target-blind decoding supply a defensible upper bound epsilon for the hypothetical no-volition active condition, or is the pathway intervention unidentifiable even with these controls?",
+  "decisions": [
+    "Selected binary success rather than claiming log-loss difference is mutual information; finite exact grid for sharpness, no general physiological benchmark claim.",
+    "Selected motor observation and new sham study to stress-test active/passive contrast; primary source access limitations recorded."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_unchanged": true,
+    "private_data": false
+  }
+}
