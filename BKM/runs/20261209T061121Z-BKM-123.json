@@ -1,0 +1,423 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-123",
+  "scheduled_slot_utc": "2026-12-09T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-122",
+    "path": "BKM/runs/20261209T051121Z-BKM-122.json",
+    "commit": "932cb0f097bac5fa47b53281e7b48550e0a3f8fa",
+    "checkpoint_blob": "769bad3d3bb4233bd1e50f0fd81b8446a25ced1c"
+  },
+  "frontier": "F07g",
+  "source_ledger": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "distinct_primary_reports": 4,
+    "independent_target_pathway_replications": 0,
+    "duplicate_excluded": [
+      "10.1016/j.neuroimage.2025.121608"
+    ],
+    "prior_art": [
+      {
+        "url": "https://pubmed.ncbi.nlm.nih.gov/25309023/",
+        "doi": "10.1111/j.1467-9469.2010.00722.x",
+        "role": "known controlled-effect bounds, methodological context, not counted as new empirical study"
+      },
+      {
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4220271/",
+        "role": "known mediation-interaction decomposition, not counted"
+      }
+    ]
+  },
+  "new_evidence": [
+    {
+      "citation": "Dousset et al., 2024, IJCHP",
+      "date": "2024-09-18",
+      "doi": "10.1016/j.ijchp.2024.100501",
+      "pmid": "39328986",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11426047/",
+      "access": "full-text HTML methods and results",
+      "type": "randomized_human_double_blind",
+      "species": "human",
+      "n": 53,
+      "n_enrolled": 75,
+      "groups": {
+        "target_smr": 28,
+        "random_other_frequency_feedback": 25
+      },
+      "control": "feedback contingent on other frequency bands, not inert placebo",
+      "measurements": [
+        {
+          "name": "commission errors",
+          "unit": "count",
+          "pre_mean": 13.96,
+          "pre_sd": 9.84,
+          "post_mean": 9.39,
+          "post_sd": 7.18,
+          "t": 3.99,
+          "df": 27,
+          "interaction_F": 4.3,
+          "interaction_p": 0.043,
+          "partial_eta_squared": 0.08,
+          "reported_d": 6.06,
+          "ci": null
+        },
+        {
+          "name": "NoGoP3d",
+          "unit": "microvolt",
+          "pre_mean": 9.06,
+          "pre_sd": 3.23,
+          "post_mean": 11.36,
+          "post_sd": 4.58,
+          "t": -3.64,
+          "df": 27,
+          "interaction_F": 5.49,
+          "interaction_p": 0.023,
+          "partial_eta_squared": 0.1,
+          "reported_d": 3.35,
+          "ci": null
+        },
+        {
+          "name": "reaction time",
+          "unit": "ms",
+          "both_groups_pre": 352.49,
+          "both_groups_post": 339.34,
+          "session_p": 0.005,
+          "group_specific_effect": null
+        }
+      ],
+      "confounders": [
+        "22/75 exclusions or attrition",
+        "frequency-control feedback active",
+        "practice effects",
+        "speed-accuracy tradeoff",
+        "mediator not independently randomized"
+      ],
+      "finding": "Specific group-by-session contrasts for errors and ERP, but reaction time decreased across groups. Reported d values conflict with conventional paired dz from reported t and n and discussion describes medium effects. Do not pool these d values until clarified."
+    },
+    {
+      "citation": "Hohn et al., PLOS Biology",
+      "date": "2025-01-23",
+      "doi": "10.1371/journal.pbio.3002972",
+      "pmid": "39847605",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11756787/",
+      "access": "full-text HTML methods and results",
+      "type": "preregistered_controlled_human_double_blind",
+      "species": "human",
+      "n": 75,
+      "control": "within-participant sham and verum; left/right spatial attention",
+      "registration": "NCT05570695",
+      "data_url": "https://osf.io/2mnys/",
+      "measurements": [
+        {
+          "name": "alpha asymmetry index",
+          "unit": "dimensionless [-1,1]",
+          "attention_BF10": 51.9,
+          "left_feedback_BF10": 25.71,
+          "right_feedback_BF10": 1.02,
+          "effect_size": null,
+          "ci": null
+        },
+        {
+          "name": "pain rating",
+          "unit": "0–100 rating",
+          "attention_BF10": 0.24,
+          "right_feedback_BF10": 0.11,
+          "left_feedback_BF10": 0.09,
+          "effect_size": null,
+          "ci": null
+        }
+      ],
+      "confounders": [
+        "attention is itself a potential control strategy, not necessarily nuisance",
+        "directional hypotheses and task-specific timing",
+        "EEG proxy",
+        "no long-term retention"
+      ],
+      "finding": "Alpha asymmetry modulated, no support for pain rating or evoked-response modulation or the proposed mediation. Different directional Bayes factors are not a formal interaction test."
+    },
+    {
+      "citation": "Stefano Filho et al., Journal of Neural Engineering",
+      "date": "2022-01-04",
+      "doi": "10.1088/1741-2552/ac456d",
+      "pmid": "34933292",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34933292/",
+      "access": "abstract only",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 30,
+      "control": "motor imagery without feedback and false feedback compared with actual feedback",
+      "allocation_randomized": null,
+      "measurements": [
+        {
+          "name": "occipital graph degree and eigenvector centrality; intersubject functional connectivity patterns",
+          "unit": null,
+          "effect_size": null,
+          "ci": null,
+          "p": null
+        }
+      ],
+      "confounders": [
+        "small groups",
+        "visual stimulation and imagery strategy",
+        "functional connectivity not directed causation",
+        "randomization details not verified"
+      ],
+      "finding": "No-feedback practice changed occipital connectivity indices; active feedback additionally changed intersubject patterns. Sham cannot be presumed inert."
+    },
+    {
+      "citation": "Kober et al., NeuroImage",
+      "date": "2018-07-18",
+      "doi": "10.1016/j.neuroimage.2018.07.025",
+      "pmid": "30010005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30010005/",
+      "access": "abstract and university bibliographic record only; secondary review cross-check",
+      "type": "controlled_human_double_blind",
+      "species": "human",
+      "n": null,
+      "control": "expectation manipulation with sham stimulation versus comparator; exact allocation unverified",
+      "measurements": [
+        {
+          "name": "sensorimotor rhythm self-regulation",
+          "unit": null,
+          "effect_size": null,
+          "ci": null,
+          "p": null
+        }
+      ],
+      "confounders": [
+        "expectancy, stimulation ritual, motivation and network state",
+        "secondary review describes subsequent performance differently; original detailed endpoints not accessed"
+      ],
+      "finding": "Primary abstract interprets positive stimulation expectation as interfering with self-regulation; direction and magnitude not independently resolved from full text. No numerical calibration inferred.",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8615662/",
+      "archive_url": "https://publikationen.uni-tuebingen.de/xmlui/handle/10900/89978"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "university archive",
+      "ClinicalTrials.gov (page shell only)",
+      "OSF (access failed)"
+    ],
+    "raw_human_analysis": false,
+    "aggregate_human_reanalysis": true,
+    "raw_neural_analysis": false,
+    "osf": "https://osf.io/2mnys/ inaccessible; EEG-BIDS and code reported available by authors"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_instruction",
+      "u_target_path",
+      "attention",
+      "expectancy",
+      "feedback_contingency",
+      "arousal",
+      "proprioception",
+      "neural_state",
+      "EEG_proxy",
+      "functional_outcome"
+    ],
+    "edges": [
+      {
+        "from": "attention",
+        "to": "EEG_proxy",
+        "sign": "direction-dependent",
+        "evidence": [
+          "39847605"
+        ],
+        "conditions": "lateralized attention"
+      },
+      {
+        "from": "feedback_contingency",
+        "to": "EEG_proxy",
+        "sign": "direction-dependent",
+        "evidence": [
+          "39847605",
+          "39328986"
+        ],
+        "conditions": "target band and task"
+      },
+      {
+        "from": "u_instruction",
+        "to": "attention",
+        "sign": "context-dependent",
+        "evidence": [
+          "39847605"
+        ],
+        "conditions": "attention instruction"
+      },
+      {
+        "from": "expectancy",
+        "to": "neural_state",
+        "sign": "uncertain",
+        "evidence": [
+          "30010005"
+        ],
+        "conditions": "expectation manipulation; abstract only"
+      },
+      {
+        "from": "EEG_proxy",
+        "to": "functional_outcome",
+        "sign": "unestablished causal edge",
+        "evidence": [
+          "39847605",
+          "39328986"
+        ],
+        "conditions": "pain null, inhibition association not mediation proof"
+      },
+      {
+        "from": "arousal",
+        "to": "EEG_proxy",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesized common cause"
+      },
+      {
+        "from": "proprioception",
+        "to": "neural_state",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "candidate nuisance, not tested this round"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target neural state, attention, expectancy, arousal, proprioceptive state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u=intended instruction/path, v=external feedback, w=disturbances",
+    "measurement": "y=H(x)+epsilon_meas; EEG band/asymmetry, ERP and task outcome are separate observables",
+    "note": "No fitted physiological parameters; binary task-success calibration below is a separate abstract estimand."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0124",
+    "type": "analytically proven sharp partial-identification bound under stated assumptions; elementary factorial contrast and interval algebra, no novelty priority claim",
+    "definitions": {
+      "p1": "observed active success probability",
+      "p0": "passive reference probability",
+      "q": "counterfactual active-context success with target volitional pathway removed",
+      "r_ij": "proxy calibration success probability for two independently assigned binary nuisance factors i,j, target path off or calibration proxy",
+      "s": "r10+r01-r00",
+      "gamma": "independently justified upper bound on |r11-s| (risk-scale interaction)",
+      "tau": "independently justified upper bound on |q-r11| (transport discrepancy)"
+    },
+    "assumptions": [
+      "probabilities in [0,1]",
+      "well-defined target pathway removal and potential outcomes",
+      "randomization/consistency/positivity in calibration",
+      "bounds gamma and tau supplied independently rather than inferred from three cells",
+      "fixed outcome definition and decoder",
+      "population risks known for analytic result; sampling error needs simultaneous intervals"
+    ],
+    "derivation": [
+      "r11 lies in [max(0,s-gamma),min(1,s+gamma)] provided nonempty",
+      "q lies in [Lq=max(0,max(0,s-gamma)-tau), Uq=min(1,min(1,s+gamma)+tau)]",
+      "By Frechet, P(Y_active=1,Y_path_off=0)>=max(0,p1-Uq). Sharp because choose r11 upper endpoint, q=Uq, then maximal coupling of successes attains lower bound.",
+      "For BKM-M0123 epsilon=max(|Lq-p0|,|Uq-p0|) is valid, but directional upper bound Uq is at least as tight for helped trials.",
+      "Full joint calibration identifies r11 but not tau; gamma may be removed if joint cell measured."
+    ],
+    "counterexamples": [
+      {
+        "observed": {
+          "p1": 0.8,
+          "p0": 0.4,
+          "r00": 0.4,
+          "r10": 0.4,
+          "r01": 0.4
+        },
+        "model_A": {
+          "r11": 0.4,
+          "q": 0.4,
+          "minimum_helped": 0.4
+        },
+        "model_B": {
+          "r11": 0.8,
+          "q": 0.8,
+          "minimum_helped": 0
+        },
+        "explanation": "One-at-a-time effects both zero; unmeasured joint interaction can erase the claim."
+      },
+      {
+        "r11": 0.4,
+        "p1": 0.8,
+        "q_A": 0.4,
+        "q_B": 0.8,
+        "explanation": "Even full proxy factorial and identical observed data do not identify transport to the true pathway-off active context."
+      }
+    ],
+    "falsification": "A held-out joint cell outside [s-gamma,s+gamma] rejects interaction budget; a valid pathway-off reference outside transport bound rejects tau. If pathway removal is undefined or tau unconstrained, positive target-path contribution cannot be certified. For estimated risks propagate simultaneous uncertainty; no empirical gamma/tau inferred from p-values/BFs.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function audit(){let cells=0,feasible=0,viol=0,sharp=0,naiveFalse=0,naivePositive=0,certPositive=0;const N=10;for(let a=0;a<=N;a++)for(let b=0;b<=N;b++)for(let c=0;c<=N;c++)for(const g of [0,1,2,5,10])for(const t of [0,1,2,5,10]){const s=b+c-a,lo=Math.max(0,s-g),hi=Math.min(N,s+g);if(lo>hi)continue;const L=Math.max(0,lo-t),U=Math.min(N,hi+t);for(let p=0;p<=N;p++){cells++;let min=N,max=-1,help=N;for(let r=0;r<=N;r++){if(Math.abs(r-s)>g)continue;for(let q=0;q<=N;q++){if(Math.abs(q-r)>t)continue;feasible++;min=Math.min(min,q);max=Math.max(max,q);help=Math.min(help,Math.max(0,p-q));if(q<L||q>U)viol++;}}if(min===L&&max===U&&help===Math.max(0,p-U))sharp++;const naive=Math.max(0,p-Math.max(0,Math.min(N,s)));if(naive>0){naivePositive++;if(naive>help)naiveFalse++;}if(p>U)certPositive++;}}return {cells,feasible,viol,sharp,naivePositive,naiveFalse,certPositive,aggregate:{dz_errors:3.99/Math.sqrt(28),dz_erp:3.64/Math.sqrt(28),attrition:22/75}}}\nconsole.log(audit());",
+      "output": {
+        "cells": 306625,
+        "feasible": 9126183,
+        "viol": 0,
+        "sharp": 306625,
+        "naivePositive": 139375,
+        "naiveFalse": 133700,
+        "certPositive": 41480,
+        "aggregate": {
+          "dz_errors": 0.7540391236534083,
+          "dz_erp": 0.6878953408767935,
+          "attrition": 0.29333333333333333
+        }
+      },
+      "scope": "Exact tenths grid with integer arithmetic for calibration bounds; counts are configurations, not participants or general benchmark. Aggregate paired dz derived from published t statistics and n=28, not raw data.",
+      "baseline": "naive additivity gamma=tau=0 applied to same feasible grid; naiveFalse means lower bound exceeds sharp guaranteed minimum, not empirical false-positive rate",
+      "aggregate_audit": {
+        "source": "39328986",
+        "reported_d_errors": 6.06,
+        "reported_d_erp": 3.35,
+        "conventional_dz_errors": 0.7540391236534083,
+        "conventional_dz_erp": 0.6878953408767935,
+        "attrition_fraction": 0.29333333333333333,
+        "interpretation": "different or erroneous standardization unresolved; request author clarification before pooling. Not evidence of misconduct."
+      }
+    }
+  },
+  "control_axes": {
+    "measurement": "supported for EEG/ERP and behavior",
+    "modulation": "context-specific group evidence",
+    "causal_effect": "randomized assignment effects, not isolated target pathway",
+    "selective_control": "not established independently of attention and feedback",
+    "bidirectionality": "relative alpha asymmetry modulation under instruction; not independent absolute control of both hemispheres",
+    "retention_without_feedback": "immediate post-training transfer in Dousset, durable retention not established",
+    "generalization": "not established across physiological outcomes; pain null"
+  },
+  "red_team": [
+    "Interactions may be large even if single-factor effects vanish.",
+    "Transport bound is an assumption, not solved by randomization in proxy context.",
+    "Attention can mediate intended control; subtracting it could remove genuine effect; define estimand first.",
+    "Sham feedback may be active and alter expectations.",
+    "Bayes factors are not effect sizes or confidence bounds on gamma/tau.",
+    "EEG proxy, common arousal, artifacts, attrition, small samples, selective publication, post-treatment conditioning and cohort overlap threaten inference.",
+    "No unsafe self-experiment; supervised research only."
+  ],
+  "negative_null_findings": [
+    "Hohn: pain and pain-related neural outcome mediation unsupported despite alpha modulation.",
+    "No empirical epsilon, gamma or tau calibration achieved.",
+    "No new raw EEG analysis or independently validated voluntary physiological capacity expansion.",
+    "Kober full text and OSF raw data inaccessible."
+  ],
+  "next_frontier": "F07h",
+  "next_question": "Can negative-control outcomes plus measured joint nuisance distributions yield a valid transport bound tau across active and calibration contexts, with participant-level uncertainty and without conditioning on post-treatment colliders?",
+  "decisions": [
+    "Chosen two-nuisance binary calibration and risk-scale interaction rather than full nonlinear physiological model.",
+    "Selected conventional paired dz as auditable standardized contrast, not replacement for author-defined effect without clarification.",
+    "Nominal next archive slot inferred from branch sequence; no existing matching slot found."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T061121Z-BKM-123.json",
+      "BKM/checkpoint.json"
+    ],
+    "main": false,
+    "merge": false,
+    "release": false
+  }
+}
