@@ -1,0 +1,437 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-131",
+  "scheduled_slot_utc": "2026-12-09T14:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-130",
+    "path": "BKM/runs/20261209T131121Z-BKM-130.json",
+    "commit": "ec28dd7bac9e3296fa34fa0f0b32b12f61e47681",
+    "checkpoint_blob": "27503bb23cfbcf008d82b7e6a27271098ddf8d3a"
+  },
+  "frontier": "F07o",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Kanari & Kikuchi, 2025",
+      "doi": "10.3390/jemr18020011",
+      "pmid": "40290622",
+      "date": "2025-04-07",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12027905/",
+      "access": "indexed full-text methods/results and CC0 processed subject traces",
+      "type": "within-subject controlled human",
+      "organism": "human",
+      "n": 28,
+      "control": "overt gaze vs covert attention; same vs opposite cue; randomized trial factors",
+      "measurement": "500 Hz pupil z-score and OKN slow-phase velocity",
+      "unit": "z-score; latency correlation dimensionless",
+      "effect": {
+        "pupil_latency_cross_context_r": -0.08,
+        "p": 0.571,
+        "okn_pupil_latency_gaze_r": -0.18,
+        "okn_pupil_latency_gaze_p": 0.186,
+        "okn_pupil_latency_attention_r": 0.15,
+        "okn_pupil_latency_attention_p": 0.281
+      },
+      "uncertainty": null,
+      "confounders": [
+        "trial selection by correct responses (93.82% gaze vs 56.99% attention)",
+        "central retinal luminance changes with gaze",
+        "separate context sessions",
+        "two directions per participant; reported latency observations may not be independent",
+        "within-trial z normalization",
+        "100-sample smoothing"
+      ],
+      "finding": "Cross-context pupil latency did not show significant association; gaze and attention pupil traces differ. Not evidence of complete voluntary control."
+    },
+    {
+      "id": "S2",
+      "citation": "Rabadan et al., 2026",
+      "doi": "10.1152/jn.00458.2025",
+      "pmid": "41324975",
+      "date": "2025-12-01",
+      "issue_date": "2026-01-01",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00458.2025",
+      "access": "indexed publisher full-text methods/results",
+      "type": "within-subject controlled human",
+      "organism": "human",
+      "n": 30,
+      "control": "fixation vs counting vs subtraction at matching illumination; illumination contrasts",
+      "measurement": "pupil median and hippus amplitude/frequency",
+      "unit": "mm for diameter; frequency not transcribed because publisher text unit inconsistent",
+      "effect": {
+        "diameter_fixation_mm": 5.37,
+        "diameter_subtraction_mm": 6.64,
+        "eta_squared_diameter": 0.522,
+        "p": "<0.001",
+        "hippus_amplitude_fixation_mm": 0.4,
+        "hippus_amplitude_counting_mm": 0.11,
+        "hippus_amplitude_subtraction_mm": 0.39,
+        "eta_squared_amplitude": 0.667
+      },
+      "uncertainty": {
+        "diameter_fixation_reported_plusminus": 0.93,
+        "diameter_subtraction_reported_plusminus": 0.77,
+        "dispersion_type": null
+      },
+      "confounders": [
+        "baseline diameter",
+        "iris stiffness",
+        "task effort",
+        "arousal",
+        "baseline-change mathematical coupling"
+      ],
+      "finding": "Cognitive demand and illumination have different signatures; brighter conditions reduced oscillation amplitude without detected mean frequency change. Raw data restricted."
+    },
+    {
+      "id": "S3",
+      "citation": "Giovannangeli et al., 2024",
+      "doi": "10.3389/fphys.2024.1421676",
+      "pmid": "39139480",
+      "date": "2024-07-30",
+      "url": "https://www.frontiersin.org/journals/physiology/articles/10.3389/fphys.2024.1421676/full",
+      "access": "publisher full text plus indexed PMC",
+      "type": "observational comparative human model fit",
+      "organism": "human",
+      "n": 16,
+      "control": "two HRV-derived groups of male adolescent elite athletes; no randomized physiological intervention",
+      "measurement": "pupillary light reflex Kelvin-Voigt fit",
+      "unit": "dimensionless R squared",
+      "effect": {
+        "r_squared_mean": 0.99,
+        "reflex_latency_s_mean": 0.253
+      },
+      "uncertainty": {
+        "r_squared_sd": 0.01,
+        "reflex_latency_s_sd": 0.026
+      },
+      "confounders": [
+        "small selected cohort",
+        "HRV-derived grouping",
+        "model fit is not mechanistic identification",
+        "iris mechanical parameters"
+      ],
+      "finding": "High waveform fit with mechanical model; does not independently validate neural branch estimates."
+    },
+    {
+      "id": "S4",
+      "citation": "Hung et al., 2026",
+      "doi": "10.1177/11795972261463516",
+      "pmid": "42368775",
+      "date": "2026-06-24",
+      "url": "https://journals.sagepub.com/doi/10.1177/11795972261463516",
+      "access": "indexed publisher full-text model and PMC discussion",
+      "type": "computational model",
+      "organism": "human physiology model, not new human cohort",
+      "n": null,
+      "control": "simulated autonomic states and iris mechanics",
+      "measurement": "simulated pupil variability and HRV spectra",
+      "unit": "Hz for frequency",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "model assumptions",
+        "no new empirical intervention",
+        "state dependent cutoff",
+        "nonlinear biomechanics"
+      ],
+      "finding": "Model predicts nonuniform attenuation across frequencies depending on mean pupil size; fixed inverse compensation can amplify noise."
+    }
+  ],
+  "new_evidence": {
+    "distinct_reports": 4,
+    "primary_human_reports": 3,
+    "computational_report": 1,
+    "independent_voluntary_control_replications": 0,
+    "new_dois": [
+      "10.3390/jemr18020011",
+      "10.1152/jn.00458.2025",
+      "10.3389/fphys.2024.1421676",
+      "10.1177/11795972261463516"
+    ],
+    "new_pmids": [
+      "40290622",
+      "41324975",
+      "39139480",
+      "42368775"
+    ]
+  },
+  "data_access": {
+    "url": "https://github.com/kei-kanari-hub/OKN_Pupil_Data",
+    "license": "CC0-1.0 per repository",
+    "archive": "dataset.zip",
+    "git_blob_sha": "aecdba67f295a764ec142821579242d9810168c1",
+    "access": "GitHub base64 contents retrieved; JS ZIP/DEFLATE decoded, length and CRC32 verified for four pupil CSVs; direct network download DNS failed",
+    "data_kind": "processed participant-level condition-average pupil time series, not raw trial or neural data",
+    "n": 27,
+    "original_n": 28,
+    "files": [
+      "dataset/Pupil/gaze/gaze_BW.csv",
+      "dataset/Pupil/gaze/gaze_BB.csv",
+      "dataset/Pupil/att/att_BW.csv",
+      "dataset/Pupil/att/att_BB.csv"
+    ],
+    "privacy": "No individual records or identifiers copied; aggregate results only."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_attention_task",
+      "visual_luminance",
+      "gaze_shift",
+      "autonomic_drive",
+      "iris_mechanics",
+      "pupil_diameter",
+      "normalized_trace",
+      "spectral_features",
+      "feedback"
+    ],
+    "edges": [
+      {
+        "from": "u_attention_task",
+        "to": "autonomic_drive",
+        "sign": "context dependent",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "conditions": "task-level modulation, not isolated pathway"
+      },
+      {
+        "from": "visual_luminance",
+        "to": "pupil_diameter",
+        "sign": "negative under tested light increments",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "conditions": "retinal pathway and iris response"
+      },
+      {
+        "from": "gaze_shift",
+        "to": "visual_luminance",
+        "sign": "context dependent",
+        "evidence": [
+          "S1"
+        ],
+        "conditions": "local retinal input differs"
+      },
+      {
+        "from": "autonomic_drive",
+        "to": "iris_mechanics",
+        "sign": "mixed",
+        "evidence": [
+          "S3",
+          "S4"
+        ],
+        "conditions": "model-mediated; not independently identified"
+      },
+      {
+        "from": "iris_mechanics",
+        "to": "pupil_diameter",
+        "sign": "state dependent",
+        "evidence": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "conditions": "biomechanical constraints"
+      },
+      {
+        "from": "pupil_diameter",
+        "to": "normalized_trace",
+        "sign": "transformed",
+        "evidence": [
+          "S1"
+        ],
+        "conditions": "z-normalization, smoothing and correct-trial selection"
+      },
+      {
+        "from": "normalized_trace",
+        "to": "spectral_features",
+        "sign": "complex linear",
+        "evidence": [
+          "BKM-M0132"
+        ],
+        "conditions": "finite-window DFT"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(autonomic drive, iris diameter, iris mechanical state, attention state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "measurement": "y=H(x)+epsilon; H includes optics and preprocessing",
+    "u": "voluntary task or command, not latent intent directly observed",
+    "v": "external feedback; not experimentally varied in this dataset",
+    "w": "light, gaze, arousal, biomechanics, order, recording noise",
+    "spectral": "Y_ij=g_j X_ij+e_ij; X gaze contrast, Y covert attention contrast; predictive, not causal"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0132",
+    "status": "analytic application of known least squares bias-variance decomposition; no novelty claim",
+    "assumptions": [
+      "Fixed complex X_ij, model Y_ij=g_j X_ij+e_ij; centered independent complex errors with E|e|^2=sigma^2; no intercept; independent training errors across bands and subjects for analytic formula only.",
+      "S_j=sum_i |X_ij|^2>0; test x_j fixed and independent of training errors."
+    ],
+    "derivation": "Separate LS ghat_j=sum conj(X_ij)Y_ij/S_j, pooled ghat=sum_j sum_i conj(X_ij)Y_ij/S, S=sum S_j. Pooled expectation gbar=sum S_j g_j/S. For test vector x, excess squared prediction risk pooled minus separate = sum_j |x_j|^2 |gbar-g_j|^2 - sigma^2 sum_j |x_j|^2(1/S_j-1/S). Thus compression is beneficial only when heterogeneity penalty is below the estimation-variance savings. For correlated errors replace independent variance by a* Sigma a for each linear estimator; correlated drift can persist. This is a predictive model, not physiological pathway identification.",
+    "counterexample": "If training sample is arbitrarily large and true gains differ at frequencies with nonzero test X, variance saving vanishes but pooling bias remains. If all g_j equal and errors independent, pooling reduces variance. A group mean prediction can beat both, so transfer must beat a no-individual-gaze baseline.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function analyze(read){\n const load=(ctx,cond)=>{const a=read(\"dataset/Pupil/\"+ctx+\"/\"+ctx+\"_\"+cond+\".csv\").trim().split(/\\r?\\n/).map(l=>l.split(\",\"));return {ids:a[0],rows:a.slice(1).map(l=>l.map(x=>x.trim()===\"\"?NaN:Number(x)))}};\n const files=[load(\"gaze\",\"BW\"),load(\"gaze\",\"BB\"),load(\"att\",\"BW\"),load(\"att\",\"BB\")],N=1350,J=6;\n if(files.some(f=>f.rows.length!==2701))throw Error(\"unexpected rows\");\n const ids=files[0].ids.filter(id=>files.every(f=>f.ids.includes(id)));\n const feat=(f,g,id)=>{const a=f.ids.indexOf(id),b=g.ids.indexOf(id),z=Array.from({length:N},(_,i)=>f.rows[1350+i][a]-g.rows[1350+i][b]);if(z.some(x=>!Number.isFinite(x)))return null;return Array.from({length:J},(_,j)=>{let re=0,im=0;for(let i=0;i<N;i++){const w=2*Math.PI*(j+1)*i/N;re+=z[i]*Math.cos(w);im-=z[i]*Math.sin(w)}return [re/N,im/N]})};\n const data=ids.map(id=>({x:feat(files[0],files[1],id),y:feat(files[2],files[3],id)})).filter(a=>a.x&&a.y);\n const add=(a,b)=>[a[0]+b[0],a[1]+b[1]],mul=(a,b)=>[a[0]*b[0]-a[1]*b[1],a[0]*b[1]+a[1]*b[0]],scale=(a,b)=>[a[0]*b,a[1]*b],conj=a=>[a[0],-a[1]],sq=a=>a[0]**2+a[1]**2,sub=(a,b)=>[a[0]-b[0],a[1]-b[1]],sum=a=>a.reduce((s,v)=>s+v,0),cs=a=>a.reduce(add,[0,0]);\n const names=[\"zero\",\"identity\",\"training_mean\",\"pooled_gain\",\"bandwise_gain\"],per=Object.fromEntries(names.map(n=>[n,[]])),band=Object.fromEntries(names.map(n=>[n,Array(J).fill(0)]));\n let energy=0;const residual=[];\n for(let h=0;h<data.length;h++){const train=data.filter((_,i)=>i!==h),{x,y}=data[h];const den=Array.from({length:J},(_,j)=>sum(train.map(a=>sq(a.x[j])))),num=Array.from({length:J},(_,j)=>cs(train.map(a=>mul(conj(a.x[j]),a.y[j]))));const gp=scale(cs(num),1/sum(den)),gb=num.map((a,j)=>scale(a,1/den[j]));const pred={zero:y.map(()=>[0,0]),identity:x,training_mean:y.map((_,j)=>scale(cs(train.map(a=>a.y[j])),1/train.length)),pooled_gain:x.map(a=>mul(a,gp)),bandwise_gain:x.map((a,j)=>mul(a,gb[j]))};energy+=sum(y.map(sq));for(const name of names){const e=y.map((a,j)=>sq(sub(a,pred[name][j])));per[name].push(sum(e));e.forEach((v,j)=>band[name][j]+=v)}residual.push(y.map((a,j)=>sub(a,pred.pooled_gain[j])))}\n const losses=Object.fromEntries(names.map(name=>[name,{mse:sum(per[name])/(data.length*J),rmse:Math.sqrt(sum(per[name])/(data.length*J)),relative_to_zero:sum(per[name])/energy,band_mse:band[name].map(v=>v/data.length)}]));\n const dif=per.pooled_gain.map((a,i)=>a-per.bandwise_gain[i]),mean=sum(dif)/dif.length,sd=Math.sqrt(sum(dif.map(v=>(v-mean)**2))/(dif.length-1));\n const corr=(a,b)=>{const ma=sum(a)/a.length,mb=sum(b)/b.length,x=a.map(v=>v-ma),y=b.map(v=>v-mb);return sum(x.map((v,i)=>v*y[i]))/Math.sqrt(sum(x.map(v=>v*v))*sum(y.map(v=>v*v)))};\n const corrReal=corr(residual.map(a=>a[0][0]),residual.map(a=>a[1][0]));\n return {n:data.length,matched_ids:ids.length,excluded_nonfinite:ids.length-data.length,frequency_hz:Array.from({length:J},(_,j)=>(j+1)*500/N),files:files.map(f=>({rows:f.rows.length,columns:f.ids.length})),losses,pooled_better_subjects:dif.filter(v=>v<0).length,bandwise_better_subjects:dif.filter(v=>v>0).length,mean_subject_sse_difference:mean,sd_subject_sse_difference:sd,pooled_residual_real_bin1_bin2_correlation:corrReal,parameter_counts:{pooled_gain:2,bandwise_gain:12,training_mean:12},full_data_fit_not_used_for_test:true};\n}\nconst fs=require(\"node:fs\"); console.log(JSON.stringify(analyze(p=>fs.readFileSync(p,\"utf8\")),null,2));",
+      "execution": "Executed analysis function with CRC-checked custom DEFLATE reader; archived code uses standard Node fs after unzip with same calculation; not separately executed Node wrapper.",
+      "reproduce": "Download source ZIP, verify blob SHA, unzip in working dir, save code to analyze.cjs and run node analyze.cjs. No individual data stored here.",
+      "output": {
+        "n": 27,
+        "matched_ids": 28,
+        "excluded_nonfinite": 1,
+        "frequency_hz": [
+          0.37037037037037035,
+          0.7407407407407407,
+          1.1111111111111112,
+          1.4814814814814814,
+          1.8518518518518519,
+          2.2222222222222223
+        ],
+        "files": [
+          {
+            "rows": 2701,
+            "columns": 28
+          },
+          {
+            "rows": 2701,
+            "columns": 28
+          },
+          {
+            "rows": 2701,
+            "columns": 28
+          },
+          {
+            "rows": 2701,
+            "columns": 28
+          }
+        ],
+        "losses": {
+          "zero": {
+            "mse": 0.013072442233382865,
+            "rmse": 0.11433478138074549,
+            "relative_to_zero": 1,
+            "band_mse": [
+              0.06318626242355213,
+              0.009394329658961394,
+              0.0029092062305469115,
+              0.0014007490410303516,
+              0.000922574476459354,
+              0.0006215315697470295
+            ]
+          },
+          "identity": {
+            "mse": 0.037688682209013856,
+            "rmse": 0.1941357314072138,
+            "relative_to_zero": 2.8830635879781465,
+            "band_mse": [
+              0.18346156109775827,
+              0.030935233601818983,
+              0.0054230315626922826,
+              0.003062485426227054,
+              0.0019364321590780737,
+              0.0013133494065084793
+            ]
+          },
+          "training_mean": {
+            "mse": 0.010111198593469038,
+            "rmse": 0.10055445586083711,
+            "relative_to_zero": 0.7734743373084677,
+            "band_mse": [
+              0.05042594892643623,
+              0.006666544695254616,
+              0.0018665088582416874,
+              0.0008342425978015955,
+              0.0005254963241935686,
+              0.0003484501588864931
+            ]
+          },
+          "pooled_gain": {
+            "mse": 0.010617852728265063,
+            "rmse": 0.10304296544774448,
+            "relative_to_zero": 0.8122317573643921,
+            "band_mse": [
+              0.053151425802326825,
+              0.006779301678277601,
+              0.001957091998181538,
+              0.0008841118878867877,
+              0.0005634959571909963,
+              0.0003716890457266332
+            ]
+          },
+          "bandwise_gain": {
+            "mse": 0.010713905434496872,
+            "rmse": 0.10350799695915708,
+            "relative_to_zero": 0.8195794820295293,
+            "band_mse": [
+              0.05370774963061711,
+              0.007036417193467202,
+              0.0018154282755667428,
+              0.0008535850721205942,
+              0.0005277817470883427,
+              0.0003424706881212463
+            ]
+          }
+        },
+        "pooled_better_subjects": 15,
+        "bandwise_better_subjects": 12,
+        "mean_subject_sse_difference": -0.0005763162373908391,
+        "sd_subject_sse_difference": 0.0027935194233695347,
+        "pooled_residual_real_bin1_bin2_correlation": -0.3109520054275523,
+        "parameter_counts": {
+          "pooled_gain": 2,
+          "bandwise_gain": 12,
+          "training_mean": 12
+        },
+        "full_data_fit_not_used_for_test": true
+      },
+      "scope": "Exploratory LOSO across 27 complete participants (26 calibration, 1 held-out each), four processed waveforms; 1350 post-cue samples per condition, 500 Hz, BW minus BB contrast, 6 non-DC DFT bins with rectangular window. Equal training data for all fitted methods, no physical acquisition time reduction demonstrated. Mean baseline needs no test gaze measurement."
+    },
+    "falsification": "Pre-register external cohort/session, compare no-gaze mean, intercept and regularized complex models; estimate full covariance and independently validated simultaneous prediction error; measure acquisition and compute costs. Do not infer selective control from prediction. Randomized feedback-free command experiment requires separate evidence."
+  },
+  "control_axes": {
+    "measurability": "supported for processed pupil traces",
+    "modulation": "attention/light task context differences supported",
+    "causal_effect": "assigned cue/task contrast not isolated voluntary pathway",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "LOSO within cohort only; group mean beats both transfer models; external session generalization not demonstrated"
+  },
+  "red_team": [
+    "Only processed subject averages; trial-level noise, selection and within-session calibration unavailable.",
+    "Task performance selection differs greatly across contexts; collider and selection bias possible.",
+    "BW versus BB changes cue meaning and retinal input; not a pure intent contrast.",
+    "DFT bins from 2.7 s transient, not measured sinusoidal transfer functions or NE/ACh gains; rectangular leakage and smoothing matter.",
+    "One nonfinite participant excluded complete-case; sensitivity unknown.",
+    "LOSO folds overlap; no independent confidence interval or significance claim. Frequency set and analysis chosen after dataset discovery; exploratory.",
+    "Residual real-part correlation across first two bins is descriptive, not an independently calibrated covariance or proof of drift.",
+    "No measured physical time savings; 2 vs 12 coefficients only; same acquisition and target training labels. Mean baseline is stronger and needs no gaze measurement.",
+    "Small selected samples, publication bias not quantified; no new selective physiological control, no clinical intervention or self-experiment."
+  ],
+  "negative_null_findings": [
+    "Pooled gain does not beat no-gaze training-mean baseline; no evidence that subject-specific gaze spectrum adds predictive value in these tested models.",
+    "No validated physiological source separation, independent command control, feedback-free retention or real resource savings.",
+    "No raw single-trial data, no held-out independent cohort, no calibrated simultaneous residual envelope; analytic independent error assumption not established."
+  ],
+  "next_frontier": "F07p",
+  "next_question": "Can a preregistered nested subject/session holdout with intercept and shrinkage of complex gains beat the no-gaze group mean after charging for gaze calibration, and can an independent residual envelope retain coverage across contexts? If not, reject individual gaze calibration as a useful proxy for this target.",
+  "decisions": [
+    "Prioritize accessible public processed participant time series instead of additional synthetic grid counts.",
+    "Use 6 non-DC bins over 2.7 s and BW-BB contrast; compare pooled complex slope, separate slopes, identity, zero and training mean; exploratory not preregistered.",
+    "Count three primary human studies from distinct teams and one computational report; no intervention replication.",
+    "Directory listing failed; expected slot exact path checked twice; create-only API."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T141121Z-BKM-131.json",
+      "BKM/checkpoint.json"
+    ],
+    "main_release_merge": "not touched"
+  }
+}
