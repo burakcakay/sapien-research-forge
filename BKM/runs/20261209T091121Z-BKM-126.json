@@ -1,0 +1,260 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-126",
+  "scheduled_slot_utc": "2026-12-09T09:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-125",
+    "path": "BKM/runs/20261209T081121Z-BKM-125.json",
+    "commit": "dd9dbc10d3e56ba5c740e57c8c8700ada8ce1a1c"
+  },
+  "frontier": "F07j",
+  "source_ledger": [
+    {
+      "author": "Katayama et al.",
+      "date": "2026-12-04",
+      "doi": "10.1523/JNEUROSCI.1440-26.2026",
+      "pmid": "43139649",
+      "type": "controlled_human; prospective plus retrospective",
+      "n": 28,
+      "comparator": "stored cue timing vs alpha-contingent cue timing",
+      "measurement": "sensorimotor alpha desynchronization",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "State-contingent timing increased modulation during feedback; pre-task alpha predicted subsequent modulation.",
+      "confounders": [
+        "baseline-dependent ERD",
+        "regression to mean",
+        "state selection",
+        "external cueing",
+        "possible overlap of retrospective dataset with prior work"
+      ],
+      "access": "PubMed indexed abstract; early release; no PDF analyzed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139649/",
+      "species": "human"
+    },
+    {
+      "author": "Tangwiriyasakul et al.",
+      "date": "2013-02-21",
+      "doi": "10.1088/1741-2560/10/2/026009",
+      "pmid": "23428907",
+      "type": "controlled_human within-subject",
+      "n": 18,
+      "comparator": "five baseline movies",
+      "measurement": "C3/C4 mu-power ERD",
+      "unit": "percentage of participants",
+      "effect_size": {
+        "baseline_specific_high_mu_pct": 50,
+        "contralateral_ERD_pct_approx": 67
+      },
+      "uncertainty": null,
+      "finding": "ERD depends strongly on baseline choice for a subset.",
+      "confounders": [
+        "visual content",
+        "attention",
+        "baseline normalization"
+      ],
+      "access": "PubMed indexed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23428907/",
+      "species": "human"
+    },
+    {
+      "author": "Pietrock et al.",
+      "date": "2019-08-19",
+      "doi": "10.1111/psyp.13463",
+      "pmid": "31424104",
+      "type": "controlled_human conditioning",
+      "n": 29,
+      "comparator": "reward-predictive vs control cue",
+      "measurement": "pupil diameter; heart rate; electrodermal activity; startle",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Reward cue increased pupil diameter and slowed heart rate; no conditioning effect on electrodermal or startle responses; no discernible correlations between physiological measures.",
+      "confounders": [
+        "expectation",
+        "attention",
+        "reward",
+        "arousal"
+      ],
+      "access": "PubMed indexed abstract; university repository metadata, PDF not analyzed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31424104/",
+      "species": "human"
+    },
+    {
+      "author": "Finke et al.",
+      "date": "2021-09-06",
+      "doi": "10.1016/j.neubiorev.2021.09.005",
+      "pmid": "34499928",
+      "type": "systematic_review_meta_analysis_human",
+      "n": 1303,
+      "independent_samples": 39,
+      "comparator": "conditioned cue contrasts across aversive/appetitive studies",
+      "measurement": "conditioned pupil dilation",
+      "unit": "Hedges g",
+      "effect_size": {
+        "aversive_average_g": 0.73,
+        "appetitive_average_g": 0.39
+      },
+      "uncertainty": null,
+      "finding": "Conditioned pupil responses supported across valences; valence difference described as trend, not established significant contrast.",
+      "confounders": [
+        "heterogeneity",
+        "publication bias not independently evaluated",
+        "may include primary reports in ledger"
+      ],
+      "access": "PubMed indexed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34499928/",
+      "species": "human"
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1523/JNEUROSCI.1440-26.2026",
+      "finding": "State-contingent timing increased modulation during feedback; pre-task alpha predicted subsequent modulation."
+    },
+    {
+      "doi": "10.1088/1741-2560/10/2/026009",
+      "finding": "ERD depends strongly on baseline choice for a subset."
+    },
+    {
+      "doi": "10.1111/psyp.13463",
+      "finding": "Reward cue increased pupil diameter and slowed heart rate; no conditioning effect on electrodermal or startle responses; no discernible correlations between physiological measures."
+    },
+    {
+      "doi": "10.1016/j.neubiorev.2021.09.005",
+      "finding": "Conditioned pupil responses supported across valences; valence difference described as trend, not established significant contrast."
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false,
+    "platforms": [
+      "PubMed indexed abstracts",
+      "university repository metadata",
+      "PMC indexed excerpts for previously archived studies"
+    ],
+    "excluded_duplicate_pmids": [
+      "42232075",
+      "42833463",
+      "42717838",
+      "41750167",
+      "41961852",
+      "32954301"
+    ],
+    "note": "Direct PubMed/PMC opens challenged by browser verification; indexed abstracts used. No PDF or raw data analyzed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "cue_symbol S",
+      "randomized mapping M",
+      "semantic command U",
+      "active instruction A",
+      "prestate x0",
+      "learned control gain l",
+      "automatic cue response k",
+      "active-specific nuisance q",
+      "feedback v",
+      "observed y"
+    ],
+    "edges": [
+      {
+        "from": "prestate x0",
+        "to": "observed y",
+        "sign": "context dependent",
+        "evidence": "Katayama; Tangwiriyasakul"
+      },
+      {
+        "from": "semantic command U",
+        "to": "automatic cue response k",
+        "sign": "context dependent",
+        "evidence": "Pietrock; Finke (analogy, not same task)"
+      },
+      {
+        "from": "learned control gain l",
+        "to": "observed y",
+        "sign": "command dependent",
+        "evidence": "model hypothesis"
+      },
+      {
+        "from": "active-specific nuisance q",
+        "to": "observed y",
+        "sign": "unknown",
+        "evidence": "countermodel"
+      },
+      {
+        "from": "feedback v",
+        "to": "learned control gain l",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "dynamics": "dx/dt=F(x,u,v,w;theta); v=0 during probe; illustrative dx/dt=-a*x+ell*u+w",
+    "measurement": "y=H(x)+epsilon; observed outcome also includes cue-locked nuisance",
+    "command": "U=S*M, S and M independent balanced +/-1, A independent balanced 0/1; u=A*U represents instructed command, not observed compliance"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0127",
+    "type": "analytic factorial contrast and counterexample; application of known orthogonal contrasts",
+    "assumptions": [
+      "independent randomized balanced S,M,A conditional on pre-command history; fixed probe lag, external feedback absent",
+      "conditional mean Y=f(A,S,M,history) with U-coefficient k+A*(ell+q); any lower-order S/M terms cancel within A",
+      "ell>=0 oriented control gain; independently calibrated |q|<=eta; no post-randomization selection",
+      "passive and active semantic nuisance differ by q; mapping is understood; consistency and no cross-trial interference beyond recorded history"
+    ],
+    "derivation": "D=E[U Y|A=1]-E[U Y|A=0]=ell+q. Physical cue and mapping main effects vanish under balanced independent randomization. Hence ell>=max(0,D-eta), sharp for compatible D and eta (choose q=min(eta,D) when D>=0; if D<0 choose q=D and ell=0, feasible when D>=-eta). With sampling lower confidence limit D_L and simultaneous valid eta upper limit, replace D by D_L. D is half of difference in directional contrasts.",
+    "counterexample": "ell=0,k=0,q=1 versus ell=1,k=0,q=0: identical outcomes in every randomized cell, even with arbitrary fixed drift/main effects. No experiment using only these cells can distinguish active-specific automatic response from voluntary pathway. Separate state-selection counterexample: x_next=r*x0, u absent; baseline-relative fall (x0-x_next)=(1-r)*x0, so high-baseline trigger alone increases absolute fall; not a refutation of empirical state gating.",
+    "falsification": "Reject specified bounded-nuisance null only if pre-registered subject-cluster lower confidence limit for D exceeds independently validated eta; verify cue mapping crossover, prestate balance, no feedback leakage, and held-out subjects. Test state-gating with absolute post-state plus baseline-adjusted, passive matched-state contrast; no inference if overlap absent.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "let checks=0,violations=0,sharp=0,naiveFalse=0;\nfor(let l=0;l<=4;l++)for(let k=-4;k<=4;k++)for(let q=-4;q<=4;q++)for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let drift=-2;drift<=2;drift++){\nlet sum=0,pass=0,active=0;\nfor(const S of [-1,1])for(const M of [-1,1])for(const A of [0,1]){\nconst U=S*M,Y=drift+a*S+b*M+k*U+A*(l+q)*U;\nsum+=(2*A-1)*U*Y;\nif(A)active+=U*Y;else pass+=U*Y;\n}\nconst D=sum/4, bound=Math.max(0,D-Math.abs(q));checks++;\nif(D!==l+q||bound>l)violations++;\nif(q>=0&&bound===l)sharp++;\nif(l===0&&active/4>0)naiveFalse++;\n}\nreturn {checks,violations,sharp_positive_residual_cases:sharp,naive_false_positive_cases:naiveFalse};",
+      "output": {
+        "checks": 50625,
+        "violations": 0,
+        "sharp_positive_residual_cases": 28125,
+        "naive_false_positive_cases": 4500
+      },
+      "exact_integer": true,
+      "scope": "synthetic factorial cell arithmetic, not general physiological benchmark"
+    }
+  },
+  "control_axes": {
+    "measurement": "supported EEG/pupil",
+    "modulation": "supported in specific paradigms",
+    "causal_effect": "cue timing and conditioning effects; targeted volitional mechanism not isolated",
+    "selectivity": "not established",
+    "bidirectionality": "not established in new sources",
+    "feedback_free_retention": "not established by new evidence",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "cue randomization removes physical-symbol main effects but not semantic expectation or active-specific arousal",
+    "baseline-dependent outcome and regression to mean; no allegation that Katayama result is explained by this alone",
+    "subject clustering, carryover and compliance; trial counts not independent people",
+    "pupil is proxy and not proof of selective autonomic access",
+    "meta-analysis may overlap primary studies; no independent replication of same intervention",
+    "publication bias unquantified; effect sizes and uncertainty unavailable for several abstracts",
+    "only supervised research design/simulation, no physiological self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "Pietrock electrodermal and startle conditioning null; not equivalence",
+    "no new durable feedback-free control proof",
+    "no raw data analysis",
+    "automatic active-specific countermodel cannot be eliminated by factorial randomization alone"
+  ],
+  "next_frontier": "F07k",
+  "next_question": "Can prestate-matched passive/active cue reversal plus independent peripheral and neural negative controls bound active-specific semantic nuisance eta, without conditioning on a post-command mediator?",
+  "decisions": [
+    "selected cue reversal contrast and cross-disciplinary pupil conditioning evidence",
+    "used indexed abstracts and exact finite synthetic test"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint": "separate commit after run verification"
+  }
+}
