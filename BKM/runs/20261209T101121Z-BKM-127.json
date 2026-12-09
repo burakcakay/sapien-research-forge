@@ -1,0 +1,397 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-127",
+  "scheduled_slot_utc": "2026-12-09T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-126",
+    "last_path": "BKM/runs/20261209T091121Z-BKM-126.json",
+    "last_commit": "14689ed7a3108515e68d565d13d780c72c6b8fb9",
+    "checkpoint_blob": "1a021f98eee97d6fb0a1fdeaf2d7953dce509215"
+  },
+  "frontier": "F07k",
+  "source_ledger": [
+    {
+      "doi": "10.1177/0956797617702699",
+      "pmid": "28613135",
+      "date": "2017-06-14",
+      "citation": "Mathôt, Grainger & Strijkers, Psychol Sci",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5549816/",
+      "access": "full text methods/results",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 86,
+      "n_note": "30 visual, 30 auditory, 30 valence control; 4 overlap auditory/control; separate normative ratings not counted",
+      "comparator": "within-subject bright vs dark words; separate valence control",
+      "measurement": "pupil size relative to onset",
+      "unit": "proportion",
+      "effect_size": null,
+      "uncertainty": {
+        "participant_BF_visual": 51.3,
+        "participant_BF_auditory": 4.1,
+        "valence_control_BF_null": 4.9
+      },
+      "finding": "Task-irrelevant brightness meaning associated with pupil response in auditory and visual conditions, peak 1–2 s; valence control null.",
+      "confounders": [
+        "semantic valence collinearity",
+        "task effort",
+        "blink exclusions 10.1% visual, 4.5% auditory",
+        "time-window analysis and t-as-z approximation"
+      ],
+      "control_claim": "not intentional pupil control"
+    },
+    {
+      "doi": "10.5334/joc.454",
+      "pmid": "40756106",
+      "date": "2025-07-29",
+      "citation": "Laurino & Kaczer, J Cogn",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12315691/",
+      "access": "indexed methods/results and publisher mirror; direct PMC blocked",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "n_note": "23 analyzed of 25 experiment 1; 32 of 34 experiment 2; overlap not established; separate online validation n=78",
+      "comparator": "matched vs unmatched global semantic context, within participant",
+      "measurement": "pupil and semantic task performance",
+      "unit": "EyeLink arbitrary units for pupil diameter as reported",
+      "effect_size": {
+        "experiment2_context_beta": -2.44,
+        "experiment2_context_SE": 0.35,
+        "context_ambiguity_beta": -6.33,
+        "context_ambiguity_SE": 0.5
+      },
+      "uncertainty": {
+        "context_p": "<0.001",
+        "pupil_RT_association_p": 0.44
+      },
+      "finding": "Congruence reduces pupil response; ambiguity changes context effect; pupil mean did not significantly predict reaction time in experiment 2.",
+      "confounders": [
+        "context changes expectation and effort",
+        "post-assignment performance exclusions",
+        "pupil metric not exclusive marker of effort"
+      ],
+      "control_claim": "context-dependent modulation, not direct volitional control"
+    },
+    {
+      "doi": "10.1177/03010066251410899",
+      "pmid": "41533730",
+      "date": "2026-01-14",
+      "citation": "Niikuni & Sato, Perception",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13191075/",
+      "access": "indexed full-text methods/results/Table 1; direct PMC blocked",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "n_note": "sample size not verified from accessible excerpt",
+      "comparator": "within-person 2x2 bright/dark adjective and literal/metaphorical noun",
+      "measurement": "baseline-subtracted right pupil diameter, window 1350–1800 ms",
+      "unit": "reported pupil-value scale; physical unit not verified",
+      "effect_size": {
+        "adjective_beta": 34.2,
+        "adjective_SE": 14,
+        "interaction_beta": -42.8,
+        "interaction_SE": 28.2,
+        "literal_means": [
+          199.1,
+          254.5
+        ],
+        "metaphorical_means": [
+          215.5,
+          229.6
+        ]
+      },
+      "uncertainty": {
+        "adjective_p": 0.015,
+        "interaction_p": 0.13,
+        "cluster_main_p": "<0.001"
+      },
+      "finding": "Main adjective effect; no significant interaction. Literal-only significant simple effect does not establish a difference between literal and metaphorical effects.",
+      "confounders": [
+        "10% incorrect trials excluded",
+        "window selected using data",
+        "singular random-effect fits",
+        "word naturalness and task effort"
+      ],
+      "control_claim": "semantic physiological response, not direct pupil command",
+      "open_data": "https://osf.io/hacve/"
+    },
+    {
+      "doi": "10.1111/psyp.70298",
+      "pmid": "41960795",
+      "date": "2026-04-10",
+      "citation": "Vanbuckhave et al., Psychophysiology",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13067808/",
+      "access": "indexed full-text excerpts and publisher abstract; direct PMC blocked",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 115,
+      "n_note": "reported total over 3 experiments; dynamic slope model n=30",
+      "comparator": "bright/dark and dynamic story imagery; reading, listening, free imagery",
+      "measurement": "pupil-size slope and imagery ratings",
+      "unit": "slope on reported scale, arbitrary units",
+      "effect_size": {
+        "dynamic_slope_beta": -0.054,
+        "SE": 0.048
+      },
+      "uncertainty": {
+        "CI95": [
+          -0.148,
+          0.041
+        ],
+        "p": 0.267
+      },
+      "finding": "Within-trial vividness relation varied; trait imagery measures weak or absent; dynamic direction slope not significant.",
+      "confounders": [
+        "self-reported imagery",
+        "arousal/effort",
+        "trial exclusions",
+        "different equipment and settings"
+      ],
+      "control_claim": "proxy variability, no selective voluntary control proof"
+    },
+    {
+      "doi": "10.1111/ajps.12357",
+      "pmid": null,
+      "date": "2018-03-30",
+      "citation": "Montgomery, Nyhan & Torres, AJPS",
+      "url": "https://jacobmontgomery.com/publications/montgomery2018b/",
+      "access": "author abstract and DOI metadata",
+      "type": "methodological",
+      "species": null,
+      "n": null,
+      "comparator": null,
+      "measurement": "posttreatment conditioning bias",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Conditioning on variables affected by assignment can distort randomized experimental effects.",
+      "confounders": [
+        "methodology, not biological evidence"
+      ],
+      "control_claim": null
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1177/0956797617702699",
+      "finding": "Task-irrelevant brightness meaning associated with pupil response in auditory and visual conditions, peak 1–2 s; valence control null.",
+      "control_claim": "not intentional pupil control"
+    },
+    {
+      "doi": "10.5334/joc.454",
+      "finding": "Congruence reduces pupil response; ambiguity changes context effect; pupil mean did not significantly predict reaction time in experiment 2.",
+      "control_claim": "context-dependent modulation, not direct volitional control"
+    },
+    {
+      "doi": "10.1177/03010066251410899",
+      "finding": "Main adjective effect; no significant interaction. Literal-only significant simple effect does not establish a difference between literal and metaphorical effects.",
+      "control_claim": "semantic physiological response, not direct pupil command"
+    },
+    {
+      "doi": "10.1111/psyp.70298",
+      "finding": "Within-trial vividness relation varied; trait imagery measures weak or absent; dynamic direction slope not significant.",
+      "control_claim": "proxy variability, no selective voluntary control proof"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed HTML",
+      "SAGE",
+      "Wiley",
+      "publisher mirror",
+      "author research page"
+    ],
+    "osf_hacve": "reported, direct access failed",
+    "raw_human_analysis": false,
+    "raw_neural_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "S physical symbol",
+      "M semantic mapping",
+      "A active assignment",
+      "X latent pre-command state",
+      "Z pre-command classifier",
+      "U signed command",
+      "G voluntary response",
+      "Q automatic semantic response",
+      "Y target measurement",
+      "N auxiliary outcome",
+      "W disturbance",
+      "V feedback"
+    ],
+    "edges": [
+      {
+        "from": "X",
+        "to": "Z",
+        "sign": "unknown",
+        "evidence": "model proxy assumption"
+      },
+      {
+        "from": "X",
+        "to": "G",
+        "sign": "unknown",
+        "evidence": "state gating hypothesis"
+      },
+      {
+        "from": "X",
+        "to": "Q",
+        "sign": "unknown",
+        "evidence": "context sensitivity supported indirectly by Laurino"
+      },
+      {
+        "from": "S",
+        "to": "U",
+        "sign": "depends on M",
+        "evidence": "design"
+      },
+      {
+        "from": "M",
+        "to": "U",
+        "sign": "depends on S",
+        "evidence": "design"
+      },
+      {
+        "from": "U",
+        "to": "Q",
+        "sign": "context dependent",
+        "evidence": "Mathot and Niikuni semantic modulation; not direct randomized command evidence"
+      },
+      {
+        "from": "A",
+        "to": "G",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "A",
+        "to": "Q",
+        "sign": "unknown",
+        "evidence": "unresolved active-specific nuisance"
+      },
+      {
+        "from": "G",
+        "to": "Y",
+        "sign": "+ oriented",
+        "evidence": "model"
+      },
+      {
+        "from": "Q",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "G",
+        "to": "N",
+        "sign": "beta",
+        "evidence": "independent leakage calibration required"
+      },
+      {
+        "from": "Q",
+        "to": "N",
+        "sign": "alpha",
+        "evidence": "independent nuisance calibration required"
+      },
+      {
+        "from": "W",
+        "to": "N",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "W",
+        "to": "Y",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "V",
+        "to": "G",
+        "sign": "unknown",
+        "evidence": "training only; v=0 in test"
+      }
+    ]
+  },
+  "model": {
+    "state_dynamics": "dx/dt=F(x,u,v,w;theta); x includes physiological target, automatic response, latent mode; u is assigned signed instruction proxy for intention, v external feedback (zero in transfer), w disturbances",
+    "measurement": "y=H(x)+epsilon, n=H_aux(x)+xi; N is analyzed as parallel outcome, never post-command stratum",
+    "conditions": "randomize A,S,M within pre-command Z; no anticipation, no interference beyond recorded history, complete trial inclusion, stable fixed lag; conditional mean of contrast depends only on X; independently calibrated nondifferential prestate proxy and auxiliary cross-loadings"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0128",
+    "type": "analytic partial identification of state-dependent gain difference; application of linear contrast and bounded-error inversion; not novelty-certified",
+    "definitions": "D_j(z)=E[U j|A=1,Z=z]-E[U j|A=0,Z=z] for j=Y,N. Y*=D_Y(H)-D_Y(L); N*=D_N(H)-D_N(L). lambda=P(X=1|Z=H)-P(X=1|Z=L). g=G1-G0, q=Q1-Q0. Y*=lambda(g+q), N*=lambda(beta*g+alpha*q)+r.",
+    "assumptions": [
+      "binary latent prestate; conditional contrast means depend only on X and not Z beyond X; randomized A and U within Z",
+      "0<a<=lambda<=b<=1 calibrated on independent data; alpha>beta known signed gains; |r|<=R includes auxiliary contrast error; target error zero in formula or add |alpha| times its bound to R",
+      "q unrestricted; common absolute nuisance not identified; no physiological parameter calibrated here"
+    ],
+    "derivation": "T=alpha Y*-N*=lambda(alpha-beta)g-r. Hence g lies in the interval whose endpoints are min and max of (T±R)/(lambda*(alpha-beta)) over lambda in {a,b}. Sharp in scalar contrast model with unrestricted q: any feasible g can be realized by q=Y*/lambda-g and r=lambda*(alpha-beta)*g-T. T>R certifies g>0, even if absolute gains are unidentified. If alpha=beta or lambda=0, this certificate loses information. Positive state contrast is not proof that state intervention causes gain or that gain is direct conscious access.",
+    "counterexamples": [
+      "U,W independent uniform ±1; N=U+W, Y=W. E[UY]=0 yet E[UY|N=0]=-1. Post-command matching generates false causal association.",
+      "Y=N=U: adjustment by N erases actual total effect (and positivity fails within N); negative control target exclusion not guaranteed.",
+      "If alpha=beta, auxiliary measures only g+q; g=1,q=0 and g=0,q=1 give identical contrasts."
+    ],
+    "falsification": "Preregister subject-level simultaneous intervals for Y*,N*, lambda, alpha,beta,R using independent calibration; reject g<=0 only if lower bound on T exceeds R, and all admissible alpha-beta and lambda strictly positive. Test calibration transport on held-out states and report ITT without post-command selection. Sign claim fails if assumptions violated; absence of certificate is not proof of zero gain.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "let n=0,viol=0,cert=0,falsecert=0,naiveFalse=0;\nfor(let i=1;i<=4;i++)for(let g=-4;g<=4;g++)for(let q=-4;q<=4;q++)for(let a=1;a<=3;a++)for(let b=0;b<a;b++)for(let r=-2;r<=2;r++){\n const Y=i*(g+q), Z=i*(a*q+b*g)+r, T=a*Y-Z, k=a-b;\n // Y,Z,T are four times their physical contrasts; |r|<=2; lambda in [1/4,1].\n const lo=Math.min(T-2,4*(T-2)), hi=Math.max(T+2,4*(T+2));\n // bounds on 4*k*g; no floating point arithmetic\n n++; if(4*k*g<lo||4*k*g>hi)viol++;\n if(T>2){cert++;if(g<=0)falsecert++;}\n if(Y>0&&g<=0)naiveFalse++;\n}\nlet sum=0,selected=0,sub=0;\nfor(const u of [-1,1])for(const w of [-1,1]){sum+=u*w;if(u+w===0){selected++;sub+=u*w;}}\nreturn {n,viol,positive_certificates:cert,false_positive_certificates:falsecert,naive_false_positive:naiveFalse,collider_unconditional:sum/4,collider_conditioned:sub/selected,niikuni_interaction_Wald95:[-42.8-1.96*28.2,-42.8+1.96*28.2],niikuni_main_Wald95:[34.2-1.96*14,34.2+1.96*14]};",
+      "output": {
+        "n": 9720,
+        "viol": 0,
+        "positive_certificates": 3753,
+        "false_positive_certificates": 0,
+        "naive_false_positive": 1200,
+        "collider_unconditional": 0,
+        "collider_conditioned": -1,
+        "niikuni_interaction_Wald95": [
+          -98.072,
+          12.472000000000001
+        ],
+        "niikuni_main_Wald95": [
+          6.760000000000005,
+          61.64
+        ]
+      },
+      "scope": "exact integer synthetic grid for certificate; approximate normal Wald intervals on published Niikuni coefficients, not raw data and not correction for data-selected window"
+    }
+  },
+  "control_axes": {
+    "measurement": "pupillometry observable, pathway nonspecific",
+    "modulation": "semantic and contextual modulation supported",
+    "causal_effect": "assigned stimuli/contexts can affect observed pupil, not isolated voluntary pathway",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "semantic effects across modalities/languages qualitatively supported; no general physiological control"
+  },
+  "red_team": [
+    "Auxiliary outcome may be mediator, collider or target-leaking; use contrasts, not conditioning. Independent calibration required.",
+    "Proxy measurement error and state selection can attenuate/reverse inferred state ordering; no latent state gold standard.",
+    "Common arousal and semantic effort can induce signed response; source studies not intervention replications of BKM.",
+    "Post-assignment exclusions, temporal autocorrelation, window selection and sample uncertainty; cluster by person and item.",
+    "Publication bias not quantified; nulls do not prove equivalence. No unsafe interventions or personal data."
+  ],
+  "negative_null_findings": [
+    "Niikuni interaction p=.130; literal vs metaphorical specificity unproven despite main effect.",
+    "Vanbuckhave dynamic slope p=.267 and weak trait association; pupil not universal imagery meter.",
+    "Laurino pupil-RT association p=.44; marker not behavioral mediator proof.",
+    "No empirical eta or state-gain calibration, no new selective/bidirectional/durable access, no raw reanalysis."
+  ],
+  "next_frontier": "F07l",
+  "next_question": "Can independently calibrated nuisance/target loadings remain separated across latent states and sessions, with prespecified equivalence margins and subject-level simultaneous uncertainty, or does state-dependent loading drift make the gain contrast nonidentifiable?",
+  "decisions": [
+    "Use semantic pupillometry as cross-disciplinary automatic-response stress test; four empirical reports and one methodological source; no systematic search or clinical experiment.",
+    "Use nominal next archive slot from previous hourly series; no independent directory listing available; exact expected path checked 404.",
+    "Use binary latent state and invariant calibrated loadings as explicit testable restrictions."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only_path": "BKM/runs/20261209T101121Z-BKM-127.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_main_merge_release": true
+  }
+}
