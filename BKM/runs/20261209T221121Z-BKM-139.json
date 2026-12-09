@@ -1,0 +1,302 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-139",
+  "scheduled_slot_utc": "2026-12-09T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-138",
+    "path": "BKM/runs/20261209T211121Z-BKM-138.json",
+    "commit": "9e130b5e6eb83776e89b4d4030df9c36879d0858",
+    "checkpoint_blob": "2f4731169c8d3ed7ed148c5ae2d2e49d31ced60e"
+  },
+  "frontier": "F07w",
+  "source_ledger": {
+    "new_dois": 3,
+    "new_pmids": 3,
+    "distinct_primary_reports": 3,
+    "independent_volitional_control_replications": 0,
+    "platforms": [
+      "PubMed",
+      "Frontiers publisher",
+      "NIST engineering statistics handbook",
+      "Zenodo attempted"
+    ],
+    "dedup_excluded": [
+      {
+        "doi": "10.1088/1741-2552/aeb0ce",
+        "pmid": "42838079",
+        "reason": "already in checkpoint; review context only"
+      }
+    ],
+    "method_reference": {
+      "url": "https://www.itl.nist.gov/div898/handbook/pri/section3/pri336.htm",
+      "finding": "Two-level factorial plus center detects combined but cannot estimate separate pure curvature; known response surface design."
+    }
+  },
+  "new_evidence": [
+    {
+      "id": "BKM-139-S1",
+      "citation": "Blanco et al., IEEE J Biomed Health Inform",
+      "date": "2026-12-02",
+      "doi": "10.1109/JBHI.2026.3759803",
+      "pmid": "43123735",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123735/",
+      "access": "abstract",
+      "type": "comparative computational and human-recording benchmark",
+      "population": "human EEG and semi-simulation",
+      "n": null,
+      "comparator": "ASR, wavelet, EMD and hybrids",
+      "measurement": "SNR and slow activity preservation across 4, 8, 16, 31 channels",
+      "unit": "dB for SNR",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Default wavelet was best at 16/31 channels, ASR at 4; no significant SNR difference among WT, ASR and combination at 8 channels. Default ASR tended to remove slow activity; hybrid methods did not beat best single method.",
+      "confounders": [
+        "parameter selection",
+        "channel count",
+        "semi-synthetic ground truth",
+        "clinical data lack clean reference"
+      ]
+    },
+    {
+      "id": "BKM-139-S2",
+      "citation": "Tou et al., Front Neurosci",
+      "date": "2026-07-31",
+      "doi": "10.3389/fnins.2026.1865301",
+      "pmid": "42602229",
+      "url": "https://www.frontiersin.org/journals/neuroscience/articles/10.3389/fnins.2026.1865301/full",
+      "access": "publisher full-text methods and results, PubMed abstract",
+      "type": "simulation, semi-synthetic human recordings and naturalistic case",
+      "population": "29 adult human participants for semi-synthetic component; one naturalistic recording; simulated EEG",
+      "n": 29,
+      "comparator": "EEGdenoiseNet CNN, noisy signal and curated clean target",
+      "measurement": "RRMSE, delta SNR, spectral fidelity, paired metric contrasts",
+      "unit": "dimensionless RRMSE, dB SNR",
+      "effect_size": {
+        "simulation_RRMSE_before": 0.83,
+        "simulation_RRMSE_after": 0.23,
+        "simulation_delta_SNR_dB": 12.4,
+        "CNN_delta_SNR_dB": 1.2,
+        "semi_synthetic_favorable_significant_comparisons": 38,
+        "total_comparisons": 42
+      },
+      "uncertainty": null,
+      "finding": "CNN introduced alpha peaks in a deliberately alpha-free simulation; switching state-space method better preserved oscillations in this benchmark. Clean reference in human semi-synthetic data was curated, not simultaneous true neural activity.",
+      "confounders": [
+        "one human IC labeler",
+        "338 participant-trial observations not 338 independent people",
+        "training distribution and comparator choice",
+        "no causal intention manipulation",
+        "same subject artifact and clean components"
+      ]
+    },
+    {
+      "id": "BKM-139-S3",
+      "citation": "Bindra and Panwar, J Neural Eng",
+      "date": "2026-12-04",
+      "doi": "10.1088/1741-2552/aec595",
+      "pmid": "43071989",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43071989/",
+      "access": "abstract; several numeric values missing in rendered equations",
+      "type": "computational comparative study on human EEG benchmarks",
+      "population": "human motor imagery and sleep staging data, semi-synthetic contamination",
+      "n": null,
+      "n_sleep": 75,
+      "comparator": "capacity-controlled denoisers and unmodified recordings; multiple downstream decoders",
+      "measurement": "reconstruction, classifier accuracy, balanced accuracy, cross-session transfer",
+      "unit": "accuracy proportion, thousands of model parameters",
+      "effect_size": {
+        "model_parameters_range": [
+          1050,
+          40260
+        ],
+        "downstream_exact_effect": null
+      },
+      "uncertainty": null,
+      "finding": "Motor imagery CSP+LDA reductions supported under FDR but not Holm correction. Sleep staging accuracy also decreased on unmodified recording controls; cross-session IV-2b effects near null. Reconstruction quality not universal surrogate for downstream utility.",
+      "confounders": [
+        "fixed source pools",
+        "multiplicity correction",
+        "synthetic contamination",
+        "task and classifier dependence",
+        "missing abstract numeric equations"
+      ]
+    }
+  ],
+  "data_access": {
+    "raw_human_analysis": false,
+    "raw_phantom_analysis": false,
+    "zenodo": "web record 5172962 inaccessible; direct API DNS resolution failed",
+    "github_public_data": "direct network DNS resolution failed; repository connector available for research archive",
+    "published_summary_audit": {
+      "Tou_simulation_RRMSE_relative_reduction": 0.7228915662650602,
+      "review_strict_separation_fraction": 0.10231023102310231,
+      "review_external_transfer_fraction": 0.2222222222222222,
+      "review_clean_downstream_nondegradation_fraction": 0.01507537688442211,
+      "review_note": "already archived scoping review; counts are evaluation/variant level not participants"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_intent"
+      },
+      {
+        "id": "x",
+        "type": "neural_state"
+      },
+      {
+        "id": "w",
+        "type": "muscle_arousal_disturbance"
+      },
+      {
+        "id": "y",
+        "type": "raw_EEG"
+      },
+      {
+        "id": "z",
+        "type": "processed_EEG"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "p",
+        "type": "known_digital_or_phantom_probe"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "no new intent intervention"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "measurement model",
+        "conditions": "EEG lead field"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "mixed",
+        "evidence": "S1,S2",
+        "conditions": "EMG spectral overlap"
+      },
+      {
+        "from": "y",
+        "to": "z",
+        "sign": "nonlinear/mixed",
+        "evidence": "S1,S2,S3",
+        "conditions": "algorithm and settings"
+      },
+      {
+        "from": "z",
+        "to": "v",
+        "sign": "design dependent",
+        "evidence": "hypothesis",
+        "conditions": "neurofeedback"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "learning loop"
+      },
+      {
+        "from": "p",
+        "to": "y",
+        "sign": "known by construction",
+        "evidence": "mathematical calibration design",
+        "conditions": "digital injection or phantom only"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y=H(x)+M(w)+epsilon; z=G_lambda(y); local scalar known-probe transfer f(s,t)=h+a*s+b*t+q*s*t+c*s^2+d*t^2",
+    "state": "dx/dt=F(x,u,v,w;theta)",
+    "u": "volitional input",
+    "v": "external feedback",
+    "w": "disturbances",
+    "probe_domain": "[-1,1]^2 dimensionless; not human intervention"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0140",
+    "status": "proved conditional minimax result; known quadratic response surface/finite differences applied to BKM; no novelty claim",
+    "assumptions": [
+      "f exact scalar quadratic on square, frozen context",
+      "each point has deterministic absolute error <= epsilon, potentially adversarial and correlated, no distributional assumptions",
+      "equal per-probe error budgets; no measured time or energy"
+    ],
+    "derivation": [
+      "Four corners constrain h+c+d,a,b,q but leave c,d free. Relative to bilinear corner interpolant, residual c(s^2-1)+d(t^2-1). One new point gives one scalar linear equation in c,d, so rank <=1 and a nonzero null direction remains; two independent rows necessary and sufficient for full quadratic identification.",
+      "Center alone sees -(c+d); c=-d invisible. Two orthogonal edge midpoints (0,1),(1,0) produce independent rows (-1,0),(0,-1).",
+      "c_hat=(Y(-1,1)+Y(1,1))/2-Y(0,1); d_hat=(Y(1,-1)+Y(1,1))/2-Y(1,0). Triangle inequality gives |c_hat-c|,|d_hat-d|<=2epsilon; joint l_infinity error <=2epsilon. With corner errors +epsilon and midpoint errors -epsilon, both attain 2epsilon.",
+      "Global minimax lower bound over ANY number of probe points inside square, even adaptive: two possible functions f_plus=epsilon(2s^2-1), f_minus=-f_plus, each bounded by epsilon everywhere, can yield all-zero observations via admissible errors. Their c coefficients differ by 4epsilon, so any estimator has worst-case error >=2epsilon. Thus proposed six-point design attains exact global minimax l_infinity curvature error; repeated sampling cannot beat this under arbitrary bounded systematic errors. Same argument for d. Not a stochastic-noise result.",
+      "If f=f_quadratic+r with uniform |r|<=delta and independent test curvature coefficient drift <=rho_c in a separately defined quadratic decomposition, error bound 2(epsilon+delta)+rho_c. Residual and drift cannot be inferred solely from six fitted probes; separately calibrated assumptions required."
+    ],
+    "falsification": "Freeze algorithm, use independent known signal/artefact source blocks and held-out probe points. Reject bilinear at fixed context if either midpoint curvature contrast exceeds 2epsilon (or adjusted residual/drift budgets). For full quadratic, compare new known-input prediction with independently established uncertainty and report coverage, gain error, clean-input downstream nondegradation and source-separated transfer. No fit-point test can validate model order.",
+    "computation": {
+      "language": "JavaScript",
+      "method": "exact integer finite enumeration of coefficients and 64 endpoint error patterns plus rational grid lower-bound witness",
+      "code": "function audit(){\n const P=[[-1,-1],[-1,1],[1,-1],[1,1],[0,1],[1,0]];\n let cases=0,violations=0,maxC=0,maxD=0,sharpJoint=false,centerBlind=0;\n for(let h=-1;h<=1;h++)for(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let q=-1;q<=1;q++)for(let c=-2;c<=2;c++)for(let d=-2;d<=2;d++){\n  const trueY=P.map(([x,y])=>h+a*x+b*y+q*x*y+c*x*x+d*y*y);\n  for(let mask=0;mask<64;mask++){\n   const Y=trueY.map((v,i)=>v+((mask>>i)&1?1:-1));\n   const c2=Y[1]+Y[3]-2*Y[4], d2=Y[2]+Y[3]-2*Y[5];\n   const ec=Math.abs(c2-2*c), ed=Math.abs(d2-2*d);\n   cases++; if(ec>4||ed>4)violations++;\n   maxC=Math.max(maxC,ec);maxD=Math.max(maxD,ed);\n   if(ec===4&&ed===4)sharpJoint=true;\n  }\n  if(c===-d&&c!==0)centerBlind++;\n }\n let witnessPoints=0,witnessViolations=0;\n for(let i=-32;i<=32;i++)for(let j=-32;j<=32;j++){\n  witnessPoints++;if(Math.abs(2*i*i-1024)>1024||Math.abs(2*j*j-1024)>1024)witnessViolations++;\n }\n return {cases,violations,maxC2:maxC,maxD2:maxD,sharpJoint,centerBlind,witnessPoints,witnessViolations,epsilon:1};\n}",
+      "output": {
+        "cases": 129600,
+        "violations": 0,
+        "maxC2": 4,
+        "maxD2": 4,
+        "sharpJoint": true,
+        "centerBlind": 324,
+        "witnessPoints": 4225,
+        "witnessViolations": 0,
+        "epsilon": 1
+      }
+    },
+    "cost": "6 scalar points vs 4 for bilinear; exactly two additional points for rank, but physical costs unmeasured; no superiority claim over classical response surface designs. Bound is on curvature coefficients, not entire surface prediction."
+  },
+  "control_axes": {
+    "measurement": "conditional coefficient identifiability only",
+    "modulation": "no new biological modulation result",
+    "causal_effect": "digital input causal effect on algorithm only; human intent not established",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not established",
+    "generalization": "no independent raw human or phantom validation; literature shows context dependence"
+  },
+  "red_team": [
+    "Deterministic errors permit correlated systematic bias; iid averaging could change minimax bound.",
+    "Unrestricted nonlinear residual can vanish on all probes, e.g. lambda*s*(s^2-1); no finite universal guarantee.",
+    "Algorithmic transfer not neural controllability; EMG and shared arousal may drive feedback.",
+    "No prospective intervention, independent replication, publication-bias estimate or physical resource measurement.",
+    "Known digital reference does not identify real clean human physiology. No risky self-experiment or clinical protocol."
+  ],
+  "negative_null_findings": [
+    "Center-only calibration cannot identify c=-d even with zero noise.",
+    "Increasing probe count cannot reduce worst-case curvature error below 2epsilon in this bounded-error class.",
+    "S1 hybrid methods no advantage over best single method; S2 spurious alpha from CNN; S3 reconstruction metrics do not reliably predict task utility.",
+    "Raw independent data inaccessible; empirical calibration transfer and resource savings remain null."
+  ],
+  "next_frontier": "F07x",
+  "next_question": "Can source-separated clean-input and mixed-artifact held-out probes estimate a useful independent residual/drift budget, and can a frozen denoiser be rejected for hallucinated neural features even when reconstruction metrics improve? Prioritize accessible raw signal or public source-separated benchmark before more synthetic extensions.",
+  "decisions": [
+    "Chose quadratic curvature coefficients as estimand, deterministic bounded-error model and orthogonal edge midpoints; no physical energy equivalence assumed.",
+    "Three new DOI reports, not independent human interventions; review already seen.",
+    "Append-only canonical slot path checked twice by direct fetch; no directory-wide slot search."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261209T221121Z-BKM-139.json",
+      "BKM/checkpoint.json"
+    ],
+    "no_main_merge_release": true
+  }
+}
