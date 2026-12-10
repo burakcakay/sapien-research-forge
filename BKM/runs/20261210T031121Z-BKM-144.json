@@ -1,0 +1,378 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-144",
+  "scheduled_slot_utc": "2026-12-10T03:11:21Z",
+  "status": "CONDITIONAL_MATH_AND_PUBLIC_EVIDENCE; EMPIRICAL_HELD_OUT_NULL",
+  "parent": {
+    "last_path": "BKM/runs/20261210T021121Z-BKM-143.json",
+    "last_commit": "fb9f311600d13616369ed16c230d710e2ee290ff",
+    "checkpoint_blob": "e35e38ce6e2d81947105c6be5fed5d94d85bb19b"
+  },
+  "frontier": "F08b",
+  "source_ledger": [
+    {
+      "doi": "10.1109/iembs.2006.260338",
+      "pmid": "17945904",
+      "date": "2006",
+      "citation": "Romero, Mañanas, Barbanoj. Quantitative evaluation of automatic ocular removal from simulated EEG signals: regression vs. second order statistics methods.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17945904/",
+      "access": "abstract",
+      "type": "simulation_comparative",
+      "species": "simulated EEG/EOG; source population not verified",
+      "n": null,
+      "control": "multiple regression versus PCA, AMUSE, SOBI",
+      "measurement": "spectral parameter errors relative to source signals",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "AMUSE and SOBI retained more modeled cerebral activity than regression in bidirectional contamination.",
+      "confounders": [
+        "simulated mixing model",
+        "unverified sample and parameter distribution",
+        "no true human source ground truth"
+      ]
+    },
+    {
+      "doi": "10.1016/s1388-2457(00)00386-2",
+      "pmid": "11018488",
+      "date": "2000-10",
+      "citation": "Jung et al. Removal of eye activity artifacts from visual event-related potentials in normal and clinical subjects.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11018488/",
+      "access": "abstract",
+      "type": "comparative_human_offline",
+      "species": "human",
+      "n": 50,
+      "groups": {
+        "healthy": 28,
+        "clinical": 22
+      },
+      "control": "ICA compared with rejection and regression",
+      "measurement": "visual attention ERP retention and contamination",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "ICA supported retention of ERP trials; regression using frontal references can subtract neural components or redistribute them.",
+      "confounders": [
+        "clinical heterogeneity",
+        "no known latent ground truth",
+        "component selection",
+        "possible shared sources"
+      ]
+    },
+    {
+      "doi": "10.1016/j.nicl.2018.09.035",
+      "pmid": "30312940",
+      "date": "2018-10-04",
+      "citation": "López-Larraz et al. Event-related desynchronization during movement attempt and execution in severely paralyzed stroke patients: An artifact removal relevance analysis.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6180341/",
+      "access": "indexed full-text methods/results/discussion excerpts plus PubMed abstract; direct PMC challenge",
+      "type": "within_subject_offline_human",
+      "species": "human",
+      "n": 31,
+      "control": "no rejection vs EMG-only, EEG-only, joint EEG+EMG rejection; healthy and paretic limb tasks",
+      "measurement": "sensorimotor ERD and simulated online BMI classification; discarded trial proportion",
+      "unit": "percentage of trials, percentage points",
+      "effect_size": {
+        "healthy_rejected_pct": {
+          "emg": 29.7,
+          "eeg": 40.4,
+          "joint": 59.2
+        },
+        "paretic_rejected_pct": {
+          "emg": 39.2,
+          "eeg": 49.2,
+          "joint": 69.5
+        },
+        "additional_joint_vs_eeg_paretic_pp": 20.3,
+        "retained_paretic_joint_pct": 30.5,
+        "retained_paretic_eeg_pct": 50.8,
+        "classification_difference": null
+      },
+      "uncertainty": {
+        "reported_plus_minus_pct": {
+          "healthy": [
+            21.7,
+            12.5,
+            15.9
+          ],
+          "paretic": [
+            20.3,
+            20.6,
+            16.08
+          ]
+        },
+        "healthy_vs_paretic_rejection": "Wilcoxon signed-rank p<0.05 after FDR for all three",
+        "incremental_joint_ERD_vs_eeg": "not statistically significant as described in discussion"
+      },
+      "finding": "Artifact removal from training reduced theoretical BMI accuracy; EMG-only rejection did not improve estimated cortical activation; more restrictive rejection sacrifices substantial trial coverage.",
+      "confounders": [
+        "clinical population",
+        "task-linked involuntary muscle activity and compensatory motion",
+        "selective rejection changes sample",
+        "no independent cortical truth",
+        "pseudo-online rather than prospective intervention",
+        "common arousal not isolated"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1109/iembs.2006.260338",
+      "finding": "AMUSE and SOBI retained more modeled cerebral activity than regression in bidirectional contamination.",
+      "scope": "simulation_comparative"
+    },
+    {
+      "doi": "10.1016/s1388-2457(00)00386-2",
+      "finding": "ICA supported retention of ERP trials; regression using frontal references can subtract neural components or redistribute them.",
+      "scope": "comparative_human_offline"
+    },
+    {
+      "doi": "10.1016/j.nicl.2018.09.035",
+      "finding": "Artifact removal from training reduced theoretical BMI accuracy; EMG-only rejection did not improve estimated cortical activation; more restrictive rejection sacrifices substantial trial coverage.",
+      "scope": "within_subject_offline_human"
+    }
+  ],
+  "excluded_duplicate": {
+    "doi": "10.1088/1741-2552/aeb0ce",
+    "pmid": "42838079",
+    "reason": "already seen; scoping review not new primary evidence"
+  },
+  "data_access": {
+    "dataset": "https://github.com/kolodzima/EEG_artefact_SSVEP_EMG_EOG",
+    "readme_access": "GitHub connector README retrieved; 12 participants, 7/8/9Hz, 60s per condition, 256Hz, simultaneous raw target and auxiliary arrays; cleaned array is regression output not truth",
+    "blocker": "Direct raw GitHub DNS resolution failed in Python; web binary URL inaccessible; download denied because URL not successfully viewed. h5py 3.15.1 is available locally but no archive bytes obtained in this environment. Prior run decoded ZIP headers but not arrays. No waveform processing or subject-held-out empirical test this round.",
+    "raw_analysis": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent_or_task"
+      },
+      {
+        "id": "s",
+        "type": "latent_neural_target"
+      },
+      {
+        "id": "a",
+        "type": "physiological_artifact"
+      },
+      {
+        "id": "Y",
+        "type": "primary_proxy"
+      },
+      {
+        "id": "R",
+        "type": "auxiliary_proxy"
+      },
+      {
+        "id": "D",
+        "type": "contrast"
+      },
+      {
+        "id": "C",
+        "type": "certification"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": "hypothesis; movement-task ERD proxy, not isolated intent",
+        "condition": "task dependent"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "10.1016/j.nicl.2018.09.035",
+        "condition": "task-linked compensatory activity"
+      },
+      {
+        "from": "s",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "model assumption",
+        "condition": "unit gain in model"
+      },
+      {
+        "from": "a",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "model assumption",
+        "condition": "additive mixing"
+      },
+      {
+        "from": "a",
+        "to": "R",
+        "sign": "+",
+        "evidence": "model assumption",
+        "condition": "calibrated unit gain"
+      },
+      {
+        "from": "s",
+        "to": "R",
+        "sign": "unknown",
+        "evidence": "10.1016/s1388-2457(00)00386-2; 10.1109/iembs.2006.260338",
+        "condition": "bounded leakage lambda; not measured"
+      },
+      {
+        "from": "Y",
+        "to": "D",
+        "sign": "+",
+        "evidence": "definition",
+        "condition": "D=Y-R"
+      },
+      {
+        "from": "R",
+        "to": "D",
+        "sign": "-",
+        "evidence": "definition",
+        "condition": "D=Y-R"
+      },
+      {
+        "from": "Y",
+        "to": "C",
+        "sign": "nonmonotone",
+        "evidence": "conditional mathematical derivation",
+        "condition": "absolute magnitude"
+      },
+      {
+        "from": "D",
+        "to": "C",
+        "sign": "nonmonotone",
+        "evidence": "conditional mathematical derivation",
+        "condition": "absolute magnitude"
+      },
+      {
+        "from": "C",
+        "to": "v",
+        "sign": "unknown",
+        "evidence": "proposed",
+        "condition": "feedback not tested"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "learning untested"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "model",
+        "condition": "unmeasured arousal/motion"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,a,latent physiology)",
+    "measurement": "y=H(x)+epsilon; Y=s+a, R=a+lambda*s+n, D=Y-R; primary error absorbed into a and mismatch into n with jointly valid bounds",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); F unspecified, no identified biological dynamics",
+    "u": "intent or task behavior",
+    "v": "external feedback",
+    "w": "arousal, motion, measurement context"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0145",
+    "type": "conditional exact joint minimax criterion; elementary set-membership result, not novelty claim",
+    "assumptions": [
+      "complex s,a,n,lambda; |a|<=A, |n|<=N, |lambda|<=L<1; rectangular nuisance set with no additional cross-constraints",
+      "same calibrated unit artifact coefficient in R; Y=s+a and D=Y-R=(1-lambda)s-n",
+      "null s=0, alternative |s|>=T; deterministic error model, not probabilistic independent errors"
+    ],
+    "derivation": "In invertible coordinates (Y,D), null observations are exactly product disks |Y|<=A and |D|<=N: choose a=Y,n=-D. Therefore exact null-exclusion certificate is |Y|>A OR |D|>N. Uniform separation follows if T>2A OR (1-L)T>2N by triangle inequality. Conversely if T<=2A and (1-L)T<=2N choose real s=T,lambda=L, a1=-T/2,n1=(1-L)T/2; then Y=T/2,D=(1-L)T/2. Null s=0,a0=T/2,n0=-(1-L)T/2 produces exactly same Y,D, including R=Y-D. Hence unrestricted joint minimax separation iff T>min(2A,2N/(1-L)). Pointwise joint certificate weakly dominates either constituent and can strictly improve in both directions, but cannot beat best single global worst-case threshold under the model. Equality is nonseparable.",
+    "examples": [
+      {
+        "A": 1,
+        "N": 1,
+        "L": 0.5,
+        "s": 1.5,
+        "a": 1,
+        "n": 0.5,
+        "lambda": 0.5,
+        "Y": 2.5,
+        "D": 0.25,
+        "certificate": "primary only"
+      },
+      {
+        "A": 1,
+        "N": 1,
+        "L": 0.5,
+        "s": 1.5,
+        "a": -1,
+        "n": -1,
+        "lambda": 0.5,
+        "Y": 0.5,
+        "D": 1.75,
+        "certificate": "contrast only"
+      }
+    ],
+    "computation": {
+      "type": "executed exact integer real-axis stress test (ell=L/4, D scaled by 4); not human experiment",
+      "code": "()=>{let cases=0,primaryOnly=0,contrastOnly=0,both=0,neither=0,nullFalse=0,missSeparated=0,overlapCases=0,constructFail=0;for(let A=1;A<=5;A++)for(let N=1;N<=5;N++)for(let L=0;L<=3;L++)for(let S=0;S<=20;S++){let separated=S>2*A||(4-L)*S>8*N;if(S>0&&!separated){overlapCases++;let y2=S,d8=(4-L)*S;if(y2>2*A||d8>8*N)constructFail++}for(let a=-A;a<=A;a++)for(let e=-N;e<=N;e++)for(let ell=-L;ell<=L;ell++){let Y=S+a,D4=(4-ell)*S-4*e,P=Math.abs(Y)>A,C=Math.abs(D4)>4*N,J=P||C;cases++;if(S===0&&J)nullFalse++;if(separated&&!J)missSeparated++;if(S>0){if(P&&C)both++;else if(P)primaryOnly++;else if(C)contrastOnly++;else neither++}}}return {cases,nullFalse,missSeparated,overlapCases,constructFail,positive:{both,primaryOnly,contrastOnly,neither}}}",
+      "output": {
+        "cases": 411600,
+        "nullFalse": 0,
+        "missSeparated": 0,
+        "overlapCases": 513,
+        "constructFail": 0,
+        "positive": {
+          "both": 278310,
+          "primaryOnly": 43690,
+          "contrastOnly": 31790,
+          "neither": 38210
+        }
+      }
+    },
+    "falsification": "Test jointly valid A,N,L prospectively using independent source-null and paired digital injection into target AND auxiliary channels to represent leakage; if a true source-null violates either bound the certificate applicability fails. Compare at matched joint error rate, coverage, amplitude preservation, subject-held-out splits, and total sensor/compute cost. Do not infer improvement from union if separate bounds are only marginal probabilistic.",
+    "limitations": "No joint error calibration; rectangular model may be conservative if nuisance coupling constrains feasible set. With probabilistic bounds individual marginal false-positive alpha implies union at most sum alpha, not alpha; calibration of max score or simultaneous error budget needed. Certificate excludes zero target only, not intentional origin, control direction or magnitude."
+  },
+  "control_axes": {
+    "measurability": "EEG/EMG proxies in published human studies",
+    "modulation": "movement-related ERD, no isolated learned control",
+    "causality": "offline processing comparisons and mathematical only; no causal biological intervention",
+    "selective_control": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_retention": "not measured",
+    "generalization": "subject-held-out waveform evaluation blocked"
+  },
+  "red_team": [
+    "No numeric arrays analyzed; published summaries and deterministic grid only.",
+    "31 clinical participants do not represent healthy neurofeedback or all physiological systems.",
+    "ERP and ERD are proxies; task-associated muscles and common arousal may encode labels.",
+    "No independent replication of same intervention, no publication-bias quantification.",
+    "Marginal error guarantees cannot be unioned at same alpha without joint calibration.",
+    "Coverage selection and sensor overhead may reverse advantage; no physical resource benchmark.",
+    "No personal health data or risky self-experiment; clinical research requires oversight."
+  ],
+  "negative_null_findings": [
+    "Joint worst-case threshold cannot improve beyond the better of the two single-statistic thresholds in the rectangular error model, despite complementary pointwise certificates.",
+    "Clinical study: extra EMG rejection over EEG alone did not establish significant incremental cortical activation; 20.3 percentage point extra paretic trial rejection from published means.",
+    "No subject-held-out data benchmark, no new physiological control result."
+  ],
+  "next_frontier": "F08c",
+  "next_question": "Can simultaneous source-null calibration of max(|Y|/A,|D|/N) on held-out participants, with explicit leakage injection into auxiliary channels, yield more certified targets at matched false-positive rate and total sensor cost than primary or contrast alone? If data transfer remains blocked, use a public numeric-format synchronized dataset with documented subject IDs and keep SSVEP question open.",
+  "decisions": [
+    "Preserve previous F08b empirical question unresolved; extend contrast-only result to full joint observation rather than assuming reference subtraction is optimal.",
+    "Choose real-axis exact grid and analytic complex proof; grid distribution is arbitrary.",
+    "Use historical primary studies for mechanistic counterevidence rather than counting duplicate recent review."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261210T031121Z-BKM-144.json",
+    "checkpoint": "BKM/checkpoint.json"
+  }
+}
