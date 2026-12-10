@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-154",
-  "last_path": "BKM/runs/20261210T131121Z-BKM-154.json",
-  "last_commit": "bf17224fbc24bdb2ed2a2322818d248d4534f69b",
+  "last_run": "BKM-155",
+  "last_path": "BKM/runs/20261210T141121Z-BKM-155.json",
+  "last_commit": "448b253b6b1ac15117ab3f68102f421744a5e627",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -664,9 +664,13 @@
     "10.1523/eneuro.0438-22.2023",
     "10.1152/jn.00748.2016",
     "10.1152/jn.00197.2023",
-    "10.1113/jphysiol.1986.sp016066"
+    "10.1113/jphysiol.1986.sp016066",
+    "10.1016/0013-4694(80)90423-x",
+    "10.1080/0899022021000037755",
+    "10.1002/mus.20957",
+    "10.1097/wnp.0b013e31829ddcf1"
   ],
-  "next_frontier": "F08m",
+  "next_frontier": "F08n",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -958,7 +962,8 @@
     "F08i M0152: sharp Frechet bounds on matched all-pass persistence; p=.8 each across 5 sessions permits R=0 vs .8; 4680 exact finite checks. Vasilyev n=7 experienced users published Table 1 mean +1.38 ERDd, median -.59, excluding largest -.6217; descriptive, group feedback p=.086495 and day p=.15972 not equivalence. Figshare DNS failed; no raw MI/TI data, no causal retention. Preserve F08b.",
     "F08j M0153: feedback-off pole h=a-g cannot distinguish passive recovery and internal correction; independent centered sensory-estimate probe identifies effective g only under exclusion; direct path d makes observed coefficient d-g. Positive g not conscious control. Motor analogues Chen/Nardi/Hill/Scotto; Hill retention group interaction and aftereffect dissociate. Figshare DNS blocked, no aligned target/nuisance feedback-off raw benchmark. Preserve F08b and F08j.",
     "F08k M0154: randomized command contrast K=G+R-D identifies total gain, not conscious mediation. Matched negative control N=R-D+e gives sharp G interval [K-N-E,K-N+E] under transport bound |e|<=E. 675 exact grid checks, zero violations. Pruszynski n=8 perturbation scaling ratio 2.2 CI [1.6,2.8], Colebatch simultaneous cue null, Capaday adjusted instruction null, Weinman context interaction. Zenodo 4641292 raw download DNS blocked; no independent physiological benchmark. Preserve F08b/F08j.",
-    "F08l M0155: composite reflex R=s*k has context-specific scale symmetry; calibrated positive independent s intervals yield sharp k1/k0 ratio bounds. 50625 exact grid cases, naive 8406 false positive claims among 24237 positive calls; bounded certificate 6922 positive, 6922 negative, 36781 unresolved, zero failures under model. Torell load saturation, Franklin directional feedback, Visser decision evidence, Matthews automatic compensation. Zenodo DNS blocked, no held-out real transport test. Preserve F08b/F08j/F08l."
+    "F08l M0155: composite reflex R=s*k has context-specific scale symmetry; calibrated positive independent s intervals yield sharp k1/k0 ratio bounds. 50625 exact grid cases, naive 8406 false positive claims among 24237 positive calls; bounded certificate 6922 positive, 6922 negative, 36781 unresolved, zero failures under model. Torell load saturation, Franklin directional feedback, Visser decision evidence, Matthews automatic compensation. Zenodo DNS blocked, no held-out real transport test. Preserve F08b/F08j/F08l.",
+    "F08m M0156: log T=s+k+e,H=k+e+a,M=e+b,S=s+c; closure d=-a-c bounds recruitment mismatch, yields sharp central gain interval. 15435 grid checks: bounded H/M 2940 sign certificates, with S 5880, zero invalid; coordinated errors evade closure. Racinais context-dependent M, Lagerquist matched M not matched H, Rossi-Durand mental-task heterogeneity, Enoka postcontraction divergence. DataCite/Zenodo DNS blocked; no raw physiological benchmark. Preserve F08b/F08j/F08l gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1604,17 +1609,21 @@
     "36781230",
     "28835530",
     "37584102",
-    "3746703"
+    "3746703",
+    "6155255",
+    "12590830",
+    "18236456",
+    "23912583"
   ],
-  "next_question": "Can synchronized calibrated afferent and effector measurements constrain the sensor/central/actuator gain factorization across held-out participants and load strata? If unavailable, use open factorial EMG to falsify transport of nuisance contrasts only, not to identify the hidden gain. Preserve F08b/F08j/F08l raw gaps.",
+  "next_question": "Can held-out load strata bound electrical afferent recruitment drift a and M-wave reference drift b independently, and can a direct spindle channel transport across reflex pathways? Test joint closure residual with participant-level uncertainty; if unavailable, restrict to falsification of proxy invariance rather than latent gain identification. Preserve F08b/F08j/F08l raw gaps.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0155",
+    "math": "BKM-M0156",
     "computed": true,
     "raw_waveforms": false,
-    "published_summary_reanalysis": false
+    "published_summary_reanalysis": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
