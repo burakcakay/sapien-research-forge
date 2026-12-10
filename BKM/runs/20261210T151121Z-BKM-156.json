@@ -1,0 +1,482 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-156",
+  "scheduled_slot_utc": "2026-12-10T15:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261210T141121Z-BKM-155.json",
+    "commit": "448b253b6b1ac15117ab3f68102f421744a5e627",
+    "checkpoint_blob": "b9a7164d7403f8d9a8a946229b8a976baffcdf9e"
+  },
+  "frontier": "F08n",
+  "source_ledger": [
+    {
+      "author": "Frigon et al.",
+      "date": "2007-06",
+      "doi": "10.1002/mus.20747",
+      "pmid": "17295303",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17295303/",
+      "access": "abstract plus indexed PMC conclusion",
+      "type": "within-subject human experiment",
+      "n": 7,
+      "n_secondary": 5,
+      "control": "same subjects, joint angle and contraction strata",
+      "measurement": "peak-to-peak Mmax; Hmax; Hmax/Mmax",
+      "unit": "relative percent",
+      "effect": {
+        "soleus_reported_percent_larger": 155,
+        "tibialis_anterior_reported_percent_larger": 159
+      },
+      "uncertainty": null,
+      "confounders": [
+        "muscle geometry",
+        "electrode relative position",
+        "activation level"
+      ],
+      "finding": "Mmax is context dependent; absolute source wording retained as numeric report, not interpreted as a universal bound.",
+      "id": "BKM-156-E1",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "author": "Simonsen and Dyhre-Poulsen",
+      "date": "2011-04",
+      "doi": "10.1016/j.humov.2010.02.009",
+      "pmid": "20692062",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20692062/",
+      "access": "indexed abstract",
+      "type": "within-subject human test-retest",
+      "n": 7,
+      "control": "day 1 vs day 2, two normalization methods",
+      "measurement": "peak walking H-reflex amplitude relative to Mmax",
+      "unit": "percent change",
+      "effect": {
+        "rest_reference": -5,
+        "within_sweep_reference": -15,
+        "rho_rest": 0.92,
+        "rho_sweep": 0.88
+      },
+      "uncertainty": {
+        "p_rest": 0.32,
+        "p_sweep": 0.037,
+        "paired_method_difference_CI": null
+      },
+      "confounders": [
+        "day variability",
+        "reference definition",
+        "small sample"
+      ],
+      "finding": "Normalization choice changes estimated day effect; significance contrast alone is not a test of method difference.",
+      "id": "BKM-156-E2",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "author": "Brinkworth et al.",
+      "date": "2007-05-15",
+      "doi": "10.1016/j.jneumeth.2006.11.020",
+      "pmid": "17257686",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17257686/",
+      "access": "indexed abstract and institutional metadata",
+      "type": "human methodological study",
+      "n": null,
+      "control": "within subject across days/background activity",
+      "measurement": "H/M recruitment curves and relative stimulus intensity",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "day",
+        "background EMG",
+        "curve fit"
+      ],
+      "finding": "Both amplitude and intensity drift across days; joint normalization may help but does not establish latent gain.",
+      "id": "BKM-156-E3",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "author": "Stowe et al.",
+      "date": "2008-05-30",
+      "doi": "10.1016/j.jneumeth.2008.01.031",
+      "pmid": "18377996",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18377996/",
+      "access": "indexed abstract plus University of Kentucky metadata",
+      "type": "human repeated-measures reliability",
+      "n": 8,
+      "control": "three days, two forearm muscles",
+      "measurement": "Hmax, gain and threshold normalized to M-wave",
+      "unit": "ICC",
+      "effect": {
+        "ICC_range": [
+          0.57,
+          0.99
+        ]
+      },
+      "uncertainty": {
+        "group_p": ">0.05",
+        "ICC_CI": null
+      },
+      "confounders": [
+        "small sample",
+        "muscle-specific variability",
+        "ICC depends on between-person variance"
+      ],
+      "finding": "Some protocols show acceptable repeatability; null mean difference is not equivalence or universal transfer.",
+      "id": "BKM-156-E4",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "author": "Piponnier et al.",
+      "date": "2018-05-14",
+      "doi": "10.1016/j.neulet.2018.03.039",
+      "pmid": "29605663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29605663/",
+      "access": "abstract",
+      "type": "human within-subject methods comparison",
+      "n": 13,
+      "control": "electrical vs single and coupled magnetic stimulation",
+      "measurement": "rest Hmax; Hmax/Mmax; facilitation",
+      "unit": "mV and dimensionless ratio",
+      "effect": {
+        "Hmax_means": [
+          8.32,
+          6.85,
+          7.48
+        ],
+        "Hmax_Mmax_means": [
+          0.59,
+          0.45,
+          0.47
+        ]
+      },
+      "uncertainty": {
+        "Hmax_reported_dispersion": [
+          2.73,
+          2.29,
+          2.23
+        ],
+        "dispersion_type": null,
+        "Hmax_p": "<0.05",
+        "ratio_p": 0.11,
+        "facilitation_p": 0.344
+      },
+      "confounders": [
+        "stimulus duration",
+        "recruited axons",
+        "large variability"
+      ],
+      "finding": "Magnetic measurements yield lower raw Hmax; nonsignificant normalized ratio does not establish interchangeability.",
+      "id": "BKM-156-E5",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "author": "Brangaccio et al.",
+      "date": "2025-09-20",
+      "doi": "10.1007/s00221-025-07149-x",
+      "pmid": "40974412",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12679875/",
+      "access": "indexed full-text methods, results and Table 3; direct open challenged",
+      "type": "human repeated-measures study with randomized rate order",
+      "n": 15,
+      "control": "within-person rate and run comparisons under controlled background EMG",
+      "measurement": "normalized mean HR and M-wave; absolute agreement ICC",
+      "unit": "fraction of Mmax",
+      "effect": {
+        "HR_means_by_rate": [
+          0.259,
+          0.231,
+          0.233
+        ],
+        "M_means_0_2_and_1": [
+          0.106,
+          0.121
+        ],
+        "HR_rate_ICC": 0.965
+      },
+      "uncertainty": {
+        "HR_rate_ICC_CI": [
+          0.915,
+          0.987
+        ],
+        "p_HR_1_vs_0_2": 0.002,
+        "p_HR_2_vs_0_2": 0.006,
+        "p_M_1_vs_0_2": 0.02,
+        "paired_difference_CI": null
+      },
+      "confounders": [
+        "rate-dependent physiology",
+        "different recruitment sampling schedules",
+        "manual matching",
+        "background EMG",
+        "no learning or retention experiment"
+      ],
+      "finding": "High absolute-agreement ICC coexists with systematic mean shifts; no detected early nonlinear depression does not imply identical mean response.",
+      "same_study_preprint": {
+        "doi": "10.1101/2025.03.17.643784",
+        "pmid": "40166215"
+      },
+      "id": "BKM-156-E6",
+      "species": "human",
+      "source_kind": "primary"
+    },
+    {
+      "doi": "10.1214/aoms/1177731788",
+      "pmid": null,
+      "url": "https://doi.org/10.1214/aoms/1177731788",
+      "author": "Wilks",
+      "date": "1941-03",
+      "source_kind": "mathematical priority",
+      "access": "bibliographic record and secondary formula documentation https://support.minitab.com/en-us/minitab/help-and-how-to/quality-and-process-improvement/quality-tools/how-to/tolerance-intervals-nonnormal-distribution/methods-and-formulas/tolerance-intervals/"
+    }
+  ],
+  "new_evidence": [
+    "BKM-156-E1",
+    "BKM-156-E2",
+    "BKM-156-E3",
+    "BKM-156-E4",
+    "BKM-156-E5",
+    "BKM-156-E6"
+  ],
+  "excluded_duplicate": [
+    {
+      "doi": "10.1101/2025.03.17.643784",
+      "reason": "preprint of same Brangaccio cohort, not counted separately"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed full text",
+      "Wiley abstract",
+      "University of Kentucky",
+      "Hacettepe institutional metadata",
+      "OpenAlex",
+      "Zenodo metadata",
+      "GitHub"
+    ],
+    "dataset_candidate": "https://zenodo.org/records/20629907",
+    "dataset_limit": "participant-level H/M measures advertised; matched independent latent gain and all target strata not verified",
+    "download": "Zenodo API request failed DNS in container; no raw data analyzed"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_context"
+      },
+      {
+        "id": "k",
+        "type": "latent_central_gain"
+      },
+      {
+        "id": "e",
+        "type": "effector"
+      },
+      {
+        "id": "a",
+        "type": "afferent_recruitment_bias"
+      },
+      {
+        "id": "b",
+        "type": "reference_bias"
+      },
+      {
+        "id": "w",
+        "type": "geometry_rate_arousal"
+      },
+      {
+        "id": "H",
+        "type": "measurement"
+      },
+      {
+        "id": "M",
+        "type": "measurement"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "S",
+        "type": "independent_calibration_reference"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": "hypothesis; not identified"
+      },
+      {
+        "from": "u",
+        "to": "w",
+        "sign": "context-dependent",
+        "evidence": "E1 contraction strata"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "E3,E5 methodological alternatives"
+      },
+      {
+        "from": "w",
+        "to": "b",
+        "sign": "context-dependent",
+        "evidence": "E1,E6"
+      },
+      {
+        "from": "k",
+        "to": "H",
+        "sign": "+",
+        "evidence": "local log model assumption"
+      },
+      {
+        "from": "e",
+        "to": "H",
+        "sign": "+",
+        "evidence": "local model"
+      },
+      {
+        "from": "e",
+        "to": "M",
+        "sign": "+",
+        "evidence": "local model"
+      },
+      {
+        "from": "a",
+        "to": "H",
+        "sign": "+",
+        "evidence": "definition"
+      },
+      {
+        "from": "b",
+        "to": "M",
+        "sign": "+",
+        "evidence": "definition"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "not tested this turn"
+      },
+      {
+        "from": "k",
+        "to": "S",
+        "sign": "+",
+        "evidence": "independent reference requirement, not demonstrated"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(k,e,a,b,other latent states)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unspecified and not fit",
+    "measurement": "y=H(x)+epsilon; log observed D=H_log-M_log=k+a-b+eta",
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "geometry, recruitment rate, arousal, noise",
+    "calibration": "independent reference k_ref with |k_ref-k|<=e_ref; residual R=|D-k_ref|+e_ref dominates absolute error, with known deterministic reference bound"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0157",
+    "type": "known nonparametric tolerance limit + TV transport bound, applied to BKM; no novelty claim",
+    "assumptions": [
+      "independent identically distributed participant-level calibration scores from P; score fixed before calibration",
+      "target score law Q satisfies TV(P,Q)<=delta independently justified",
+      "reference uncertainty and measurement noise included in score",
+      "all four strata observed per participant if using joint maximum; no missingness"
+    ],
+    "derivation": [
+      "For B=max_i R_i, P_cal(P(R>B)>epsilon)<= (1-epsilon)^n by quantile/order-statistic argument; continuous law equality, ties conservative.",
+      "For any B, Q(R>B)<=P(R>B)+delta by total variation definition. Thus P_cal(Q(R>B)>alpha)<= (1-alpha+delta)^n for delta<alpha.",
+      "Set n>=ceil(log(beta)/log(1-alpha+delta)) to obtain population coverage >=1-alpha with calibration confidence >=1-beta. If delta>=alpha no finite distribution-free guarantee from this bound alone; not impossibility with additional support assumptions.",
+      "For new participant sign certificate D>B or D< -B, false sign implies R>B if reference bound holds. Error is marginal in target population, not conditional on issuance.",
+      "For matched strata score R=max_j R_j, event R>B covers any stratum failure without independence across strata. Separate bounds with confidence allocation beta/J control per-stratum coverage simultaneously, not joint participant coverage; comparison not identical target unless joint error allocation also applied.",
+      "Sharp transport counterexample P=(1,0),Q=(1-delta,delta) with scores (0,L), all calibration scores zero, target failure delta; L arbitrary. No observation of calibration residuals alone identifies delta."
+    ],
+    "test": "Lock score and error budget; independent calibration and held-out participant groups; assess target failure and coverage separately; falsify claimed deterministic bounds by independently verified violations; for probabilistic claims use prespecified one-sided exact binomial audit.",
+    "code": "const grid=[];for(let i=0;i<=20;i++)for(let j=0;j<=20-i;j++)grid.push([i,j,20-i-j]);let checks=0,violations=0,sharp=0;for(const p of grid)for(const q of grid){const tv=p.reduce((s,v,i)=>s+Math.abs(v-q[i]),0)/2;for(let t=0;t<3;t++){const a=p.slice(t+1).reduce((s,v)=>s+v,0),b=q.slice(t+1).reduce((s,v)=>s+v,0);checks++;if(b>a+tv)violations++;if(tv>0&&b===a+tv)sharp++;}}const table=[0,.01,.02,.03,.04,.05].map(d=>({delta:d,n:d>=.05?null:Math.ceil(Math.log(.05)/Math.log(1-.05+d))}));const result={grid: grid.length,checks,violations,sharp,table,joint_four_strata_n:Math.ceil(Math.log(.05)/Math.log(.95)),separate_four_strata_per_stratum_n:Math.ceil(Math.log(.05/4)/Math.log(.95)),published_summary:{HR_1_vs_0_2_relative_percent:100*(.231/.259-1),HR_2_vs_0_2_relative_percent:100*(.233/.259-1),M_1_vs_0_2_relative_percent:100*(.121/.106-1),walking_difference_percentage_points:-15-(-5),ratio_of_reported_day_ratios:.85/.95}};",
+    "output": {
+      "grid": 231,
+      "checks": 160083,
+      "violations": 0,
+      "sharp": 20790,
+      "table": [
+        {
+          "delta": 0,
+          "n": 59
+        },
+        {
+          "delta": 0.01,
+          "n": 74
+        },
+        {
+          "delta": 0.02,
+          "n": 99
+        },
+        {
+          "delta": 0.03,
+          "n": 149
+        },
+        {
+          "delta": 0.04,
+          "n": 299
+        },
+        {
+          "delta": 0.05,
+          "n": null
+        }
+      ],
+      "joint_four_strata_n": 59,
+      "separate_four_strata_per_stratum_n": 86,
+      "published_summary": {
+        "HR_1_vs_0_2_relative_percent": -10.81081081081081,
+        "HR_2_vs_0_2_relative_percent": -10.038610038610042,
+        "M_1_vs_0_2_relative_percent": 14.150943396226424,
+        "walking_difference_percentage_points": -10,
+        "ratio_of_reported_day_ratios": 0.8947368421052632
+      }
+    },
+    "computed": true,
+    "raw_waveforms": false,
+    "limitations": "Finite lattice tests validate TV algebra only; no physiological ground truth, no estimate of delta. Published ratios are ratios of group means, not individual paired estimates."
+  },
+  "control_axes": {
+    "measurability": "supported for H/M in specific protocols",
+    "modulation": "context-dependent measured changes supported",
+    "causal_effect": "measurement conditions manipulated, not isolated voluntary central pathway",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "conditional and unknown"
+  },
+  "red_team": [
+    "ICC can remain high with systematic shifts; p>0.05 not equivalence",
+    "Shared arousal and parallel paths not controlled across sources",
+    "No direct spindle or independently calibrated central gain",
+    "Small cohorts and publication bias unquantified",
+    "Participant-level independence required; repeated sweeps cannot substitute",
+    "No resource-cost or clinical performance benchmark",
+    "Only supervised research / no self-experiment directions"
+  ],
+  "negative_null_findings": [
+    "Proxy invariance across posture/rate/day unsupported",
+    "No valid held-out empirical bounds for a or b or TV shift",
+    "No raw physiological benchmark",
+    "No new voluntary selective, bidirectional or retained autonomic control"
+  ],
+  "next_frontier": "F08o",
+  "next_question": "Can publicly accessible paired participant-level H/M data support an equivalence/transport audit with fixed margin and calibration split, even without latent gain truth? Compare raw and normalized responses; use an independent reference only if genuinely available. Preserve F08b/F08j/F08l raw gaps.",
+  "decisions": [
+    "Chose reliability/transport discipline, six human sources and one math priority source",
+    "Chose alpha=beta=.05, discrete lattice denominator 20, and four strata as illustrative not physiological",
+    "No clinical intervention or private data"
+  ],
+  "sync_scope": "BKM only, branch bkm-research-20261204"
+}
