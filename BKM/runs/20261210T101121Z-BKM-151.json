@@ -1,0 +1,372 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-151",
+  "scheduled_slot_utc": "2026-12-10T10:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-150",
+    "last_path": "BKM/runs/20261210T091121Z-BKM-150.json",
+    "last_commit": "cee8e620f706456fa4e28f53b067a49e6e245117",
+    "checkpoint_blob": "a6c1c5f471a91f5846c2ddf909cca2463f96c37f"
+  },
+  "frontier": "F08i",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.1016/j.clinph.2013.03.006",
+      "pmid": "23643578",
+      "citation": "Ono, Kimura & Ushiba, 2013",
+      "date": "2013-05-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23643578/",
+      "access": "indexed abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 32,
+      "control": "no feedback; three feedback types",
+      "measurement": "contralateral sensorimotor EEG ERD and intertrial variance",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": {
+        "p": "<0.05 for stronger ERD and congruent feedback reproducibility"
+      },
+      "finding": "Five-day feedback training improved ERD relative to no feedback; anatomically congruent display had smallest intertrial variance.",
+      "confounders": [
+        "visual action observation, instruction and feedback vary together",
+        "no verified feedback-free delayed follow-up in accessible abstract"
+      ]
+    },
+    {
+      "id": "S2",
+      "doi": "10.1016/j.neuroimage.2014.06.066",
+      "pmid": "24999037",
+      "citation": "Boe et al., 2014",
+      "date": "2014-07-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24999037/",
+      "access": "abstract",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 18,
+      "control": "no neurofeedback, three sessions",
+      "measurement": "MEG sensorimotor laterality and task performance",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Contralateral activity increased across sessions with feedback but not controls; task performance improved without between-group difference.",
+      "confounders": [
+        "no sham",
+        "attention/practice",
+        "within-group contrast not equivalent to interaction",
+        "no delayed transfer verified"
+      ]
+    },
+    {
+      "id": "S3",
+      "doi": "10.3233/nre-131039",
+      "pmid": "24401829",
+      "citation": "Bai et al., 2014",
+      "date": "2014",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24401829/",
+      "access": "abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 10,
+      "control": "motor imagery practice without cortical feedback",
+      "measurement": "EEG beta-band power during wrist extension before/after five visits across two months",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": {
+        "p": "<0.05 within feedback group; nonsignificant within control"
+      },
+      "finding": "Post-training execution-associated desynchronization increased in feedback group; no significant pre/post difference in control.",
+      "confounders": [
+        "small sample",
+        "between-group change test not verified",
+        "execution is not the same as feedback-free imagery",
+        "no delayed no-practice test"
+      ]
+    },
+    {
+      "id": "S4",
+      "doi": "10.3390/brainsci11091234",
+      "pmid": "34573253",
+      "citation": "Vasilyev, Nuzhdin & Kaplan, 2021",
+      "date": "2021-09-18",
+      "url": "https://www.mdpi.com/2076-3425/11/9/1234",
+      "full_text": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8469546/",
+      "access": "full text methods/results and table 1",
+      "type": "controlled_human_within_subject_longitudinal",
+      "species": "human",
+      "n": 7,
+      "control": "within-person no-feedback static pictogram or video; first/last sessions mainly feedback",
+      "measurement": "30-channel EEG, signed total variation of power distributions (ERDd), spatial pattern correlation",
+      "unit": "ERDd points (signed 100*TV, more negative is stronger ERD)",
+      "effect_size": {
+        "stable_spatial_pattern": "5/7 Pearson rho>0.94",
+        "one_participant_feedback_coefficient": 13.39,
+        "ci95": [
+          9.46,
+          17.32
+        ]
+      },
+      "uncertainty": {
+        "group_feedback_p": 0.086495,
+        "day_p": 0.15972,
+        "day_imagery_p": 0.10378,
+        "novel_imagery_video_vs_feedback_p": 0.0051
+      },
+      "finding": "Experienced participants retained stable EEG patterns across six sessions over 4.5 months; no significant group feedback effect; one participant had weaker ERD with feedback. Not equivalence or evidence of acquisition in novices.",
+      "confounders": [
+        "experienced volunteers",
+        "feedback and day partially confounded",
+        "small sample",
+        "ROI/feature choice",
+        "attention, visual stimulation, practice and arousal",
+        "no randomized cessation or sham arm"
+      ],
+      "dataset": "https://doi.org/10.6084/m9.figshare.14602872.v2"
+    }
+  ],
+  "new_evidence": [
+    "Four distinct new primary human papers (DOI and PMID absent in checkpoint); no independent replication of identical protocol.",
+    "Experienced MI users: no significant feedback benefit on ERDd; actual published coefficients reanalyzed, not raw EEG.",
+    "MEG modulation and behavior dissociate in Boe; Bai within-group significance alone does not establish between-group effect."
+  ],
+  "excluded_duplicate": [
+    {
+      "doi": "10.1002/brb3.3217",
+      "pmid": "37594145",
+      "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/brb3.3217",
+      "finding": "15 participants, no-feedback transfer at 61±3 days: SAN-DMN d=.51, t(14)=1.92, reported p=.038; DMN d=-.46 p=.047; SAN d=.15 p=.28; behavioral attention returned to baseline. No sham or mental rehearsal control, multiple comparisons uncorrected. Same cohort follow-up, already logged.",
+      "access": "indexed full text methods/results"
+    }
+  ],
+  "data_access": {
+    "raw_waveforms": false,
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "MDPI full text",
+      "Wiley indexed text",
+      "OpenAlex",
+      "Nature indexed abstract",
+      "GitHub"
+    ],
+    "figshare": {
+      "url": "https://doi.org/10.6084/m9.figshare.14602872.v2",
+      "attempt": "HTTPS GET api.figshare.com/v2/articles/14602872/versions/2",
+      "result": "DNS resolution failed"
+    },
+    "pamplona_github": {
+      "url": "https://github.com/gustavopamplona/Followup_NF_attention",
+      "result": "README fetch 404; directory/file presence not inferred"
+    },
+    "candidate": {
+      "doi": "10.1038/s41597-026-08298-6",
+      "url": "https://www.nature.com/articles/s41597-026-08298-6",
+      "n": 50,
+      "date": "2026-09-19",
+      "status": "indexed abstract; motor execution/imagery/rest only, tactile imagery, repeated feedback-free transfer and EMG controls not confirmed; not counted as new primary evidence"
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_intent"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "l",
+        "type": "latent_learned_skill"
+      },
+      {
+        "id": "s",
+        "type": "sensorimotor_activity"
+      },
+      {
+        "id": "w",
+        "type": "attention_arousal_practice_context"
+      },
+      {
+        "id": "y",
+        "type": "EEG_MEG_proxy"
+      },
+      {
+        "id": "b",
+        "type": "behavioral_outcome"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "context_dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "condition": "cued imagery"
+      },
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "condition": "learning not isolated; hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "s",
+        "sign": "heterogeneous",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "experienced users"
+      },
+      {
+        "from": "l",
+        "to": "s",
+        "sign": "hypothesized_positive",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "latent skill not directly observed"
+      },
+      {
+        "from": "w",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "possible confounding"
+      },
+      {
+        "from": "s",
+        "to": "y",
+        "sign": "measurement_dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "condition": "EEG/MEG proxy"
+      },
+      {
+        "from": "s",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S3"
+        ],
+        "condition": "causal mediation unverified"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,l,a)",
+    "measurement": "y=H(x)+epsilon=(C_s*s+C_a*a+epsilon_EEG, BOLD_or_MEG_proxy, optional_EMG)",
+    "dynamics": "ds/dt=-k_s*s+B_u*u+B_l*l+B_v*v+B_w*w; dl/dt=-lambda*l+G(u,v,w); da/dt=F_a(a,u,v,w;theta)",
+    "u": "voluntary intent/behavior",
+    "v": "external feedback",
+    "w": "disturbances incl practice/attention/arousal",
+    "parameters": "unestimated; illustrative structural model",
+    "warning": "v=0 at delayed assessment is not equivalent to no intervening practice or direct identification of lambda."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0152",
+    "status": "proved conditional application of known Frechet/union bounds, not novel theorem",
+    "definition": "A_k is a frozen assay's success event in predeclared feedback-free session/negative-control contrast k for the same sampled participant. p_k=P(A_k). R=P(intersection_k A_k). This is protocol-defined observed persistence, not latent continuous individual control.",
+    "bound": "max(0,sum_k p_k-(K-1)) <= R <= min_k p_k",
+    "derivation": "Upper: intersection subset of each A_k. Lower: complement union bound. Sharpness: on unit circle allocate failure intervals of lengths 1-p_k consecutively (disjoint if total <=1; cover circle if total >=1); upper via nested success intervals. No independence between sessions assumed.",
+    "counterexample": "Five equally likely participant types fail on exactly one of five sessions each. Every session p=.8 but R=0. Same marginals with 80% always successful and 20% always failing give R=.8. At each session target and nuisance contrast can be positive on average while no subject succeeds at every session.",
+    "test": "Freeze thresholds and nuisance contrasts on separate training participants. Record complete matched participant trajectories, not independently pooled sessions. Estimate R by all-pass indicator per held-out participant, one-sided exact binomial CI if independently sampled participants; compare arms for causal training attribution, not post-only. Define missing trajectories conservatively or prespecify missing-data sensitivity.",
+    "falsification": "Any observed joint probability outside bounds violates matched-population/event assumptions or arithmetic; physiological hypothesis that p_k alone certifies same-person persistence falsified by rotating failures. Empirical target is positive predeclared R lower confidence bound and real-versus-sham difference after feedback removal.",
+    "priority_reference": "https://doi.org/10.1007/BF00535495 (indexed search excerpt, known sharp Frechet bounds)",
+    "calculation": {
+      "language": "JavaScript",
+      "executed": true,
+      "code": "const x=[13.39,-3.61,-1.53,.80,3.81,-.59,-2.61];const mean=a=>a.reduce((s,v)=>s+v,0)/a.length;const m=mean(x),sd=Math.sqrt(x.reduce((s,v)=>s+(v-m)**2,0)/(x.length-1));const out={mean:m,median:[...x].sort((a,b)=>a-b)[3],sd,loo:x.map((_,i)=>mean(x.filter((_,j)=>j!==i))),n_positive:x.filter(v=>v>0).length,n_negative:x.filter(v=>v<0).length,sign_test_two_sided:1,ci_exploratory_t:[m-2.446912*sd/Math.sqrt(7),m+2.446912*sd/Math.sqrt(7)]};let checks=0,violations=0;for(let K=1;K<=4;K++){const patterns=1<<K;for(let i=0;i<patterns;i++)for(let j=0;j<patterns;j++)for(let k=0;k<patterns;k++){const c=Array.from({length:K},(_,s)=>((i>>s)&1)+((j>>s)&1)+((k>>s)&1));const p=[i,j,k].filter(v=>v===patterns-1).length;const lo=Math.max(0,c.reduce((a,b)=>a+b,0)-3*(K-1)),hi=Math.min(...c);checks++;if(p<lo||p>hi)violations++;}}console.log({out,checks,violations});",
+      "outputs": {
+        "checks": 4680,
+        "violations": 0,
+        "mean": 1.38,
+        "median": -0.59,
+        "sd": 5.825956287740809,
+        "loo": [
+          -0.6216666666666666,
+          2.2116666666666673,
+          1.865,
+          1.4766666666666661,
+          0.975,
+          1.708333333333334,
+          2.045
+        ],
+        "n_positive": 3,
+        "n_negative": 4,
+        "sign_test_two_sided": 1,
+        "ci_exploratory_t": [
+          -4.008111230383291,
+          6.768111230383292
+        ],
+        "marginal_p": 0.8,
+        "lower_by_K": {
+          "2": 0.6,
+          "3": 0.4,
+          "4": 0.2,
+          "5": 0
+        },
+        "upper": 0.8
+      },
+      "scope": "Unweighted sensitivity analysis of seven published model coefficients, not re-fit of mixed model. Sign-test descriptive/exploratory; shared fitted-model errors and selected experienced sample limit inference. Exhaustive finite check uses 3 individuals, 1–4 contexts, no empirical generalization."
+    }
+  },
+  "control_axes": {
+    "measurability": "EEG/MEG proxies measured; no simultaneous MI/TI/EMG/fNIRS validation",
+    "modulation": "supported in selected task contexts",
+    "causal_effect": "feedback contribution plausible; heterogeneous controlled findings; no new causal retention proof",
+    "selective_control": "not established against tactile imagery and arousal alternatives",
+    "bidirectionality": "not tested",
+    "feedback_free_retention": "observational evidence for stable practiced MI over months; no acquisition-specific causal attribution; duplicated Pamplona follow-up neural retention but behavioral transient",
+    "generalization": "not established; no held-out participant raw benchmark"
+  },
+  "red_team": [
+    "Causal effect vs repeated practice, sham expectancy, visual cue and session order; within-group significance is not interaction.",
+    "ERDd is signed distribution separation rather than direct biological capacity; no null equivalence from nonsignificance.",
+    "n=7 experienced participants; shared fitted coefficients not independent raw measurements; leave-one-out descriptive.",
+    "No quantified publication bias or common arousal/EMG.",
+    "No participant-level MI/TI/rest multimodal alignment; DNS failure.",
+    "No physical cost, latency, energy measurement; synthetic finite check not performance benchmark.",
+    "Safe literature/math only; no personal data or interventions."
+  ],
+  "negative_null_findings": [
+    "No significant group real-time feedback effect in S4 (p=.086495); day effect p=.15972; neither establishes equivalence.",
+    "Boe task performance did not differ between groups.",
+    "Table coefficient mean +1.38 (weaker ERD direction), median -.59; excluding largest positive yields -.6217, sign reversal; no new group inference.",
+    "Marginal per-session success cannot certify same-participant persistent success.",
+    "No new clinical capacity or independent raw physiology benchmark."
+  ],
+  "next_frontier": "F08j",
+  "next_question": "Can an open longitudinal dataset with aligned participant-level scores support all-pass observed persistence at frozen thresholds, with independently labelled target/nuisance and feedback-off sessions? Separate feedback-dependent acquisition from maintenance and test causal real-vs-sham difference; if unavailable, report null and use public derived metrics only. Preserve F08b.",
+  "decisions": [
+    "Prioritized delayed transfer and experienced-vs-novice distinction; chose all-pass event, finite check size, and unweighted coefficient sensitivity without preregistration.",
+    "Directory listing failed; exact scheduled path checked twice (404) plus current checkpoint slot/run. Cannot independently exclude a differently named same-slot file."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261210T101121Z-BKM-151.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_other_paths": true
+  }
+}
