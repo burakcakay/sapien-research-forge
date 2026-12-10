@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-159",
-  "last_path": "BKM/runs/20261210T181121Z-BKM-159.json",
-  "last_commit": "1a09c216091c6ea7ce97c82fd342792fc8c05d9f",
+  "last_run": "BKM-160",
+  "last_path": "BKM/runs/20261210T191121Z-BKM-160.json",
+  "last_commit": "b33a995d5e74f136aeeff248ba1c26d433a9d1b4",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -690,9 +690,17 @@
     "10.1016/j.jelekin.2007.11.004",
     "10.1016/j.jbiomech.2022.111014",
     "10.1123/jab.28.6.665",
-    "10.1152/advan.00053.2013"
+    "10.1152/advan.00053.2013",
+    "10.1002/(sici)1097-4598(199804)21:4<439::aid-mus2>3.0.co;2-a",
+    "10.1152/jn.90365.2008",
+    "10.1016/j.clinph.2008.10.160",
+    "10.1113/jp284275",
+    "10.1371/journal.pcbi.1006985",
+    "10.1002/sim.8532",
+    "10.34945/f5ws3q",
+    "10.17605/osf.io/9s3u6"
   ],
-  "next_frontier": "F08r",
+  "next_frontier": "F08s",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -989,7 +997,8 @@
     "F08n M0157: proxy transport tolerance via Wilks order statistic + TV; 160083 finite lattice event checks, 0 violations (see output); no finite guarantee from bound if delta>=alpha. Brangaccio high ICC with rate shifts; Simonsen reference-dependent day change; Frigon posture; Piponnier modality; Stowe reliability; Brinkworth curve drift. No independent latent reference or raw data, Zenodo DNS. Preserve F08b/F08j/F08l.",
     "F08o M0158: paired TOST sensitivity to unknown covariance. Pagaduan Mmax p=.37 is not reference equivalence; illustrative .30 mV margin requires high rho (see output), no paired data or valid equivalence test. Oza coupled H2/Hmean, Cancela null group effect, Batista-Ferreira Mmax shift. Zenodo CSV header mismatch and duplicate listed MD5; workbook DNS blocked. Preserve earlier raw gaps.",
     "F08p M0159: two-visit absolute agreement ICC(2,1) + matched-scale means/SD/n algebraically recover paired covariance. 65532 finite array checks, max numerical error 6.66e-16. Brownson-Smith Mmax summary approximate sD=2.544 mV and 90% CI [-.991,.751], hypothetical margin 1 mV straddles rounding bound [.968,1.013]; no valid equivalence certification. H and H/M ICC log transformed, cannot mix with raw summary. OSF project/API inaccessible and container DNS failure. No independent latent neural reference or raw data; preserve F08b/F08j/F08l.",
-    "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps."
+    "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps.",
+    "F08r M0161: independent calibrated replicate vectors yield W^T=Cov(A,B)^-1 Cov(A,Y), even when target/nuisance correlate; rank and cross-error limits. 2700 non-singular scalar baseline comparisons, 135 excluded for zero scalar denominator; population IV max abs error 2.12e-14, noisy OLS MAE .3668, shared reference error amplifies with near collinearity. Abbruzzese pathway separation, Farina cancellation, Holobar agreement vs coverage, Metz probability vs PSF. ODC-SCI:811 and OSF 9S3U6 inaccessible; no raw/held-out human benchmark or gamma calibration. Preserve all earlier pending questions."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1659,16 +1668,22 @@
     "18155593",
     "35228152",
     "23348130",
-    "24022766"
+    "24022766",
+    "9533778",
+    "18463179",
+    "19208498",
+    "36916205",
+    "31050667",
+    "32246539"
   ],
-  "next_question": "Can an independently measured neural reference or a validated common-mode calibration bound identify target leakage gamma and unequal loadings, then validate constrained lambda on held-out participant/context data? Preserve F08b/F08j/F08l, raw ICC and transport gaps.",
+  "next_question": "Can the archived paired intramuscular/surface and conditioned-reflex data support a predeclared held-out agreement/coverage test and externally bounded cross-channel error? If no compatible joint H/M/target/nuisance measurements exist, record a design gap rather than a physiological gain. Preserve F08b/F08j/F08l and raw ICC gaps.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
+    "new_dois": 8,
+    "new_pmids": 6,
     "new_empirical_studies": 4,
-    "new_math_sources": 1,
-    "new_datasets": 0,
-    "math": "BKM-M0160",
+    "new_math_sources": 2,
+    "new_datasets": 2,
+    "math": "BKM-M0161",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
