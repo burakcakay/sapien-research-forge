@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-158",
-  "last_path": "BKM/runs/20261210T171121Z-BKM-158.json",
-  "last_commit": "0365eb3296b123b493c71e5d4c8f503b7b5aaa23",
+  "last_run": "BKM-159",
+  "last_path": "BKM/runs/20261210T181121Z-BKM-159.json",
+  "last_commit": "1a09c216091c6ea7ce97c82fd342792fc8c05d9f",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -685,9 +685,14 @@
     "10.1371/journal.pone.0314437",
     "10.1080/08990220.2025.2458881",
     "10.1002/mus.24645",
-    "10.1016/j.jelekin.2009.11.003"
+    "10.1016/j.jelekin.2009.11.003",
+    "10.1080/00140139108967318",
+    "10.1016/j.jelekin.2007.11.004",
+    "10.1016/j.jbiomech.2022.111014",
+    "10.1123/jab.28.6.665",
+    "10.1152/advan.00053.2013"
   ],
-  "next_frontier": "F08q",
+  "next_frontier": "F08r",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -983,7 +988,8 @@
     "F08m M0156: log T=s+k+e,H=k+e+a,M=e+b,S=s+c; closure d=-a-c bounds recruitment mismatch, yields sharp central gain interval. 15435 grid checks: bounded H/M 2940 sign certificates, with S 5880, zero invalid; coordinated errors evade closure. Racinais context-dependent M, Lagerquist matched M not matched H, Rossi-Durand mental-task heterogeneity, Enoka postcontraction divergence. DataCite/Zenodo DNS blocked; no raw physiological benchmark. Preserve F08b/F08j/F08l gaps.",
     "F08n M0157: proxy transport tolerance via Wilks order statistic + TV; 160083 finite lattice event checks, 0 violations (see output); no finite guarantee from bound if delta>=alpha. Brangaccio high ICC with rate shifts; Simonsen reference-dependent day change; Frigon posture; Piponnier modality; Stowe reliability; Brinkworth curve drift. No independent latent reference or raw data, Zenodo DNS. Preserve F08b/F08j/F08l.",
     "F08o M0158: paired TOST sensitivity to unknown covariance. Pagaduan Mmax p=.37 is not reference equivalence; illustrative .30 mV margin requires high rho (see output), no paired data or valid equivalence test. Oza coupled H2/Hmean, Cancela null group effect, Batista-Ferreira Mmax shift. Zenodo CSV header mismatch and duplicate listed MD5; workbook DNS blocked. Preserve earlier raw gaps.",
-    "F08p M0159: two-visit absolute agreement ICC(2,1) + matched-scale means/SD/n algebraically recover paired covariance. 65532 finite array checks, max numerical error 6.66e-16. Brownson-Smith Mmax summary approximate sD=2.544 mV and 90% CI [-.991,.751], hypothetical margin 1 mV straddles rounding bound [.968,1.013]; no valid equivalence certification. H and H/M ICC log transformed, cannot mix with raw summary. OSF project/API inaccessible and container DNS failure. No independent latent neural reference or raw data; preserve F08b/F08j/F08l."
+    "F08p M0159: two-visit absolute agreement ICC(2,1) + matched-scale means/SD/n algebraically recover paired covariance. 65532 finite array checks, max numerical error 6.66e-16. Brownson-Smith Mmax summary approximate sD=2.544 mV and 90% CI [-.991,.751], hypothetical margin 1 mV straddles rounding bound [.968,1.013]; no valid equivalence certification. H and H/M ICC log transformed, cannot mix with raw summary. OSF project/API inaccessible and container DNS failure. No independent latent neural reference or raw data; preserve F08b/F08j/F08l.",
+    "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1648,20 +1654,25 @@
     "39873645",
     "25762463",
     "20005127",
-    "11441638"
+    "11441638",
+    "1829038",
+    "18155593",
+    "35228152",
+    "23348130",
+    "24022766"
   ],
-  "next_question": "Can covariance reconstructed from matched-scale ICC be verified against raw paired observations, then used to optimize log H - lambda log M on held-out participant data with an independent neural reference or calibrated common-mode constraint? Preserve F08b/F08j/F08l and raw data gaps.",
+  "next_question": "Can an independently measured neural reference or a validated common-mode calibration bound identify target leakage gamma and unequal loadings, then validate constrained lambda on held-out participant/context data? Preserve F08b/F08j/F08l, raw ICC and transport gaps.",
   "last_delta": {
-    "new_dois": 4,
+    "new_dois": 5,
     "new_pmids": 5,
-    "new_empirical_studies": 5,
-    "new_math_sources": 0,
+    "new_empirical_studies": 4,
+    "new_math_sources": 1,
     "new_datasets": 0,
-    "math": "BKM-M0159",
+    "math": "BKM-M0160",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
-    "paired_transport_audit": false
+    "held_out_human_benchmark": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
