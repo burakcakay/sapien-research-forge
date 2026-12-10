@@ -1,0 +1,562 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-157",
+  "scheduled_slot_utc": "2026-12-10T16:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-156",
+    "path": "BKM/runs/20261210T151121Z-BKM-156.json",
+    "commit": "bd387de81502bc18f592159898ff5d6e6f4a5c86"
+  },
+  "frontier": "F08o",
+  "source_ledger": [
+    {
+      "citation": "Oza et al.",
+      "date": "2017-10-31",
+      "doi": "10.1155/2017/5107097",
+      "pmid": "29225972",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5684600/",
+      "access": "full_text",
+      "type": "controlled_human_repeated_measures",
+      "species": "human",
+      "n": 10,
+      "comparator": "second pulse vs average of pulses 2–10, two days",
+      "measurement": "normalized H2, Hmean, small M-wave",
+      "unit": "dimensionless, relative percent",
+      "effect": {
+        "between_day_ICC": 0.81,
+        "between_day_r2": 0.97,
+        "H2_vs_Hmean_r2": 0.98,
+        "H2_vs_Hmean_p": 0.418,
+        "between_day_percent_difference_mean": 11.62,
+        "reported_spread": 42.25,
+        "M1_day_difference_p": "<0.05"
+      },
+      "uncertainty": {
+        "equivalence_CI": null,
+        "spread_definition": "parenthetical spread as reported; not used as SD in inference"
+      },
+      "confounders": [
+        "frequency pooling",
+        "small cohort",
+        "H2 included in Hmean, mathematical coupling",
+        "M1 differs between days",
+        "no equivalence margin"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Batista-Ferreira et al.",
+      "date": "2022-12-15",
+      "doi": "10.3389/fnhum.2022.1039242",
+      "pmid": "36590063",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9797586/",
+      "access": "full_text",
+      "type": "controlled_human_with_computational_model",
+      "species": "human",
+      "n": 29,
+      "comparator": "within-person rest versus contraction; 15 young, 14 older adults",
+      "measurement": "normalized Hmax and Mmax, H/M recruitment curve slope ratio",
+      "unit": "% relative change; amplitude mV",
+      "effect": {
+        "young_Hmax_increase_percent": 20.4,
+        "older_Hmax_increase_percent": 22.8,
+        "Mmax_condition_F": 15.51,
+        "Mmax_condition_p": 0.001,
+        "slope_ratio_condition_p": 0.149
+      },
+      "uncertainty": {
+        "young_Hmax_reported_CI": [
+          18.4,
+          22.5
+        ],
+        "older_Hmax_reported_CI": [
+          19,
+          26.6
+        ],
+        "Mmax_paired_covariance": null
+      },
+      "confounders": [
+        "descending drive, presynaptic inhibition, recruitment, muscle geometry",
+        "age/sex composition",
+        "null interaction not equivalence"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Cancela et al.",
+      "date": "2023-06-18",
+      "doi": "10.14814/phy2.15748",
+      "pmid": "37332040",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10277214/",
+      "access": "full_text",
+      "type": "randomized_controlled_human",
+      "species": "human",
+      "n": 60,
+      "comparator": "six groups including no-treatment and temperature controls",
+      "measurement": "H and M response amplitudes, CMAP, latency",
+      "unit": "relative CMAP amplitude; ms",
+      "effect": {
+        "H_amplitude_change_reported": "<3% of CMAP",
+        "time_p": 0.005,
+        "group_interaction": "not significant",
+        "M_H50_time_p": 0.4,
+        "M_latency_change_ms_approx": 0.4,
+        "H_latency_change_ms_approx": 0.5
+      },
+      "uncertainty": {
+        "paired_CI": null
+      },
+      "confounders": [
+        "repeated testing",
+        "temperature change",
+        "M-wave matched by design",
+        "no differential intervention effect"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Pagaduan et al.",
+      "date": "2021-01-29",
+      "doi": "10.2478/hukin-2021-0001",
+      "pmid": "33603926",
+      "url": "https://jhk.termedia.pl/Effect-of-Acute-Heart-Rate-Variability-Biofeedback-on-H-reflex-Modulation-A-Pilot%2C158496%2C0%2C2.html",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7877276/",
+      "access": "full_text_methods_and_table",
+      "type": "randomized_crossover_human_pilot",
+      "species": "human",
+      "n": 12,
+      "comparator": "same participants, HRV biofeedback vs normal breathing",
+      "measurement": "Hmax, Mmax, individual Hmax/Mmax ratio",
+      "unit": "mV or dimensionless",
+      "effect": {
+        "Hmax_BFB": [
+          1.84,
+          1.67
+        ],
+        "Mmax_BFB": [
+          3.32,
+          3.26
+        ],
+        "HM_BFB": [
+          0.55,
+          0.5
+        ],
+        "Hmax_control": [
+          1.83,
+          1.83
+        ],
+        "Mmax_control": [
+          3.36,
+          3.37
+        ],
+        "HM_control": [
+          0.54,
+          0.54
+        ],
+        "within_BFB_p": {
+          "H": 0.04,
+          "M": 0.37,
+          "HM": 0.02
+        }
+      },
+      "uncertainty": {
+        "Hmax_BFB_SD": [
+          0.74,
+          0.9
+        ],
+        "Mmax_BFB_SD": [
+          0.91,
+          1
+        ],
+        "HM_BFB_SD": [
+          0.15,
+          0.18
+        ],
+        "Mmax_control_SD": [
+          1.08,
+          1.18
+        ],
+        "paired_correlation": null,
+        "direct_crossover_interaction_CI": null
+      },
+      "confounders": [
+        "small all-male sample",
+        "breathing/arousal and feedback co-vary",
+        "within-condition significance not direct interaction",
+        "Mmax p>0.05 does not establish reference equivalence",
+        "no retention assessment"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Lakens",
+      "date": "2017-05-05",
+      "doi": "10.1177/1948550617697177",
+      "pmid": null,
+      "url": "https://journals.sagepub.com/doi/10.1177/1948550617697177",
+      "access": "publisher_text",
+      "type": "statistical_methods",
+      "species": null,
+      "n": null,
+      "comparator": null,
+      "measurement": "TOST equivalence",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "method source not empirical evidence"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Popesco and Place dataset v1",
+      "date": "2026-07-13",
+      "doi": "10.5281/zenodo.20629907",
+      "pmid": null,
+      "url": "https://zenodo.org/records/20629907",
+      "access": "metadata, README and CSV headers/text; workbook inaccessible",
+      "type": "dataset",
+      "species": "human",
+      "n": null,
+      "comparator": "cramp vs control; separate SOL/GM; participant sheet not retrieved",
+      "measurement": "Hmax/Mmax named in workbook codebook",
+      "unit": "mV, dimensionless",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "CSV data filename points to motor-unit rows, not participant-level H/M",
+        "two other CSV links have same listed MD5 and row count; one contains pair schema",
+        "README does not document pre/post H/M columns",
+        "binary workbook not obtained"
+      ],
+      "archive_new": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1155/2017/5107097",
+      "finding": {
+        "between_day_ICC": 0.81,
+        "between_day_r2": 0.97,
+        "H2_vs_Hmean_r2": 0.98,
+        "H2_vs_Hmean_p": 0.418,
+        "between_day_percent_difference_mean": 11.62,
+        "reported_spread": 42.25,
+        "M1_day_difference_p": "<0.05"
+      },
+      "limits": [
+        "frequency pooling",
+        "small cohort",
+        "H2 included in Hmean, mathematical coupling",
+        "M1 differs between days",
+        "no equivalence margin"
+      ]
+    },
+    {
+      "doi": "10.3389/fnhum.2022.1039242",
+      "finding": {
+        "young_Hmax_increase_percent": 20.4,
+        "older_Hmax_increase_percent": 22.8,
+        "Mmax_condition_F": 15.51,
+        "Mmax_condition_p": 0.001,
+        "slope_ratio_condition_p": 0.149
+      },
+      "limits": [
+        "descending drive, presynaptic inhibition, recruitment, muscle geometry",
+        "age/sex composition",
+        "null interaction not equivalence"
+      ]
+    },
+    {
+      "doi": "10.14814/phy2.15748",
+      "finding": {
+        "H_amplitude_change_reported": "<3% of CMAP",
+        "time_p": 0.005,
+        "group_interaction": "not significant",
+        "M_H50_time_p": 0.4,
+        "M_latency_change_ms_approx": 0.4,
+        "H_latency_change_ms_approx": 0.5
+      },
+      "limits": [
+        "repeated testing",
+        "temperature change",
+        "M-wave matched by design",
+        "no differential intervention effect"
+      ]
+    },
+    {
+      "doi": "10.2478/hukin-2021-0001",
+      "finding": {
+        "Hmax_BFB": [
+          1.84,
+          1.67
+        ],
+        "Mmax_BFB": [
+          3.32,
+          3.26
+        ],
+        "HM_BFB": [
+          0.55,
+          0.5
+        ],
+        "Hmax_control": [
+          1.83,
+          1.83
+        ],
+        "Mmax_control": [
+          3.36,
+          3.37
+        ],
+        "HM_control": [
+          0.54,
+          0.54
+        ],
+        "within_BFB_p": {
+          "H": 0.04,
+          "M": 0.37,
+          "HM": 0.02
+        }
+      },
+      "limits": [
+        "small all-male sample",
+        "breathing/arousal and feedback co-vary",
+        "within-condition significance not direct interaction",
+        "Mmax p>0.05 does not establish reference equivalence",
+        "no retention assessment"
+      ]
+    }
+  ],
+  "excluded_duplicate": [],
+  "data_access": {
+    "platforms": [
+      "PMC",
+      "PubMed",
+      "journal publisher",
+      "Zenodo",
+      "SAGE"
+    ],
+    "raw_waveforms": false,
+    "participant_HM_pairs": false,
+    "summary_reanalysis": true,
+    "zenodo": {
+      "expected": "Data_cramp_data.csv",
+      "observed_header": "MU;Bhraw;Bhnorm;MaxRate;AccelSlope;AttenSlope;AngleDeg;RecThresh;DerecThresh;SSD;Participant;Time;Muscle;Status;ID",
+      "observed_lines_including_header": 657,
+      "other_csv_header": "MU_control;MU_test;deltaf;deltafk;Participant;Muscle;Time;Status;ID;Pairs",
+      "other_csv_lines": 3811,
+      "both_other_csv_listed_md5": "5be5521d8a14f707578be5607a366bde",
+      "workbook_download": "curl exit 6: Could not resolve host zenodo.org",
+      "conclusion": "Observed web-served header mismatch; cannot distinguish repository export error from retrieval/cache mismatch without checksum of downloaded bytes. No paired H/M data validated. README lists H/M once per muscle, not explicitly pre/post."
+    },
+    "duplicate_slot": "exact path 404 twice, directory listing failed; sequential checkpoint verified"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_behavior"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "context_disturbance"
+      },
+      {
+        "id": "k",
+        "type": "latent_spinal_gain"
+      },
+      {
+        "id": "e",
+        "type": "effector_and_electrode_gain"
+      },
+      {
+        "id": "H",
+        "type": "measured_H_amplitude"
+      },
+      {
+        "id": "M",
+        "type": "measured_M_amplitude"
+      },
+      {
+        "id": "R",
+        "type": "derived_ratio"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "k",
+        "sign": "context dependent",
+        "evidence": "Batista-Ferreira; indirect"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "Pagaduan bundled intervention"
+      },
+      {
+        "from": "w",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": "Oza; Cancela"
+      },
+      {
+        "from": "w",
+        "to": "e",
+        "sign": "unknown",
+        "evidence": "Batista-Ferreira; Cancela"
+      },
+      {
+        "from": "k",
+        "to": "H",
+        "sign": "+",
+        "evidence": "local model hypothesis"
+      },
+      {
+        "from": "e",
+        "to": "H",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "e",
+        "to": "M",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "H",
+        "to": "R",
+        "sign": "+",
+        "evidence": "algebra"
+      },
+      {
+        "from": "M",
+        "to": "R",
+        "sign": "-",
+        "evidence": "algebra"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(k,e,a,b,arousal)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); F unspecified, not fitted",
+    "measurement": "y=H(x)+epsilon; log H=k+e+a+epsilon_H, log M=e+b+epsilon_M; log ratio=k+a-b+epsilon_H-epsilon_M",
+    "inputs": {
+      "u": "voluntary behavior",
+      "v": "external feedback",
+      "w": "context and disturbances"
+    },
+    "assumptions": "positive amplitudes for logs; local schematic, not causal identification"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0158",
+    "type": "known_paired_TOST_and_covariance_identity_applied_to_BKM",
+    "claim": "For fixed symmetric equivalence margin m and paired n with marginal sample SDs s0,s1>0, mean difference d, unknown sample correlation rho, a paired t TOST at alpha succeeds iff |d|<m and rho>rhoStar=(s0^2+s1^2-n*((m-|d|)/tcrit)^2)/(2*s0*s1). This is conditional on independent participant pairs, approximately normal differences and fixed margin. With unknown rho, the widest possible CI uses rho=-1, narrowest rho=1. If |d|>=m, no strict equivalence. If rhoStar>=1 impossible; if rhoStar<-1 guaranteed across correlations. Boundary strict; no clinical equivalence claim.",
+    "derivation": "s_delta^2=s0^2+s1^2-2rho*s0*s1. 90% paired t interval d±tcrit*s_delta/sqrt(n) fits in (-m,m) iff halfwidth < m-|d|. Solve for rho. Marginal moments do not generally identify sample covariance. Extremes sharp for unconstrained real-valued vectors; extra positivity/distribution information may restrict attainable rho.",
+    "test": "Retrieve actual paired differences and freeze clinically/mechanistically justified margin on separate calibration cohort. Compare 90% CI, per-person tolerance and held-out transport; assess non-normality. No independent central-gain truth.",
+    "falsification": "A valid independently calibrated reference outside a prespecified tolerance contradicts deterministic invariance; TOST failure alone does not prove inequivalence. Verify reported aggregate arithmetic and covariance with paired rows.",
+    "computed": true,
+    "method": "JavaScript numeric sensitivity over 2001 possible correlations per condition; not exact arithmetic or physiological benchmark. tcrit df11 at .95; illustrative fixed margin .30 mV selected after source inspection, not preregistered.",
+    "code": "const n=12,t=1.7958848187036691,margin=.30;const rows=[{name:\"BFB\",mu0:3.32,mu1:3.26,s0:.91,s1:1},{name:\"control\",mu0:3.36,mu1:3.37,s0:1.08,s1:1.18}];const out=rows.map(o=>{const d=o.mu1-o.mu0;const ci=r=>{const h=t*Math.sqrt(o.s0**2+o.s1**2-2*r*o.s0*o.s1)/Math.sqrt(n);return [d-h,d+h]};const rhoStar=(o.s0**2+o.s1**2-n*((margin-Math.abs(d))/t)**2)/(2*o.s0*o.s1);let checks=0,violations=0;for(let i=0;i<=2000;i++){const r=-1+i/1000,c=ci(r);checks++;if((c[0]>-margin&&c[1]<margin)!==(r>rhoStar))violations++;}return {name:o.name,d,ci_rho_minus1:ci(-1),ci_rho_0:ci(0),ci_rho_0_9:ci(.9),ci_rho_plus1:ci(1),rhoStar,checks,violations}});const summaries={H_relative_percent:100*(1.67/1.84-1),M_relative_percent:100*(3.26/3.32-1),mean_individual_ratio_relative_percent:100*(.50/.55-1),ratio_of_group_means_relative_percent:100*((1.67/3.26)/(1.84/3.32)-1),descriptive_crossover_difference_H_mV:(1.67-1.84)-(1.83-1.83),descriptive_crossover_difference_HM:(.50-.55)-(.54-.54)};return {rows:out,summaries};",
+    "output": {
+      "rows": [
+        {
+          "name": "BFB",
+          "d": -0.06000000000000005,
+          "ci_rho_minus1": [
+            -1.0501961272540803,
+            0.9301961272540801
+          ],
+          "ci_rho_0": [
+            -0.7609512757565116,
+            0.6409512757565115
+          ],
+          "ci_rho_0_9": [
+            -0.28603667729997645,
+            0.16603667729997634
+          ],
+          "ci_rho_plus1": [
+            -0.10665845625804571,
+            -0.013341543741954405
+          ],
+          "rhoStar": 0.8866966268845553,
+          "checks": 2001,
+          "violations": 0
+        },
+        {
+          "name": "control",
+          "d": 0.010000000000000231,
+          "ci_rho_minus1": [
+            -1.1616456793687016,
+            1.181645679368702
+          ],
+          "ci_rho_0": [
+            -0.8192892337875012,
+            0.8392892337875016
+          ],
+          "ci_rho_0_9": [
+            -0.25681635077169407,
+            0.27681635077169453
+          ],
+          "ci_rho_plus1": [
+            -0.0418427291756055,
+            0.06184272917560596
+          ],
+          "rhoStar": 0.8811556003492645,
+          "checks": 2001,
+          "violations": 0
+        }
+      ],
+      "summaries": {
+        "H_relative_percent": -9.239130434782616,
+        "M_relative_percent": -1.8072289156626509,
+        "mean_individual_ratio_relative_percent": -9.090909090909093,
+        "ratio_of_group_means_relative_percent": -7.568684982662033,
+        "descriptive_crossover_difference_H_mV": -0.17000000000000015,
+        "descriptive_crossover_difference_HM": -0.050000000000000044
+      }
+    },
+    "limitations": "No paired sample covariance, no actual TOST decision, no distributional diagnostic. Raw vs normalized comparisons are group-level descriptive contrasts, not per-person ratio calculation or inference. The original Wilcoxon tests are not reconstructed."
+  },
+  "control_axes": {
+    "measurability": "H and M supported",
+    "modulation": "context-dependent human evidence",
+    "causal_effect": "randomized bundled interventions; no isolated conscious central pathway",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "feedback_free_retention": "not tested",
+    "generalization": "unknown"
+  },
+  "red_team": [
+    "p>0.05 is not equivalence; even mean equivalence not individual agreement",
+    "within-arm p-value contrast not direct crossover effect",
+    "H2 is part of Hmean, inflating agreement",
+    "Mmax not invariant across contraction",
+    "arousal, temperature, recruitment and shared measurement errors",
+    "small samples and publication bias unquantified",
+    "no paired data or independent latent reference",
+    "no self-experiment or clinical directions"
+  ],
+  "negative_null_findings": [
+    "No valid paired H/M transport audit; dataset header mismatch and binary download failure",
+    "No differential neurodynamic effect in Cancela",
+    "No valid reference equivalence claim from Pagaduan summary",
+    "No new selective, bidirectional, retained autonomic access"
+  ],
+  "next_frontier": "F08p",
+  "next_question": "Can independent participant-level pre/post H, M and H/M measurements with a frozen equivalence margin and cross-session covariance support a valid proxy transport audit? Prioritize repositories with verified headers, workbook checksums and independent negative controls, or exact published paired differences. Distinguish mean equivalence from individual tolerance and latent gain. Preserve F08b/F08j/F08l gaps.",
+  "decisions": [
+    "Chose equivalence sensitivity with fixed illustrative .30 mV margin, not a biological threshold",
+    "Used published summary table rather than fabricating covariance or paired data",
+    "Did not count dataset as independent human experiment",
+    "Used exact expected slot path because directory listing failed"
+  ],
+  "sync_scope": "BKM only, bkm-research-20261204"
+}
