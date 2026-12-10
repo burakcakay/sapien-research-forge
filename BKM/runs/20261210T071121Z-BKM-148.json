@@ -1,0 +1,431 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-148",
+  "scheduled_slot_utc": "2026-12-10T07:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-147",
+    "path": "BKM/runs/20261210T061121Z-BKM-147.json",
+    "commit": "24d9328b1da39aeb138b72a50fccd9bbd4a8e5cd",
+    "checkpoint_blob": "32b71fa661a3e4b8be6aea592fd4a9116c8a4e0e"
+  },
+  "frontier": "F08f",
+  "source_ledger": [
+    {
+      "author": "Townsend, Graimann, Pfurtscheller",
+      "date": "2004-06",
+      "doi": "10.1109/tnsre.2004.827220",
+      "pmid": "15218939",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15218939/",
+      "secondary_url": "https://ieeexplore.ieee.org/document/1304866/",
+      "access": "abstract",
+      "type": "human EEG offline asynchronous BCI simulation",
+      "species": "human",
+      "n": null,
+      "control": "rest/idling vs left/right motor imagery; dwell and refractory rules",
+      "measurement": "hit and false-positive detection",
+      "unit": "rates",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "offline simulation rather than deployed self-paced use",
+        "cue timing",
+        "sample size unavailable"
+      ],
+      "finding": "Introduced dwell time and refractory period to manage continuous classification errors; no verified numerical gain extracted."
+    },
+    {
+      "author": "Anderson et al.",
+      "date": "2011-03-24",
+      "doi": "10.1088/1741-2560/8/2/025023",
+      "pmid": "21436537",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21436537/",
+      "access": "published abstract",
+      "type": "single-participant EEG algorithm study",
+      "species": "human",
+      "n": 1,
+      "control": "linear/quadratic discriminants and neural network; four cognitive tasks",
+      "measurement": "net correct selections per second accounting for correction of erroneous selections",
+      "unit": "s^-1",
+      "effect": {
+        "best_rate": 0.32,
+        "embedding_dimension": 50
+      },
+      "uncertainty": null,
+      "confounders": [
+        "one participant",
+        "task timing",
+        "best model selection",
+        "no population generalization"
+      ],
+      "finding": "Sequential classification with temporal embedding reached 0.32 net correct selections/s; no isolated temporal causal effect or independent replication established."
+    },
+    {
+      "author": "Torres Valderrama et al.",
+      "date": "2012-06-12",
+      "doi": "10.1016/j.clinph.2012.05.006",
+      "pmid": "22695047",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22695047/",
+      "secondary_url": "https://openalex.org/W2013202091",
+      "access": "indexed abstract; full text not accessed",
+      "type": "human intracranial ECoG task/non-task comparison",
+      "species": "human",
+      "n": null,
+      "control": "non-task versus task states; classifier cascading",
+      "measurement": "false alarms",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "clinical recording population",
+        "non-task dynamics",
+        "sample and numerical estimates unavailable"
+      ],
+      "finding": "Spontaneous intracranial activity can resemble task signatures; classifier cascade reportedly reduced false alarms; invasive measurement is not causal ground truth."
+    },
+    {
+      "author": "Lopes-Dias, Sburlea, Müller-Putz",
+      "date": "2019-11-26",
+      "doi": "10.1038/s41598-019-54109-x",
+      "pmid": "31772232",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6879530/",
+      "access": "full text methods/results/discussion",
+      "type": "controlled human online asynchronous error decoding",
+      "species": "human",
+      "n": 15,
+      "control": "randomized 30% robot interruption trials versus 70% correct trials; 8 calibration blocks and 4 online blocks of 30 trials each",
+      "measurement": "participant-mean online ErrP TPR and TNR",
+      "unit": "fraction",
+      "effect": {
+        "TPR": 0.7,
+        "TNR": 0.868,
+        "derived_FPR": 0.132
+      },
+      "uncertainty": null,
+      "confounders": [
+        "manual robot control rather than purely neural control",
+        "false-positive feedback suppressed",
+        "subject-specific calibration",
+        "secondary event-related potentials and motion"
+      ],
+      "finding": "Online error detection feasible but 13.2% complement of mean TNR; hidden false-positive feedback means learning effects of actual erroneous feedback not evaluated."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1109/tnsre.2004.827220",
+      "pmid": "15218939",
+      "finding": "Introduced dwell time and refractory period to manage continuous classification errors; no verified numerical gain extracted."
+    },
+    {
+      "doi": "10.1088/1741-2560/8/2/025023",
+      "pmid": "21436537",
+      "finding": "Sequential classification with temporal embedding reached 0.32 net correct selections/s; no isolated temporal causal effect or independent replication established."
+    },
+    {
+      "doi": "10.1016/j.clinph.2012.05.006",
+      "pmid": "22695047",
+      "finding": "Spontaneous intracranial activity can resemble task signatures; classifier cascade reportedly reduced false alarms; invasive measurement is not causal ground truth."
+    },
+    {
+      "doi": "10.1038/s41598-019-54109-x",
+      "pmid": "31772232",
+      "finding": "Online error detection feasible but 13.2% complement of mean TNR; hidden false-positive feedback means learning effects of actual erroneous feedback not evaluated."
+    }
+  ],
+  "excluded_duplicate": [],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "IEEE Xplore",
+      "OpenAlex",
+      "GitHub"
+    ],
+    "raw_waveforms": false,
+    "blocker": "Direct raw.githubusercontent.com request from Python failed DNS resolution; dataset README successfully read through GitHub (blob ad57097e5ad4ef0332cb94ed19cd178597fdacb0). No independent waveform benchmark completed.",
+    "dataset": "https://github.com/kolodzima/EEG_artefact_SSVEP_EMG_EOG",
+    "dataset_limits": "12 participants, 3 externally stimulated SSVEP frequencies, facial/neck artifact, no independently certified zero-neural-target blocks in README; not a direct voluntary target experiment."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent_u",
+      "latent_target_s",
+      "spontaneous_or_artifact_a",
+      "measurement_y",
+      "history",
+      "gate",
+      "feedback_v",
+      "learning_state",
+      "disturbance_w"
+    ],
+    "edges": [
+      {
+        "from": "intent_u",
+        "to": "latent_target_s",
+        "sign": "context dependent",
+        "evidence": "hypothesis here"
+      },
+      {
+        "from": "spontaneous_or_artifact_a",
+        "to": "measurement_y",
+        "sign": "mixed",
+        "evidence": "10.1016/j.clinph.2012.05.006",
+        "conditions": "task-like spontaneous ECoG"
+      },
+      {
+        "from": "latent_target_s",
+        "to": "measurement_y",
+        "sign": "mixed",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "measurement_y",
+        "to": "history",
+        "sign": "not applicable",
+        "evidence": "deterministic representation"
+      },
+      {
+        "from": "history",
+        "to": "gate",
+        "sign": "context dependent",
+        "evidence": "10.1088/1741-2560/8/2/025023",
+        "conditions": "one-participant sequential decoding"
+      },
+      {
+        "from": "gate",
+        "to": "feedback_v",
+        "sign": "+",
+        "evidence": "10.1038/s41598-019-54109-x",
+        "conditions": "robot interruption detection; false alarms hidden"
+      },
+      {
+        "from": "feedback_v",
+        "to": "learning_state",
+        "sign": "unknown",
+        "evidence": "hypothesis; not established here"
+      },
+      {
+        "from": "disturbance_w",
+        "to": "measurement_y",
+        "sign": "mixed",
+        "evidence": "measurement model"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y=H(x)+epsilon; x includes latent neural target, nuisance and learning state",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unspecified physiological parameters; history model below is discrete synthetic abstraction",
+    "u": "voluntary intent/behavior",
+    "v": "external feedback",
+    "w": "nuisance, spontaneous state, measurement drift"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0149",
+    "status": "proved conditional Markov/robust testing example; known minimax and data processing, no priority claim",
+    "assumptions": [
+      "Binary initial observation uniform under all laws. Conditional transition indicators independent within each fixed law.",
+      "Target flip probability .5; nuisance laws .1 and .9 fixed for whole block; symmetric fixed 5% worst-stratum false reward budget.",
+      "Randomized gate allowed; no physiological parameter calibration."
+    ],
+    "statement": "Every one-time marginal identical; single transition law of target is mixture of fixed nuisances. Two transitions give TV distance to nuisance convex hull .32, since P(K=1)=.5 and both Q(K=1)=.18; equal mixture attains TV .32. For n transitions, symmetry makes equal mixture a closest hull point and a least-favorable null for fixed-alpha power; symmetrized Neyman-Pearson gate is optimal. If nuisances can switch independently each transition with fair mixing, target law is exactly reproduced at every horizon and the robust advantage is zero.",
+    "derivation": [
+      "Flip indicators are sufficient; K binomial(n,p), and conditional ordering is uniform for all laws. Symmetry K->n-K swaps null laws and preserves target. Convexity of TV implies equal mixture minimizes TV over fixed null hull. Symmetrize any feasible gate without loss of power; equal-mixture false reward becomes both stratum rates. Neyman-Pearson likelihood ranking then solves constrained optimum, with randomized boundary.",
+      "If the adversary resamples .1/.9 each transition with equal probability, each flip is iid Bernoulli(.5), initial bit uniform, so the entire path law equals target. Any gate rewarding the target at rate beta rewards this nuisance at beta. No amount of extra history separates them.",
+      "For a frozen gate and m independently sampled participant-level target and each of J nuisance strata (bounded block-average reward in [0,1]), one-sided Hoeffding plus union bound gives simultaneous lower gap L=mean_T-max_j mean_Qj-2sqrt(log((J+1)/delta)/(2m)) for equal m. Clip only for presentation, not for claiming positive gap. This is an audit design, not a fitted CI."
+    ],
+    "benchmark": {
+      "type": "exact finite-law enumeration using floating-point arithmetic; synthetic only",
+      "code": "()=>{\n const choose=(n,k)=>{let b=1;for(let j=1;j<=k;j++)b=b*(n-j+1)/j;return Math.round(b)};\n const rows=[];\n for(const n of [0,1,2,4,8,12,16]){\n  const p=Array.from({length:n+1},(_,k)=>choose(n,k)/2**n);\n  const q=Array.from({length:n+1},(_,k)=>choose(n,k)*.1**k*.9**(n-k));\n  const q2=q.slice().reverse(),m=q.map((x,i)=>(x+q2[i])/2);\n  const tv=p.reduce((s,x,i)=>s+Math.abs(x-m[i]),0)/2;\n  const groups=Array.from({length:Math.floor(n/2)+1},(_,k)=>{let j=n-k;return {k,j,P:p[k]+(j===k?0:p[j]),M:m[k]+(j===k?0:m[j])}}).sort((a,b)=>b.P/b.M-a.P/a.M);\n  let remain=.05,power=0;const r=Array(n+1).fill(0);\n  for(const g of groups){const x=Math.min(1,Math.max(0,remain/g.M));r[g.k]=r[g.j]=x;power+=x*g.P;remain-=x*g.M}\n  const e=(a)=>a.reduce((s,x,i)=>s+x*r[i],0);\n  rows.push({transitions:n,observations:n+1,tv,TPR:power,FPR_q01:e(q),FPR_q09:e(q2),FPR_switching_fair:e(p),gate:r});\n }\n // Exhaustively enumerate sequences for independent check at n <= 12.\n let checked=0,max_error=0;\n for(const row of rows.filter(x=>x.transitions<=12)){\n  const n=row.transitions,a=[0,0,0];\n  for(let mask=0;mask<2**n;mask++){let k=0;for(let j=0;j<n;j++)k+=(mask>>j)&1;const r=row.gate[k];a[0]+=r/2**n;a[1]+=r*.1**k*.9**(n-k);a[2]+=r*.9**k*.1**(n-k);checked++}\n  max_error=Math.max(max_error,Math.abs(a[0]-row.TPR),Math.abs(a[1]-row.FPR_q01),Math.abs(a[2]-row.FPR_q09));\n }\n // 4 independent strata, fixed gate, union-bound one-sided Hoeffding (not an empirical CI).\n const bound=[20,80,200,1000].map(n=>({n_per_stratum:n,penalty:2*Math.sqrt(Math.log(4/.05)/(2*n))}));\n return {rows,enumerated_transition_strings:checked,max_absolute_error:max_error,confidence_penalty_examples:bound};\n}",
+      "output": {
+        "rows": [
+          {
+            "transitions": 0,
+            "observations": 1,
+            "tv": 0,
+            "TPR": 0.05,
+            "FPR_q01": 0.05,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.05,
+            "gate": [
+              0.05
+            ]
+          },
+          {
+            "transitions": 1,
+            "observations": 2,
+            "tv": 0,
+            "TPR": 0.05,
+            "FPR_q01": 0.05,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.05,
+            "gate": [
+              0.05,
+              0.05
+            ]
+          },
+          {
+            "transitions": 2,
+            "observations": 3,
+            "tv": 0.32,
+            "TPR": 0.13888888888888887,
+            "FPR_q01": 0.05,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.13888888888888887,
+            "gate": [
+              8.46206573647223e-18,
+              0.27777777777777773,
+              8.46206573647223e-18
+            ]
+          },
+          {
+            "transitions": 4,
+            "observations": 5,
+            "tv": 0.5312,
+            "TPR": 0.3773712737127371,
+            "FPR_q01": 0.05,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.37737127371273715,
+            "gate": [
+              0,
+              0.004742547425474226,
+              1,
+              0.004742547425474226,
+              0
+            ]
+          },
+          {
+            "transitions": 8,
+            "observations": 9,
+            "tv": 0.74279296,
+            "TPR": 0.7284750207893559,
+            "FPR_q01": 0.05,
+            "FPR_q09": 0.05000000000000001,
+            "FPR_switching_fair": 0.7284750207893558,
+            "gate": [
+              0,
+              0,
+              0.08017152360848386,
+              1,
+              1,
+              1,
+              0.08017152360848386,
+              0,
+              0
+            ]
+          },
+          {
+            "transitions": 12,
+            "observations": 13,
+            "tv": 0.85055580896,
+            "TPR": 0.8847091101532027,
+            "FPR_q01": 0.05000000000000001,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.8847091101532027,
+            "gate": [
+              0,
+              0,
+              1.5076176440291734e-17,
+              0.28583753451708777,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.28583753451708777,
+              1.5076176440291734e-17,
+              0,
+              0
+            ]
+          },
+          {
+            "transitions": 16,
+            "observations": 17,
+            "tv": 0.9103230741712641,
+            "TPR": 0.9588406824534462,
+            "FPR_q01": 0.05000000000000001,
+            "FPR_q09": 0.05,
+            "FPR_switching_fair": 0.9588406824534461,
+            "gate": [
+              0,
+              0,
+              0,
+              0,
+              0.6419183970519372,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              0.6419183970519372,
+              0,
+              0,
+              0,
+              0
+            ]
+          }
+        ],
+        "enumerated_transition_strings": 4375,
+        "max_absolute_error": 3.6637359812630166e-15,
+        "confidence_penalty_examples": [
+          {
+            "n_per_stratum": 20,
+            "penalty": 0.6619687783176696
+          },
+          {
+            "n_per_stratum": 80,
+            "penalty": 0.3309843891588348
+          },
+          {
+            "n_per_stratum": 200,
+            "penalty": 0.2093329079402921
+          },
+          {
+            "n_per_stratum": 1000,
+            "penalty": 0.09361652241643972
+          }
+        ]
+      },
+      "interpretation": "Equal worst FPR against fixed nuisance, matched elapsed horizon across gates at each n; not equal total observation cost across n. Switched nuisance is out-of-family and destroys certificate. FPR for switching equals target sensitivity. Enumeration is numerical cross-check, not proof of human performance."
+    },
+    "falsification": "Fixed-law calculation contradicted by enumerated path probabilities beyond numeric tolerance; biological hypothesis requires frozen participant-held-out history gate vs identical-duration order-blind baseline, independent target and nuisance labels, switched/combined artifact and spontaneous negative strata, report worst FPR, target sensitivity, latency and compute/sensor cost. Positive lower gap only on unseen participants; no leakage through cues or time order."
+  },
+  "control_axes": {
+    "measurement": "conditional measurement discrimination; no new physiological ground truth",
+    "modulation": "not tested",
+    "causal_effect": "published externally induced robot-error event; not voluntary selective physiological causality",
+    "selective_control": "not established",
+    "bidirectional": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "fixed synthetic laws only; independent participant transfer untested"
+  },
+  "red_team": [
+    "Known robust testing, not a new universal theorem. Synthetic flip probabilities, observation alphabet and alpha selected for counterexample, not fitted.",
+    "Longer history adds latency, observations and computational costs; not a same-resource superiority claim. Timing cues, common arousal, motion, spontaneous activity and feedback can all shift transitions.",
+    "No raw data, independent replication, physiological confidence estimates or publication-bias assessment. False-positive feedback hidden in 2019 study; clinical intervention requires specialist oversight.",
+    "Adversarial switching counterexample invalidates general history-based superiority, even though fixed nuisance model gives gain. No person-specific advice."
+  ],
+  "negative_null_findings": [
+    "Switching nuisance reproduces target path law exactly; history cannot overcome it.",
+    "No new physiological control/retention evidence; empirical F08b/F08f unresolved.",
+    "No independent target-null data or physical cost measurement."
+  ],
+  "next_frontier": "F08g",
+  "next_question": "Can a frozen same-duration temporal gate retain positive participant-level lower reward gap against independently labelled spontaneous and switching/combined nuisance blocks, versus order-blind and reference-only baselines? If not, identify genuinely independent measurement channels; preserve F08b raw data blockage.",
+  "decisions": [
+    "Selected symmetric two-state Markov model to isolate temporal dependence from marginal amplitude.",
+    "Used exact finite-law probabilities plus enumeration, no physiological simulation claim.",
+    "Only verified fresh DOI/PMID pairs added; inaccessible fields null."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed": [
+      "BKM/runs/",
+      "BKM/checkpoint.json"
+    ],
+    "directory_listing": "failed; exact expected path checked absent and checkpoint predecessor confirmed"
+  }
+}
