@@ -1,0 +1,430 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-146",
+  "scheduled_slot_utc": "2026-12-10T05:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261210T041121Z-BKM-145.json",
+    "commit": "60de15adcd4ad887fc39a74bb77b58ad8cfbf4b8",
+    "checkpoint_blob": "10e4cd0c55305e9a9a0352a1b2e0582b95c03f91"
+  },
+  "frontier": "F08d",
+  "source_ledger": [
+    {
+      "citation": "Liu et al., Brain-Computer Interface Training Fosters Perceptual Skills to Detect Errors",
+      "date": "2026-07-15",
+      "doi": "10.1002/advs.76153",
+      "pmid": "42452959",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13370092/",
+      "access": "indexed full-text excerpts; direct follow-up returned CAPTCHA",
+      "study_type": "controlled longitudinal human training",
+      "species": "human",
+      "n": 32,
+      "control": "behavioral training n=16; BCI n=16",
+      "measurement": "perceptual detection and EEG error positivity (Pe)",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "BCI group showed accelerated perceptual gains and within-group Pe amplitude increase; between-group Pe amplitude difference not observed.",
+      "confounders": [
+        "different feedback structure/timing and response requirements",
+        "no matched sham BCI",
+        "no a priori sample size calculation"
+      ],
+      "registration": "NCT05311878"
+    },
+    {
+      "citation": "Hill, Waddell, Del Arco, Cortical preparatory activity during motor learning reflects visuomotor retention deficits after punishment feedback",
+      "date": "2021-08-28",
+      "doi": "10.1007/s00221-021-06200-x",
+      "pmid": "34453554",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34453554/",
+      "access": "indexed abstract",
+      "study_type": "controlled human visuomotor adaptation",
+      "species": "human",
+      "n": null,
+      "control": "reward, punishment, control groups",
+      "measurement": "movement readiness potential amplitude and motor adaptation/retention performance",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Punishment group exhibited lower preparatory EEG amplitudes and poorer retention but not adaptation performance; reward group did not show reported changes.",
+      "confounders": [
+        "motivational and attentional effects",
+        "EEG proxy",
+        "sample and effect size unavailable from retrieved abstract"
+      ]
+    },
+    {
+      "citation": "Assistive algorithms influence neural representations in motor brain-computer interfaces",
+      "date": "2026-09-15",
+      "doi": "10.1038/s41467-026-76109-y",
+      "pmid": "42744792",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13578456/",
+      "access": "full-text methods/results excerpts",
+      "study_type": "longitudinal animal neural recordings and RNN model; comparison with fixed decoder datasets",
+      "species": "rhesus macaque",
+      "n": 2,
+      "control": "nonreadout neural units and fixed decoder datasets",
+      "measurement": "cross-validated target classification and across-day classifier weight correlation",
+      "unit": "dimensionless correlation",
+      "effect_size": {
+        "early": 0.34,
+        "late": 0.64,
+        "change": 0.3
+      },
+      "uncertainty": {
+        "reported_plus_minus_early": 0.045,
+        "reported_plus_minus_late": 0.045,
+        "p": 0.001,
+        "unit_of_analysis": "10 learning series nested within 2 animals; 7+3"
+      },
+      "finding": "Readout-specific classification improved (p=.006); nonreadout improvement not significant (p=.13); adaptive decoder learning was associated with compaction of neural representation.",
+      "confounders": [
+        "two animals, repeated series not independent animal replicates",
+        "decoder architectures and training histories differ",
+        "model supports mechanism but does not isolate all causal pathways"
+      ],
+      "duplicate_note": "PMID 38562772 earlier preprint of same work not counted separately"
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1002/advs.76153",
+      "finding": "BCI group showed accelerated perceptual gains and within-group Pe amplitude increase; between-group Pe amplitude difference not observed."
+    },
+    {
+      "doi": "10.1007/s00221-021-06200-x",
+      "finding": "Punishment group exhibited lower preparatory EEG amplitudes and poorer retention but not adaptation performance; reward group did not show reported changes."
+    },
+    {
+      "doi": "10.1038/s41467-026-76109-y",
+      "finding": "Readout-specific classification improved (p=.006); nonreadout improvement not significant (p=.13); adaptive decoder learning was associated with compaction of neural representation."
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "pmid": "28373836",
+      "reason": "already in checkpoint; useful human negative control: 7/14 beta trainees exhibited inferred tonic EMG increases and remainder lacked specific beta increase; offline attribution not direct causal proof",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5357644/"
+    },
+    {
+      "pmid": "29582150",
+      "reason": "already in checkpoint"
+    },
+    {
+      "pmid": "38562772",
+      "reason": "preprint/version of included animal paper"
+    }
+  ],
+  "data_access": {
+    "raw_waveforms": false,
+    "attempt": "Direct container request to public GitHub dataset API failed DNS resolution; h5py 3.15.1 installed; no raw arrays transferred or analyzed.",
+    "platforms": [
+      "PubMed index",
+      "PMC full-text excerpts",
+      "Nature index",
+      "GitHub connector"
+    ],
+    "clinicaltrials": "registration identifier found in paper, not separately accessed"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "s",
+      "a",
+      "Y",
+      "R",
+      "score",
+      "v",
+      "p",
+      "w"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "context-dependent",
+        "evidence": "hypothesis",
+        "conditions": "accessible target strategy"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "context-dependent",
+        "evidence": "PMID 28373836",
+        "conditions": "muscle recruitment possible"
+      },
+      {
+        "from": "s",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "a",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "s",
+        "to": "R",
+        "sign": "+",
+        "evidence": "synthetic leakage parameter"
+      },
+      {
+        "from": "a",
+        "to": "R",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "Y",
+        "to": "score",
+        "sign": "model dependent",
+        "evidence": "computed"
+      },
+      {
+        "from": "R",
+        "to": "score",
+        "sign": "model dependent",
+        "evidence": "computed"
+      },
+      {
+        "from": "score",
+        "to": "v",
+        "sign": "+",
+        "evidence": "threshold rule"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "utility-dependent",
+        "evidence": "conditional learning model; DOI 10.1002/advs.76153 and animal DOI motivate, not validate"
+      },
+      {
+        "from": "p",
+        "to": "u",
+        "sign": "policy dependent",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "variable",
+        "evidence": "synthetic"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,a,p), p probability of artifact-producing strategy",
+    "measurement": "y=H(x)+epsilon=(s+a+e,lambda*s+a+n)",
+    "dynamics": "ds/dt=F_s(x,u,v,w;theta), da/dt=F_a(x,u,v,w;theta); dp/dt=eta*p*(1-p)*[(q_A-c_A)-(q_T-c_T)] under fixed expected net reward, not fitted physiology",
+    "inputs": {
+      "u": "voluntary strategy choice",
+      "v": "binary external reward",
+      "w": "nuisance or drift"
+    },
+    "units": "dimensionless simulation; physiological states not parameterized"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0147",
+    "status": "conditional algebra + known LDA/replicator dynamics application, no originality claim",
+    "claim": "Marginal null calibration does not bound policy-conditioned false reward or ensure true-strategy preference. For two strategies A,T with expected reward probabilities q and effort costs c (reward unit=1), p increases iff q_A-c_A>q_T-c_T for 0<p<1 and eta>0.",
+    "derivation": "Expected net reward J(p)=p(q_A-c_A)+(1-p)(q_T-c_T). Replicator gradient dp/dt=eta*p*(1-p)*dJ/dp; logit(p(t))=logit(p(0))+eta*t*Delta. Calibration on mixture Q=(1-rho)Qquiet+rho Qartifact yields false reward probability rho when quiet never alarms and artifact always alarms. rho=.01 yields 1% marginal false reward but 100% conditional on artifact; switching policy invalidates fixed mixture calibration. Even conditional q_A=.04,q_T=.10,c_A=0,c_T=.08 implies Delta=.02>0 despite q_A<.05.",
+    "assumptions": [
+      "fixed strategy-dependent reward probabilities and costs",
+      "two strategies, risk-neutral scalar reward",
+      "no changing biological capacity",
+      "conditional bound not implied by marginal exchangeability"
+    ],
+    "falsification": "In real ethically supervised feedback research, independently label target and nuisance, randomize feedback contingency while matching reward rate/timing and estimate strategy-conditioned reward and effort; test whether measured preference changes follow sign of estimated Delta. Failure falsifies this learner model, not algebra. Reject frozen linear score if independent subject data show lower matched-FPR sensitivity or unsafe nuisance reward.",
+    "score": "LDA direction w=Sigma^-1 mu estimated using labelled synthetic training, frozen; max across 16 windows; compare same primary, joint-max and linear block calibration. Gaussian mean shift direction not a claim of block-level likelihood optimality.",
+    "code": "function benchmark(){\n let seed=1462026;const U=()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return(seed+.5)/4294967296},G=()=>Math.sqrt(-2*Math.log(U()))*Math.cos(2*Math.PI*U());\n const B=16,train=512,cal=2000,test=10000,t=2.5,alpha=.05;\n function block(lambda=.2,scale=1,s=0,extra=0){\n  let g=G(),out=[],k=Math.floor(U()*B);\n  for(let i=0;i<B;i++){let a=scale*(.7*g+.714142842854285*G())+(i===k?extra:0),x=i===k?s:0,Y=x+a+.3*scale*G(),R=lambda*x+a+.5*scale*G();out.push([Y,Y-R]);}\n  return {out,k};\n }\n let n=0,sy=0,sd=0,syy=0,sdd=0,syd=0,dy=0,dd=0;\n for(let j=0;j<train;j++){let a=block(),b=block(.2,1,t);for(let [y,d] of a.out){n++;sy+=y;sd+=d;syy+=y*y;sdd+=d*d;syd+=y*d}dy+=b.out[b.k][0];dd+=b.out[b.k][1]}\n let my=sy/n,md=sd/n,A=syy/n-my*my,C=sdd/n-md*md,H=syd/n-my*md,mu=dy/train-my,nu=dd/train-md,det=A*C-H*H;\n let w=[(C*mu-H*nu)/det,(A*nu-H*mu)/det];\n function scores(b){let m=[-Infinity,-Infinity,-Infinity];for(let [y,d] of b.out){let v=[y/Math.sqrt(A),Math.max(y/Math.sqrt(A),d/Math.sqrt(C)),w[0]*y+w[1]*d];for(let i=0;i<3;i++)m[i]=Math.max(m[i],v[i])}return m}\n let cs=[[],[],[]];for(let j=0;j<cal;j++)scores(block()).forEach((x,i)=>cs[i].push(x));let rank=Math.ceil((cal+1)*(1-alpha)),threshold=cs.map(a=>a.sort((x,y)=>x-y)[rank-1]);\n let rows=[];for(let [name,l,sc,extra] of [[\"nominal\",.2,1,0],[\"leakage\",.9,1,0],[\"scale_shift\",.2,1.5,0],[\"artifact_strategy\",.2,1,3]]){let fp=[0,0,0],tp=[0,0,0],ns=[[],[],[]],ps=[[],[],[]];for(let j=0;j<test;j++){scores(block(l,sc,0,extra)).forEach((x,i)=>{fp[i]+=+(x>threshold[i]);ns[i].push(x)});scores(block(l,sc,t,extra)).forEach((x,i)=>{tp[i]+=+(x>threshold[i]);ps[i].push(x)});}let matched=ns.map(a=>a.sort((x,y)=>x-y)[9499]);let matched_tp=ps.map((a,i)=>a.filter(x=>x>matched[i]).length);let matched_fp=ns.map((a,i)=>a.filter(x=>x>matched[i]).length);rows.push({name,fp,tp,n:test,matched_fp,matched_tp,matched_threshold:matched})}\n return {seed:1462026,B,train,cal,test,t,alpha,rank,nominal_bound:(cal+1-rank)/(cal+1),methods:[\"primary\",\"joint_max\",\"trained_linear\"],covariance:[A,H,C],mean_shift:[mu,nu],weights:w,threshold,rows,windows_processed:(train*2+cal+4*test*2)*B};\n}\nconsole.log(JSON.stringify(benchmark()));",
+    "output": {
+      "seed": 1462026,
+      "B": 16,
+      "train": 512,
+      "cal": 2000,
+      "test": 10000,
+      "t": 2.5,
+      "alpha": 0.05,
+      "rank": 1901,
+      "nominal_bound": 0.04997501249375312,
+      "methods": [
+        "primary",
+        "joint_max",
+        "trained_linear"
+      ],
+      "covariance": [
+        1.101206482454118,
+        0.0914006951823983,
+        0.336035925647921
+      ],
+      "mean_shift": [
+        2.4969926617387435,
+        1.9884907429940417
+      ],
+      "weights": [
+        1.8173802280569777,
+        5.423172903983707
+      ],
+      "threshold": [
+        2.6350297636460667,
+        2.982606018106788,
+        10.768272061390512
+      ],
+      "rows": [
+        {
+          "name": "nominal",
+          "fp": [
+            423,
+            409,
+            447
+          ],
+          "tp": [
+            4068,
+            7554,
+            8810
+          ],
+          "n": 10000,
+          "matched_fp": [
+            500,
+            500,
+            500
+          ],
+          "matched_tp": [
+            4345,
+            7781,
+            8885
+          ],
+          "matched_threshold": [
+            2.5654776088201268,
+            2.9137254930772634,
+            10.617471348132982
+          ]
+        },
+        {
+          "name": "leakage",
+          "fp": [
+            475,
+            429,
+            451
+          ],
+          "tp": [
+            4049,
+            2951,
+            1413
+          ],
+          "n": 10000,
+          "matched_fp": [
+            500,
+            500,
+            500
+          ],
+          "matched_tp": [
+            4136,
+            3121,
+            1499
+          ],
+          "matched_threshold": [
+            2.6107492817776192,
+            2.934564954298814,
+            10.661641133878923
+          ]
+        },
+        {
+          "name": "scale_shift",
+          "fp": [
+            2805,
+            4514,
+            3777
+          ],
+          "tp": [
+            5044,
+            8299,
+            8439
+          ],
+          "n": 10000,
+          "matched_fp": [
+            500,
+            500,
+            500
+          ],
+          "matched_tp": [
+            1732,
+            3478,
+            4807
+          ],
+          "matched_threshold": [
+            3.923357392806192,
+            4.383076060843952,
+            15.982163892242657
+          ]
+        },
+        {
+          "name": "artifact_strategy",
+          "fp": [
+            5915,
+            4657,
+            1272
+          ],
+          "tp": [
+            9955,
+            9939,
+            9940
+          ],
+          "n": 10000,
+          "matched_fp": [
+            500,
+            500,
+            500
+          ],
+          "matched_tp": [
+            7746,
+            7989,
+            9849
+          ],
+          "matched_threshold": [
+            4.489559505764301,
+            4.491266236010645,
+            12.3044928987693
+          ]
+        }
+      ],
+      "windows_processed": 1328384
+    },
+    "comparison": "same synthetic train/cal/test blocks and nominal alpha, two sensor methods vs single sensor not equal hardware cost. Additional exact empirical 5% null-FPR ROC diagnostic uses TEST null scores to set thresholds; not a valid prospective deployment estimate and no calibration guarantee. All methods always return a score, no abstention. No real energy/latency benchmark."
+  },
+  "control_axes": {
+    "measurability": "synthetic proxy test plus published EEG/animal measurements",
+    "modulation": "published task-specific proxy changes; no new direct human selective physiology test",
+    "causal_effect": "feedback manipulation in human studies, mediation not isolated; synthetic intervention",
+    "selective_control": "not established",
+    "bidirectional_control": "not tested",
+    "retention_without_feedback": "Hill reports retention effect, not durable selective physiology control",
+    "generalization": "independent synthetic blocks only; real participant holdout absent"
+  },
+  "red_team": [
+    "Selected simulation architecture, parameters, seed, one-sided target and benchmark metrics by researcher; no preregistration.",
+    "Same generated blocks shared across methods; 16 windows correlated within block; no human sample or participant holdout.",
+    "LDA leverages simulated label and model geometry; training knows target time; joint-max baseline does not use signed covariance; different computational/sensor costs.",
+    "Artifact strategy condition adds same nuisance event at target index; alternative drift and mixtures may differ.",
+    "Fixed threshold under shifts not matched realised FPR; test-quantile diagnostic is retrospective and optimistic for deployment.",
+    "Published work may share datasets with earlier reports; animal series not independent animals; Liu timing/contingency confounded; publication bias, arousal and true physiological effort costs unquantified.",
+    "No personal or clinical intervention; no unsafe self-experiment."
+  ],
+  "negative_null_findings": [
+    "Frozen linear score loses sensitivity under lambda=.9 even at retrospectively matched empirical FPR; no uniform superiority.",
+    "Scale shift invalidates marginal calibration; policy-selected artefact also produces false feedback.",
+    "No raw human participant benchmark; no general selective voluntary control evidence."
+  ],
+  "next_frontier": "F08e",
+  "next_question": "Can independently labelled target-null and nuisance-active blocks identify strategy-conditional false rewards, with policy-shift monitoring and matched reward timing? On real held-out participant records compare frozen covariance-aware score against primary/joint baseline at matched block FPR and report coverage/cost. Preserve unresolved F08b raw waveform access.",
+  "decisions": [
+    "Focus on reward incentive compatibility and frozen covariance-aware decoder; no claim of real learning implementation."
+  ],
+  "sync_scope": "BKM run and checkpoint only; target branch bkm-research-20261204"
+}
