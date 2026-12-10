@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-162",
-  "last_path": "BKM/runs/20261210T211121Z-BKM-162.json",
-  "last_commit": "399a368f47847a7af5ac3d65a3c4506c9b08a397",
+  "last_run": "BKM-163",
+  "last_path": "BKM/runs/20261210T221121Z-BKM-163.json",
+  "last_commit": "49d157d03e637893692074810cb4287b6a14d92c",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -707,9 +707,14 @@
     "10.1152/jn.2000.84.1.401",
     "10.1038/s41593-023-01260-4",
     "10.64898/2026.10.29.762918",
-    "10.1088/0954-898x/8/2/003"
+    "10.1088/0954-898x/8/2/003",
+    "10.3758/s13428-011-0109-5",
+    "10.3758/s13428-013-0327-0",
+    "10.1109/embc53108.2024.10782520",
+    "10.1038/s41467-025-59837-5",
+    "10.1038/s41398-026-03937-3"
   ],
-  "next_frontier": "F08u",
+  "next_frontier": "F08v",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1009,7 +1014,8 @@
     "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps.",
     "F08r M0161: independent calibrated replicate vectors yield W^T=Cov(A,B)^-1 Cov(A,Y), even when target/nuisance correlate; rank and cross-error limits. 2700 non-singular scalar baseline comparisons, 135 excluded for zero scalar denominator; population IV max abs error 2.12e-14, noisy OLS MAE .3668, shared reference error amplifies with near collinearity. Abbruzzese pathway separation, Farina cancellation, Holobar agreement vs coverage, Metz probability vs PSF. ODC-SCI:811 and OSF 9S3U6 inaccessible; no raw/held-out human benchmark or gamma calibration. Preserve all earlier pending questions.",
     "F08s M0162: pair-specific tolerance spike matching violates triangle inequality (3550/262144 ordered finite triples); fixed-bin Jaccard 0 violations. Conditional matched true loss with independent reference error bound b lies in [max(0,D-b),min(1,D+b)]; coverage p gives overall error interval [p*max(0,D-b),p*min(1,D+b)+1-p]. Yavuz Table 1 69/416 cross-matched detections (16.59%, not total pool coverage), even hypothetical perfect matched validation leaves 83.41% upper error bound. Actual tolerant RA not admissible as metric D. Yeung shared seed, Murks force/selection, Avrillon broad recruitment not full pool. OSF/ODC/Figshare DNS failures; no calibrated reference or held-out human data. Preserve F08b/F08j/F08l and earlier gaps.",
-    "F08t M0163: state-conditioned spike count sign identification T=O*p/r; exact integer feasible sets and sharp difference bounds; 106952 synthetic latent count pairs, naive 21226 wrong of 102063 directional calls, calibrated certificate 34990 correct of 34990 calls; 311/676 observed pairs certified. VP fixed-cost metric 32768 triangle checks, no violations; count bound holds. Harris state-linked errors; Saccomano 2026 unreviewed awake mice 16 neurons, burst+overlap concentrated misses; Topalovic human device artifacts, only later 2/6 walkers with single units. DANDI/Figshare/OSF DNS; no held-out human truth, no empirical recall bands. Preserve F08b/F08j/F08l and all earlier gaps."
+    "F08t M0163: state-conditioned spike count sign identification T=O*p/r; exact integer feasible sets and sharp difference bounds; 106952 synthetic latent count pairs, naive 21226 wrong of 102063 directional calls, calibrated certificate 34990 correct of 34990 calls; 311/676 observed pairs certified. VP fixed-cost metric 32768 triangle checks, no violations; count bound holds. Harris state-linked errors; Saccomano 2026 unreviewed awake mice 16 neurons, burst+overlap concentrated misses; Topalovic human device artifacts, only later 2/6 walkers with single units. DANDI/Figshare/OSF DNS; no held-out human truth, no empirical recall bands. Preserve F08b/F08j/F08l and all earlier gaps.",
+    "F08u M0164: difference-constraint graph gives sharp target contrast [g-d(i,j)-E,g+d(j,i)+E]; negative cycles invalidate joint calibration. 81 synthetic graphs, 972 pair checks, 410652 latent/contrast comparisons, 0 sharp failures, 0 wrong of 282098 certified directional calls; anchor-only 96624 correct calls, extra calibration costs not measured. Gagl fixed phantom and Brisson device errors; Silva null EEG/pupil relationship, Weijs whole sample r=-.002 vs r=.48 after one exclusion; Imhof no immediate affect effect, downregulation training improvement only. Five new DOI/PMID, cohort overlap possible; no direct LC measurement, no raw or held-out human calibration. Preserve prior open questions."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1691,18 +1697,24 @@
     "39651956",
     "10899214",
     "36804647",
-    "43060350"
+    "43060350",
+    "21637943",
+    "23468182",
+    "40039925",
+    "40379647",
+    "41856975"
   ],
-  "next_question": "Can a prospective, independently calibrated, state-stratified recall/precision bound remain valid in human feedback and no-feedback blocks? Prioritize independent optical/pupillometry or other non-EMG physiological reference and a controlled negative condition if neural ground truth cannot be acquired; do not infer neural access from proxy control.",
+  "next_question": "Can simultaneous independent optical calibration and physiological reference establish a jointly valid bias-difference graph across held-out participants, feedback and no-feedback states, and do changes in non-pupil endpoints survive a preregistered feedback-contingency interaction? Prioritize external public figure-level data; retain raw data and common-arousal limits.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 3,
-    "new_empirical_studies": 3,
-    "new_human_studies": 1,
-    "new_animal_studies": 2,
-    "new_math_sources": 1,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_empirical_studies": 5,
+    "new_human_studies": 5,
+    "independent_cohort_count": null,
+    "new_animal_studies": 0,
+    "new_math_sources": 0,
     "new_datasets": 0,
-    "math": "BKM-M0163",
+    "math": "BKM-M0164",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
