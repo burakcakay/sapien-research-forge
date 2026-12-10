@@ -1,0 +1,554 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-141",
+  "scheduled_slot_utc": "2026-12-10T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-140",
+    "path": "BKM/runs/20261209T231121Z-BKM-140.json",
+    "commit": "1863d32455146d302cbaef2b5d89198d73a6f0b6"
+  },
+  "frontier": "F07y",
+  "source_ledger": [
+    {
+      "citation": "Fitzgibbon et al.",
+      "date": "2016-03",
+      "doi": "10.1016/j.clinph.2015.12.009",
+      "pmid": "26780994",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26780994/",
+      "access": "abstract",
+      "type": "human validation study",
+      "population": "human, pre-existing task EEG and supervised EMG-free reference",
+      "n": null,
+      "control": "manual ICA selection, EMG-free reference",
+      "measurement": "spectral slope and residual contamination",
+      "unit": "Hz",
+      "effect": {
+        "contamination_reduction_frequency_limit_approx_hz": 50
+      },
+      "uncertainty": null,
+      "confounders": [
+        "reused recordings",
+        "reference condition differs from natural behavior",
+        "not voluntary control"
+      ],
+      "finding": "ICA selection reduced contamination and retained task responses; counterweight to blanket claims that artifact removal is futile."
+    },
+    {
+      "citation": "Shaikh et al.",
+      "date": "2026-04-01",
+      "doi": "10.1088/1741-2552/ae541d",
+      "pmid": "41849802",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41849802/",
+      "access": "abstract",
+      "type": "semi-synthetic benchmark plus human dataset secondary analysis",
+      "population": "human-derived EEG; speller dataset 55 subjects",
+      "n": 55,
+      "n_scope": "speller application only",
+      "control": "indiscriminate wavelet correction versus selective gating",
+      "measurement": "NSR prediction, P3 channels, speller AUC",
+      "unit": "dB, AUC",
+      "effect": {
+        "eog_mae_db_approx": 1.8,
+        "emg_mae_db_approx": 1,
+        "delta_auc": 0.327,
+        "p": 0.004,
+        "segments_processed_percent_mean": 12.45
+      },
+      "uncertainty": {
+        "segments_processed_percent_sd": 9.29,
+        "auc_ci": null
+      },
+      "confounders": [
+        "secondary datasets",
+        "threshold choice",
+        "no proof of target phase fidelity",
+        "not causal biological control"
+      ],
+      "finding": "Selective denoising improved decoding in reported condition; indiscriminate denoising worsened decoding."
+    },
+    {
+      "citation": "Zhang et al.",
+      "date": "2026-06-08",
+      "doi": "10.3390/sym18060988",
+      "pmid": null,
+      "url": "https://www.mdpi.com/2073-8994/18/6/988",
+      "access": "publisher full HTML methods/results",
+      "type": "semi-synthetic computational comparison",
+      "population": "human-derived EEGdenoiseNet",
+      "n": null,
+      "control": "U-Net variants, recent baselines, loss ablations",
+      "measurement": "EMG RRMSE time/frequency, correlation",
+      "unit": "dimensionless",
+      "effect": {
+        "emg_cc": 0.9006,
+        "emg_rrmse_time": 0.356,
+        "emg_rrmse_freq": 0.24
+      },
+      "uncertainty": null,
+      "confounders": [
+        "same benchmark as this run",
+        "subject/session separation unestablished",
+        "phase objective omitted",
+        "no physical control study"
+      ],
+      "finding": "Frequency-only normalized loss caused amplitude distortion; joint time-frequency objective improved reconstruction. Phase supervision did not improve aggregate metrics, not evidence of phase fidelity."
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 3,
+    "new_pmids": 2,
+    "distinct_reports": 3,
+    "independent_intervention_replications": 0,
+    "already_seen_review": {
+      "doi": "10.1088/1741-2552/aeb0ce",
+      "note": "Not counted again; source separation explicit in only 31/303 evaluations, and clean downstream nondegradation assessed for only 3/199 variants."
+    }
+  },
+  "data_access": {
+    "dataset": "EEGdenoiseNet",
+    "doi": "10.1088/1741-2552/ac2bf8",
+    "repo": "https://github.com/ncclabsustech/EEGdenoiseNet",
+    "files": [
+      {
+        "path": "data/EEG_all_epochs.npy",
+        "blob": "9a115bc5731238042e9c8b67a2ba497c22370f10",
+        "bytes": 18489424,
+        "shape": [
+          4514,
+          512
+        ]
+      },
+      {
+        "path": "data/EOG_all_epochs.npy",
+        "blob": "4b81426cb82692b05a3f14b13587bfd8a16e067f",
+        "bytes": 13926480,
+        "shape": [
+          3400,
+          512
+        ]
+      },
+      {
+        "path": "data/EMG_all_epochs.npy",
+        "blob": "7cfffb6276af5ba172c8fd29645d3c44ddee98dd",
+        "bytes": 22929488,
+        "shape": [
+          5598,
+          512
+        ]
+      }
+    ],
+    "format": "little-endian float64 Fortran order, 512 samples; interpret 256 Hz for GitHub 2 s files per paper and repository note that 512 Hz files stored separately",
+    "raw_human_recordings": false,
+    "preprocessed_human_derived_waveforms": true,
+    "synthetic_mixtures": true,
+    "participant_independence": null,
+    "session_independence": null,
+    "method": "zero mean/unit RMS per row; 0 dB mixture. mixed equal sum then normalize RMS. Same 256 training pairs per fit, EOG-only vs alternating EOG and EMG; 128 EOG calibration rows, order statistic 122/128 of complex magnitude. Distinct source row indices across splits, same EEG and paired test rows across artifact conditions. Target coefficient replaced by zero or ±0.3 on real/imaginary axes; normalized amplitude, not microvolts. Thresholds frozen per filter from EOG only. Overall MSE from unmodified mixtures. No per-participant inference.",
+    "results": {
+      "n": {
+        "train": 256,
+        "cal": 128,
+        "test": 256
+      },
+      "target_hz": [
+        2,
+        10,
+        30
+      ],
+      "methods": {
+        "raw": {
+          "EOG": {
+            "mse": 1,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.3433827481887858,
+                "quadrature_max_error": 0.539093666349191,
+                "threshold": 0.6932557805895383,
+                "gain": 1
+              },
+              {
+                "hz": 10,
+                "null_count": 6,
+                "paired_max_error": 0.01666467143272474,
+                "quadrature_max_error": 0.027813998683769,
+                "threshold": 0.07597328341040938,
+                "gain": 1
+              },
+              {
+                "hz": 30,
+                "null_count": 0,
+                "paired_max_error": 0.0029672438156255728,
+                "quadrature_max_error": 0.005629922510491759,
+                "threshold": 0.025050478451901274,
+                "gain": 1
+              }
+            ]
+          },
+          "EMG": {
+            "mse": 1,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.08005246820039616,
+                "quadrature_max_error": 0.12799948618110046,
+                "threshold": 0.6932557805895383,
+                "gain": 1
+              },
+              {
+                "hz": 10,
+                "null_count": 78,
+                "paired_max_error": 0.03989685786351614,
+                "quadrature_max_error": 0.06496378929147391,
+                "threshold": 0.07597328341040938,
+                "gain": 1
+              },
+              {
+                "hz": 30,
+                "null_count": 233,
+                "paired_max_error": 0.04791410509140691,
+                "quadrature_max_error": 0.0781162802512382,
+                "threshold": 0.025050478451901274,
+                "gain": 1
+              }
+            ]
+          },
+          "mixed": {
+            "mse": 1,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.24916158766238808,
+                "quadrature_max_error": 0.39193943420354976,
+                "threshold": 0.6932557805895383,
+                "gain": 1
+              },
+              {
+                "hz": 10,
+                "null_count": 50,
+                "paired_max_error": 0.030731428107706064,
+                "quadrature_max_error": 0.050527590674547374,
+                "threshold": 0.07597328341040938,
+                "gain": 1
+              },
+              {
+                "hz": 30,
+                "null_count": 213,
+                "paired_max_error": 0.03401005764703448,
+                "quadrature_max_error": 0.055443291680612836,
+                "threshold": 0.025050478451901274,
+                "gain": 1
+              }
+            ]
+          }
+        },
+        "EOG_fit": {
+          "EOG": {
+            "mse": 0.28921684452395946,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.31715161483738796,
+                "quadrature_max_error": 0.3844400842611623,
+                "threshold": 0.2740825934014508,
+                "gain": 0.3953556552653243
+              },
+              {
+                "hz": 10,
+                "null_count": 6,
+                "paired_max_error": 0.018495186694315855,
+                "quadrature_max_error": 0.029389970540415238,
+                "threshold": 0.0754824506735983,
+                "gain": 0.9935394033958018
+              },
+              {
+                "hz": 30,
+                "null_count": 0,
+                "paired_max_error": 0.009151254413348705,
+                "quadrature_max_error": 0.011494993314599168,
+                "threshold": 0.024528945317931247,
+                "gain": 0.9791807116590044
+              }
+            ]
+          },
+          "EMG": {
+            "mse": 0.7642014591703158,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.21304249944137685,
+                "quadrature_max_error": 0.22819826755892553,
+                "threshold": 0.2740825934014508,
+                "gain": 0.3953556552653243
+              },
+              {
+                "hz": 10,
+                "null_count": 78,
+                "paired_max_error": 0.041577279340344386,
+                "quadrature_max_error": 0.06629035885439782,
+                "threshold": 0.0754824506735983,
+                "gain": 0.9935394033958018
+              },
+              {
+                "hz": 30,
+                "null_count": 233,
+                "paired_max_error": 0.05316235402420679,
+                "quadrature_max_error": 0.08214208710572124,
+                "threshold": 0.024528945317931247,
+                "gain": 0.9791807116590044
+              }
+            ]
+          },
+          "mixed": {
+            "mse": 0.5303174160215746,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.27990074617761473,
+                "quadrature_max_error": 0.32753830618000057,
+                "threshold": 0.2740825934014508,
+                "gain": 0.3953556552653243
+              },
+              {
+                "hz": 10,
+                "null_count": 50,
+                "paired_max_error": 0.032471063728890734,
+                "quadrature_max_error": 0.051951025947461905,
+                "threshold": 0.0754824506735983,
+                "gain": 0.9935394033958018
+              },
+              {
+                "hz": 30,
+                "null_count": 213,
+                "paired_max_error": 0.03954777895268566,
+                "quadrature_max_error": 0.05999891058433444,
+                "threshold": 0.024528945317931247,
+                "gain": 0.9791807116590044
+              }
+            ]
+          }
+        },
+        "pooled_fit": {
+          "EOG": {
+            "mse": 0.3842154550707832,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.3210646332569525,
+                "quadrature_max_error": 0.40610459896803247,
+                "threshold": 0.3366125794482478,
+                "gain": 0.4855532241822716
+              },
+              {
+                "hz": 10,
+                "null_count": 6,
+                "paired_max_error": 0.02445221525991509,
+                "quadrature_max_error": 0.034679409932040814,
+                "threshold": 0.07388513832364645,
+                "gain": 0.9725147447493783
+              },
+              {
+                "hz": 30,
+                "null_count": 0,
+                "paired_max_error": 0.1721881032047014,
+                "quadrature_max_error": 0.1730987162459098,
+                "threshold": 0.01077911139396311,
+                "gain": 0.430295629469105
+              }
+            ]
+          },
+          "EMG": {
+            "mse": 0.2737393450752762,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.19320376678376966,
+                "quadrature_max_error": 0.2122726958499978,
+                "threshold": 0.3366125794482478,
+                "gain": 0.4855532241822716
+              },
+              {
+                "hz": 10,
+                "null_count": 78,
+                "paired_max_error": 0.04704585911662613,
+                "quadrature_max_error": 0.07070101590720793,
+                "threshold": 0.07388513832364645,
+                "gain": 0.9725147447493783
+              },
+              {
+                "hz": 30,
+                "null_count": 233,
+                "paired_max_error": 0.19152854117002432,
+                "quadrature_max_error": 0.20165098419300725,
+                "threshold": 0.01077911139396311,
+                "gain": 0.430295629469105
+              }
+            ]
+          },
+          "mixed": {
+            "mse": 0.32981242186457693,
+            "targets": [
+              {
+                "hz": 2,
+                "null_count": 0,
+                "paired_max_error": 0.27531524497716475,
+                "quadrature_max_error": 0.3356558335020946,
+                "threshold": 0.3366125794482478,
+                "gain": 0.4855532241822716
+              },
+              {
+                "hz": 10,
+                "null_count": 50,
+                "paired_max_error": 0.03813234353713615,
+                "quadrature_max_error": 0.05669895081767356,
+                "threshold": 0.07388513832364645,
+                "gain": 0.9725147447493783
+              },
+              {
+                "hz": 30,
+                "null_count": 213,
+                "paired_max_error": 0.18554569032277976,
+                "quadrature_max_error": 0.19269523165660063,
+                "threshold": 0.01077911139396311,
+                "gain": 0.430295629469105
+              }
+            ]
+          }
+        }
+      }
+    },
+    "code_language": "JavaScript",
+    "code_loader": "async function read(path,n){const r=await tools.mcp__GitHub__fetch_file({repository_full_name:D,ref:\"master\",path,encoding:\"base64\"});const s=r.result.content.replace(/\\s/g,\"\"),lut=new Int16Array(128).fill(-1),chars=\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/\";for(let i=0;i<64;i++)lut[chars.charCodeAt(i)]=i;const bytes=new Uint8Array(s.length*3/4);let k=0;for(let i=0;i<s.length;i+=4){let a=lut[s.charCodeAt(i)],b=lut[s.charCodeAt(i+1)],c=lut[s.charCodeAt(i+2)],d=lut[s.charCodeAt(i+3)];bytes[k++]=(a<<2)|(b>>4);if(c>=0)bytes[k++]=(b<<4)|(c>>2);if(d>=0)bytes[k++]=(c<<6)|d;}const dv=new DataView(bytes.buffer),off=10+dv.getUint16(8,true),header=String.fromCharCode(...bytes.slice(10,off));if(!header.includes(\"'fortran_order': True\")||!header.includes(\"'<f8'\")||k!==off+n*512*8)throw Error(\"format mismatch\");return {sha:r.result.sha,header,bytes:k,row:i=>Array.from({length:512},(_,j)=>dv.getFloat64(off+8*(i+n*j),true))}}",
+    "code_audit": "function audit(eeg,eog,emg){const N=512,K=[4,20,60],t=.3;function fft(x){let r=Float64Array.from(x),im=new Float64Array(N);for(let i=1,j=0;i<N;i++){let bit=N>>1;for(;j&bit;bit>>=1)j^=bit;j^=bit;if(i<j){let a=r[i];r[i]=r[j];r[j]=a;}}for(let len=2;len<=N;len*=2)for(let k=0;k<len/2;k++){let c=Math.cos(-2*Math.PI*k/len),s=Math.sin(-2*Math.PI*k/len);for(let i=k;i<N;i+=len){let j=i+len/2,a=r[j]*c-im[j]*s,b=r[j]*s+im[j]*c;r[j]=r[i]-a;im[j]=im[i]-b;r[i]+=a;im[i]+=b;}}return [r,im]}\nfunction std(x){let m=x.reduce((a,v)=>a+v,0)/N,y=x.map(v=>v-m),s=Math.sqrt(y.reduce((a,v)=>a+v*v,0)/N);if(!Number.isFinite(s)||!s)throw Error(\"bad row\");return y.map(v=>v/s)}\nfunction split(e,a,m,n){return Array.from({length:n},(_,i)=>{let x=fft(std(eeg.row(e+i))),o=fft(std(eog.row(a+(i*73)%n))),m1=fft(std(emg.row(m+(i*73)%n)));return [x,o,m1]})}\nconst tr=split(0,0,0,256),ca=split(1000,1000,1000,128),te=split(3000,2500,4000,256);\nfunction train(pool){let num=new Float64Array(N),den=new Float64Array(N);for(let i=0;i<tr.length;i++){let [[r,j],o,m]=tr[i],[a,b]=pool&&i%2?m:o;for(let k=0;k<N;k++){num[k]+=r[k]*(r[k]+a[k])+j[k]*(j[k]+b[k]);den[k]+=(r[k]+a[k])**2+(j[k]+b[k])**2}}let g=Array.from(num,(v,k)=>den[k]>1e-12?v/den[k]:0);g[0]=.5;return g}\nconst g1=train(false),g2=train(true);function art(o,m,typ){if(typ===\"EOG\")return o;if(typ===\"EMG\")return m;let a=o[0].map((v,k)=>v+m[0][k]),b=o[1].map((v,k)=>v+m[1][k]);let s=Math.sqrt(a.reduce((v,z,k)=>v+z*z+b[k]*b[k],0))/N;return [a.map(v=>v/s),b.map(v=>v/s)]}\nlet res={n:{train:256,cal:128,test:256},target_hz:[2,10,30],methods:{}};\nfor(let [name,g] of [[\"raw\",Array(N).fill(1)],[\"EOG_fit\",g1],[\"pooled_fit\",g2]]){let th=K.map(k=>ca.map(([,o])=>Math.abs(g[k])*2*Math.hypot(o[0][k],o[1][k])/N).sort((a,b)=>a-b)[121]);let conditions={};for(let typ of [\"EOG\",\"EMG\",\"mixed\"]){let mse=0,targets=K.map((k,i)=>({hz:k/2,null_count:0,paired_max_error:0,quadrature_max_error:0,threshold:th[i],gain:g[k]}));for(let [[r,j],o,m] of te){let [a,b]=art(o,m,typ);for(let k=0;k<N;k++)mse+=((g[k]*(r[k]+a[k])-r[k])**2+(g[k]*(j[k]+b[k])-j[k])**2)/N**2;K.forEach((k,i)=>{let z=targets[i],ar=2*g[k]*a[k]/N,ai=2*g[k]*b[k]/N;z.null_count+=Math.hypot(ar,ai)>th[i];z.paired_max_error+=(Math.abs(ar)+Math.abs((g[k]-1)*t))/te.length;z.quadrature_max_error+=Math.max(Math.hypot(ar+(g[k]-1)*t,ai),Math.hypot(ar-(g[k]-1)*t,ai),Math.hypot(ar,ai+(g[k]-1)*t),Math.hypot(ar,ai-(g[k]-1)*t))/te.length})}conditions[typ]={mse:mse/te.length,targets}}res.methods[name]=conditions}\nreturn res}",
+    "reproduction": "Set D='ncclabsustech/EEGdenoiseNet', load recorded files using read(path,n) then audit(eeg,eog,emg). Raw MSE values in this ledger rounded to 1 (floating error <1e-14). No waveform rows included."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "x_neural",
+      "x_ocular",
+      "x_muscle",
+      "y",
+      "D",
+      "feedback",
+      "w_arousal"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x_neural",
+        "sign": "unknown",
+        "evidence": "hypothesis; not tested"
+      },
+      {
+        "from": "u",
+        "to": "x_muscle",
+        "sign": "context-dependent",
+        "evidence": "possible alternative pathway"
+      },
+      {
+        "from": "w_arousal",
+        "to": "x_ocular",
+        "sign": "unknown",
+        "evidence": "confound hypothesis"
+      },
+      {
+        "from": "w_arousal",
+        "to": "x_neural",
+        "sign": "unknown",
+        "evidence": "confound hypothesis"
+      },
+      {
+        "from": "x_neural",
+        "to": "y",
+        "sign": "+",
+        "evidence": "additive model, digital benchmark"
+      },
+      {
+        "from": "x_ocular",
+        "to": "y",
+        "sign": "+",
+        "evidence": "digital mixture; phase-dependent signed effect"
+      },
+      {
+        "from": "x_muscle",
+        "to": "y",
+        "sign": "+",
+        "evidence": "digital mixture; phase-dependent signed effect"
+      },
+      {
+        "from": "y",
+        "to": "D",
+        "sign": "frequency-dependent",
+        "evidence": "computed frozen gains"
+      },
+      {
+        "from": "D",
+        "to": "feedback",
+        "sign": "algorithm-dependent",
+        "evidence": "hypothetical closed loop"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(neural, ocular, muscular)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u voluntary intent/behavior, v external feedback, w disturbances including arousal; not fitted",
+    "measurement": "y=H(x)+epsilon; benchmark H=sum of normalized source waveforms; z_k=g_k y_k",
+    "units": "normalized RMS amplitude"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0142",
+    "type": "conditional algebraic result, known scale invariance and complex triangle inequality, no novelty claim",
+    "assumptions": "fixed nonzero scalar complex gain g at a Fourier bin; threshold calibrated after same transform; target complex coefficient t exp(i phi), residual a; identical underlying null samples; no additive postfilter noise",
+    "derivation": "For calibration quantile q, q_g=|g|q. Hence |ga|>q_g iff |a|>q. This holds sample by sample for every new null distribution; training artifact diversity cannot improve frozen null decisions by scalar gain alone. For error (g-1)t exp(i phi)+ga, maximizing over phi gives |g-1|t+|ga| (alignment), exact. Four quadrature probes give max over subset, lower bound on full-phase maximum.",
+    "test": "0 dB EOG/EMG/mixed with same train pair budget; compare MSE, null counts, four-probe error",
+    "falsification": "nonzero fixed bin gain and unchanged threshold definition but unequal null decisions beyond floating tie would refute implementation; different filter families or threshold adaptation not covered",
+    "limits": "g=0 degeneracy; no guarantee for multichannel, nonlinear or adaptive systems; four phase tests not a continuum certificate; EOG calibration may be distributionally unrepresentative"
+  },
+  "control_axes": {
+    "measurement": "processed EEG proxy",
+    "modulation": "not tested",
+    "causal_effect": "digital injection only",
+    "selective_control": "not established",
+    "bidirectional": "digital signed targets only",
+    "retention_without_feedback": "not tested",
+    "generalization": "row-disjoint within same dataset and artifact type shift; no participant independence"
+  },
+  "red_team": [
+    "All models limited to one-channel per-bin real gains; not comparison with best neural denoisers.",
+    "Pooled model receives two artifact types but same number of training pairs; acquisition cost not measured.",
+    "Same source pairs reused across conditions; no independent cohort.",
+    "EOG-only calibration intentionally tests shift; no claim pooled calibration fails.",
+    "Null constructed by deleting target coefficient, not absence of endogenous rhythm.",
+    "Subject/session identity unavailable; test row false-positive counts descriptive, not population rates.",
+    "Nominal 30 Hz assumes 256 Hz archived files; no hardware clock verification.",
+    "No phase-continuum numerical evaluation, clinical outcomes, or physical resource/latency measurement.",
+    "Common arousal and publication bias not quantified. No self-experiment."
+  ],
+  "negative_null_findings": [
+    "All methods identical 30 Hz null exceedance: EOG 0/256, EMG 233/256, mixed 213/256 despite pooled lower MSE.",
+    "Pooled 30 Hz gain 0.4303 versus EOG 0.9792; improved aggregate EMG MSE accompanied by worse quadrature target error.",
+    "No new evidence of actual voluntary selective or retained control."
+  ],
+  "next_frontier": "F07z",
+  "next_question": "Can independently calibrated artifact-type-aware abstention or reference-assisted subtraction reduce 30 Hz false detections while preserving signed complex target amplitude and acceptable coverage, with fixed calibration and equal training pairs, including shift from known to mixed artifact?",
+  "decisions": [
+    "Selected fixed 0 dB and two new artifact conditions, 3 bins, four phase probes and equal training-pair budget; no preregistration.",
+    "PubMed/MDPI/IOP/official GitHub data used; no new clinical experiment."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_separate": true
+  }
+}
