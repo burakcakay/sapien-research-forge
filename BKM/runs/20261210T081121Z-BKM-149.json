@@ -1,0 +1,897 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-149",
+  "scheduled_slot_utc": "2026-12-10T08:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-148",
+    "path": "BKM/runs/20261210T071121Z-BKM-148.json",
+    "commit": "9972f2ad24c208458d44ab4327409d9e9c70d29a",
+    "checkpoint_blob": "9a404c5ddc5bcf6ff0817f86dcc82ba411e93de3"
+  },
+  "frontier": "F08g",
+  "source_ledger": [
+    {
+      "doi": "10.3389/fnhum.2021.637401",
+      "pmid": "33643014",
+      "date": "2021-02-12",
+      "citation": "Matsuda et al., A Study on the Effect of Mental Practice Using Motor Evoked Potential-Based Neurofeedback",
+      "url": "https://www.frontiersin.org/journals/human-neuroscience/articles/10.3389/fnhum.2021.637401/full",
+      "access": "HTML methods/results and table excerpts, PubMed abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 24,
+      "control": "randomized false MEP feedback; 12 per arm inferred from 240 trials / 20 per person",
+      "measurement": "MEP peak-to-peak; actual movement timing error post/pre; pretrigger EMG",
+      "units": "MEP mV; error ratio percent",
+      "effect": {
+        "real_post_pre_percent": 90.4,
+        "sham_post_pre_percent": 126.3,
+        "derived_difference_pp": -35.9,
+        "MEP_between_group_significant_sets": [
+          4,
+          5
+        ]
+      },
+      "uncertainty": {
+        "table_plus_minus_real": 16.6,
+        "table_plus_minus_sham": 27.6,
+        "dispersion_type": null,
+        "p_error": "<0.05",
+        "ci": null
+      },
+      "confounders": [
+        "small sample",
+        "TMS evoked response integrates cortical and spinal pathways",
+        "short term task-specific outcome",
+        "expectancy and strategy"
+      ],
+      "finding": "Real versus false MEP-contingent feedback improved timing performance relative to sham; no proof of single-pathway specificity or long-term retention."
+    },
+    {
+      "doi": "10.1109/tnsre.2012.2194309",
+      "pmid": "22547461",
+      "date": "2012-04-25",
+      "issue_date": "2012-07",
+      "citation": "Niazi et al., Peripheral electrical stimulation triggered by self-paced detection of motor intention enhances motor evoked potentials",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22547461/",
+      "access": "PubMed abstract; OpenAlex bibliographic cross-check",
+      "type": "controlled_human_pre_post",
+      "species": "human",
+      "n": 8,
+      "control": "pre/post MEP and stretch reflex comparison; parallel sham details not verified",
+      "measurement": "online MRCP detection TPR/FPR, TMS MEP peak, stretch reflex",
+      "units": "percent",
+      "effect": {
+        "TPR": 67.15,
+        "FPR": 22.05,
+        "MEP_relative_change": 53,
+        "stretch_reflex": "no reported change"
+      },
+      "uncertainty": {
+        "TPR_plus_minus": 7.87,
+        "FPR_plus_minus": 9.07,
+        "MEP_plus_minus": 43,
+        "dispersion_type": null,
+        "p_MEP": 0.02,
+        "ci": null
+      },
+      "confounders": [
+        "external peripheral stimulation",
+        "small sample",
+        "pre/post confounding",
+        "MEP not purely cortical"
+      ],
+      "finding": "Independent evoked endpoint changed despite imperfect intention detection; spinal stretch reflex null does not exclude every spinal contribution."
+    },
+    {
+      "doi": "10.1038/s41598-024-64665-6",
+      "pmid": "38937562",
+      "date": "2024-06-27",
+      "citation": "Morozova et al., Tactile versus motor imagery: differences in corticospinal excitability assessed with single-pulse TMS",
+      "url": "https://www.nature.com/articles/s41598-024-64665-6",
+      "access": "publisher HTML methods/results/discussion, PubMed abstract",
+      "type": "controlled_human_within_subject_random_order",
+      "species": "human",
+      "n": 22,
+      "n_analyzed": 19,
+      "control": "baseline, tactile stimulation, kinesthetic imagery and tactile imagery; randomized task order",
+      "measurement": "MEP amplitude normalized to baseline; background EMG",
+      "units": "percent change; correlation dimensionless",
+      "effect": {
+        "FDS_kMI_vs_TI_W": 27,
+        "FDS_TI_vs_baseline_W": 29,
+        "FDS_kMI_TI_spearman": 0.75,
+        "FDI_kMI_TI_spearman": 0.7,
+        "tactile_stimulation": "not significant",
+        "MEP_magnitude_percent": null
+      },
+      "uncertainty": {
+        "FDS_kMI_vs_TI_p": 0.014,
+        "FDS_TI_vs_baseline_p": 0.014,
+        "FDS_correlation_p": 0.0002,
+        "FDI_correlation_p": 0.001,
+        "ci": null
+      },
+      "confounders": [
+        "three participants excluded for inability to perform imagery, their kMI MEP decreased",
+        "attention shared across tasks",
+        "spinal contributions",
+        "baseline rose across session",
+        "residual strategy ambiguity"
+      ],
+      "finding": "Tactile imagery and motor imagery both increased MEP; different magnitudes do not establish individual-level strategy specificity. Dataset available on request, not public raw download."
+    },
+    {
+      "doi": "10.1186/s12984-024-01535-2",
+      "pmid": "39757218",
+      "date": "2025-01-06",
+      "citation": "Kim et al., Efficacy of brain-computer interface training with motor imagery-contingent feedback in improving upper limb function and neuroplasticity among persons with chronic stroke",
+      "url": "https://link.springer.com/article/10.1186/s12984-024-01535-2",
+      "access": "publisher HTML methods/results and PubMed abstract",
+      "type": "randomized_human_double_blind_pilot",
+      "species": "human",
+      "n": 27,
+      "n_analyzed": 25,
+      "control": "MI-independent BCI-FES feedback, 13 analyzed versus 12 contingent",
+      "measurement": "wrist extensor MRC score, active ROM, Fugl-Meyer, resting EEG",
+      "units": "MRC ordinal scale points",
+      "effect": {
+        "MRC_between_group_mean_difference": 0.52,
+        "AROM_within_contingent_p": 0.019,
+        "FMA_group_time_interaction": "not significant"
+      },
+      "uncertainty": {
+        "MRC_CI95": [
+          0.03,
+          1
+        ],
+        "MRC_p": 0.036,
+        "AROM_between_group_effect": null
+      },
+      "confounders": [
+        "small single-center pilot",
+        "two dropouts in contingent arm",
+        "external FES",
+        "severe chronic stroke",
+        "general functional transfer not shown"
+      ],
+      "finding": "Contingency causally supported for a narrow wrist strength outcome; broader FMA interaction null. CRIS KCT0009013; data available upon reasonable request."
+    },
+    {
+      "doi": "10.1016/j.bandc.2026.106428",
+      "pmid": "41966567",
+      "date": "2026-04-10",
+      "issue_date": "2026-06",
+      "citation": "Lim et al., The effect of motor imagery on corticospinal excitability and inhibition in healthy adults: a systematic review",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41966567/",
+      "access": "PubMed abstract",
+      "type": "systematic_review",
+      "species": "human",
+      "n": null,
+      "n_studies": 105,
+      "control": "rest or execution and other comparisons vary by study",
+      "measurement": "MEP, SICI, study-level direction counts",
+      "units": "study counts",
+      "effect": {
+        "MI_vs_rest_increased_CSE": [
+          63,
+          70
+        ],
+        "post_MI_facilitation": [
+          9,
+          16
+        ],
+        "execution_greater_than_MI": [
+          5,
+          6
+        ],
+        "SICI_reduced": [
+          5,
+          9
+        ]
+      },
+      "uncertainty": {
+        "pooled_effect": null,
+        "ci": null
+      },
+      "confounders": [
+        "vote count not pooled effect",
+        "overlap with primary evidence possible",
+        "task, expertise, imagined force, stimulation methodology heterogeneity",
+        "publication bias not independently assessed"
+      ],
+      "finding": "During-imagery modulation more consistently reported than post-imagery facilitation; no pooled retention magnitude available."
+    },
+    {
+      "doi": "10.1109/tac.2013.2261188",
+      "pmid": null,
+      "date": "2013",
+      "citation": "Nitinawarat, Atia, Veeravalli, Controlled sensing for multihypothesis testing",
+      "url": "https://experts.illinois.edu/en/publications/controlled-sensing-for-multihypothesis-testing/",
+      "access": "university bibliographic abstract",
+      "type": "mathematical_prior",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "controlled observation hypothesis-test risk/error exponent",
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [],
+      "finding": "Established controlled sensing and randomized observation design literature; this round does not claim priority."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.3389/fnhum.2021.637401",
+      "type": "randomized_human",
+      "finding": "Real versus false MEP-contingent feedback improved timing performance relative to sham; no proof of single-pathway specificity or long-term retention."
+    },
+    {
+      "doi": "10.1109/tnsre.2012.2194309",
+      "type": "controlled_human_pre_post",
+      "finding": "Independent evoked endpoint changed despite imperfect intention detection; spinal stretch reflex null does not exclude every spinal contribution."
+    },
+    {
+      "doi": "10.1038/s41598-024-64665-6",
+      "type": "controlled_human_within_subject_random_order",
+      "finding": "Tactile imagery and motor imagery both increased MEP; different magnitudes do not establish individual-level strategy specificity. Dataset available on request, not public raw download."
+    },
+    {
+      "doi": "10.1186/s12984-024-01535-2",
+      "type": "randomized_human_double_blind_pilot",
+      "finding": "Contingency causally supported for a narrow wrist strength outcome; broader FMA interaction null. CRIS KCT0009013; data available upon reasonable request."
+    },
+    {
+      "doi": "10.1016/j.bandc.2026.106428",
+      "type": "systematic_review",
+      "finding": "During-imagery modulation more consistently reported than post-imagery facilitation; no pooled retention magnitude available."
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "pmid": "39780508",
+      "reason": "seen"
+    },
+    {
+      "pmid": "41961852",
+      "reason": "seen"
+    },
+    {
+      "pmid": "29582150",
+      "reason": "seen"
+    },
+    {
+      "pmid": "38479461",
+      "reason": "seen"
+    },
+    {
+      "pmid": "41391628",
+      "reason": "seen"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed excerpts",
+      "Frontiers HTML",
+      "Nature HTML",
+      "Springer HTML",
+      "OpenAlex",
+      "University of Illinois research portal"
+    ],
+    "raw_waveforms": false,
+    "raw_download_attempted": false,
+    "reason": "Focused on evoked response specificity and mathematical observation design. Morozova and Kim participant data are available on request; no request sent. Previous raw EEG benchmark unresolved; no claim of new DNS test."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_strategy"
+      },
+      {
+        "id": "cortex",
+        "type": "latent_cortical_state"
+      },
+      {
+        "id": "spinal",
+        "type": "latent_spinal_state"
+      },
+      {
+        "id": "arousal",
+        "type": "disturbance"
+      },
+      {
+        "id": "emg",
+        "type": "measurement_and_nuisance"
+      },
+      {
+        "id": "mep",
+        "type": "evoked_proxy"
+      },
+      {
+        "id": "eeg",
+        "type": "passive_proxy"
+      },
+      {
+        "id": "C",
+        "type": "abstract_random_readout_context"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "behavior",
+        "type": "functional_outcome"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "cortex",
+        "sign": "context_dependent",
+        "evidence": [
+          "10.1016/j.bandc.2026.106428"
+        ],
+        "condition": "imagery task"
+      },
+      {
+        "from": "u",
+        "to": "spinal",
+        "sign": "unknown",
+        "evidence": [
+          "10.1038/s41598-024-64665-6"
+        ],
+        "condition": "possible mediation, not isolated"
+      },
+      {
+        "from": "cortex",
+        "to": "mep",
+        "sign": "positive_local",
+        "evidence": [
+          "10.3389/fnhum.2021.637401"
+        ],
+        "condition": "evoked motor response proxy"
+      },
+      {
+        "from": "spinal",
+        "to": "mep",
+        "sign": "positive_local",
+        "evidence": [
+          "10.1038/s41598-024-64665-6"
+        ],
+        "condition": "potential contribution"
+      },
+      {
+        "from": "arousal",
+        "to": "cortex",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesized shared confounding"
+      },
+      {
+        "from": "cortex",
+        "to": "eeg",
+        "sign": "mixed",
+        "evidence": [
+          "10.1109/tnsre.2012.2194309"
+        ],
+        "condition": "MRCP proxy"
+      },
+      {
+        "from": "emg",
+        "to": "eeg",
+        "sign": "mixed",
+        "evidence": [],
+        "condition": "measurement mixing model; prior BKM"
+      },
+      {
+        "from": "v",
+        "to": "behavior",
+        "sign": "positive_local",
+        "evidence": [
+          "10.1186/s12984-024-01535-2"
+        ],
+        "condition": "contingent supervised FES package, wrist strength only"
+      },
+      {
+        "from": "C",
+        "to": "mep",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "abstract assay context, not a proposed physical stimulation protocol"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(cortical excitability, spinal excitability, muscle state, learning state)",
+    "measurement": "y=H_C(x)+epsilon; y may include EEG and MEP/EMG proxies; C is abstract readout selection",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unknown physiology; u=voluntary imagery, v=external feedback, w=attention/arousal/noise",
+    "identification": "No physiological parameters fit. Readout selection model is separate discrete hypothesis test."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0150",
+    "type": "conditional_minimax_derivation_known_tools",
+    "prior": "https://experts.illinois.edu/en/publications/controlled-sensing-for-multihypothesis-testing/",
+    "assumptions": [
+      "Fresh fair binary readout context C each step; recorded by assessor. Target output Z is iid Bernoulli(t) independent of context.",
+      "Nuisance chooses one of two abstract states S. Conditional on C,S and past, Pr(Z=1)=a when S=C and b otherwise, 0<=b<a<=1.",
+      "For every past history, Pr(S=C|past) lies in [1-rho,rho], rho in [1/2,1]; admissible class includes symmetric iid policies with arbitrary match probability in that interval. Target t >= (a+b)/2. Conditional bound is essential; no physical estimate.",
+      "Same number of readouts; no physiological cost equality claimed."
+    ],
+    "derivation": [
+      "q_minus=b+(a-b)(1-rho), q=b+(a-b)rho. The nuisance conditional success probability lies between these bounds by total probability.",
+      "If t>q, monotone count reward r(K) has worst null expectation at iid Bernoulli(q): backward induction over remaining steps, with monotone continuation value, maximizes at q. Equivalent stochastic coupling.",
+      "The symmetric iid nuisance with match probability rho gives Z iid Bernoulli(q) independent of recorded C, so Neyman-Pearson for simple binomial t vs q upper-bounds any context-aware gate. Randomized upper-tail test achieves this bound for whole nuisance family.",
+      "If q_minus<=t<=q, symmetric iid nuisance chooses match probability (t-b)/(a-b); the full joint (C,Z) path law equals target, so no gate can exceed alpha power at worst-case FPR alpha. Constant randomized gate attains alpha.",
+      "For t=.8,a=.95,b=.05, rho*=(t-b)/(a-b)=5/6. For fixed known context (rho=1), indistinguishability remains. One-step max positive reward gap is max(0,t-q) for t>=midpoint."
+    ],
+    "falsification": [
+      "Mathematical: an admissible policy exceeding the computed FPR, or a gate beating simple-hypothesis NP power, disproves the stated result.",
+      "Empirical: independent labelled nuisance blocks violate the conditional bound or target is not iid/context-invariant; then guarantee is inapplicable.",
+      "A common nuisance that simultaneously matches both readouts invalidates two-state model. Private selection alone adds no information if full underlying data distributions already identical."
+    ],
+    "calculation": {
+      "language": "JavaScript",
+      "method": "binomial distribution convolution, randomized NP tail allocation and adversarial backward dynamic programming",
+      "code": "function bin(n,p){let d=[1];for(let i=0;i<n;i++){let e=Array(i+2).fill(0);for(let k=0;k<d.length;k++){e[k]+=d[k]*(1-p);e[k+1]+=d[k]*p}d=e}return d}\nfunction calc(n,rho,a=.95,b=.05,t=.8,alpha=.05){let lo=b+(a-b)*(1-rho),q=b+(a-b)*rho;const d=bin(n,q),p=bin(n,t);let r=Array(n+1).fill(alpha);if(t>q+1e-12){r.fill(0);let budget=alpha;for(let k=n;k>=0;k--){r[k]=Math.min(1,Math.max(0,budget/d[k]));budget-=r[k]*d[k]}}let v=r.slice(),updates=0;for(let i=n-1;i>=0;i--){let z=[];for(let k=0;k<=i;k++){z[k]=Math.max((1-lo)*v[k]+lo*v[k+1],(1-q)*v[k]+q*v[k+1]);updates++}v=z}return {n,rho,q,lo,power:p.reduce((s,x,k)=>s+x*r[k],0),worst_fpr:v[0],iid_fpr:d.reduce((s,x,k)=>s+x*r[k],0),updates}}\nfunction run(){let rows=[];for(let rho of [.5,.6,.7,.75,.8,5/6,.9,1])for(let n of [1,8,16,32,64])rows.push(calc(n,rho));return {rows,max_fpr_error:Math.max(...rows.map(x=>Math.abs(x.worst_fpr-.05))),dp_updates:rows.reduce((s,x)=>s+x.updates,0)}}\nconsole.log(JSON.stringify(run()));",
+      "executed": true,
+      "results": {
+        "rows": [
+          {
+            "n": 1,
+            "rho": 0.5,
+            "q": 0.49999999999999994,
+            "lo": 0.49999999999999994,
+            "power": 0.08000000000000002,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.5,
+            "q": 0.49999999999999994,
+            "lo": 0.49999999999999994,
+            "power": 0.5431623680000002,
+            "worst_fpr": 0.049999999999999996,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.5,
+            "q": 0.49999999999999994,
+            "lo": 0.49999999999999994,
+            "power": 0.8191306651349813,
+            "worst_fpr": 0.049999999999999996,
+            "iid_fpr": 0.05000000000000001,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.5,
+            "q": 0.49999999999999994,
+            "lo": 0.49999999999999994,
+            "power": 0.9791525259748854,
+            "worst_fpr": 0.04999999999999999,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.5,
+            "q": 0.49999999999999994,
+            "lo": 0.49999999999999994,
+            "power": 0.9998550817489688,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.6,
+            "q": 0.59,
+            "lo": 0.41,
+            "power": 0.06779661016949154,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.6,
+            "q": 0.59,
+            "lo": 0.41,
+            "power": 0.3129482961887631,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.6,
+            "q": 0.59,
+            "lo": 0.41,
+            "power": 0.5639644537621048,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.6,
+            "q": 0.59,
+            "lo": 0.41,
+            "power": 0.833019478399013,
+            "worst_fpr": 0.05000000000000002,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.6,
+            "q": 0.59,
+            "lo": 0.41,
+            "power": 0.981090221581472,
+            "worst_fpr": 0.05000000000000002,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.7,
+            "q": 0.6799999999999999,
+            "lo": 0.32,
+            "power": 0.05882352941176472,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05000000000000001,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.7,
+            "q": 0.6799999999999999,
+            "lo": 0.32,
+            "power": 0.17612365366418598,
+            "worst_fpr": 0.049999999999999996,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.7,
+            "q": 0.6799999999999999,
+            "lo": 0.32,
+            "power": 0.26302886122514185,
+            "worst_fpr": 0.04999999999999999,
+            "iid_fpr": 0.05,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.7,
+            "q": 0.6799999999999999,
+            "lo": 0.32,
+            "power": 0.43843301346495567,
+            "worst_fpr": 0.049999999999999975,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.7,
+            "q": 0.6799999999999999,
+            "lo": 0.32,
+            "power": 0.7047001749783405,
+            "worst_fpr": 0.04999999999999996,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.75,
+            "q": 0.725,
+            "lo": 0.27499999999999997,
+            "power": 0.055172413793103454,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.75,
+            "q": 0.725,
+            "lo": 0.27499999999999997,
+            "power": 0.10989700268592634,
+            "worst_fpr": 0.04999999999999999,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.75,
+            "q": 0.725,
+            "lo": 0.27499999999999997,
+            "power": 0.15923137963559164,
+            "worst_fpr": 0.049999999999999996,
+            "iid_fpr": 0.05,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.75,
+            "q": 0.725,
+            "lo": 0.27499999999999997,
+            "power": 0.24116450142957382,
+            "worst_fpr": 0.049999999999999975,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.75,
+            "q": 0.725,
+            "lo": 0.27499999999999997,
+            "power": 0.3914792670071916,
+            "worst_fpr": 0.04999999999999999,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.8,
+            "q": 0.77,
+            "lo": 0.22999999999999993,
+            "power": 0.05194805194805196,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05000000000000001,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.8,
+            "q": 0.77,
+            "lo": 0.22999999999999993,
+            "power": 0.06788348013550534,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.8,
+            "q": 0.77,
+            "lo": 0.22999999999999993,
+            "power": 0.08172597231564789,
+            "worst_fpr": 0.050000000000000024,
+            "iid_fpr": 0.05,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.8,
+            "q": 0.77,
+            "lo": 0.22999999999999993,
+            "power": 0.10375299444015636,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.8,
+            "q": 0.77,
+            "lo": 0.22999999999999993,
+            "power": 0.13874353513281823,
+            "worst_fpr": 0.050000000000000024,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.8333333333333334,
+            "q": 0.8,
+            "lo": 0.19999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.8333333333333334,
+            "q": 0.8,
+            "lo": 0.19999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.8333333333333334,
+            "q": 0.8,
+            "lo": 0.19999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.8333333333333334,
+            "q": 0.8,
+            "lo": 0.19999999999999996,
+            "power": 0.04999999999999999,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.04999999999999999,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.8333333333333334,
+            "q": 0.8,
+            "lo": 0.19999999999999996,
+            "power": 0.04999999999999998,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.04999999999999998,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 0.9,
+            "q": 0.86,
+            "lo": 0.13999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 0.9,
+            "q": 0.86,
+            "lo": 0.13999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 0.9,
+            "q": 0.86,
+            "lo": 0.13999999999999996,
+            "power": 0.05,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.049999999999999996,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 0.9,
+            "q": 0.86,
+            "lo": 0.13999999999999996,
+            "power": 0.04999999999999999,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.049999999999999996,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 0.9,
+            "q": 0.86,
+            "lo": 0.13999999999999996,
+            "power": 0.04999999999999998,
+            "worst_fpr": 0.05000000000000001,
+            "iid_fpr": 0.049999999999999996,
+            "updates": 2080
+          },
+          {
+            "n": 1,
+            "rho": 1,
+            "q": 0.95,
+            "lo": 0.05,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 1
+          },
+          {
+            "n": 8,
+            "rho": 1,
+            "q": 0.95,
+            "lo": 0.05,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 36
+          },
+          {
+            "n": 16,
+            "rho": 1,
+            "q": 0.95,
+            "lo": 0.05,
+            "power": 0.05,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.04999999999999999,
+            "updates": 136
+          },
+          {
+            "n": 32,
+            "rho": 1,
+            "q": 0.95,
+            "lo": 0.05,
+            "power": 0.04999999999999999,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 528
+          },
+          {
+            "n": 64,
+            "rho": 1,
+            "q": 0.95,
+            "lo": 0.05,
+            "power": 0.04999999999999998,
+            "worst_fpr": 0.05,
+            "iid_fpr": 0.05,
+            "updates": 2080
+          }
+        ],
+        "max_fpr_error": 4.163336342344337e-17,
+        "dp_updates": 22248
+      },
+      "parameters": {
+        "a": 0.95,
+        "b": 0.05,
+        "t": 0.8,
+        "alpha": 0.05
+      },
+      "comparison": "same n and nominal worst-case FPR; hidden vs partially or fully revealed context; no real data; no hardware resource benchmark"
+    },
+    "novelty": "Known stochastic domination, Neyman-Pearson and controlled sensing tools; BKM-specific model synthesis, not claimed novel theorem."
+  },
+  "control_axes": {
+    "measurement": "independent evoked MEP proxy reported; non-specific",
+    "modulation": "motor and tactile imagery associated with MEP modulation",
+    "causal_effect": "randomized feedback contingency affects selected outcomes, not direct arbitrary neural control",
+    "selective_control": "unproven; MEP shared across imagery strategies",
+    "bidirectional_control": "not newly tested",
+    "retention_without_feedback": "review direction counts not evidence of durable trained control; no new direct retention test",
+    "generalization": "limited; Kim FMA interaction null; new assay untested in participants"
+  },
+  "red_team": [
+    "Niazi pre/post and external stimulation do not isolate volition.",
+    "Morozova excluded three negative responders, and both strategies recruit overlapping mechanisms; selection, shared attention and spinal pathways remain.",
+    "Kim pilot small, dropouts, ordinal endpoint, broader function null. FES is supervised intervention, not self-experiment.",
+    "Systematic review vote counts and primary studies may overlap; do not aggregate as independent replications.",
+    "A conditional nuisance bound is stronger than marginal calibration and generally cannot be certified from finite observed histories without structure.",
+    "Randomized readout is not randomized biological causation. Side-channel leakage, common latent causes, time-varying target, and broad alternative classes may remove benefit.",
+    "No energy, latency, raw signal, participant-out validation or publication-bias quantification. No clinical recommendations."
+  ],
+  "negative_null_findings": [
+    "At rho>=5/6 in the chosen model, all histories can be mimicked and power is limited to 5%.",
+    "At rho=.8, 64 observations yield only about 13.87% power at 5% worst FPR.",
+    "Tactile imagery elevates MEP despite absence of intended movement; MEP alone insufficient to identify motor imagery.",
+    "Kim broader FMA group-by-time interaction not significant.",
+    "No new verified biological access expansion, no raw data benchmark."
+  ],
+  "next_frontier": "F08h",
+  "next_question": "Can paired, independently labelled motor vs tactile imagery and rest observations establish an out-of-participant positive separation margin for a frozen multichannel assay, and estimate a uniform conditional mimic bound q under combined nuisance strategies? Compare same-count passive and privately selected readouts, include EMG/attention controls and resource cost. Preserve F08b raw-data question.",
+  "decisions": [
+    "Chose binary symmetric context and parameters illustratively; not inferred physiology.",
+    "Changed evidence domain from passive EEG to evoked motor endpoint and contingency trial. Chose analytical comparison over another synthetic filter benchmark.",
+    "No actual stimulation, no personal data, no clinical instructions."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_path": "BKM/runs/20261210T081121Z-BKM-149.json",
+    "checkpoint": "BKM/checkpoint.json"
+  }
+}
