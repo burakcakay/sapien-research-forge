@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-141",
-  "last_path": "BKM/runs/20261210T001121Z-BKM-141.json",
-  "last_commit": "d62b41fa5c4cb62b85194a8ab78e9f121904b44b",
+  "last_run": "BKM-142",
+  "last_path": "BKM/runs/20261210T011121Z-BKM-142.json",
+  "last_commit": "578b18d2b773cbe6fe3b3eb2ecc1cc5896856e75",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -612,9 +612,12 @@
     "10.7554/eLife.84045",
     "10.7554/eLife.84822",
     "10.7554/eLife.90912",
-    "10.7554/elife.78717"
+    "10.7554/elife.78717",
+    "10.1016/s1388-2457(03)00093-2",
+    "10.1016/j.clinph.2019.03.028",
+    "10.1016/j.neuroimage.2017.06.030"
   ],
-  "next_frontier": "F07z",
+  "next_frontier": "F08a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -893,7 +896,8 @@
     "F07w M0140: four corners plus two orthogonal edge midpoints are rank-minimal for pure quadratic curvature; joint coefficient l_inf error <=2epsilon and global minimax lower bound via ±epsilon(2s²−1). Center-only misses opposite curvature. Conditional deterministic bounded errors, not stochastic or physical cost claim; raw data unavailable. Need independently calibrated residual/drift and source-separated known-input tests.",
     "Blanco/Tou/Bindra: channel and task dependence, spurious alpha in CNN, nonuniversal reconstruction-to-downstream utility; no independent intervention replication. Zenodo inaccessible, direct DNS failed.",
     "F07x M0141: source-separated EEGdenoiseNet row-holdout real preprocessed waveform audit, 256 train/128 cal/256 test. Per-bin LS at 0dB improves MSE 1 -> .2892, but 10Hz signed paired error .016665 -> .018495, 2Hz target gain .39536; frozen 0dB null threshold yields 152/256 false positives at -5dB 2Hz vs 5/256 at 0dB. Scalar gain .5; method-specific recalibrated thresholds cancel gain and do not fix detection. Exact even/odd signed pair identity; real human control not established. Need cross-artifact, subject/session provenance, phase and physical cost.",
-    "F07y M0142: row-held-out real EEG/EOG/EMG waveform audit. Same 256 training pairs EOG-only vs pooled; EMG MSE .7642->.2737 but 30Hz gain .9792->.4303, quadrature error .08214->.20165. EOG-calibrated 30Hz null decisions identical all gains: EOG 0/256, EMG 233/256, mixed 213/256. Fixed nonzero gain + own quantile threshold invariance exact. Four phases only; subject/session independence unverified. Need artifact-aware threshold/abstention or independent reference and coverage/utility validation."
+    "F07y M0142: row-held-out real EEG/EOG/EMG waveform audit. Same 256 training pairs EOG-only vs pooled; EMG MSE .7642->.2737 but 30Hz gain .9792->.4303, quadrature error .08214->.20165. EOG-calibrated 30Hz null decisions identical all gains: EOG 0/256, EMG 233/256, mixed 213/256. Fixed nonzero gain + own quantile threshold invariance exact. Four phases only; subject/session independence unverified. Need artifact-aware threshold/abstention or independent reference and coverage/utility validation.",
+    "F07z M0143: target-blind adaptive complex error disk, marginal calibration not conditional or shift-proof; row-holdout benchmark archived; matched-coverage independent physical reference needed."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1488,299 +1492,17 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "12948787",
+    "31003116",
+    "28645840"
   ],
-  "next_question": "Can independently calibrated artifact-type-aware abstention or reference-assisted subtraction reduce 30 Hz false detections while preserving signed complex target amplitude and acceptable coverage, with fixed calibration and equal training pairs, including shift from known to mixed artifact?",
+  "next_question": "At matched coverage, can independent physical EOG/EMG reference channels or group-calibrated error bounds outperform target-blind single-channel gating on subject-held-out simultaneous recordings, rather than synthetic mixtures?",
   "last_delta": {
     "new_dois": 3,
-    "new_pmids": 2,
-    "distinct_reports": 3,
-    "independent_intervention_replications": 0,
-    "mathematical_id": "BKM-M0142",
-    "raw_human_analysis": false,
-    "preprocessed_human_waveform_analysis": true,
-    "synthetic_injection": true,
-    "results": {
-      "n": {
-        "train": 256,
-        "cal": 128,
-        "test": 256
-      },
-      "target_hz": [
-        2,
-        10,
-        30
-      ],
-      "methods": {
-        "raw": {
-          "EOG": {
-            "mse": 1,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.3433827481887858,
-                "quadrature_max_error": 0.539093666349191,
-                "threshold": 0.6932557805895383,
-                "gain": 1
-              },
-              {
-                "hz": 10,
-                "null_count": 6,
-                "paired_max_error": 0.01666467143272474,
-                "quadrature_max_error": 0.027813998683769,
-                "threshold": 0.07597328341040938,
-                "gain": 1
-              },
-              {
-                "hz": 30,
-                "null_count": 0,
-                "paired_max_error": 0.0029672438156255728,
-                "quadrature_max_error": 0.005629922510491759,
-                "threshold": 0.025050478451901274,
-                "gain": 1
-              }
-            ]
-          },
-          "EMG": {
-            "mse": 1,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.08005246820039616,
-                "quadrature_max_error": 0.12799948618110046,
-                "threshold": 0.6932557805895383,
-                "gain": 1
-              },
-              {
-                "hz": 10,
-                "null_count": 78,
-                "paired_max_error": 0.03989685786351614,
-                "quadrature_max_error": 0.06496378929147391,
-                "threshold": 0.07597328341040938,
-                "gain": 1
-              },
-              {
-                "hz": 30,
-                "null_count": 233,
-                "paired_max_error": 0.04791410509140691,
-                "quadrature_max_error": 0.0781162802512382,
-                "threshold": 0.025050478451901274,
-                "gain": 1
-              }
-            ]
-          },
-          "mixed": {
-            "mse": 1,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.24916158766238808,
-                "quadrature_max_error": 0.39193943420354976,
-                "threshold": 0.6932557805895383,
-                "gain": 1
-              },
-              {
-                "hz": 10,
-                "null_count": 50,
-                "paired_max_error": 0.030731428107706064,
-                "quadrature_max_error": 0.050527590674547374,
-                "threshold": 0.07597328341040938,
-                "gain": 1
-              },
-              {
-                "hz": 30,
-                "null_count": 213,
-                "paired_max_error": 0.03401005764703448,
-                "quadrature_max_error": 0.055443291680612836,
-                "threshold": 0.025050478451901274,
-                "gain": 1
-              }
-            ]
-          }
-        },
-        "EOG_fit": {
-          "EOG": {
-            "mse": 0.28921684452395946,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.31715161483738796,
-                "quadrature_max_error": 0.3844400842611623,
-                "threshold": 0.2740825934014508,
-                "gain": 0.3953556552653243
-              },
-              {
-                "hz": 10,
-                "null_count": 6,
-                "paired_max_error": 0.018495186694315855,
-                "quadrature_max_error": 0.029389970540415238,
-                "threshold": 0.0754824506735983,
-                "gain": 0.9935394033958018
-              },
-              {
-                "hz": 30,
-                "null_count": 0,
-                "paired_max_error": 0.009151254413348705,
-                "quadrature_max_error": 0.011494993314599168,
-                "threshold": 0.024528945317931247,
-                "gain": 0.9791807116590044
-              }
-            ]
-          },
-          "EMG": {
-            "mse": 0.7642014591703158,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.21304249944137685,
-                "quadrature_max_error": 0.22819826755892553,
-                "threshold": 0.2740825934014508,
-                "gain": 0.3953556552653243
-              },
-              {
-                "hz": 10,
-                "null_count": 78,
-                "paired_max_error": 0.041577279340344386,
-                "quadrature_max_error": 0.06629035885439782,
-                "threshold": 0.0754824506735983,
-                "gain": 0.9935394033958018
-              },
-              {
-                "hz": 30,
-                "null_count": 233,
-                "paired_max_error": 0.05316235402420679,
-                "quadrature_max_error": 0.08214208710572124,
-                "threshold": 0.024528945317931247,
-                "gain": 0.9791807116590044
-              }
-            ]
-          },
-          "mixed": {
-            "mse": 0.5303174160215746,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.27990074617761473,
-                "quadrature_max_error": 0.32753830618000057,
-                "threshold": 0.2740825934014508,
-                "gain": 0.3953556552653243
-              },
-              {
-                "hz": 10,
-                "null_count": 50,
-                "paired_max_error": 0.032471063728890734,
-                "quadrature_max_error": 0.051951025947461905,
-                "threshold": 0.0754824506735983,
-                "gain": 0.9935394033958018
-              },
-              {
-                "hz": 30,
-                "null_count": 213,
-                "paired_max_error": 0.03954777895268566,
-                "quadrature_max_error": 0.05999891058433444,
-                "threshold": 0.024528945317931247,
-                "gain": 0.9791807116590044
-              }
-            ]
-          }
-        },
-        "pooled_fit": {
-          "EOG": {
-            "mse": 0.3842154550707832,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.3210646332569525,
-                "quadrature_max_error": 0.40610459896803247,
-                "threshold": 0.3366125794482478,
-                "gain": 0.4855532241822716
-              },
-              {
-                "hz": 10,
-                "null_count": 6,
-                "paired_max_error": 0.02445221525991509,
-                "quadrature_max_error": 0.034679409932040814,
-                "threshold": 0.07388513832364645,
-                "gain": 0.9725147447493783
-              },
-              {
-                "hz": 30,
-                "null_count": 0,
-                "paired_max_error": 0.1721881032047014,
-                "quadrature_max_error": 0.1730987162459098,
-                "threshold": 0.01077911139396311,
-                "gain": 0.430295629469105
-              }
-            ]
-          },
-          "EMG": {
-            "mse": 0.2737393450752762,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.19320376678376966,
-                "quadrature_max_error": 0.2122726958499978,
-                "threshold": 0.3366125794482478,
-                "gain": 0.4855532241822716
-              },
-              {
-                "hz": 10,
-                "null_count": 78,
-                "paired_max_error": 0.04704585911662613,
-                "quadrature_max_error": 0.07070101590720793,
-                "threshold": 0.07388513832364645,
-                "gain": 0.9725147447493783
-              },
-              {
-                "hz": 30,
-                "null_count": 233,
-                "paired_max_error": 0.19152854117002432,
-                "quadrature_max_error": 0.20165098419300725,
-                "threshold": 0.01077911139396311,
-                "gain": 0.430295629469105
-              }
-            ]
-          },
-          "mixed": {
-            "mse": 0.32981242186457693,
-            "targets": [
-              {
-                "hz": 2,
-                "null_count": 0,
-                "paired_max_error": 0.27531524497716475,
-                "quadrature_max_error": 0.3356558335020946,
-                "threshold": 0.3366125794482478,
-                "gain": 0.4855532241822716
-              },
-              {
-                "hz": 10,
-                "null_count": 50,
-                "paired_max_error": 0.03813234353713615,
-                "quadrature_max_error": 0.05669895081767356,
-                "threshold": 0.07388513832364645,
-                "gain": 0.9725147447493783
-              },
-              {
-                "hz": 30,
-                "null_count": 213,
-                "paired_max_error": 0.18554569032277976,
-                "quadrature_max_error": 0.19269523165660063,
-                "threshold": 0.01077911139396311,
-                "gain": 0.430295629469105
-              }
-            ]
-          }
-        }
-      }
-    }
+    "new_pmids": 3,
+    "math": "BKM-M0143",
+    "computed": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
