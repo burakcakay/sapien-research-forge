@@ -1,0 +1,386 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-154",
+  "scheduled_slot_utc": "2026-12-10T13:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-153",
+    "last_commit": "de281463b511a8b156d5f6e43ea5b4c36befc822",
+    "last_path": "BKM/runs/20261210T121121Z-BKM-153.json",
+    "checkpoint_blob": "ba8276cc9331e7548a5e07e775e22bd69649fbbc"
+  },
+  "frontier": "F08l",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.1523/eneuro.0438-22.2023",
+      "pmid": "36781230",
+      "date": "2023-02-27",
+      "citation": "Torell et al., Assistive Loading Promotes Goal-Directed Tuning of Stretch Reflex Gains",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36781230/",
+      "methods_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9972504/",
+      "data_url": "https://doi.org/10.17632/hnfp5yrght.1",
+      "access": "indexed full-text methods/discussion, PubMed and dataset metadata; raw unavailable",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 16,
+      "comparator": "factorial load, direction, delay and distance, matched physical perturbation",
+      "measurement": "surface EMG z-normalized, SLR 25–50 ms and LLR 76–100 ms",
+      "units": "z score",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Direction-dependent responses, enhanced with unloading and longer preparatory delay (250 versus 750 ms); preloaded muscle SLR saturation limits modulation. Fusimotor mediation inferred, not directly recorded.",
+      "confounders": [
+        "background activation",
+        "muscle and direction",
+        "normalization",
+        "possible multiple pathways"
+      ],
+      "independence": "shared investigators with S2; sample overlap not verified"
+    },
+    {
+      "id": "S2",
+      "doi": "10.1152/jn.00748.2016",
+      "pmid": "28835530",
+      "date": "2017-08-23",
+      "citation": "Franklin, Wolpert and Franklin, Rapid visuomotor feedback gains are tuned to the task dynamics",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5672538/",
+      "access": "indexed full-text methods/discussion and PubMed abstract",
+      "type": "controlled_human_within_subject_three_experiments",
+      "species": "human",
+      "n": null,
+      "n_by_experiment": [
+        8,
+        10,
+        null
+      ],
+      "comparator": "constant versus viscous/unstable loads, direction-specific resistance and visual probe controls",
+      "measurement": "lateral force response to visual discrepancy",
+      "units": "N",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "No clear gain scaling over more than fourfold constant load range; feedback responses changed with lateral resistance/stability and could be direction-dependent. Independence from predictive motor memory unresolved.",
+      "confounders": [
+        "adaptation history",
+        "co-contraction",
+        "attention",
+        "direction-specific mechanics"
+      ],
+      "independence": "distinct publication; cohort overlap with S1 not established"
+    },
+    {
+      "id": "S3",
+      "doi": "10.1152/jn.00197.2023",
+      "pmid": "37584102",
+      "date": "2023-08-16",
+      "citation": "Visser, Medendorp and Selen, Muscular reflex gains reflect changes of mind in reaching",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37584102/",
+      "methods_url": "https://journals.physiology.org/doi/full/10.1152/jn.00197.2023",
+      "data_url": "https://doi.org/10.34973/73bz-m140",
+      "access": "indexed full-text methods/results and abstract; direct publisher open blocked",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 14,
+      "comparator": "coherence, viewing duration, target direction, change-of-mind versus non-change trials",
+      "measurement": "baseline-normalized EMG; R1 25–45, R2 45–75, R3 75–105 ms",
+      "units": "normalized log EMG for model; ms epochs",
+      "effect_size": null,
+      "uncertainty": {
+        "R1_most_contrasts": "p>0.05",
+        "R2_preferred_pectoralis_viewing_duration": "t(12.6)=3.0, reported p=.005"
+      },
+      "finding": "Decision evidence covaried with reflex gain mainly in later epochs; at matched model-derived decision evidence, gain lower in change-of-mind trials. R1 mostly null. Does not establish conscious online gain command.",
+      "confounders": [
+        "model-derived decision variable",
+        "post-hoc change-of-mind classification",
+        "voluntary overlap in later epoch",
+        "fatigue"
+      ]
+    },
+    {
+      "id": "S4",
+      "doi": "10.1113/jphysiol.1986.sp016066",
+      "pmid": "3746703",
+      "date": "1986-05",
+      "citation": "Matthews, Observations on the automatic compensation of reflex gain on varying the pre-existing level of motor discharge in man",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3746703/",
+      "access": "abstract; scanned full-text quantitative extraction not performed",
+      "type": "controlled_human_physiology",
+      "species": "human",
+      "n": null,
+      "comparator": "different pre-existing activation, agonist versus antagonist stimulation",
+      "measurement": "evoked EMG and reflex force",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Reflex response increased with pre-existing activity; recruitment and modulation of motoneuron pool could account for automatic gain compensation without a new independent control command.",
+      "confounders": [
+        "baseline force",
+        "motor unit recruitment",
+        "measurement scaling"
+      ],
+      "role": "negative mechanistic alternative"
+    }
+  ],
+  "new_evidence": [
+    {
+      "source_id": "S1",
+      "evidence_class": "controlled_human_within_subject",
+      "claim": "Direction-dependent responses, enhanced with unloading and longer preparatory delay (250 versus 750 ms); preloaded muscle SLR saturation limits modulation. Fusimotor mediation inferred, not directly recorded."
+    },
+    {
+      "source_id": "S2",
+      "evidence_class": "controlled_human_within_subject_three_experiments",
+      "claim": "No clear gain scaling over more than fourfold constant load range; feedback responses changed with lateral resistance/stability and could be direction-dependent. Independence from predictive motor memory unresolved."
+    },
+    {
+      "source_id": "S3",
+      "evidence_class": "controlled_human_within_subject",
+      "claim": "Decision evidence covaried with reflex gain mainly in later epochs; at matched model-derived decision evidence, gain lower in change-of-mind trials. R1 mostly null. Does not establish conscious online gain command."
+    },
+    {
+      "source_id": "S4",
+      "evidence_class": "controlled_human_physiology",
+      "claim": "Reflex response increased with pre-existing activity; recruitment and modulation of motoneuron pool could account for automatic gain compensation without a new independent control command."
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "doi": "10.1126/sciadv.abe0401",
+      "pmid": "33627426",
+      "reason": "already in checkpoint; useful direct spindle afferent evidence, not a new study",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7904268/"
+    }
+  ],
+  "data_access": {
+    "prior_dataset": "https://doi.org/10.5281/zenodo.4641292",
+    "attempt": "requests GET https://zenodo.org/records/4641292/files/EMG.mat?download=1",
+    "result": "DNS NameResolutionError; no bytes analyzed",
+    "metadata": "11 indexed subjects, subject 10 FCR missing; 2049 points/200 ms versus declared 1024 Hz inconsistent; inspect actual time vector before analysis",
+    "new_candidate": "https://doi.org/10.17632/hnfp5yrght.1",
+    "new_candidate_status": "metadata read; not downloaded",
+    "second_candidate": "https://doi.org/10.34973/73bz-m140",
+    "second_candidate_status": "publisher reports data/code; not downloaded",
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "eNeuro indexed text",
+      "APS indexed text",
+      "Mendeley Data",
+      "Zenodo",
+      "Cambridge repository metadata"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_task_cue"
+      },
+      {
+        "id": "s",
+        "type": "afferent_gain"
+      },
+      {
+        "id": "k",
+        "type": "effective_downstream_gain"
+      },
+      {
+        "id": "w",
+        "type": "perturbation"
+      },
+      {
+        "id": "b",
+        "type": "baseline_motor_activation"
+      },
+      {
+        "id": "x",
+        "type": "motor_state"
+      },
+      {
+        "id": "y",
+        "type": "EMG_or_force"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "context-dependent",
+        "evidence": "previous Papaioannou 2021; S1 indirect",
+        "conditions": "prepared reaching"
+      },
+      {
+        "from": "u",
+        "to": "k",
+        "sign": "unknown",
+        "evidence": "S2,S3 support composite gain not isolated k",
+        "conditions": "task adaptation"
+      },
+      {
+        "from": "b",
+        "to": "k",
+        "sign": "positive in studied range",
+        "evidence": "S4",
+        "conditions": "motor pool recruitment"
+      },
+      {
+        "from": "w",
+        "to": "s",
+        "sign": "positive local magnitude",
+        "evidence": "model",
+        "conditions": "linearized sensor"
+      },
+      {
+        "from": "s",
+        "to": "k",
+        "sign": "positive local cascade",
+        "evidence": "model",
+        "conditions": "scalar same channel"
+      },
+      {
+        "from": "k",
+        "to": "x",
+        "sign": "negative feedback convention",
+        "evidence": "model"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement-dependent",
+        "evidence": "S1-S4"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "context-dependent",
+        "evidence": "hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "state": "x scalar deviation; u selects context c; v external feedback; w bounded disturbance; s_c,k_c positive local gains",
+    "dynamics": "dx/dt = a_c*x + B_c*u - k_c*s_c*x + L_c*v + w; local incremental reflex readout for matched probe R_c=s_c*k_c; measured y=H(x)+epsilon; intermediate calibrated gain z_c=s_c+noise",
+    "limitations": "R assumes matched local probe, known readout scaling, no parallel paths; k combines downstream neural and effector gain, not pure conscious gain."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0155",
+    "type": "known scale-symmetry and interval arithmetic specialization; no novelty claim",
+    "priority_reference": "https://doi.org/10.1002/acs.3531 (indexed discussion of cascade differential gain ambiguity)",
+    "assumptions": [
+      "positive gains, two matched contexts",
+      "R_c=s_c*k_c, no unbounded direct path",
+      "independently calibrated measurement intervals R_c in [R_cL,R_cU], s_c in [s_cL,s_cU], strictly positive lower endpoints",
+      "rectangular feasible set for sharpness; bounds remain conservative with dependencies"
+    ],
+    "derivation": "For any lambda_c>0, (s_c,k_c)->(lambda_c*s_c,k_c/lambda_c) preserves R_c. Hence terminal response alone cannot identify which gain changed. Since k1/k0=R1*s0/(R0*s1), monotonicity gives sharp interval [R1L*s0L/(R0U*s1U), R1U*s0U/(R0L*s1L)]. Lower>1 certifies increase; upper<1 decrease. Endpoint combinations attain extrema for unconstrained rectangular intervals.",
+    "counterexample": {
+      "R": [
+        1,
+        1.5
+      ],
+      "sensor_only": {
+        "s": [
+          1,
+          1.5
+        ],
+        "k": [
+          1,
+          1
+        ]
+      },
+      "downstream_only": {
+        "s": [
+          1,
+          1
+        ],
+        "k": [
+          1,
+          1.5
+        ]
+      },
+      "opposite_downstream": {
+        "s": [
+          1,
+          2
+        ],
+        "k": [
+          1,
+          0.75
+        ]
+      }
+    },
+    "calibration_example": {
+      "R_ratio": 1.5,
+      "s_ratio_interval": [
+        0.8,
+        1.8
+      ],
+      "k_ratio_interval": [
+        0.8333333333333333,
+        1.875
+      ]
+    },
+    "calculation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "exhaustive uniform integer grid s,k=2..6; each of four observation errors -1..1; compare rational bounds by exact integer cross-products",
+      "code": "function audit(){\nlet n=0,naivePositive=0,naiveFalsePositive=0,certPositive=0,certNegative=0,certFalse=0,unresolved=0,signUnresolvedTruePositive=0;\nfor(let s0=2;s0<=6;s0++)for(let s1=2;s1<=6;s1++)for(let k0=2;k0<=6;k0++)for(let k1=2;k1<=6;k1++)\nfor(let a=-1;a<=1;a++)for(let b=-1;b<=1;b++)for(let c=-1;c<=1;c++)for(let d=-1;d<=1;d++){\nlet r0=s0*k0+a,r1=s1*k1+b,z0=s0+c,z1=s1+d;n++;\nif(r1>r0){naivePositive++;if(k1<=k0)naiveFalsePositive++;}\nlet loNum=(r1-1)*Math.max(1,z0-1),loDen=(r0+1)*(z1+1);\nlet hiNum=(r1+1)*(z0+1),hiDen=(r0-1)*Math.max(1,z1-1);\nif(loNum*k0>loDen*k1||hiNum*k0<hiDen*k1)certFalse++;\nif(loNum>loDen){certPositive++;if(k1<=k0)certFalse++;}\nelse if(hiNum<hiDen){certNegative++;if(k1>=k0)certFalse++;}\nelse{unresolved++;if(k1>k0)signUnresolvedTruePositive++;}\n}\nreturn {n,naivePositive,naiveFalsePositive,certPositive,certNegative,certFalse,unresolved,signUnresolvedTruePositive};\n}",
+      "result": {
+        "n": 50625,
+        "naivePositive": 24237,
+        "naiveFalsePositive": 8406,
+        "certPositive": 6922,
+        "certNegative": 6922,
+        "certFalse": 0,
+        "unresolved": 36781,
+        "signUnresolvedTruePositive": 13328
+      },
+      "interpretation": "synthetic grid not population distribution or real physiological benchmark; two-channel certificate abstains frequently; extra measurement cost not quantified"
+    },
+    "test": "Freeze calibration/units and contrast on training participants; hold out whole participants and load strata. Compare naive endpoint sign and interval certificate against independently validated intermediate and downstream probes, test coverage and abstention. Without independent downstream reference only model-fit and transport tests possible.",
+    "falsification": "A calibrated independent k ratio outside predicted interval, or failure of multiplicative response under matched stimulus, falsifies joint assumptions; no claim of consciousness from k alone."
+  },
+  "control_axes": {
+    "measurement": "yes composite reflex EMG/force; direct spindle evidence already archived",
+    "modulation": "context-specific motor gain modulation",
+    "causal_effect": "task/environment manipulations affect composite response; mediation not established",
+    "selective_control": "direction-specific response in S2; independent neural parameter control unproven",
+    "bidirectional_control": "relative directional gain modulation, not arbitrary bidirectional access",
+    "retention_without_feedback": "not established by this round",
+    "generalization": "not established to unseen participants or autonomic targets"
+  },
+  "red_team": [
+    "common arousal, co-contraction, load, motor unit recruitment may change s or k simultaneously",
+    "normalized EMG is not an absolute gain, parallel spinal and supraspinal pathways violate scalar factorization",
+    "decision variable is inferred, not randomized mediation",
+    "small repeated-measures cohorts; trials not independent participants",
+    "null results not equivalence; publication bias not quantified",
+    "independent calibration is an assumption, not measured",
+    "no clinical protocol or risky self-experiment; supervised research only"
+  ],
+  "negative_null_findings": [
+    "raw factorial EMG benchmark and negative-control transport falsification blocked by DNS",
+    "no newly verified selective or feedback-free lasting autonomic control",
+    "terminal gain cannot locate control layer even without noise",
+    "synthetic certificate leaves 36781 of 50625 cases unresolved; not an efficiency superiority claim",
+    "S1 loaded SLR saturation; S2 constant-load null; S3 mostly null early reflex; S4 automatic compensation"
+  ],
+  "next_frontier": "F08m",
+  "next_question": "Can synchronized calibrated afferent and effector measurements constrain the sensor/central/actuator gain factorization across held-out participants and load strata? If unavailable, use open factorial EMG to falsify transport of nuisance contrasts only, not to identify the hidden gain. Preserve F08b/F08j/F08l raw gaps.",
+  "decisions": [
+    "chose cascade model and synthetic integer grid; not physiological parameters",
+    "count four distinct new publications; cohort independence not certified, S1/S2 investigators overlap",
+    "no new raw data; retain prior frontier"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
