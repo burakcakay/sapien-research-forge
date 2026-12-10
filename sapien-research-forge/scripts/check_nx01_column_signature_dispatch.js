@@ -1,4 +1,5 @@
-/* NX-01 P3/G0, parent 522c04c6c5d47434f5c9086edb85c859a799459f; 2026-12-10. ANALYTIC_PROOF_CANDIDATE + FINITE PASS. Scope: suffix DAG with every cut root available; binary partial outputs. Exact backward column signature sets modulo global complement: S_d={canon(outputs)}, S_s={canon(pre_a(v)):v in S_{s+1},a in {0,1}}. Preimage commutes with complement including undefined, hence induction proves exact coverage and representative words check positive claims. Mixed column 0/1 yields all opposite pairs cost 2, same-sign pairs cost 3 iff an opposite root exists. This is exactly the prior pair/triple relation, not a new weighted-cycle theorem. Source-bound set recurrence and independent product recurrence, common potential and actual source-row upper witness, provide comparable prototype assurance, not formal. Exponential counterfamily: n roots each read a different suffix bit, 2^(n-1) complement classes, width O(n), depth n; capped dispatch falls back to bounded arity product. Cap is sum(W^2+W^3), charged W_s+1 per candidate; bounds wasted signature-generation coordinate work but not actual time/bytes/edge extraction. Signature edge emission O(D_cut*n^2), signature generation O(sum W_s D_{s+1}), receipt O(sum W_s D_s) plus witnesses/potentials. No universal speedup; small fixed-seed balanced subset, synthetic. Common source excluded from receipt bytes; work counters are different units. Single Date.now timing, no peak RAM/energy/dependency audit. Full historical package absent; G0 OPEN/G1 LOCKED, OMEGA-006 UNKNOWN, NX-01 PARTIAL. Classical context Bryant 1986 doi:10.1109/TC.1986.1676819; Witsenhausen 1976 doi:10.1109/TIT.1976.1055607. No priority claim. NEXT: charge edge emission and verifier work in dispatch, stronger bitset/BDD comparator, independent G0 lineage. Actual output follows.\n{
+/* NX-01 P3/G0, parent 522c04c6c5d47434f5c9086edb85c859a799459f; 2026-12-10. ANALYTIC_PROOF_CANDIDATE + FINITE PASS. Scope: suffix DAG with every cut root available; binary partial outputs. Exact backward column signature sets modulo global complement: S_d={canon(outputs)}, S_s={canon(pre_a(v)):v in S_{s+1},a in {0,1}}. Preimage commutes with complement including undefined, hence induction proves exact coverage and representative words check positive claims. Mixed column 0/1 yields all opposite pairs cost 2, same-sign pairs cost 3 iff an opposite root exists. This is exactly the prior pair/triple relation, not a new weighted-cycle theorem. Source-bound set recurrence and independent product recurrence, common potential and actual source-row upper witness, provide comparable prototype assurance, not formal. Exponential counterfamily: n roots each read a different suffix bit, 2^(n-1) complement classes, width O(n), depth n; capped dispatch falls back to bounded arity product. Cap is sum(W^2+W^3), charged W_s+1 per candidate; bounds wasted signature-generation coordinate work but not actual time/bytes/edge extraction. Signature edge emission O(D_cut*n^2), signature generation O(sum W_s D_{s+1}), receipt O(sum W_s D_s) plus witnesses/potentials. No universal speedup; small fixed-seed balanced subset, synthetic. Common source excluded from receipt bytes; work counters are different units. Single Date.now timing, no peak RAM/energy/dependency audit. Full historical package absent; G0 OPEN/G1 LOCKED, OMEGA-006 UNKNOWN, NX-01 PARTIAL. Classical context Bryant 1986 doi:10.1109/TC.1986.1676819; Witsenhausen 1976 doi:10.1109/TIT.1976.1055607. No priority claim. NEXT: charge edge emission and verifier work in dispatch, stronger bitset/BDD comparator, independent G0 lineage. Initial upload 47f075d4 had escaped line separators outside comments; corrected in this follow-up, preserving the original execution output below.
+{
   "sat": 256,
   "unsat": 256,
   "mutations": 1792,
@@ -164,7 +165,9 @@
   ],
   "candidates": 617,
   "elapsedMs": 7656
-}\n*/\nfunction research(){
+}
+*/
+function research(){
 "use strict";
 const ok=(v,m="invariant")=>{if(!v)throw Error(m)},key=v=>v.join(","),bytes=v=>JSON.stringify(v).length,now=()=>Date.now();
 function valid(G){ok(Array.isArray(G)&&G.length>0);G.forEach((L,s)=>{ok(Array.isArray(L));L.forEach(v=>ok(s===G.length-1?[-1,0,1].includes(v):Array.isArray(v)&&v.length===2&&v.every(j=>Number.isInteger(j)&&j>=-1&&j<G[s+1].length)))})}
@@ -216,4 +219,5 @@ for(let n of [8,16,32,64]){let T=Array.from({length:n},(_,i)=>Array.from({length
 function bits(n){let G=[];for(let s=0;s<n;s++)G.push(Array.from({length:n+2},(_,i)=>i>=n?[i,i]:i===s?[n,n+1]:[i,i]));G[0]=G[0].slice(0,n);G.push(Array.from({length:n+2},(_,i)=>i===n?0:i===n+1?1:-1));return G}
 for(let n of [4,8,12,16,20]){let G=bits(n);out.stress.push({family:"bit selection",n,analyticalColumns:2**(n-1),...test(G,5,false)})}
 out.elapsedMs=now()-start;return out
-}\nconsole.log(JSON.stringify(research(),null,2));\n
+}
+console.log(JSON.stringify(research(),null,2));
