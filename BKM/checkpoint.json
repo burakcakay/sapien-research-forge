@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-145",
-  "last_path": "BKM/runs/20261210T041121Z-BKM-145.json",
-  "last_commit": "60de15adcd4ad887fc39a74bb77b58ad8cfbf4b8",
+  "last_run": "BKM-146",
+  "last_path": "BKM/runs/20261210T051121Z-BKM-146.json",
+  "last_commit": "f492e0b6427fce148786a8024fecb82a53d80fb7",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -626,9 +626,12 @@
     "10.1088/1741-2552/ae9eef",
     "10.1186/s12984-025-01597-w",
     "10.3389/fnbot.2022.971547",
-    "10.1038/s41597-026-08125-y"
+    "10.1038/s41597-026-08125-y",
+    "10.1002/advs.76153",
+    "10.1007/s00221-021-06200-x",
+    "10.1038/s41467-026-76109-y"
   ],
-  "next_frontier": "F08d",
+  "next_frontier": "F08e",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -911,7 +914,8 @@
     "F07z M0143: target-blind adaptive complex error disk, marginal calibration not conditional or shift-proof; row-holdout benchmark archived; matched-coverage independent physical reference needed.",
     "F08a M0144: sharp contrast-only detection threshold T>2N/(1-L), primary-only T>2A; reference benefit conditional on independently calibrated mismatch and leakage. Published paired human table reanalysis; S01 ZIP extracted but MATLAB 7.3 HDF5 numeric arrays inaccessible. Need nested subject-held-out matched coverage benchmark; no clinical claim.",
     "F08b M0145: unrestricted joint (Y,D) exact null exclusion OR rule; worst-case threshold equals min(2A,2N/(1-L)) under rectangular complex nuisance, no strict uniform gain vs best constituent; complementary pointwise certificates in exact real-axis grid. Need simultaneous calibration, leakage injections into reference, held-out participant waveforms and cost; raw download blocked despite local HDF5 reader. López-Larraz clinical study: artifact reduction lowers theoretical BMI classification; joint rejection costs 20.3 pp extra paretic trial loss vs EEG-only, incremental cortical activation not significant. Empirical F08b still open.",
-    "F08c M0146: exchangeable whole-null-block max calibration controls any false certificate across channels and windows, 128 blocks k=123 gives <=6/129; 12 participant blocks cannot yield finite nonrandomized 5% rank threshold. Four synthetic scenarios confirm window-to-block error mismatch, correlated reference sensitivity loss and 1.5x scale drift failure. Real subject-held-out matched false-alarm and resource benchmark still pending; Jeong feedback error alters fNIRS proxy but not proven durable plasticity. Preserve F08b raw-data question."
+    "F08c M0146: exchangeable whole-null-block max calibration controls any false certificate across channels and windows, 128 blocks k=123 gives <=6/129; 12 participant blocks cannot yield finite nonrandomized 5% rank threshold. Four synthetic scenarios confirm window-to-block error mismatch, correlated reference sensitivity loss and 1.5x scale drift failure. Real subject-held-out matched false-alarm and resource benchmark still pending; Jeong feedback error alters fNIRS proxy but not proven durable plasticity. Preserve F08b raw-data question.",
+    "F08d M0147: marginal false feedback calibration is not strategy-conditioned incentive compatibility. Two-strategy replicator sign condition; 1% null mixture can hide 100% conditional nuisance reward; even q_A=.04<.05 may dominate costly true strategy. Frozen synthetic LDA improves nominal detection but high leakage reverses; scale/policy shift invalidates thresholds. Retrospective matched-FPR ROC diagnostic not prospective. Real held-out subject waveform and feedback-free transfer remain open."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1520,14 +1524,17 @@
     "42750660",
     "40102969",
     "36172602",
-    "43113706"
+    "43113706",
+    "42452959",
+    "34453554",
+    "42744792"
   ],
-  "next_question": "Can a pre-trained, subject-held-out likelihood/geometry score using auxiliary sensors improve true-target sensitivity at matched block-level false alarm and coverage, after accounting for reference leakage, false-feedback costs and drift? Use independently documented source-null blocks or known digital injections; report group count and do not treat 12 people as hundreds of independent subjects.",
+  "next_question": "Can independently labelled target-null and nuisance-active blocks identify strategy-conditional false rewards, with policy-shift monitoring and matched reward timing? On real held-out participant records compare frozen covariance-aware score against primary/joint baseline at matched block FPR and report coverage/cost. Preserve unresolved F08b raw waveform access.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "new_other_ids": 2,
-    "math": "BKM-M0146",
+    "new_dois": 3,
+    "new_pmids": 3,
+    "new_other_ids": 0,
+    "math": "BKM-M0147",
     "computed": true,
     "raw_waveforms": false
   },
