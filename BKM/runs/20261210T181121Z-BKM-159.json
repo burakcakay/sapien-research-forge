@@ -1,0 +1,489 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-159",
+  "scheduled_slot_utc": "2026-12-10T18:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-158",
+    "path": "BKM/runs/20261210T171121Z-BKM-158.json",
+    "commit": "0365eb3296b123b493c71e5d4c8f503b7b5aaa23",
+    "checkpoint_blob": "d492e9276da1b2b9eeea4d827b12a3dae29b8b55"
+  },
+  "frontier": "F08q",
+  "source_ledger": [
+    {
+      "citation": "Mirka",
+      "date": "1991-03",
+      "doi": "10.1080/00140139108967318",
+      "pmid": "1829038",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/1829038/",
+      "access": "indexed abstract; OpenAlex metadata",
+      "type": "human_within_subject_comparative",
+      "species": "human",
+      "n": 4,
+      "comparator": "single reference joint angle versus angle-matched reference; eight trunk muscles",
+      "measurement": "EMG normalization error",
+      "unit": "percent",
+      "effect": {
+        "erector_spinae_error": "greater than 75% with single reference"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "very small sample",
+        "joint geometry and muscle length",
+        "not H-reflex or independent neural reference"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Jackson, Mathiassen and Dempsey",
+      "date": "2007-12-21",
+      "print_date": "2009-06",
+      "doi": "10.1016/j.jelekin.2007.11.004",
+      "pmid": "18155593",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18155593/",
+      "access": "indexed abstract",
+      "type": "human_repeated_measures_variance_components",
+      "species": "human",
+      "n": null,
+      "comparator": "four reference contractions and two days of occupational task recordings",
+      "measurement": "trapezius EMG exposure variance",
+      "unit": "percent of total variance",
+      "effect": {
+        "unique_normalization_variance_upper_percent": 4.4,
+        "additional_repeats": "diminishing precision gains beyond three for one day or two for multiple days"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "women only",
+        "specific repetitive task",
+        "sample size not verified",
+        "variance not causal validity"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Cooper and Karduna",
+      "date": "2022-02-19",
+      "doi": "10.1016/j.jbiomech.2022.111014",
+      "pmid": "35228152",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8976741/",
+      "access": "indexed full text including Table 1; direct page challenge",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 20,
+      "comparator": "MVC and four submaximal normalization conditions on two visits",
+      "measurement": "shoulder EMG RMS, ICC(3,2), SEM",
+      "unit": "dimensionless ICC; SEM percent",
+      "effect": {
+        "muscles": [
+          "anterior deltoid",
+          "middle deltoid",
+          "posterior deltoid",
+          "upper trapezius",
+          "latissimus dorsi",
+          "serratus anterior",
+          "supraspinatus",
+          "infraspinatus"
+        ],
+        "ICC_45": [
+          0.85,
+          0.81,
+          0.85,
+          0.63,
+          0.45,
+          0.8,
+          0.45,
+          0.23
+        ],
+        "ICC_MVC": [
+          0.75,
+          0.68,
+          0.7,
+          0.82,
+          0.77,
+          0.73,
+          0.22,
+          0.15
+        ],
+        "SEM_45": [
+          4.7,
+          3.6,
+          3.2,
+          8.7,
+          16.7,
+          4,
+          9.6,
+          11.1
+        ],
+        "SEM_MVC": [
+          9.5,
+          7.7,
+          5,
+          5.4,
+          8.3,
+          6.2,
+          3.5,
+          3.7
+        ]
+      },
+      "uncertainty": {
+        "ICC_CI": null,
+        "SEM": "reported; not confidence interval of ICC difference"
+      },
+      "confounders": [
+        "muscle geometry",
+        "mixed surface/fine wire",
+        "healthy participants",
+        "different ICC model from BKM-158",
+        "no latent reference"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Wannop, Worobets and Stefanyshyn",
+      "date": "2012-12",
+      "doi": "10.1123/jab.28.6.665",
+      "pmid": "23348130",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23348130/",
+      "access": "indexed abstract",
+      "type": "human_biomechanical_comparative",
+      "species": "human",
+      "n": 98,
+      "comparator": "division, power curve and offset normalization of walking/running kinetics",
+      "measurement": "residual correlations of normalized forces/moments with anthropometry",
+      "unit": "correlation; numerical values unavailable",
+      "effect": {
+        "division": "residual significant correlations",
+        "power_and_offset": "effective in studied variables as reported"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "not electrophysiology",
+        "no external neural criterion",
+        "out-of-sample validation not established from abstract"
+      ],
+      "archive_new": true
+    }
+  ],
+  "method_references": [
+    {
+      "citation": "Curran-Everett",
+      "date": "2013-09",
+      "doi": "10.1152/advan.00053.2013",
+      "pmid": "24022766",
+      "url": "https://journals.physiology.org/doi/full/10.1152/advan.00053.2013",
+      "access": "indexed full text",
+      "type": "statistical_method_tutorial",
+      "species": null,
+      "n": null,
+      "comparator": "ratio versus regression",
+      "measurement": "mathematical coupling and denominator measurement error",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [],
+      "archive_new": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "type": "published_summary_reanalysis",
+      "source": "Cooper Table 1",
+      "comparison": "45 percent reference vs MVC chosen retrospectively; not H/M or lambda estimate",
+      "icc_delta": [
+        0.1,
+        0.13,
+        0.15,
+        -0.19,
+        -0.32,
+        0.07,
+        0.23,
+        0.08
+      ],
+      "sem_delta": [
+        -4.8,
+        -4.1,
+        -1.8,
+        3.3,
+        8.4,
+        -2.2,
+        6.1,
+        7.4
+      ],
+      "icc_improved": 6,
+      "sem_improved": 4,
+      "interpretation": "ICC and SEM do not consistently agree; supraspinatus and infraspinatus point ICC rises while SEM worsens. No inference of statistical significance."
+    },
+    {
+      "type": "negative",
+      "source": "Mirka",
+      "finding": "angle-mismatched normalization can create large errors"
+    },
+    {
+      "type": "boundary",
+      "source": "Jackson",
+      "finding": "normalization variance small in this occupational context, unlike universal harm claim"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed index",
+      "PMC indexed text",
+      "OpenAlex",
+      "journal publisher indexed text",
+      "OSF"
+    ],
+    "osf": "https://osf.io/zprmv/ direct web request inaccessible; no raw download",
+    "raw_paired_data": false,
+    "ICC_inversion_validation": false,
+    "independent_neural_reference": false,
+    "held_out_human_benchmark": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "x",
+        "type": "latent_target"
+      },
+      {
+        "id": "z",
+        "type": "common_mode"
+      },
+      {
+        "id": "h",
+        "type": "log_H_observation"
+      },
+      {
+        "id": "m",
+        "type": "log_M_observation"
+      },
+      {
+        "id": "Y",
+        "type": "normalized_score"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "task-specific"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "feedback present"
+      },
+      {
+        "from": "w",
+        "to": "z",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "context dependent"
+      },
+      {
+        "from": "x",
+        "to": "h",
+        "sign": "+",
+        "evidence": "model assumption",
+        "conditions": "unit log loading"
+      },
+      {
+        "from": "x",
+        "to": "m",
+        "sign": "+ or zero",
+        "evidence": "uncertain leakage model; not measured",
+        "conditions": "gamma in [0,G]"
+      },
+      {
+        "from": "z",
+        "to": "h",
+        "sign": "+",
+        "evidence": "common-mode hypothesis; Mirka supports context dependence only",
+        "conditions": "unit loading"
+      },
+      {
+        "from": "z",
+        "to": "m",
+        "sign": "+",
+        "evidence": "model assumption",
+        "conditions": "unit loading"
+      },
+      {
+        "from": "h",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "definition",
+        "conditions": "all"
+      },
+      {
+        "from": "m",
+        "to": "Y",
+        "sign": "- or zero",
+        "evidence": "definition",
+        "conditions": "lambda>=0"
+      }
+    ]
+  },
+  "model": {
+    "state": [
+      "x",
+      "z"
+    ],
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "disturbance",
+    "theta": "unknown dynamics and measurement parameters",
+    "dynamics": "dx/dt=F_x(x,z,u,v,w;theta); dz/dt=F_z(x,z,u,v,w;theta); not identified",
+    "measurement": "y=H(state)+epsilon; h=log(H/H0)=x+z+e_h; m=log(M/M0)=gamma*x+z+e_m; Y=h-lambda*m; positive amplitudes, centered contrasts"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0160",
+    "type": "conditional_constrained_quadratic_minimax_and_observational_counterexample; not claimed novel universal theorem",
+    "assumptions": [
+      "centered mutually uncorrelated x,z,e_h,e_m",
+      "variances vx,vz,vh,vm known or independently bounded for rectangular uncertainty",
+      "unit common-mode loadings",
+      "0<=gamma<=G",
+      "0<=lambda<=1",
+      "max fractional target attenuation eta=0.1 chosen illustratively"
+    ],
+    "derivation": [
+      "Y-x=(1-lambda)z-lambda*gamma*x+e_h-lambda*e_m",
+      "worst MSE over gamma is vh+(1-lambda)^2*vz+lambda^2*(vm+G^2*vx)",
+      "signal loading is 1-lambda*gamma; require lambda*G<=eta",
+      "lambda*=min(1,eta/G,vz/(vz+vm+G^2*vx)); eta/G treated as infinity at G=0; degenerate zero denominator choose 0",
+      "lambda=0 feasible so worst MSE cannot exceed raw channel under stated uncertainty; lambda=1 may be infeasible or yield lower MSE at cost of attenuation"
+    ],
+    "counterexample": {
+      "observed_covariance": [
+        [
+          2,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "model_A": {
+        "gamma": 0,
+        "vx": 1,
+        "vz": 1,
+        "vh": 0,
+        "vm": 1,
+        "unconstrained_optimum": 0.5
+      },
+      "model_B": {
+        "gamma": 0.5,
+        "vx": 1,
+        "vz": 0.5,
+        "vh": 0.5,
+        "vm": 1.25,
+        "unconstrained_optimum": 0.25
+      },
+      "explanation": "independent centered Gaussian components in both worlds give exactly identical observed joint law but differing leakage, risks and optimal lambda; even infinite H/M-only observations cannot identify correct target-preserving coefficient."
+    },
+    "test": {
+      "language": "JavaScript",
+      "code": "let n=0,checks=0,maxerr=0,viol=0,better0=0,better1=0,ties0=0,ties1=0,ratioUnsafe=0,strictBoth=0;const eta=.1;for(const vx of [.25,1,4])for(const vz of [.1,.5,1,2,4])for(const vm of [.1,.5,1,2])for(const vh of [0,.2,1])for(const G of [0,.1,.25,.5,1]){let cap=G?Math.min(1,eta/G):1,L=Math.min(cap,vz/(vz+vm+G*G*vx)),risk=l=>vh+(1-l)**2*vz+l*l*(vm+G*G*vx),r=risk(L);n++;if(r<risk(0)-1e-10)better0++;else ties0++;if(r<risk(1)-1e-10)better1++;else if(Math.abs(r-risk(1))<1e-10)ties1++;if(r<risk(0)-1e-10&&r<risk(1)-1e-10)strictBoth++;if(G>eta)ratioUnsafe++;if(L*G>eta+1e-10||r>risk(0)+1e-10)viol++;for(let j=0;j<=100;j++){let l=cap*j/100;if(risk(l)<r-1e-10)viol++;checks++}for(let g of [0,G/2,G]){let empirical=0;for(let mask=0;mask<16;mask++){let a=[vx,vz,vh,vm].map((v,i)=>Math.sqrt(v)*((mask>>i)&1?1:-1));let [x,z,h,m]=a;empirical+=((x+z+h)-L*(g*x+z+m)-x)**2/16}maxerr=Math.max(maxerr,Math.abs(empirical-(vh+(1-L)**2*vz+L*L*(vm+g*g*vx))));if(empirical>r+1e-10)viol++;}}return {n,checks,maxerr,viol,better0,ties0,better1,ties1,worse1:n-better1-ties1,strictBoth,ratioUnsafe};",
+      "output": {
+        "n": 900,
+        "checks": 90900,
+        "maxerr": 1.3322676295501878e-15,
+        "viol": 0,
+        "better0": 900,
+        "ties0": 0,
+        "better1": 726,
+        "ties1": 0,
+        "worse1": 174,
+        "strictBoth": 726,
+        "ratioUnsafe": 540
+      },
+      "method": "900 parameter settings, 101 feasible lambda grid checks each, 16 equally weighted independent Rademacher outcomes at 3 gamma values each; synthetic exact finite support with floating arithmetic, not physiological simulation"
+    },
+    "published_summary_reanalysis": {
+      "icc_delta": [
+        0.1,
+        0.13,
+        0.15,
+        -0.19,
+        -0.32,
+        0.07,
+        0.23,
+        0.08
+      ],
+      "sem_delta": [
+        -4.8,
+        -4.1,
+        -1.8,
+        3.3,
+        8.4,
+        -2.2,
+        6.1,
+        7.4
+      ],
+      "code": "ICC_45.map((x,i)=>x-ICC_MVC[i]); SEM_45.map((x,i)=>x-SEM_MVC[i]); source arrays in source_ledger",
+      "interpretation": "descriptive only"
+    },
+    "falsification": "independent target reference or calibrated perturbation must identify gamma and loadings; held-out subject/context tests of attenuation and MSE; any error beyond bound invalidates model/calibration; compare lambda=0,1 and unconstrained regression with identical recordings and budget; retain raw H/M; pre-register tolerance and split",
+    "limits": [
+      "no guarantee under correlated errors, unequal common-mode loading, shifts outside bounds, nonlinearities or zero amplitudes",
+      "variance-only optimization can suppress biological signal",
+      "known variance idealization; no sampling uncertainty or physical resource cost assessed"
+    ]
+  },
+  "control_axes": {
+    "measurability": "supported for EMG proxies",
+    "modulation": "context dependent; no new target modulation intervention",
+    "causal_effect": "not established",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "untested",
+    "generalization": "untested on held-out human subjects"
+  },
+  "red_team": [
+    "small or unknown sample sizes; publication bias not quantified",
+    "biomechanics analog not neural evidence",
+    "ICC(3,2) cannot use prior ICC(2,1) inversion",
+    "SEM and ICC measure different aspects; post hoc comparison",
+    "shared arousal and sensor geometry may violate independence",
+    "no clinical or self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "no raw ICC verification or held-out human lambda benchmark",
+    "174 of 900 model settings have larger worst-case MSE than ratio, partly due to explicit target preservation constraint; no universal MSE dominance",
+    "observational equivalence defeats H/M-only calibration",
+    "no expanded biological control demonstrated"
+  ],
+  "next_frontier": "F08r",
+  "next_question": "Can an independently measured neural reference or a validated common-mode calibration bound identify target leakage gamma and unequal loadings, then validate constrained lambda on held-out participant/context data? Preserve F08b/F08j/F08l, raw ICC and transport gaps.",
+  "decisions": [
+    "broadened to EMG and kinetic normalization because calibration is a cross-disciplinary problem",
+    "selected eta=0.1, variance grid and post hoc 45% comparison; none physiologically calibrated"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_parent_sha": "d492e9276da1b2b9eeea4d827b12a3dae29b8b55",
+    "directory_listing": "failed; expected slot path explicitly returned 404; current checkpoint parent verified"
+  }
+}
