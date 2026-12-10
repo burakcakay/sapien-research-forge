@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-160",
-  "last_path": "BKM/runs/20261210T191121Z-BKM-160.json",
-  "last_commit": "b33a995d5e74f136aeeff248ba1c26d433a9d1b4",
+  "last_run": "BKM-161",
+  "last_path": "BKM/runs/20261210T201121Z-BKM-161.json",
+  "last_commit": "84f3db85149c4d2ccd3f5ed0e895fbd5fe730a54",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -698,9 +698,14 @@
     "10.1371/journal.pcbi.1006985",
     "10.1002/sim.8532",
     "10.34945/f5ws3q",
-    "10.17605/osf.io/9s3u6"
+    "10.17605/osf.io/9s3u6",
+    "10.1109/embc40787.2023.10340187",
+    "10.1109/tnsre.2025.3600755",
+    "10.7554/elife.97085.3",
+    "10.1016/j.patrec.2018.12.007",
+    "10.6084/m9.figshare.24640944"
   ],
-  "next_frontier": "F08s",
+  "next_frontier": "F08t",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -998,7 +1003,8 @@
     "F08o M0158: paired TOST sensitivity to unknown covariance. Pagaduan Mmax p=.37 is not reference equivalence; illustrative .30 mV margin requires high rho (see output), no paired data or valid equivalence test. Oza coupled H2/Hmean, Cancela null group effect, Batista-Ferreira Mmax shift. Zenodo CSV header mismatch and duplicate listed MD5; workbook DNS blocked. Preserve earlier raw gaps.",
     "F08p M0159: two-visit absolute agreement ICC(2,1) + matched-scale means/SD/n algebraically recover paired covariance. 65532 finite array checks, max numerical error 6.66e-16. Brownson-Smith Mmax summary approximate sD=2.544 mV and 90% CI [-.991,.751], hypothetical margin 1 mV straddles rounding bound [.968,1.013]; no valid equivalence certification. H and H/M ICC log transformed, cannot mix with raw summary. OSF project/API inaccessible and container DNS failure. No independent latent neural reference or raw data; preserve F08b/F08j/F08l.",
     "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps.",
-    "F08r M0161: independent calibrated replicate vectors yield W^T=Cov(A,B)^-1 Cov(A,Y), even when target/nuisance correlate; rank and cross-error limits. 2700 non-singular scalar baseline comparisons, 135 excluded for zero scalar denominator; population IV max abs error 2.12e-14, noisy OLS MAE .3668, shared reference error amplifies with near collinearity. Abbruzzese pathway separation, Farina cancellation, Holobar agreement vs coverage, Metz probability vs PSF. ODC-SCI:811 and OSF 9S3U6 inaccessible; no raw/held-out human benchmark or gamma calibration. Preserve all earlier pending questions."
+    "F08r M0161: independent calibrated replicate vectors yield W^T=Cov(A,B)^-1 Cov(A,Y), even when target/nuisance correlate; rank and cross-error limits. 2700 non-singular scalar baseline comparisons, 135 excluded for zero scalar denominator; population IV max abs error 2.12e-14, noisy OLS MAE .3668, shared reference error amplifies with near collinearity. Abbruzzese pathway separation, Farina cancellation, Holobar agreement vs coverage, Metz probability vs PSF. ODC-SCI:811 and OSF 9S3U6 inaccessible; no raw/held-out human benchmark or gamma calibration. Preserve all earlier pending questions.",
+    "F08s M0162: pair-specific tolerance spike matching violates triangle inequality (3550/262144 ordered finite triples); fixed-bin Jaccard 0 violations. Conditional matched true loss with independent reference error bound b lies in [max(0,D-b),min(1,D+b)]; coverage p gives overall error interval [p*max(0,D-b),p*min(1,D+b)+1-p]. Yavuz Table 1 69/416 cross-matched detections (16.59%, not total pool coverage), even hypothetical perfect matched validation leaves 83.41% upper error bound. Actual tolerant RA not admissible as metric D. Yeung shared seed, Murks force/selection, Avrillon broad recruitment not full pool. OSF/ODC/Figshare DNS failures; no calibrated reference or held-out human data. Preserve F08b/F08j/F08l and earlier gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1674,16 +1680,19 @@
     "19208498",
     "36916205",
     "31050667",
-    "32246539"
+    "32246539",
+    "38083795",
+    "40833893",
+    "39651956"
   ],
-  "next_question": "Can the archived paired intramuscular/surface and conditioned-reflex data support a predeclared held-out agreement/coverage test and externally bounded cross-channel error? If no compatible joint H/M/target/nuisance measurements exist, record a design gap rather than a physiological gain. Preserve F08b/F08j/F08l and raw ICC gaps.",
+  "next_question": "Can a predeclared fixed-bin or genuine spike-train metric, independent reference error bound and unit/participant-level coverage be jointly evaluated on accessible ground-truth synthetic and held-out human data, including shared-error and bin-phase sensitivity? If human truth remains unavailable, record the design gap and prioritize a non-EMG independent physiological reference rather than more same-family simulations.",
   "last_delta": {
-    "new_dois": 8,
-    "new_pmids": 6,
-    "new_empirical_studies": 4,
-    "new_math_sources": 2,
-    "new_datasets": 2,
-    "math": "BKM-M0161",
+    "new_dois": 5,
+    "new_pmids": 3,
+    "new_empirical_studies": 3,
+    "new_math_sources": 1,
+    "new_datasets": 1,
+    "math": "BKM-M0162",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
