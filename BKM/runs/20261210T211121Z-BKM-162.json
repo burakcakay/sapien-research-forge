@@ -1,0 +1,540 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-162",
+  "scheduled_slot_utc": "2026-12-10T21:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-161",
+    "last_path": "BKM/runs/20261210T201121Z-BKM-161.json",
+    "last_commit": "84f3db85149c4d2ccd3f5ed0e895fbd5fe730a54",
+    "checkpoint_blob": "bd84c456a8ad2b2607d363a58435dce09302680e"
+  },
+  "frontier": "F08t",
+  "source_ledger": {
+    "new": [
+      {
+        "id": "S1",
+        "citation": "Harris et al., J Neurophysiol",
+        "date": "2000-07-01",
+        "doi": "10.1152/jn.2000.84.1.401",
+        "pmid": "10899214",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/10899214/",
+        "secondary_url": "https://journals.physiology.org/doi/full/10.1152/jn.2000.84.1.401",
+        "access": "abstract and indexed results; direct full-text retrieval failed",
+        "type": "paired animal electrophysiology validation",
+        "species": "rat",
+        "n": null,
+        "n_unit": null,
+        "control": "simultaneous intracellular recording of target cell; manual vs semiautomatic classification",
+        "measurement": "type I/II classification errors",
+        "unit": "percent",
+        "effects": {
+          "manual_typical_range": [
+            0,
+            30
+          ],
+          "semiautomatic_range": [
+            0,
+            8
+          ],
+          "synchronous_discharge_can_exceed": 50
+        },
+        "uncertainty": null,
+        "confounders": [
+          "bursting",
+          "synchrony",
+          "waveform overlap",
+          "operator experience",
+          "amplitude"
+        ],
+        "finding": "State-dependent errors predate current high-density sorters; improved algorithm does not imply invariant error."
+      },
+      {
+        "id": "S2",
+        "citation": "Topalovic et al., Nature Neuroscience",
+        "date": "2023-02-20",
+        "doi": "10.1038/s41593-023-01260-4",
+        "pmid": "36804647",
+        "url": "https://www.nature.com/articles/s41593-023-01260-4",
+        "access": "indexed full-text methods and results",
+        "type": "human technical feasibility",
+        "species": "human",
+        "n": 12,
+        "n_unit": "participants",
+        "subsample": {
+          "walking": 6,
+          "initial_local_reference": 4,
+          "later_configuration_with_single_units": 2
+        },
+        "control": "stationary vs ambulatory recording; sequential hardware/reference changes, not randomized",
+        "measurement": "single-unit isolation and artifact ratio",
+        "unit": "participants; artifact-to-signal time ratio",
+        "effects": {
+          "walking_participants_with_reported_single_unit_detection": 2,
+          "walking_participants": 6,
+          "descriptive_fraction": 0.3333333333333333
+        },
+        "uncertainty": null,
+        "confounders": [
+          "movement artifacts",
+          "different referencing/configuration across participants",
+          "epilepsy clinical cohort",
+          "selection of isolated units"
+        ],
+        "finding": "First four ambulatory recordings had unstable sorting due to artifacts; single units were detected in later two participants. No independent biological spike truth, no causal comparison of referencing."
+      },
+      {
+        "id": "S3",
+        "citation": "Saccomano et al., bioRxiv",
+        "date": "2026-11-03",
+        "doi": "10.64898/2026.10.29.762918",
+        "pmid": "43060350",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/43060350/",
+        "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780604/",
+        "access": "abstract and indexed significance statement; direct PMC CAPTCHA",
+        "type": "animal paired recording preprint, not peer reviewed",
+        "species": "awake mouse",
+        "n": 16,
+        "n_unit": "neurons",
+        "n_animals": null,
+        "control": "juxtacellular reference vs extracellular sorted spikes; within-recording state strata",
+        "measurement": "false negatives by burst/overlap state, precision/recall",
+        "unit": "relative rate and fraction",
+        "effects": {
+          "false_negative_rate_each_factor_approx_fold": 2,
+          "both_approx_fold": 7,
+          "both_share_spikes_approx": 0.2,
+          "both_share_false_negatives_approx": 0.4,
+          "misassigned_share_false_negatives_approx": 0.75
+        },
+        "uncertainty": null,
+        "confounders": [
+          "small neuron sample",
+          "possible clustering by animal",
+          "sorter selection",
+          "putative overlaps",
+          "species and state transport"
+        ],
+        "finding": "Error concentrated in burst-overlap states; post-hoc merging traded precision for recall. Not human calibration."
+      },
+      {
+        "id": "M1",
+        "citation": "Victor and Purpura 1997",
+        "date": "1997-05",
+        "doi": "10.1088/0954-898x/8/2/003",
+        "pmid": null,
+        "url": "https://www.tandfonline.com/doi/abs/10.1088/0954-898X_8_2_003",
+        "access": "publisher abstract and university bibliographic record",
+        "type": "known spike train edit metric",
+        "finding": "Use a fixed positive cost per unit timing shift, insert/delete cost 1; no pair-dependent normalization."
+      }
+    ],
+    "previous": [
+      {
+        "id": "C1",
+        "citation": "Neto et al. 2016",
+        "doi": "10.1152/jn.00103.2016",
+        "pmid": "27306671",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27306671/",
+        "status": "previously seen; not counted",
+        "finding": "Paired probe validation, 20 juxta-extracellular pairs reported; 2022 erratum noted; no new counts used."
+      },
+      {
+        "id": "C2",
+        "citation": "Patel et al. 2021",
+        "doi": "10.1093/brain/awab370",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8719845/",
+        "status": "bootstrap evidence; not counted",
+        "finding": "Target unit selected by isolation and baseline firing; feedback uses smoothed detected spikes."
+      }
+    ],
+    "delta": {
+      "new_dois": 4,
+      "new_pmids": 3,
+      "new_empirical_studies": 3,
+      "new_human_studies": 1,
+      "new_animal_studies": 2,
+      "new_math_sources": 1,
+      "new_datasets": 0
+    }
+  },
+  "new_evidence": [
+    {
+      "id": "S1",
+      "citation": "Harris et al., J Neurophysiol",
+      "date": "2000-07-01",
+      "doi": "10.1152/jn.2000.84.1.401",
+      "pmid": "10899214",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10899214/",
+      "secondary_url": "https://journals.physiology.org/doi/full/10.1152/jn.2000.84.1.401",
+      "access": "abstract and indexed results; direct full-text retrieval failed",
+      "type": "paired animal electrophysiology validation",
+      "species": "rat",
+      "n": null,
+      "n_unit": null,
+      "control": "simultaneous intracellular recording of target cell; manual vs semiautomatic classification",
+      "measurement": "type I/II classification errors",
+      "unit": "percent",
+      "effects": {
+        "manual_typical_range": [
+          0,
+          30
+        ],
+        "semiautomatic_range": [
+          0,
+          8
+        ],
+        "synchronous_discharge_can_exceed": 50
+      },
+      "uncertainty": null,
+      "confounders": [
+        "bursting",
+        "synchrony",
+        "waveform overlap",
+        "operator experience",
+        "amplitude"
+      ],
+      "finding": "State-dependent errors predate current high-density sorters; improved algorithm does not imply invariant error."
+    },
+    {
+      "id": "S2",
+      "citation": "Topalovic et al., Nature Neuroscience",
+      "date": "2023-02-20",
+      "doi": "10.1038/s41593-023-01260-4",
+      "pmid": "36804647",
+      "url": "https://www.nature.com/articles/s41593-023-01260-4",
+      "access": "indexed full-text methods and results",
+      "type": "human technical feasibility",
+      "species": "human",
+      "n": 12,
+      "n_unit": "participants",
+      "subsample": {
+        "walking": 6,
+        "initial_local_reference": 4,
+        "later_configuration_with_single_units": 2
+      },
+      "control": "stationary vs ambulatory recording; sequential hardware/reference changes, not randomized",
+      "measurement": "single-unit isolation and artifact ratio",
+      "unit": "participants; artifact-to-signal time ratio",
+      "effects": {
+        "walking_participants_with_reported_single_unit_detection": 2,
+        "walking_participants": 6,
+        "descriptive_fraction": 0.3333333333333333
+      },
+      "uncertainty": null,
+      "confounders": [
+        "movement artifacts",
+        "different referencing/configuration across participants",
+        "epilepsy clinical cohort",
+        "selection of isolated units"
+      ],
+      "finding": "First four ambulatory recordings had unstable sorting due to artifacts; single units were detected in later two participants. No independent biological spike truth, no causal comparison of referencing."
+    },
+    {
+      "id": "S3",
+      "citation": "Saccomano et al., bioRxiv",
+      "date": "2026-11-03",
+      "doi": "10.64898/2026.10.29.762918",
+      "pmid": "43060350",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43060350/",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13780604/",
+      "access": "abstract and indexed significance statement; direct PMC CAPTCHA",
+      "type": "animal paired recording preprint, not peer reviewed",
+      "species": "awake mouse",
+      "n": 16,
+      "n_unit": "neurons",
+      "n_animals": null,
+      "control": "juxtacellular reference vs extracellular sorted spikes; within-recording state strata",
+      "measurement": "false negatives by burst/overlap state, precision/recall",
+      "unit": "relative rate and fraction",
+      "effects": {
+        "false_negative_rate_each_factor_approx_fold": 2,
+        "both_approx_fold": 7,
+        "both_share_spikes_approx": 0.2,
+        "both_share_false_negatives_approx": 0.4,
+        "misassigned_share_false_negatives_approx": 0.75
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small neuron sample",
+        "possible clustering by animal",
+        "sorter selection",
+        "putative overlaps",
+        "species and state transport"
+      ],
+      "finding": "Error concentrated in burst-overlap states; post-hoc merging traded precision for recall. Not human calibration."
+    }
+  ],
+  "method_references": [
+    {
+      "id": "M1",
+      "citation": "Victor and Purpura 1997",
+      "date": "1997-05",
+      "doi": "10.1088/0954-898x/8/2/003",
+      "pmid": null,
+      "url": "https://www.tandfonline.com/doi/abs/10.1088/0954-898X_8_2_003",
+      "access": "publisher abstract and university bibliographic record",
+      "type": "known spike train edit metric",
+      "finding": "Use a fixed positive cost per unit timing shift, insert/delete cost 1; no pair-dependent normalization."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "Nature publisher",
+      "APS publisher",
+      "university bibliographic archive",
+      "DANDI metadata"
+    ],
+    "targets": [
+      {
+        "url": "https://dandiarchive.org/dandiset/000618",
+        "status": "metadata accessible, 125 files 145.5 GB draft; API DNS failure; not independent new study"
+      },
+      {
+        "url": "https://api.figshare.com/v2/articles/24640944",
+        "status": "DNS failure"
+      },
+      {
+        "url": "https://api.osf.io/v2/nodes/9s3u6/files/",
+        "status": "DNS failure"
+      }
+    ],
+    "raw_waveforms": false,
+    "held_out_human_benchmark": false,
+    "independent_human_calibration": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "x",
+        "type": "latent target firing intensity"
+      },
+      {
+        "id": "s",
+        "type": "burst/overlap and motion state"
+      },
+      {
+        "id": "r",
+        "type": "recall"
+      },
+      {
+        "id": "f",
+        "type": "false-positive intensity"
+      },
+      {
+        "id": "y",
+        "type": "detected rate"
+      },
+      {
+        "id": "v",
+        "type": "external feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "C2 selected units, feedback; not universal"
+      },
+      {
+        "from": "s",
+        "to": "r",
+        "sign": "negative in burst/overlap states",
+        "evidence": "S1,S3 animal; S2 human artifact limitation, not measured recall"
+      },
+      {
+        "from": "s",
+        "to": "f",
+        "sign": "context-dependent",
+        "evidence": "S1,S3"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "positive conditional on fixed r",
+        "evidence": "counting model"
+      },
+      {
+        "from": "r",
+        "to": "y",
+        "sign": "positive",
+        "evidence": "counting model"
+      },
+      {
+        "from": "f",
+        "to": "y",
+        "sign": "positive",
+        "evidence": "counting model"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "positive for increasing feedback task",
+        "evidence": "C2"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "learning hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(target firing intensity, nuisance state, controller memory)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), not identified; u intentional input, v external feedback, w physiological disturbances",
+    "measurement": "y=H(x)+epsilon; conditional count-rate model E[y|x,s]=r(s)*x_target+f(s), state-dependent recall and false-positive rate",
+    "units": "rates Hz; counts per fixed exposure; recall/precision dimensionless"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0163",
+    "type": "conditional count identification + known VP metric; not novelty claim",
+    "assumptions": [
+      "same-duration observation blocks and stable target unit identity",
+      "positive true and observed counts, TP>0",
+      "state-specific simultaneous calibrated recall and precision bounds; no assumption of equality across states",
+      "no causal attribution from counts alone"
+    ],
+    "derivation": [
+      "T=TP+FN, O=TP+FP, r=TP/T, p=TP/O, hence T=O*p/r",
+      "For p in [pL,pU] and r in [rL,rU] with rL>0, T in [O*pL/rU,O*pU/rL]",
+      "Exact finite count feasibility: integer TP in [max(ceil(pL*O),ceil(rL*T),1),min(floor(pU*O),floor(rU*T),T,O)]. Enumerate T up to floor(O/rL). For independent feasible sets by block, min/max difference = min(T1)-max(T0), max(T1)-min(T0), attained by endpoint pairs. Sign only if interval excludes zero.",
+      "Victor-Purpura metric with fixed q>0 is shortest edit-path length; insert/delete cost 1 and shift cost q*abs(dt). Reverse triangle and |count(A)-count(B)|<=dVP(A,B), because only insert/delete changes counts. If independent reference metric errors are bounded, use untruncated dVP to bound count difference; capped metric cannot imply arbitrary count bound."
+    ],
+    "counterexample": {
+      "observed": [
+        80,
+        90
+      ],
+      "model_A": {
+        "true": [
+          100,
+          90
+        ],
+        "tp": [
+          80,
+          90
+        ],
+        "precision": [
+          1,
+          1
+        ],
+        "recall": [
+          0.8,
+          1
+        ]
+      },
+      "model_B": {
+        "true": [
+          100,
+          120
+        ],
+        "tp": [
+          80,
+          90
+        ],
+        "precision": [
+          1,
+          1
+        ],
+        "recall": [
+          0.8,
+          0.75
+        ]
+      },
+      "conclusion": "identical detected rate change, opposite biological sign; no claim these are empirical recall values"
+    },
+    "falsification": "Any independently labeled block violating its predeclared simultaneous recall/precision bounds falsifies transport of the calibration. Test on held-out participants and states, including zero/low counts, identity drift and negative feedback control. Bounds are conditional not a biological mechanism proof.",
+    "code_language": "JavaScript",
+    "code": "function test(){\n const bands=[[70,95,85,100],[50,80,80,100]], os=Array.from({length:26},(_,i)=>i+5);\n function feasible(o,[rl,ru,pl,pu]){\n  const ns=[];\n  for(let n=1;n<=Math.floor(100*o/rl);n++){\n   for(let t=1;t<=Math.min(n,o);t++) if(100*t>=rl*n&&100*t<=ru*n&&100*t>=pl*o&&100*t<=pu*o){ns.push(n);break}\n  }return ns;\n }\n const a=os.map(o=>feasible(o,bands[0])),b=os.map(o=>feasible(o,bands[1]));\n let cases=0,violations=0,naiveCalls=0,naiveWrong=0,certCalls=0,certWrong=0,certObsPairs=0,obsPairs=0,sharpFailures=0;\n for(let i=0;i<os.length;i++)for(let j=0;j<os.length;j++){\n  if(!a[i].length||!b[j].length)continue;\n  obsPairs++;\n  const lo=b[j][0]-a[i].at(-1),hi=b[j].at(-1)-a[i][0],cert=lo>0?1:hi<0?-1:0,naive=Math.sign(os[j]-os[i]);\n  if(cert)certObsPairs++;\n  let min=Infinity,max=-Infinity;\n  for(const n0 of a[i])for(const n1 of b[j]){\n   cases++;const d=n1-n0;min=Math.min(min,d);max=Math.max(max,d);\n   if(d<lo||d>hi)violations++;\n   if(naive){naiveCalls++;if(naive!==Math.sign(d))naiveWrong++}\n   if(cert){certCalls++;if(cert!==Math.sign(d))certWrong++}\n  }\n  if(min!==lo||max!==hi)sharpFailures++;\n }\n function vp(a,b){\n  let row=Array.from({length:b.length+1},(_,j)=>2*j);\n  for(let i=1;i<=a.length;i++){const next=[2*i];for(let j=1;j<=b.length;j++)next[j]=Math.min(row[j]+2,next[j-1]+2,row[j-1]+Math.abs(a[i-1]-b[j-1]));row=next}return row[b.length];\n }\n const trains=Array.from({length:32},(_,i)=>[0,1,2,3,4].filter((_,j)=>i&(1<<j))),D=trains.map(a=>trains.map(b=>vp(a,b)));\n let tri=0,countViolations=0,metricViolations=0;\n for(let i=0;i<32;i++)for(let j=0;j<32;j++){\n  if(2*Math.abs(trains[i].length-trains[j].length)>D[i][j])countViolations++;\n  if(D[i][j]!==D[j][i]||(D[i][j]===0)!==(i===j))metricViolations++;\n  for(let k=0;k<32;k++)if(D[i][k]>D[i][j]+D[j][k])tri++;\n }\n return {bands_percent:bands,observed_count_range:[5,30],cases,obsPairs,violations,sharpFailures,naiveCalls,naiveWrong,certCalls,certWrong,certObsPairs,metric:{trains:32,ordered_triples:32768,triangle_violations:tri,count_bound_violations:countViolations,metric_violations:metricViolations,cost:\"integer units: insert/delete=2, shift per grid step=1; divide by 2 for ordinary VP metric\"},published_aggregate_reanalysis:{burst_overlap_share_spikes_approx:.2,share_false_negatives_approx:.4,relative_risk_vs_other:(.4/.2)/(.6/.8)}};\n}\nconsole.log(JSON.stringify(test()));",
+    "output": {
+      "bands_percent": [
+        [
+          70,
+          95,
+          85,
+          100
+        ],
+        [
+          50,
+          80,
+          80,
+          100
+        ]
+      ],
+      "observed_count_range": [
+        5,
+        30
+      ],
+      "cases": 106952,
+      "obsPairs": 676,
+      "violations": 0,
+      "sharpFailures": 0,
+      "naiveCalls": 102063,
+      "naiveWrong": 21226,
+      "certCalls": 34990,
+      "certWrong": 0,
+      "certObsPairs": 311,
+      "metric": {
+        "trains": 32,
+        "ordered_triples": 32768,
+        "triangle_violations": 0,
+        "count_bound_violations": 0,
+        "metric_violations": 0,
+        "cost": "integer units: insert/delete=2, shift per grid step=1; divide by 2 for ordinary VP metric"
+      },
+      "published_aggregate_reanalysis": {
+        "burst_overlap_share_spikes_approx": 0.2,
+        "share_false_negatives_approx": 0.4,
+        "relative_risk_vs_other": 2.666666666666667
+      }
+    },
+    "benchmark_scope": "finite synthetic exact integer feasibility, count pairs weighted equally (not physiology distribution); same observed inputs, certificate additionally uses assumed calibration; no resource superiority or human validation. VP finite smoke test, analytic metric property is known."
+  },
+  "control_axes": {
+    "measurement": "human technical feasibility and animal independent paired measurements",
+    "modulation": "prior selected neuron upregulation with feedback, no new result",
+    "causal_effect": "not identified",
+    "selective": "not newly established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not measured",
+    "generalization": "not established; state and species shifts"
+  },
+  "red_team": [
+    "Same detected firing may arise from false positives or changed recall; measurement and causal effect distinct.",
+    "Neither paired animal truth nor human device feasibility proves voluntary access.",
+    "S3 is an unreviewed preprint; approximate pooled shares cannot be converted into confidence intervals or human recall bounds.",
+    "Two of six walking participants is descriptive, not randomized device comparison or full neural coverage.",
+    "Common arousal and state-linked artifact may confound learning; participant-level uncertainty, publication bias and sample clustering not resolved.",
+    "No independent raw waveforms, no physiological parameter fit, no equal resource benchmark.",
+    "Only literature and offline mathematics; no self-experiment or clinical recommendation."
+  ],
+  "negative_null_findings": [
+    "Naive sign can be wrong even with perfect precision when recall changes.",
+    "Bounded method abstains if interval includes zero; exact integer coverage is not biological coverage.",
+    "Raw data acquisition failed DNS; no held-out human test, no independent human recall/precision or b calibration.",
+    "Directory listing failed, exact scheduled-slot path and parent checkpoint checked; no broad same-slot file-name scan."
+  ],
+  "next_frontier": "F08u",
+  "next_question": "Can a prospective, independently calibrated, state-stratified recall/precision bound remain valid in human feedback and no-feedback blocks? Prioritize independent optical/pupillometry or other non-EMG physiological reference and a controlled negative condition if neural ground truth cannot be acquired; do not infer neural access from proxy control.",
+  "decisions": [
+    "Pivot from same-family EMG simulation to state-conditioned neural classification errors.",
+    "Chose synthetic integer recall/precision bands and fixed VP shift cost; not empirical or preregistered.",
+    "Only independent source abstracts/results with explicit provenance; unknown values null."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_separate": true,
+    "other_projects": false
+  }
+}
