@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-151",
-  "last_path": "BKM/runs/20261210T101121Z-BKM-151.json",
-  "last_commit": "fde30bc03318ae4482faf3ab004078173d1583ac",
+  "last_run": "BKM-152",
+  "last_path": "BKM/runs/20261210T111121Z-BKM-152.json",
+  "last_commit": "1861bb58bc21ba1c3385b8b46a3d64a6abbdd56f",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -651,9 +651,13 @@
     "10.1016/j.clinph.2013.03.006",
     "10.1016/j.neuroimage.2014.06.066",
     "10.3233/nre-131039",
-    "10.3390/brainsci11091234"
+    "10.3390/brainsci11091234",
+    "10.1098/rspb.2025.1407",
+    "10.1038/s41539-025-00373-8",
+    "10.3389/fnbeh.2024.1388495",
+    "10.1007/s00426-024-02041-9"
   ],
-  "next_frontier": "F08j",
+  "next_frontier": "F08k",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -942,7 +946,8 @@
     "F08f M0149: identical one-time marginals; fixed .1/.9 transition nuisances separated by two flips (TV .32); symmetric NP optimal at fixed worst FPR, but iid fair switching reproduces entire target path. Frozen-gate independent participant Hoeffding lower gap design. Raw SSVEP DNS blocked, README available; no verified null ground truth or raw benchmark. F08b remains open.",
     "F08g M0150: symmetric privately randomized readout model, conditional match leakage rho, q=b+(a-b)rho; target t>q yields minimax randomized binomial upper-tail test even against history-adaptive nuisances under uniform conditional bound. If t in [lo,q], context-symmetric iid mimic matches all paths. At a=.95,b=.05,t=.8, rho>=5/6 destroys advantage. No physiological rho estimate, no raw waveform benchmark; independent evoked MEP is non-specific (tactile imagery), Kim FMA group-time null; preserve F08b.",
     "F08h M0151: paired exact McNemar tests + intersection-union for positive min population reward gap; no multiplicity penalty for all-pass global claim, min of per-contrast lower bounds is valid for min gap. At n=32, true gap .30 power ranges .5106-.9503 with discordance; prior simultaneous Hoeffding more conservative. MI/TI digit decoding not mechanism discrimination; aligned raw data on request; no conditional mimic or real biological benchmark. Preserve F08b.",
-    "F08i M0152: sharp Frechet bounds on matched all-pass persistence; p=.8 each across 5 sessions permits R=0 vs .8; 4680 exact finite checks. Vasilyev n=7 experienced users published Table 1 mean +1.38 ERDd, median -.59, excluding largest -.6217; descriptive, group feedback p=.086495 and day p=.15972 not equivalence. Figshare DNS failed; no raw MI/TI data, no causal retention. Preserve F08b."
+    "F08i M0152: sharp Frechet bounds on matched all-pass persistence; p=.8 each across 5 sessions permits R=0 vs .8; 4680 exact finite checks. Vasilyev n=7 experienced users published Table 1 mean +1.38 ERDd, median -.59, excluding largest -.6217; descriptive, group feedback p=.086495 and day p=.15972 not equivalence. Figshare DNS failed; no raw MI/TI data, no causal retention. Preserve F08b.",
+    "F08j M0153: feedback-off pole h=a-g cannot distinguish passive recovery and internal correction; independent centered sensory-estimate probe identifies effective g only under exclusion; direct path d makes observed coefficient d-g. Positive g not conscious control. Motor analogues Chen/Nardi/Hill/Scotto; Hill retention group interaction and aftereffect dissociate. Figshare DNS blocked, no aligned target/nuisance feedback-off raw benchmark. Preserve F08b and F08j."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1575,17 +1580,21 @@
     "23643578",
     "24999037",
     "24401829",
-    "34573253"
+    "34573253",
+    "40730242",
+    "41168222",
+    "38720784",
+    "39535610"
   ],
-  "next_question": "Can an open longitudinal dataset with aligned participant-level scores support all-pass observed persistence at frozen thresholds, with independently labelled target/nuisance and feedback-off sessions? Separate feedback-dependent acquisition from maintenance and test causal real-vs-sham difference; if unavailable, report null and use public derived metrics only. Preserve F08b.",
+  "next_question": "Can matched command-on/off and independent measured disturbance responses identify intent-dependent internal feedback gain separately from automatic reflex, passive plant dynamics and direct probe effects? Seek existing safe motor/BCI data with frozen target and negative control; preserve F08b and F08j longitudinal raw-data gap.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0152",
+    "math": "BKM-M0153",
     "computed": true,
     "raw_waveforms": false,
-    "published_coefficients": true
+    "published_F_reanalysis": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
