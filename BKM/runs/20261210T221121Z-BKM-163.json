@@ -1,0 +1,419 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-163",
+  "scheduled_slot_utc": "2026-12-10T22:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-162",
+    "path": "BKM/runs/20261210T211121Z-BKM-162.json",
+    "commit": "399a368f47847a7af5ac3d65a3c4506c9b08a397",
+    "checkpoint_blob": "a8f56cade55e306ba9e20537aa180507215af50c"
+  },
+  "frontier": "F08u",
+  "source_ledger": {
+    "new_dois": [
+      "10.3758/s13428-011-0109-5",
+      "10.3758/s13428-013-0327-0",
+      "10.1109/embc53108.2024.10782520",
+      "10.1038/s41467-025-59837-5",
+      "10.1038/s41398-026-03937-3"
+    ],
+    "new_pmids": [
+      "21637943",
+      "23468182",
+      "40039925",
+      "40379647",
+      "41856975"
+    ],
+    "distinct_publications": 5,
+    "independent_cohorts_not_certified": true,
+    "existing_revisited": [
+      {
+        "doi": "10.3758/s13428-026-02980-8",
+        "pmid": "41912993",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13035544/",
+        "finding": "Snip & Stitch estimated 71–81% PFE reduction in five humans, three authors; correction drift accumulates over saccades; not an independent absolute bound."
+      },
+      {
+        "pmid": "25953668",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637269/",
+        "finding": "Fixed artificial eye geometry and review of Gagl range; previously seen."
+      },
+      {
+        "pmid": "31987998",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/31987998/",
+        "finding": "38 healthy participants randomized yoke-controlled fMRI study found respiratory associations in connectivity signal; already seen."
+      },
+      {
+        "pmid": "41993140",
+        "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13081740/",
+        "finding": "227-study review, online correction 31.3%, basic physiology recording 18.1%; already seen."
+      }
+    ]
+  },
+  "new_evidence": [
+    {
+      "id": "S1",
+      "doi": "10.3758/s13428-011-0109-5",
+      "pmid": "21637943",
+      "date": "2011-06-03",
+      "citation": "Gagl et al., Behavior Research Methods",
+      "url": "https://link.springer.com/article/10.3758/s13428-011-0109-5",
+      "access": "full HTML methods/results",
+      "type": "controlled_human_and_artificial_eye",
+      "species": "human and physical phantom",
+      "n": 49,
+      "comparator": "sentence reading vs z-string scanning; fixed 4.5 mm diameter artificial eye at 11 orientations",
+      "measurement": "video pupil area, reported pixels and percent of baseline",
+      "unit": "percent; tracker pixel count",
+      "effect": {
+        "artificial_eye_approx_relative_range_percent": [
+          -13,
+          5
+        ],
+        "range_source": "Hayes & Petrov review of Gagl, PMC4637269; relative to artificial eye reference; primary methods confirm fixed diameter",
+        "published_example_uncorrected_percent": 5.7,
+        "estimated_bias_percent": 6,
+        "corrected_change_approx_percent": -0.3,
+        "fit_R2_physical": 0.97,
+        "fit_R2_polynomial": ">0.99"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "head-fixed single horizontal scan line",
+        "phantom geometry differs from human eye",
+        "polynomial fit in-sample",
+        "true pupil change may correlate with gaze"
+      ]
+    },
+    {
+      "id": "S2",
+      "doi": "10.3758/s13428-013-0327-0",
+      "pmid": "23468182",
+      "date": "2013-03-07",
+      "citation": "Brisson et al., Behavior Research Methods",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23468182/",
+      "access": "abstract and bibliographic metadata",
+      "type": "controlled_human_measurement",
+      "species": "human",
+      "n": null,
+      "comparator": "three corneal-reflection tracking systems during object pursuit",
+      "measurement": "gaze-dependent pupil diameter estimation",
+      "unit": null,
+      "effect": {
+        "systems_with_systematic_error": 3,
+        "systems_tested": 3
+      },
+      "uncertainty": null,
+      "confounders": [
+        "gaze direction",
+        "true pupil changes not independently clamped",
+        "device-specific measurement"
+      ]
+    },
+    {
+      "id": "S3",
+      "doi": "10.1109/embc53108.2024.10782520",
+      "pmid": "40039925",
+      "date": "2024-07",
+      "citation": "Silva et al., IEEE EMBC",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40039925/",
+      "access": "abstract",
+      "type": "human_training_observational_comparison",
+      "species": "human",
+      "n": 20,
+      "comparator": "learners vs non-learners, four EEG neurofeedback sessions",
+      "measurement": "pupil diameter and targeted EEG power features",
+      "unit": null,
+      "effect": {
+        "reported_group_difference": "not detected",
+        "reported_correlation": "not detected",
+        "coefficient": null
+      },
+      "uncertainty": null,
+      "confounders": [
+        "fatigue",
+        "learner classification",
+        "small sample",
+        "no equivalence claim"
+      ]
+    },
+    {
+      "id": "S4",
+      "doi": "10.1038/s41467-025-59837-5",
+      "pmid": "40379647",
+      "date": "2025-05",
+      "citation": "Weijs et al., Nature Communications 16:4552",
+      "url": "https://www.nature.com/articles/s41467-025-59837-5",
+      "access": "full HTML selected methods/results",
+      "type": "within_subject_controlled_human",
+      "species": "human",
+      "n": null,
+      "subsamples": {
+        "TMS": 15,
+        "EEG_slope": 23,
+        "oddball_EEG": 19
+      },
+      "comparator": "up/downregulation and resting/counting control; EEG experiment 3 reuses earlier cohort",
+      "measurement": "normalized MEP, EEG slope 30-45 Hz, P300",
+      "unit": "normalized MEP ratio; dimensionless spectral slope",
+      "effect": {
+        "MEP_mean_difference": 0.36,
+        "MEP_p": 0.006,
+        "MEP_bgEMG_adjusted_F": 8.14,
+        "MEP_bgEMG_adjusted_p": 0.01,
+        "EEG_slope_paired_t": 2.6,
+        "EEG_slope_p": 0.016,
+        "pupil_slope_correlation_all": -0.002,
+        "pupil_slope_p_all": 0.99,
+        "pupil_slope_correlation_excluding_one": 0.48,
+        "pupil_slope_p_excluding_one": 0.03
+      },
+      "uncertainty": {
+        "pupil_slope_r_CI_excluding_one": [
+          0.07,
+          0.75
+        ]
+      },
+      "confounders": [
+        "previous successful trainees selected for TMS",
+        "reused participants/data",
+        "common arousal",
+        "mental strategies",
+        "commercial interests",
+        "LC activity not directly measured",
+        "raw data restricted; source figure data public"
+      ]
+    },
+    {
+      "id": "S5",
+      "doi": "10.1038/s41398-026-03937-3",
+      "pmid": "41856975",
+      "date": "2026-03-19",
+      "citation": "Imhof et al., Translational Psychiatry 16:191",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41856975/",
+      "access": "abstract, figure captions, indexed full methods",
+      "type": "within_subject_controlled_human",
+      "species": "human",
+      "n": 23,
+      "recruited": 25,
+      "comparator": "up/downregulation vs nonregulatory control; negative vs neutral sounds",
+      "measurement": "self-rated affect, pupil, heart rate",
+      "unit": "rating scale and physiological measures; exact magnitudes not extracted",
+      "effect": {
+        "immediate_self_rated_affect": "not detected",
+        "downregulation_training_t": 4.91,
+        "df": 22,
+        "p": "<0.001",
+        "upregulation_training_p": 0.14,
+        "heart_rate": "deceleration during downregulation"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "previous participant pool and new recruits",
+        "no prospectively calculated sample size",
+        "common arousal and effort",
+        "commercial interests",
+        "association of training gains and affect not causal mediation"
+      ]
+    }
+  ],
+  "method_references": [
+    {
+      "citation": "CLRS difference constraints and shortest paths; known technique",
+      "url": "https://tanktechnology.github.io/CLRS-Lean/CLRSLean/FourthEdition/Chapter_22/Section_22_4_Difference_Constraints/",
+      "novelty": "application only"
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Springer",
+      "Nature",
+      "ETH laboratory website",
+      "CLRS-Lean"
+    ],
+    "raw_human_data": false,
+    "public_targets": [
+      {
+        "url": "https://doi.org/10.3929/ethz-b-000732589",
+        "scope": "Weijs source data for main figures; raw data restricted by authors",
+        "status": "availability statement verified; no download or analysis this turn"
+      },
+      {
+        "url": "https://osf.io/nu75x",
+        "scope": "Stribos pupil data and analysis scripts",
+        "status": "availability statement verified; no download this turn"
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u:intent/strategy",
+      "x:physical pupil log area",
+      "a:central arousal",
+      "z:gaze/geometry",
+      "y:camera measurement",
+      "v:feedback",
+      "q:independent EEG/MEP proxy",
+      "w:disturbance"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "context-dependent",
+        "evidence": [
+          "S4",
+          "S5"
+        ],
+        "condition": "trained participants; mediated hypothesis"
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "S4",
+          "S5"
+        ],
+        "condition": "not a specific LC readout"
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "variable",
+        "evidence": [
+          "S1",
+          "S2"
+        ],
+        "condition": "optical geometry; fixed phantom null"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+",
+        "evidence": [
+          "S1"
+        ],
+        "condition": "positive area and log scale"
+      },
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "variable",
+        "evidence": [],
+        "condition": "hypothetical nuisance strategy, not demonstrated learning"
+      },
+      {
+        "from": "a",
+        "to": "q",
+        "sign": "endpoint-specific",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "independent modality, not independent causal pathway"
+      },
+      {
+        "from": "y",
+        "to": "v",
+        "sign": "+",
+        "evidence": [
+          "S4"
+        ],
+        "condition": "feedback display"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "variable",
+        "evidence": [
+          "S4",
+          "S5"
+        ],
+        "condition": "learning mechanism not identified"
+      }
+    ]
+  },
+  "model": {
+    "state": "X=(x,a,z)",
+    "dynamics": "dX/dt=F(X,u,v,w;theta), e.g. local dx/dt=-kx*x+alpha*a+bu*u+wx; da/dt=-ka*a+cu*u+cv*v+wa; dz/dt=-kz*z+du*u+wz; all parameters unknown, schematic not fit",
+    "measurement": "y=H(X)+epsilon=x+b(z)+epsilon in log area units; q=Hq(X)+eta; v=pi(y)",
+    "assumptions": "For target contrast, b_i fixed across allowed policies within calibrated nuisance strata, errors included in separately justified contrast bound E; simultaneous calibration confidence required."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0164",
+    "status": "conditional analytic result, known difference-constraint mathematics applied to feedback reward integrity",
+    "definition": "Directed edge i->j with weight c_ij certifies b_j-b_i<=c_ij. All strata connected by finite paths both ways, feasible no negative cycle. For observed reward contrast g=y_j-y_i, true log area contrast delta=g-(b_j-b_i)-(eps_j-eps_i).",
+    "theorem": "g-d(i,j)-E <= delta <= g+d(j,i)+E for |eps_j-eps_i|<=E. With E=0 and no additional constraints on x, the bounds are sharp.",
+    "proof": "Sum edge inequalities along paths and take shortest distances. Upper bias difference attained by potential b_k=d(i,k)-d(i,0), satisfying all edges by triangle inequality; reverse source j attains lower difference. For anchored b_0=0 both potentials remain feasible. Negative cycles falsify joint calibration. Thus only positive lower endpoint certifies target increase. No absolute offset is needed for contrast.",
+    "counterexample": "A fixed artificial pupil can show different reported area solely because of optical geometry. A reward maximizing camera area may choose a policy affecting measurement only; the empirical studies do not demonstrate deliberate reward exploitation.",
+    "falsification": "Pre-register simultaneous edge coverage, validate on held-out device/participant/session/feedback strata with independent physical reference; reject if an edge fails or any negative cycle, or if target change lies outside interval. Missing edges yield unbounded/loose contrasts; don't substitute correlation.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function experiment(){\n const patterns=[[0,1,-1,2],[0,-2,2,-1],[0,0,0,0]], widths=[0,1,2];let graphs=0,pairChecks=0,sharpFailures=0,configs=0,comparisons=0,naiveCalls=0,naiveWrong=0,anchorCalls=0,graphCalls=0,graphWrong=0,anchorWrong=0,improvedIntervals=0,negativeCyclesDetected=0;\n function closure(edges){const d=Array.from({length:4},(_,i)=>Array.from({length:4},(_,j)=>i===j?0:Infinity));for(const [i,j,w] of edges)d[i][j]=Math.min(d[i][j],w);for(let k=0;k<4;k++)for(let i=0;i<4;i++)for(let j=0;j<4;j++)d[i][j]=Math.min(d[i][j],d[i][k]+d[k][j]);return d}\n const anchor=[];for(let i=1;i<4;i++)anchor.push([0,i,4],[i,0,4]);const base=closure(anchor);\n for(const b of patterns)for(const a of widths)for(const c of widths)for(const e of widths){const edge=[...anchor];[a,c,e].forEach((r,i)=>{const m=b[i+1]-b[i];edge.push([i,i+1,m+r],[i+1,i,-m+r])});const d=closure(edge);graphs++;const feasible=[];for(let x=-4;x<=4;x++)for(let y=-4;y<=4;y++)for(let z=-4;z<=4;z++){const v=[0,x,y,z];if(edge.every(([i,j,w])=>v[j]-v[i]<=w))feasible.push(v)}configs+=feasible.length;\n for(let i=0;i<4;i++)for(let j=0;j<4;j++)if(i!==j){pairChecks++;let lo=Infinity,hi=-Infinity;for(const v of feasible){lo=Math.min(lo,v[j]-v[i]);hi=Math.max(hi,v[j]-v[i])}if(lo!==-d[j][i]||hi!==d[i][j])sharpFailures++;if(d[i][j]+d[j][i]<base[i][j]+base[j][i])improvedIntervals++;\n for(let g=-8;g<=8;g++)for(const v of feasible){comparisons++;const truth=Math.sign(g-v[j]+v[i]);const naive=Math.sign(g), ac=g>base[i][j]?1:g< -base[j][i]?-1:0, gc=g>d[i][j]?1:g< -d[j][i]?-1:0;if(naive){naiveCalls++;if(naive!==truth)naiveWrong++}if(ac){anchorCalls++;if(ac!==truth)anchorWrong++}if(gc){graphCalls++;if(gc!==truth)graphWrong++}}\n }\n const bad=closure([...edge,[0,0,-1]]);if(bad.some((row,i)=>row[i]<0))negativeCyclesDetected++;\n }\n return {graphs,pairChecks,sharpFailures,configs,comparisons,naiveCalls,naiveWrong,anchorCalls,anchorWrong,graphCalls,graphWrong,improvedIntervals,negativeCyclesDetected,summary_reanalysis:{phantom_area_ratio:1.05/.87,phantom_apparent_change_percent:100*(1.05/.87-1),phantom_log_ratio:Math.log(1.05/.87),EEG_paired_dz:2.6/Math.sqrt(23),down_training_dz:4.91/Math.sqrt(23)}}\n}\nconsole.log(JSON.stringify(experiment()));",
+      "output": {
+        "graphs": 81,
+        "pairChecks": 972,
+        "sharpFailures": 0,
+        "configs": 2013,
+        "comparisons": 410652,
+        "naiveCalls": 386496,
+        "naiveWrong": 41660,
+        "anchorCalls": 96624,
+        "anchorWrong": 0,
+        "graphCalls": 282098,
+        "graphWrong": 0,
+        "improvedIntervals": 946,
+        "negativeCyclesDetected": 81,
+        "summary_reanalysis": {
+          "phantom_area_ratio": 1.206896551724138,
+          "phantom_apparent_change_percent": 20.68965517241379,
+          "phantom_log_ratio": 0.18805223150293962,
+          "EEG_paired_dz": 0.5421374765483945,
+          "down_training_dz": 1.0238057730202372
+        }
+      },
+      "scope": "Synthetic exact integer bounds, 4 nodes, 3 latent patterns and 27 chain widths, baseline absolute bounds ±4. Graph adds extra calibration information; not equal resource superiority. No human raw data or online controller test."
+    }
+  },
+  "control_axes": {
+    "measurement": "fixed phantom identifies optical error; independent EEG/MEP proxy exists",
+    "modulation": "pupil and other endpoints change in selected human participants",
+    "causal_effect": "within-subject assigned conditions support task modulation; feedback-specific contribution not separately established here",
+    "selective": "no LC-specific control",
+    "bidirectional": "pupil up/down conditions supported; improvement asymmetric in S5; independent LC direction not established",
+    "retention_without_feedback": "not longitudinally validated",
+    "generalization": "not established across participants/device/clinical groups"
+  },
+  "red_team": [
+    "Optical bias is distinct from actual pupil change due to luminance, gaze-linked physiology and arousal; correcting all gaze-associated changes may erase real physiology.",
+    "S4 and S5 partly use former participant pools; do not count five independent cohorts or separate reanalysis as replication.",
+    "MEP and EEG are independent modalities, not direct LC/NE measurements; common strategy may cause both changes.",
+    "S4 all-person correlation null, outlier deletion sensitivity; S3 null is not equivalence; S5 no immediate affect effect.",
+    "Commercial conflicts in S4/S5, publication bias not estimated, small samples and selection.",
+    "Edge bounds not estimated in humans; finite checks not physiology; no risky intervention, clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "No held-out raw human data or independent human recall/precision calibration.",
+    "No direct proof of deliberate sensor exploitation.",
+    "No new selective neurotransmitter access or feedback-free retention.",
+    "Directory listing not performed; exact scheduled path returned 404, latest checkpoint and preceding run read."
+  ],
+  "next_frontier": "F08v",
+  "next_question": "Can simultaneous independent optical calibration and physiological reference establish a jointly valid bias-difference graph across held-out participants, feedback and no-feedback states, and do changes in non-pupil endpoints survive a preregistered feedback-contingency interaction? Prioritize external public figure-level data; retain raw data and common-arousal limits.",
+  "decisions": [
+    "Pivot to optical phantom negative control and independent electrophysiological endpoints.",
+    "Use known shortest-path difference constraints with synthetic integer calibration, no claimed mathematical priority.",
+    "Five DOI/PMID unique; conservative cohort independence not certified; no raw download attempted."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_separate": true,
+    "other_projects": false
+  }
+}
