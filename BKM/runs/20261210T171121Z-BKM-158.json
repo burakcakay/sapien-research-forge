@@ -1,0 +1,471 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-158",
+  "scheduled_slot_utc": "2026-12-10T17:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-157",
+    "path": "BKM/runs/20261210T161121Z-BKM-157.json",
+    "commit": "954e0afca66736d670ac32cb6a37bb2d795fb2bf",
+    "checkpoint_blob": "51821771bf914c880f2dcf8280c0ff29919dcf97"
+  },
+  "frontier": "F08p",
+  "source_ledger": [
+    {
+      "citation": "Brownson-Smith et al.",
+      "date": "2025-06-23",
+      "doi": "10.1371/journal.pone.0314437",
+      "pmid": "40549812",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0314437",
+      "access": "full_text_web_and_indexed_tables",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 25,
+      "comparator": "same participants at two visits, approximately 15 days apart; no intervention",
+      "measurement": "soleus Hmax, Mmax, ratio, latency",
+      "unit": "mV, dimensionless, ms",
+      "effect": {
+        "Hmax_mean_sd": [
+          [
+            2.88,
+            2.08
+          ],
+          [
+            2.64,
+            1.94
+          ]
+        ],
+        "Mmax_mean_sd": [
+          [
+            9.84,
+            4.23
+          ],
+          [
+            9.72,
+            3.89
+          ]
+        ],
+        "ratio_mean_sd": [
+          [
+            0.33,
+            0.27
+          ],
+          [
+            0.28,
+            0.18
+          ]
+        ],
+        "ICC": {
+          "Hmax": 0.92,
+          "Mmax": 0.81,
+          "ratio": 0.63
+        },
+        "MDC": {
+          "Hmax_mV": 1.48,
+          "Mmax_mV": 4.77,
+          "ratio": 0.38
+        }
+      },
+      "uncertainty": {
+        "ICC95": {
+          "Hmax": [
+            0.82,
+            0.96
+          ],
+          "Mmax": [
+            0.62,
+            0.91
+          ],
+          "ratio": [
+            0.31,
+            0.82
+          ]
+        },
+        "raw_covariance": null
+      },
+      "confounders": [
+        "Hmax and ratio log10 transformed for ICC; Mmax not listed as transformed",
+        "electrode placement",
+        "small sample, healthy women only",
+        "no independent latent gain reference",
+        "one excluded neurophysiological record"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Gonçalves et al.",
+      "date": "2025-01-28",
+      "doi": "10.1080/08990220.2025.2458881",
+      "pmid": "39873645",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39873645/",
+      "access": "abstract",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 20,
+      "comparator": "two days, alternative trial averaging counts",
+      "measurement": "soleus recruitment curve parameters, ICC and CV",
+      "unit": "dimensionless, percent",
+      "effect": {
+        "ICC_Mmax_ratio_Hthreshold_range": [
+          0.79,
+          0.89
+        ],
+        "H_slope_ICC_range_3_to_12": [
+          0.56,
+          0.73
+        ],
+        "H_slope_ICC_15": 0.75,
+        "absolute_CV_Mmax_ratio_slope": "generally poor",
+        "between_day_p_selected": ">0.05"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "trial count changes estimator precision",
+        "no independent intervention or ground truth",
+        "abstract only"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Vangsgaard et al.",
+      "date": "2015-03-11",
+      "doi": "10.1002/mus.24645",
+      "pmid": "25762463",
+      "url": "https://onlinelibrary.wiley.com/doi/10.1002/mus.24645",
+      "access": "publisher_abstract",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 16,
+      "comparator": "two consecutive days",
+      "measurement": "trapezius H-reflex and M-wave amplitude and latency",
+      "unit": "relative percent, dimensionless ICC",
+      "effect": {
+        "ICC_range": [
+          0.7,
+          0.99
+        ],
+        "relative_SEM_percent_range": [
+          1.4,
+          34.8
+        ],
+        "relative_SRD_percent_range": [
+          3.8,
+          96.5
+        ],
+        "systematic_bias_detected": false
+      },
+      "uncertainty": null,
+      "confounders": [
+        "range across endpoints, not all same endpoint",
+        "small cohort",
+        "different nerve paths for H and M",
+        "no independent ground truth"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Chen et al.",
+      "date": "2009-12-11",
+      "doi": "10.1016/j.jelekin.2009.11.003",
+      "pmid": "20005127",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20005127/",
+      "access": "abstract",
+      "type": "human_repeated_measures",
+      "species": "human",
+      "n": 10,
+      "comparator": "joint position, force levels, two visits",
+      "measurement": "soleus Hmax, Hmax/Mmax ICC",
+      "unit": "dimensionless",
+      "effect": {
+        "rest_Hmax_ICC_neutral_plantar_dorsi": [
+          0.92,
+          0.96,
+          0.75
+        ],
+        "contraction_ICC_range": [
+          0.62,
+          0.97
+        ],
+        "ratio_ICC_neutral_plantar_dorsi": [
+          0.86,
+          0.96,
+          0.84
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "joint angle, baseline force and recruitment",
+        "small sample",
+        "no independent neural gain reference"
+      ],
+      "archive_new": true
+    },
+    {
+      "citation": "Ali and Sabbahi",
+      "date": "2001-06",
+      "doi": null,
+      "pmid": "11441638",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11441638/",
+      "access": "abstract_index",
+      "type": "human_test_retest",
+      "species": "human",
+      "n": 15,
+      "comparator": "three body positions, repeat within ten days",
+      "measurement": "soleus H-reflex amplitude and latency correlations",
+      "unit": "dimensionless r",
+      "effect": {
+        "between_day_amplitude_r_range": [
+          0.29,
+          0.56
+        ],
+        "within_day_amplitude_r_range": [
+          0.56,
+          0.97
+        ],
+        "between_day_latency_r_range": [
+          0.92,
+          0.94
+        ]
+      },
+      "uncertainty": null,
+      "confounders": [
+        "correlation is not agreement",
+        "position and loading",
+        "small cohort"
+      ],
+      "archive_new": true
+    }
+  ],
+  "method_references": [
+    {
+      "doi": "10.1016/j.jcm.2016.02.012",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5731844/",
+      "note": "Koo and Li corrected ICC formula table, erratum DOI 10.1016/j.jcm.2017.10.001; cited for standard ANOVA identity, not counted as new empirical evidence."
+    }
+  ],
+  "new_evidence": [
+    "Brownson-Smith: ratio ICC lower in point estimates than either component; not a formal comparison of correlated ICCs.",
+    "Gonçalves: good ICC coexists with poor CV for several variables.",
+    "Vangsgaard: wide endpoint-dependent smallest real difference.",
+    "Chen and Ali: posture and force dependent reproducibility."
+  ],
+  "data_access": {
+    "public_dataset": "https://osf.io/zprmv/",
+    "availability_claim": "publication and Newcastle repository identify dataset",
+    "web_project": "inaccessible",
+    "web_api": "inaccessible",
+    "container_api": "DNS resolution failure",
+    "raw_pairs": false,
+    "raw_waveforms": false,
+    "summary_reanalysis": true,
+    "prior_zenodo_integrity_gap": "unresolved",
+    "directory_listing": "GitHub fetch BKM/runs returned UNKNOWN; exact scheduled path returned 404 before creation"
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "s",
+        "type": "afferent_recruitment"
+      },
+      {
+        "id": "k",
+        "type": "spinal_gain"
+      },
+      {
+        "id": "e",
+        "type": "effector_gain"
+      },
+      {
+        "id": "H",
+        "type": "measurement"
+      },
+      {
+        "id": "M",
+        "type": "measurement"
+      },
+      {
+        "id": "R",
+        "type": "derived_measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "k",
+        "sign": null,
+        "evidence": "hypothesis; not tested here",
+        "conditions": "intent vs arousal unresolved"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": null,
+        "evidence": "hypothesis",
+        "conditions": "feedback training"
+      },
+      {
+        "from": "w",
+        "to": "s",
+        "sign": null,
+        "evidence": "Chen 20005127 and Ali 11441638 context dependence, latent mediator unverified",
+        "conditions": "posture and force"
+      },
+      {
+        "from": "s",
+        "to": "H",
+        "sign": "+",
+        "evidence": "idealized reflex path",
+        "conditions": "local monotone regime"
+      },
+      {
+        "from": "k",
+        "to": "H",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "local monotone regime"
+      },
+      {
+        "from": "e",
+        "to": "H",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "shared effector assumption"
+      },
+      {
+        "from": "e",
+        "to": "M",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "direct motor response"
+      },
+      {
+        "from": "H",
+        "to": "R",
+        "sign": "+",
+        "evidence": "algebra",
+        "conditions": "M>0"
+      },
+      {
+        "from": "M",
+        "to": "R",
+        "sign": "-",
+        "evidence": "algebra",
+        "conditions": "H>0"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,k,e)",
+    "measurement": "y=H(x)+epsilon; log H=s+k+e+a+epsH; log M=e+b+epsM; log ratio=s+k+a-b+epsH-epsM; illustrative only",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); local linear candidate A(x-x0)+Bu+Cv+Dw; parameters unestimated",
+    "u": "voluntary input",
+    "v": "external feedback",
+    "w": "disturbance"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0159",
+    "type": "conditional_algebraic_inversion_of_known_ICC_ANOVA_not_novel_universal_theorem",
+    "assumptions": [
+      "complete paired data, exactly two visits, ordinary sample SDs with denominator n-1",
+      "ICC(2,1) absolute agreement single measure, same n and scale as means/SDs",
+      "paired t CI additionally assumes approximately normal independent participant differences; limits of agreement descriptive normal approximation only"
+    ],
+    "derivation": [
+      "S=s0^2+s1^2, d=mean1-mean0, c=sample covariance",
+      "MSR=(S+2c)/2, MSE=(S-2c)/2, MSC=n*d^2/2",
+      "r=(MSR-MSE)/(MSR+MSE+2*(MSC-MSE)/n)",
+      "c=r*((1-1/n)*S+d^2)/(2*(1-r/n))",
+      "sD^2=S-2c=(S*(1-r)-r*d^2)/(1-r/n)",
+      "TOST minimum symmetric margin=abs(d)+t_(.95,n-1)*sD/sqrt(n); actual equivalence requires prospectively justified margin strictly larger"
+    ],
+    "falsification": "Direct paired data must recover the covariance within rounding uncertainty; mismatch falsifies shared-scale/model/n assumptions or indicates reporting error. Check abs(c)<=s0*s1 and sD^2>=0.",
+    "test": {
+      "language": "JavaScript",
+      "code": "let checked=0,skipped=0,maxerr=0;\nfor(let z=0;z<65536;z++){let a=[],b=[],q=z;for(let i=0;i<4;i++){a.push(q%4);q=Math.floor(q/4);b.push(q%4);q=Math.floor(q/4)}\nlet n=a.length,ma=a.reduce((s,x)=>s+x,0)/n,mb=b.reduce((s,x)=>s+x,0)/n,d=mb-ma;\nlet s0=a.reduce((s,x)=>s+(x-ma)**2,0)/(n-1),s1=b.reduce((s,x)=>s+(x-mb)**2,0)/(n-1),c=a.reduce((s,x,i)=>s+(x-ma)*(b[i]-mb),0)/(n-1);\nlet mr=(s0+s1+2*c)/2,me=(s0+s1-2*c)/2,mc=n*d*d/2,den=mr+me+2*(mc-me)/n;if(!den){skipped++;continue}\nlet r=(mr-me)/den;if(Math.abs(1-r/n)<1e-12){skipped++;continue}\nlet recovered=r*((1-1/n)*(s0+s1)+d*d)/(2*(1-r/n));maxerr=Math.max(maxerr,Math.abs(c-recovered));checked++}\nreturn {checked,skipped,maxerr};",
+      "output": {
+        "checked": 65532,
+        "skipped": 4,
+        "maxerr": 6.661338147750939e-16
+      }
+    },
+    "published_summary": {
+      "source": "Brownson-Smith Table 1/2 Mmax only; H and ratio ICC use transformed data and cannot be inverted with raw-scale summary",
+      "code": "function calc(n,s0,s1,d,r){let S=s0*s0+s1*s1,c=r*((1-1/n)*S+d*d)/(2*(1-r/n)),sd=Math.sqrt(S-2*c),hw=1.7108820799*sd/Math.sqrt(n);return {cov:c,pearson:c/(s0*s1),sd,ci90:[d-hw,d+hw],min_margin:Math.abs(d)+hw,loa:[d-1.96*sd,d+1.96*sd]}}\nlet a=calc(25,4.23,3.89,-.12,.81),corners=[];for(let s of [4.225,4.235])for(let q of [3.885,3.895])for(let dd of [-.13,-.11])for(let rr of [.805,.815])corners.push(calc(25,s,q,dd,rr));return {a,rounding_margin:[Math.min(...corners.map(x=>x.min_margin)),Math.max(...corners.map(x=>x.min_margin))],rounding_sd:[Math.min(...corners.map(x=>x.sd)),Math.max(...corners.map(x=>x.sd))]};",
+      "output": {
+        "a": {
+          "cov": 13.276097560975613,
+          "pearson": 0.8068270804679277,
+          "sd": 2.5441707643255356,
+          "ci90": [
+            -0.9905552337780089,
+            0.7505552337780089
+          ],
+          "min_margin": 0.9905552337780089,
+          "loa": [
+            -5.10657469807805,
+            4.8665746980780495
+          ]
+        },
+        "rounding_margin": [
+          0.9681603169882165,
+          1.012818601812614
+        ],
+        "rounding_sd": [
+          2.507140670471845,
+          2.58078371139326
+        ]
+      },
+      "rounding_note": "corner sensitivity, not sampling CI; for local positive r and negative d monotone over specified ranges",
+      "interpretation": "1 mV illustrative margin straddles rounding-sensitive cutoff; no prospective margin or valid equivalence conclusion. Individual agreement limits much wider than mean CI; not a validated tolerance interval."
+    }
+  },
+  "control_axes": {
+    "measurement": "supported",
+    "modulation": "context dependent observational differences, not new voluntary modulation",
+    "causal": "not established",
+    "selective": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "limited to population/context"
+  },
+  "red_team": [
+    "ICC model and scale must match; ICC is not Pearson correlation",
+    "summary rounded, no raw paired validation, no proof of normal paired differences",
+    "ratio reliability cannot prove mechanism specificity; shared arousal, recruitment, electrode placement",
+    "MDC and derived limits of agreement are not clinical margins",
+    "small cohorts and publication bias not quantified",
+    "no energy or runtime cost comparison",
+    "no self-experiment or clinical directions"
+  ],
+  "negative_null_findings": [
+    "No raw independent physiological benchmark; OSF access failed",
+    "No valid cross-context equivalence certification; no independent latent reference",
+    "No new selective, bidirectional, retained autonomic access",
+    "Ratio normalization did not improve point-estimate reliability in Brownson-Smith"
+  ],
+  "next_frontier": "F08q",
+  "next_question": "Can covariance reconstructed from matched-scale ICC be verified against raw paired observations, then used to optimize log H - lambda log M on held-out participant data with an independent neural reference or calibrated common-mode constraint? Preserve F08b/F08j/F08l and raw data gaps.",
+  "decisions": [
+    "Use ICC inversion rather than inventing missing covariance; choose illustrative 1 mV only to expose rounding boundary",
+    "Use Mmax only because H and ratio ICCs were calculated on log scale",
+    "Expand to reliability statistics and OSF; no physical intervention"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
