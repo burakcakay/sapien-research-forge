@@ -1,0 +1,418 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-143",
+  "scheduled_slot_utc": "2026-12-10T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-142",
+    "path": "BKM/runs/20261210T011121Z-BKM-142.json",
+    "commit": "578b18d2b773cbe6fe3b3eb2ecc1cc5896856e75",
+    "checkpoint_blob": "b665027e9f552cd33cade6aef5338f42e61d85f8"
+  },
+  "frontier": "F08a",
+  "source_ledger": {
+    "searched": [
+      "PubMed",
+      "PMC",
+      "MDPI",
+      "OpenAlex",
+      "Mendeley Data",
+      "PhysioNet",
+      "public GitHub"
+    ],
+    "new_dois": [
+      "10.3389/fnins.2020.597941",
+      "10.3389/fncom.2022.822987",
+      "10.1016/j.jelekin.2012.01.001",
+      "10.3390/s26030917"
+    ],
+    "new_pmids": [
+      "33584176",
+      "35959164",
+      "22296869",
+      "41682433"
+    ],
+    "duplicates_excluded": [
+      "10.1109/tim.2019.2906967",
+      "10.1088/1741-2552/aeb0ce"
+    ],
+    "novel_count": 4
+  },
+  "new_evidence": [
+    {
+      "citation": "Li et al., Front Neurosci",
+      "date": "2021-01-15",
+      "doi": "10.3389/fnins.2020.597941",
+      "pmid": "33584176",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7873899/",
+      "access": "full text methods/results and table 1",
+      "type": "human within-record algorithm comparison plus simulation",
+      "organism": "human and simulated",
+      "n": 8,
+      "comparator": "conventional ICA and simulated EMG reference; same recorded trials",
+      "measurement": "reduction in baseline-normalized z-scored high-frequency power, percent; mu-band feature",
+      "unit": "percentage points / percent reduction",
+      "effect": {
+        "real_reference": 75.31,
+        "simulated_reference": 63.46,
+        "conventional": 48.88
+      },
+      "uncertainty": "real vs simulated reference not significantly different at group level according to authors; paired exploratory table reanalysis below",
+      "confounders": [
+        "HF power is not pure EMG",
+        "same recordings; thresholds optimized",
+        "120 trials clustered in 8 men",
+        "mu feature preservation does not prove absolute signal fidelity"
+      ]
+    },
+    {
+      "citation": "Queiroz et al., Front Comput Neurosci",
+      "date": "2022-07-26",
+      "doi": "10.3389/fncom.2022.822987",
+      "pmid": "35959164",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9361713/",
+      "access": "full text abstract and data availability",
+      "type": "human experimental algorithm comparison",
+      "organism": "human",
+      "n": 10,
+      "comparator": "multiple decomposition and adaptive filtering methods",
+      "measurement": "time-frequency features of facial EMG contamination",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "no direct neural ground truth",
+        "muscle-specific overlap",
+        "raw data not publicly available per authors"
+      ]
+    },
+    {
+      "citation": "Willigenburg et al., J Electromyogr Kinesiol",
+      "date": "2012-01-31",
+      "doi": "10.1016/j.jelekin.2012.01.001",
+      "pmid": "22296869",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22296869/",
+      "access": "indexed abstract",
+      "type": "comparative semi-synthetic contamination of EMG with ECG",
+      "organism": "human-derived signals",
+      "n": null,
+      "comparator": "ICA with vs without separately measured ECG; other filters",
+      "measurement": "relative RMS error, envelope correlations and mean power frequency",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "constructed additive mixing",
+        "independence of ECG and EMG may not hold in natural recordings",
+        "not neural EEG or voluntary modulation"
+      ]
+    },
+    {
+      "citation": "Kolodziej, Majkowski, Wiszniewski, Sensors",
+      "date": "2026-01-31",
+      "doi": "10.3390/s26030917",
+      "pmid": "41682433",
+      "url": "https://www.mdpi.com/1424-8220/26/3/917",
+      "access": "full text methods and results tables",
+      "type": "human simultaneous EEG/EMG/EOG within-record algorithm comparison, LOSO classifier evaluation",
+      "organism": "human",
+      "n": 12,
+      "comparator": "occipital-only pipeline with identical FFT feature/classifier family vs auxiliary LS",
+      "measurement": "SSVEP three-class accuracy",
+      "unit": "percentage points",
+      "effect": {
+        "svm_reported_mean_gain": 9.1,
+        "svm_sd": 6.4,
+        "cnn_reported_mean_gain": 9.9,
+        "cnn_sd": 8.2,
+        "cnn_negative_subject_gain": -1
+      },
+      "uncertainty": "participant-level exploratory summary below; overlapping LOSO training folds",
+      "confounders": [
+        "visual evoked response not selective voluntary control",
+        "Cz/Fp1 may contain genuine neural signal",
+        "1-s window-specific regression",
+        "63 reference subsets optimized by participant accuracy: not independent proof of minimum hardware",
+        "no independent absolute neural ground truth"
+      ]
+    }
+  ],
+  "data_access": {
+    "dataset": "https://github.com/kolodzima/EEG_artefact_SSVEP_EMG_EOG",
+    "description": "12 subjects, simultaneous auxiliary EEG/EMG/EOG and occipital EEG, 3 conditions 7/8/9Hz; 256Hz, one-second windows",
+    "retrieved": "S01.zip via GitHub, blob e098191a10cfae5da2853576bdc930814e683940; all three ZIP entries decompressed and lengths checked: 715881,716639,716777 bytes; MATLAB 7.3 HDF5 headers confirmed",
+    "blocker": "available JS runtime lacks HDF5 reader; no numeric waveform arrays decoded. Direct PhysioNet and Mendeley DNS failed. No independent held-out waveform analysis or matched coverage comparison.",
+    "published_table_reanalysis": {
+      "inputs": {
+        "real": [
+          64.42,
+          67,
+          90.96,
+          54.19,
+          99,
+          91.4,
+          79.94,
+          55.57
+        ],
+        "sim": [
+          65.77,
+          56.16,
+          83.62,
+          50,
+          99,
+          83.08,
+          69.79,
+          56.45
+        ],
+        "ica": [
+          51.8,
+          52.96,
+          52.54,
+          26.76,
+          82.06,
+          56.99,
+          61.92,
+          41.99
+        ],
+        "svm": [
+          25.6,
+          3.3,
+          12.9,
+          4.5,
+          6.6,
+          3.9,
+          6.1,
+          7.8,
+          7.2,
+          11.1,
+          16.7,
+          3.3
+        ],
+        "cnn": [
+          29.4,
+          2.7,
+          9.7,
+          3.9,
+          10.1,
+          1.3,
+          -1,
+          8,
+          9.1,
+          8.3,
+          22.4,
+          3.8
+        ]
+      },
+      "stats": {
+        "real_vs_ica": {
+          "n": 8,
+          "mean": 21.932499999999997,
+          "sd": 10.119001574124932,
+          "exploratory_t95": [
+            13.472802980148323,
+            30.39219701985167
+          ],
+          "sign_flip_p": 0.0078125,
+          "positive": 8,
+          "negative": 0
+        },
+        "real_vs_sim": {
+          "n": 8,
+          "mean": 4.826249999999999,
+          "sd": 5.034702253928654,
+          "exploratory_t95": [
+            0.6171335825945583,
+            9.03536641740544
+          ],
+          "sign_flip_p": 0.0625,
+          "positive": 5,
+          "negative": 2
+        },
+        "svm": {
+          "n": 12,
+          "mean": 9.083333333333334,
+          "sd": 6.6365151497855654,
+          "exploratory_t95": [
+            4.866692777824587,
+            13.29997388884208
+          ],
+          "sign_flip_p": 0.00048828125,
+          "positive": 12,
+          "negative": 0
+        },
+        "cnn": {
+          "n": 12,
+          "mean": 8.974999999999998,
+          "sd": 8.795362931164869,
+          "exploratory_t95": [
+            3.386693004698948,
+            14.563306995301048
+          ],
+          "sign_flip_p": 0.0009765625,
+          "positive": 11,
+          "negative": 1
+        }
+      },
+      "code": "function audit(x){let n=x.length,m=x.reduce((a,b)=>a+b,0)/n,sd=Math.sqrt(x.reduce((a,b)=>a+(b-m)**2,0)/(n-1)),t=n===8?2.364624251:n===12?2.20098516:null;let observed=Math.abs(x.reduce((a,b)=>a+b,0)),hits=0;for(let k=0;k<2**n;k++){let z=x.reduce((a,b,i)=>a+((k>>i)&1?b:-b),0);if(Math.abs(z)>=observed-1e-8)hits++}return {n,mean:m,sd,exploratory_t95:[m-t*sd/Math.sqrt(n),m+t*sd/Math.sqrt(n)],sign_flip_p:hits/2**n,positive:x.filter(v=>v>0).length,negative:x.filter(v=>v<0).length}}",
+      "interpretation": "participant summaries, not independent intervention replication; exploratory t intervals and sign flips require assumptions. LOSO folds share training data; no confirmatory inference. Real vs simulated EMG not established superior."
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_intent"
+      },
+      {
+        "id": "s",
+        "type": "neural_target"
+      },
+      {
+        "id": "a",
+        "type": "artifact"
+      },
+      {
+        "id": "y",
+        "type": "primary_measurement"
+      },
+      {
+        "id": "r",
+        "type": "aux_reference"
+      },
+      {
+        "id": "D",
+        "type": "contrast"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "s",
+        "to": "y",
+        "sign": "+",
+        "evidence": "measurement model",
+        "conditions": "additive calibrated proxy"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "+",
+        "evidence": "Li, Kolodziej",
+        "conditions": "EMG/EOG overlap"
+      },
+      {
+        "from": "a",
+        "to": "r",
+        "sign": "+",
+        "evidence": "Li, Kolodziej",
+        "conditions": "scaled reference"
+      },
+      {
+        "from": "s",
+        "to": "r",
+        "sign": "unknown",
+        "evidence": "model hypothesis",
+        "conditions": "neural leakage possible"
+      },
+      {
+        "from": "y",
+        "to": "D",
+        "sign": "+",
+        "evidence": "definition"
+      },
+      {
+        "from": "r",
+        "to": "D",
+        "sign": "-",
+        "evidence": "definition"
+      },
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": "not tested this round"
+      },
+      {
+        "from": "D",
+        "to": "v",
+        "sign": "unknown",
+        "evidence": "proposed feedback mapping"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,a,latent_arousal)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unspecified; no fitted dynamics",
+    "measurement": "Y=s+a; R=a+lambda*s+n; y=H(x)+epsilon; D=Y-R=(1-lambda)*s-n",
+    "inputs": {
+      "u": "volitional",
+      "v": "external feedback",
+      "w": "arousal, movement, sensor drift"
+    },
+    "units": "normalized complex target coefficient"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0144",
+    "type": "conditional sharp minimax separation criterion; elementary triangle inequality / overlapping observation sets, not novelty claim",
+    "assumptions": [
+      "complex s,a,lambda,n; |a|<=A, |lambda|<=L<1, |n|<=N",
+      "reference calibrated to unit artifact transfer; remaining mismatch and both measurement errors included in n",
+      "compare primary Y alone vs contrast D alone, not unrestricted joint Y,R estimator",
+      "arbitrary nuisance values, target class |s|>=T, null s=0"
+    ],
+    "derivation": "Null Y fills disk radius A, alternative contains nearest distance max(0,T-A); disjoint iff T>2A. Null D fills disk radius N; alternative closest radius max(0,(1-L)T-N) by triangle inequality, attainable with lambda=L and aligned noise. Hence perfect uniform detection using D iff (1-L)T>2N. Reference improves worst-case detection threshold iff N/(1-L)<A. Equality gives overlap; L>=1 permits lambda=1, annihilating signal. Sharp amplitude bounds from triangle inequality: max(0,(|D|-N)/(1+L))<=|s|<=(|D|+N)/(1-L). Not an empirical calibration or bound on arbitrary joint estimator.",
+    "countermodel": "s=0 and s=T with lambda=L can yield same D when (1-L)T<=2N; e.g. L=1, n=0, D=0 for every target. Primary-only overlap constructed similarly.",
+    "computation": {
+      "type": "exact integer real-axis stress test of inequalities and boundary separation; analytic proof covers complex case",
+      "code": "function check(){let count=0,violations=0,sharp_overlap=0,sharp_separation=0;for(let L=0;L<10;L++)for(let N=0;N<=10;N++)for(let T=1;T<=30;T++){// S=T/10, lambda=L/10, N=N/100: scaled 100\nlet minimum=(10-L)*T,dist=Math.max(0,minimum-N),separated=minimum>2*N;if((dist>N)!==separated)violations++;if(separated)sharp_separation++;else sharp_overlap++;\nfor(let ell=-L;ell<=L;ell++)for(let noise=-N;noise<=N;noise++){let D=(10-ell)*T-noise;count++;if(Math.abs(D)>((10+L)*T+N)||Math.abs(D)<minimum-N)violations++;if(separated&&Math.abs(D)<=N)violations++}}\nreturn {count,violations,sharp_overlap,sharp_separation}}",
+      "output": {
+        "count": 363000,
+        "violations": 0,
+        "sharp_overlap": 292,
+        "sharp_separation": 3008
+      }
+    },
+    "falsification": "independent paired signal injection and subject-held-out physical reference calibration; bound N and L prospectively; evaluate false positives, sensitivity, amplitude and coverage at matched resources; violation refutes applicability not algebra",
+    "limitations": "bounded errors assumed, no guarantee under unknown reference coupling or distribution shift; actual joint observations may improve; no physiological control inference"
+  },
+  "control_axes": {
+    "measurability": "published simultaneous proxy improvements",
+    "modulation": "not newly tested",
+    "causal_effect": "algorithm comparison on same data, not biological intervention",
+    "selective_control": null,
+    "bidirectional_control": null,
+    "feedback_free_retention": null,
+    "generalization": "published LOSO classifier; BKM raw independent replication blocked"
+  },
+  "red_team": [
+    "real EMG not shown significantly better than simulated reference in Li",
+    "high-frequency attenuation is not proof of removed EMG",
+    "neural target leakage and shared arousal unresolved",
+    "SSVEP stimulus classification not autonomous voluntary control",
+    "subset selection on same participant accuracy optimistic unless nested",
+    "participant-level small samples, overlapping LOSO folds, no publication bias estimate",
+    "physical reference sensor acquisition cost and latency unmeasured",
+    "safe offline analysis only, no clinical or self-experiment intervention"
+  ],
+  "negative_null_findings": [
+    "No matched-coverage independent BKM benchmark this round; HDF5 decode blocked",
+    "CNN one subject loses 1 pp",
+    "real vs simulated reference superiority not established",
+    "no new direct voluntary control evidence"
+  ],
+  "next_frontier": "F08b",
+  "next_question": "Can subject-held-out SSVEP auxiliary-channel regression preserve digitally injected absolute target amplitude and reduce null errors at matched coverage when reference subsets are selected only on training participants and leakage is explicitly bounded?",
+  "decisions": [
+    "chose complex scalar robust detection, compared contrast-only vs primary-only; selected published table reanalysis and public simultaneous SSVEP dataset; no measured physical cost"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": "BKM/runs/20261210T021121Z-BKM-143.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "no_main": true
+  }
+}
