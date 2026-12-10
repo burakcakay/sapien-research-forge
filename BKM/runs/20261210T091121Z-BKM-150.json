@@ -1,0 +1,612 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-150",
+  "scheduled_slot_utc": "2026-12-10T09:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261210T081121Z-BKM-149.json",
+    "last_commit": "9e0ad6644cac87844e35127f611cc8e658a5c464",
+    "checkpoint_blob": "4771276c87e3770c494f48cc41c77d828cb414db"
+  },
+  "frontier": "F08h",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.bbr.2023.114760",
+      "pmid": "37979923",
+      "date": "2023-11-17",
+      "publication_date": "2024-02-29",
+      "citation": "Sengupta and Lakshminarayanan, Behavioural Brain Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37979923/",
+      "access": "abstract",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 12,
+      "comparator": "left/right index-digit tactile vs motor imagery",
+      "measurement": "EEG mu/beta ERD and ANN within-task digit classification",
+      "unit": "percent accuracy",
+      "effect": {
+        "TI_mean": 79.3,
+        "TI_SD": 3.91,
+        "MI_mean": 81.1,
+        "MI_SD": 2.96,
+        "MI_minus_TI_pp": 1.8,
+        "p": 0.11,
+        "CI": null
+      },
+      "confounders": [
+        "not a direct MI vs TI classifier",
+        "small right-handed sample",
+        "validation split and independent EMG control unverified"
+      ],
+      "interpretation": "Both task types support digit decoding; no significant accuracy difference; not equivalence or mechanism-specific classification."
+    },
+    {
+      "doi": "10.34133/cbsystems.0118",
+      "pmid": "38912322",
+      "date": "2024-06-21",
+      "citation": "Wen, Zhong and Yao, Cyborg and Bionic Systems",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11192147/",
+      "access": "indexed methods and abstract; direct PMC open blocked",
+      "type": "controlled_human_within_subject",
+      "species": "human",
+      "n": 11,
+      "comparator": "MI, sensory imagery, tactile stimulation, left/right",
+      "measurement": "128-channel EEG at 512 Hz, source-localized alpha activity",
+      "unit": null,
+      "effect": {
+        "direction": "task differences in ipsilateral sensorimotor, frontal and right temporal areas",
+        "magnitude": null,
+        "CI": null,
+        "p": null
+      },
+      "confounders": [
+        "source inverse model and preprocessing",
+        "block context/order",
+        "small sample",
+        "sensory attention is not verified independent biological ground truth"
+      ],
+      "data": "on reasonable request",
+      "interpretation": "Candidate spatial contrast, not independent subject-held-out validated assay."
+    },
+    {
+      "doi": "10.1016/j.cogbrainres.2005.08.014",
+      "pmid": "16236487",
+      "date": "2005-10-19",
+      "publication_date": "2005-12",
+      "citation": "Neuper et al., Cognitive Brain Research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16236487/",
+      "access": "abstract",
+      "type": "controlled_human_clinical_trial",
+      "species": "human",
+      "n": 14,
+      "comparator": "kinesthetic and visual-motor imagery, execution and observation",
+      "measurement": "multichannel EEG classifier accuracy",
+      "unit": "percent",
+      "effect": {
+        "kinesthetic": 67,
+        "visual_motor": 56,
+        "execution_and_observation_approx": 80,
+        "CI": null,
+        "p": null
+      },
+      "confounders": [
+        "task mode and cue differences",
+        "held-out participant validation not established",
+        "uncertainty unavailable"
+      ],
+      "interpretation": "Imagery strategy changes EEG decoding; not selective access proof."
+    },
+    {
+      "doi": "10.1109/tbme.2022.3201241",
+      "pmid": "36001509",
+      "date": "2022-08-24",
+      "publication_date": "2023-02",
+      "citation": "Zhong et al., IEEE TBME",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36001509/",
+      "secondary_url": "https://xplorestaging.ieee.org/document/9866106",
+      "access": "indexed abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 26,
+      "group_n": null,
+      "comparator": "tactile-assisted training vs MI-only control",
+      "measurement": "post-assistance MI classification and ERD/ERS",
+      "unit": "percent accuracy",
+      "effect": {
+        "pre_mean": 73.2,
+        "pre_SD": 16.3,
+        "post_mean": 83.2,
+        "post_SD": 11.4,
+        "within_training_difference_pp": 10,
+        "p": 0.0014,
+        "between_group_interaction": null,
+        "CI": null
+      },
+      "confounders": [
+        "within-group significance is not between-group effect",
+        "immediate transfer only",
+        "expectancy and task context",
+        "possible cohort overlap with Wen not established"
+      ],
+      "interpretation": "Immediate unassisted task performance improved within training group; durable retention and selective physiology not demonstrated."
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/j.bbr.2023.114760",
+      "claim": "Both task types support digit decoding; no significant accuracy difference; not equivalence or mechanism-specific classification."
+    },
+    {
+      "doi": "10.34133/cbsystems.0118",
+      "claim": "Candidate spatial contrast, not independent subject-held-out validated assay."
+    },
+    {
+      "doi": "10.1016/j.cogbrainres.2005.08.014",
+      "claim": "Imagery strategy changes EEG decoding; not selective access proof."
+    },
+    {
+      "doi": "10.1109/tbme.2022.3201241",
+      "claim": "Immediate unassisted task performance improved within training group; durable retention and selective physiology not demonstrated."
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "doi": "10.1007/s00429-025-03053-w",
+      "pmid": "41417240",
+      "reason": "already seen",
+      "url": "https://link.springer.com/article/10.1007/s00429-025-03053-w",
+      "reanalysis": "16 paired EEG/fNIRS participants, MI/TI ERD r=.84; TI postcentral preference only significant in functional ROI p=.003, anatomical p=.101; not direct proof of classification or selective mechanism; data on request."
+    }
+  ],
+  "data_access": {
+    "raw_waveforms": false,
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "Springer abstract",
+      "IEEE indexed abstract",
+      "NEMAR",
+      "AWS Registry of Open Data"
+    ],
+    "matched_data": "Wen and Yakovlev data on request; no downloadable exact paired MI/TI/rest plus reference assay identified in this search.",
+    "nearby_open_data": [
+      {
+        "url": "https://www.nemar.org/dataset/nm000329?v=v1.0.5",
+        "reason": "MI under vibrotactile distraction, not TI-only negative condition; unsuitable substitute for current hypothesis."
+      },
+      {
+        "url": "https://registry.opendata.aws/eegmmidb/",
+        "reason": "MI/execution/rest, not TI. No raw download attempted this round."
+      }
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_MI",
+      "u_TI",
+      "u_attention",
+      "shared_sensorimotor",
+      "motor_specific_latent",
+      "sensory_specific_latent",
+      "EMG",
+      "arousal",
+      "EEG_ERD",
+      "fNIRS",
+      "reward",
+      "learning"
+    ],
+    "edges": [
+      {
+        "from": "u_MI",
+        "to": "shared_sensorimotor",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.bbr.2023.114760"
+        ],
+        "condition": "imagery vs baseline; ERD magnitude not raw power"
+      },
+      {
+        "from": "u_TI",
+        "to": "shared_sensorimotor",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.bbr.2023.114760"
+        ],
+        "condition": "imagery vs baseline"
+      },
+      {
+        "from": "shared_sensorimotor",
+        "to": "EEG_ERD",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.bbr.2023.114760"
+        ],
+        "condition": "ERD magnitude"
+      },
+      {
+        "from": "motor_specific_latent",
+        "to": "fNIRS",
+        "sign": "unknown",
+        "evidence": [
+          "10.1007/s00429-025-03053-w"
+        ],
+        "condition": "candidate spatial contrast, not established causal mediation"
+      },
+      {
+        "from": "sensory_specific_latent",
+        "to": "fNIRS",
+        "sign": "unknown",
+        "evidence": [
+          "10.1007/s00429-025-03053-w"
+        ],
+        "condition": "ROI dependent"
+      },
+      {
+        "from": "u_attention",
+        "to": "shared_sensorimotor",
+        "sign": "unknown",
+        "evidence": [
+          "10.34133/cbsystems.0118"
+        ],
+        "condition": "sensory attention task"
+      },
+      {
+        "from": "EMG",
+        "to": "EEG_ERD",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-141"
+        ],
+        "condition": "artifact"
+      },
+      {
+        "from": "arousal",
+        "to": "fNIRS",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothetical nuisance"
+      },
+      {
+        "from": "EEG_ERD",
+        "to": "reward",
+        "sign": "design",
+        "evidence": [],
+        "condition": "frozen assay"
+      },
+      {
+        "from": "fNIRS",
+        "to": "reward",
+        "sign": "design",
+        "evidence": [],
+        "condition": "candidate combined assay"
+      },
+      {
+        "from": "reward",
+        "to": "learning",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-146"
+        ],
+        "condition": "hypothesis, not demonstrated here"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(shared,motor,sensory,arousal,EMG,learning)",
+    "measurement": "y=H(x)+epsilon; EEG ERD and hemodynamic proxy have different temporal response; include reference EMG",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u=assigned intent/strategy, v=feedback, w=attention/arousal/muscle/measurement disturbances; theta not fitted",
+    "design": "freeze score and threshold on disjoint training participants, then one predeclared binary outcome per condition per independent test participant, randomized task order; controls independently assigned but internal intent not directly observed."
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0151",
+    "type": "known paired exact inference and intersection-union testing, BKM application",
+    "assumptions": [
+      "iid test participants, paired binary reward outcomes T and Q_j, prespecified frozen gate, fixed n, each participant's paired outcomes may be dependent; dependence among contrasts permitted.",
+      "target vs nuisance labels are assigned tasks, not ground-truth internal mechanisms",
+      "same participant count and observations for method comparisons"
+    ],
+    "derivation": [
+      "Let b_j count T=1,Q_j=0 and c_j count T=0,Q_j=1. Population gap Delta_j=p_plus-p_minus=d(2*pi-1), d=p_plus+p_minus, pi=p_plus/d.",
+      "Given m=b+c, b ~ Bin(m,pi). H0 Delta_j<=0 implies pi<=.5 for d>0. Upper binomial tail at .5 gives conservative exact p_j; m=0 yields p=1.",
+      "H0 min_j Delta_j<=0 is union of individual nulls. Reject only if max_j p_j<=alpha. At least one null is true under global null, so probability of rejecting all <=alpha regardless cross-contrast dependence. No Bonferroni across j needed for this specific global claim; not simultaneous claims about every interval.",
+      "For a numerical lower bound per contrast use one-sided Clopper-Pearson lower bounds d_L and pi_L at alpha/2 each. If pi_L>=.5, L_j=d_L(2*pi_L-1), otherwise use -1. By union bound coverage >=1-alpha. min_j L_j is a 1-alpha lower bound on min_j Delta_j because true minimizing j is fixed. Not simultaneous interval coverage.",
+      "Power for one contrast is computed by summing Bin(n,d) for m and Bin(m,pi) for b; compare paired Hoeffding and previous simultaneous Hoeffding threshold. Full multi-nuisance power depends on cross-contrast dependence and is not inferred from this table.",
+      "Population average reward gap does not bound conditional history-specific mimic probability: rare latent subgroup with Q=1 always can coexist with low marginal Q reward. Positive gap does not prove biological selectivity or feedback-free learning."
+    ],
+    "prior": [
+      "https://statbook.gatech.edu/statb4.pdf",
+      "https://cran.stat.auckland.ac.nz/web/packages/ratesci/vignettes/paired_contrasts.html"
+    ],
+    "calculation": {
+      "language": "JavaScript",
+      "method": "finite binomial probability enumeration, floating point (not exact arithmetic); exact test in statistical sense",
+      "executed": true,
+      "code": "function bin(n,p){let d=[1];for(let i=0;i<n;i++){let e=Array(i+2).fill(0);for(let k=0;k<d.length;k++){e[k]+=d[k]*(1-p);e[k+1]+=d[k]*p}d=e}return d}\nfunction tail(n,k,p){return bin(n,p).slice(k).reduce((s,x)=>s+x,0)}\nfunction lower(n,k,a){if(k===0||n===0)return 0;let l=0,h=1;for(let i=0;i<55;i++){let m=(l+h)/2;if(tail(n,k,m)<a)l=m;else h=m}return (l+h)/2}\nfunction gapLower(n,b,c,a=.05){let d=b+c,pi=lower(d,b,a/2),s=lower(n,d,a/2);return pi>=.5?s*(2*pi-1):-1}\nfunction power(n,plus,minus,alpha=.05){let d=plus+minus,pi=d?plus/d:.5,dm=bin(n,d),exact=0,hoeff=0,old=0,total=0;for(let m=0;m<=n;m++){let bm=bin(m,pi),nullm=bin(m,.5),tail=1;for(let b=0;b<=m;b++){let mass=dm[m]*bm[b],gap=(2*b-m)/n;total+=mass;if(tail<=alpha+1e-14)exact+=mass;if(gap>Math.sqrt(2*Math.log(1/alpha)/n))hoeff+=mass;if(gap>2*Math.sqrt(Math.log(4/alpha)/(2*n)))old+=mass;tail-=nullm[b]}}return {n,plus,minus,gap:plus-minus,exact,paired_hoeffding:hoeff,previous_simultaneous_hoeffding:old,mass:total}}\nfunction run(){let rows=[];for(let n of [16,32,64,128])for(let [p,q] of [[.31,.01],[.45,.15],[.6,.3],[.15,.15],[.45,.45]])rows.push(power(n,p,q));let checks=[];for(let n of [8,16,32,64])for(let i=0;i<=20;i++)checks.push(power(n,i/40,i/40).exact);return {rows,max_null_rejection:Math.max(...checks),null_grid_count:checks.length,examples:[[16,8,1],[32,12,2],[64,24,4],[128,48,8]].map(([n,b,c])=>({n,b,c,p:tail(b+c,b,.5),gap_lower:gapLower(n,b,c),observed_gap:(b-c)/n}))}}\nconsole.log(JSON.stringify(run()));",
+      "results": {
+        "rows": [
+          {
+            "n": 16,
+            "plus": 0.31,
+            "minus": 0.01,
+            "gap": 0.3,
+            "exact": 0.5285919290374477,
+            "paired_hoeffding": 0.00859598671261369,
+            "previous_simultaneous_hoeffding": 0.00035599453765756706,
+            "mass": 0.9999999999999984
+          },
+          {
+            "n": 16,
+            "plus": 0.45,
+            "minus": 0.15,
+            "gap": 0.30000000000000004,
+            "exact": 0.32893966342306086,
+            "paired_hoeffding": 0.045071197925849175,
+            "previous_simultaneous_hoeffding": 0.006140750140325129,
+            "mass": 0.9999999999999999
+          },
+          {
+            "n": 16,
+            "plus": 0.6,
+            "minus": 0.3,
+            "gap": 0.3,
+            "exact": 0.2622520474983937,
+            "paired_hoeffding": 0.09427436293570564,
+            "previous_simultaneous_hoeffding": 0.026047377432576006,
+            "mass": 0.9999999999999996
+          },
+          {
+            "n": 16,
+            "plus": 0.15,
+            "minus": 0.15,
+            "gap": 0,
+            "exact": 0.012105894231338218,
+            "paired_hoeffding": 0.0000068760477394613614,
+            "previous_simultaneous_hoeffding": 6.309735109146879e-8,
+            "mass": 0.9999999999999992
+          },
+          {
+            "n": 16,
+            "plus": 0.45,
+            "minus": 0.45,
+            "gap": 0,
+            "exact": 0.02883115433798306,
+            "paired_hoeffding": 0.0053791083116554355,
+            "previous_simultaneous_hoeffding": 0.0008294751559358559,
+            "mass": 1.0000000000000002
+          },
+          {
+            "n": 32,
+            "plus": 0.31,
+            "minus": 0.01,
+            "gap": 0.3,
+            "exact": 0.9502813105839669,
+            "paired_hoeffding": 0.07714175934348139,
+            "previous_simultaneous_hoeffding": 0.006556171918183295,
+            "mass": 0.9999999999999969
+          },
+          {
+            "n": 32,
+            "plus": 0.45,
+            "minus": 0.15,
+            "gap": 0.30000000000000004,
+            "exact": 0.663431486207019,
+            "paired_hoeffding": 0.16762683513984084,
+            "previous_simultaneous_hoeffding": 0.040576833791625674,
+            "mass": 0.9999999999999997
+          },
+          {
+            "n": 32,
+            "plus": 0.6,
+            "minus": 0.3,
+            "gap": 0.3,
+            "exact": 0.5106191568720725,
+            "paired_hoeffding": 0.22527975055515057,
+            "previous_simultaneous_hoeffding": 0.08531220743052165,
+            "mass": 0.9999999999999999
+          },
+          {
+            "n": 32,
+            "plus": 0.15,
+            "minus": 0.15,
+            "gap": 0,
+            "exact": 0.02275649348955931,
+            "paired_hoeffding": 0.00000665424955114002,
+            "previous_simultaneous_hoeffding": 5.188631182268707e-8,
+            "mass": 0.9999999999999973
+          },
+          {
+            "n": 32,
+            "plus": 0.45,
+            "minus": 0.45,
+            "gap": 0,
+            "exact": 0.03713572275959035,
+            "paired_hoeffding": 0.005523460221010052,
+            "previous_simultaneous_hoeffding": 0.0008630214780452311,
+            "mass": 1
+          },
+          {
+            "n": 64,
+            "plus": 0.31,
+            "minus": 0.01,
+            "gap": 0.3,
+            "exact": 0.9997656502936377,
+            "paired_hoeffding": 0.46383050541037346,
+            "previous_simultaneous_hoeffding": 0.13156827344663996,
+            "mass": 0.9999999999999973
+          },
+          {
+            "n": 64,
+            "plus": 0.45,
+            "minus": 0.15,
+            "gap": 0.30000000000000004,
+            "exact": 0.9264383524012882,
+            "paired_hoeffding": 0.48333538836866197,
+            "previous_simultaneous_hoeffding": 0.227400485991837,
+            "mass": 0.999999999999999
+          },
+          {
+            "n": 64,
+            "plus": 0.6,
+            "minus": 0.3,
+            "gap": 0.3,
+            "exact": 0.7897692771550932,
+            "paired_hoeffding": 0.48863378943754143,
+            "previous_simultaneous_hoeffding": 0.2785497018560682,
+            "mass": 0.9999999999999989
+          },
+          {
+            "n": 64,
+            "plus": 0.15,
+            "minus": 0.15,
+            "gap": 0,
+            "exact": 0.032314543478045334,
+            "paired_hoeffding": 0.000004365374080532471,
+            "previous_simultaneous_hoeffding": 4.318071406954943e-8,
+            "mass": 0.9999999999999978
+          },
+          {
+            "n": 64,
+            "plus": 0.45,
+            "minus": 0.45,
+            "gap": 0,
+            "exact": 0.038256649005861086,
+            "paired_hoeffding": 0.0048970541202500405,
+            "previous_simultaneous_hoeffding": 0.0008887117871390742,
+            "mass": 0.9999999999999993
+          },
+          {
+            "n": 128,
+            "plus": 0.31,
+            "minus": 0.01,
+            "gap": 0.3,
+            "exact": 0.9999999981985102,
+            "paired_hoeffding": 0.9793842300469929,
+            "previous_simultaneous_hoeffding": 0.8164345072611175,
+            "mass": 0.9999999999999936
+          },
+          {
+            "n": 128,
+            "plus": 0.45,
+            "minus": 0.15,
+            "gap": 0.30000000000000004,
+            "exact": 0.9977198511553875,
+            "paired_hoeffding": 0.910409097663229,
+            "previous_simultaneous_hoeffding": 0.7293848401889755,
+            "mass": 0.999999999999997
+          },
+          {
+            "n": 128,
+            "plus": 0.6,
+            "minus": 0.3,
+            "gap": 0.3,
+            "exact": 0.9730329795072671,
+            "paired_hoeffding": 0.8573329318762752,
+            "previous_simultaneous_hoeffding": 0.6870945995998875,
+            "mass": 1
+          },
+          {
+            "n": 128,
+            "plus": 0.15,
+            "minus": 0.15,
+            "gap": 0,
+            "exact": 0.0368036879307576,
+            "paired_hoeffding": 0.000004597903671467308,
+            "previous_simultaneous_hoeffding": 3.352832595116785e-8,
+            "mass": 0.9999999999999901
+          },
+          {
+            "n": 128,
+            "plus": 0.45,
+            "minus": 0.45,
+            "gap": 0,
+            "exact": 0.041861026164327186,
+            "paired_hoeffding": 0.00510247547337799,
+            "previous_simultaneous_hoeffding": 0.0008575272661220576,
+            "mass": 1.0000000000000013
+          }
+        ],
+        "max_null_rejection": 0.040788163750302066,
+        "null_grid_count": 84,
+        "examples": [
+          {
+            "n": 16,
+            "b": 8,
+            "c": 1,
+            "p": 0.01953125,
+            "gap_lower": 0.010459273992293391,
+            "observed_gap": 0.4375
+          },
+          {
+            "n": 32,
+            "b": 12,
+            "c": 2,
+            "p": 0.0064697265625,
+            "gap_lower": 0.03789578643522133,
+            "observed_gap": 0.3125
+          },
+          {
+            "n": 64,
+            "b": 24,
+            "c": 4,
+            "p": 0.00008999556303024292,
+            "gap_lower": 0.10877016414099722,
+            "observed_gap": 0.3125
+          },
+          {
+            "n": 128,
+            "b": 48,
+            "c": 8,
+            "p": 2.3440920510209295e-8,
+            "gap_lower": 0.16645805544163753,
+            "observed_gap": 0.3125
+          }
+        ]
+      }
+    },
+    "falsification": [
+      "An iid paired null distribution yielding rejection probability > alpha contradicts test theorem; finite grid is numerical sanity check, not proof.",
+      "Prospective independent paired participant data with lower bound <=0 fail to certify worst-nuisance separation; positive gap without EMG/attention controls cannot establish specific pathway.",
+      "Test of uniform conditional mimic bound requires stronger stratified/dynamic assumptions, not supplied here."
+    ],
+    "novelty": "Known exact McNemar, Clopper-Pearson and intersection-union logic; no new universal theorem claim."
+  },
+  "control_axes": {
+    "measurement": "human EEG and fNIRS proxies, not direct latent state",
+    "modulation": "task-associated ERD; tactile-assisted immediate performance increase",
+    "causal_effect": "randomized training comparison available, interaction not extracted",
+    "selective_control": "not demonstrated",
+    "bidirectional": "not assessed",
+    "retention_without_feedback": "immediate post-assistance result only; durable retention not assessed",
+    "generalization": "no independent raw participant benchmark"
+  },
+  "red_team": [
+    "small samples; paired trials not independent participants",
+    "different digit decoding is not mechanism discrimination",
+    "Wen and Zhong research teams overlap, cohort independence unknown",
+    "functional ROI vs anatomical contrast and multiple testing",
+    "common arousal and EMG may confound",
+    "publication bias unquantified",
+    "no equal hardware cost, latency or energy benchmark",
+    "no intervention instructions; clinical research only under specialist oversight"
+  ],
+  "negative_null_findings": [
+    "MI vs TI digit decoding difference not significant p=.11; does not establish equivalence.",
+    "Previously logged Yakovlev anatomical channel comparison p=.101, only functional ROI p=.003.",
+    "No raw aligned dataset or actual MI vs TI frozen held-out assay tested.",
+    "Exact paired test power at n=32, gap .30 varies .5106 to .9503 depending discordance; sample size alone inadequate.",
+    "No uniform conditional mimic bound, no physiological capacity expansion."
+  ],
+  "next_frontier": "F08i",
+  "next_question": "Can independently labelled same-subject MI/TI/rest blocks with simultaneous EEG/fNIRS and EMG/attention controls yield a positive worst-nuisance population reward gap using frozen scores and participant-level paired inference, and does this persist across sessions without feedback? Seek open paired data, distinguish average margin from history-conditional mimic bound; preserve F08b.",
+  "decisions": [
+    "selected paired exact inference to reduce statistical resource demand rather than another waveform toy benchmark",
+    "selected four source reports, three distinct lead teams; no assertion of independent cohorts",
+    "binary one-per-condition design is conservative; not tested in humans"
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true
+  }
+}
