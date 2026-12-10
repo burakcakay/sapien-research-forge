@@ -1,0 +1,478 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-147",
+  "scheduled_slot_utc": "2026-12-10T06:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-146",
+    "last_path": "BKM/runs/20261210T051121Z-BKM-146.json",
+    "last_commit": "f492e0b6427fce148786a8024fecb82a53d80fb7",
+    "checkpoint_blob": "e5fb41c28e34bbb00486c9d9c241c31c121d6cd9",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F08e",
+  "source_ledger": [
+    {
+      "doi": "10.1023/a:1021063416558",
+      "pmid": "12557453",
+      "date": "2002-12",
+      "title": "EEG signature and phenomenology of alpha/theta neurofeedback training versus mock feedback",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12557453/",
+      "secondary_url": "https://scholars.duke.edu/publication/770355",
+      "access": "indexed abstract",
+      "type": "randomized_human",
+      "species": "human",
+      "n": null,
+      "control": "noncontingent mock feedback",
+      "measurement": "within/across-session theta/alpha ratio; subjective activation",
+      "unit": "dimensionless ratio; scale unspecified",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Contingent group increased within-session ratio relative to pattern in mock group; subjective activation decreased in both without between-group difference.",
+      "confounders": [
+        "relaxation/drowsiness",
+        "ratio numerator vs denominator ambiguity",
+        "artifact control and reward timing not verified from abstract"
+      ]
+    },
+    {
+      "doi": "10.1111/1469-8986.3840685",
+      "alternate_doi": "10.1017/s0048577201991255",
+      "pmid": "11446582",
+      "date": "2001-07-06",
+      "title": "Manipulation of frontal EEG asymmetry through biofeedback alters self-reported emotional responses and facial EMG",
+      "url": "https://www.cambridge.org/core/journals/psychophysiology/article/abs/manipulation-of-frontal-eeg-asymmetry-through-biofeedback-alters-selfreported-emotional-responses-and-facial-emg/54C2F5C177860BBCD9BF01EDB927AFE4",
+      "secondary_url": "https://pubmed.ncbi.nlm.nih.gov/11446582/",
+      "access": "publisher abstract and PubMed abstract; alternate DOI University of Arizona",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 18,
+      "control": "opposite asymmetry training, 9 per group; no sham stated",
+      "measurement": "F4 vs F3 alpha asymmetry, reported affect, facial EMG",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Reported direction-dependent asymmetry and subsequent affect/facial EMG differences.",
+      "confounders": [
+        "small women-only sample",
+        "opposite direction is not sham",
+        "common arousal and muscle contamination not ruled out by abstract",
+        "not a within-person bidirectionality test"
+      ]
+    },
+    {
+      "doi": "10.1111/psyp.13428",
+      "pmid": "31245849",
+      "date": "2019-06-27",
+      "title": "Effects of feedback delay and agency on feedback-locked beta and theta power during reinforcement learning",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31245849/",
+      "access": "indexed abstract",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "active vs observational; delay 1 vs 7 seconds",
+      "measurement": "feedback-locked theta/beta power and FRN",
+      "unit": "seconds for delay; EEG effect units not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Immediate feedback produced larger positive-negative power differences; no differential agency effect for the theta/beta contrasts; FRN showed delay/agency effects.",
+      "confounders": [
+        "EEG proxy not dopamine assay",
+        "task differs from neurofeedback",
+        "delay also changes memory/attention"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1005681",
+      "pmid": "28753639",
+      "date": "2017-07-28",
+      "title": "Self-regulation strategy, feedback timing and hemodynamic properties modulate learning in a simulated fMRI neurofeedback environment",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005681",
+      "secondary_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5550007/",
+      "access": "indexed full-text methods and abstract",
+      "type": "randomized_human_behavioral_simulation_and_computational_model",
+      "species": "human plus simulation",
+      "n": 48,
+      "control": "24 continuous vs 24 intermittent",
+      "measurement": "keyboard regulation of simulated fMRI signal and model learning",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Continuous feedback faster for human cognitive task; intermittent more reliable for computational automatic learning under delayed blurred hemodynamics. No MRI acquisition.",
+      "confounders": [
+        "keyboard behavior not physiological self-regulation",
+        "model-dependent automatic learner",
+        "timing interacts with strategy"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "id": "BKM-147-E1",
+      "doi": "10.1023/a:1021063416558",
+      "pmid": "12557453",
+      "finding": "Contingent group increased within-session ratio relative to pattern in mock group; subjective activation decreased in both without between-group difference."
+    },
+    {
+      "id": "BKM-147-E2",
+      "doi": "10.1111/1469-8986.3840685",
+      "pmid": "11446582",
+      "finding": "Reported direction-dependent asymmetry and subsequent affect/facial EMG differences."
+    },
+    {
+      "id": "BKM-147-E3",
+      "doi": "10.1111/psyp.13428",
+      "pmid": "31245849",
+      "finding": "Immediate feedback produced larger positive-negative power differences; no differential agency effect for the theta/beta contrasts; FRN showed delay/agency effects."
+    },
+    {
+      "id": "BKM-147-E4",
+      "doi": "10.1371/journal.pcbi.1005681",
+      "pmid": "28753639",
+      "finding": "Continuous feedback faster for human cognitive task; intermittent more reliable for computational automatic learning under delayed blurred hemodynamics. No MRI acquisition."
+    }
+  ],
+  "excluded_duplicate": [
+    "PMID 29582150",
+    "PMID 41680405",
+    "PMID 41275944",
+    "PMID 28373836",
+    "PMID 33166941",
+    "10.3389/fnins.2021.591006"
+  ],
+  "data_access": {
+    "raw_physiological": false,
+    "attempt": "Python requests GitHub API public EEG_artefact_SSVEP_EMG_EOG directory: DNS NameResolutionError",
+    "platforms": [
+      "PubMed indexed records",
+      "PMC indexed methods",
+      "PLOS",
+      "Cambridge",
+      "Duke institutional archive",
+      "University of Arizona institutional archive",
+      "arXiv abstract"
+    ],
+    "open_behavioral_data": "https://github.com/LewisPeacockLab/simulated-neurofeedback-data",
+    "behavioral_data_processed": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_action"
+      },
+      {
+        "id": "s",
+        "type": "latent_target"
+      },
+      {
+        "id": "a",
+        "type": "nuisance"
+      },
+      {
+        "id": "y",
+        "type": "measurement"
+      },
+      {
+        "id": "r",
+        "type": "feedback_reward"
+      },
+      {
+        "id": "d",
+        "type": "delay"
+      },
+      {
+        "id": "p",
+        "type": "strategy_policy"
+      },
+      {
+        "id": "w",
+        "type": "arousal_disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-147-E1",
+          "BKM-147-E2"
+        ],
+        "condition": "EEG proxy only"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": [
+          "PMID 28373836"
+        ],
+        "condition": "artifact-producing strategy"
+      },
+      {
+        "from": "s",
+        "to": "y",
+        "sign": "+",
+        "evidence": [
+          "model"
+        ],
+        "condition": "normalized additive local model"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [
+          "PMID 28373836"
+        ],
+        "condition": "sensor mixture"
+      },
+      {
+        "from": "y",
+        "to": "r",
+        "sign": "policy-dependent",
+        "evidence": [
+          "model"
+        ],
+        "condition": "frozen reward gate"
+      },
+      {
+        "from": "d",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-147-E3",
+          "BKM-147-E4"
+        ],
+        "condition": "timing influences learning proxy; not universal"
+      },
+      {
+        "from": "r",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": [
+          "BKM-147-E1",
+          "BKM-147-E4"
+        ],
+        "condition": "hypothesized credit assignment"
+      },
+      {
+        "from": "p",
+        "to": "u",
+        "sign": "policy-dependent",
+        "evidence": [
+          "model"
+        ],
+        "condition": "closed-loop learner"
+      },
+      {
+        "from": "w",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": [
+          "hypothesis"
+        ],
+        "condition": "shared arousal confound"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": [
+          "hypothesis"
+        ],
+        "condition": "shared arousal confound"
+      }
+    ]
+  },
+  "model": {
+    "measurement": "y=H(x)+epsilon, illustrative y=(s+a,R) with R independent measurement modality but not assumed statistically independent",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), x=(s,a,p), u=volitional strategy, v=external feedback with delay, w=disturbances. No biological parameter fit.",
+    "observation": "Z finite cell of pre-reward jointly observed channels and timing/history features",
+    "reward": "r:Z->[0,1] probability of a fixed-size positive reward at matched latency; no adaptive timing or penalties assumed"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0148",
+    "status": "proved finite-alphabet specialization of known robust hypothesis testing/minimax; not novel theorem",
+    "prior_art": {
+      "title": "A complete characterization of testable hypotheses",
+      "url": "https://arxiv.org/abs/2601.05217",
+      "access": "abstract",
+      "note": "Le Cam convex-hull total variation testability; not counted as human evidence"
+    },
+    "assumptions": [
+      "fixed finite observed alphabet",
+      "independently labelled target P and finite nuisance Q_j laws conditional on strategy; no causal ground truth inferred from labels",
+      "arbitrary randomized reward gate r with values in [0,1], same size and timing",
+      "nuisance mixture may change but component distributions are fixed",
+      "one-step expected reward, not proof of learning or utility"
+    ],
+    "statement": "max_r (E_P r - max_j E_Qj r)=min_{Q in conv{Q_j}} TV(P,Q). At fixed worst nuisance alpha, target reward <= min(1,alpha+distance). Positive uniform reward gap iff P outside nuisance convex hull. For equal fixed reward units, if true-target strategy has extra cost c relative to every nuisance, a uniform strict net-reward gap exists iff distance>c.",
+    "derivation": [
+      "replace max_j with max over convex hull; write max_r min_Q (P-Q) dot r",
+      "finite compact convex sets and bilinear payoff give minimax interchange",
+      "for fixed Q maximizing over cube chooses positive coordinates, giving half L1 distance",
+      "if P is mixture of Q_j, E_P r is weighted average of nuisance expectations and cannot exceed their maximum",
+      "at fixed alpha, for any Q mixture, E_P r<=E_Q r+TV<=alpha+TV; optimize Q. This upper bound need not be attained at given alpha."
+    ],
+    "falsification": "For a specified fixed alphabet/laws, a reward gate exceeding the bound falsifies calculation/model assumptions. In real data use independently labelled participant-held-out blocks, simultaneous confidence intervals, test changed component distributions and matched timing. Do not treat empirical point estimates as certificate.",
+    "benchmark": {
+      "type": "exact integer grid enumeration, illustrative synthetic distributions not a general or physiological benchmark",
+      "code": "()=>{const T=[10,10,10,70],N=[[10,75,10,5],[10,10,75,5],[70,10,10,10]],mix=[49,49,2],dot=(p,r)=>p.reduce((s,x,i)=>s+x*r[i],0), M=T.map((_,i)=>N.reduce((s,p,j)=>s+mix[j]*p[i],0));let robust={power:-1},marginal={power:-1},count=0,impossibleMax=-Infinity;const A=[10,70,10,10],B=[10,10,70,10],C=[10,40,40,10];for(let i=0;i<=20;i++)for(let j=0;j<=20;j++)for(let k=0;k<=20;k++)for(let l=0;l<=20;l++){const r=[i,j,k,l], power=dot(T,r),falseN=N.map(p=>dot(p,r)),worst=Math.max(...falseN);count++;if(worst<=100&&power>robust.power)robust={r,power,falseN,worst};if(dot(M,r)<=10000&&power>marginal.power)marginal={r,power,falseN,worst};impossibleMax=Math.max(impossibleMax,dot(C,r)-Math.max(dot(A,r),dot(B,r)));}return {T,N,mix,M,grid_count:count,denominator:2000,robust,marginal,exact_continuous:{robust_gate:[0,0,0,.5],robust_TPR:.35,worst_FPR:.05,marginal_gate:[0,0,0,50/51],marginal_TPR:35/51,marginal_FPR:.05,marginal_worst_FPR:5/51,TV_distance:.6},hull_countermodel:{A,B,C,max_grid_gap:impossibleMax},audit_zero_events:{strata:3,alpha_family:.05,target_q:.05,n_per_stratum:Math.ceil(Math.log(.05/3)/Math.log(.95))}}}",
+      "output": {
+        "T": [
+          10,
+          10,
+          10,
+          70
+        ],
+        "N": [
+          [
+            10,
+            75,
+            10,
+            5
+          ],
+          [
+            10,
+            10,
+            75,
+            5
+          ],
+          [
+            70,
+            10,
+            10,
+            10
+          ]
+        ],
+        "mix": [
+          49,
+          49,
+          2
+        ],
+        "M": [
+          1120,
+          4185,
+          4185,
+          510
+        ],
+        "grid_count": 194481,
+        "denominator": 2000,
+        "robust": {
+          "r": [
+            0,
+            0,
+            0,
+            10
+          ],
+          "power": 700,
+          "falseN": [
+            50,
+            50,
+            100
+          ],
+          "worst": 100
+        },
+        "marginal": {
+          "r": [
+            0,
+            0,
+            0,
+            19
+          ],
+          "power": 1330,
+          "falseN": [
+            95,
+            95,
+            190
+          ],
+          "worst": 190
+        },
+        "exact_continuous": {
+          "robust_gate": [
+            0,
+            0,
+            0,
+            0.5
+          ],
+          "robust_TPR": 0.35,
+          "worst_FPR": 0.05,
+          "marginal_gate": [
+            0,
+            0,
+            0,
+            0.9803921568627451
+          ],
+          "marginal_TPR": 0.6862745098039216,
+          "marginal_FPR": 0.05,
+          "marginal_worst_FPR": 0.09803921568627451,
+          "TV_distance": 0.6
+        },
+        "hull_countermodel": {
+          "A": [
+            10,
+            70,
+            10,
+            10
+          ],
+          "B": [
+            10,
+            10,
+            70,
+            10
+          ],
+          "C": [
+            10,
+            40,
+            40,
+            10
+          ],
+          "max_grid_gap": 0
+        },
+        "audit_zero_events": {
+          "strata": 3,
+          "alpha_family": 0.05,
+          "target_q": 0.05,
+          "n_per_stratum": 80
+        }
+      },
+      "interpretation": "0.05 worst-stratum budget robust exact TPR .35 (N3 coordinate-wise P<=7*N3, attaining with half reward on last cell). P<= (70/5.1)*M on each cell, so mixture optimum 35/51; its worst FPR 5/51. Mixture weights chosen to demonstrate shift; no physical performance claim. Hull midpoint has positive pairwise distance .30 but zero uniform gap. Integer grid is coarse, exact continuous optima derived separately."
+    },
+    "audit": "For three predeclared independent Bernoulli null strata, zero events in n each gives Bonferroni one-sided exact upper bound 1-(.05/3)^(1/n); require n>=80 for <=.05. Does not apply to repeated correlated windows or optional selection."
+  },
+  "control_axes": {
+    "measurement": "proxy evidence only",
+    "modulation": "direction/ratio changes in controlled studies",
+    "causal_effect": "randomized feedback contrasts support protocol effects on proxies, not isolated target pathway",
+    "selective": "not certified",
+    "bidirectional": "opposite groups not within-person bidirectionality",
+    "retention_without_feedback": "not established",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "latent target labels and nuisance repertoire may be wrong or incomplete; empirical mixture separation biased by feature selection",
+    "stationary conditional distributions fail under learning, fatigue, context or unobserved strategies",
+    "equal reward count not equal temporal credit; match latency, frequency and magnitude where appropriate; timing is a separate causal factor",
+    "surrogate EEG/EMG, shared arousal and attention confounds; sample sizes small or unavailable",
+    "no meta-analysis or publication bias quantification; no raw waveform, physical resource cost, latency or biological cost measurement",
+    "randomized reward gate only theoretical/offline, no risky self-experiment or clinical recommendations"
+  ],
+  "negative_null_findings": [
+    "P in convex hull of nuisance laws defeats every randomized gate even if separated from each nuisance separately",
+    "mixture-calibrated gate violates worst-stratum 5% budget in synthetic example; robust gate loses sensitivity",
+    "Egner subjective activation did not distinguish arms",
+    "Oblak timing ordering differs between human simulated cognitive task and automatic model",
+    "raw participant-held-out waveform benchmark blocked; no new clinical selective bidirectional or retained control evidence"
+  ],
+  "next_frontier": "F08f",
+  "next_question": "Can independently labelled null/target and nuisance-strategy blocks yield a positive lower confidence bound on robust reward gap (convex-hull TV) under held-out participant and timing shift, with a nontrivial matched-worst-FPR sensitivity and cost? Preserve unresolved F08b raw data. Test whether history or independently sensed modality expands observable alphabet beyond the nuisance convex hull.",
+  "decisions": [
+    "finite alphabet, synthetic probabilities, equal costs/timing, 5% budget, 3 strata and grid chosen for diagnostic; not preregistered",
+    "source dates not newest-first because targeted mechanisms",
+    "Allen alternate DOI treated as one study; only canonical publisher DOI added"
+  ],
+  "sync_scope": "Only specified BKM branch; append run and update checkpoint separately. No main/merge/release."
+}
