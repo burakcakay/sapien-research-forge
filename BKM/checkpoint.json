@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-150",
-  "last_path": "BKM/runs/20261210T091121Z-BKM-150.json",
-  "last_commit": "cee8e620f706456fa4e28f53b067a49e6e245117",
+  "last_run": "BKM-151",
+  "last_path": "BKM/runs/20261210T101121Z-BKM-151.json",
+  "last_commit": "fde30bc03318ae4482faf3ab004078173d1583ac",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -647,9 +647,13 @@
     "10.1016/j.bbr.2023.114760",
     "10.34133/cbsystems.0118",
     "10.1016/j.cogbrainres.2005.08.014",
-    "10.1109/tbme.2022.3201241"
+    "10.1109/tbme.2022.3201241",
+    "10.1016/j.clinph.2013.03.006",
+    "10.1016/j.neuroimage.2014.06.066",
+    "10.3233/nre-131039",
+    "10.3390/brainsci11091234"
   ],
-  "next_frontier": "F08i",
+  "next_frontier": "F08j",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -937,7 +941,8 @@
     "F08e M0148: finite-alphabet robust reward gap equals distance in TV from target to convex hull of nuisance strategy laws (known Le Cam/minimax specialization). Fixed 5% worst FPR example robust TPR .35 vs marginal .6863 at worst FPR .098; hull mixture impossible despite individual TV .30. Independently labelled and timing-matched subject-held-out blocks required; zero events for 3 strata need >=80 independent blocks each under Bonferroni. Raw EEG DNS blocked; no physiological learning proof.",
     "F08f M0149: identical one-time marginals; fixed .1/.9 transition nuisances separated by two flips (TV .32); symmetric NP optimal at fixed worst FPR, but iid fair switching reproduces entire target path. Frozen-gate independent participant Hoeffding lower gap design. Raw SSVEP DNS blocked, README available; no verified null ground truth or raw benchmark. F08b remains open.",
     "F08g M0150: symmetric privately randomized readout model, conditional match leakage rho, q=b+(a-b)rho; target t>q yields minimax randomized binomial upper-tail test even against history-adaptive nuisances under uniform conditional bound. If t in [lo,q], context-symmetric iid mimic matches all paths. At a=.95,b=.05,t=.8, rho>=5/6 destroys advantage. No physiological rho estimate, no raw waveform benchmark; independent evoked MEP is non-specific (tactile imagery), Kim FMA group-time null; preserve F08b.",
-    "F08h M0151: paired exact McNemar tests + intersection-union for positive min population reward gap; no multiplicity penalty for all-pass global claim, min of per-contrast lower bounds is valid for min gap. At n=32, true gap .30 power ranges .5106-.9503 with discordance; prior simultaneous Hoeffding more conservative. MI/TI digit decoding not mechanism discrimination; aligned raw data on request; no conditional mimic or real biological benchmark. Preserve F08b."
+    "F08h M0151: paired exact McNemar tests + intersection-union for positive min population reward gap; no multiplicity penalty for all-pass global claim, min of per-contrast lower bounds is valid for min gap. At n=32, true gap .30 power ranges .5106-.9503 with discordance; prior simultaneous Hoeffding more conservative. MI/TI digit decoding not mechanism discrimination; aligned raw data on request; no conditional mimic or real biological benchmark. Preserve F08b.",
+    "F08i M0152: sharp Frechet bounds on matched all-pass persistence; p=.8 each across 5 sessions permits R=0 vs .8; 4680 exact finite checks. Vasilyev n=7 experienced users published Table 1 mean +1.38 ERDd, median -.59, excluding largest -.6217; descriptive, group feedback p=.086495 and day p=.15972 not equivalence. Figshare DNS failed; no raw MI/TI data, no causal retention. Preserve F08b."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1566,16 +1571,21 @@
     "37979923",
     "38912322",
     "16236487",
-    "36001509"
+    "36001509",
+    "23643578",
+    "24999037",
+    "24401829",
+    "34573253"
   ],
-  "next_question": "Can independently labelled same-subject MI/TI/rest blocks with simultaneous EEG/fNIRS and EMG/attention controls yield a positive worst-nuisance population reward gap using frozen scores and participant-level paired inference, and does this persist across sessions without feedback? Seek open paired data, distinguish average margin from history-conditional mimic bound; preserve F08b.",
+  "next_question": "Can an open longitudinal dataset with aligned participant-level scores support all-pass observed persistence at frozen thresholds, with independently labelled target/nuisance and feedback-off sessions? Separate feedback-dependent acquisition from maintenance and test causal real-vs-sham difference; if unavailable, report null and use public derived metrics only. Preserve F08b.",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0151",
+    "math": "BKM-M0152",
     "computed": true,
-    "raw_waveforms": false
+    "raw_waveforms": false,
+    "published_coefficients": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
