@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-146",
-  "last_path": "BKM/runs/20261210T051121Z-BKM-146.json",
-  "last_commit": "f492e0b6427fce148786a8024fecb82a53d80fb7",
+  "last_run": "BKM-147",
+  "last_path": "BKM/runs/20261210T061121Z-BKM-147.json",
+  "last_commit": "24d9328b1da39aeb138b72a50fccd9bbd4a8e5cd",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -629,9 +629,13 @@
     "10.1038/s41597-026-08125-y",
     "10.1002/advs.76153",
     "10.1007/s00221-021-06200-x",
-    "10.1038/s41467-026-76109-y"
+    "10.1038/s41467-026-76109-y",
+    "10.1023/a:1021063416558",
+    "10.1111/1469-8986.3840685",
+    "10.1111/psyp.13428",
+    "10.1371/journal.pcbi.1005681"
   ],
-  "next_frontier": "F08e",
+  "next_frontier": "F08f",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -915,7 +919,8 @@
     "F08a M0144: sharp contrast-only detection threshold T>2N/(1-L), primary-only T>2A; reference benefit conditional on independently calibrated mismatch and leakage. Published paired human table reanalysis; S01 ZIP extracted but MATLAB 7.3 HDF5 numeric arrays inaccessible. Need nested subject-held-out matched coverage benchmark; no clinical claim.",
     "F08b M0145: unrestricted joint (Y,D) exact null exclusion OR rule; worst-case threshold equals min(2A,2N/(1-L)) under rectangular complex nuisance, no strict uniform gain vs best constituent; complementary pointwise certificates in exact real-axis grid. Need simultaneous calibration, leakage injections into reference, held-out participant waveforms and cost; raw download blocked despite local HDF5 reader. López-Larraz clinical study: artifact reduction lowers theoretical BMI classification; joint rejection costs 20.3 pp extra paretic trial loss vs EEG-only, incremental cortical activation not significant. Empirical F08b still open.",
     "F08c M0146: exchangeable whole-null-block max calibration controls any false certificate across channels and windows, 128 blocks k=123 gives <=6/129; 12 participant blocks cannot yield finite nonrandomized 5% rank threshold. Four synthetic scenarios confirm window-to-block error mismatch, correlated reference sensitivity loss and 1.5x scale drift failure. Real subject-held-out matched false-alarm and resource benchmark still pending; Jeong feedback error alters fNIRS proxy but not proven durable plasticity. Preserve F08b raw-data question.",
-    "F08d M0147: marginal false feedback calibration is not strategy-conditioned incentive compatibility. Two-strategy replicator sign condition; 1% null mixture can hide 100% conditional nuisance reward; even q_A=.04<.05 may dominate costly true strategy. Frozen synthetic LDA improves nominal detection but high leakage reverses; scale/policy shift invalidates thresholds. Retrospective matched-FPR ROC diagnostic not prospective. Real held-out subject waveform and feedback-free transfer remain open."
+    "F08d M0147: marginal false feedback calibration is not strategy-conditioned incentive compatibility. Two-strategy replicator sign condition; 1% null mixture can hide 100% conditional nuisance reward; even q_A=.04<.05 may dominate costly true strategy. Frozen synthetic LDA improves nominal detection but high leakage reverses; scale/policy shift invalidates thresholds. Retrospective matched-FPR ROC diagnostic not prospective. Real held-out subject waveform and feedback-free transfer remain open.",
+    "F08e M0148: finite-alphabet robust reward gap equals distance in TV from target to convex hull of nuisance strategy laws (known Le Cam/minimax specialization). Fixed 5% worst FPR example robust TPR .35 vs marginal .6863 at worst FPR .098; hull mixture impossible despite individual TV .30. Independently labelled and timing-matched subject-held-out blocks required; zero events for 3 strata need >=80 independent blocks each under Bonferroni. Raw EEG DNS blocked; no physiological learning proof."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1527,14 +1532,18 @@
     "43113706",
     "42452959",
     "34453554",
-    "42744792"
+    "42744792",
+    "12557453",
+    "11446582",
+    "31245849",
+    "28753639"
   ],
-  "next_question": "Can independently labelled target-null and nuisance-active blocks identify strategy-conditional false rewards, with policy-shift monitoring and matched reward timing? On real held-out participant records compare frozen covariance-aware score against primary/joint baseline at matched block FPR and report coverage/cost. Preserve unresolved F08b raw waveform access.",
+  "next_question": "Can independently labelled null/target and nuisance-strategy blocks yield a positive lower confidence bound on robust reward gap (convex-hull TV) under held-out participant and timing shift, with a nontrivial matched-worst-FPR sensitivity and cost? Preserve unresolved F08b raw data. Test whether history or independently sensed modality expands observable alphabet beyond the nuisance convex hull.",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
+    "new_dois": 4,
+    "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0147",
+    "math": "BKM-M0148",
     "computed": true,
     "raw_waveforms": false
   },
