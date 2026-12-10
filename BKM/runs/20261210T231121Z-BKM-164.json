@@ -1,0 +1,359 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-164",
+  "scheduled_slot_utc": "2026-12-10T23:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-163",
+    "last_path": "BKM/runs/20261210T221121Z-BKM-163.json",
+    "last_commit": "49d157d03e637893692074810cb4287b6a14d92c",
+    "checkpoint_blob": "016566480a1eaef42c0fd199bdfc4bfa2f85b4c0"
+  },
+  "frontier": "F08v",
+  "source_ledger": [
+    {
+      "doi": "10.3758/s13428-024-02564-4",
+      "pmid": "39702537",
+      "date": "2024-12-19",
+      "url": "https://link.springer.com/article/10.3758/s13428-024-02564-4",
+      "access": "publisher full text",
+      "unique_against_checkpoint": true
+    },
+    {
+      "doi": "10.3389/fmed.2025.1722645",
+      "pmid": "41601754",
+      "date": "2026-01-12",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1722645/full",
+      "access": "publisher full text Table 2",
+      "unique_against_checkpoint": true
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2026.121971",
+      "pmid": "42066921",
+      "date": "2026-04-30",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245481/",
+      "access": "indexed PMC methods and PubMed abstract/figures; direct PMC challenge",
+      "unique_against_checkpoint": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.3758/s13428-024-02564-4",
+      "pmid": "39702537",
+      "date": "2024-12-19",
+      "citation": "Hooge et al., Eye tracker calibration: How well can humans refixate a target?",
+      "url": "https://link.springer.com/article/10.3758/s13428-024-02564-4",
+      "access": "publisher full text",
+      "type": "within-subject instrument comparison",
+      "species": "human",
+      "n": 3,
+      "comparator": "same experienced participants, pupil-cornea tracker versus retinal tracker; separate sessions and different stimuli",
+      "measurement": "refixation BCEA, apparent gaze error",
+      "unit": "deg^2; deg",
+      "effect": {
+        "uncorrected_BCEA": [
+          0.27,
+          0.18,
+          0.6
+        ],
+        "corrected_BCEA": [
+          0.15,
+          0.14,
+          0.3
+        ],
+        "retinal_BCEA": [
+          0.006,
+          0.035,
+          0.038
+        ],
+        "apparent_gaze_error_up_to_deg": 0.5
+      },
+      "uncertainty": null,
+      "confounders": [
+        "all 3 participants authors, highly experienced",
+        "different target/background colors between devices",
+        "retinal tracker absolute accuracy not established",
+        "correction evaluated in small sample; no held-out validation",
+        "not pupil diameter validation itself"
+      ],
+      "negative": "Pupil changes contaminate gaze estimate; using gaze derived from the same pupil to correct pupil measurement risks circularity. The latter is a BKM inference, not tested by paper.",
+      "data": "participant recordings not public; illustrative code https://osf.io/pvhdg"
+    },
+    {
+      "doi": "10.3389/fmed.2025.1722645",
+      "pmid": "41601754",
+      "date": "2026-01-12",
+      "citation": "Chen et al., Comparison of automated ultrasound pupillometry assessment vs. infrared pupillary in critically ill patients",
+      "url": "https://www.frontiersin.org/journals/medicine/articles/10.3389/fmed.2025.1722645/full",
+      "access": "publisher full text Table 2",
+      "type": "prospective paired observational instrument comparison",
+      "species": "human",
+      "n": 20,
+      "n_eyes": 40,
+      "comparator": "infrared versus ultrasound, repeated measures averaged",
+      "measurement": "pupil light reflex diameter and latency",
+      "unit": "mm; s",
+      "effect": {
+        "INIT_bias_mm": 0.005,
+        "END_bias_mm": 0.022,
+        "LAT_bias_s": 0.121,
+        "INIT_means_mm": [
+          4.055,
+          4.05
+        ],
+        "END_means_mm": [
+          3.047,
+          3.024
+        ],
+        "LAT_means_s": [
+          0.399,
+          0.278
+        ],
+        "LAT_Pearson_r": 0.742,
+        "END_Pearson_r": 0.996,
+        "END_proportional_bias_slope": 0.043,
+        "END_proportional_bias_p": 0.006
+      },
+      "uncertainty": {
+        "INIT_LoA_mm": [
+          -0.114,
+          0.123
+        ],
+        "END_LoA_mm": [
+          -0.068,
+          0.113
+        ],
+        "LAT_LoA_s": [
+          0.08,
+          0.161
+        ]
+      },
+      "confounders": [
+        "ICU neurological illness and variable consciousness",
+        "two eyes clustered within person",
+        "different device methods and latency definitions",
+        "no absolute ground truth",
+        "no voluntary control or neurofeedback"
+      ],
+      "negative": "Near agreement on diameter does not validate temporal dynamics; latency method-dependent. Not transferable to healthy biofeedback."
+    },
+    {
+      "doi": "10.1016/j.neuroimage.2026.121971",
+      "pmid": "42066921",
+      "date": "2026-04-30",
+      "citation": "Demiral, Benveniste & Volkow, Pupil size is linked to opposite signal fluctuations between cortical BOLD and ventricular CSF",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13245481/",
+      "access": "indexed PMC methods and PubMed abstract/figures; direct PMC challenge",
+      "type": "secondary observational resting-state HCP 7T analysis",
+      "species": "human",
+      "n": 128,
+      "n_runs": 402,
+      "comparator": "vigilant vs drowsy runs (291/111), 58 subjects had both states",
+      "measurement": "pupil, BOLD, CSF T2* signal, HR and respiration; lag correlations",
+      "unit": "correlation; seconds",
+      "effect": {
+        "vigilant_runs": 291,
+        "drowsy_runs": 111,
+        "usable_before_state_filter": 560,
+        "subjects_before_state_filter": 148,
+        "qualitative": "pupil-central BOLD/CSF coupling stronger in vigilant state; peripheral coupling stronger in drowsy state"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "state classified using pupil missingness itself",
+        "repeated runs not independent",
+        "resting state not intervention",
+        "BOLD indirect and hemodynamic; CSF signal not direct clearance",
+        "HCP reuse may overlap prior cohorts"
+      ],
+      "negative": "Physiological proxy relation depends on vigilance; Granger predictability is not intervention causality."
+    }
+  ],
+  "method_references": [
+    {
+      "doi": "10.1038/s41562-023-01729-z",
+      "pmid": "37904022",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10810759/",
+      "status": "already seen, not counted",
+      "finding": "Experiment 1A true vs yoked feedback 27+27, immediate post no-feedback, group main effect F(1,21.58)=21.49 p=.001 partial eta^2=.50, remaining main effects/interactions p>=.07; separate Experiment 1B n=25 before/after no-feedback but no randomized control in that cohort. These summaries do not estimate the proposed three-factor no-feedback interaction on independent non-pupil endpoint."
+    },
+    {
+      "doi": "10.1038/s41467-025-59837-5",
+      "status": "already seen",
+      "url": "https://www.nature.com/articles/s41467-025-59837-5",
+      "finding": "Figure data DOI listed; raw data restricted under Swiss human research law."
+    }
+  ],
+  "data_access": {
+    "ETH_figure_data": "https://doi.org/10.3929/ethz-b-000732589 web access failed; not downloaded",
+    "Hooge": "raw unavailable per publication; illustrative code only",
+    "Chen": "public aggregate Table 2; no participant data obtained",
+    "Demiral": "indexed methods; HCP subject records not obtained or redistributed",
+    "raw_human_benchmark": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback_contingency",
+      "learned_strategy",
+      "arousal",
+      "true_pupil",
+      "true_gaze",
+      "pupil_camera",
+      "camera_gaze",
+      "retinal_gaze",
+      "ultrasound_pupil",
+      "EEG_BOLD",
+      "vigilance",
+      "missingness"
+    ],
+    "edges": [
+      {
+        "from": "v_feedback_contingency",
+        "to": "learned_strategy",
+        "sign": "context",
+        "evidence": "Meissner existing group comparison",
+        "condition": "training"
+      },
+      {
+        "from": "true_pupil",
+        "to": "camera_gaze",
+        "sign": "variable",
+        "evidence": "10.3758/s13428-024-02564-4",
+        "condition": "pupil-CR tracker"
+      },
+      {
+        "from": "true_gaze",
+        "to": "pupil_camera",
+        "sign": "variable",
+        "evidence": "prior BKM-163 optical geometry",
+        "condition": "gaze-dependent projection"
+      },
+      {
+        "from": "true_gaze",
+        "to": "retinal_gaze",
+        "sign": "+",
+        "evidence": "10.3758/s13428-024-02564-4",
+        "condition": "relative fixation dispersion only"
+      },
+      {
+        "from": "true_pupil",
+        "to": "ultrasound_pupil",
+        "sign": "+",
+        "evidence": "10.3389/fmed.2025.1722645",
+        "condition": "ICU PLR, not simultaneous healthy training"
+      },
+      {
+        "from": "vigilance",
+        "to": "missingness",
+        "sign": "associated",
+        "evidence": "10.1016/j.neuroimage.2026.121971",
+        "condition": "classification uses missingness; direction not established"
+      },
+      {
+        "from": "arousal",
+        "to": "EEG_BOLD",
+        "sign": "context",
+        "evidence": "10.1016/j.neuroimage.2026.121971",
+        "condition": "resting associations; causal edge hypothesis"
+      }
+    ]
+  },
+  "model": {
+    "state": [
+      "pupil",
+      "gaze",
+      "arousal",
+      "strategy"
+    ],
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u=intention/behavior, v=external feedback, w=lighting, respiration, vigilance, motion; F unspecified and not fitted",
+    "measurement": "y=H(x)+epsilon; camera pupil and camera gaze may have reciprocal measurement cross-talk; independent modality comparison does not prove truth"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0165",
+    "status": "conditional algebraic result; standard factorial/Walsh orthogonality, not novel theorem",
+    "estimand": "C(X)=sum_{g,t,d in {-1,+1}} g*t*d X_gtd; g=true vs yoked feedback assignment; t=post vs pre; d=up vs down. All cells measured without feedback; independent non-pupil endpoint primary. Population group means; intention-to-treat.",
+    "assumptions": [
+      "additive measurement bias B_gtd plus noise; define b as cell mean error",
+      "joint independently justified bound |a_gtd|<=K on three-way bias coefficient, not per-cell LoA",
+      "random assignment, same assessment protocol, appropriately handled missingness and participant-level uncertainty for causal group contrast; no interference beyond design"
+    ],
+    "derivation": "Expand B=a0+ag*g+at*t+ad*d+agt*g*t+agd*g*d+atd*t*d+agtd*g*t*d. Orthogonality gives C(B)=8 agtd. If |agtd|<=K then C(X) in [C(Y)-8K,C(Y)+8K], sharp since endpoints attainable. Add simultaneous sampling error bound E by widening both endpoints. Lower-order biases cancel, including arbitrary pairwise interactions. Two modalities can share the same triple bias, so perfect agreement does not identify truth.",
+    "counterexample": "X=0, B=g*t*d, both sensors observe B; C(Y)=8 despite zero target effect and perfect intersensor agreement. Sham randomization does not remove differential measurement bias induced by post-training strategy.",
+    "falsification": "independent held-out calibration detects |C(B)|>8K or nonzero shared bias; empirical test of learning requires preregistered group*time*direction contrast on independent endpoint with feedback absent, participant-cluster inference and delayed retest. If interval overlaps zero no sign certificate.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){const cells=[];for(const g of [-1,1])for(const t of [-1,1])for(const d of [-1,1])cells.push([g,t,d]);let cases=0,violations=0,naiveWrong=0,naiveCalls=0,certWrong=0,certCalls=0;const signs=x=>Math.sign(x);for(let code=0;code<3**8;code++){let n=code;const a=Array.from({length:8},()=>{const x=n%3-1;n=Math.floor(n/3);return x});const b=cells.map(([g,t,d])=>a[0]+a[1]*g+a[2]*t+a[3]*d+a[4]*g*t+a[5]*g*d+a[6]*t*d+a[7]*g*t*d);const C=b.reduce((s,v,i)=>s+v*cells[i].reduce((x,y)=>x*y,1),0);if(C!==8*a[7])violations++;for(let x=-12;x<=12;x++){const y=x+C;cases++;if(y!==0){naiveCalls++;if(signs(y)!==signs(x))naiveWrong++}if(Math.abs(y)>8){certCalls++;if(signs(y)!==signs(x))certWrong++}if(x<y-8||x>y+8)violations++;}}return{bias_arrays:3**8,contrast_cases:cases,violations,naiveCalls,naiveWrong,certCalls,certWrong,abstentions:cases-certCalls};}",
+      "output": {
+        "bias_arrays": 6561,
+        "contrast_cases": 164025,
+        "violations": 0,
+        "naiveCalls": 157464,
+        "naiveWrong": 34992,
+        "certCalls": 69984,
+        "certWrong": 0,
+        "abstentions": 94041
+      }
+    },
+    "published_summary_reanalysis": {
+      "source": "10.3389/fmed.2025.1722645",
+      "derived": {
+        "END_minus_INIT_cross_modal_bias_mm": 0.016999999999999998,
+        "END_minus_INIT_LoA_endpoint_interval_mm": [
+          -0.191,
+          0.227
+        ],
+        "minimum_joint_marginal_coverage_if_exact": 0.9,
+        "latency_relative_bias": 0.43525179856115104,
+        "excluded_run_fraction": 0.28214285714285714,
+        "retinal_corrected_BCEA_ratios": [
+          25,
+          4,
+          7.894736842105263
+        ]
+      },
+      "interpretation": "END-minus-INIT cross-modal bias 0.017 mm; if both reported marginal 95% LoA were exact predictive coverage, union bound gives at least 90% simultaneous coverage, leading to endpoint contrast interval [-0.191,0.227] mm. Published LoA estimated, clustered eyes, not hard or guaranteed population bounds. No paired residual covariance available. LAT bias relative to infrared mean approx 43.5%, descriptive, not voluntary response. Demiral excluded 158/560 runs by state filter; not evidence of bias magnitude. Hooge ratios descriptive."
+    }
+  },
+  "control_axes": {
+    "measurement": "cross-modal diameter agreement demonstrated in ICU, gaze reference relative precision in 3 humans",
+    "modulation": "existing pupil skill evidence; no new intervention",
+    "causal_effect": "new studies observational; proposed learning contrast not estimated",
+    "selectivity": "unestablished",
+    "bidirectionality": "existing pupil modulation not new selective pathway evidence",
+    "retention": "existing immediate no-feedback, no new delayed follow-up",
+    "generalization": "unestablished across healthy training, devices and vigilance"
+  },
+  "red_team": [
+    "publication bias unquantified",
+    "factorial bias coefficients are assumptions not calibrated from studies",
+    "same tracker-derived gaze correction can depend on target; retinal tracker is not absolute gaze truth",
+    "sequential or different modality measurements can reflect real physiological changes",
+    "clustered eyes and repeated scans cannot be treated as independent people",
+    "missingness-based vigilance can select observations",
+    "common arousal may drive pupil and independent neural endpoints; BOLD not neurotransmitter concentration",
+    "no clinical/self-experiment protocol; only supervised research design",
+    "simulation is finite algebra check, not equal-resource or human benchmark"
+  ],
+  "negative_null_findings": [
+    "no joint optical/physiological calibration or held-out human benchmark",
+    "no evidence that training specifically controls a biochemical pathway",
+    "high agreement for diameter did not ensure latency agreement",
+    "no matched pre/post no-feedback randomized independent endpoint contrast located",
+    "no verified feedback-free long-term retention from this round"
+  ],
+  "next_frontier": "F08w",
+  "next_question": "Can independent reference channels estimate the group-by-time-by-direction bias contrast in a yoked randomized training study, and can calibration distinguish shared strategy-induced errors from a true non-pupil endpoint change? Prioritize public participant-level data with independent modality and no-feedback pre/post; also investigate reciprocal pupil/gaze cross-talk identification.",
+  "decisions": [
+    "selected 3 unique empirical publications by both IDs",
+    "selected factorial contrast rather than another general synthetic graph sweep",
+    "used public aggregate results only, no personal or restricted records",
+    "no claimed cohort independence where overlapping HCP reuse unknown"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_untouched": true
+  }
+}
