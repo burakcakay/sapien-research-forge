@@ -1,0 +1,101 @@
+{
+  "parent": "2cd7753e29e7443d4373aa35e3871b080f4f7c75",
+  "main": "9af0a9bf576cb29ac30a8d037caf255628a4bfe9",
+  "status": "ANALYTIC_PROOF_CANDIDATE + FINITE",
+  "runtime": "V8 code execution; Date.now coarse",
+  "tables": 128,
+  "contracts": 480,
+  "oracleMachines": 30733,
+  "sat": 139,
+  "unsat": 341,
+  "upper": 417,
+  "rup": 1023,
+  "mutants": 2468,
+  "stat": {
+    "paths": {
+      "clauses": 12846,
+      "bytes": 151065,
+      "nodes": 12600,
+      "proofBytes": 566637,
+      "encodeMs": 21,
+      "solveMs": 1915,
+      "checkMs": 121
+    },
+    "dag-amo": {
+      "clauses": 22941,
+      "bytes": 245786,
+      "nodes": 12571,
+      "proofBytes": 1058416,
+      "encodeMs": 20,
+      "solveMs": 2737,
+      "checkMs": 207
+    },
+    "dag": {
+      "clauses": 20061,
+      "bytes": 219916,
+      "nodes": 12645,
+      "proofBytes": 951935,
+      "encodeMs": 22,
+      "solveMs": 2579,
+      "checkMs": 186
+    }
+  },
+  "structural": [
+    {
+      "d": 8,
+      "nodes": 17,
+      "vars": 93,
+      "clauses": 149,
+      "bytes": 1755,
+      "pathClauses": "32798",
+      "encodeMs": 0,
+      "checkMs": 0,
+      "cutWitness": 4
+    },
+    {
+      "d": 16,
+      "nodes": 33,
+      "vars": 189,
+      "clauses": 309,
+      "bytes": 4242,
+      "pathClauses": "2147483710",
+      "encodeMs": 0,
+      "checkMs": 0,
+      "cutWitness": 8
+    },
+    {
+      "d": 32,
+      "nodes": 65,
+      "vars": 381,
+      "clauses": 629,
+      "bytes": 8978,
+      "pathClauses": "9223372036854775934",
+      "encodeMs": 0,
+      "checkMs": 0,
+      "cutWitness": 16
+    },
+    {
+      "d": 64,
+      "nodes": 129,
+      "vars": 765,
+      "clauses": 1269,
+      "bytes": 18451,
+      "pathClauses": "170141183460469231731687303715884105982",
+      "encodeMs": 1,
+      "checkMs": 0,
+      "cutWitness": 32
+    },
+    {
+      "d": 128,
+      "nodes": 257,
+      "vars": 1533,
+      "clauses": 2549,
+      "bytes": 41534,
+      "pathClauses": "57896044618658097711785492504343953926634992332820282019728792003956564820478",
+      "encodeMs": 1,
+      "checkMs": 0,
+      "cutWitness": 64
+    }
+  ],
+  "totalMs": 8376
+}
