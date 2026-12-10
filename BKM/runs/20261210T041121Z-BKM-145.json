@@ -1,0 +1,571 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-145",
+  "scheduled_slot_utc": "2026-12-10T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-144",
+    "last_path": "BKM/runs/20261210T031121Z-BKM-144.json",
+    "last_commit": "be5b7fc275f1be0993a746b036c98e22c89d38ef",
+    "checkpoint_blob": "e461649657caef196cc3f4e242989113c14d018c"
+  },
+  "frontier": "F08c",
+  "source_ledger": [
+    {
+      "citation": "Chetty et al., J Neural Eng",
+      "date": "2026-09-17",
+      "doi": "10.1088/1741-2552/ae9eef",
+      "pmid": "42750660",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13584699/",
+      "access": "full_text_HTML_methods_results",
+      "type": "within_person_case_comparison",
+      "species": "human",
+      "n": 1,
+      "sessions": 2,
+      "comparator": "simultaneous 12-channel vECoG and 62-channel scalp EEG, both 2000 Hz",
+      "measurement": "joint artifact trial rejection and movement modulation",
+      "units": "percent of all trials",
+      "effect": {
+        "total_excluded": 5,
+        "attributed_to_scalp": 4.75,
+        "attributed_to_vEcog": 0.25
+      },
+      "uncertainty": null,
+      "confounders": [
+        "one ALS participant",
+        "offline no feedback",
+        "executed ankle movement vs attempted movement",
+        "different sensor geometries",
+        "visual rejection"
+      ],
+      "negative": "Neither modality gave significant left/right spatial localization; residual cardiac contamination in vECoG."
+    },
+    {
+      "citation": "Jeong et al., J Neuroeng Rehabil",
+      "date": "2025-03-18",
+      "doi": "10.1186/s12984-025-01597-w",
+      "pmid": "40102969",
+      "url": "https://link.springer.com/article/10.1186/s12984-025-01597-w",
+      "access": "full_text_HTML_methods_results",
+      "type": "within_subject_controlled_human",
+      "species": "human",
+      "n": 16,
+      "groups": {
+        "healthy": 12,
+        "stroke": 4
+      },
+      "comparator": "feedback with vs without false positives, passive and active training",
+      "measurement": "normalized peak oxyhemoglobin in contralateral motor ROI via fNIRS",
+      "units": "normalized concentration; raw units not extracted",
+      "effect_size": null,
+      "uncertainty": {
+        "healthy_match_vs_raw_p": 0.038,
+        "stroke_omnibus_p": 0.174,
+        "healthy_after_FP_vs_match_p_abstract": 0.021,
+        "healthy_after_FP_vs_match_p_results": 0.022,
+        "stroke_after_FP_vs_match_p": 0.079
+      },
+      "confounders": [
+        "small stroke group",
+        "hemodynamic surrogate",
+        "post hoc trial grouping",
+        "short-term response not durable plasticity",
+        "abstract/results rounding discrepancy"
+      ],
+      "negative": "Stroke comparisons not significant; healthy within-Raw comparison Raw+ versus Raw- p=0.116."
+    },
+    {
+      "citation": "An EEG-based asynchronous MI-BCI system to reduce false positives with a small number of channels for neurorehabilitation",
+      "date": "2022",
+      "doi": "10.3389/fnbot.2022.971547",
+      "pmid": "36172602",
+      "url": "https://www.frontiersin.org/journals/neurorobotics/articles/10.3389/fnbot.2022.971547/full",
+      "access": "abstract and indexed full-text methods/results excerpts",
+      "type": "controlled_human_pilot",
+      "species": "human",
+      "n": 17,
+      "groups": {
+        "healthy": 8,
+        "stroke": 9
+      },
+      "comparator": "ROI and non-ROI two-phase classifier; historical literature comparisons not randomized",
+      "measurement": "task and rest interval detections",
+      "units": "percent as reported",
+      "effect": {
+        "stroke_selectivity": 71.76,
+        "stroke_false_positive_rate": 13.7,
+        "healthy_false_positive_rate": 10,
+        "channels": 4
+      },
+      "uncertainty": null,
+      "confounders": [
+        "cue-defined windows not true source-null",
+        "recalibration",
+        "historical comparisons",
+        "task duration affects FP rate",
+        "no durable recovery endpoint"
+      ]
+    },
+    {
+      "citation": "Ajra et al., Scientific Data",
+      "date": "2026-08-20",
+      "doi": "10.1038/s41597-026-08125-y",
+      "pmid": "43113706",
+      "url": "https://www.nature.com/articles/s41597-026-08125-y",
+      "access": "publisher abstract and metadata (accepted article version)",
+      "type": "open_data_descriptor",
+      "species": "human",
+      "n": 30,
+      "sessions_per_participant": 3,
+      "comparator": "seven cognitive/motor task conditions",
+      "measurement": "synchronized EEG fNIRS ECG, behavioral responses",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "no EOG/EMG reference documented in abstract",
+        "no source-null ground truth",
+        "not intervention efficacy"
+      ],
+      "dataset": "https://doi.org/10.18112/openneuro.ds007554.v1.0.0"
+    },
+    {
+      "citation": "Timans et al., AISTATS 2025",
+      "date": "2025-05",
+      "doi": null,
+      "pmid": null,
+      "other_id": "pmlr-v258-timans25a",
+      "url": "https://proceedings.mlr.press/v258/timans25a.html",
+      "access": "abstract and proceedings metadata",
+      "type": "statistical_method",
+      "species": null,
+      "n": null,
+      "comparator": "Bonferroni",
+      "measurement": "family-wise error control in conformal applications",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "not physiological evidence",
+        "not identical to block max method"
+      ]
+    },
+    {
+      "citation": "Dheur et al., ICML 2025",
+      "date": "2025-07",
+      "doi": null,
+      "pmid": null,
+      "other_id": "pmlr-v267-dheur25a",
+      "url": "https://proceedings.mlr.press/v267/dheur25a.html",
+      "access": "abstract and proceedings metadata",
+      "type": "statistical_benchmark",
+      "species": null,
+      "n": null,
+      "datasets": 13,
+      "comparator": "nine multi-output conformal methods",
+      "measurement": "joint prediction regions and coverage",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": [
+        "tabular datasets not physiological",
+        "marginal coverage not conditional guarantee"
+      ]
+    }
+  ],
+  "new_evidence": [
+    "Jeong: incorrect feedback is associated with lower short-term hemodynamic response; no proof of durable plasticity or clinical benefit.",
+    "Chetty: distinct artifact vulnerability across modalities; joint exclusion does not guarantee cortical source specificity.",
+    "Pilot: context-aware contamination screening leaves substantial FP rate.",
+    "Ajra: candidate repeated-session dataset, no claim of data processing."
+  ],
+  "excluded_duplicate": [
+    "10.3389/fnhum.2017.00119",
+    "10.1007/s00702-018-1877-1",
+    "10.1038/s41598-026-38064-y",
+    "10.1016/j.clinph.2004.07.004",
+    "10.1088/1741-2552/aec66d"
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Springer Nature",
+      "Frontiers indexed excerpts",
+      "PMLR",
+      "GitHub"
+    ],
+    "raw_waveforms": false,
+    "blocker": "Direct HTTPS request to GitHub API from container failed DNS; connector fetch rejects binary content by contract. No independent participant data analyzed. OpenNeuro dataset located via published identifier, not downloaded.",
+    "alternative_dataset": "Ajra dataset contains ECG, not established EMG/EOG; cannot substitute for exact F08b target."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "s",
+        "type": "latent_neural_target"
+      },
+      {
+        "id": "a",
+        "type": "artifact"
+      },
+      {
+        "id": "Y",
+        "type": "primary_measurement"
+      },
+      {
+        "id": "R",
+        "type": "reference"
+      },
+      {
+        "id": "D",
+        "type": "contrast"
+      },
+      {
+        "id": "C",
+        "type": "decision"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "h",
+        "type": "hemodynamic_proxy"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "s",
+        "sign": "unknown",
+        "evidence": "model hypothesis"
+      },
+      {
+        "from": "u",
+        "to": "a",
+        "sign": "context_dependent",
+        "evidence": "prior BKM-144 and 2017 duplicate source"
+      },
+      {
+        "from": "s",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "a",
+        "to": "Y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "a",
+        "to": "R",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "s",
+        "to": "R",
+        "sign": "lambda",
+        "evidence": "leakage assumption"
+      },
+      {
+        "from": "Y",
+        "to": "D",
+        "sign": "+",
+        "evidence": "definition"
+      },
+      {
+        "from": "R",
+        "to": "D",
+        "sign": "-",
+        "evidence": "definition"
+      },
+      {
+        "from": "D",
+        "to": "C",
+        "sign": "nonmonotonic_signed",
+        "evidence": "absolute-score decision"
+      },
+      {
+        "from": "Y",
+        "to": "C",
+        "sign": "nonmonotonic_signed",
+        "evidence": "absolute-score decision"
+      },
+      {
+        "from": "C",
+        "to": "v",
+        "sign": "+",
+        "evidence": "feedback architecture"
+      },
+      {
+        "from": "v",
+        "to": "h",
+        "sign": "context_dependent",
+        "evidence": "Jeong controlled paradigm; proxy only"
+      },
+      {
+        "from": "w",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": "model"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,a,latent_learning_state)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); unspecified, not fitted",
+    "measurement": "y=H(x)+epsilon; Y=s+a, R=a+lambda*s+n, D=Y-R",
+    "u": "voluntary intent",
+    "v": "external feedback",
+    "w": "disturbances/arousal",
+    "theta": null
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0146",
+    "type": "known split conformal rank argument applied to simultaneous channel-time null decisions; no novelty claim",
+    "assumptions": [
+      "calibration and test whole null blocks exchangeable, conditional on independent frozen training",
+      "same block definition and score across blocks",
+      "within-block dependence arbitrary",
+      "positive scales A,N fixed independently of calibration",
+      "source-null labels correct"
+    ],
+    "score": "S_j=max_t max(|Y_jt|/A,|D_jt|/N)",
+    "threshold": "k=ceil((n+1)*(1-alpha)); q=kth smallest S_j or Infinity when k>n",
+    "derivation": "By exchangeability rank of test score among n+1 scores is uniform under no ties; strict exceedance makes ties conservative. Event any false certificate in a wholly null block equals S_test>q. Probability <=(n+1-k)/(n+1)<=alpha, marginal over calibration and test. No guarantee conditional on calibration, individual, shift, or mixed null/non-null windows.",
+    "finite_sample": {
+      "n128_k": 123,
+      "bound": 0.046511627906976744,
+      "min_blocks_for_noninfinite_threshold_at_5pct": 19,
+      "n12_smallest_nonrandomized_rank_p": 0.07692307692307693,
+      "independent_16_windows_5pct_family_error": 0.5598733313482347
+    },
+    "counterexample": "Window-level 5% independent false alarm yields 55.99% any false alarm over 16 windows; block-level guarantee fails under shift. Correlated auxiliary channels may reduce sensitivity at equal nominal error. No strict uniform improvement.",
+    "falsification": "Independent repeated source-null blocks, prospective fixed score and calibration; compare block-level false positives with uncertainty using subject-level clustering and target-specific true positives at equal realized error/coverage and costs. Distribution shift invalidates premise, not rank theorem.",
+    "computed": true,
+    "execution": "JavaScript deterministic LCG seed 145, Box-Muller Gaussian; run with Function(code)(); not physiological data",
+    "code": "function run(){\nlet st=145; function U(){st=(Math.imul(st,1664525)+1013904223)>>>0;return (st+.5)/4294967296} function G(){return Math.sqrt(-2*Math.log(U()))*Math.cos(2*Math.PI*U())}\nconst n=128,m=16,b=512,reps=40,alpha=.05,T=3;function Q(x,a){let k=Math.ceil((x.length+1)*(1-a));return k>x.length?Infinity:x.sort((a,b)=>a-b)[k-1]}\nfunction block(rho,scale=1){let c=G(),d=G();return Array.from({length:m},()=>{let a=(c+G())/Math.sqrt(2),z=(d+G())/Math.sqrt(2);return [scale*a,scale*(rho*a+Math.sqrt(1-rho*rho)*z)]})}\nlet out=[];for(let [rho,L,shift] of [[0,.2,1],[.8,.2,1],[.8,.8,1],[.8,.2,1.5]]){\nlet methods=['primary','contrast','bonferroni','joint','window_joint'],tot=methods.map(()=>[0,0,0,0]);\nfor(let rep=0;rep<reps;rep++){let cal=Array.from({length:n},()=>block(rho));let X=cal.map(v=>Math.max(...v.map(p=>Math.abs(p[0])))),D=cal.map(v=>Math.max(...v.map(p=>Math.abs(p[1]))));let qs=[ [Q(X.slice(),alpha),Infinity],[Infinity,Q(D.slice(),alpha)],[Q(X.slice(),alpha/2),Q(D.slice(),alpha/2)],[Q(X.map((x,i)=>Math.max(x,D[i])),alpha)],[Q(cal.flat().map(p=>Math.max(...p.map(Math.abs))),alpha)] ];qs[3].push(qs[3][0]);qs[4].push(qs[4][0]);\nfor(let j=0;j<b;j++){let z=block(rho,shift),i=Math.floor(U()*m),sign=U()<.5?-1:1; for(let h=0;h<methods.length;h++){let [q1,q2]=qs[h],hit=p=>Math.abs(p[0])>q1||Math.abs(p[1])>q2;tot[h][0]+=z.some(hit);tot[h][1]+=hit([z[i][0]+sign*T,z[i][1]+(1-L)*sign*T]);tot[h][2]+=z.filter(hit).length;tot[h][3]++;}}\n}\nout.push({rho,leakage:L,shift,methods:Object.fromEntries(methods.map((k,i)=>[k,{false_blocks:tot[i][0],injected_hit:tot[i][1],false_windows:tot[i][2],blocks:tot[i][3],windows:tot[i][3]*m}]))});}return {n,m,b,reps,T,alpha,out};}return run();",
+    "results": {
+      "n": 128,
+      "m": 16,
+      "b": 512,
+      "reps": 40,
+      "T": 3,
+      "alpha": 0.05,
+      "out": [
+        {
+          "rho": 0,
+          "leakage": 0.2,
+          "shift": 1,
+          "methods": {
+            "primary": {
+              "false_blocks": 921,
+              "injected_hit": 11069,
+              "false_windows": 1330,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "contrast": {
+              "false_blocks": 960,
+              "injected_hit": 6439,
+              "false_windows": 1413,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "bonferroni": {
+              "false_blocks": 973,
+              "injected_hit": 11752,
+              "false_windows": 1364,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "joint": {
+              "false_blocks": 990,
+              "injected_hit": 11953,
+              "false_windows": 1377,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "window_joint": {
+              "false_blocks": 8001,
+              "injected_hit": 18431,
+              "false_windows": 16387,
+              "blocks": 20480,
+              "windows": 327680
+            }
+          }
+        },
+        {
+          "rho": 0.8,
+          "leakage": 0.2,
+          "shift": 1,
+          "methods": {
+            "primary": {
+              "false_blocks": 968,
+              "injected_hit": 11050,
+              "false_windows": 1437,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "contrast": {
+              "false_blocks": 797,
+              "injected_hit": 5915,
+              "false_windows": 1160,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "bonferroni": {
+              "false_blocks": 762,
+              "injected_hit": 9438,
+              "false_windows": 1113,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "joint": {
+              "false_blocks": 895,
+              "injected_hit": 9798,
+              "false_windows": 1279,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "window_joint": {
+              "false_blocks": 7775,
+              "injected_hit": 16736,
+              "false_windows": 16499,
+              "blocks": 20480,
+              "windows": 327680
+            }
+          }
+        },
+        {
+          "rho": 0.8,
+          "leakage": 0.8,
+          "shift": 1,
+          "methods": {
+            "primary": {
+              "false_blocks": 908,
+              "injected_hit": 11270,
+              "false_windows": 1314,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "contrast": {
+              "false_blocks": 1123,
+              "injected_hit": 283,
+              "false_windows": 1648,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "bonferroni": {
+              "false_blocks": 932,
+              "injected_hit": 9564,
+              "false_windows": 1299,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "joint": {
+              "false_blocks": 1053,
+              "injected_hit": 10071,
+              "false_windows": 1501,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "window_joint": {
+              "false_blocks": 8068,
+              "injected_hit": 16757,
+              "false_windows": 17226,
+              "blocks": 20480,
+              "windows": 327680
+            }
+          }
+        },
+        {
+          "rho": 0.8,
+          "leakage": 0.2,
+          "shift": 1.5,
+          "methods": {
+            "primary": {
+              "false_blocks": 8010,
+              "injected_hit": 10678,
+              "false_windows": 17500,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "contrast": {
+              "false_blocks": 8307,
+              "injected_hit": 7623,
+              "false_windows": 18619,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "bonferroni": {
+              "false_blocks": 8468,
+              "injected_hit": 10112,
+              "false_windows": 18773,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "joint": {
+              "false_blocks": 9179,
+              "injected_hit": 10541,
+              "false_windows": 20945,
+              "blocks": 20480,
+              "windows": 327680
+            },
+            "window_joint": {
+              "false_blocks": 18453,
+              "injected_hit": 15416,
+              "false_windows": 73054,
+              "blocks": 20480,
+              "windows": 327680
+            }
+          }
+        }
+      ]
+    },
+    "interpretation": "Four synthetic scenarios, each 40 independent calibration replicates of 128 blocks and 512 test blocks per replicate; 16 correlated windows; T=3 dimensionless injected in one window with random sign. Equal calibration observations and nominal block-level alpha, not exactly matched observed error or hardware cost. Window pooling baseline invalid for block guarantee. All methods assessed on same paired null/target blocks within each scenario. No CIs computed; repeated tests sharing thresholds clustered."
+  },
+  "control_axes": {
+    "measurability": "proxy evidence only",
+    "modulation": "reported motor-related modulation, no new direct BKM test",
+    "causal_effect": "feedback paradigm comparison on fNIRS proxy, not lasting causal control",
+    "selective_control": "not established",
+    "bidirectional_control": "not tested",
+    "retention_without_feedback": "not tested",
+    "generalization": "synthetic exchangeability only; human cross-participant test pending"
+  },
+  "red_team": [
+    "Null block is not necessarily rest; neural source-null rarely directly observable.",
+    "False alarm rate is marginal over blocks, not guarantee for adaptive ongoing sessions or all mixed states.",
+    "Common arousal, motion, systemic fNIRS signals, source leakage and detector-induced feedback remain confounders.",
+    "Small n, unquantified publication bias, no participant-level raw replication or hardware cost.",
+    "No intervention or self-experiment guidance; clinical supervision required.",
+    "2025 pilot and Jeong evidence not asserted as independent patient-cohort replications."
+  ],
+  "negative_null_findings": [
+    "Joint calibration improves over Bonferroni in selected simulations but loses sensitivity to primary-only under correlated noise or high leakage.",
+    "Distribution shift raises null-block alarms drastically; nominal 5% not robust to arbitrary drift.",
+    "No empirical F08c matched-FP benchmark, no confirmed human control expansion."
+  ],
+  "next_frontier": "F08d",
+  "next_question": "Can a pre-trained, subject-held-out likelihood/geometry score using auxiliary sensors improve true-target sensitivity at matched block-level false alarm and coverage, after accounting for reference leakage, false-feedback costs and drift? Use independently documented source-null blocks or known digital injections; report group count and do not treat 12 people as hundreds of independent subjects.",
+  "decisions": [
+    "Choose whole-block rather than window-level error to match repeated feedback risk.",
+    "Use 4 synthetic scenarios and fixed score; not preregistered, not real physiology.",
+    "Carry previous scheduled naming progression into new path."
+  ],
+  "sync_scope": "Only append run JSON and update BKM/checkpoint.json on bkm-research-20261204."
+}
