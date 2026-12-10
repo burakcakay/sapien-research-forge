@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-149",
-  "last_path": "BKM/runs/20261210T081121Z-BKM-149.json",
-  "last_commit": "9e0ad6644cac87844e35127f611cc8e658a5c464",
+  "last_run": "BKM-150",
+  "last_path": "BKM/runs/20261210T091121Z-BKM-150.json",
+  "last_commit": "cee8e620f706456fa4e28f53b067a49e6e245117",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -643,9 +643,13 @@
     "10.1038/s41598-024-64665-6",
     "10.1186/s12984-024-01535-2",
     "10.1016/j.bandc.2026.106428",
-    "10.1109/tac.2013.2261188"
+    "10.1109/tac.2013.2261188",
+    "10.1016/j.bbr.2023.114760",
+    "10.34133/cbsystems.0118",
+    "10.1016/j.cogbrainres.2005.08.014",
+    "10.1109/tbme.2022.3201241"
   ],
-  "next_frontier": "F08h",
+  "next_frontier": "F08i",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -932,7 +936,8 @@
     "F08d M0147: marginal false feedback calibration is not strategy-conditioned incentive compatibility. Two-strategy replicator sign condition; 1% null mixture can hide 100% conditional nuisance reward; even q_A=.04<.05 may dominate costly true strategy. Frozen synthetic LDA improves nominal detection but high leakage reverses; scale/policy shift invalidates thresholds. Retrospective matched-FPR ROC diagnostic not prospective. Real held-out subject waveform and feedback-free transfer remain open.",
     "F08e M0148: finite-alphabet robust reward gap equals distance in TV from target to convex hull of nuisance strategy laws (known Le Cam/minimax specialization). Fixed 5% worst FPR example robust TPR .35 vs marginal .6863 at worst FPR .098; hull mixture impossible despite individual TV .30. Independently labelled and timing-matched subject-held-out blocks required; zero events for 3 strata need >=80 independent blocks each under Bonferroni. Raw EEG DNS blocked; no physiological learning proof.",
     "F08f M0149: identical one-time marginals; fixed .1/.9 transition nuisances separated by two flips (TV .32); symmetric NP optimal at fixed worst FPR, but iid fair switching reproduces entire target path. Frozen-gate independent participant Hoeffding lower gap design. Raw SSVEP DNS blocked, README available; no verified null ground truth or raw benchmark. F08b remains open.",
-    "F08g M0150: symmetric privately randomized readout model, conditional match leakage rho, q=b+(a-b)rho; target t>q yields minimax randomized binomial upper-tail test even against history-adaptive nuisances under uniform conditional bound. If t in [lo,q], context-symmetric iid mimic matches all paths. At a=.95,b=.05,t=.8, rho>=5/6 destroys advantage. No physiological rho estimate, no raw waveform benchmark; independent evoked MEP is non-specific (tactile imagery), Kim FMA group-time null; preserve F08b."
+    "F08g M0150: symmetric privately randomized readout model, conditional match leakage rho, q=b+(a-b)rho; target t>q yields minimax randomized binomial upper-tail test even against history-adaptive nuisances under uniform conditional bound. If t in [lo,q], context-symmetric iid mimic matches all paths. At a=.95,b=.05,t=.8, rho>=5/6 destroys advantage. No physiological rho estimate, no raw waveform benchmark; independent evoked MEP is non-specific (tactile imagery), Kim FMA group-time null; preserve F08b.",
+    "F08h M0151: paired exact McNemar tests + intersection-union for positive min population reward gap; no multiplicity penalty for all-pass global claim, min of per-contrast lower bounds is valid for min gap. At n=32, true gap .30 power ranges .5106-.9503 with discordance; prior simultaneous Hoeffding more conservative. MI/TI digit decoding not mechanism discrimination; aligned raw data on request; no conditional mimic or real biological benchmark. Preserve F08b."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1557,14 +1562,18 @@
     "22547461",
     "38937562",
     "39757218",
-    "41966567"
+    "41966567",
+    "37979923",
+    "38912322",
+    "16236487",
+    "36001509"
   ],
-  "next_question": "Can paired, independently labelled motor vs tactile imagery and rest observations establish an out-of-participant positive separation margin for a frozen multichannel assay, and estimate a uniform conditional mimic bound q under combined nuisance strategies? Compare same-count passive and privately selected readouts, include EMG/attention controls and resource cost. Preserve F08b raw-data question.",
+  "next_question": "Can independently labelled same-subject MI/TI/rest blocks with simultaneous EEG/fNIRS and EMG/attention controls yield a positive worst-nuisance population reward gap using frozen scores and participant-level paired inference, and does this persist across sessions without feedback? Seek open paired data, distinguish average margin from history-conditional mimic bound; preserve F08b.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 5,
+    "new_dois": 4,
+    "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0150",
+    "math": "BKM-M0151",
     "computed": true,
     "raw_waveforms": false
   },
