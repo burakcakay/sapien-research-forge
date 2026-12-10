@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-142",
-  "last_path": "BKM/runs/20261210T011121Z-BKM-142.json",
-  "last_commit": "578b18d2b773cbe6fe3b3eb2ecc1cc5896856e75",
+  "last_run": "BKM-143",
+  "last_path": "BKM/runs/20261210T021121Z-BKM-143.json",
+  "last_commit": "fb9f311600d13616369ed16c230d710e2ee290ff",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -615,9 +615,13 @@
     "10.7554/elife.78717",
     "10.1016/s1388-2457(03)00093-2",
     "10.1016/j.clinph.2019.03.028",
-    "10.1016/j.neuroimage.2017.06.030"
+    "10.1016/j.neuroimage.2017.06.030",
+    "10.3389/fnins.2020.597941",
+    "10.3389/fncom.2022.822987",
+    "10.1016/j.jelekin.2012.01.001",
+    "10.3390/s26030917"
   ],
-  "next_frontier": "F08a",
+  "next_frontier": "F08b",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -897,7 +901,8 @@
     "Blanco/Tou/Bindra: channel and task dependence, spurious alpha in CNN, nonuniversal reconstruction-to-downstream utility; no independent intervention replication. Zenodo inaccessible, direct DNS failed.",
     "F07x M0141: source-separated EEGdenoiseNet row-holdout real preprocessed waveform audit, 256 train/128 cal/256 test. Per-bin LS at 0dB improves MSE 1 -> .2892, but 10Hz signed paired error .016665 -> .018495, 2Hz target gain .39536; frozen 0dB null threshold yields 152/256 false positives at -5dB 2Hz vs 5/256 at 0dB. Scalar gain .5; method-specific recalibrated thresholds cancel gain and do not fix detection. Exact even/odd signed pair identity; real human control not established. Need cross-artifact, subject/session provenance, phase and physical cost.",
     "F07y M0142: row-held-out real EEG/EOG/EMG waveform audit. Same 256 training pairs EOG-only vs pooled; EMG MSE .7642->.2737 but 30Hz gain .9792->.4303, quadrature error .08214->.20165. EOG-calibrated 30Hz null decisions identical all gains: EOG 0/256, EMG 233/256, mixed 213/256. Fixed nonzero gain + own quantile threshold invariance exact. Four phases only; subject/session independence unverified. Need artifact-aware threshold/abstention or independent reference and coverage/utility validation.",
-    "F07z M0143: target-blind adaptive complex error disk, marginal calibration not conditional or shift-proof; row-holdout benchmark archived; matched-coverage independent physical reference needed."
+    "F07z M0143: target-blind adaptive complex error disk, marginal calibration not conditional or shift-proof; row-holdout benchmark archived; matched-coverage independent physical reference needed.",
+    "F08a M0144: sharp contrast-only detection threshold T>2N/(1-L), primary-only T>2A; reference benefit conditional on independently calibrated mismatch and leakage. Published paired human table reanalysis; S01 ZIP extracted but MATLAB 7.3 HDF5 numeric arrays inaccessible. Need nested subject-held-out matched coverage benchmark; no clinical claim."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1495,13 +1500,17 @@
     "999990",
     "12948787",
     "31003116",
-    "28645840"
+    "28645840",
+    "33584176",
+    "35959164",
+    "22296869",
+    "41682433"
   ],
-  "next_question": "At matched coverage, can independent physical EOG/EMG reference channels or group-calibrated error bounds outperform target-blind single-channel gating on subject-held-out simultaneous recordings, rather than synthetic mixtures?",
+  "next_question": "Can subject-held-out SSVEP auxiliary-channel regression preserve digitally injected absolute target amplitude and reduce null errors at matched coverage when reference subsets are selected only on training participants and leakage is explicitly bounded?",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
-    "math": "BKM-M0143",
+    "new_dois": 4,
+    "new_pmids": 4,
+    "math": "BKM-M0144",
     "computed": true
   },
   "seen_other_ids": [
