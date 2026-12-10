@@ -1,0 +1,340 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-153",
+  "scheduled_slot_utc": "2026-12-10T12:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "path": "BKM/runs/20261210T111121Z-BKM-152.json",
+    "commit": "1861bb58bc21ba1c3385b8b46a3d64a6abbdd56f",
+    "checkpoint_blob": "0be5b8845a561bf19f0adc63f98aaf81e08b02c5"
+  },
+  "frontier": "F08k",
+  "source_ledger": [
+    {
+      "author": "Colebatch et al.",
+      "date": "1979-07",
+      "doi": "10.1113/jphysiol.1979.sp012869",
+      "pmid": "490387",
+      "access": "abstract; PMC indexed text",
+      "n": 8,
+      "control": "within-person advance versus simultaneous cue, resist versus release",
+      "measurement": "elbow flexor surface EMG, M2 40–70 ms",
+      "unit": "EMG amplitude; numeric unit not extracted",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Advance instruction altered M2; simultaneous instruction did not in any of eight participants.",
+      "confounders": [
+        "preparation, baseline activation, cue processing latency",
+        "small sample"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/490387",
+      "study_type": "controlled_human_within_subject",
+      "organism": "human",
+      "publication": "peer_reviewed"
+    },
+    {
+      "author": "Capaday, Forget, Milner",
+      "date": "1994",
+      "doi": "10.1007/bf02738411",
+      "pmid": "7813688",
+      "access": "indexed abstract, truncated",
+      "n": null,
+      "control": "oppose versus no reaction versus relax; background EMG/torque analysis",
+      "measurement": "thumb flexor integrated M2 EMG 40–70 ms",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "No significant instruction effect after accounting for background activation; response scaled with baseline muscle activity.",
+      "confounders": [
+        "muscle specificity",
+        "baseline activity may itself mediate instruction",
+        "sample size and power not extracted"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7813688",
+      "study_type": "controlled_human_within_subject",
+      "organism": "human",
+      "publication": "peer_reviewed"
+    },
+    {
+      "author": "Pruszynski, Kurtzer, Scott",
+      "date": "2011-05-04",
+      "doi": "10.1152/jn.01052.2010",
+      "pmid": "21543751",
+      "access": "publisher indexed methods/results and PubMed abstract",
+      "n": 17,
+      "control": "within-person target position crossed with baseline load; unpredictable disturbance magnitude, experiment 3 n=8; visual hand feedback removed before perturbation",
+      "measurement": "normalized arm EMG, 50–105 ms",
+      "unit": "ratio",
+      "effect_size": {
+        "response_ratio": 2.2,
+        "paired_t": 3.6,
+        "df": 7,
+        "p": "<0.01"
+      },
+      "uncertainty": {
+        "ci95_ratio": [
+          1.6,
+          2.8
+        ]
+      },
+      "finding": "Task and load effects add approximately in studied context; target-dependent response scaled with current unpredictable disturbance, rejecting simplest fixed triggered response.",
+      "confounders": [
+        "proprioception remains",
+        "prepared policy may be automatic",
+        "small experiment subsets; not independent repetitions"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21543751",
+      "study_type": "controlled_human_within_subject",
+      "organism": "human",
+      "publication": "peer_reviewed"
+    },
+    {
+      "author": "Forgaard et al.",
+      "date": "2015-11-04",
+      "doi": "10.1152/jn.00648.2015",
+      "pmid": "26538606",
+      "access": "PubMed abstract and indexed publisher/PMC methods/results",
+      "n": 20,
+      "control": "within-person passive versus active; accuracy and complexity variation; experiment 1 n=11, experiment 2 n=10; possible overlap",
+      "measurement": "wrist flexor EMG and visual reaction time",
+      "unit": "ms",
+      "effect_size": {
+        "visual_RT_untargeted": 168.9,
+        "visual_RT_narrow": 190.8,
+        "early_M2_onset_approx": 50
+      },
+      "uncertainty": {
+        "visual_RT_trend_p": "<0.001"
+      },
+      "finding": "Early instruction-dependent M2 response preceded plausible voluntary overlap; late M2 could include voluntary activity.",
+      "confounders": [
+        "reaction time estimated indirectly in perturbation conditions",
+        "EMG epoch overlap",
+        "not equivalent to reportable awareness"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26538606",
+      "study_type": "controlled_human_within_subject",
+      "organism": "human",
+      "publication": "peer_reviewed"
+    },
+    {
+      "author": "Weinman et al.",
+      "date": "2021-04-16",
+      "doi": "10.3389/fnhum.2021.639773",
+      "pmid": "33935670",
+      "access": "indexed publisher methods/results and public dataset metadata",
+      "n": 13,
+      "control": "within-person factorial instruction, direction, velocity, baseline torque",
+      "measurement": "ECU and FCR long latency EMG amplitude 50–100 ms",
+      "unit": "normalized units",
+      "effect_size": {
+        "ECU_stretched_with_background_DNI": 3.8,
+        "ECU_stretched_with_background_yield": 2.04,
+        "contrast": 1.76,
+        "p": "<0.001",
+        "FCR_three_way_p": 0.055
+      },
+      "uncertainty": {
+        "contrast_SE": 0.16
+      },
+      "finding": "Instruction effect depends on baseline torque and muscle direction; no detectable instruction effect without background torque. Context-dependent gain, not a global reflex switch.",
+      "confounders": [
+        "conditions with zero torque have similar intended behavior",
+        "different muscle noise levels",
+        "public data subject counts differ from recruited sample",
+        "mechanical state and co-contraction"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33935670",
+      "study_type": "controlled_human_within_subject",
+      "organism": "human",
+      "publication": "peer_reviewed"
+    }
+  ],
+  "new_evidence": [
+    "Five DOI/PMID-distinct publications, distinct author groups, participant overlap across studies not verified.",
+    "Task-set can modify rapid automatic feedback; this is a plausible hierarchical control mechanism, not direct introspective access to each correction.",
+    "Context and timing negative results constrain generalization."
+  ],
+  "excluded_duplicate": [],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "indexed PMC",
+      "APS publisher",
+      "Frontiers",
+      "Zenodo"
+    ],
+    "dataset": {
+      "url": "https://zenodo.org/records/4641292",
+      "doi": "10.5281/zenodo.4641292",
+      "license": "CC BY 4.0",
+      "file": "EMG.mat",
+      "size_MB": 78.4,
+      "md5": "71eae22536fd13fc82029289d24e714e",
+      "documented_subject_cells": 11,
+      "FCR_subject_10_missing": true,
+      "reported_recruited": 13,
+      "metadata_sampling_inconsistency": "2049 samples / 200 ms inconsistent with stated 1024 Hz; verify actual time vector before waveform analysis",
+      "raw_download": "curl exit 6 DNS resolution failure; no raw analysis",
+      "independent_replication": false
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u: instructed goal",
+      "p: prepared control policy",
+      "r: automatic reflex gain",
+      "g: online conscious correction gain (latent)",
+      "z: exogenous sensory disturbance",
+      "d: direct plant response",
+      "b: baseline activation",
+      "x: physiological state",
+      "y: EMG readout",
+      "v: external feedback",
+      "w: disturbance"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "p",
+        "sign": "context dependent",
+        "evidence": "Colebatch, Pruszynski"
+      },
+      {
+        "from": "p",
+        "to": "r",
+        "sign": "context dependent",
+        "evidence": "Forgaard, Weinman; functional interpretation"
+      },
+      {
+        "from": "b",
+        "to": "r",
+        "sign": "+ in some conditions",
+        "evidence": "Capaday, Weinman"
+      },
+      {
+        "from": "z",
+        "to": "r",
+        "sign": "context dependent",
+        "evidence": "Pruszynski"
+      },
+      {
+        "from": "z",
+        "to": "d",
+        "sign": "unknown",
+        "evidence": "model nuisance"
+      },
+      {
+        "from": "r",
+        "to": "x",
+        "sign": "negative for modeled stabilizing feedback",
+        "evidence": "model assumption"
+      },
+      {
+        "from": "g",
+        "to": "x",
+        "sign": "negative for modeled stabilizing feedback",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement dependent",
+        "evidence": "EMG proxy"
+      },
+      {
+        "from": "v",
+        "to": "p",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "model"
+      }
+    ]
+  },
+  "model": {
+    "state": "x scalar local error state, p prepared policy, r and g gain parameters",
+    "measurement": "y=H(x)+epsilon; model assumes calibrated local scalar readout for moment identification",
+    "continuous": "dx/dt=a*x-(r(u,p)+g(u))*(x+z)+d(u)*z+B*u+V*v+w; p dynamics unspecified; z abstract randomized observation probe, not a human protocol",
+    "discrete": "x[t+1]=(a-r_c-g_c)x[t]+B*c+V*v+(d_c-r_c-g_c)z[t]+w[t]; c binary command assignment; v=0 in analysis",
+    "assumptions": [
+      "within-command centered randomized z independent of prestate and residual",
+      "measurement error orthogonal to z; known readout scale",
+      "command assignment randomized; compliance not assumed for conscious mediation",
+      "negative control measured on same scale, transfer error bounded independently"
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0154",
+    "status": "conditional partial-identification derivation; known instrumental moment/difference-in-differences and bounded bias, no universal novelty claim",
+    "derivation": [
+      "m_c=E[z*y_next|c]/E[z^2|c]=d_c-r_c-g_c under assumptions.",
+      "K=m_0-m_1=G+R-D where G=g1-g0, R=r1-r0, D=d1-d0.",
+      "If R=D=0 or cancel, K identifies G; otherwise |R|<=A, |D|<=B implies G in [K-A-B,K+A+B], sharp over unrestricted real additive nuisance.",
+      "If negative-control contrast N=R-D+e, |e|<=E, then H=K-N=G-e, hence G in [H-E,H+E]; sharp since any e in interval admissible. If additional interval available intersect them; if intersection empty model inconsistent.",
+      "Counterexample K=.3: G=.3,R=D=0 or G=0,R=.3,D=0; identical command-conditioned pole and probe coefficient when total gain equal. Even random assignment identifies total command-conditioned response, not online conscious mediation.",
+      "With estimated H and valid simultaneous sampling error radius s, G in [Hhat-E-s,Hhat+E+s]. Positive sign only if lower endpoint >0; negative control validity is not established by nonsignificance."
+    ],
+    "falsification": "On held-out participant-level factorial recordings, failure of baseline/negative-control transport tolerance or residual probe exogeneity invalidates certificate. Test time-resolved context interaction with frozen windows; retain null findings.",
+    "code": "function compute(){let count=0,violations=0,groups={};for(let g=-4;g<=4;g++)for(let r=-2;r<=2;r++)for(let direct=-2;direct<=2;direct++)for(let mismatch=-1;mismatch<=1;mismatch++){let k=g+r-direct,n=r-direct+mismatch,h=k-n;count++;if(Math.abs(g-h)>1)violations++;(groups[h]??=new Set()).add(g)}return {grid_count:count,violations,corrected_H_2_attainable_G:[...groups[2]].sort((a,b)=>a-b),grid_units:\"arbitrary integer units\",published_reanalysis:{Pruszynski_paired_dz:3.6/Math.sqrt(8),Weinman_relative_DNI_vs_yield:3.8/2.04-1,Weinman_approx_normal_CI:[1.76-1.96*.16,1.76+1.96*.16],Forgaard_visual_RT_difference_ms:190.8-168.9}}}\nconsole.log(JSON.stringify(compute()));",
+    "output": {
+      "grid_count": 675,
+      "violations": 0,
+      "corrected_H_2_attainable_G": [
+        1,
+        2,
+        3
+      ],
+      "grid_units": "arbitrary integer units",
+      "published_reanalysis": {
+        "Pruszynski_paired_dz": 1.2727922061357855,
+        "Weinman_relative_DNI_vs_yield": 0.8627450980392155,
+        "Weinman_approx_normal_CI": [
+          1.4464000000000001,
+          2.0736
+        ],
+        "Forgaard_visual_RT_difference_ms": 21.900000000000006
+      }
+    },
+    "limitations": "Synthetic integer enumeration is not physiological benchmark. Published d_z uses rounded paired t, normal CI uses reported SE without multiplicity adjustment; not re-fit original models. No conscious gain estimate."
+  },
+  "control_axes": {
+    "observability": "EMG proxy and motion observable; g latent",
+    "modulation": "supported context-specific motor reflex response",
+    "causal_effect": "assigned goal/conditions affect measured response; conscious mediation unresolved",
+    "selective_control": "not established for individual pathways",
+    "bidirectional": "context-dependent enhancement/suppression relative to comparator; arbitrary bidirectional control not established",
+    "feedback_free_retention": "visual hand feedback removed in Pruszynski but proprioception retained; no longitudinal retention test",
+    "generalization": "motor task and muscle specific; not established for autonomic or neurochemical control"
+  },
+  "red_team": [
+    "Automatic goal-dependent policy can mimic online conscious correction exactly.",
+    "Baseline activation may be mediator, not merely nuisance; conditioning can change estimand.",
+    "EMG is summed proxy, not isolated cortical/reflex gain; co-contraction and mechanics, arousal, cue timing and noise.",
+    "Small samples, heterogeneous muscles, uncertain negative result power; publication bias and energy costs not quantified.",
+    "No new human intervention, no personal data, no risky self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Capaday instruction effect not significant after background adjustment; not proof of equivalence.",
+    "Colebatch simultaneous cue failed in 8 participants.",
+    "Weinman effect absent at zero background torque, and FCR three-way p=.055.",
+    "No raw waveform or independent transfer benchmark due to DNS; no conscious gain proof."
+  ],
+  "next_frontier": "F08l",
+  "next_question": "Can a held-out participant-level negative-control contrast bound task-set-dependent automatic gain using open factorial EMG data (Zenodo 4641292), and can its transport tolerance be falsified across muscles, baseline activation and cue timing? Distinguish prepared policy access from online awareness; preserve F08b/F08j raw longitudinal gaps.",
+  "decisions": [
+    "Selected five motor neurophysiology papers and a bounded bias scalar contrast; no physiological parameters assumed.",
+    "Used known scheduled-slot exact path check; directory listing failed, so unknown alternative filenames cannot be excluded.",
+    "Dataset DOI recorded as related artifact, not independent study."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "checkpoint_update_required": true
+  }
+}
