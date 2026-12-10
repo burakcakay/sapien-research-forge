@@ -1,0 +1,656 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-160",
+  "scheduled_slot_utc": "2026-12-10T19:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-159",
+    "last_path": "BKM/runs/20261210T181121Z-BKM-159.json",
+    "last_commit": "1a09c216091c6ea7ce97c82fd342792fc8c05d9f",
+    "checkpoint_blob": "7ef35c83a042a9768f93747859ed652dec404536"
+  },
+  "frontier": "F08r",
+  "source_ledger": [
+    {
+      "doi": "10.1002/(sici)1097-4598(199804)21:4<439::aid-mus2>3.0.co;2-a",
+      "pmid": "9533778",
+      "date": "1998-04",
+      "author": "Abbruzzese et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9533778/",
+      "type": "human_controlled_within_subject",
+      "species": "human",
+      "n": null,
+      "access": "abstract",
+      "control": "contraction vs release and laboratory control conditions",
+      "measurement": "H reflex and afferent/efferent neural volleys",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "H reflex increased during contraction, yet inferred Ia afferent effectiveness fell during contraction and release; postsynaptic responsiveness changed during contraction only.",
+      "confounders": [
+        "indirect physiological decomposition",
+        "baseline motor state",
+        "no independent voluntary access to each pathway"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1152/jn.90365.2008",
+      "pmid": "18463179",
+      "date": "2008-05-07",
+      "author": "Farina et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2493501/",
+      "type": "human_experimental_and_simulation",
+      "species": "human",
+      "n": 10,
+      "n_note": "10 for vastus medialis; total across muscle groups not verified",
+      "access": "indexed full text methods/results and PubMed abstract",
+      "control": "simultaneous intramuscular and surface recording; different contraction levels; simulation no-cancellation comparator",
+      "measurement": "spike-triggered averages and action potential cancellation",
+      "unit": "R squared; percent",
+      "effect": {
+        "R2_vastus_medialis": 0.65,
+        "R2_abductor_digiti_minimi": 0.26,
+        "example_cancellation_low": 20,
+        "example_cancellation_high": 80
+      },
+      "uncertainty": {
+        "p_vastus": "<0.001",
+        "p_abductor": "<0.05",
+        "confidence_interval": null
+      },
+      "finding": "Cancellation depends on motor unit amplitude, recruitment, synchronization and muscle; 492 and 184 unit observations include repeated units, not independent people.",
+      "confounders": [
+        "unit selection",
+        "shared signal components",
+        "force dependence",
+        "repeated units"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1016/j.clinph.2008.10.160",
+      "pmid": "19208498",
+      "date": "2009-02-08",
+      "author": "Holobar et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19208498/",
+      "type": "human_validation_and_simulation",
+      "species": "human",
+      "n": null,
+      "n_note": "8 abductor pollicis; 2 per three other muscle groups, overlap not established; concurrent intramuscular comparison n=1",
+      "access": "abstract",
+      "control": "independently recorded surface vs intramuscular spike trains; simulated known sources",
+      "measurement": "motor unit discharge agreement and coverage",
+      "unit": "percent; number of motor units",
+      "effect": {
+        "agreement_percent": 98,
+        "agreement_reported_plus_minus": 1,
+        "simulated_detected_units_mean": 11,
+        "simulated_active_units": 63
+      },
+      "uncertainty": {
+        "agreement_plus_minus_type": null,
+        "confidence_interval": null
+      },
+      "finding": "High agreement for common detected units does not establish coverage of all units; in the 20 dB simulation only a subset was recovered.",
+      "confounders": [
+        "one participant concurrent comparison",
+        "low-force conditions",
+        "selection of detectable units",
+        "simulation coverage not human coverage"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1113/jp284275",
+      "pmid": "36916205",
+      "date": "2023-03-27",
+      "author": "Metz et al.",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP284275",
+      "type": "human_controlled_physiology",
+      "species": "human",
+      "n": 40,
+      "n_note": "single-unit probability subexperiment n=13 as reported; unit/person nesting not independently established",
+      "access": "indexed full text results and abstract",
+      "control": "unconditioned vs conditioned reflex recordings",
+      "measurement": "single motor-unit discharge probability in reflex window; PSF proxy of EPSP",
+      "unit": "percent; percentage points",
+      "effect": {
+        "probability_before": 32.9,
+        "probability_after": 46.3,
+        "PSF_relative_change_percent": 2.59
+      },
+      "uncertainty": {
+        "before_SD": 14.2,
+        "after_SD": 12.8,
+        "PSF_change_SD": 14.95,
+        "paired_covariance": null,
+        "confidence_interval": null
+      },
+      "finding": "Firing probability increased with conditioning while the PSF amplitude proxy did not show a corresponding reported increase; supports transmission probability as a distinct contributor.",
+      "confounders": [
+        "PSF indirect EPSP proxy",
+        "possible alternative pathways",
+        "chance spikes",
+        "not a voluntary training trial"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1006985",
+      "pmid": "31050667",
+      "date": "2019-05-03",
+      "author": "Dideriksen and Farina",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006985",
+      "type": "mathematical_and_simulation",
+      "species": "computational",
+      "n": null,
+      "access": "indexed full text and abstract",
+      "control": "simulated rectified EMG with vs without amplitude cancellation",
+      "measurement": "R squared with simulated neural drive",
+      "unit": "R squared",
+      "effect": {
+        "no_cancellation_R2": 0.59,
+        "reported_SD": 0.08,
+        "high_cancellation_R2_upper": 0.2
+      },
+      "uncertainty": null,
+      "finding": "Rectified EMG can poorly track drive when cancellation is large; simulated no-cancellation reference is not directly measurable.",
+      "confounders": [
+        "model dependent",
+        "not new human data"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1002/sim.8532",
+      "pmid": "32246539",
+      "date": "2020-04-03",
+      "author": "Keogh et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7450672/",
+      "type": "methodological_review",
+      "species": null,
+      "n": null,
+      "access": "indexed full text",
+      "control": null,
+      "measurement": "measurement error and replicate calibration",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Replicate covariance identifies latent variance under uncorrelated classical errors; methodological precedent.",
+      "confounders": [
+        "assumptions required",
+        "not physiological validation"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.34945/f5ws3q",
+      "pmid": null,
+      "date": null,
+      "author": "ODC-SCI:811 linked by Metz et al.",
+      "url": "https://doi.org/10.34945/F5WS3Q",
+      "type": "dataset_metadata",
+      "species": "human",
+      "n": null,
+      "access": "publisher data availability statement; DOI resolver inaccessible",
+      "control": null,
+      "measurement": null,
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Candidate dataset; raw files and joint schema not verified.",
+      "confounders": [
+        "no access to bytes"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.17605/osf.io/9s3u6",
+      "pmid": null,
+      "date": null,
+      "author": "OSF data linked by Scientific Data 2023",
+      "url": "https://doi.org/10.17605/OSF.IO/9S3U6",
+      "type": "dataset_metadata",
+      "species": "human",
+      "n": 7,
+      "access": "dataset descriptor at https://www.nature.com/articles/s41597-023-02114-1; OSF page inaccessible",
+      "control": "static/dynamic paired surface and intramuscular EMG and joint dynamics",
+      "measurement": "EMG and joint dynamics",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Candidate for independent channel agreement, not established H/M and latent target reference dataset.",
+      "confounders": [
+        "no raw access",
+        "no H/M matching verified"
+      ],
+      "ledger_status": "new"
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1002/(sici)1097-4598(199804)21:4<439::aid-mus2>3.0.co;2-a",
+      "pmid": "9533778",
+      "date": "1998-04",
+      "author": "Abbruzzese et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9533778/",
+      "type": "human_controlled_within_subject",
+      "species": "human",
+      "n": null,
+      "access": "abstract",
+      "control": "contraction vs release and laboratory control conditions",
+      "measurement": "H reflex and afferent/efferent neural volleys",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "H reflex increased during contraction, yet inferred Ia afferent effectiveness fell during contraction and release; postsynaptic responsiveness changed during contraction only.",
+      "confounders": [
+        "indirect physiological decomposition",
+        "baseline motor state",
+        "no independent voluntary access to each pathway"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1152/jn.90365.2008",
+      "pmid": "18463179",
+      "date": "2008-05-07",
+      "author": "Farina et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2493501/",
+      "type": "human_experimental_and_simulation",
+      "species": "human",
+      "n": 10,
+      "n_note": "10 for vastus medialis; total across muscle groups not verified",
+      "access": "indexed full text methods/results and PubMed abstract",
+      "control": "simultaneous intramuscular and surface recording; different contraction levels; simulation no-cancellation comparator",
+      "measurement": "spike-triggered averages and action potential cancellation",
+      "unit": "R squared; percent",
+      "effect": {
+        "R2_vastus_medialis": 0.65,
+        "R2_abductor_digiti_minimi": 0.26,
+        "example_cancellation_low": 20,
+        "example_cancellation_high": 80
+      },
+      "uncertainty": {
+        "p_vastus": "<0.001",
+        "p_abductor": "<0.05",
+        "confidence_interval": null
+      },
+      "finding": "Cancellation depends on motor unit amplitude, recruitment, synchronization and muscle; 492 and 184 unit observations include repeated units, not independent people.",
+      "confounders": [
+        "unit selection",
+        "shared signal components",
+        "force dependence",
+        "repeated units"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1016/j.clinph.2008.10.160",
+      "pmid": "19208498",
+      "date": "2009-02-08",
+      "author": "Holobar et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19208498/",
+      "type": "human_validation_and_simulation",
+      "species": "human",
+      "n": null,
+      "n_note": "8 abductor pollicis; 2 per three other muscle groups, overlap not established; concurrent intramuscular comparison n=1",
+      "access": "abstract",
+      "control": "independently recorded surface vs intramuscular spike trains; simulated known sources",
+      "measurement": "motor unit discharge agreement and coverage",
+      "unit": "percent; number of motor units",
+      "effect": {
+        "agreement_percent": 98,
+        "agreement_reported_plus_minus": 1,
+        "simulated_detected_units_mean": 11,
+        "simulated_active_units": 63
+      },
+      "uncertainty": {
+        "agreement_plus_minus_type": null,
+        "confidence_interval": null
+      },
+      "finding": "High agreement for common detected units does not establish coverage of all units; in the 20 dB simulation only a subset was recovered.",
+      "confounders": [
+        "one participant concurrent comparison",
+        "low-force conditions",
+        "selection of detectable units",
+        "simulation coverage not human coverage"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1113/jp284275",
+      "pmid": "36916205",
+      "date": "2023-03-27",
+      "author": "Metz et al.",
+      "url": "https://physoc.onlinelibrary.wiley.com/doi/full/10.1113/JP284275",
+      "type": "human_controlled_physiology",
+      "species": "human",
+      "n": 40,
+      "n_note": "single-unit probability subexperiment n=13 as reported; unit/person nesting not independently established",
+      "access": "indexed full text results and abstract",
+      "control": "unconditioned vs conditioned reflex recordings",
+      "measurement": "single motor-unit discharge probability in reflex window; PSF proxy of EPSP",
+      "unit": "percent; percentage points",
+      "effect": {
+        "probability_before": 32.9,
+        "probability_after": 46.3,
+        "PSF_relative_change_percent": 2.59
+      },
+      "uncertainty": {
+        "before_SD": 14.2,
+        "after_SD": 12.8,
+        "PSF_change_SD": 14.95,
+        "paired_covariance": null,
+        "confidence_interval": null
+      },
+      "finding": "Firing probability increased with conditioning while the PSF amplitude proxy did not show a corresponding reported increase; supports transmission probability as a distinct contributor.",
+      "confounders": [
+        "PSF indirect EPSP proxy",
+        "possible alternative pathways",
+        "chance spikes",
+        "not a voluntary training trial"
+      ],
+      "ledger_status": "new"
+    }
+  ],
+  "method_references": [
+    {
+      "doi": "10.1371/journal.pcbi.1006985",
+      "pmid": "31050667",
+      "date": "2019-05-03",
+      "author": "Dideriksen and Farina",
+      "url": "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1006985",
+      "type": "mathematical_and_simulation",
+      "species": "computational",
+      "n": null,
+      "access": "indexed full text and abstract",
+      "control": "simulated rectified EMG with vs without amplitude cancellation",
+      "measurement": "R squared with simulated neural drive",
+      "unit": "R squared",
+      "effect": {
+        "no_cancellation_R2": 0.59,
+        "reported_SD": 0.08,
+        "high_cancellation_R2_upper": 0.2
+      },
+      "uncertainty": null,
+      "finding": "Rectified EMG can poorly track drive when cancellation is large; simulated no-cancellation reference is not directly measurable.",
+      "confounders": [
+        "model dependent",
+        "not new human data"
+      ],
+      "ledger_status": "new"
+    },
+    {
+      "doi": "10.1002/sim.8532",
+      "pmid": "32246539",
+      "date": "2020-04-03",
+      "author": "Keogh et al.",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7450672/",
+      "type": "methodological_review",
+      "species": null,
+      "n": null,
+      "access": "indexed full text",
+      "control": null,
+      "measurement": "measurement error and replicate calibration",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "finding": "Replicate covariance identifies latent variance under uncorrelated classical errors; methodological precedent.",
+      "confounders": [
+        "assumptions required",
+        "not physiological validation"
+      ],
+      "ledger_status": "new"
+    }
+  ],
+  "data_access": {
+    "raw_human": false,
+    "held_out_human": false,
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "Wiley",
+      "PLOS",
+      "Scientific Data",
+      "OSF DOI target",
+      "ODC-SCI DOI target"
+    ],
+    "blockers": [
+      "ODC DOI resolver and OSF page inaccessible in web tool; raw files not acquired",
+      "no matched neural target and nuisance ground truth"
+    ],
+    "reanalysis": {
+      "metz_probability_difference_pp": 13.399999999999999,
+      "metz_relative_change": 0.4072948328267476,
+      "paired_inference": false,
+      "holobar_simulated_mean_coverage": 0.1746031746031746,
+      "coverage_is_simulated": true
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "x",
+        "type": "latent_neural_target"
+      },
+      {
+        "id": "z",
+        "type": "latent_common_nuisance"
+      },
+      {
+        "id": "h",
+        "type": "log_target_proxy"
+      },
+      {
+        "id": "m",
+        "type": "log_reference_proxy"
+      },
+      {
+        "id": "A",
+        "type": "calibrated_reference_vector"
+      },
+      {
+        "id": "B",
+        "type": "independent_calibrated_reference_vector"
+      },
+      {
+        "id": "afferent_transmission",
+        "type": "physiology"
+      },
+      {
+        "id": "motor_unit_spikes",
+        "type": "physiology"
+      },
+      {
+        "id": "surface_emg",
+        "type": "measurement"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": "Abbruzzese 1998, not selective access",
+        "conditions": "motor task"
+      },
+      {
+        "from": "afferent_transmission",
+        "to": "motor_unit_spikes",
+        "sign": "+",
+        "evidence": "Metz 2023",
+        "conditions": "laboratory conditioning; mechanism inferred"
+      },
+      {
+        "from": "motor_unit_spikes",
+        "to": "surface_emg",
+        "sign": "nonlinear",
+        "evidence": "Farina 2008",
+        "conditions": "cancellation/recruitment"
+      },
+      {
+        "from": "x",
+        "to": "h",
+        "sign": "+",
+        "evidence": "model assumption",
+        "conditions": "calibrated scale"
+      },
+      {
+        "from": "x",
+        "to": "m",
+        "sign": "unknown gamma",
+        "evidence": "hypothesis",
+        "conditions": "linear local model"
+      },
+      {
+        "from": "z",
+        "to": "h",
+        "sign": "unknown a",
+        "evidence": "model assumption",
+        "conditions": "local"
+      },
+      {
+        "from": "z",
+        "to": "m",
+        "sign": "unknown b",
+        "evidence": "model assumption",
+        "conditions": "local"
+      },
+      {
+        "from": "x",
+        "to": "A",
+        "sign": "+",
+        "evidence": "ideal calibration assumption",
+        "conditions": "independent errors"
+      },
+      {
+        "from": "z",
+        "to": "B",
+        "sign": "+",
+        "evidence": "ideal calibration assumption",
+        "conditions": "independent errors"
+      }
+    ]
+  },
+  "model": {
+    "state": "L=(x,z)^T",
+    "dynamics": "dL/dt=F(L,u,v,w;theta), unspecified; not estimated",
+    "measurement": "Y=(h,m)^T=W L+epsilon, W=[[1,a],[gamma,b]]; A=L+eA; B=L+eB",
+    "inputs": {
+      "u": "voluntary intent/behavior",
+      "v": "external feedback",
+      "w": "disturbances"
+    },
+    "units": "dimensionless log ratios and calibrated latent units"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0161",
+    "type": "conditional_derivation_known_errors_in_variables_method_of_moments",
+    "assumptions": [
+      "centered finite second moments",
+      "both reference vectors measure same latent state in known unit loading",
+      "reference errors orthogonal to L, mutually uncorrelated across A,B and orthogonal to epsilon",
+      "epsilon orthogonal to L",
+      "Sigma positive definite",
+      "same population/condition"
+    ],
+    "derivation": [
+      "C=Cov(A,B)=Sigma",
+      "D=Cov(A,Y)=Sigma W^T",
+      "W^T=C^{-1}D",
+      "No independence between x and z is needed; if b nonzero exact common-mode removal lambda=a/b has target gain 1-lambda gamma, not necessarily safe.",
+      "With measured Ctilde=C+E and Dtilde=D+J, Bhat=Ctilde^{-1}Dtilde, Bhat-W^T=Ctilde^{-1}(J-E W^T). Hence ||Bhat-W^T||2 <= (||J||2+||E||2 ||W^T||2)/(sigma_min(C)-||E||2) when ||E||2<sigma_min(C). For a computable alternative use observed sigma_min(Ctilde) and a justified bound on ||W||."
+    ],
+    "counterexample": "If z=x, C has rank 1; h=(1+a)x and m=(gamma+b)x. Arbitrary redistributions of gamma and b with same sum leave observations unchanged even with perfect references. If A and B share error e, C=Sigma+Cov(e), so agreement cannot establish independence.",
+    "computed": true,
+    "code_language": "JavaScript",
+    "code": "()=>{let n=0,maxIV=0,maeOLS=0,maeScalar=0,maeIV=0,by={};const invert=(c,d,e,f,u,v)=>[(f*u-d*v)/(c*f-d*e),(-e*u+c*v)/(c*f-d*e)];for(const r of [-.99,-.9,-.5,0,.5,.9,.99]){let ns=0,ss=0;for(const g of [0,.1,.3,.5,1])for(const a of [.5,1,2])for(const b of [.5,1,2])for(const va of [.1,.5,1])for(const vb of [.1,.5,1]){const d1=g+r*b,d2=r*g+b;const iv=invert(1,r,r,1,d1,d2)[0];const ols=invert(1+va,r,r,1+vb,d1,d2)[0];const scalar=d1/(1+r*a);if(!Number.isFinite(scalar))continue;const shared=invert(1+.05,r,r,1+.05,d1,d2)[0];const err=Math.abs(iv-g);n++;ns++;maxIV=Math.max(maxIV,err);maeIV+=err;maeOLS+=Math.abs(ols-g);maeScalar+=Math.abs(scalar-g);ss+=Math.abs(shared-g)}by[r]={n:ns,shared_error_MAE:ss/ns}}return {n,maxIV,maeIV:maeIV/n,maeOLS:maeOLS/n,maeScalar:maeScalar/n,shared_error_by_rho:by}}",
+    "output": {
+      "n": 2700,
+      "maxIV": 2.120525977034049e-14,
+      "maeIV": 1.0187221436789666e-15,
+      "maeOLS": 0.36683125635650915,
+      "maeScalar": 5.121297080537652,
+      "shared_error_by_rho": {
+        "0": {
+          "n": 405,
+          "shared_error_MAE": 0.018095238095238032
+        },
+        "-0.99": {
+          "n": 405,
+          "shared_error_MAE": 0.6348039215686283
+        },
+        "-0.9": {
+          "n": 405,
+          "shared_error_MAE": 0.2476923076923082
+        },
+        "-0.5": {
+          "n": 270,
+          "shared_error_MAE": 0.05761485826001973
+        },
+        "0.5": {
+          "n": 405,
+          "shared_error_MAE": 0.024613880742912896
+        },
+        "0.9": {
+          "n": 405,
+          "shared_error_MAE": 0.13008547008547044
+        },
+        "0.99": {
+          "n": 405,
+          "shared_error_MAE": 0.34395424836601274
+        }
+      }
+    },
+    "benchmark_scope": "population moments, no sample noise; scalar ratio baseline and noisy OLS use fewer calibration channels, not matched resource costs; shared reference error variance 0.05 on each axis, independent of latent and Y",
+    "falsification": "On held-out independently calibrated data test joint covariance rank and predeclared residual cross-moment bounds; additional independent anchors needed to test exclusion; out-of-bound discrepancy rejects model. Empirical claim not tested.",
+    "limits": "Population identity not a finite-sample confidence interval; near-singular inversion amplifies small bias; physiological reference vector for nuisance not obtained; no novelty beyond known method-of-moments claimed."
+  },
+  "control_axes": {
+    "measurability": "supported for selected motor units only",
+    "modulation": "context-dependent motor physiology",
+    "causality": "controlled conditioning supports effect on measured outcomes, not unique mediator",
+    "selectivity": "not newly demonstrated",
+    "bidirectionality": "not tested",
+    "feedback_free_retention": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "agreement conditional on matched units ignores missing units and common error",
+    "force and arousal can alter x,z together",
+    "EPSP proxy and H reflex not unique mechanism",
+    "publication bias unquantified",
+    "repeated unit observations not independent participants",
+    "no cost accounting for four extra reference channels",
+    "no risky self-experiments; supervised clinical research only"
+  ],
+  "negative_null_findings": [
+    "No independent human benchmark of gamma or lambda",
+    "No proof of independent control of spinal sensory transmission",
+    "High agreement does not imply coverage",
+    "Rank-one and shared-error countermodels",
+    "No raw data acquired"
+  ],
+  "next_frontier": "F08s",
+  "next_question": "Can the archived paired intramuscular/surface and conditioned-reflex data support a predeclared held-out agreement/coverage test and externally bounded cross-channel error? If no compatible joint H/M/target/nuisance measurements exist, record a design gap rather than a physiological gain. Preserve F08b/F08j/F08l and raw ICC gaps.",
+  "decisions": [
+    "selected cross-replicate moment identification instead of another lambda sweep",
+    "chose arbitrary dimensionless synthetic grid and shared-error stress",
+    "dataset metadata only, not independent studies"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261210T191121Z-BKM-160.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
