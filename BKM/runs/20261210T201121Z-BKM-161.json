@@ -1,0 +1,494 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-161",
+  "scheduled_slot_utc": "2026-12-10T20:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-160",
+    "last_path": "BKM/runs/20261210T191121Z-BKM-160.json",
+    "last_commit": "b33a995d5e74f136aeeff248ba1c26d433a9d1b4",
+    "checkpoint_blob": "00f39da863c31231765c7b4962edb6535cc53eac",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F08s",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Yeung et al. 2023",
+      "date": "2023-07",
+      "doi": "10.1109/embc40787.2023.10340187",
+      "pmid": "38083795",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38083795/",
+      "access": "abstract",
+      "type": "human conference methods validation",
+      "population": "human",
+      "n": 5,
+      "control": "concurrent intramuscular EMG, triggered by surface-derived spike times; no independent randomized control",
+      "measurement": "high-confidence decompositions across force and wrist-angle trials",
+      "unit": "count",
+      "effect": {
+        "trials": 117,
+        "decompositions": 367
+      },
+      "uncertainty": null,
+      "confounders": [
+        "shared source initialization",
+        "selection of detectable units",
+        "repeated trials within participants"
+      ],
+      "finding": "Surface-derived spikes seed reference extraction, so agreement is not evidence of independent measurement errors.",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "S2",
+      "citation": "Murks et al. 2025",
+      "date": "2025",
+      "doi": "10.1109/tnsre.2025.3600755",
+      "pmid": "40833893",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40833893/",
+      "access": "abstract",
+      "type": "human operator methods comparison plus synthetic signals",
+      "population": "human operators and human recordings; simulation",
+      "n": 7,
+      "n_definition": "operators; number of physiological donors not established",
+      "control": "same automatically decomposed input; synthetic truth; operator comparisons",
+      "measurement": "retained motor units and inter-operator agreement",
+      "unit": "motor units; agreement",
+      "effect": {
+        "retained_mean": 13.7,
+        "retained_sd": 7.4,
+        "agreement_lower_with_higher_force": true,
+        "agreement_greater_in_simulation": true
+      },
+      "uncertainty": "SD for retained count; other estimates not extracted",
+      "confounders": [
+        "shared upstream decomposition",
+        "muscle anatomy",
+        "contraction level",
+        "experience"
+      ],
+      "finding": "High spike agreement coexisted with disagreement in calculated pulse trains; agreement depended on muscle and contraction level.",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "S3",
+      "citation": "Avrillon et al. 2024",
+      "date": "2024-12-09",
+      "doi": "10.7554/elife.97085.3",
+      "doi_aliases": [
+        "10.7554/elife.97085",
+        "10.7554/elife.97085.1",
+        "10.7554/elife.97085.2"
+      ],
+      "pmid": "39651956",
+      "url": "https://elifesciences.org/articles/97085",
+      "access": "indexed full-text methods/results excerpts and public peer review; direct full-page access challenge",
+      "type": "human observational physiology with method validation and simulation",
+      "population": "human",
+      "n": 16,
+      "control": "two muscle groups n=8 each; concurrent surface/intramuscular validation subset and synthetic truth; no randomized intervention",
+      "measurement": "unique motor unit firing patterns per participant, recruitment thresholds",
+      "unit": "motor unit count; percent MVC",
+      "effect": {
+        "TA_mean": 129,
+        "TA_sd": 44,
+        "VL_mean": 130,
+        "VL_sd": 63,
+        "per_contraction_TA_mean": 42,
+        "per_contraction_TA_sd": 24,
+        "per_contraction_VL_mean": 33,
+        "per_contraction_VL_sd": 15,
+        "recruitment_threshold_1st_99th_percentile_MVC": [
+          0.9,
+          73.4
+        ]
+      },
+      "uncertainty": "reported SD and percentile range; validation subset n not extracted",
+      "confounders": [
+        "recording geometry",
+        "selection by signal separability",
+        "muscle force as proxy for net input",
+        "limited muscle groups"
+      ],
+      "finding": "Large samples cover a broad recruitment range but not entire motor pools; public peer review and author response explicitly qualify coverage.",
+      "extra_urls": [
+        "https://elifesciences.org/reviewed-preprints/97085v2/reviews",
+        "https://elifesciences.org/articles/97085/peer-reviews",
+        "https://doi.org/10.6084/m9.figshare.24640944"
+      ],
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "S4",
+      "citation": "Yavuz et al. 2015",
+      "date": "2015-08-02",
+      "doi": "10.1113/jp270635",
+      "pmid": "26115007",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4594244/",
+      "access": "indexed full text Table 1, methods and results",
+      "type": "human concurrent electrophysiological validation",
+      "population": "human",
+      "n": 9,
+      "control": "surface versus intramuscular EMG; inhibitory/excitatory reflex conditions",
+      "measurement": "matched motor-unit counts and tolerance-based spike agreement",
+      "unit": "count; percent",
+      "effect": {
+        "surface_count": 416,
+        "matched_count": 69,
+        "matched_RA_means_percent": [
+          84.7,
+          94.5,
+          90,
+          92.5,
+          91.4,
+          85.4
+        ],
+        "RA_95CI_halfwidth_percent": [
+          2.7,
+          4.9,
+          6.4,
+          1.2,
+          3.6,
+          10.9
+        ]
+      },
+      "uncertainty": "Table 1 reports means ±95% CI; no independent unit-level truth",
+      "confounders": [
+        "matching conditioned on RA>30%",
+        "±5ms pairwise tolerance",
+        "different detection volumes",
+        "clustered counts",
+        "no reliable intramuscular decomposition at highest force"
+      ],
+      "finding": "Only 69 of 416 surface detections cross-matched; high agreement among matched units does not validate unmatched ones.",
+      "new_to_checkpoint": false
+    },
+    {
+      "id": "M1",
+      "citation": "Kosub 2019",
+      "date": "2019-04",
+      "doi": "10.1016/j.patrec.2018.12.007",
+      "pmid": null,
+      "url": "https://arxiv.org/abs/1612.02696",
+      "access": "abstract",
+      "type": "mathematical method",
+      "population": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [],
+      "finding": "Exact-set Jaccard distance satisfies triangle inequality; pair-specific tolerance matching is a different construction.",
+      "new_to_checkpoint": true
+    },
+    {
+      "id": "D1",
+      "citation": "Avrillon et al. dataset 2024",
+      "date": "2024",
+      "doi": "10.6084/m9.figshare.24640944",
+      "pmid": null,
+      "url": "https://doi.org/10.6084/m9.figshare.24640944",
+      "access": "dataset citation and repository README; bytes inaccessible",
+      "type": "dataset",
+      "population": "human",
+      "n": 16,
+      "control": null,
+      "measurement": "EMG dataset",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "raw schema not verified"
+      ],
+      "finding": "Dataset cited in published article; not downloaded.",
+      "extra_urls": [
+        "https://github.com/simonavrillon/MUdictionnary"
+      ],
+      "new_to_checkpoint": true
+    }
+  ],
+  "new_evidence": [
+    "S1",
+    "S2",
+    "S3"
+  ],
+  "method_references": [
+    "M1",
+    "Known bounded-outcome partial-identification (Manski); no novelty claim"
+  ],
+  "data_access": {
+    "osf_9s3u6": "web unavailable; API DNS resolution failed",
+    "odc_f5ws3q": "DOI web unavailable; container DNS failed",
+    "figshare_24640944": "article citation and repository README verified; API DNS failed",
+    "platforms": [
+      "PubMed",
+      "PMC indexed full text",
+      "eLife indexed methods/results and peer review",
+      "Wiley indexed results",
+      "arXiv abstract",
+      "GitHub public README"
+    ],
+    "raw_waveforms": false,
+    "held_out_human_benchmark": false,
+    "design_gap": "No joint participant-level H/M plus independently calibrated target/nuisance data acquired."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "intent",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "drive",
+        "type": "latent_neural_drive"
+      },
+      {
+        "id": "spikes",
+        "type": "latent_motor_unit_events"
+      },
+      {
+        "id": "surface",
+        "type": "sensor"
+      },
+      {
+        "id": "intramuscular",
+        "type": "sensor"
+      },
+      {
+        "id": "selection",
+        "type": "selection_operator"
+      },
+      {
+        "id": "matched",
+        "type": "conditional_observation"
+      },
+      {
+        "id": "geometry",
+        "type": "nuisance"
+      },
+      {
+        "id": "shared",
+        "type": "shared_algorithmic_input"
+      },
+      {
+        "id": "feedback",
+        "type": "external_feedback"
+      }
+    ],
+    "edges": [
+      {
+        "from": "intent",
+        "to": "drive",
+        "sign": "context_dependent",
+        "evidence": "S3",
+        "conditions": "voluntary motor tasks; no isolation of conscious component"
+      },
+      {
+        "from": "drive",
+        "to": "spikes",
+        "sign": "context_dependent",
+        "evidence": "S3",
+        "conditions": "motor unit pool"
+      },
+      {
+        "from": "spikes",
+        "to": "surface",
+        "sign": "mixed",
+        "evidence": "S4",
+        "conditions": "EMG waveform mixing"
+      },
+      {
+        "from": "spikes",
+        "to": "intramuscular",
+        "sign": "mixed",
+        "evidence": "S4",
+        "conditions": "local recording volume"
+      },
+      {
+        "from": "geometry",
+        "to": "selection",
+        "sign": "mixed",
+        "evidence": "S3,S4",
+        "conditions": "recording volume and amplitude"
+      },
+      {
+        "from": "surface",
+        "to": "shared",
+        "sign": "positive",
+        "evidence": "S1",
+        "conditions": "surface spike times seed iEMG detection"
+      },
+      {
+        "from": "shared",
+        "to": "intramuscular",
+        "sign": "context_dependent",
+        "evidence": "S1",
+        "conditions": "algorithmic reference, not biological causal edge"
+      },
+      {
+        "from": "surface",
+        "to": "selection",
+        "sign": "context_dependent",
+        "evidence": "S4",
+        "conditions": "matching threshold"
+      },
+      {
+        "from": "intramuscular",
+        "to": "selection",
+        "sign": "context_dependent",
+        "evidence": "S4",
+        "conditions": "matching threshold"
+      },
+      {
+        "from": "selection",
+        "to": "matched",
+        "sign": "positive",
+        "evidence": "S4",
+        "conditions": "conditional agreement"
+      },
+      {
+        "from": "feedback",
+        "to": "intent",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "not tested this run"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(latent drive, motor-unit states, geometry, nuisance)",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); not fitted",
+    "inputs": {
+      "u": "voluntary task",
+      "v": "external feedback; not tested",
+      "w": "arousal, anatomy, force, noise"
+    },
+    "measurement": "y_j=H_j(x)+epsilon_j; detected train A_j=D_j(y_j), match indicator R=f(A_1,A_2)",
+    "measurement_caveat": "D_j and R are selection mechanisms; pairwise tolerant matching is not a metric; independence not established"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0162",
+    "type": "counterexample plus conditional metric/coverage bound; known metric and partial identification applied to BKM",
+    "assumptions": [
+      "Finite target population of detections with matched fraction p, valid identities; true latent spike set T.",
+      "Common fixed time bins chosen before comparison; exact-set Jaccard distance d in [0,1] including d(empty,empty)=0.",
+      "Matched reference mean error <=b externally certified; no assumptions on unmatched errors."
+    ],
+    "derivation": [
+      "Pairwise tolerance matching with radius t>0: singleton sets A={0}, B={t}, C={2t}; d_t(A,B)=d_t(B,C)=0, d_t(A,C)=1. Violates triangle inequality, so pairwise RA cannot be transported via metric triangle.",
+      "Use common fixed bins and exact Jaccard d instead. Conditional matched mean disagreement D=E[d(A,B)|R=1]. By triangle and reverse triangle, matched true A error lies in [max(0,D-b),min(1,D+b)]. By total expectation and missing bounded losses, overall finite-population error lies in [p max(0,D-b), p min(1,D+b)+(1-p)]. No independence of A/B errors is required if b is independently valid.",
+      "If p=69/416 and even D=b=0, upper error bound is 347/416=0.8341. This is hypothetical worst-case bound for the surface-detected records, not estimated physiological error, and not total pool coverage. Actual Yavuz RA is tolerant and cannot be substituted for D."
+    ],
+    "counterexample": "Perfect pairwise agreement can coexist with shared complete failure; additionally tolerant pairwise agreement is nontransitive even for singleton trains.",
+    "computed": true,
+    "code_language": "JavaScript",
+    "code": "(()=>{\nconst N=64;const pop=x=>{let n=0;for(;x;x&=x-1)n++;return n};const sets=Array.from({length:N},(_,a)=>Array.from({length:6},(_,i)=>i).filter(i=>a&(1<<i)));\nfunction dist(a,b,tol){let i=0,j=0,m=0;const A=sets[a],B=sets[b];while(i<A.length&&j<B.length){if(Math.abs(A[i]-B[j])<=tol){m++;i++;j++}else if(A[i]<B[j])i++;else j++}const den=pop(a)+pop(b)-m;return den?[den-m,den]:[0,1]}\nconst d=[0,1].map(t=>sets.map((_,a)=>sets.map((_,b)=>dist(a,b,t))));let violations=[0,0],total=0;for(let a=0;a<N;a++)for(let b=0;b<N;b++)for(let c=0;c<N;c++){total++;for(let t=0;t<2;t++){const [x,y]=d[t][a][c],[p,q]=d[t][a][b],[r,s]=d[t][b][c];if(x*q*s>p*y*s+r*y*q)violations[t]++}}\nconst rows=[[\"inh\",5,15,5,84.7],[\"inh\",10,92,21,94.5],[\"inh\",20,133,18,90],[\"exc\",5,15,3,92.5],[\"exc\",10,83,13,91.4],[\"exc\",20,78,9,85.4]];return {total_ordered_triples:total,exact_bin_triangle_violations:violations[0],tolerant_triangle_violations:violations[1],rows:rows.map(([type,force,n,m,ra])=>({type,force,n,m,ra,match_fraction:m/n})),total_surface:rows.reduce((s,r)=>s+r[2],0),total_matched:rows.reduce((s,r)=>s+r[3],0),pooled_match_fraction:69/416,unmatched_fraction:347/416,illustrative_best_case_max_error_bound:347/416,illustrative_maximum_verified_agreement_lower_bound:69/416,naive_matched_weighted_ra:rows.reduce((s,r)=>s+r[3]*r[4],0)/69}\n})()",
+    "output": {
+      "total_ordered_triples": 262144,
+      "exact_bin_triangle_violations": 0,
+      "tolerant_triangle_violations": 3550,
+      "rows": [
+        {
+          "type": "inh",
+          "force": 5,
+          "n": 15,
+          "m": 5,
+          "ra": 84.7,
+          "match_fraction": 0.3333333333333333
+        },
+        {
+          "type": "inh",
+          "force": 10,
+          "n": 92,
+          "m": 21,
+          "ra": 94.5,
+          "match_fraction": 0.22826086956521738
+        },
+        {
+          "type": "inh",
+          "force": 20,
+          "n": 133,
+          "m": 18,
+          "ra": 90,
+          "match_fraction": 0.13533834586466165
+        },
+        {
+          "type": "exc",
+          "force": 5,
+          "n": 15,
+          "m": 3,
+          "ra": 92.5,
+          "match_fraction": 0.2
+        },
+        {
+          "type": "exc",
+          "force": 10,
+          "n": 83,
+          "m": 13,
+          "ra": 91.4,
+          "match_fraction": 0.1566265060240964
+        },
+        {
+          "type": "exc",
+          "force": 20,
+          "n": 78,
+          "m": 9,
+          "ra": 85.4,
+          "match_fraction": 0.11538461538461539
+        }
+      ],
+      "total_surface": 416,
+      "total_matched": 69,
+      "pooled_match_fraction": 0.1658653846153846,
+      "unmatched_fraction": 0.8341346153846154,
+      "illustrative_best_case_max_error_bound": 0.8341346153846154,
+      "illustrative_maximum_verified_agreement_lower_bound": 0.1658653846153846,
+      "naive_matched_weighted_ra": 90.75797101449275
+    },
+    "benchmark_scope": "Complete finite grid of 64 spike subsets on six ticks, all 262144 ordered triples; integer cross-multiplied triangle checks. Tolerance=1 tick; not human waveform benchmark. Published Table 1 overlap reanalysis; weighted RA only arithmetic descriptive conditional on weighting and not used in certificate.",
+    "falsification": "Any fixed-bin exact Jaccard triangle violation falsifies implementation. Empirical certificate requires independently calibrated b, predeclared bins, matching/false detection audits and participant-held-out records. A true error outside bound falsifies assumptions or implementation.",
+    "limits": "Binning sensitivity, reference misclassification, unobserved motor units, shared errors, measurement costs and statistical uncertainty beyond finite records not resolved. This is not a causal or biological control gain."
+  },
+  "control_axes": {
+    "measurement": "conditional measurement supported; total pool unknown",
+    "modulation": "existing motor tasks only",
+    "causal_effect": "not established",
+    "selectivity": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not tested",
+    "generalization": "not established"
+  },
+  "red_team": [
+    "Matched population is selected using the agreement statistic itself; agreement conditional on passing threshold is not sensitivity.",
+    "S1 is a conference report and uses surface-derived reference initialization; shared errors may inflate agreement.",
+    "S2 n is operators, not independent physiological donors.",
+    "S3 broad recruitment coverage does not prove full motor pool coverage; prior versions are one study.",
+    "S4 repeated detected units/trials cannot be treated as independent participants. Unmatched units not necessarily erroneous.",
+    "No calibrated independent b, no common-bin raw spike trains; high reported RA cannot be used as metric error. No arousal or publication-bias quantification; no equal resource-cost benchmark.",
+    "No risky self-experiment or clinical recommendations; only literature and computation."
+  ],
+  "negative_null_findings": [
+    "No raw data obtained due to web/API/DNS access failures.",
+    "No independent held-out physiology benchmark, target leakage coefficient or control access gain.",
+    "Pairwise tolerance distance is not a metric: 3550 violations in finite enumeration.",
+    "Perfect agreement in matched subset cannot guarantee full-pool accuracy; even optimistic conditional bound wide."
+  ],
+  "next_frontier": "F08t",
+  "next_question": "Can a predeclared fixed-bin or genuine spike-train metric, independent reference error bound and unit/participant-level coverage be jointly evaluated on accessible ground-truth synthetic and held-out human data, including shared-error and bin-phase sensitivity? If human truth remains unavailable, record the design gap and prioritize a non-EMG independent physiological reference rather than more same-family simulations.",
+  "decisions": [
+    "Selected a metric transport falsification and coverage audit instead of fitting inaccessible human waveforms.",
+    "Exact slot path absent; directory listing failed. Checkpoint last_run is immediate predecessor; no alternative naming can be ruled out.",
+    "Only new unique studies and dataset/method DOIs counted; no personal data."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261210T201121Z-BKM-161.json",
+      "BKM/checkpoint.json"
+    ],
+    "main_untouched": true
+  }
+}
