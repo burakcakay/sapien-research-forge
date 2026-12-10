@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-143",
-  "last_path": "BKM/runs/20261210T021121Z-BKM-143.json",
-  "last_commit": "fb9f311600d13616369ed16c230d710e2ee290ff",
+  "last_run": "BKM-144",
+  "last_path": "BKM/runs/20261210T031121Z-BKM-144.json",
+  "last_commit": "be5b7fc275f1be0993a746b036c98e22c89d38ef",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -619,9 +619,12 @@
     "10.3389/fnins.2020.597941",
     "10.3389/fncom.2022.822987",
     "10.1016/j.jelekin.2012.01.001",
-    "10.3390/s26030917"
+    "10.3390/s26030917",
+    "10.1109/iembs.2006.260338",
+    "10.1016/s1388-2457(00)00386-2",
+    "10.1016/j.nicl.2018.09.035"
   ],
-  "next_frontier": "F08b",
+  "next_frontier": "F08c",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -902,7 +905,8 @@
     "F07x M0141: source-separated EEGdenoiseNet row-holdout real preprocessed waveform audit, 256 train/128 cal/256 test. Per-bin LS at 0dB improves MSE 1 -> .2892, but 10Hz signed paired error .016665 -> .018495, 2Hz target gain .39536; frozen 0dB null threshold yields 152/256 false positives at -5dB 2Hz vs 5/256 at 0dB. Scalar gain .5; method-specific recalibrated thresholds cancel gain and do not fix detection. Exact even/odd signed pair identity; real human control not established. Need cross-artifact, subject/session provenance, phase and physical cost.",
     "F07y M0142: row-held-out real EEG/EOG/EMG waveform audit. Same 256 training pairs EOG-only vs pooled; EMG MSE .7642->.2737 but 30Hz gain .9792->.4303, quadrature error .08214->.20165. EOG-calibrated 30Hz null decisions identical all gains: EOG 0/256, EMG 233/256, mixed 213/256. Fixed nonzero gain + own quantile threshold invariance exact. Four phases only; subject/session independence unverified. Need artifact-aware threshold/abstention or independent reference and coverage/utility validation.",
     "F07z M0143: target-blind adaptive complex error disk, marginal calibration not conditional or shift-proof; row-holdout benchmark archived; matched-coverage independent physical reference needed.",
-    "F08a M0144: sharp contrast-only detection threshold T>2N/(1-L), primary-only T>2A; reference benefit conditional on independently calibrated mismatch and leakage. Published paired human table reanalysis; S01 ZIP extracted but MATLAB 7.3 HDF5 numeric arrays inaccessible. Need nested subject-held-out matched coverage benchmark; no clinical claim."
+    "F08a M0144: sharp contrast-only detection threshold T>2N/(1-L), primary-only T>2A; reference benefit conditional on independently calibrated mismatch and leakage. Published paired human table reanalysis; S01 ZIP extracted but MATLAB 7.3 HDF5 numeric arrays inaccessible. Need nested subject-held-out matched coverage benchmark; no clinical claim.",
+    "F08b M0145: unrestricted joint (Y,D) exact null exclusion OR rule; worst-case threshold equals min(2A,2N/(1-L)) under rectangular complex nuisance, no strict uniform gain vs best constituent; complementary pointwise certificates in exact real-axis grid. Need simultaneous calibration, leakage injections into reference, held-out participant waveforms and cost; raw download blocked despite local HDF5 reader. López-Larraz clinical study: artifact reduction lowers theoretical BMI classification; joint rejection costs 20.3 pp extra paretic trial loss vs EEG-only, incremental cortical activation not significant. Empirical F08b still open."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1504,14 +1508,18 @@
     "33584176",
     "35959164",
     "22296869",
-    "41682433"
+    "41682433",
+    "17945904",
+    "11018488",
+    "30312940"
   ],
-  "next_question": "Can subject-held-out SSVEP auxiliary-channel regression preserve digitally injected absolute target amplitude and reduce null errors at matched coverage when reference subsets are selected only on training participants and leakage is explicitly bounded?",
+  "next_question": "Can simultaneous source-null calibration of max(|Y|/A,|D|/N) on held-out participants, with explicit leakage injection into auxiliary channels, yield more certified targets at matched false-positive rate and total sensor cost than primary or contrast alone? If data transfer remains blocked, use a public numeric-format synchronized dataset with documented subject IDs and keep SSVEP question open.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "math": "BKM-M0144",
-    "computed": true
+    "new_dois": 3,
+    "new_pmids": 3,
+    "math": "BKM-M0145",
+    "computed": true,
+    "raw_waveforms": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
