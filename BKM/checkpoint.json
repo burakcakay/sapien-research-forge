@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-161",
-  "last_path": "BKM/runs/20261210T201121Z-BKM-161.json",
-  "last_commit": "84f3db85149c4d2ccd3f5ed0e895fbd5fe730a54",
+  "last_run": "BKM-162",
+  "last_path": "BKM/runs/20261210T211121Z-BKM-162.json",
+  "last_commit": "399a368f47847a7af5ac3d65a3c4506c9b08a397",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -703,9 +703,13 @@
     "10.1109/tnsre.2025.3600755",
     "10.7554/elife.97085.3",
     "10.1016/j.patrec.2018.12.007",
-    "10.6084/m9.figshare.24640944"
+    "10.6084/m9.figshare.24640944",
+    "10.1152/jn.2000.84.1.401",
+    "10.1038/s41593-023-01260-4",
+    "10.64898/2026.10.29.762918",
+    "10.1088/0954-898x/8/2/003"
   ],
-  "next_frontier": "F08t",
+  "next_frontier": "F08u",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1004,7 +1008,8 @@
     "F08p M0159: two-visit absolute agreement ICC(2,1) + matched-scale means/SD/n algebraically recover paired covariance. 65532 finite array checks, max numerical error 6.66e-16. Brownson-Smith Mmax summary approximate sD=2.544 mV and 90% CI [-.991,.751], hypothetical margin 1 mV straddles rounding bound [.968,1.013]; no valid equivalence certification. H and H/M ICC log transformed, cannot mix with raw summary. OSF project/API inaccessible and container DNS failure. No independent latent neural reference or raw data; preserve F08b/F08j/F08l.",
     "F08q M0160: target-preserving constrained lambda for log H/M, worst MSE under bounded leakage; 900 settings, 90900 grid checks, 0 violations, 174 worse MSE than ratio; exact same Gaussian observation law with differing optimal target coefficient. Cooper Table 1 descriptive ICC vs SEM mismatch, Mirka angle error, Jackson context-limited variance, Wannop biomechanical analog. OSF inaccessible, no raw ICC verification or independent human benchmark. Preserve F08b/F08j/F08l and raw gaps.",
     "F08r M0161: independent calibrated replicate vectors yield W^T=Cov(A,B)^-1 Cov(A,Y), even when target/nuisance correlate; rank and cross-error limits. 2700 non-singular scalar baseline comparisons, 135 excluded for zero scalar denominator; population IV max abs error 2.12e-14, noisy OLS MAE .3668, shared reference error amplifies with near collinearity. Abbruzzese pathway separation, Farina cancellation, Holobar agreement vs coverage, Metz probability vs PSF. ODC-SCI:811 and OSF 9S3U6 inaccessible; no raw/held-out human benchmark or gamma calibration. Preserve all earlier pending questions.",
-    "F08s M0162: pair-specific tolerance spike matching violates triangle inequality (3550/262144 ordered finite triples); fixed-bin Jaccard 0 violations. Conditional matched true loss with independent reference error bound b lies in [max(0,D-b),min(1,D+b)]; coverage p gives overall error interval [p*max(0,D-b),p*min(1,D+b)+1-p]. Yavuz Table 1 69/416 cross-matched detections (16.59%, not total pool coverage), even hypothetical perfect matched validation leaves 83.41% upper error bound. Actual tolerant RA not admissible as metric D. Yeung shared seed, Murks force/selection, Avrillon broad recruitment not full pool. OSF/ODC/Figshare DNS failures; no calibrated reference or held-out human data. Preserve F08b/F08j/F08l and earlier gaps."
+    "F08s M0162: pair-specific tolerance spike matching violates triangle inequality (3550/262144 ordered finite triples); fixed-bin Jaccard 0 violations. Conditional matched true loss with independent reference error bound b lies in [max(0,D-b),min(1,D+b)]; coverage p gives overall error interval [p*max(0,D-b),p*min(1,D+b)+1-p]. Yavuz Table 1 69/416 cross-matched detections (16.59%, not total pool coverage), even hypothetical perfect matched validation leaves 83.41% upper error bound. Actual tolerant RA not admissible as metric D. Yeung shared seed, Murks force/selection, Avrillon broad recruitment not full pool. OSF/ODC/Figshare DNS failures; no calibrated reference or held-out human data. Preserve F08b/F08j/F08l and earlier gaps.",
+    "F08t M0163: state-conditioned spike count sign identification T=O*p/r; exact integer feasible sets and sharp difference bounds; 106952 synthetic latent count pairs, naive 21226 wrong of 102063 directional calls, calibrated certificate 34990 correct of 34990 calls; 311/676 observed pairs certified. VP fixed-cost metric 32768 triangle checks, no violations; count bound holds. Harris state-linked errors; Saccomano 2026 unreviewed awake mice 16 neurons, burst+overlap concentrated misses; Topalovic human device artifacts, only later 2/6 walkers with single units. DANDI/Figshare/OSF DNS; no held-out human truth, no empirical recall bands. Preserve F08b/F08j/F08l and all earlier gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1683,16 +1688,21 @@
     "32246539",
     "38083795",
     "40833893",
-    "39651956"
+    "39651956",
+    "10899214",
+    "36804647",
+    "43060350"
   ],
-  "next_question": "Can a predeclared fixed-bin or genuine spike-train metric, independent reference error bound and unit/participant-level coverage be jointly evaluated on accessible ground-truth synthetic and held-out human data, including shared-error and bin-phase sensitivity? If human truth remains unavailable, record the design gap and prioritize a non-EMG independent physiological reference rather than more same-family simulations.",
+  "next_question": "Can a prospective, independently calibrated, state-stratified recall/precision bound remain valid in human feedback and no-feedback blocks? Prioritize independent optical/pupillometry or other non-EMG physiological reference and a controlled negative condition if neural ground truth cannot be acquired; do not infer neural access from proxy control.",
   "last_delta": {
-    "new_dois": 5,
+    "new_dois": 4,
     "new_pmids": 3,
     "new_empirical_studies": 3,
+    "new_human_studies": 1,
+    "new_animal_studies": 2,
     "new_math_sources": 1,
-    "new_datasets": 1,
-    "math": "BKM-M0162",
+    "new_datasets": 0,
+    "math": "BKM-M0163",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
