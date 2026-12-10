@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-153",
-  "last_path": "BKM/runs/20261210T121121Z-BKM-153.json",
-  "last_commit": "de281463b511a8b156d5f6e43ea5b4c36befc822",
+  "last_run": "BKM-154",
+  "last_path": "BKM/runs/20261210T131121Z-BKM-154.json",
+  "last_commit": "bf17224fbc24bdb2ed2a2322818d248d4534f69b",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -660,9 +660,13 @@
     "10.1007/bf02738411",
     "10.1152/jn.01052.2010",
     "10.1152/jn.00648.2015",
-    "10.3389/fnhum.2021.639773"
+    "10.3389/fnhum.2021.639773",
+    "10.1523/eneuro.0438-22.2023",
+    "10.1152/jn.00748.2016",
+    "10.1152/jn.00197.2023",
+    "10.1113/jphysiol.1986.sp016066"
   ],
-  "next_frontier": "F08l",
+  "next_frontier": "F08m",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -953,7 +957,8 @@
     "F08h M0151: paired exact McNemar tests + intersection-union for positive min population reward gap; no multiplicity penalty for all-pass global claim, min of per-contrast lower bounds is valid for min gap. At n=32, true gap .30 power ranges .5106-.9503 with discordance; prior simultaneous Hoeffding more conservative. MI/TI digit decoding not mechanism discrimination; aligned raw data on request; no conditional mimic or real biological benchmark. Preserve F08b.",
     "F08i M0152: sharp Frechet bounds on matched all-pass persistence; p=.8 each across 5 sessions permits R=0 vs .8; 4680 exact finite checks. Vasilyev n=7 experienced users published Table 1 mean +1.38 ERDd, median -.59, excluding largest -.6217; descriptive, group feedback p=.086495 and day p=.15972 not equivalence. Figshare DNS failed; no raw MI/TI data, no causal retention. Preserve F08b.",
     "F08j M0153: feedback-off pole h=a-g cannot distinguish passive recovery and internal correction; independent centered sensory-estimate probe identifies effective g only under exclusion; direct path d makes observed coefficient d-g. Positive g not conscious control. Motor analogues Chen/Nardi/Hill/Scotto; Hill retention group interaction and aftereffect dissociate. Figshare DNS blocked, no aligned target/nuisance feedback-off raw benchmark. Preserve F08b and F08j.",
-    "F08k M0154: randomized command contrast K=G+R-D identifies total gain, not conscious mediation. Matched negative control N=R-D+e gives sharp G interval [K-N-E,K-N+E] under transport bound |e|<=E. 675 exact grid checks, zero violations. Pruszynski n=8 perturbation scaling ratio 2.2 CI [1.6,2.8], Colebatch simultaneous cue null, Capaday adjusted instruction null, Weinman context interaction. Zenodo 4641292 raw download DNS blocked; no independent physiological benchmark. Preserve F08b/F08j."
+    "F08k M0154: randomized command contrast K=G+R-D identifies total gain, not conscious mediation. Matched negative control N=R-D+e gives sharp G interval [K-N-E,K-N+E] under transport bound |e|<=E. 675 exact grid checks, zero violations. Pruszynski n=8 perturbation scaling ratio 2.2 CI [1.6,2.8], Colebatch simultaneous cue null, Capaday adjusted instruction null, Weinman context interaction. Zenodo 4641292 raw download DNS blocked; no independent physiological benchmark. Preserve F08b/F08j.",
+    "F08l M0155: composite reflex R=s*k has context-specific scale symmetry; calibrated positive independent s intervals yield sharp k1/k0 ratio bounds. 50625 exact grid cases, naive 8406 false positive claims among 24237 positive calls; bounded certificate 6922 positive, 6922 negative, 36781 unresolved, zero failures under model. Torell load saturation, Franklin directional feedback, Visser decision evidence, Matthews automatic compensation. Zenodo DNS blocked, no held-out real transport test. Preserve F08b/F08j/F08l."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1595,17 +1600,21 @@
     "7813688",
     "21543751",
     "26538606",
-    "33935670"
+    "33935670",
+    "36781230",
+    "28835530",
+    "37584102",
+    "3746703"
   ],
-  "next_question": "Can a held-out participant-level negative-control contrast bound task-set-dependent automatic gain using open factorial EMG data (Zenodo 4641292), and can its transport tolerance be falsified across muscles, baseline activation and cue timing? Distinguish prepared policy access from online awareness; preserve F08b/F08j raw longitudinal gaps.",
+  "next_question": "Can synchronized calibrated afferent and effector measurements constrain the sensor/central/actuator gain factorization across held-out participants and load strata? If unavailable, use open factorial EMG to falsify transport of nuisance contrasts only, not to identify the hidden gain. Preserve F08b/F08j/F08l raw gaps.",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
+    "new_dois": 4,
+    "new_pmids": 4,
     "new_other_ids": 0,
-    "math": "BKM-M0154",
+    "math": "BKM-M0155",
     "computed": true,
     "raw_waveforms": false,
-    "published_summary_reanalysis": true
+    "published_summary_reanalysis": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
