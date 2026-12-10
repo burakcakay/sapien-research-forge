@@ -1,0 +1,372 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-152",
+  "scheduled_slot_utc": "2026-12-10T11:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261210T101121Z-BKM-151.json",
+    "last_commit": "fde30bc03318ae4482faf3ab004078173d1583ac",
+    "checkpoint_blob": "4c6d57ccb61758f7dfc311a8d93a0ce2d375368f"
+  },
+  "frontier": "F08j",
+  "source_ledger": [
+    {
+      "citation": "Chen et al., Indirect feedback hinders explicit sensorimotor adaptation",
+      "date": "2025-07-30",
+      "doi": "10.1098/rspb.2025.1407",
+      "pmid": "40730242",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12307068/",
+      "access": "indexed full text methods/results",
+      "evidence": "controlled_human_motor_analogue",
+      "species": "human",
+      "n": 415,
+      "comparator": "direct vs numerical feedback; experiment 1 random rotation groups, experiments 2-3 direct vs indirect with matched error information",
+      "measurement": "hand angle, aftereffect, exploration",
+      "unit": "degrees",
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Indirect feedback mainly yielded explicit strategy and minimal implicit aftereffects; matched information did not equalize adaptation speed.",
+      "confounders": [
+        "online motor task",
+        "instruction compliance",
+        "selection of learners in secondary analyses",
+        "not autonomic/neural target regulation"
+      ],
+      "data_url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12307068/#sec-data-availability"
+    },
+    {
+      "citation": "Nardi et al., Motor learning mechanisms are not modified by feedback manipulations in a real-world task",
+      "date": "2025-10-30",
+      "doi": "10.1038/s41539-025-00373-8",
+      "pmid": "41168222",
+      "url": "https://www.nature.com/articles/s41539-025-00373-8",
+      "access": "indexed full text excerpts and abstract; direct find blocked",
+      "evidence": "controlled_human_within_subject_motor_analogue",
+      "species": "human",
+      "n": 32,
+      "comparator": "two sessions error vs reward feedback, intact proprioception",
+      "measurement": "movement variability and post-movement beta rebound",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Removing nominal reward feedback did not isolate error learning; intact proprioception and other cues can support overlapping learning processes.",
+      "confounders": [
+        "task-specific sensory cues",
+        "EEG missingness and PPCA imputation",
+        "EEG marker not direct neural mechanism",
+        "session carryover"
+      ],
+      "data_url": "https://doi.org/10.6084/m9.figshare.30343489"
+    },
+    {
+      "citation": "Hill et al., Reinforcement feedback impairs locomotor adaptation and retention",
+      "date": "2024-04-24",
+      "doi": "10.3389/fnbeh.2024.1388495",
+      "pmid": "38720784",
+      "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2024.1388495/full",
+      "access": "full text methods/results",
+      "evidence": "randomized_human_motor_analogue",
+      "species": "human",
+      "n": 33,
+      "comparator": "reward, punishment, supervised visual feedback; 11 each",
+      "measurement": "knee flexion task error and aftereffect",
+      "unit": "degrees",
+      "effect_size": {
+        "punishment_vs_supervised_retention_error_MD": 14.223,
+        "pooled_washout_vs_baseline_MD": 2.9
+      },
+      "uncertainty": {
+        "punishment_vs_supervised_CI95": [
+          6.0202,
+          22.426
+        ],
+        "p": "<0.001",
+        "aftereffect_CI95": [
+          1.551,
+          4.249
+        ],
+        "aftereffect_p": "<0.001",
+        "retention_interaction_p": 0.01
+      },
+      "finding": "No significant group difference at adaptation plateau, but punishment had greater immediate retention error than supervised feedback; pooled aftereffect persisted without significant group interaction.",
+      "confounders": [
+        "small groups",
+        "immediate retention only",
+        "feedback modality and information content differ",
+        "no equivalence established",
+        "published source contains inconsistent signs/CI in some other contrasts, not reused"
+      ]
+    },
+    {
+      "citation": "Scotto et al., Reliability of online visual and proprioceptive feedback",
+      "date": "2024-11-13",
+      "doi": "10.1007/s00426-024-02041-9",
+      "pmid": "39535610",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39535610/",
+      "access": "abstract plus indexed methods excerpt from author manuscript",
+      "evidence": "randomized_human_motor_analogue",
+      "species": "human",
+      "n": 59,
+      "comparator": "four combinations of reliable/unreliable vision and proprioception",
+      "measurement": "pointing sequence retention and intermanual transfer after 24 h",
+      "unit": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "finding": "Reliable feedback in both modalities favored retention; modality reliability affected transfer/coding differently.",
+      "confounders": [
+        "motor sequence task",
+        "sensory manipulation not equivalent to isolated central control",
+        "young students",
+        "effect size not extracted"
+      ]
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1098/rspb.2025.1407",
+      "evidence": "controlled_human_motor_analogue",
+      "finding": "Indirect feedback mainly yielded explicit strategy and minimal implicit aftereffects; matched information did not equalize adaptation speed."
+    },
+    {
+      "doi": "10.1038/s41539-025-00373-8",
+      "evidence": "controlled_human_within_subject_motor_analogue",
+      "finding": "Removing nominal reward feedback did not isolate error learning; intact proprioception and other cues can support overlapping learning processes."
+    },
+    {
+      "doi": "10.3389/fnbeh.2024.1388495",
+      "evidence": "randomized_human_motor_analogue",
+      "finding": "No significant group difference at adaptation plateau, but punishment had greater immediate retention error than supervised feedback; pooled aftereffect persisted without significant group interaction."
+    },
+    {
+      "doi": "10.1007/s00426-024-02041-9",
+      "evidence": "randomized_human_motor_analogue",
+      "finding": "Reliable feedback in both modalities favored retention; modality reliability affected transfer/coding differently."
+    }
+  ],
+  "excluded_duplicate": [
+    "10.1016/j.neuroimage.2026.122269",
+    "10.3390/brainsci16020166",
+    "10.1111/ejn.70681",
+    "10.1002/hbm.70127",
+    "10.1016/j.neuroimage.2024.120575",
+    "10.3389/fnhum.2017.00131",
+    "Taylor 2014 PMID 24553942 already present despite DOI mismatch; do not count"
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC indexed text",
+      "Frontiers",
+      "Nature indexed text",
+      "HAL indexed methods",
+      "NLM Dataset Catalog"
+    ],
+    "longitudinal_target_nuisance_feedback_off_aligned": null,
+    "nemar": "nm000177: one offline initial and five online sessions; not matched longitudinal feedback-off retention",
+    "figshare": "api.figshare.com DNS resolution failed; metadata and DOI verified via NLM",
+    "raw_waveforms": false,
+    "published_F_reanalysis": true
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "intent"
+      },
+      {
+        "id": "m",
+        "type": "learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "physiological_state"
+      },
+      {
+        "id": "i",
+        "type": "internal_sensory_estimate"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "y",
+        "type": "measurement"
+      },
+      {
+        "id": "z",
+        "type": "abstract_probe"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "m",
+        "sign": "contextual",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "m",
+        "to": "x",
+        "sign": "contextual",
+        "evidence": "motor analogues only"
+      },
+      {
+        "from": "x",
+        "to": "i",
+        "sign": "+",
+        "evidence": "proprioceptive motor analogue Scotto/Nardi"
+      },
+      {
+        "from": "i",
+        "to": "x",
+        "sign": "negative in linear model",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "v",
+        "to": "m",
+        "sign": "contextual",
+        "evidence": "Chen/Hill motor analogues"
+      },
+      {
+        "from": "w",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "model"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "z",
+        "to": "i",
+        "sign": "+",
+        "evidence": "abstract exclusion restriction, not verified"
+      }
+    ]
+  },
+  "model": {
+    "state": "x biological deviation; m learned policy; i internal estimate",
+    "measurement": "y=H(x)+epsilon",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); dm/dt=L(m,u,v,i,w;theta); illustrative discrete scalar x[t+1]=a*x[t]+b*f(u,m)-g*(x[t]+z[t])+w[t], v=0; y=x+epsilon",
+    "u": "voluntary command",
+    "v": "external feedback",
+    "w": "disturbance",
+    "z": "abstract independent sensory-estimate perturbation; not an intervention protocol",
+    "assumptions": [
+      "linear local scalar system, a and g constant, b*f held fixed or known, g=b*k effective internal feedback gain",
+      "probe z randomized independently, no direct effect on plant or other routes, independent zero mean noise, observed x or known residual",
+      "v=0 refers to external feedback only; internal sensory cues remain"
+    ]
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0153",
+    "status": "conditional derivation and counterexample, known closed-loop system identification, no novelty claim",
+    "derivation": [
+      "Without probe z=0, observed pole h=a-g. All a,g with same h give identical trajectories under same initial states and w, e.g. (a=.6,g=0) vs (a=1,g=.4). Thus feedback-off recovery does not establish internal feedback gain.",
+      "If z is independent, centered, exclusion valid, and command term not affected except by modeled feedback, E[z*x[t+1]]=-g E[z^2]. Therefore g=-E[z*x[t+1]]/E[z^2]. This also holds for y[t+1] if measurement error uncorrelated with z.",
+      "If z has direct plant path d*z, observed coefficient is d-g; g again nonidentifiable unless d known or bounded. With |d|<=D, g lies in [estimated g-D, estimated g+D] ignoring sampling error.",
+      "A positive g need not imply conscious feedback; automatic reflex or other hidden loop can generate it. Need randomized intent contrast and independent negative control."
+    ],
+    "test": "Frozen target-specific measurement, independently labeled nuisance, randomized safe abstract readout perturbation in simulation or existing supervised dataset; participant-level contrasts; matched feedback-off active/sham acquisition; test exclusion with independent physical reference. No actual human perturbation protocol.",
+    "falsification": "If independent probe residual correlation not consistent across conditions, or direct pathway detected, simple model/identification fails. Matched command-conditioned gain required for voluntary attribution.",
+    "code": "function compute(){\n const ambiguous=[];let count=0,violations=0;\n // Integer units of 0.05. a in [0,1], g>=0, stable nonnegative pole h.\n for(let h=0;h<=20;h++){let gains=[];for(let a=h;a<=20;a++){let g=a-h;count++;if(a-g!==h)violations++;gains.push(g/20)}ambiguous.push({h:h/20,min:Math.min(...gains),max:Math.max(...gains),count:gains.length})}\n let s=1522026;function U(){s=(Math.imul(1664525,s)+1013904223)>>>0;return (s+.5)/4294967296}function Z(){return Math.sqrt(-2*Math.log(U()))*Math.cos(2*Math.PI*U())}\n const n=32,rep=10000,sigma=.4,probe=.5,cut=1.6448536269514722*sigma/(probe*Math.sqrt(n)),out=[];\n // Residual after subtracting common pole h*x. Known sigma, independent randomized sign z.\n for(const g of [0,.1,.2,.3,.4]){let hits=0,mean=0;for(let k=0;k<rep;k++){let est=0;for(let i=0;i<n;i++){let z=U()<.5?-probe:probe;let residual=-g*z+sigma*Z();est-=z*residual/(n*probe*probe)}mean+=est;if(est>cut)hits++}out.push({g,mean_estimate:mean/rep,rejection:hits/rep})}\n return {exact_grid:{count,violations,h_0_6:ambiguous[12],ambiguous_poles:ambiguous.filter(x=>x.count>1).length},simulation:{n,rep,sigma,probe,known_sigma_threshold:cut,results:out},published_F_reanalysis:{retention_interaction_partial_eta2:4*3.623/(4*3.623+60),aftereffect_condition_partial_eta2:19.282/(19.282+30),early_adaptation_interaction_partial_eta2:2*4.226/(2*4.226+30)}}\n}\nconsole.log(JSON.stringify(compute()))",
+    "output": {
+      "exact_grid": {
+        "count": 231,
+        "violations": 0,
+        "h_0_6": {
+          "h": 0.6,
+          "min": 0,
+          "max": 0.4,
+          "count": 9
+        },
+        "ambiguous_poles": 20
+      },
+      "simulation": {
+        "n": 32,
+        "rep": 10000,
+        "sigma": 0.4,
+        "probe": 0.5,
+        "known_sigma_threshold": 0.23261743073533475,
+        "results": [
+          {
+            "g": 0,
+            "mean_estimate": 0.00010488679645520331,
+            "rejection": 0.0486
+          },
+          {
+            "g": 0.1,
+            "mean_estimate": 0.10182484404043174,
+            "rejection": 0.1715
+          },
+          {
+            "g": 0.2,
+            "mean_estimate": 0.200836563163211,
+            "rejection": 0.413
+          },
+          {
+            "g": 0.3,
+            "mean_estimate": 0.30062652269284984,
+            "rejection": 0.6809
+          },
+          {
+            "g": 0.4,
+            "mean_estimate": 0.40111006688069784,
+            "rejection": 0.8811
+          }
+        ]
+      },
+      "published_F_reanalysis": {
+        "retention_interaction_partial_eta2": 0.1945443806046287,
+        "aftereffect_condition_partial_eta2": 0.3912584716529362,
+        "early_adaptation_interaction_partial_eta2": 0.21980651201497972
+      }
+    }
+  },
+  "control_axes": {
+    "measurability": "motor kinematics/EEG proxies supported",
+    "modulation": "human motor analogue only",
+    "causal_effect": "randomized feedback type affects motor retention in Hill; no new causal nonmotor control",
+    "selectivity": "not established",
+    "bidirectionality": "not established",
+    "feedback_free_persistence": "short-term motor retention supported; aligned all-pass biological target unavailable",
+    "generalization": "not established beyond tasks"
+  },
+  "red_team": [
+    "Feedback removal leaves endogenous cues; active recovery vs passive dynamics observationally equivalent.",
+    "Probe exclusion cannot be assumed in biology; arousal, expectancy and direct sensory reflex confound.",
+    "Known noise sigma and pole are oracle assumptions in synthetic Monte Carlo; not actual physiological inference.",
+    "Small samples, task heterogeneity, no quantified publication bias, no resource/latency cost.",
+    "No clinical intervention, no personal records, no unsafe self-experiment."
+  ],
+  "negative_null_findings": [
+    "No aligned independently labelled longitudinal neurofeedback dataset obtained; raw download DNS failed.",
+    "No group difference at adaptation plateau does not establish equivalence; retention differs in Hill.",
+    "Nardi shows feedback channel removal does not necessarily isolate mechanism.",
+    "No new demonstrated selective, bidirectional, retained nonmotor control."
+  ],
+  "next_frontier": "F08k",
+  "next_question": "Can matched command-on/off and independent measured disturbance responses identify intent-dependent internal feedback gain separately from automatic reflex, passive plant dynamics and direct probe effects? Seek existing safe motor/BCI data with frozen target and negative control; preserve F08b and F08j longitudinal raw-data gap.",
+  "decisions": [
+    "Shift to motor adaptation as mechanistic analogue, not proof of autonomic control.",
+    "Use scalar local model, fixed synthetic noise and known sigma, no raw signal analysis.",
+    "Manual scheduled-slot path checked; directory endpoint fails."
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "paths": [
+      "BKM/runs/20261210T111121Z-BKM-152.json",
+      "BKM/checkpoint.json"
+    ]
+  }
+}
