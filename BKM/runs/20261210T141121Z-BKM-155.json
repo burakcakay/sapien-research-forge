@@ -1,0 +1,367 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-155",
+  "scheduled_slot_utc": "2026-12-10T14:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_path": "BKM/runs/20261210T131121Z-BKM-154.json",
+    "last_commit": "bf17224fbc24bdb2ed2a2322818d248d4534f69b",
+    "checkpoint_blob": "44a110c0c9d92b732526772ca85491176e011874"
+  },
+  "frontier": "F08m",
+  "source_ledger": [
+    {
+      "author": "Enoka, Hutton, Eldred",
+      "date": "1980-06",
+      "doi": "10.1016/0013-4694(80)90423-x",
+      "pmid": "6155255",
+      "n": null,
+      "design": "within-human conditioning comparison",
+      "population": "human",
+      "control": "pre-contraction control period",
+      "measurement": "H-wave and tendon tap T-wave amplitude over 50 s",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "indexed abstract",
+      "finding": "Following voluntary contraction H responses were generally depressed while early tendon responses increased.",
+      "confounders": [
+        "postactivation depression",
+        "assumption of matched central transmission",
+        "muscle history"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/6155255/",
+      "type": "controlled_human",
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "author": "Rossi-Durand",
+      "date": "2002",
+      "doi": "10.1080/0899022021000037755",
+      "pmid": "12590830",
+      "n": null,
+      "design": "within-human mental task comparison",
+      "population": "human",
+      "control": "relaxed noncontracting soleus baseline",
+      "measurement": "H- and T-reflex amplitude",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract",
+      "finding": "Mental arithmetic facilitated T-reflex consistently; H-reflex decreased or increased across subjects. Proposed spindle sensitization and postactivation depression or presynaptic changes.",
+      "confounders": [
+        "arousal",
+        "prior spindle recordings not assumed same cohort",
+        "presynaptic inhibition",
+        "unmeasured recruitment"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/12590830/",
+      "type": "controlled_human",
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "author": "Lagerquist and Collins",
+      "date": "2008-04",
+      "doi": "10.1002/mus.20957",
+      "pmid": "18236456",
+      "n": 12,
+      "design": "within-human recruitment curve comparison",
+      "population": "human",
+      "control": "alternative pulse-width conditions",
+      "measurement": "H-reflex amplitude at matched M-wave; Hmax/Mmax",
+      "unit": "ratio or amplitude, exact amplitude not extracted",
+      "effect": null,
+      "uncertainty": null,
+      "access": "PubMed abstract",
+      "finding": "H responses differed at 5% Mmax across stimulus waveform conditions although Hmax/Mmax did not differ significantly.",
+      "confounders": [
+        "afferent recruitment",
+        "antidromic collision",
+        "null maximum ratio is not equivalence"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18236456/",
+      "type": "controlled_human",
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "author": "Racinais, Maffiuletti, Girard",
+      "date": "2013-08",
+      "doi": "10.1097/wnp.0b013e31829ddcf1",
+      "pmid": "23912583",
+      "n": 14,
+      "design": "within-human rest versus contraction recruitment curves",
+      "population": "human",
+      "control": "rest",
+      "measurement": "maximal M-wave and H-reflex amplitude difference",
+      "unit": "mV",
+      "effect": {
+        "Mmax": 2.2,
+        "Hmax": 3.2
+      },
+      "uncertainty": {
+        "Mmax_reported_interval": [
+          0.4,
+          3.9
+        ],
+        "Hmax_reported_interval": [
+          0.9,
+          5.5
+        ],
+        "interval_level": null
+      },
+      "access": "indexed PubMed abstract",
+      "finding": "Both maximal evoked amplitudes were larger during contraction; reference M-wave is context dependent.",
+      "confounders": [
+        "force level",
+        "recruitment differences",
+        "electrode geometry",
+        "no individual paired covariance"
+      ],
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23912583/",
+      "type": "controlled_human",
+      "doi_new": true,
+      "pmid_new": true
+    }
+  ],
+  "new_evidence": [
+    {
+      "doi": "10.1016/0013-4694(80)90423-x",
+      "pmid": "6155255",
+      "finding": "Following voluntary contraction H responses were generally depressed while early tendon responses increased."
+    },
+    {
+      "doi": "10.1080/0899022021000037755",
+      "pmid": "12590830",
+      "finding": "Mental arithmetic facilitated T-reflex consistently; H-reflex decreased or increased across subjects. Proposed spindle sensitization and postactivation depression or presynaptic changes."
+    },
+    {
+      "doi": "10.1002/mus.20957",
+      "pmid": "18236456",
+      "finding": "H responses differed at 5% Mmax across stimulus waveform conditions although Hmax/Mmax did not differ significantly."
+    },
+    {
+      "doi": "10.1097/wnp.0b013e31829ddcf1",
+      "pmid": "23912583",
+      "finding": "Both maximal evoked amplitudes were larger during contraction; reference M-wave is context dependent."
+    }
+  ],
+  "excluded_duplicate": [
+    {
+      "doi": "10.1113/jphysiol.2002.026526",
+      "pmid": "12456841",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2290676/",
+      "access": "full text methods/results/discussion",
+      "n": 11,
+      "subgroup_n": 8,
+      "measurement": "strength-duration constants H and M",
+      "unit": "microseconds",
+      "effect": {
+        "H": 644,
+        "M": 444,
+        "difference": 200,
+        "ratio": 1.4504504504504505
+      },
+      "uncertainty": null,
+      "finding": "Distinct sensory and motor axon excitability; unchanged M-wave does not guarantee unchanged afferent volley."
+    },
+    {
+      "doi": "10.1152/jn.1998.80.2.610",
+      "pmid": "9705454",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9705454/",
+      "access": "abstract",
+      "n": 17,
+      "finding": "Electrical and mechanical reflexes respond differently to conditioning; proxy transport is not established."
+    }
+  ],
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "publisher abstract"
+    ],
+    "attempts": [
+      {
+        "url": "https://api.datacite.org/dois/10.34973/73bz-m140",
+        "status": "DNS resolution failed"
+      },
+      {
+        "url": "https://zenodo.org/api/records/4641292",
+        "status": "DNS resolution failed"
+      }
+    ],
+    "raw_waveforms": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "arousal",
+      "spindle_gain",
+      "electrical_afferent_recruitment",
+      "central_gain",
+      "effector_gain",
+      "T",
+      "H",
+      "M",
+      "S",
+      "v"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "spindle_gain",
+        "sign": "context-dependent",
+        "evidence": "Rossi-Durand, indirect"
+      },
+      {
+        "from": "u",
+        "to": "central_gain",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "arousal",
+        "to": "spindle_gain",
+        "sign": "unknown",
+        "evidence": "confound"
+      },
+      {
+        "from": "spindle_gain",
+        "to": "T",
+        "sign": "+",
+        "evidence": "serial-model assumption"
+      },
+      {
+        "from": "spindle_gain",
+        "to": "S",
+        "sign": "+",
+        "evidence": "calibrated proxy assumption"
+      },
+      {
+        "from": "electrical_afferent_recruitment",
+        "to": "H",
+        "sign": "+",
+        "evidence": "Lagerquist; Lin"
+      },
+      {
+        "from": "central_gain",
+        "to": "H",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "central_gain",
+        "to": "T",
+        "sign": "+",
+        "evidence": "shared gain assumption; Morita challenges"
+      },
+      {
+        "from": "effector_gain",
+        "to": "T",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "effector_gain",
+        "to": "H",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "effector_gain",
+        "to": "M",
+        "sign": "+",
+        "evidence": "model; Racinais context limitation"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "not tested"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(s,k,e,a,b,c) log gain contrasts across matched contexts",
+    "input": "u=intent/behavior; v=external feedback; w=disturbance",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), unspecified; no dynamic parameters estimated",
+    "measurement": "y=H(x)+epsilon; idealized noiseless log contrasts T=s+k+e, H=k+e+a, M=e+b, S=s+c. a includes electrical recruitment and mechanical/electrical pathway mismatch relative to T; b M-reference drift, c direct spindle proxy drift. Ordinary measurement uncertainty must be bounded separately.",
+    "units": "dimensionless log amplitude ratios; positive amplitudes required"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0156",
+    "type": "conditional sharp interval derivation, known linear elimination and interval arithmetic; no novelty claim",
+    "assumptions": [
+      "same gain factors within matched contexts except explicit mismatch terms",
+      "|a|<=A, |b|<=B, |c|<=C with independently justified bounds",
+      "exact observed log contrasts for theorem",
+      "no additional state constraints"
+    ],
+    "derivation": "d=T-H-S=-a-c. Thus a belongs to [l,h]=[-A,A] intersection [-d-C,-d+C]. k=H-M-a+b, giving sharp k interval [H-M-h-B,H-M-l+B]. Every a in interval and b in [-B,B] is feasible: choose c=-d-a,e=M-b,s=S-c,k=H-M-a+b. Empty intersection iff |d|>A+C; this rejects the joint model/bounds, not a particular mechanism.",
+    "counterexample": "T=H=M=S=0; a=1,b=0,c=-1,e=0,s=1,k=-1 yields exact closure yet nonzero central change (all in arbitrary log units). With a=c=0,b=1,e=-1,s=0,k=1 also exact closure. Thus closure alone cannot establish invariant proxies or unique gain.",
+    "benchmark": {
+      "executed": true,
+      "language": "JavaScript",
+      "code": "function audit(){\nconst A=2,B=1,C=1;let n=0,naive=0,naiveWrong=0,base=0,full=0,wrong=0,strict=0,inconsistent=0,detect=0,baseWrong=0;\nfor(let s=-3;s<=3;s++)for(let k=-3;k<=3;k++)for(let e=-3;e<=3;e++)for(let a=-A;a<=A;a++)for(let b=-B;b<=B;b++)for(let c=-C;c<=C;c++){\nconst T=s+k+e,H=k+e+a,M=e+b,S=s+c,d=T-H-S,lo=Math.max(-A,-d-C),hi=Math.min(A,-d+C);\nconst L=H-M-hi-B,U=H-M-lo+B,L0=H-M-A-B,U0=H-M+A+B;\nconst sign=(l,u)=>l>0?1:u<0?-1:0;const g=sign(L,U),g0=sign(L0,U0),gn=Math.sign(H-M);\nn++;if(gn){naive++;if(gn!==Math.sign(k))naiveWrong++;}if(g0){base++;if(g0!==Math.sign(k))baseWrong++;}if(g)full++;if((g&&g!==Math.sign(k))||k<L||k>U||lo>hi)wrong++;if(U-L<U0-L0)strict++;\n// Independent reference shifted beyond guaranteed transport by +6 units.\nconst ds=d-6;if(Math.max(-A,-ds-C)>Math.min(A,-ds+C))detect++;\n// Negative control: d alone need not reveal coordinated violations (a+c cancels).\nif(Math.abs(d)>A+C)inconsistent++;\n}\nreturn {n,naive,naiveWrong,base,baseWrong,full,wrong,strict,inconsistent,shifted_reference_detected:detect,unit:\"0.1 log units\",bounds_integer:{A,B,C}}}\nconsole.log(audit());",
+      "output": {
+        "n": 15435,
+        "naive": 13230,
+        "naiveWrong": 2940,
+        "base": 2940,
+        "baseWrong": 0,
+        "full": 5880,
+        "wrong": 0,
+        "strict": 15435,
+        "inconsistent": 0,
+        "shifted_reference_detected": 14406,
+        "unit": "0.1 log units",
+        "bounds_integer": {
+          "A": 2,
+          "B": 1,
+          "C": 1
+        }
+      },
+      "interpretation": "finite exact integer-grid checks, not empirical accuracy; additional S yields narrower interval, costs not measured"
+    },
+    "falsification": "Independent held-out paired calibrated observations with uncertainty-adjusted |T-H-S|>A+C reject assumed transport or error bounds; passing closure does not validate them."
+  },
+  "control_axes": {
+    "measurement": "H/T/M measurable; S direct afferent sampling limited",
+    "modulation": "context dependent human motor reflex modulation",
+    "causal_effect": "controlled task/measurement condition contrast; latent mediation unresolved",
+    "selective_control": "not established",
+    "bidirectional": "not established as independent command",
+    "retention_without_feedback": "not tested",
+    "generalization": "not demonstrated; no held-out raw data"
+  },
+  "red_team": [
+    "H and T recruit different pathways; M is not guaranteed effector-only reference; direct S samples limited afferents",
+    "arousal and muscle history confound task contrasts",
+    "sample sizes small or unreported; independent participant replication not established",
+    "no systematic publication bias analysis",
+    "aggregate estimates cannot recover individual covariance; no ratio of group means used as individual effect",
+    "synthetic bounds arbitrary, not physiological tolerances; real measurement error requires expanded intervals",
+    "no clinical or self-experiment instructions; only supervised scientific research"
+  ],
+  "negative_null_findings": [
+    "Matched M wave does not guarantee matched afferent recruitment (Lagerquist, Lin)",
+    "Hmax/Mmax null not equivalence",
+    "closure can conceal coordinated violations",
+    "no raw physiological benchmark, no selective or persistent voluntary autonomic gain"
+  ],
+  "next_frontier": "F08n",
+  "next_question": "Can held-out load strata bound electrical afferent recruitment drift a and M-wave reference drift b independently, and can a direct spindle channel transport across reflex pathways? Test joint closure residual with participant-level uncertainty; if unavailable, restrict to falsification of proxy invariance rather than latent gain identification. Preserve F08b/F08j/F08l raw gaps.",
+  "decisions": [
+    "selected H/T/M calibration literature and abstract log-linear transport model",
+    "selected integer grid and nuisance bounds, not fitted to human physiology"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "other_projects": false
+  }
+}
