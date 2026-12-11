@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-169",
-  "last_path": "BKM/runs/20261211T041121Z-BKM-169.json",
-  "last_commit": "199be338e432f6c2c38cab16631c58399c5e498a",
+  "last_run": "BKM-170",
+  "last_path": "BKM/runs/20261211T051121Z-BKM-170.json",
+  "last_commit": "6bf48909778ab2cfe0cf85a7c4a32f954168d3a3",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -739,9 +739,13 @@
     "10.1016/j.cortex.2026.03.020",
     "10.1186/s12993-026-00351-z",
     "10.1017/s0033291726106503",
-    "10.1016/j.pscychresns.2026.112244"
+    "10.1016/j.pscychresns.2026.112244",
+    "10.1109/TBME.2026.3704419",
+    "10.1016/j.ijpsycho.2026.113337",
+    "10.1007/s10484-026-09788-4",
+    "10.1117/1.NPh.12.4.045009"
   ],
-  "next_frontier": "F09a",
+  "next_frontier": "F09b",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1048,9 +1052,11 @@
     "F08x M0167: actual public Salari processed participant-paired trial CSV (blob 2acd8d165cb5dd6f03f2020a384cbac66401f74a); 24 participants, 4 complete devices, 288 rows, 12 calibration + 12 held-out participant groups. Third pair prediction mean of first two MAE 0.46423°, last 0.48357°, clipped linear 0.65885°; group conformal max radii 2.10576°, 2.92559°, 5.67235°; holdout coverage 11/12, 12/12, 12/12. Standard exchangeable rank guarantee >=12/13 marginal for fixed predictor, not physical error truth or external validation. Magnitude only, no signed independent reference, no raw waveform benchmark, no learning/control claim. Slippage and missingness device dependent; preserve earlier gaps. Directory listing failed; exact slot checked.",
     "F08y M0168: independent reference may alter target itself (Frens coil intervention). McCamy n=3 drift speed 1.24 vs 0.56 deg/s despite 95% microsaccade agreement; Kimmel signed pupil-linked slope in one macaque; no human signed waveform dataset or transport budgets. Sharp T0 interval C1 ± E + intersection([-M,M],[g-B,g+B]); exact synthetic grid 12285, zero violations; 104 incompatible cases flagged in separate 247-case check. External signed validation, independent E/M/B, feedback-free learning, equal physical cost open. S1/S4 overlap; preserve prior gaps.",
     "F08z M0169: target-specific optical identifiability. Six new DOI/PMID (5 human papers, 1 macaque paper; independent cohort count null). Ressmeyer 2 macaques/11 sessions paired same-frame DPI vs PCR SNR improvement 87.4% vs 29%; final SNR ratio 1.453. Tabernero n=8 directional lens optical shift 123 vs 255 um; no universal M/B budgets. He tilt/translation ambiguity; Schachar different endpoint/cohort. Illustrative P,D,R rank 3 on 4 states, kernel (1,-1,0,-1), opposite globe signs same outputs. Conditional sharp g=2D-R ± (L+2ED+ER); 5625 exact checks no violation. No physiological fit, independent signed human benchmark, or feedback-free new control. README accessed, no raw data. Preserve all earlier gaps.",
-    "F09 M0170: 3 new primary human studies + 1 secondary report (4 DOI/PMID). Aguilar Gonzales n=36 noncontingent sham vs no feedback alpha modulation. Zhang n=37 randomized training beta1 interaction p=.020 eta2p=.093, extra RT gains 46.44/48.17 ms, task beta1 three-way p=.095/.204 not transfer certificate. Li 104 randomized/88 analyzed; post-treatment selected HI vs nonintervention BDI at 3mo -7.508 [−13.891,−1.125]; no neural retention or sham, no anticipatory motivation effect; responder trajectory contrast circular. Lieberman secondary cohort not independent. Exact rank mixture countermodel: rank1 individual matrices yield rank2 group mean identical to all-rank2 world; sigma2=.5 at mean, 0 each. Known EYM spectral-norm criterion for individual calibrated uncertainty, fixed local scalar pathway only; not selective control. No raw data, delayed command transfer, nuisance calibration, equivalent-cost benchmark, or independent signed optical validation. Preserve prior gaps."
+    "F09 M0170: 3 new primary human studies + 1 secondary report (4 DOI/PMID). Aguilar Gonzales n=36 noncontingent sham vs no feedback alpha modulation. Zhang n=37 randomized training beta1 interaction p=.020 eta2p=.093, extra RT gains 46.44/48.17 ms, task beta1 three-way p=.095/.204 not transfer certificate. Li 104 randomized/88 analyzed; post-treatment selected HI vs nonintervention BDI at 3mo -7.508 [−13.891,−1.125]; no neural retention or sham, no anticipatory motivation effect; responder trajectory contrast circular. Lieberman secondary cohort not independent. Exact rank mixture countermodel: rank1 individual matrices yield rank2 group mean identical to all-rank2 world; sigma2=.5 at mean, 0 each. Known EYM spectral-norm criterion for individual calibrated uncertainty, fixed local scalar pathway only; not selective control. No raw data, delayed command transfer, nuisance calibration, equivalent-cost benchmark, or independent signed optical validation. Preserve prior gaps.",
+    "F09a completed: task-family transfer is not broad transfer; separate learned neural-state transition control from adjacent-stimulus generalization and autonomic modulation. New independent datasets for within-person multi-command nuisance-residualized rank certification remain absent.",
+    "F09b: pre-register within-person randomized multi-command, feedback-free pre/post and delayed follow-up; independent respiration/EMG/expectancy calibration; active sham and passive comparator; simultaneous confidence bounds on singular values and equivalence margins on off-target outputs."
   ],
-  "notes": "Append-only research records; no claims of peer review.",
+  "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
     "10212322",
     "10820614",
@@ -1760,23 +1766,27 @@
     "42033895",
     "42426819",
     "43095737",
-    "42218852"
+    "42218852",
+    "42301851",
+    "41621596",
+    "42080970",
+    "41347227"
   ],
-  "next_question": "Can repeated randomized feedback-free target commands within each participant, with separately calibrated arousal/EMG/respiratory nuisance directions and an active sham plus passive comparator, establish a within-person rank increase and equivalence-bounded off-target effects? Prioritize public subject-level trial datasets, pre-registered multiple-target tests, and independent delayed transfer; distinguish post-treatment responder selection from intent-to-treat evidence.",
+  "next_question": "Can a preregistered within-person randomized multi-command study estimate a feedback-free post-training control matrix whose second singular-value lower bound exceeds independently measured nuisance/error bounds, while all off-target outputs satisfy equivalence margins and the effect replicates at delayed follow-up?",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
-    "new_empirical_studies": 3,
-    "new_human_studies": 3,
-    "new_secondary_human_reports": 1,
+    "new_empirical_studies": 4,
+    "new_human_studies": 4,
     "new_animal_studies": 0,
     "independent_cohort_count": null,
-    "math": "BKM-M0170",
-    "computed": true,
+    "math": "BKM-M0171",
+    "computed": false,
     "raw_waveforms": false,
-    "published_summary_reanalysis": true,
+    "published_summary_reanalysis": false,
     "held_out_human_benchmark": false,
-    "new_selective_control": false
+    "new_selective_control": false,
+    "key_finding": "Task-family transfer can occur without broad transfer; autonomic and cognitive benefits can dissociate from measured autonomic change."
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
