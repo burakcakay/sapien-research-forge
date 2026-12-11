@@ -1,0 +1,96 @@
+{
+  "checked": 2304,
+  "sat": 447,
+  "unsat": 1857,
+  "rejected": 6912,
+  "triples": 589824,
+  "safe": 148672,
+  "unknown": 441152,
+  "unchangedUnknown": 263618,
+  "indexChecks": 589824,
+  "indexTouches": 55237,
+  "fallback": 441152,
+  "graphs": 1099,
+  "nonempty": 1094,
+  "subsetChecks": 1673,
+  "clique": [
+    {
+      "n": 3,
+      "arc_radius": 3,
+      "clause_radius": 2,
+      "conservative_floor": 2
+    },
+    {
+      "n": 4,
+      "arc_radius": 4,
+      "clause_radius": 3,
+      "conservative_floor": 2
+    },
+    {
+      "n": 5,
+      "arc_radius": 5,
+      "clause_radius": 4,
+      "conservative_floor": 3
+    },
+    {
+      "n": 6,
+      "arc_radius": 6,
+      "clause_radius": 5,
+      "conservative_floor": 3
+    },
+    {
+      "n": 7,
+      "arc_radius": 7,
+      "clause_radius": 6,
+      "conservative_floor": 4
+    },
+    {
+      "n": 8,
+      "arc_radius": 8,
+      "clause_radius": 7,
+      "conservative_floor": 4
+    }
+  ],
+  "bench": [
+    {
+      "name": "sparse",
+      "queries": 760,
+      "unique_guards": 169,
+      "updates": 1000,
+      "index_incidence_visits": 9144,
+      "bitset_guard_checks": 169000,
+      "produce_ms_single": 121,
+      "verify_ms_single": 20,
+      "median_ms": {
+        "scan": 16,
+        "index": 2,
+        "index_build": 2,
+        "bitset_build": 0
+      },
+      "packet_ascii_bytes": 78526,
+      "guard_ascii_bytes": 90764,
+      "index_ascii_bytes": 19298,
+      "workload": "static guard validity counts, cumulative edits; fallback not timed; authenticated diff assumed"
+    },
+    {
+      "name": "dense",
+      "queries": 760,
+      "unique_guards": 3,
+      "updates": 1000,
+      "index_incidence_visits": 70,
+      "bitset_guard_checks": 3000,
+      "produce_ms_single": 261,
+      "verify_ms_single": 8,
+      "median_ms": {
+        "scan": 1,
+        "index": 0,
+        "index_build": 1,
+        "bitset_build": 0
+      },
+      "packet_ascii_bytes": 82309,
+      "guard_ascii_bytes": 27437,
+      "index_ascii_bytes": 2259,
+      "workload": "static guard validity counts, cumulative edits; fallback not timed; authenticated diff assumed"
+    }
+  ]
+}

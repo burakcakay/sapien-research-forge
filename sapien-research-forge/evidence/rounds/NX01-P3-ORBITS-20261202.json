@@ -1,0 +1,64 @@
+{
+  "counts": {
+    "models": 249,
+    "ordered_states": 16017,
+    "orbit_states": 2620,
+    "typed_packets": 344,
+    "rejected": 1497
+  },
+  "benchmark": [
+    {
+      "n": 4,
+      "k": 2,
+      "goal": [
+        4,
+        3
+      ],
+      "ordered": 14,
+      "orbit": 5,
+      "chunks": 1,
+      "wire_bytes": 867,
+      "ordered_ms": 0.0721,
+      "orbit_ms": 0.0749,
+      "local_ms": 0.0705,
+      "typed_ms": 0.4471
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "goal": [
+        5,
+        6
+      ],
+      "ordered": 104,
+      "orbit": 17,
+      "chunks": 1,
+      "wire_bytes": 2307,
+      "ordered_ms": 1.1462,
+      "orbit_ms": 0.5057,
+      "local_ms": 0.4539,
+      "typed_ms": 1.3028
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "goal": [
+        6,
+        10
+      ],
+      "ordered": 1118,
+      "orbit": 71,
+      "chunks": 4,
+      "wire_bytes": 11380,
+      "ordered_ms": 24.0688,
+      "orbit_ms": 5.6535,
+      "local_ms": 4.6542,
+      "typed_ms": 8.6342
+    }
+  ],
+  "pins": {
+    "VERIFIERS/verify.py": "3656e5bd45eb96644cf4da8830182a1d56ab1f462f70f7ef357a6b695578489b",
+    "TRUSTED_CORE/kernel.py": "affe2012b7483024fd1f1f31b0c89b74cf7845e8037dfce2ce10d019ed93f101"
+  },
+  "python": "3.13.5"
+}

@@ -1,0 +1,255 @@
+{
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "source": "transcribed summary of executed CPython stdout; no raw-byte identity asserted",
+  "python": "3.13.5",
+  "seed": 20261203,
+  "source_sha256": "5c9c1129738b5eca3ccaeda0375a2cccd744cc5c1bc6b936493393ab5390085b",
+  "source_git_blob": "4a03a22949e71fbe57baf61fef148b288456ddeb",
+  "local_stdout_sha256": "4a4d6445bdf7f1efa07d55c797139886a1cb6e34ce4e395cc39df01753c7be68",
+  "local_stdout_git_blob": "d1078a7d76e550d59d10c326978f7f76a9b2d47c",
+  "counts": {
+    "full_cube_targets": 262948,
+    "full_cube_negatives": 227940,
+    "product_rank_checks": 3825,
+    "top_only_profiles": 741,
+    "top_only_label_checks": 8892,
+    "circuit_profiles": 20,
+    "circuit_deletion_checks": 600,
+    "circuit_negative_witness_checks": 100,
+    "mutations_rejected": 400
+  },
+  "family": [
+    {
+      "q": 2,
+      "m": 2,
+      "d": 1,
+      "rows": 4,
+      "rank": 3,
+      "full_cube_min": 4,
+      "ratio": 1
+    },
+    {
+      "q": 2,
+      "m": 3,
+      "d": 2,
+      "rows": 8,
+      "rank": 7,
+      "full_cube_min": 8,
+      "ratio": 1
+    },
+    {
+      "q": 2,
+      "m": 4,
+      "d": 3,
+      "rows": 16,
+      "rank": 15,
+      "full_cube_min": 16,
+      "ratio": 1
+    },
+    {
+      "q": 2,
+      "m": 5,
+      "d": 4,
+      "rows": 32,
+      "rank": 31,
+      "full_cube_min": 32,
+      "ratio": 1
+    },
+    {
+      "q": 4,
+      "m": 4,
+      "d": 1,
+      "rows": 6,
+      "rank": 5,
+      "full_cube_min": 4,
+      "ratio": 1.5
+    },
+    {
+      "q": 4,
+      "m": 5,
+      "d": 2,
+      "rows": 12,
+      "rank": 11,
+      "full_cube_min": 8,
+      "ratio": 1.5
+    },
+    {
+      "q": 4,
+      "m": 6,
+      "d": 3,
+      "rows": 24,
+      "rank": 23,
+      "full_cube_min": 16,
+      "ratio": 1.5
+    },
+    {
+      "q": 4,
+      "m": 7,
+      "d": 4,
+      "rows": 48,
+      "rank": 47,
+      "full_cube_min": 32,
+      "ratio": 1.5
+    },
+    {
+      "q": 6,
+      "m": 6,
+      "d": 1,
+      "rows": 8,
+      "rank": 7,
+      "full_cube_min": 4,
+      "ratio": 2
+    },
+    {
+      "q": 6,
+      "m": 7,
+      "d": 2,
+      "rows": 16,
+      "rank": 15,
+      "full_cube_min": 8,
+      "ratio": 2
+    },
+    {
+      "q": 6,
+      "m": 8,
+      "d": 3,
+      "rows": 32,
+      "rank": 31,
+      "full_cube_min": 16,
+      "ratio": 2
+    },
+    {
+      "q": 6,
+      "m": 9,
+      "d": 4,
+      "rows": 64,
+      "rank": 63,
+      "full_cube_min": 32,
+      "ratio": 2
+    },
+    {
+      "q": 8,
+      "m": 8,
+      "d": 1,
+      "rows": 10,
+      "rank": 9,
+      "full_cube_min": 4,
+      "ratio": 2.5
+    },
+    {
+      "q": 8,
+      "m": 9,
+      "d": 2,
+      "rows": 20,
+      "rank": 19,
+      "full_cube_min": 8,
+      "ratio": 2.5
+    },
+    {
+      "q": 8,
+      "m": 10,
+      "d": 3,
+      "rows": 40,
+      "rank": 39,
+      "full_cube_min": 16,
+      "ratio": 2.5
+    },
+    {
+      "q": 8,
+      "m": 11,
+      "d": 4,
+      "rows": 80,
+      "rank": 79,
+      "full_cube_min": 32,
+      "ratio": 2.5
+    },
+    {
+      "q": 10,
+      "m": 10,
+      "d": 1,
+      "rows": 12,
+      "rank": 11,
+      "full_cube_min": 4,
+      "ratio": 3
+    },
+    {
+      "q": 10,
+      "m": 11,
+      "d": 2,
+      "rows": 24,
+      "rank": 23,
+      "full_cube_min": 8,
+      "ratio": 3
+    },
+    {
+      "q": 10,
+      "m": 12,
+      "d": 3,
+      "rows": 48,
+      "rank": 47,
+      "full_cube_min": 16,
+      "ratio": 3
+    },
+    {
+      "q": 10,
+      "m": 13,
+      "d": 4,
+      "rows": 96,
+      "rank": 95,
+      "full_cube_min": 32,
+      "ratio": 3
+    }
+  ],
+  "bench": [
+    {
+      "m": 5,
+      "d": 2,
+      "rows": 12,
+      "queries": 256,
+      "repeats": 5,
+      "build_ns": 20740,
+      "generic_cached_ns": 190693,
+      "family_parity_ns": 15684,
+      "family_algebraic_check_ns": 6490,
+      "packed_columns_bytes": 32,
+      "packed_witness_bytes": 2
+    },
+    {
+      "m": 10,
+      "d": 3,
+      "rows": 40,
+      "queries": 256,
+      "repeats": 5,
+      "build_ns": 421324,
+      "generic_cached_ns": 709812,
+      "family_parity_ns": 16595,
+      "family_algebraic_check_ns": 90845,
+      "packed_columns_bytes": 880,
+      "packed_witness_bytes": 5
+    },
+    {
+      "m": 13,
+      "d": 4,
+      "rows": 96,
+      "queries": 256,
+      "repeats": 5,
+      "build_ns": 5554389,
+      "generic_cached_ns": 1939243,
+      "family_parity_ns": 17546,
+      "family_algebraic_check_ns": 763230,
+      "packed_columns_bytes": 13116,
+      "packed_witness_bytes": 12
+    }
+  ],
+  "unmeasured": [
+    "input read/serialization",
+    "peak RAM",
+    "energy",
+    "network",
+    "dependency authentication",
+    "discovery/development",
+    "actual Corsa",
+    "formal proof"
+  ],
+  "scope": "Static distinct signatures, Boolean GF(2) squarefree polynomials; product-family parity query is not a generic solver."
+}

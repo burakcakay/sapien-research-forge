@@ -1,0 +1,141 @@
+{
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "seed": 20261203,
+  "counts": {
+    "matrices": 584,
+    "syndromes": 4368,
+    "mutations": 4368,
+    "embedding_profiles": 80,
+    "ambient_minima": 896,
+    "partial_bounds": 104976,
+    "composition_truth_tables": 16
+  },
+  "greedy": {
+    "columns": [
+      14,
+      12,
+      3
+    ],
+    "target": 15,
+    "optimal": 2,
+    "greedy_first": 14,
+    "remaining": 1
+  },
+  "bench": [
+    {
+      "h": 8,
+      "m": 16,
+      "states": 256,
+      "bfs_ms": 0,
+      "trellis_ms": 0,
+      "verify_ms": 1,
+      "samples_ms": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "serialized_table_bytes": 513
+    },
+    {
+      "h": 12,
+      "m": 24,
+      "states": 4096,
+      "bfs_ms": 6,
+      "trellis_ms": 8,
+      "verify_ms": 11,
+      "samples_ms": [
+        [
+          6,
+          8,
+          11
+        ],
+        [
+          5,
+          8,
+          11
+        ],
+        [
+          6,
+          8,
+          11
+        ],
+        [
+          6,
+          7,
+          11
+        ],
+        [
+          6,
+          8,
+          11
+        ]
+      ],
+      "serialized_table_bytes": 8193
+    },
+    {
+      "h": 16,
+      "m": 32,
+      "states": 65536,
+      "bfs_ms": 115,
+      "trellis_ms": 165,
+      "verify_ms": 235,
+      "samples_ms": [
+        [
+          120,
+          180,
+          236
+        ],
+        [
+          113,
+          165,
+          214
+        ],
+        [
+          112,
+          167,
+          235
+        ],
+        [
+          116,
+          163,
+          239
+        ],
+        [
+          115,
+          163,
+          229
+        ]
+      ],
+      "serialized_table_bytes": 131073
+    }
+  ],
+  "clock": "Date.now integer ms; five repetitions; zero means unresolved",
+  "scope": "V8; synthetic binary profiles; no Corsa/formal proof; no general speedup",
+  "parent": "813074121aa3f0638bb629fd8d7c4cc00223bcb4",
+  "main": "9af0a9bf576cb29ac30a8d037caf255628a4bfe9",
+  "g0": "OPEN",
+  "g1": "LOCKED",
+  "nx01": "PARTIAL"
+}

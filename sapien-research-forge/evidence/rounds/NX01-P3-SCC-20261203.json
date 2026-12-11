@@ -1,0 +1,69 @@
+{
+  "counts": {
+    "relations": 183,
+    "base_cases": 720,
+    "shifts": 14728,
+    "separators": 13611,
+    "pins": 22068,
+    "mutations": 3553,
+    "edit_invalid_base": 3604,
+    "edit_valid_base": 8992,
+    "edit_unsat": 262,
+    "rebase": 3342,
+    "edit_stale_rejected": 3066,
+    "random_formulas": 100
+  },
+  "bench": [
+    {
+      "n": 128,
+      "group": 1,
+      "clauses": 78,
+      "c": 128,
+      "queries": 4096,
+      "reps_per_timed_batch": 5,
+      "raw_index_ms": 1,
+      "scc_produce_ms": 1,
+      "verify_ms": 2,
+      "raw_query_ms": 17,
+      "scc_query_ms": 72,
+      "raw_index_json_chars": 3070,
+      "certificate_json_chars": 3405,
+      "compressed_index_json_chars": 5990
+    },
+    {
+      "n": 128,
+      "group": 8,
+      "clauses": 137,
+      "c": 16,
+      "queries": 4096,
+      "reps_per_timed_batch": 5,
+      "raw_index_ms": 6,
+      "scc_produce_ms": 0,
+      "verify_ms": 1,
+      "raw_query_ms": 17,
+      "scc_query_ms": 53,
+      "raw_index_json_chars": 3373,
+      "certificate_json_chars": 467,
+      "compressed_index_json_chars": 802
+    },
+    {
+      "n": 256,
+      "group": 16,
+      "clauses": 267,
+      "c": 16,
+      "queries": 4096,
+      "reps_per_timed_batch": 5,
+      "raw_index_ms": 34,
+      "scc_produce_ms": 1,
+      "verify_ms": 1,
+      "raw_query_ms": 20,
+      "scc_query_ms": 58,
+      "raw_index_json_chars": 12557,
+      "certificate_json_chars": 742,
+      "compressed_index_json_chars": 1382
+    }
+  ],
+  "seed": 20261203,
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "scope": "standalone JS; no Corsa invocation; Date.now integer ms, medians of 3 batches; no general speedup"
+}
