@@ -1,0 +1,493 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-169",
+  "scheduled_slot_utc": "2026-12-11T04:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-168",
+    "last_path": "BKM/runs/20261211T031121Z-BKM-168.json",
+    "last_commit": "a1bbc7b80ae0024ba4c24cc59afc8d65129546bd",
+    "checkpoint_blob": "e101e905517862347b7b37c3ced361d98f124d6d",
+    "branch_head": "83153ffd06bbc7df715ef62422ea91acc93f840c"
+  },
+  "frontier": "F09",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Aguilar Gonzales et al., Cortex 200:14–35",
+      "date": "2026-04-09",
+      "doi": "10.1016/j.cortex.2026.03.020",
+      "pmid": "42033895",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42033895/",
+      "access": "abstract_only",
+      "species": "human",
+      "study_type": "controlled_human_within_subject",
+      "n": 36,
+      "comparator": "positive sham, negative sham, no feedback; VR attention task",
+      "measurement": "relative EEG alpha power",
+      "unit": "relative power; exact normalization unavailable",
+      "effects": [
+        {
+          "contrast": "sham vs no feedback",
+          "direction": "decrease",
+          "p": 0.002,
+          "effect_size": null,
+          "ci": null
+        },
+        {
+          "contrast": "positive sham vs control",
+          "p": 0.002,
+          "effect_size": null,
+          "ci": null
+        },
+        {
+          "contrast": "negative sham vs control",
+          "p": 0.03,
+          "effect_size": null,
+          "ci": null
+        }
+      ],
+      "limits": [
+        "no contingent-feedback arm",
+        "effect magnitudes and order details not available in abstract",
+        "task demand, expectancy and arousal may contribute; alpha is not direct neurotransmitter measurement"
+      ],
+      "data_access": null
+    },
+    {
+      "id": "S2",
+      "citation": "Zhang et al., Behavioral and Brain Functions 22:42",
+      "date": "2026-07-09",
+      "doi": "10.1186/s12993-026-00351-z",
+      "pmid": "42426819",
+      "url": "https://link.springer.com/article/10.1186/s12993-026-00351-z",
+      "access": "full_text_methods_results",
+      "species": "human",
+      "study_type": "randomized_human_participant_blind",
+      "n": 37,
+      "groups": {
+        "genuine": 19,
+        "sham": 18
+      },
+      "comparator": "noncontingent prerecorded signal",
+      "measurement": "F3 beta1 (15–18 Hz), attention task reaction time and accuracy, N1/N2 ERP",
+      "unit": "reaction time ms; EEG figure labels microvolts; partial eta squared dimensionless",
+      "effects": [
+        {
+          "contrast": "training group x time beta1",
+          "F": 3.606,
+          "df": [
+            2.67,
+            93.46
+          ],
+          "p": 0.02,
+          "partial_eta2": 0.093,
+          "ci": null
+        },
+        {
+          "contrast": "attention RT improvement interference-design marginal means",
+          "active_ms": 107.08,
+          "sham_ms": 60.64,
+          "interaction_p": 0.026,
+          "partial_eta2": 0.133,
+          "ci": null
+        },
+        {
+          "contrast": "direction-design marginal means",
+          "active_ms": 108,
+          "sham_ms": 59.83,
+          "interaction_p": 0.027,
+          "partial_eta2": 0.132,
+          "ci": null
+        },
+        {
+          "contrast": "task beta1 time x group x interference",
+          "p": 0.095,
+          "partial_eta2": 0.078,
+          "ci": null
+        },
+        {
+          "contrast": "task beta1 time x group x direction",
+          "p": 0.204,
+          "partial_eta2": 0.046,
+          "ci": null
+        }
+      ],
+      "limits": [
+        "small young healthy sample",
+        "participant blinding only established",
+        "practice effect both arms",
+        "feedback-linked learning versus task-evoked EEG transfer not equivalent",
+        "no delayed feedback-free command-specific test or calibrated arousal/nuisance rank"
+      ],
+      "data_access": "author request; not obtained"
+    },
+    {
+      "id": "S3",
+      "citation": "Li et al., Psychological Medicine 56:e363",
+      "date": "2026-11-26",
+      "doi": "10.1017/s0033291726106503",
+      "pmid": "43095737",
+      "url": "https://www.cambridge.org/core/journals/psychological-medicine/article/modulating-cognitive-reappraisal-and-hedonic-capacity-to-alleviate-depressive-symptoms-a-randomized-controlled-fnirsbased-neurofeedback-intervention-study/02517C61BD0A773D4895017C4967FAE6",
+      "access": "full_text_methods_results",
+      "species": "human",
+      "study_type": "randomized_human_nonintervention_control_with_post_treatment_subgroups",
+      "n": 104,
+      "n_analyzed": 88,
+      "groups_randomized": {
+        "intervention": 71,
+        "nonintervention": 33
+      },
+      "groups_analyzed": {
+        "intervention": 59,
+        "nonintervention": 29,
+        "high_improvement": 37,
+        "low_improvement": 22
+      },
+      "registration": "ChiCTR2100047987 (reported by article, registry not independently read)",
+      "comparator": "nonintervention; not sham",
+      "measurement": "right lateral PFC fNIRS oxy-Hb GLM beta; BDI; ASA EMD; behavioral task",
+      "unit": "scale points; fNIRS beta units not verified",
+      "effects": [
+        {
+          "contrast": "high vs low responder trajectory interaction",
+          "partial_eta2": 0.077,
+          "ci90": [
+            0.025,
+            0.114
+          ],
+          "p": "<0.001"
+        },
+        {
+          "contrast": "high responder vs nonintervention BDI at 3 months",
+          "mean_difference": -7.508,
+          "ci95": [
+            -13.891,
+            -1.125
+          ],
+          "p": 0.015
+        },
+        {
+          "contrast": "high responder vs nonintervention ASA EMD post",
+          "mean_difference": -2.149,
+          "ci95": [
+            -3.478,
+            -0.821
+          ],
+          "p": "<0.001"
+        },
+        {
+          "contrast": "anticipatory motivation button count",
+          "significant": false,
+          "effect_size": null,
+          "ci": null
+        }
+      ],
+      "limits": [
+        "responder classes selected after treatment using the trajectory subsequently compared; circular descriptive contrast, not randomized subgroup",
+        "no sham; attention and expectancy differences",
+        "16 exclusions; available case analysis",
+        "two PFC targets pooled on nonsignificance, not proof of equivalence",
+        "hemodynamic proxy; systemic physiology and motion possible",
+        "3-month endpoint BDI only, not neural control retention",
+        "exploratory mediation does not establish causation"
+      ],
+      "data_access": "raw data not public due to consent; reasonable request only"
+    },
+    {
+      "id": "S4",
+      "citation": "Lieberman et al., Psychiatry Research: Neuroimaging 361:112244",
+      "date": "2026-05-06",
+      "doi": "10.1016/j.pscychresns.2026.112244",
+      "pmid": "42218852",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42218852/",
+      "access": "abstract_only",
+      "species": "human",
+      "study_type": "secondary_longitudinal_analysis_of_randomized_sham_controlled_trial",
+      "n": 38,
+      "comparator": "sham control during 20-week PTSD EEG neurofeedback trial",
+      "measurement": "EEG alpha and PCL-5 symptoms",
+      "unit": "PCL-5 points; EEG scaling unavailable",
+      "effects": [
+        {
+          "contrast": "active group alpha downregulation during training",
+          "direction": "decrease",
+          "effect_size": null,
+          "ci": null
+        },
+        {
+          "contrast": "symptom trajectory",
+          "reported_stabilization_week": 11,
+          "effect_size": null,
+          "ci": null
+        }
+      ],
+      "limits": [
+        "secondary analysis not new independent cohort",
+        "clinical symptoms not proof of feedback-free control",
+        "correlation of modulation and symptoms does not establish mediator",
+        "group counts and quantitative uncertainty not extracted"
+      ],
+      "data_access": null
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "new_human_publications": 4,
+    "new_primary_human_studies": 3,
+    "new_secondary_reports": 1,
+    "independent_cohort_count": null,
+    "negative_control": "S1 demonstrates EEG change without feedback contingency",
+    "positive_control": "S2 group-by-time training effect; behavior benefit does not certify feedback-free targeted beta control",
+    "clinical_transfer": "S3 delayed symptom outcome in selected subgroup not delayed neural regulation; S4 longitudinal clinical report not independent replication",
+    "already_archived_context": [
+      {
+        "pmid": "42833463",
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "finding": "active fMRI advantage early runs, not no-feedback transfer"
+      },
+      {
+        "pmid": "42232075",
+        "doi": "10.1162/imag.a.1258",
+        "finding": "alpha increased irrespective of requested direction and contingency"
+      }
+    ]
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "Springer Nature publisher",
+      "Cambridge Core publisher",
+      "PMC indexed context"
+    ],
+    "raw_waveforms": false,
+    "subject_level_data": false,
+    "registry_independently_checked": false,
+    "notes": "S2 author-request only, S3 no public raw data; S1/S4 abstracts. No new independent human benchmark."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "randomized_intent_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "a",
+        "type": "shared_arousal_or_attention"
+      },
+      {
+        "id": "l",
+        "type": "learned_policy"
+      },
+      {
+        "id": "x",
+        "type": "biological_target_state"
+      },
+      {
+        "id": "y",
+        "type": "measured_EEG_or_hemodynamic_proxy"
+      },
+      {
+        "id": "b",
+        "type": "behavior_or_symptom"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      },
+      {
+        "id": "r",
+        "type": "post_treatment_responder_label"
+      }
+    ],
+    "edges": [
+      {
+        "from": "v",
+        "to": "a",
+        "sign": "context_dependent",
+        "evidence": "S1; noncontingent feedback changes measured alpha; arousal mediation not isolated"
+      },
+      {
+        "from": "v",
+        "to": "l",
+        "sign": "hypothesized",
+        "evidence": "S2 training contrast compatible with learning, not proof of stored policy"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "target_dependent",
+        "evidence": "hypothesis to test with randomized commands"
+      },
+      {
+        "from": "a",
+        "to": "x",
+        "sign": "context_dependent",
+        "evidence": "shared-state alternative, not separately identified"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "measurement_dependent",
+        "evidence": "S1-S4 proxies"
+      },
+      {
+        "from": "l",
+        "to": "x",
+        "sign": "hypothesized",
+        "evidence": "feedback-free persistence not certified"
+      },
+      {
+        "from": "w",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "motion, EMG, systemic hemodynamics"
+      },
+      {
+        "from": "x",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "S2/S3 association, mediation not identified"
+      },
+      {
+        "from": "y",
+        "to": "r",
+        "sign": "positive_by_definition",
+        "evidence": "S3 responder classification using training trajectory"
+      }
+    ]
+  },
+  "model": {
+    "state": "X=(x,a,l)",
+    "dynamics": "dx/dt=F_x(x,a,l,u,v,w;theta); da/dt=F_a(a,u,v,w); dl/dt=F_l(l,u,v,w); v=0 for transfer",
+    "measurement": "y=H(x,a;theta)+epsilon; optional independent nuisance measurements z=Q(a)+eta",
+    "input": "u randomized safe target command; v contingent or matched sham feedback; w fatigue, motion, order, drift",
+    "local_response": "R_i[:,j] = E[y_i|do(u=e_j),v=0] - E[y_i|do(u=0),v=0], at fixed delay, comparable initial state and predeclared scales; for acquisition compare pre/post and randomized arms without confusing population and within-person rank"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0170",
+    "type": "analytic_counterexample_and_known_low_rank_criterion",
+    "assumptions": [
+      "local affine within-person response to two distinct randomized commands",
+      "common single scalar pathway with fixed loading a_i implies R_i=a_i b_i^T, rank<=1",
+      "matched history/time window; no unmodeled command-dependent measurement mapping",
+      "simultaneous operator-norm uncertainty epsilon_i from independent calibration and sampling"
+    ],
+    "derivation": "Population response is E[R_i]; rank of sum need not equal rank of individuals. World A equal mixture R1=[[2,0],[1,0]], R2=[[0,1],[0,2]], both rank 1. World B everyone Rbar=[[1,0.5],[0.5,1]], rank 2. Aggregate means exactly equal; rank-2 individual prevalence can be 0 or 1. By standard Eckart-Young-Mirsky theorem distance in spectral norm to rank<=1 equals sigma2; if sigma2(Rhat_i)>epsilon_i, all matrices within the calibrated uncertainty ball have rank>=2. Otherwise rank<=1 remains compatible with ball. This is not a novel theorem; it rejects only fixed scalar linear response, not all shared pathways.",
+    "selectivity": "Rank>=2 does not imply diagonal independent control or biological selectivity. Predeclare target and off-target equivalence margins, calibrate H and shared nuisance; demonstrate reproducible command effects and bounded collateral effects within each participant, then randomized-arm acquisition and delayed feedback-free retention.",
+    "falsification": "Rank-one null fails if simultaneous within-person confidence/calibration ball excludes rank<=1; a rank-two group mean alone never suffices. A single dynamic/nonlinear pathway with memory or changing loadings can produce rank-two finite contrasts; restrict local operating point, time windows and history or extend model.",
+    "reference": "https://mathworld.wolfram.com/Eckart-YoungTheorem.html",
+    "code": "function compute(){const A=[[2,0],[1,0]],B=[[0,1],[0,2]],mean=A.map((r,i)=>r.map((v,j)=>(v+B[i][j])/2));const det=m=>m[0][0]*m[1][1]-m[0][1]*m[1][0];const s2=m=>{const s=m.flat().reduce((a,b)=>a+b*b,0),d=det(m);return Math.sqrt(Math.max(0,(s-Math.sqrt(Math.max(0,s*s-4*d*d)))/2))};return {A,B,mean,determinants:[det(A),det(B),det(mean)],second_singular_values:[s2(A),s2(B),s2(mean)],population_rank2_fraction_world_A:0,population_rank2_fraction_world_B:1,rt_difference_ms:[107.08-60.64,108-59.83],responder_descriptive_fraction:37/59,illustrative_rank_certificate_epsilon:0.4,mean_rank2_certified:s2(mean)>0.4,individual_rank2_certified:[s2(A)>0.4,s2(B)>0.4]}}",
+    "outputs": {
+      "A": [
+        [
+          2,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "B": [
+        [
+          0,
+          1
+        ],
+        [
+          0,
+          2
+        ]
+      ],
+      "mean": [
+        [
+          1,
+          0.5
+        ],
+        [
+          0.5,
+          1
+        ]
+      ],
+      "determinants": [
+        0,
+        0,
+        0.75
+      ],
+      "second_singular_values": [
+        0,
+        0,
+        0.5
+      ],
+      "population_rank2_fraction_world_A": 0,
+      "population_rank2_fraction_world_B": 1,
+      "rt_difference_ms": [
+        46.44,
+        48.17
+      ],
+      "responder_descriptive_fraction": 0.6271186440677966,
+      "illustrative_rank_certificate_epsilon": 0.4,
+      "mean_rank2_certified": true,
+      "individual_rank2_certified": [
+        false,
+        false
+      ]
+    },
+    "computed": true,
+    "benchmark_type": "exact illustrative counterexample plus published-summary arithmetic; no synthetic performance claim or raw physiological benchmark",
+    "limitations": [
+      "dimensionless illustrative matrices not fitted",
+      "epsilon=0.4 arbitrary, not human-calibrated",
+      "real participant-level uncertainty unavailable",
+      "rank is coordinate-scale sensitive for finite errors; predeclare scales and noise covariance"
+    ]
+  },
+  "control_axes": {
+    "measurement": "EEG/fNIRS proxy supported; not neurotransmitter-specific",
+    "modulation": "S1 noncontingent; S2 training group interaction",
+    "causal_effect": "randomized feedback package vs sham in S2; mechanism not isolated",
+    "selective_control": "not established",
+    "bidirectionality": "not tested in new primary studies",
+    "retention_without_feedback": "not certified; S3 symptoms at 3 months, not neural commands",
+    "generalization": "limited sample/context; external replication absent"
+  },
+  "red_team": [
+    "sham may itself change physiology; passive comparator distinguishes total from contingency effect",
+    "null task EEG interaction does not establish equivalence",
+    "post-treatment responder selection can manufacture apparent learning contrasts and confound mediation",
+    "multiple endpoints, small samples, publication bias not quantified",
+    "common arousal, eye/muscle contamination and systemic fNIRS effects uncalibrated",
+    "different modalities and populations cannot be pooled as equivalent effect estimates",
+    "no unsafe self-experiment or clinical recommendation; supervised research only"
+  ],
+  "negative_null_findings": [
+    "S1 alpha modulation without contingency",
+    "S2 task beta1 triple interactions p=.095/.204 not significant despite training effect",
+    "S3 anticipatory motivation button count not significant; delayed neural control not measured",
+    "S4 secondary cohort not counted as independent",
+    "no new validated selective bidirectional or durable access",
+    "optical M/B independent signed reference gap remains"
+  ],
+  "next_frontier": "F09a",
+  "next_question": "Can repeated randomized feedback-free target commands within each participant, with separately calibrated arousal/EMG/respiratory nuisance directions and an active sham plus passive comparator, establish a within-person rank increase and equivalence-bounded off-target effects? Prioritize public subject-level trial datasets, pre-registered multiple-target tests, and independent delayed transfer; distinguish post-treatment responder selection from intent-to-treat evidence.",
+  "decisions": [
+    "chose three distinct primary studies and one secondary report; independent cohort overlap not established",
+    "prioritized learning and transfer rather than additional optical simulation",
+    "selected illustrative 2x2 response matrices and arbitrary epsilon; no human estimate",
+    "no raw data requested from authors"
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only_path": "BKM/runs/20261211T041121Z-BKM-169.json",
+    "checkpoint": "BKM/checkpoint.json",
+    "duplicate_slot_directory_check": "168 entries; no matching UTC slot",
+    "no_main_merge_release": true
+  }
+}
