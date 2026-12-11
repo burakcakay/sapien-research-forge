@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-167",
-  "last_path": "BKM/runs/20261211T021121Z-BKM-167.json",
-  "last_commit": "eaf8419e61a760ac065dcbd7627f14a74c1807ad",
+  "last_run": "BKM-168",
+  "last_path": "BKM/runs/20261211T031121Z-BKM-168.json",
+  "last_commit": "a1bbc7b80ae0024ba4c24cc59afc8d65129546bd",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -729,9 +729,15 @@
     "10.1152/jn.00457.2001",
     "10.3389/fnbeh.2012.00049",
     "10.1371/journal.pone.0128428",
-    "10.1016/s0165-0270(01)00527-1"
+    "10.1016/s0165-0270(01)00527-1",
+    "10.1167/jov.23.5.4",
+    "10.1016/j.jneumeth.2026.110693",
+    "10.1016/0042-6989(94)00146-d",
+    "10.1167/10.4.14",
+    "10.1136/bjo.2006.110791",
+    "10.1371/journal.pone.0095764"
   ],
-  "next_frontier": "F08z",
+  "next_frontier": "F09",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1036,7 +1042,8 @@
     "F08v M0165: standard 2x2x2 factorial contrast cancels lower-order measurement bias but retains 8 times triple interaction; exact synthetic countermodel with identical modalities and zero target. Hooge pupil->gaze contamination, Chen cross-modal diameter vs timing dissociation, Demiral vigilance-dependent coupling and missingness selection. No joint calibrated independent endpoint pre/post no-feedback contrast or raw benchmark; ETH data DOI inaccessible. Preserve prior gaps.",
     "F08w M0166: reciprocal pupil/gaze local affine cross-talk: x=(y-aq-e+af)/(1-ab), sharp 16-corner interval when determinant positive throughout rectangular calibration region. Constant coefficients needed for factorial contrasts. 59049 synthetic cases; raw 7722 wrong/57942 calls, nominal one-pass 5886/58374, robust 0/51428, 7621 abstentions. Wyatt residual/hysteresis, Hooge 7/8 comparable at year retest and device dependence, Culemann held-out target median paired offset reduction 50.6% but not independent gaze truth. OSF uzej3 API DNS failure; no held-out human benchmark, no empirical joint cross-talk bounds. Preserve earlier gaps.",
     "F08x M0167: actual public Salari processed participant-paired trial CSV (blob 2acd8d165cb5dd6f03f2020a384cbac66401f74a); 24 participants, 4 complete devices, 288 rows, 12 calibration + 12 held-out participant groups. Third pair prediction mean of first two MAE 0.46423°, last 0.48357°, clipped linear 0.65885°; group conformal max radii 2.10576°, 2.92559°, 5.67235°; holdout coverage 11/12, 12/12, 12/12. Standard exchangeable rank guarantee >=12/13 marginal for fixed predictor, not physical error truth or external validation. Magnitude only, no signed independent reference, no raw waveform benchmark, no learning/control claim. Slippage and missingness device dependent; preserve earlier gaps. Directory listing failed; exact slot checked.",
-    "F08y M0168: independent reference may alter target itself (Frens coil intervention). McCamy n=3 drift speed 1.24 vs 0.56 deg/s despite 95% microsaccade agreement; Kimmel signed pupil-linked slope in one macaque; no human signed waveform dataset or transport budgets. Sharp T0 interval C1 ± E + intersection([-M,M],[g-B,g+B]); exact synthetic grid 12285, zero violations; 104 incompatible cases flagged in separate 247-case check. External signed validation, independent E/M/B, feedback-free learning, equal physical cost open. S1/S4 overlap; preserve prior gaps."
+    "F08y M0168: independent reference may alter target itself (Frens coil intervention). McCamy n=3 drift speed 1.24 vs 0.56 deg/s despite 95% microsaccade agreement; Kimmel signed pupil-linked slope in one macaque; no human signed waveform dataset or transport budgets. Sharp T0 interval C1 ± E + intersection([-M,M],[g-B,g+B]); exact synthetic grid 12285, zero violations; 104 incompatible cases flagged in separate 247-case check. External signed validation, independent E/M/B, feedback-free learning, equal physical cost open. S1/S4 overlap; preserve prior gaps.",
+    "F08z M0169: target-specific optical identifiability. Six new DOI/PMID (5 human papers, 1 macaque paper; independent cohort count null). Ressmeyer 2 macaques/11 sessions paired same-frame DPI vs PCR SNR improvement 87.4% vs 29%; final SNR ratio 1.453. Tabernero n=8 directional lens optical shift 123 vs 255 um; no universal M/B budgets. He tilt/translation ambiguity; Schachar different endpoint/cohort. Illustrative P,D,R rank 3 on 4 states, kernel (1,-1,0,-1), opposite globe signs same outputs. Conditional sharp g=2D-R ± (L+2ED+ER); 5625 exact checks no violation. No physiological fit, independent signed human benchmark, or feedback-free new control. README accessed, no raw data. Preserve all earlier gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1738,20 +1745,25 @@
     "12163522",
     "22912608",
     "26035820",
-    "11856570"
+    "11856570",
+    "37140912",
+    "41581702",
+    "7900293",
+    "20465334",
+    "17215266",
+    "24755771"
   ],
-  "next_question": "Can noncontact pupil-independent optical reference (dual Purkinje or retinal tracking) and paired reference-status data independently estimate the physiology-transport budget M and optical-bias-transport budget B, with held-out signed contrasts and total sensor cost? If unavailable, design an explicitly null-bounded transport benchmark rather than repeating synthetic sweeps.",
+  "next_question": "Can a reference-free learning experiment distinguish target-specific pupil or autonomic modulation from shared arousal using a calibrated target row-space test, and can a public independent signed waveform dataset estimate optical nuisance rank? Prioritize human sham-controlled transfer and explicit target definitions rather than additional synthetic sweeps; keep M/B gap open.",
   "last_delta": {
-    "new_dois": 4,
-    "new_pmids": 4,
-    "new_empirical_studies": 4,
-    "new_human_studies": 3,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_empirical_studies": 6,
+    "new_human_studies": 5,
     "new_animal_studies": 1,
-    "distinct_research_teams": 3,
     "independent_cohort_count": null,
     "new_math_sources": 0,
     "new_datasets": 0,
-    "math": "BKM-M0168",
+    "math": "BKM-M0169",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
