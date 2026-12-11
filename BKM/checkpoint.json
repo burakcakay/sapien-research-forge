@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-165",
-  "last_path": "BKM/runs/20261211T001121Z-BKM-165.json",
-  "last_commit": "2744fa0f87c484771652af7b5c84a4feec1bd535",
+  "last_run": "BKM-166",
+  "last_path": "BKM/runs/20261211T011121Z-BKM-166.json",
+  "last_commit": "ab56a210f04472ed244ed7c79a3ed48f084351f1",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -719,9 +719,15 @@
     "10.1016/j.visres.2010.07.008",
     "10.1016/j.visres.2014.12.018",
     "10.3758/s13428-020-01512-2",
-    "10.3758/s13428-025-02912-y"
+    "10.3758/s13428-025-02912-y",
+    "10.3758/s13428-025-02880-3",
+    "10.3758/s13428-019-01307-0",
+    "10.1016/j.visres.2016.01.009",
+    "10.1371/journal.pone.0111197",
+    "10.1080/01621459.2017.1307116",
+    "10.5061/dryad.3ts56"
   ],
-  "next_frontier": "F08x",
+  "next_frontier": "F08y",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1024,7 +1030,8 @@
     "F08t M0163: state-conditioned spike count sign identification T=O*p/r; exact integer feasible sets and sharp difference bounds; 106952 synthetic latent count pairs, naive 21226 wrong of 102063 directional calls, calibrated certificate 34990 correct of 34990 calls; 311/676 observed pairs certified. VP fixed-cost metric 32768 triangle checks, no violations; count bound holds. Harris state-linked errors; Saccomano 2026 unreviewed awake mice 16 neurons, burst+overlap concentrated misses; Topalovic human device artifacts, only later 2/6 walkers with single units. DANDI/Figshare/OSF DNS; no held-out human truth, no empirical recall bands. Preserve F08b/F08j/F08l and all earlier gaps.",
     "F08u M0164: difference-constraint graph gives sharp target contrast [g-d(i,j)-E,g+d(j,i)+E]; negative cycles invalidate joint calibration. 81 synthetic graphs, 972 pair checks, 410652 latent/contrast comparisons, 0 sharp failures, 0 wrong of 282098 certified directional calls; anchor-only 96624 correct calls, extra calibration costs not measured. Gagl fixed phantom and Brisson device errors; Silva null EEG/pupil relationship, Weijs whole sample r=-.002 vs r=.48 after one exclusion; Imhof no immediate affect effect, downregulation training improvement only. Five new DOI/PMID, cohort overlap possible; no direct LC measurement, no raw or held-out human calibration. Preserve prior open questions.",
     "F08v M0165: standard 2x2x2 factorial contrast cancels lower-order measurement bias but retains 8 times triple interaction; exact synthetic countermodel with identical modalities and zero target. Hooge pupil->gaze contamination, Chen cross-modal diameter vs timing dissociation, Demiral vigilance-dependent coupling and missingness selection. No joint calibrated independent endpoint pre/post no-feedback contrast or raw benchmark; ETH data DOI inaccessible. Preserve prior gaps.",
-    "F08w M0166: reciprocal pupil/gaze local affine cross-talk: x=(y-aq-e+af)/(1-ab), sharp 16-corner interval when determinant positive throughout rectangular calibration region. Constant coefficients needed for factorial contrasts. 59049 synthetic cases; raw 7722 wrong/57942 calls, nominal one-pass 5886/58374, robust 0/51428, 7621 abstentions. Wyatt residual/hysteresis, Hooge 7/8 comparable at year retest and device dependence, Culemann held-out target median paired offset reduction 50.6% but not independent gaze truth. OSF uzej3 API DNS failure; no held-out human benchmark, no empirical joint cross-talk bounds. Preserve earlier gaps."
+    "F08w M0166: reciprocal pupil/gaze local affine cross-talk: x=(y-aq-e+af)/(1-ab), sharp 16-corner interval when determinant positive throughout rectangular calibration region. Constant coefficients needed for factorial contrasts. 59049 synthetic cases; raw 7722 wrong/57942 calls, nominal one-pass 5886/58374, robust 0/51428, 7621 abstentions. Wyatt residual/hysteresis, Hooge 7/8 comparable at year retest and device dependence, Culemann held-out target median paired offset reduction 50.6% but not independent gaze truth. OSF uzej3 API DNS failure; no held-out human benchmark, no empirical joint cross-talk bounds. Preserve earlier gaps.",
+    "F08x M0167: actual public Salari processed participant-paired trial CSV (blob 2acd8d165cb5dd6f03f2020a384cbac66401f74a); 24 participants, 4 complete devices, 288 rows, 12 calibration + 12 held-out participant groups. Third pair prediction mean of first two MAE 0.46423°, last 0.48357°, clipped linear 0.65885°; group conformal max radii 2.10576°, 2.92559°, 5.67235°; holdout coverage 11/12, 12/12, 12/12. Standard exchangeable rank guarantee >=12/13 marginal for fixed predictor, not physical error truth or external validation. Magnitude only, no signed independent reference, no raw waveform benchmark, no learning/control claim. Slippage and missingness device dependent; preserve earlier gaps. Directory listing failed; exact slot checked."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1718,23 +1725,29 @@
     "20638401",
     "25578924",
     "33709298",
-    "41419631"
+    "41419631",
+    "41339990",
+    "31898290",
+    "26940030",
+    "25338168"
   ],
-  "next_question": "Can a calibration with separate hardware geometry and independent physiological reference bound time-varying cross-talk, rather than constant coefficients, while preserving true feedback-free training contrasts? Seek held-out participant data and report cost-adjusted decision coverage; prioritize data that separate sensor geometry from shared arousal.",
+  "next_question": "Can a public dataset with independently measured gaze orientation (e.g. simultaneous scleral/retinal reference) and pupil size preserve signed vector error across time, and validate a participant-level calibration predictor on an external cohort without sacrificing feedback-free learning contrasts? Separate actual fixation error from sensor geometry; quantify joint coverage and measurement cost.",
   "last_delta": {
-    "new_dois": 4,
+    "new_dois": 6,
     "new_pmids": 4,
     "new_empirical_studies": 4,
     "new_human_studies": 4,
     "independent_cohort_count": null,
     "new_animal_studies": 0,
-    "new_math_sources": 0,
-    "new_datasets": 0,
-    "math": "BKM-M0166",
+    "new_math_sources": 1,
+    "new_datasets": 1,
+    "math": "BKM-M0167",
     "computed": true,
     "raw_waveforms": false,
-    "published_summary_reanalysis": true,
-    "held_out_human_benchmark": false
+    "published_summary_reanalysis": false,
+    "held_out_human_benchmark": false,
+    "held_out_participant_proxy_benchmark": true,
+    "processed_trial_metrics": true
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
