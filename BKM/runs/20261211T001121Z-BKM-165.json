@@ -1,0 +1,353 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-165",
+  "scheduled_slot_utc": "2026-12-11T00:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-164",
+    "path": "BKM/runs/20261210T231121Z-BKM-164.json",
+    "commit": "7c35c49aa16d97bc70b47654cf51925435681d0f",
+    "checkpoint_blob": "76d02038dee0ec74c47acce4840ed7022d50cc53",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F08w",
+  "source_ledger": [
+    {
+      "title": "The human pupil and the use of video-based eyetrackers",
+      "author": "Wyatt",
+      "date": "2010-07-16",
+      "doi": "10.1016/j.visres.2010.07.008",
+      "pmid": "20638401",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2948855/",
+      "access": "indexed full text",
+      "type": "within-subject measurement experiment",
+      "species": "human",
+      "n": 7,
+      "control": "known fixation targets; calibration on one trial and correction on another",
+      "measurement": "apparent gaze displacement and correction of SD",
+      "unit": "degree; percent",
+      "effect": {
+        "mean_horizontal": 0.81,
+        "mean_vertical": 0.54,
+        "max_horizontal": 1.22,
+        "mean_sd_reduction_pct": 39,
+        "sd_reduction_range_pct": [
+          25,
+          55
+        ],
+        "residual_sd_deg": 0.18
+      },
+      "uncertainty": null,
+      "confounders": [
+        "eyelid occlusion in two participants",
+        "fixation not verified by independent modality",
+        "hysteresis",
+        "small sample"
+      ]
+    },
+    {
+      "title": "Pupil size dynamics during fixation impact the accuracy and precision of video-based gaze estimation",
+      "author": "Choe et al.",
+      "date": "2015-01-09",
+      "doi": "10.1016/j.visres.2014.12.018",
+      "pmid": "25578924",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25578924/",
+      "access": "abstract only",
+      "type": "within-subject human measurement experiment",
+      "species": "human",
+      "n": 23,
+      "control": "fixation tasks; ellipse and centroid methods; pupil regression",
+      "measurement": "gaze discrimination after correction",
+      "unit": "degree",
+      "effect": {
+        "distinguishable_position_difference": 0.1
+      },
+      "uncertainty": null,
+      "confounders": [
+        "actual eye orientation not independently verified in accessed abstract",
+        "arousal and task demand",
+        "regression may remove real covariance"
+      ]
+    },
+    {
+      "title": "The pupil-size artefact (PSA) across time, viewing direction, and different eye trackers",
+      "author": "Hooge et al.",
+      "date": "2021-03-11",
+      "doi": "10.3758/s13428-020-01512-2",
+      "pmid": "33709298",
+      "url": "https://link.springer.com/article/10.3758/s13428-020-01512-2",
+      "access": "publisher full text",
+      "type": "multiple repeated measurement subexperiments",
+      "species": "human",
+      "n": null,
+      "subsample_n": {
+        "year_retest": 8,
+        "device_comparison": 4,
+        "viewing_direction": 4
+      },
+      "control": "within-subject camera orientation, tracker and target changes",
+      "measurement": "gaze artifact slope at zero viewing angle; long-term stability",
+      "unit": "degree/mm",
+      "effect": {
+        "slope_range_at_zero": [
+          -0.674,
+          -0.055
+        ],
+        "comparable_year_retest": 7,
+        "year_retest_total": 8
+      },
+      "uncertainty": null,
+      "confounders": [
+        "one retest exception",
+        "authors among participants",
+        "device geometry and illumination change together",
+        "prior 2019 cohort reused",
+        "no independent true gaze reference"
+      ]
+    },
+    {
+      "title": "The impact of the pupil size artifact on pupil-based eye-tracking data in reading tasks: Assessment and compensation",
+      "author": "Culemann et al.",
+      "date": "2025-12-19",
+      "issue_year": 2026,
+      "doi": "10.3758/s13428-025-02912-y",
+      "pmid": "41419631",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12717228/",
+      "access": "PMC full text",
+      "type": "within-subject calibration and reading study, randomized chapter-luminance assignment",
+      "species": "human",
+      "n": 33,
+      "control": "separate calibration and validation target positions; standard line assignment comparator",
+      "measurement": "absolute gaze offset and pupil-related gaze dispersion",
+      "unit": "degree; degree squared; percent",
+      "effect": {
+        "median_offset_before": 0.78,
+        "median_offset_after": 0.37,
+        "median_paired_reduction_pct": 50.6,
+        "median_dispersion_reduction_pct": 63,
+        "estimated_vertical_shift_bright": 0.24,
+        "estimated_vertical_shift_dark": 1.03
+      },
+      "uncertainty": {
+        "offset_before_IQR": [
+          0.55,
+          1.06
+        ],
+        "offset_after_IQR": [
+          0.27,
+          0.5
+        ],
+        "paired_reduction_IQR_pct": [
+          32.3,
+          65.5
+        ],
+        "dispersion_reduction_IQR_pct": [
+          43.7,
+          74.7
+        ]
+      },
+      "confounders": [
+        "known target is not independently measured true gaze",
+        "within-subject held-out positions not held-out subjects",
+        "reading shift is model estimate",
+        "both eyes repeated",
+        "student-heavy sample"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 4,
+    "unique_pmids": 4,
+    "distinct_human_papers": 4,
+    "independent_cohort_count": null,
+    "previously_indexed_context": {
+      "doi": "10.3758/s13428-015-0588-x",
+      "pmid": "25953668",
+      "url": "https://www.alexpetrov.com/pub/brm16/",
+      "finding": "fixed-size artificial eye shows gaze-dependent pupil measurement; not counted again"
+    },
+    "summary_reanalysis": {
+      "culemann_ratio_of_medians_reduction": 0.5256410256410257,
+      "reported_median_individual_reduction": 0.506,
+      "warning": "ratio of medians and median of paired reductions are different estimands",
+      "estimated_dark_bright_vertical_shift_ratio": 4.291666666666667,
+      "hooge_comparable_retest_fraction": 0.875
+    }
+  },
+  "data_access": {
+    "osf": "https://osf.io/uzej3",
+    "availability": "paper reports aggregates, code and one consenting person's raw gaze data; whole cohort raw data not public",
+    "web_access": "failed",
+    "api_attempt": "https://api.osf.io/v2/nodes/uzej3/files/ DNS temporary resolution failure",
+    "raw_benchmark": false,
+    "held_out_human_benchmark": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u_intent",
+      "v_feedback",
+      "w_arousal_luminance_geometry",
+      "x_true_pupil",
+      "z_true_gaze",
+      "y_measured_pupil",
+      "q_measured_gaze"
+    ],
+    "edges": [
+      {
+        "from": "x_true_pupil",
+        "to": "y_measured_pupil",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "z_true_gaze",
+        "to": "q_measured_gaze",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "x_true_pupil",
+        "to": "q_measured_gaze",
+        "sign": "context dependent",
+        "evidence": [
+          "Wyatt",
+          "Choe",
+          "Hooge",
+          "Culemann"
+        ],
+        "conditions": "camera geometry and individual pupil decentration"
+      },
+      {
+        "from": "z_true_gaze",
+        "to": "y_measured_pupil",
+        "sign": "context dependent",
+        "evidence": [
+          "Hayes/Petrov previously indexed"
+        ],
+        "conditions": "foreshortening"
+      },
+      {
+        "from": "u_intent",
+        "to": "x_true_pupil",
+        "sign": "unknown",
+        "evidence": "hypothesis not tested in this round"
+      },
+      {
+        "from": "w_arousal_luminance_geometry",
+        "to": "x_true_pupil",
+        "sign": "context dependent",
+        "evidence": "physiological confound"
+      },
+      {
+        "from": "y_measured_pupil",
+        "to": "v_feedback",
+        "sign": "design dependent",
+        "evidence": "proposed architecture"
+      }
+    ]
+  },
+  "model": {
+    "state": "X=(x,z), standardized local contrasts",
+    "dynamics": "dX/dt=F(X,u,v,w;theta), F unspecified and not fitted",
+    "measurement": "Y=H(X)+epsilon; y=x+a*z+e, q=z+b*x+f",
+    "parameters": "a,b local cross-talk coefficients; e,f aggregate contrast noise; scaled dimensionless coordinates; no empirical joint estimates"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0166",
+    "status": "conditional algebra and standard linear-fractional optimization; no universal novelty claim",
+    "assumptions": [
+      "same local linear calibration over all cells of target contrast",
+      "a,b in independent known closed intervals",
+      "e,f bounded in closed intervals for aggregate contrast",
+      "1-a*b strictly positive throughout box"
+    ],
+    "derivation": [
+      "one-pass correction y-a*q=(1-a*b)*x+e-a*f; noiseless exact coefficient preserves direction for positive determinant but attenuates or amplifies amplitude",
+      "x=(y-a*q-e+a*f)/(1-a*b)",
+      "fixing other variables, expression is affine in e,f and linear-fractional in a or b; derivative sign is constant along each coordinate when denominator positive; extrema attained at vertices by successive endpoint substitution",
+      "16 vertex evaluations give sharp feasible min/max with unconstrained z; reject directional claim if interval includes zero",
+      "same formula applies to linear group*time*direction contrast if coefficients constant; if coefficients vary, use per-cell bounds and sum signed intervals or model variation"
+    ],
+    "counterexample": {
+      "observations": {
+        "y": 0.1,
+        "q": 1
+      },
+      "A": {
+        "a": 0,
+        "b": 0,
+        "x": 0.1,
+        "z": 1
+      },
+      "B": {
+        "a": 0.2,
+        "b": 0,
+        "x": -0.1,
+        "z": 1
+      },
+      "conclusion": "positive observed y may represent either sign when cross-talk unknown; exact inverse does not identify unknown coefficients"
+    },
+    "singularity": "a*b=1 gives indistinguishable latent combinations; near singularity amplifies error; no certificate across determinant zero from formula",
+    "calibration_plan": "independent physical target variation (phantom) for gaze-to-pupil and independent non-pupil gaze reference for pupil-to-gaze; hold out subjects/session and all feedback-free factorial cells; compare calibrated operator with raw and one-pass at matched measurement budget",
+    "falsification": "independent reference contrast outside predicted interval under valid measurement scale and simultaneous calibration bounds falsifies calibration/model assumptions; assess residual dependence on gaze, pupil, task, direction, session and modality",
+    "computed": {
+      "language": "JavaScript",
+      "code": "function audit(){\n const grid=(l,h,n)=>Array.from({length:n},(_,i)=>l+(h-l)*i/(n-1));\n let total=0,naiveWrong=0,cert=0,certWrong=0,viol=0,uncert=0,naiveCalls=0,onePassWrong=0,onePassCalls=0,maxInverseError=0;\n for(const ac of [-.4,0,.4])for(const bc of [-.4,0,.4]){\n  const as=grid(ac-.1,ac+.1,3),bs=grid(bc-.1,bc+.1,3);\n  for(const a of as)for(const b of bs)for(const x of grid(-1,1,9))for(const z of grid(-1,1,9))for(const e of [-.05,0,.05])for(const f of [-.05,0,.05]){\n   const y=x+a*z+e,q=z+b*x+f;\n   const corners=[];for(const aa of [as[0],as[2]])for(const bb of [bs[0],bs[2]])for(const ee of [-.05,.05])for(const ff of [-.05,.05])corners.push((y-aa*q-ee+aa*ff)/(1-aa*bb));\n   const L=Math.min(...corners),U=Math.max(...corners); const sign=t=>t>1e-10?1:t< -1e-10?-1:0;\n   total++;if(x<L-1e-10||x>U+1e-10)viol++;\n   const s=sign(y),s1=sign(y-ac*q),sx=sign(x),sc=L>1e-10?1:U< -1e-10?-1:0;\n   if(s){naiveCalls++;if(s!==sx)naiveWrong++}if(s1){onePassCalls++;if(s1!==sx)onePassWrong++}\n   if(sc){cert++;if(sc!==sx)certWrong++}else uncert++;\n   maxInverseError=Math.max(maxInverseError,Math.abs((y-a*q-e+a*f)/(1-a*b)-x));\n  }\n }\n return {total,naiveCalls,naiveWrong,onePassCalls,onePassWrong,cert,certWrong,uncert,viol,maxInverseError};\n}",
+      "results": {
+        "total": 59049,
+        "naiveCalls": 57942,
+        "naiveWrong": 7722,
+        "onePassCalls": 58374,
+        "onePassWrong": 5886,
+        "cert": 51428,
+        "certWrong": 0,
+        "uncert": 7621,
+        "viol": 0,
+        "maxInverseError": 2.220446049250313e-16
+      },
+      "summary_calculations": "1-0.37/0.78, 1.03/0.24, 7/8",
+      "tolerance": 1e-10,
+      "limitations": "synthetic exhaustive finite grid; errors and parameter bounds assumed, no biological performance or equal-resource superiority; raw and nominal methods do not abstain by calibrated bounds"
+    }
+  },
+  "control_axes": {
+    "observability": "partial, measurement evidence",
+    "modulation": "pupil reflex and task-associated changes; not new voluntary access",
+    "causal_effect": "measurement geometry manipulation supports artifacts; no new learning causality",
+    "selective_control": "not established",
+    "bidirectional": "not established",
+    "retention_without_feedback": "not assessed; artifact stability is not learning retention",
+    "generalization": "within-person new target positions only; device and person variation"
+  },
+  "red_team": [
+    "no jointly independent calibrated x,z reference",
+    "cross-talk can be nonlinear, hysteretic and state-dependent",
+    "fixed coefficients across factorial cells unverified",
+    "intervals require simultaneous coverage not just marginal confidence",
+    "common arousal and real gaze changes can induce correlation",
+    "small samples, overlapping Hooge cohorts, publication bias unquantified",
+    "two eyes are not independent samples",
+    "no human raw data benchmark or resource-cost comparison",
+    "no intervention or self-experiment instructions"
+  ],
+  "negative_null_findings": [
+    "Hooge 1/8 year retest changed markedly; direction dependence opposite to a prior optical prediction",
+    "Wyatt residual SD remains and hysteresis correction modest",
+    "Culemann residual target offset median 0.37 degree; independent true gaze unmeasured",
+    "no new selective or persistent access"
+  ],
+  "next_frontier": "F08x",
+  "next_question": "Can a calibration with separate hardware geometry and independent physiological reference bound time-varying cross-talk, rather than constant coefficients, while preserving true feedback-free training contrasts? Seek held-out participant data and report cost-adjusted decision coverage; prioritize data that separate sensor geometry from shared arousal.",
+  "decisions": [
+    "chose dimensionless local affine contrast model and synthetic grid",
+    "used 2025 online date and 2026 issue for Culemann",
+    "did not duplicate Hayes/Petrov",
+    "directory listing failed; exact slot path and unchanged checkpoint checked"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main_untouched": true
+  }
+}
