@@ -1,0 +1,33 @@
+{
+  "checkpoint": "NX01-P3-QARY-PATH-DAG-20261211",
+  "parent": "aef9dbda610e95d69c0757528cc0e19dc1c0cdfa",
+  "status": "ANALYTIC_PROOF_CANDIDATE + FINITE PASS",
+  "theorem": "P(q,d)=q+(d-1)q^2+(q-1)q^(2d-1); D(q,d)=(d-1)(q^2+q^4)+2q^2+1",
+  "finite_profiles": 9,
+  "alphabet_sizes": [
+    2,
+    3,
+    4
+  ],
+  "depths": [
+    2,
+    3,
+    4
+  ],
+  "max_wrong_trajectories_enumerated": 49152,
+  "binary_d8_control": {
+    "path_clauses": 32798,
+    "dag_clauses": 149
+  },
+  "solver": "none",
+  "formal_checker": "none",
+  "novelty_priority_claim": false,
+  "limitations": [
+    "No external LRAT replay",
+    "No formal proof",
+    "No optimized bounded-synthesis baseline",
+    "No runtime/RAM/energy benchmark",
+    "Q-LANG G0 OPEN; G1 LOCKED"
+  ],
+  "next": "Independent serialized source-to-CNF binding and external LRAT replay; equal-assurance optimized baseline"
+}
