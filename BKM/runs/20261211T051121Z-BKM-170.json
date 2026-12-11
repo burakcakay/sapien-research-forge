@@ -1,0 +1,407 @@
+{
+  "schema": "bkm.run.v1",
+  "run_id": "BKM-170",
+  "timestamp_utc": "2026-12-11T05:11:21Z",
+  "scheduled_slot_utc": "2026-12-11T05:11:21Z",
+  "branch": "bkm-research-20261204",
+  "research_question": "F09a: Within-person, randomized, feedback-free command contrasts; can apparent control-rank gain be separated from nuisance/common-mode effects, and does it transfer across tasks?",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous_checkpoint": {
+    "last_run": "BKM-169",
+    "last_path": "BKM/runs/20261211T041121Z-BKM-169.json",
+    "previous_question": "Can repeated randomized feedback-free target commands within each participant, with separately calibrated arousal/EMG/respiratory nuisance directions and an active sham plus passive comparator, establish a within-person rank increase and equivalence-bounded off-target effects?"
+  },
+  "search_method": {
+    "platforms_accessed": [
+      "PubMed",
+      "PMC",
+      "publisher full text (Frontiers)",
+      "publisher abstract (Wiley)",
+      "PubMed-indexed IEEE article"
+    ],
+    "not_accessed": [
+      "ClinicalTrials.gov record-level verification",
+      "OSF raw-data APIs",
+      "independent subject-level raw waveform repositories"
+    ],
+    "deduplication": "DOI and PMID compared against checkpoint seen_dois and seen_pmids; publisher/PMC mirrors counted once.",
+    "result": "4 new unique DOI/PMID pairs. All are human studies. At least one study provides a task-transfer negative boundary. Full-text access varies by source."
+  },
+  "source_ledger": [
+    {
+      "id": "BKM-E0171",
+      "citation": "Li et al., IEEE Transactions on Biomedical Engineering, 2026",
+      "date": "2026-06-16",
+      "doi": "10.1109/TBME.2026.3704419",
+      "pmid": "42301851",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42301851/",
+      "study_type": "randomized_four_arm_human_training_study",
+      "population": "human",
+      "n_total": 40,
+      "groups": [
+        {
+          "name": "10-frequency NFT",
+          "n": null
+        },
+        {
+          "name": "5-frequency NFT plus transfer",
+          "n": null
+        },
+        {
+          "name": "placebo",
+          "n": null
+        },
+        {
+          "name": "blank control",
+          "n": null
+        }
+      ],
+      "comparator": "three parallel comparison groups",
+      "measures": [
+        "SSVEP classification accuracy",
+        "SSVEP power",
+        "inter-trial phase coherence",
+        "activated cortical area"
+      ],
+      "units": {
+        "classification_accuracy": "proportion/percent; exact unit not given in accessible abstract",
+        "SSVEP_power": null,
+        "ITPC": null,
+        "activated_area": null
+      },
+      "effects": "Both NFT groups improved online SSVEP classification; changes generalized to untrained adjacent-frequency transfer tasks.",
+      "effect_size": null,
+      "uncertainty": null,
+      "full_text_status": "abstract_only",
+      "confounders": [
+        "Exact per-arm n unavailable in accessible abstract",
+        "Transfer is adjacent-frequency within the same SSVEP family, not transfer to unrelated physiology",
+        "Exact classification effect sizes unavailable"
+      ],
+      "interpretation": "Supports local task-family transfer, not broad physiological access."
+    },
+    {
+      "id": "BKM-E0172",
+      "citation": "Bazanova et al., International Journal of Psychophysiology, 2026",
+      "date": "2026-01-30",
+      "doi": "10.1016/j.ijpsycho.2026.113337",
+      "pmid": "41621596",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41621596/",
+      "study_type": "randomized_placebo_controlled_within_subject_crossover",
+      "population": "human",
+      "n_total": 22,
+      "comparator": "within-subject baseline, pure-tone, binaural-beat, NFT-only and combined conditions",
+      "measures": [
+        "Global Vigor",
+        "Self-Regulation Learning Ability Index",
+        "individual alpha peak frequency",
+        "alpha-2 power",
+        "frontal integrated EMG"
+      ],
+      "units": {
+        "GV": null,
+        "SLAI": null,
+        "iAPF": "Hz",
+        "alpha2_power": null,
+        "IEMG": null
+      },
+      "effects": "NFT and binaural beat stimulation separately improved selected outcomes versus baseline (p<=0.025); combining BBS with NFT reduced SLAI, iAPF and alpha power versus NFT alone (p<0.007); vigor unchanged.",
+      "effect_size": null,
+      "uncertainty": null,
+      "full_text_status": "abstract_only",
+      "confounders": [
+        "Small n=22",
+        "Multiple conditions and outcomes",
+        "Combined stimulation changes auditory context and arousal",
+        "No reported durable feedback-free transfer in accessible abstract"
+      ],
+      "interpretation": "Concurrent inputs can interfere rather than add; feedback and external stimulation are not guaranteed to be independent control channels."
+    },
+    {
+      "id": "BKM-E0173",
+      "citation": "Hsu et al., Applied Psychophysiology and Biofeedback, 2026",
+      "date": "2026-05-04",
+      "doi": "10.1007/s10484-026-09788-4",
+      "pmid": "42080970",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42080970/",
+      "study_type": "randomized_controlled_human_trial",
+      "population": "human",
+      "n_total": 64,
+      "groups": [
+        {
+          "name": "HRV biofeedback",
+          "n": 32
+        },
+        {
+          "name": "control",
+          "n": 32
+        }
+      ],
+      "comparator": "parallel control group; six-session intervention",
+      "measures": [
+        "heart rate",
+        "respiratory rate",
+        "cardiac parasympathetic activity",
+        "cardiac sympathetic activity",
+        "theory-of-mind performance",
+        "executive function"
+      ],
+      "units": {
+        "heart_rate": "beats/min",
+        "respiratory_rate": "breaths/min",
+        "cardiac_autonomic_activity": null,
+        "ToM": "task score",
+        "executive_function": "task score"
+      },
+      "effects": "HRVB group showed reductions in heart rate, respiratory rate and perceived stress and increased parasympathetic/decreased sympathetic indices versus control; group-by-time differences in selected ToM and executive outcomes; exploratory mediation attributed part of ToM change to autonomic indices.",
+      "effect_size": null,
+      "uncertainty": null,
+      "full_text_status": "abstract_only",
+      "confounders": [
+        "Mediation is exploratory and does not by itself prove causal pathway",
+        "Paced breathing changes several coupled variables",
+        "Population selected for high perceived stress",
+        "Effect sizes and confidence intervals unavailable in accessible abstract"
+      ],
+      "interpretation": "Autonomic modulation can covary with cognitive-social outcomes, but respiratory and arousal pathways remain plausible common causes."
+    },
+    {
+      "id": "BKM-E0174",
+      "citation": "Zeng et al., Neurophotonics, 2025",
+      "date": "2025-12-03",
+      "doi": "10.1117/1.NPh.12.4.045009",
+      "pmid": "41347227",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12673338/",
+      "study_type": "randomized_double_blind_between_group_human_trial",
+      "population": "human",
+      "n_total": 45,
+      "groups": [
+        {
+          "name": "individualized decoded neurofeedback",
+          "n": 20
+        },
+        {
+          "name": "sham",
+          "n": 25
+        }
+      ],
+      "comparator": "sham decoder with reduced training data; pre/post/one-week follow-up",
+      "measures": [
+        "Stroop reaction-time effect",
+        "fNIRS oxy/deoxyhemoglobin response",
+        "multivariate classification accuracy"
+      ],
+      "units": {
+        "Stroop_effect": "ms",
+        "fNIRS": "hemoglobin concentration change; exact unit unavailable in abstract",
+        "classification_accuracy": "proportion"
+      },
+      "effects": "Stroop RT effect differed between groups post-test (t=3.056,p=.004) and one-week follow-up (t=2.180,p=.035); classifier accuracy difference t=2.370,p=.024; classifier accuracy correlated with RT-effect change r=-0.36,p=.015. No significant between-group difference in feedback scores. No transfer to Stop-Signal Task.",
+      "effect_size": {
+        "partial_eta_squared": 0.127,
+        "correlation_r": -0.36
+      },
+      "uncertainty": null,
+      "full_text_status": "full_text_accessed",
+      "confounders": [
+        "Sham decoder had intentionally smaller training sample and lower classifier performance",
+        "Task-specific decoder and task outcome",
+        "No independent external replication",
+        "Multiple time windows/outcomes; report exact correction status with caution"
+      ],
+      "interpretation": "Within-task benefit can persist one week while failing to generalize to a different inhibitory-control task."
+    }
+  ],
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "randomized_intent_command",
+        "description": "Within-person command condition, independently randomized."
+      },
+      {
+        "id": "v",
+        "type": "contingent_feedback",
+        "description": "Neural/physiological feedback during acquisition only."
+      },
+      {
+        "id": "z",
+        "type": "measured_nuisance",
+        "description": "Respiration, EMG, movement, arousal proxies, expectancy."
+      },
+      {
+        "id": "x",
+        "type": "latent_physiological_state",
+        "description": "Target and off-target physiological state vector."
+      },
+      {
+        "id": "y",
+        "type": "measured_output",
+        "description": "EEG/fNIRS/HRV/behavioral observations."
+      },
+      {
+        "id": "m",
+        "type": "learned_policy",
+        "description": "Strategy/policy acquired during feedback training."
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context-dependent",
+        "evidence": [
+          "BKM-E0171",
+          "BKM-E0174"
+        ],
+        "conditions": "Randomized within-person command; target-specific response must exceed nuisance uncertainty."
+      },
+      {
+        "from": "v",
+        "to": "m",
+        "sign": "positive possible",
+        "evidence": [
+          "BKM-E0171",
+          "BKM-E0174"
+        ],
+        "conditions": "Contingency and task-family overlap matter."
+      },
+      {
+        "from": "m",
+        "to": "x",
+        "sign": "positive conditional",
+        "evidence": [
+          "BKM-E0171",
+          "BKM-E0174"
+        ],
+        "conditions": "Feedback-free transfer observed only within bounded task family or motor-state context."
+      },
+      {
+        "from": "z",
+        "to": "y",
+        "sign": "positive or negative",
+        "evidence": [
+          "BKM-E0172",
+          "BKM-E0173"
+        ],
+        "conditions": "Respiration, movement, and arousal affect observed neural/autonomic measures."
+      },
+      {
+        "from": "z",
+        "to": "x",
+        "sign": "possible",
+        "evidence": [
+          "BKM-E0173"
+        ],
+        "conditions": "Paced respiration may alter actual autonomic state as well as measurement."
+      },
+      {
+        "from": "u",
+        "to": "z",
+        "sign": "possible",
+        "evidence": [
+          "BKM-E0172",
+          "BKM-E0173"
+        ],
+        "conditions": "Intentional strategies can co-modulate effort, breathing, and muscle activity."
+      }
+    ]
+  },
+  "mathematical_synthesis": {
+    "measurement": "y_i(t) = H_i(x_i(t)) + D_i z_i(t) + epsilon_i(t)",
+    "dynamics": "dx_i/dt = F_i(x_i,u_i,v_i,w_i;theta_i)",
+    "variables": {
+      "u": "randomized command vector",
+      "v": "external feedback (training only)",
+      "w": "uncontrolled disturbances",
+      "z": "measured nuisance vector"
+    },
+    "proposed_identification_model": "Y_i = B_i U_i + G_i Z_i + E_i; estimate B_i only when randomized U has full column rank after projection away from Z.",
+    "derivation": [
+      "Let M_Z = I - Z(Z'Z)^(-1)Z' be the nuisance-residualizing projection (or its regularized/predeclared equivalent).",
+      "If U_perp = M_Z U has full column rank, the conditional linear command-response estimate is B_hat = (U_perp' U_perp)^(-1) U_perp' M_Z Y.",
+      "A second control direction is supported only if the lower confidence bound for sigma_2(B_hat) exceeds the independently calibrated total spectral error bound.",
+      "Selective control additionally requires prespecified off-target response intervals to lie wholly inside equivalence bounds; a nonsignificant off-target p-value is not sufficient.",
+      "Training-induced rank gain requires the feedback-free post-training lower bound to exceed the feedback-free pre-training upper bound under the same command, measurement, nuisance and cost protocol."
+    ],
+    "assumptions": [
+      "Within-person command order is randomized and balanced",
+      "U_perp has full column rank",
+      "Nuisance channels are measured without unbounded differential error",
+      "Measurement map is locally stable across pre/post sessions",
+      "The linear approximation is adequate over the tested operating region",
+      "No unmodeled command-dependent nuisance remains"
+    ],
+    "falsification": [
+      "If command rank collapses after nuisance projection, the independent-control claim is not identifiable",
+      "If sigma_2 lower bound does not exceed error bound, do not claim a second control dimension",
+      "If off-target equivalence intervals cross the prespecified margin, selective control is not established",
+      "If feedback-free post-training rank does not exceed pre-training uncertainty, no rank-gain claim"
+    ],
+    "limitations": [
+      "This is a proposed identification protocol, not an established theorem about physiology",
+      "Linear local model only; nonlinear, delayed and history-dependent dynamics may violate it",
+      "Nuisance adjustment can remove real mediated effects if the causal estimand is total rather than direct effect",
+      "Rank gain does not establish arbitrary access, whole-organ control or neurochemical selectivity"
+    ]
+  },
+  "assessments": {
+    "measurement": "SUPPORTED for listed signals; observability of latent physiological state remains partial",
+    "modulation": "SUPPORTED in bounded EEG/SSVEP/fNIRS/autonomic task contexts",
+    "causal_effect": "PARTIAL; randomized feedback contrasts support some task-specific effects, mediation remains exploratory",
+    "selective_control": "NOT_ESTABLISHED",
+    "bidirectional_control": "NOT_ESTABLISHED as a robust population-level capability; asymmetric and strategy-dependent individual results remain",
+    "feedback_free_retention": "PARTIAL; bounded task-family transfer and one-week retention evidence, not broad state-space retention",
+    "generalization": "TASK_FAMILY_DEPENDENT; no inference to unrelated physiology"
+  },
+  "red_team": [
+    "Common arousal, breathing and muscle activity can be causes of both command strategy and measured signal.",
+    "fNIRS hemodynamics and HRV are indirect proxies; neither is a direct readout of a unique neural or autonomic control variable.",
+    "The 2025 DecNef sham decoder used less training data, potentially making feedback quality unequal.",
+    "The 2026 HRVB mediation is exploratory; post-randomization mediation assumptions may be violated.",
+    "The SSVEP transfer result concerns adjacent frequencies sharing a stimulus-locked impulse response, not broad transfer.",
+    "Small crossover samples and multiple outcomes raise uncertainty and multiplicity concerns.",
+    "A null behavioral result does not prove absence of latent neural modulation; conversely neural target engagement does not prove useful behavioral control."
+  ],
+  "negative_and_null_findings": [
+    {
+      "study": "BKM-E0174",
+      "finding": "No transfer to Stop-Signal Task despite Stroop improvement; no between-group difference in feedback scores."
+    },
+    {
+      "study": "BKM-E0172",
+      "finding": "Combining BBS with NFT worsened selected neurophysiological/learning indices versus NFT alone."
+    },
+    {
+      "study": "BKM-E0173",
+      "finding": "The accessible abstract does not establish broad autonomic control independent of respiration; exact confidence intervals unavailable."
+    }
+  ],
+  "computation": {
+    "performed": false,
+    "reason": "No numerical reanalysis or simulation was run; equations are an analytic derivation and preregistration-style estimator specification."
+  },
+  "delta": {
+    "new_unique_dois": 4,
+    "new_unique_pmids": 4,
+    "new_human_studies": 4,
+    "new_animal_studies": 0,
+    "independent_cohort_count": null,
+    "new_finding": "Task-family transfer is plausible, but cross-task transfer can fail; autonomic/psychological gains may dissociate from measured autonomic change.",
+    "mathematical_item": "BKM-M0171",
+    "status": "candidate identification protocol; not empirical validation"
+  },
+  "next_frontier": {
+    "id": "F09b",
+    "question": "Can a pre-registered, within-person randomized multi-command study estimate a feedback-free post-training control matrix whose second singular-value lower bound exceeds independently measured nuisance/error bounds, while all off-target outputs satisfy equivalence margins and the effect replicates at delayed follow-up?",
+    "priorities": [
+      "public subject-level EEG/fNIRS/HRV trial data",
+      "independent respiration/EMG and expectancy measurements",
+      "active sham plus passive comparator",
+      "predeclared task-family versus cross-family transfer",
+      "delayed feedback-free follow-up",
+      "equivalence testing for off-target outputs"
+    ]
+  },
+  "safety": "No self-experiment instructions. Any clinical or autonomic intervention requires qualified supervision."
+}
