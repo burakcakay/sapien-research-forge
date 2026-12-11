@@ -72,3 +72,8 @@ node sapien-research-forge/scripts/check_nx01_qary_path_dag.js
 This generalizes a binary parity example to a (q)-ary modular-sum residual family. It does not establish that all layered source DAGs admit small DAG encodings, nor that DAG encoding is faster than an optimized bounded-synthesis engine. The encoding's soundness relies on the source-to-residual-DAG binding and the may-reach induction; this small script checks counts, not a general CNF proof checker. No external LRAT replay, formal proof, production integration, peak RAM, energy, or optimized competing baseline was measured.
 
 **NEXT:** independently reconstruct the layered source DAG and the ordered CNF clause index from a serialized source, then replay a real external LRAT proof for both SAT/UNSAT cases. Only after that compare against a compact, optimized bounded-synthesis baseline under equal certificate obligations. Q-LANG G0 remains OPEN; G1 LOCKED; NX-01 PARTIAL.
+
+
+## Literature positioning
+
+This result is a scoped encoding-count derivation, not a new synthesis paradigm. It sits within established bounded-synthesis encodings (Finkbeiner and Schewe, 2013, [DOI 10.1007/s10009-012-0228-z](https://doi.org/10.1007/s10009-012-0228-z)) and SAT-based exact minimization of incompletely specified Mealy machines (Abel and Reineke, 2015, [DOI 10.1109/ICCAD.2015.7372555](https://doi.org/10.1109/ICCAD.2015.7372555)). The proposed next BDD baseline is motivated by Bryant's ROBDD manipulation framework (1986, [DOI 10.1109/TC.1986.1676819](https://doi.org/10.1109/TC.1986.1676819)), whose worst-case exponential representation bound prevents assuming universal compactness. The present exact formulas concern this pair of encodings and this residual family only.
