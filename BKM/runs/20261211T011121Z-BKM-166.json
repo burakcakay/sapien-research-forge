@@ -1,0 +1,545 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-166",
+  "scheduled_slot_utc": "2026-12-11T01:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "last_run": "BKM-165",
+    "last_path": "BKM/runs/20261211T001121Z-BKM-165.json",
+    "last_commit": "2744fa0f87c484771652af7b5c84a4feec1bd535",
+    "checkpoint_blob": "ae48477b73126d1f9f69cb06ba3d21ac420ef7e0"
+  },
+  "frontier": "F08x",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "doi": "10.3758/s13428-025-02880-3",
+      "pmid": "41339990",
+      "date": "2025-12-03",
+      "citation": "Salari et al., Behavior Research Methods 58, 17 (2026)",
+      "url": "https://link.springer.com/article/10.3758/s13428-025-02880-3",
+      "access": "full_text_methods_results_and_public_processed_metrics",
+      "type": "within-subject controlled device comparison",
+      "species": "human",
+      "n": 24,
+      "control": "bright vs dark fixed target; EyeLink comparator not independent physical truth; Tobii only six",
+      "measurement": "apparent gaze shift; pupil diameter; accuracy; precision; data loss",
+      "units": "degrees; mm; percent",
+      "effect": {
+        "mean_shift_neon_deg": 0.94,
+        "mean_shift_core_deg": 3.46,
+        "mean_pupil_bright_mm": 2.88,
+        "mean_pupil_dark_mm": 5.05
+      },
+      "uncertainty": null,
+      "confounders": [
+        "bright-only calibration",
+        "fixed instructed target not actual globe orientation",
+        "device algorithms",
+        "two luminance states",
+        "selection and filtering",
+        "commercial conflicts disclosed"
+      ],
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "id": "S2",
+      "doi": "10.3758/s13428-019-01307-0",
+      "pmid": "31898290",
+      "date": "2020-01-02",
+      "citation": "Niehorster et al., Behavior Research Methods 52, 1140–1160",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7280360/",
+      "access": "full_text_methods_results",
+      "type": "within-subject controlled device comparison",
+      "species": "human",
+      "n": 9,
+      "control": "no movement baseline; four devices; two repetitions",
+      "measurement": "median gaze deviation and missing samples",
+      "units": "degrees; percent",
+      "effect": {
+        "facial_movement_increase_deg_affected_devices": [
+          0.8,
+          3.1
+        ],
+        "large_slip_increase_deg": [
+          5.9,
+          25
+        ],
+        "robust_device_large_slip_upper_deg": 0.8,
+        "pupil_labs_baseline_loss_percent": 3,
+        "large_slip_loss_percent": [
+          25,
+          47
+        ]
+      },
+      "uncertainty": "figure 95% CIs reported; numerical endpoints not extracted",
+      "confounders": [
+        "instructed gaze not independent ground truth",
+        "small sample",
+        "fixed condition order",
+        "device-specific confidence thresholds",
+        "missing not at random"
+      ],
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "id": "S3",
+      "doi": "10.1016/j.visres.2016.01.009",
+      "pmid": "26940030",
+      "date": "2016-03-03",
+      "citation": "Nyström, Hooge & Andersson, Vision Research 121, 95–103",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26940030/",
+      "access": "abstract_only",
+      "type": "within-subject optical saccade experiment",
+      "species": "human",
+      "n": 5,
+      "control": "four healthy plus one aphakic participant; pupil vs corneal reflection signal across luminance",
+      "measurement": "saccade peak velocity change",
+      "units": "relative percent",
+      "effect": {
+        "peak_velocity_change_more_than_percent": 30,
+        "corneal_reflection_reported_pupil_effect": false
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small heterogeneous cohort",
+        "luminance and pupil covary",
+        "corneal reflection not independent globe truth",
+        "no raw data audited"
+      ],
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "id": "S4",
+      "doi": "10.1371/journal.pone.0111197",
+      "pmid": "25338168",
+      "date": "2014-10-22",
+      "citation": "Drewes et al., PLOS ONE 9, e111197",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0111197",
+      "access": "full_text_methods_results",
+      "type": "within-subject calibration and fixation experiment",
+      "species": "human",
+      "n": 39,
+      "control": "multiple backgrounds and calibration maps",
+      "measurement": "pupil-dependent gaze shift and repetitive calibration deviation",
+      "units": "degrees; percent",
+      "effect": {
+        "shift_range_deg": [
+          0.3,
+          5.2
+        ],
+        "shift_mean_deg": 2.55,
+        "dark_deviation_mean_deg": 0.83,
+        "bright_deviation_mean_deg": 0.39,
+        "maximum_reported_compensation_percent": 74
+      },
+      "uncertainty": {
+        "dark_sem_deg": 0.09,
+        "bright_sem_deg": 0.05,
+        "reported_anova_p": "<0.0001"
+      },
+      "confounders": [
+        "two eyes clustered in subjects",
+        "reference target not independent orientation",
+        "calibration within sample",
+        "luminance"
+      ],
+      "doi_new": true,
+      "pmid_new": true
+    },
+    {
+      "id": "S5",
+      "doi": "10.1080/01621459.2017.1307116",
+      "pmid": null,
+      "date": "2018",
+      "citation": "Lei et al., Distribution-Free Predictive Inference for Regression",
+      "url": "https://ideas.repec.org/a/taf/jnlasa/v113y2018i523p1094-1111.html",
+      "access": "abstract",
+      "type": "mathematical_method",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "exchangeability required for rank guarantee"
+      ],
+      "doi_new": true,
+      "pmid_new": null
+    },
+    {
+      "id": "D1",
+      "doi": "10.5061/dryad.3ts56",
+      "pmid": null,
+      "date": "2015-09-30",
+      "citation": "Drewes et al., Dryad dataset",
+      "url": "https://datadryad.org/dataset/doi%3A10.5061/dryad.3ts56",
+      "access": "metadata_only",
+      "type": "dataset_same_cohort_as_S4",
+      "species": "human",
+      "n": 39,
+      "control": null,
+      "measurement": "binocular pupil drift",
+      "units": "degrees",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "not downloaded; not independent study"
+      ],
+      "doi_new": true,
+      "pmid_new": null
+    }
+  ],
+  "new_evidence": [
+    "Four distinct human measurement studies (DOI/PMID novelty verified against parent; cohort overlap across publications not fully audited). No novel voluntary control evidence.",
+    "S1 public participant/trial-level processed metrics actually acquired and analyzed; negative result: linear extrapolation loses to static mean in held-out MAE and interval width.",
+    "S2 shows context-dependent missingness and device-dependent slippage; S3 corneal reflection signal negative comparison; S4 partial compensation only."
+  ],
+  "data_access": {
+    "source_repo": "https://github.com/mh-salari/psa_data_quality",
+    "readme_blob": "b263531e23b96998dfefbca879b0f6ae487a4ee7",
+    "file": "quality_metrics/apparent_gaze_shift.csv",
+    "blob": "2acd8d165cb5dd6f03f2020a384cbac66401f74a",
+    "url": "https://github.com/mh-salari/psa_data_quality/blob/main/quality_metrics/apparent_gaze_shift.csv",
+    "accuracy_csv_blob": "85aafea1151116ceac16fef1ba6dfe6443ca43ff",
+    "notebook_blob": "9aa8f8bcd60d722c0734d40e81ea6fd0f9009221",
+    "level": "processed participant-paired trial metrics, not raw waveforms",
+    "raw_independent_truth": false,
+    "raw_waveform_benchmark": false,
+    "held_out_participant_proxy_benchmark": true,
+    "raw_records_not_republished": true,
+    "platforms": [
+      "PMC",
+      "PubMed",
+      "Springer",
+      "PLOS",
+      "Dryad metadata",
+      "GitHub source files",
+      "RePEc abstract"
+    ]
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_behavior"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "x",
+        "type": "true_oculomotor_target"
+      },
+      {
+        "id": "z",
+        "type": "pupil_state"
+      },
+      {
+        "id": "g",
+        "type": "sensor_geometry"
+      },
+      {
+        "id": "a",
+        "type": "cross_talk"
+      },
+      {
+        "id": "y",
+        "type": "optical_observation"
+      },
+      {
+        "id": "r",
+        "type": "physical_reference_target"
+      },
+      {
+        "id": "s",
+        "type": "observed_apparent_shift"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "contextual",
+        "evidence": "hypothesis for future BKM"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "z",
+        "to": "a",
+        "sign": "device-dependent",
+        "evidence": "S1,S3,S4"
+      },
+      {
+        "from": "g",
+        "to": "a",
+        "sign": "device-dependent",
+        "evidence": "S2"
+      },
+      {
+        "from": "a",
+        "to": "y",
+        "sign": "variable",
+        "evidence": "S1-S4"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+",
+        "evidence": "measurement model"
+      },
+      {
+        "from": "r",
+        "to": "x",
+        "sign": "intended but not assured",
+        "evidence": "S1,S2,S4 instructed fixation"
+      },
+      {
+        "from": "y",
+        "to": "s",
+        "sign": "norm",
+        "evidence": "S1 data"
+      }
+    ]
+  },
+  "model": {
+    "state": "X=(x,z,g,a,b), time-varying local cross-talk",
+    "dynamics": "dX/dt=F(X,u,v,w;theta); da/dt and db/dt unspecified, may depend on geometry and physiology; no identified biological F",
+    "measurement": "y=x+a(t)z+e; q=z+b(t)x+f; y=H_t(X)+epsilon",
+    "inputs": {
+      "u": "voluntary intent/behavior",
+      "v": "external feedback",
+      "w": "illumination, arousal, movement, geometry, noise"
+    },
+    "empirical_observation": "s_k=norm(mean gaze_dark - mean gaze_bright), processed metric in degrees; may include real fixation differences; not a measured a(t), b(t), or pure artifact"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0167",
+    "status": "standard split conformal rank argument plus BKM proxy calibration application, not novel theorem",
+    "assumptions": [
+      "participant groups exchangeable with future group under same protocol/device availability; split independent of outcomes; fixed predictors; four-device vectors complete",
+      "nonnegative proxy magnitudes; first two paired conditions available; third pair withheld; pair index not equal physical time",
+      "for directional certificate only: independently verified additive vector error magnitude bound and separate noise bound; current data do not establish these"
+    ],
+    "derivation": [
+      "for each device d and participant i define s1,s2,s3; compare predictors s1,s2,(s1+s2)/2,max(0,2*s2-s1)",
+      "group nonconformity R_i=max_d |s3_id-f(s1_id,s2_id)|; n_cal=12, alpha=.1, ceil((n_cal+1)*(1-alpha))=12, q=max group scores",
+      "rank symmetry gives marginal P(R_new<=q)>=12/13=0.9230769 (ties conservative), simultaneous for four devices in one new participant, not conditional coverage or a 95% guarantee; alpha=.05 requires infinite radius at n=12",
+      "interval [max(0,f-q),f+q]; if independent calibration justified that error vector norm <=U then any unit projection error <=U by Cauchy-Schwarz; a signed contrast g has true value in [g-U-E,g+U+E] where E bounds other errors. This implication cannot use s directly as pure artifact without independent truth.",
+      "counterexample: s1=s2=1 but s3=M for arbitrary M>=0; unrestricted drift invalidates deterministic finite prediction; equal magnitudes can have opposite vector directions, so magnitude alone cannot identify signed cross-talk."
+    ],
+    "falsification": "new protocol-matched participant group residual rank coverage below prespecified level over adequate independent sample challenges exchangeability/implementation; independent globe/pupil truth outside claimed error bounds falsifies physical model; compare predictors at same two-observation budget on external subjects; do not select best on current test and reuse guarantee",
+    "computed": {
+      "language": "JavaScript",
+      "code": "function audit(csv){\n const rows=csv.trim().split(/\\r?\\n/).slice(1).map(s=>s.split(\",\"));\n const ds=[\"EyeLink 1000 Plus\",\"Pupil Core\",\"Pupil Neon\",\"SMI ETG 2w\"], map={};\n for(const [d,p,t,b,s] of rows){if(!ds.includes(d))continue;(map[p]??={})[d]??=[];map[p][d].push([+t,+s]);}\n const ids=Object.keys(map).sort((a,b)=>+a-+b); if(ids.length!==24)throw Error(\"size\");\n for(const p of ids)for(const d of ds){map[p][d].sort((a,b)=>a[0]-b[0]);if(map[p][d].map(x=>x[0]).join()!==\"1,3,5\"||map[p][d].some(x=>!Number.isFinite(x[1])||x[1]<0))throw Error(\"schema\");}\n const cal=ids.filter((_,i)=>i%2===0),test=ids.filter((_,i)=>i%2===1);\n const models={first:(a,b)=>a,last:(a,b)=>b,mean:(a,b)=>(a+b)/2,linear:(a,b)=>Math.max(0,2*b-a)};\n const out={};\n for(const [name,f] of Object.entries(models)){\n const rec=p=>ds.map(d=>{let [a,b,c]=map[p][d].map(x=>x[1]), pred=f(a,b);return {d,c,pred,e:Math.abs(c-pred)}});\n const q=Math.max(...cal.flatMap(rec).map(x=>x.e)); const all=test.flatMap(rec);\n out[name]={q,cal_n:cal.length,test_n:test.length,test_mae:all.reduce((s,x)=>s+x.e,0)/all.length,test_rmse:Math.sqrt(all.reduce((s,x)=>s+x.e*x.e,0)/all.length),test_max:Math.max(...all.map(x=>x.e)),test_group_covered:test.filter(p=>rec(p).every(x=>x.e<=q)).length,test_rows_covered:all.filter(x=>x.e<=q).length,mean_interval_width:all.reduce((s,x)=>s+x.pred+q-Math.max(0,x.pred-q),0)/all.length,per_device:Object.fromEntries(ds.map(d=>{let a=all.filter(x=>x.d===d);return [d,{mae:a.reduce((s,x)=>s+x.e,0)/a.length,covered:a.filter(x=>x.e<=q).length}]}))};\n }\n const per=Object.fromEntries(ds.map(d=>{let a=ids.map(p=>map[p][d].map(x=>x[1]));let first=a.map(x=>x[0]),last=a.map(x=>x[2]),dd=a.map(x=>Math.abs(x[2]-2*x[1]+x[0]));let mean=x=>x.reduce((s,v)=>s+v,0)/x.length;return [d,{mean_all:mean(a.flat()),mean_first:mean(first),mean_third:mean(last),mean_abs_curvature:mean(dd),max_abs_curvature:Math.max(...dd),max_within_subject_range:Math.max(...a.map(x=>Math.max(...x)-Math.min(...x)))}]}));return {rows_total:rows.length,rows_used:ids.length*ds.length*3,cal_n:cal.length,test_n:test.length,models:out,per_device:per};\n}",
+      "output": {
+        "rows_total": 306,
+        "rows_used": 288,
+        "cal_n": 12,
+        "test_n": 12,
+        "models": {
+          "first": {
+            "q": 2.7074707635310378,
+            "cal_n": 12,
+            "test_n": 12,
+            "test_mae": 0.5857991421215544,
+            "test_rmse": 0.9507139438253727,
+            "test_max": 4.329416237863919,
+            "test_group_covered": 11,
+            "test_rows_covered": 47,
+            "mean_interval_width": 4.16267934506954,
+            "per_device": {
+              "EyeLink 1000 Plus": {
+                "mae": 0.34988401808344594,
+                "covered": 12
+              },
+              "Pupil Core": {
+                "mae": 1.3597165941139704,
+                "covered": 11
+              },
+              "Pupil Neon": {
+                "mae": 0.3487028119043796,
+                "covered": 12
+              },
+              "SMI ETG 2w": {
+                "mae": 0.2848931443844216,
+                "covered": 12
+              }
+            }
+          },
+          "last": {
+            "q": 2.9255942124532774,
+            "cal_n": 12,
+            "test_n": 12,
+            "test_mae": 0.48356894129809996,
+            "test_rmse": 0.7577500504877183,
+            "test_max": 2.804131641016784,
+            "test_group_covered": 12,
+            "test_rows_covered": 48,
+            "mean_interval_width": 4.354859442053681,
+            "per_device": {
+              "EyeLink 1000 Plus": {
+                "mae": 0.2071357955603256,
+                "covered": 12
+              },
+              "Pupil Core": {
+                "mae": 0.7938616280022498,
+                "covered": 12
+              },
+              "Pupil Neon": {
+                "mae": 0.5844494926518689,
+                "covered": 12
+              },
+              "SMI ETG 2w": {
+                "mae": 0.3488288489779556,
+                "covered": 12
+              }
+            }
+          },
+          "mean": {
+            "q": 2.1057577862126093,
+            "cal_n": 12,
+            "test_n": 12,
+            "test_mae": 0.4642278802052217,
+            "test_rmse": 0.7274422758942415,
+            "test_max": 3.4333266071850796,
+            "test_group_covered": 11,
+            "test_rows_covered": 47,
+            "mean_interval_width": 3.4517919889864506,
+            "per_device": {
+              "EyeLink 1000 Plus": {
+                "mae": 0.2785099068218858,
+                "covered": 12
+              },
+              "Pupil Core": {
+                "mae": 0.8719532415688648,
+                "covered": 11
+              },
+              "Pupil Neon": {
+                "mae": 0.40740137248282027,
+                "covered": 12
+              },
+              "SMI ETG 2w": {
+                "mae": 0.29904699994731626,
+                "covered": 12
+              }
+            }
+          },
+          "linear": {
+            "q": 5.672350028283092,
+            "cal_n": 12,
+            "test_n": 12,
+            "test_mae": 0.6588470234607167,
+            "test_rmse": 0.9224951924441064,
+            "test_max": 2.88966551112859,
+            "test_group_covered": 12,
+            "test_rows_covered": 48,
+            "mean_interval_width": 7.275169463170697,
+            "per_device": {
+              "EyeLink 1000 Plus": {
+                "mae": 0.1810293060081624,
+                "covered": 12
+              },
+              "Pupil Core": {
+                "mae": 1.1248016762176913,
+                "covered": 12
+              },
+              "Pupil Neon": {
+                "mae": 0.8054745208248976,
+                "covered": 12
+              },
+              "SMI ETG 2w": {
+                "mae": 0.5240825907921147,
+                "covered": 12
+              }
+            }
+          }
+        },
+        "per_device": {
+          "EyeLink 1000 Plus": {
+            "mean_all": 0.9476574465282717,
+            "mean_first": 0.9227789704331908,
+            "mean_third": 0.9344755995506441,
+            "mean_abs_curvature": 0.35238111008865886,
+            "max_abs_curvature": 2.2598733279190806,
+            "max_within_subject_range": 2.7074707635310378
+          },
+          "Pupil Core": {
+            "mean_all": 3.462312873555697,
+            "mean_first": 3.6262335106479973,
+            "mean_third": 3.281038267616733,
+            "mean_abs_curvature": 1.239106158082661,
+            "max_abs_curvature": 6.3339510793503875,
+            "max_within_subject_range": 4.476974996428385
+          },
+          "Pupil Neon": {
+            "mean_all": 0.937245516564274,
+            "mean_first": 0.9954236954539413,
+            "mean_third": 0.9942662272893973,
+            "mean_abs_curvature": 0.7437071549372057,
+            "max_abs_curvature": 4.772554510099511,
+            "max_within_subject_range": 2.804131641016784
+          },
+          "SMI ETG 2w": {
+            "mean_all": 1.8078320792299551,
+            "mean_first": 1.7930492624613328,
+            "mean_third": 1.6117260176003663,
+            "mean_abs_curvature": 0.8720824991877848,
+            "max_abs_curvature": 5.672350028283091,
+            "max_within_subject_range": 2.9255942124532774
+          }
+        }
+      },
+      "source_blob": "2acd8d165cb5dd6f03f2020a384cbac66401f74a",
+      "split": "sorted numeric anonymous participant IDs alternating even-index calibration and odd-index test; no fit/tuning; exploratory, not preregistered; ID independence unverified",
+      "cost": "four fixed predictions, each 48 test outcomes, 12 participant groups; first uses one input pair, other models two available pairs; hardware time and cost not measured"
+    }
+  },
+  "control_axes": {
+    "measurement": "supported for optical proxies only",
+    "modulation": "luminance/context perturbation, not new voluntary access",
+    "causal_effect": "device/task effects only, true gaze not independently isolated",
+    "selective_control": "not established",
+    "bidirectional_control": "not established",
+    "retention_without_feedback": "not studied",
+    "generalization": "exploratory participant holdout within same protocol; no external cohort"
+  },
+  "red_team": [
+    "The calibration score is an apparent shift magnitude rather than independent pure measurement error; no sign or causal target truth.",
+    "The 12 held-out groups are small; 48 device observations are not independent people. IDs may track recruitment; no preregistration; all predictor comparisons exploratory.",
+    "Observed coverage 11/12 or 12/12 is not a precise population estimate; no selecting best model and claiming its original rank guarantee.",
+    "Both baseline and calibration observations come from same study; device conditions and fixed target may share arousal and actual movement confounds.",
+    "Missingness and preprocessing may censor extreme shifts; publication bias not quantified. Device commercial interests disclosed. No clinical or self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "Linear prediction MAE 0.65885 deg exceeds two-pair mean 0.46423 deg and last 0.48357 deg; linear conformal intervals also wider. No evidence adaptive linear drift improves this dataset.",
+    "No independent target direction, no identified reciprocal coefficients, no feedback-free learning contrast or biological control gain; no raw waveform or physical resource benchmark.",
+    "Tobii six-subject subset excluded from common four-device benchmark; not a negative result about that device."
+  ],
+  "next_frontier": "F08y",
+  "next_question": "Can a public dataset with independently measured gaze orientation (e.g. simultaneous scleral/retinal reference) and pupil size preserve signed vector error across time, and validate a participant-level calibration predictor on an external cohort without sacrificing feedback-free learning contrasts? Separate actual fixation error from sensor geometry; quantify joint coverage and measurement cost.",
+  "decisions": [
+    "Use actual public processed metrics instead of another synthetic grid; choose fixed 90% target and deterministic participant split; exclude incomplete Tobii cohort; compare all predictors without declaring selected winner.",
+    "Source DOI novelty does not imply independent biological replication. Dryad metadata only, no raw data download. Math source deduplicated separately.",
+    "Run-directory fetch failed; exact scheduled path returned 404 and checkpoint parent was checked; cannot certify exhaustive alternate-name duplicate scan."
+  ],
+  "sync_scope": {
+    "repo": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "path": "BKM/runs/20261211T011121Z-BKM-166.json",
+    "main_changed": false,
+    "other_project_changed": false
+  }
+}
