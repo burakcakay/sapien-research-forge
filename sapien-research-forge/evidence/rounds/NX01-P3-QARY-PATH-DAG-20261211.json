@@ -29,5 +29,18 @@
     "No runtime/RAM/energy benchmark",
     "Q-LANG G0 OPEN; G1 LOCKED"
   ],
-  "next": "Independent serialized source-to-CNF binding and external LRAT replay; equal-assurance optimized baseline"
+  "next": "Independent serialized source-to-CNF binding and external LRAT replay; equal-assurance optimized baseline",
+  "checker_source_blob": "9a9ebeb94566eb6f089e6be977c227a97da71778",
+  "execution": {
+    "runtime": "V8 functions execution",
+    "status": "PASS",
+    "profiles": 9,
+    "binary_d8_control": {
+      "path_clauses": 32798,
+      "dag_clauses": 149
+    },
+    "initial_run": "FAIL: mixed Number/BigInt in assertion",
+    "repair": "replace numeric 1 with BigInt literal 1n",
+    "rerun": "PASS"
+  }
 }
