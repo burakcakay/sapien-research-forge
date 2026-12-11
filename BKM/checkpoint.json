@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-168",
-  "last_path": "BKM/runs/20261211T031121Z-BKM-168.json",
-  "last_commit": "a1bbc7b80ae0024ba4c24cc59afc8d65129546bd",
+  "last_run": "BKM-169",
+  "last_path": "BKM/runs/20261211T041121Z-BKM-169.json",
+  "last_commit": "199be338e432f6c2c38cab16631c58399c5e498a",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -735,9 +735,13 @@
     "10.1016/0042-6989(94)00146-d",
     "10.1167/10.4.14",
     "10.1136/bjo.2006.110791",
-    "10.1371/journal.pone.0095764"
+    "10.1371/journal.pone.0095764",
+    "10.1016/j.cortex.2026.03.020",
+    "10.1186/s12993-026-00351-z",
+    "10.1017/s0033291726106503",
+    "10.1016/j.pscychresns.2026.112244"
   ],
-  "next_frontier": "F09",
+  "next_frontier": "F09a",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1043,7 +1047,8 @@
     "F08w M0166: reciprocal pupil/gaze local affine cross-talk: x=(y-aq-e+af)/(1-ab), sharp 16-corner interval when determinant positive throughout rectangular calibration region. Constant coefficients needed for factorial contrasts. 59049 synthetic cases; raw 7722 wrong/57942 calls, nominal one-pass 5886/58374, robust 0/51428, 7621 abstentions. Wyatt residual/hysteresis, Hooge 7/8 comparable at year retest and device dependence, Culemann held-out target median paired offset reduction 50.6% but not independent gaze truth. OSF uzej3 API DNS failure; no held-out human benchmark, no empirical joint cross-talk bounds. Preserve earlier gaps.",
     "F08x M0167: actual public Salari processed participant-paired trial CSV (blob 2acd8d165cb5dd6f03f2020a384cbac66401f74a); 24 participants, 4 complete devices, 288 rows, 12 calibration + 12 held-out participant groups. Third pair prediction mean of first two MAE 0.46423°, last 0.48357°, clipped linear 0.65885°; group conformal max radii 2.10576°, 2.92559°, 5.67235°; holdout coverage 11/12, 12/12, 12/12. Standard exchangeable rank guarantee >=12/13 marginal for fixed predictor, not physical error truth or external validation. Magnitude only, no signed independent reference, no raw waveform benchmark, no learning/control claim. Slippage and missingness device dependent; preserve earlier gaps. Directory listing failed; exact slot checked.",
     "F08y M0168: independent reference may alter target itself (Frens coil intervention). McCamy n=3 drift speed 1.24 vs 0.56 deg/s despite 95% microsaccade agreement; Kimmel signed pupil-linked slope in one macaque; no human signed waveform dataset or transport budgets. Sharp T0 interval C1 ± E + intersection([-M,M],[g-B,g+B]); exact synthetic grid 12285, zero violations; 104 incompatible cases flagged in separate 247-case check. External signed validation, independent E/M/B, feedback-free learning, equal physical cost open. S1/S4 overlap; preserve prior gaps.",
-    "F08z M0169: target-specific optical identifiability. Six new DOI/PMID (5 human papers, 1 macaque paper; independent cohort count null). Ressmeyer 2 macaques/11 sessions paired same-frame DPI vs PCR SNR improvement 87.4% vs 29%; final SNR ratio 1.453. Tabernero n=8 directional lens optical shift 123 vs 255 um; no universal M/B budgets. He tilt/translation ambiguity; Schachar different endpoint/cohort. Illustrative P,D,R rank 3 on 4 states, kernel (1,-1,0,-1), opposite globe signs same outputs. Conditional sharp g=2D-R ± (L+2ED+ER); 5625 exact checks no violation. No physiological fit, independent signed human benchmark, or feedback-free new control. README accessed, no raw data. Preserve all earlier gaps."
+    "F08z M0169: target-specific optical identifiability. Six new DOI/PMID (5 human papers, 1 macaque paper; independent cohort count null). Ressmeyer 2 macaques/11 sessions paired same-frame DPI vs PCR SNR improvement 87.4% vs 29%; final SNR ratio 1.453. Tabernero n=8 directional lens optical shift 123 vs 255 um; no universal M/B budgets. He tilt/translation ambiguity; Schachar different endpoint/cohort. Illustrative P,D,R rank 3 on 4 states, kernel (1,-1,0,-1), opposite globe signs same outputs. Conditional sharp g=2D-R ± (L+2ED+ER); 5625 exact checks no violation. No physiological fit, independent signed human benchmark, or feedback-free new control. README accessed, no raw data. Preserve all earlier gaps.",
+    "F09 M0170: 3 new primary human studies + 1 secondary report (4 DOI/PMID). Aguilar Gonzales n=36 noncontingent sham vs no feedback alpha modulation. Zhang n=37 randomized training beta1 interaction p=.020 eta2p=.093, extra RT gains 46.44/48.17 ms, task beta1 three-way p=.095/.204 not transfer certificate. Li 104 randomized/88 analyzed; post-treatment selected HI vs nonintervention BDI at 3mo -7.508 [−13.891,−1.125]; no neural retention or sham, no anticipatory motivation effect; responder trajectory contrast circular. Lieberman secondary cohort not independent. Exact rank mixture countermodel: rank1 individual matrices yield rank2 group mean identical to all-rank2 world; sigma2=.5 at mean, 0 each. Known EYM spectral-norm criterion for individual calibrated uncertainty, fixed local scalar pathway only; not selective control. No raw data, delayed command transfer, nuisance calibration, equivalent-cost benchmark, or independent signed optical validation. Preserve prior gaps."
   ],
   "notes": "Append-only research records; no claims of peer review.",
   "seen_pmids": [
@@ -1751,24 +1756,27 @@
     "7900293",
     "20465334",
     "17215266",
-    "24755771"
+    "24755771",
+    "42033895",
+    "42426819",
+    "43095737",
+    "42218852"
   ],
-  "next_question": "Can a reference-free learning experiment distinguish target-specific pupil or autonomic modulation from shared arousal using a calibrated target row-space test, and can a public independent signed waveform dataset estimate optical nuisance rank? Prioritize human sham-controlled transfer and explicit target definitions rather than additional synthetic sweeps; keep M/B gap open.",
+  "next_question": "Can repeated randomized feedback-free target commands within each participant, with separately calibrated arousal/EMG/respiratory nuisance directions and an active sham plus passive comparator, establish a within-person rank increase and equivalence-bounded off-target effects? Prioritize public subject-level trial datasets, pre-registered multiple-target tests, and independent delayed transfer; distinguish post-treatment responder selection from intent-to-treat evidence.",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "new_empirical_studies": 6,
-    "new_human_studies": 5,
-    "new_animal_studies": 1,
+    "new_dois": 4,
+    "new_pmids": 4,
+    "new_empirical_studies": 3,
+    "new_human_studies": 3,
+    "new_secondary_human_reports": 1,
+    "new_animal_studies": 0,
     "independent_cohort_count": null,
-    "new_math_sources": 0,
-    "new_datasets": 0,
-    "math": "BKM-M0169",
+    "math": "BKM-M0170",
     "computed": true,
     "raw_waveforms": false,
     "published_summary_reanalysis": true,
     "held_out_human_benchmark": false,
-    "held_out_participant_proxy_benchmark": false
+    "new_selective_control": false
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
