@@ -11,7 +11,7 @@ function formulas(q,d){
   const edges=[q,...Array(d-1).fill(q*q)];
   let edgeClauses=0;
   for(let s=0;s<d;s++) edgeClauses+=edges[s]*nodes[s]*nodes[s+1];
-  const dag=alo+1+BigInt(edgeClauses)+BigInt(q*(q-1));
+  const dag=alo+1n+BigInt(edgeClauses)+BigInt(q*(q-1));
   const closed=BigInt(d-1)*(BigInt(q*q)+BigInt(q**4))+BigInt(2*q*q)+1n;
   assert(dag===closed,"DAG closed form");
   return {alo,wrong,path,dag,nodes:nodes.reduce((a,b)=>a+b,0),edges:edges.reduce((a,b)=>a+b,0)};
