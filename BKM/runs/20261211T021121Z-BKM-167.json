@@ -1,0 +1,382 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "BKM",
+  "run_id": "BKM-167",
+  "scheduled_slot_utc": "2026-12-11T02:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-166",
+    "path": "BKM/runs/20261211T011121Z-BKM-166.json",
+    "commit": "ab56a210f04472ed244ed7c79a3ed48f084351f1",
+    "checkpoint_blob": "65cb8ef7c6978ddd1651c7fa449cd5861a309ad3"
+  },
+  "frontier": "F08y",
+  "source_ledger": [
+    {
+      "id": "S1",
+      "citation": "Frens & van der Geest, Scleral search coils influence saccade dynamics",
+      "date": "2002-08-01",
+      "doi": "10.1152/jn.00457.2001",
+      "pmid": "12163522",
+      "url": "https://journals.physiology.org/doi/full/10.1152/jn.00457.2001",
+      "access": "indexed full-text methods/results and PubMed abstract; direct publisher open failed",
+      "species": "human",
+      "type": "within-subject comparative intervention",
+      "n": 7,
+      "comparator": "video measurement with versus without coil; additional controls in subsets",
+      "measurement": "saccade kinematics",
+      "unit": "relative percent, deg/s, ms",
+      "effect": {
+        "abstract_duration_percent": 8,
+        "abstract_speed_percent": -5,
+        "example_one_subject": {
+          "amplitude_deg_no_coil": 29,
+          "amplitude_deg_coil": 29.3,
+          "peak_deg_s_no_coil": 526,
+          "peak_deg_s_coil": 459,
+          "duration_ms_no_coil": 96,
+          "duration_ms_coil": 125
+        }
+      },
+      "uncertainty": {
+        "example_reported_spreads": [
+          0.7,
+          0.3,
+          34,
+          53,
+          7,
+          16
+        ],
+        "population_ci": null
+      },
+      "confounders": [
+        "small convenience sample includes authors",
+        "order, discomfort, alertness, possible optical effects",
+        "abstract percentage summaries not identical to fitted main-sequence parameters; not a universal bound"
+      ],
+      "finding": "reference attachment may modify the physiological process, including the other eye; neural mechanism suggested, not demonstrated"
+    },
+    {
+      "id": "S2",
+      "citation": "Kimmel, Mammo & Newsome, Tracking the eye non-invasively",
+      "date": "2012-08-14",
+      "doi": "10.3389/fnbeh.2012.00049",
+      "pmid": "22912608",
+      "url": "https://www.frontiersin.org/journals/behavioral-neuroscience/articles/10.3389/fnbeh.2012.00049/full",
+      "access": "full text methods/results",
+      "species": "rhesus macaque",
+      "type": "simultaneous methods comparison",
+      "n": 2,
+      "comparator": "implanted scleral coil vs optical tracker in same eye; luminance subexperiment n=1",
+      "measurement": "signed gaze shift versus pupil size",
+      "unit": "degree per arbitrary unit",
+      "effect": {
+        "horizontal_optical_slope": 0.000263,
+        "p_upper": 1e-50,
+        "centroid_horizontal": 0.000277,
+        "centroid_vertical": -0.000139,
+        "max_background_shift_deg": 2,
+        "max_target_shift_deg": 0.5
+      },
+      "uncertainty": {
+        "coil_slope_ci": null,
+        "horizontal_slope_ci": null
+      },
+      "confounders": [
+        "one animal in luminance subexperiment",
+        "different fitting methods, occlusion, selection, reference calibration, implanted reference not equivalent to human contact lens"
+      ],
+      "finding": "optical horizontal pupil-linked artifact, no significant coil slope reported; vertical artifact depended on pupil fitting algorithm"
+    },
+    {
+      "id": "S3",
+      "citation": "McCamy et al., Simultaneous recordings of human microsaccades and drifts",
+      "date": "2015-06-02",
+      "doi": "10.1371/journal.pone.0128428",
+      "pmid": "26035820",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0128428",
+      "access": "full text methods/results; data availability says relevant data within article; no separate signed waveform file identified",
+      "species": "human",
+      "type": "paired simultaneous measurement",
+      "n": 5,
+      "comparator": "contact-lens coil and video tracking same eye; drift subset n=3",
+      "measurement": "microsaccade agreement and 2D drift speed",
+      "unit": "percent and deg/s",
+      "effect": {
+        "bidirectional_detection_agreement_percent": 95,
+        "drift_coil_mean": 0.56,
+        "drift_video_mean": 1.24,
+        "paired_t": 7.01,
+        "df": 2,
+        "p": 0.02,
+        "vertical_drift_correlation": 0.58,
+        "horizontal_drift_correlation": 0.51
+      },
+      "uncertainty": {
+        "reported_plus_minus_coil": 0.19,
+        "reported_plus_minus_video": 0.1,
+        "ci": null
+      },
+      "confounders": [
+        "small n, reference contact lens, anesthesia, wire",
+        "video noise and algorithm thresholds",
+        "speed magnitude not signed vector error",
+        "pupil variation and arousal"
+      ],
+      "finding": "event agreement does not ensure kinematic agreement; signed error cannot be recovered from speed magnitudes"
+    },
+    {
+      "id": "S4",
+      "citation": "van der Geest & Frens, Recording eye movements with video-oculography and scleral search coils",
+      "date": "2002-03-15",
+      "doi": "10.1016/s0165-0270(01)00527-1",
+      "pmid": "11856570",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11856570/",
+      "access": "abstract, Erasmus repository abstract",
+      "species": "human",
+      "type": "paired simultaneous methods comparison",
+      "n": null,
+      "comparator": "video and coil",
+      "measurement": "fixation discrepancy and saccadic parameters",
+      "unit": "degrees, Hz",
+      "effect": {
+        "mean_discrepancy_deg_upper_exclusive": 1,
+        "field_deg": [
+          40,
+          40
+        ],
+        "video_sample_hz": 250
+      },
+      "uncertainty": null,
+      "confounders": [
+        "lower sampling frequency",
+        "overlap with S1 explicitly indicated by S1; not independent replication"
+      ],
+      "finding": "broad agreement for coarse gaze but noisier small saccades"
+    }
+  ],
+  "new_evidence": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "empirical_publications": 4,
+    "human_publications": 3,
+    "animal_publications": 1,
+    "distinct_research_teams": 3,
+    "independent_cohort_count": null,
+    "negative": "S1 reference may change target; S3 event agreement but drift speed differs; S2 signed optical artifacts depend on algorithm"
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "Frontiers",
+      "PLOS",
+      "APS indexed full text",
+      "Erasmus repository"
+    ],
+    "raw_signed_waveforms": false,
+    "external_held_out_benchmark": false,
+    "published_summary_reanalysis": true,
+    "notes": "S3 data availability points to article only; no independent signed human waveform dataset obtained; S2 signed slopes animal single-subject, not human transport bounds."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "voluntary input"
+      },
+      {
+        "id": "v",
+        "type": "feedback"
+      },
+      {
+        "id": "x",
+        "type": "true gaze contrast"
+      },
+      {
+        "id": "p",
+        "type": "pupil state"
+      },
+      {
+        "id": "r",
+        "type": "reference presence"
+      },
+      {
+        "id": "w",
+        "type": "arousal and illumination"
+      },
+      {
+        "id": "b",
+        "type": "optical bias"
+      },
+      {
+        "id": "y",
+        "type": "optical readout"
+      },
+      {
+        "id": "c",
+        "type": "reference readout"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "context dependent",
+        "evidence": "ordinary gaze task, not autonomic learning"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "r",
+        "to": "x",
+        "sign": "endpoint dependent",
+        "evidence": "S1",
+        "conditions": "coil attachment, not proof for pupil"
+      },
+      {
+        "from": "r",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "possible contact lens geometry/optics, S3 limitations"
+      },
+      {
+        "from": "w",
+        "to": "p",
+        "sign": "context dependent",
+        "evidence": "S2/S3"
+      },
+      {
+        "from": "p",
+        "to": "b",
+        "sign": "axis/algorithm dependent",
+        "evidence": "S2"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "+",
+        "evidence": "local additive measurement model"
+      },
+      {
+        "from": "b",
+        "to": "y",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "x",
+        "to": "c",
+        "sign": "+",
+        "evidence": "reference present only"
+      }
+    ]
+  },
+  "model": {
+    "state": "X=(x,p,a), a=arousal; r in {0,1} reference absent/present",
+    "dynamics": "dX/dt=F(X,u,v,w;theta_r); theta_r may differ; no empirical dynamical fit",
+    "measurement": "y=H_r(X)+epsilon; locally optical contrast Y_r=T_r+b_r; reference C_1=T_1+e; all quantities scalar signed contrasts in same units, not individual time samples",
+    "inputs": {
+      "u": "intent/behavior",
+      "v": "external feedback",
+      "w": "disturbances including illumination/arousal"
+    },
+    "target": "T0 reference-free signed physiological contrast"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0168",
+    "status": "elementary sharp interval identification / bounded sensitivity derivation, not novel universal theorem",
+    "assumptions": [
+      "|T0-T1|<=M, |b0-b1|<=B, |e|<=E, known nonnegative simultaneously valid bounds in same units",
+      "Y0,Y1,C1 refer to matched contrast estimands and measurement scales; residual optical noise included in b; independent bounds rectangular, no other restrictions",
+      "reference status may change true physiology and optical bias separately"
+    ],
+    "derivation": [
+      "d=T0-T1; g=Y0-Y1=d+(b0-b1)",
+      "d in [L,H]=[-M,M] intersect [g-B,g+B]",
+      "if L>H (equiv |g|>M+B), model/bounds inconsistent",
+      "T0=C1-e+d in [C1-E+L,C1+E+H]; endpoints attainable by choosing e and d at endpoints, T1=C1-e, b1=Y1-T1, b0=Y0-T0",
+      "equivalent intersection of C1±(E+M) and (Y0-Y1+C1)±(E+B) if feasible; narrower or equal to each, direction only certified if interval excludes zero",
+      "countermodel: Y0=Y1=C1=0, E=0,M=B=1; T0=+1,b0=-1 and T0=-1,b0=+1 both consistent with T1=b1=0. Perfect reference in attached state cannot identify reference-free sign."
+    ],
+    "falsification": "independent validation with noncontact reference yields true matched contrast outside interval; |Y0-Y1|>M+B flags incompatibility; bounds must be independently estimated with uncertainty and tested on held-out participants",
+    "computed": {
+      "language": "JavaScript",
+      "code": "function audit(){\nlet n=0,wrong=[0,0,0],calls=[0,0,0],strict=0,width=[0,0,0],violations=0;\nconst E=1,M=2,B=3;\nconst s=x=>Math.sign(x), cert=(l,h)=>l>0?1:h<0?-1:0;\nfor(let t1=-6;t1<=6;t1++)for(let d=-M;d<=M;d++)for(let b1=-4;b1<=4;b1++)for(let delta=-B;delta<=B;delta++)for(let e=-E;e<=E;e++){\n const t0=t1+d,y1=t1+b1,y0=t0+b1+delta,c=t1+e,g=y0-y1;\n const l=Math.max(-M,g-B),h=Math.min(M,g+B);\n const intervals=[[y0-y1+c-E-B,y0-y1+c+E+B],[c-E-M,c+E+M],[c-E+l,c+E+h]];\n n++; if(t0<intervals[2][0]||t0>intervals[2][1])violations++;\n if(intervals[2][1]-intervals[2][0]<Math.min(intervals[0][1]-intervals[0][0],intervals[1][1]-intervals[1][0]))strict++;\n intervals.forEach(([a,b],i)=>{width[i]+=b-a;const p=cert(a,b);if(p){calls[i]++;if(p!==s(t0))wrong[i]++;}});\n}\nlet exact=0,invalid=0,mismatches=0;\nfor(let g=-9;g<=9;g++)for(let c=-6;c<=6;c++){\n const vals=[];for(let d=-M;d<=M;d++)for(let e=-E;e<=E;e++)if(Math.abs(g-d)<=B)vals.push(c-e+d);\n const l=Math.max(-M,g-B),h=Math.min(M,g+B);\n if(l>h){invalid++;if(vals.length)mismatches++;}else{exact++;if(!vals.length||Math.min(...vals)!==c-E+l||Math.max(...vals)!==c+E+h)mismatches++;}\n}\nreturn {n,wrong,calls,strict,mean_width:width.map(x=>x/n),violations,exact,invalid,mismatches,parameters:{E,M,B},published_drift_speed_ratio:1.24/.56,published_drift_speed_difference:1.24-.56};\n}",
+      "output": {
+        "n": 12285,
+        "wrong": [
+          0,
+          0,
+          0
+        ],
+        "calls": [
+          4392,
+          5670,
+          6750
+        ],
+        "strict": 7020,
+        "mean_width": [
+          8,
+          6,
+          4.857142857142857
+        ],
+        "violations": 0,
+        "exact": 143,
+        "invalid": 104,
+        "mismatches": 0,
+        "parameters": {
+          "E": 1,
+          "M": 2,
+          "B": 3
+        },
+        "published_drift_speed_ratio": 2.214285714285714,
+        "published_drift_speed_difference": 0.6799999999999999
+      },
+      "scope": "finite synthetic dimensionless grid, no real parameter calibration; columns are artifact-transfer-only, physiology-transfer-only, combined; published drift ratio separate, not a model test"
+    }
+  },
+  "control_axes": {
+    "measurability": "paired gaze measurement supported, metric-specific",
+    "modulation": "ordinary gaze and luminance response, no new learnable autonomic control",
+    "causal_effect": "reference attachment intervention suggests measurement back-action; voluntary target-specific causal effect not tested",
+    "selective_control": "not established",
+    "bidirectional_control": "not established for novel targets",
+    "retention_without_feedback": "not measured",
+    "generalization": "not established across reference conditions, subjects, species, or algorithms"
+  },
+  "red_team": [
+    "reference can perturb physiology, so accuracy in instrumented state is not transport to uninstrumented state",
+    "no raw waveform, no independent held-out test, no empirical E/M/B",
+    "study overlap S1/S4; n=3 human drift; n=1 macaque signed slope",
+    "order, arousal, measurement noise, selection, common calibration, publication bias not quantified",
+    "synthetic grid weighting arbitrary; more information used, equal measurement cost superiority not claimed",
+    "no risk-bearing self-experiment; contact/invasive methods only discussed as published research; future data-only or ethically supervised study"
+  ],
+  "negative_null_findings": [
+    "no reference-free sign certificate from S3 magnitude data",
+    "no new selective autonomic access",
+    "no external cohort, no raw signed human data",
+    "counterexample rejects passive perfect-reference transport assumption"
+  ],
+  "next_frontier": "F08z",
+  "next_question": "Can noncontact pupil-independent optical reference (dual Purkinje or retinal tracking) and paired reference-status data independently estimate the physiology-transport budget M and optical-bias-transport budget B, with held-out signed contrasts and total sensor cost? If unavailable, design an explicitly null-bounded transport benchmark rather than repeating synthetic sweeps.",
+  "decisions": [
+    "chosen scalar signed contrast and deterministic rectangular budgets; synthetic integer scale E=1 M=2 B=3 not clinical thresholds",
+    "3 distinct research teams; cohort independence not proven",
+    "public aggregate source values only; no subject identifiers or full texts"
+  ],
+  "sync_scope": {
+    "branch": "bkm-research-20261204",
+    "allowed_paths": [
+      "BKM/runs/20261211T021121Z-BKM-167.json",
+      "BKM/checkpoint.json"
+    ],
+    "directory_slot_check": "166 entries, no matching slot before research",
+    "main_merge_release": false
+  }
+}
