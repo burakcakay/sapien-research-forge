@@ -1,0 +1,498 @@
+{
+  "schema": "bkm.research.v1",
+  "project": "Biyolojik Kontrol Mekanizması (BKM)",
+  "run_id": "BKM-168",
+  "scheduled_slot_utc": "2026-12-11T03:11:21Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "parent": {
+    "run": "BKM-167",
+    "path": "BKM/runs/20261211T021121Z-BKM-167.json",
+    "commit": "eaf8419e61a760ac065dcbd7627f14a74c1807ad",
+    "checkpoint_blob": "0455999eab60bbe78a6767cb211fec24248ff60e",
+    "bootstrap_blob": "42cd05c36c2d975d98b78f7eaf6fd7dadd2711ab"
+  },
+  "frontier": "F08z",
+  "source_ledger": [
+    {
+      "doi": "10.1167/jov.23.5.4",
+      "pmid": "37140912",
+      "date": "2023-05-04",
+      "citation": "Wu et al., High-resolution eye-tracking via digital imaging of Purkinje reflections",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10166114/",
+      "type": "instrument_validation",
+      "species": "human and artificial eye",
+      "n": 33,
+      "n_unit": "human participants",
+      "control": "artificial-eye controlled rotations and comparison with previously acquired analog DPI data",
+      "measurement": "digital DPI resolution and sampling rate",
+      "unit": "arcmin; Hz",
+      "effect": {
+        "resolution": "subarcminute",
+        "sampling_Hz": 1000
+      },
+      "uncertainty": null,
+      "access": "indexed full-text methods and abstract; direct PMC open captcha",
+      "confounders": [
+        "head stabilization",
+        "prior analog cohorts not simultaneous",
+        "artificial-eye precision is not human dynamic accuracy"
+      ]
+    },
+    {
+      "doi": "10.1016/j.jneumeth.2026.110693",
+      "pmid": "41581702",
+      "date": "2026-01-23",
+      "citation": "Ressmeyer et al., OpenIrisDPI",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12900282/",
+      "type": "paired technical and electrophysiological validation",
+      "species": "rhesus macaque and artificial eye",
+      "n": 2,
+      "n_unit": "animals; 11 recording sessions",
+      "control": "P-CR and DPI derived from identical video frames; uncompensated LGN analysis",
+      "measurement": "white-noise RMS and spike-triggered average SNR",
+      "unit": "arcmin; percent relative to uncorrected SNR",
+      "effect": {
+        "DPI_RMS_az": 0.39,
+        "DPI_RMS_el": 0.44,
+        "PCR_RMS_az": 1.55,
+        "PCR_RMS_el": 1.82,
+        "DPI_STA_SNR_improvement_pct": 87.4,
+        "PCR_STA_SNR_improvement_pct": 29
+      },
+      "uncertainty": {
+        "DPI_RMS_az_reported_plusminus": 0.06,
+        "DPI_RMS_el_reported_plusminus": 0.07,
+        "PCR_RMS_az_reported_plusminus": 0.2,
+        "PCR_RMS_el_reported_plusminus": 0.26,
+        "DPI_SNR_reported_plusminus": 10,
+        "PCR_SNR_reported_plusminus": 9.2,
+        "paired_SNR_p": "<0.001",
+        "note": "reported +/- retained; not converted to animal-level confidence intervals"
+      },
+      "access": "full text PMC methods/results",
+      "confounders": [
+        "two animals; sessions not independent animals",
+        "high frequency noise estimator assumes band-limited signal",
+        "shared camera and corneal reflection",
+        "receptive-field quality is not ground-truth globe angle",
+        "DPI loss beyond approximately 10 degrees and lens oscillations during acceleration"
+      ]
+    },
+    {
+      "doi": "10.1016/0042-6989(94)00146-d",
+      "pmid": "7900293",
+      "date": "1995-02",
+      "citation": "Deubel and Bridgeman, Fourth Purkinje image signals reveal eye-lens deviations and retinal image distortions during saccades",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7900293/",
+      "type": "paired human measurement",
+      "species": "human",
+      "n": null,
+      "n_unit": "participants",
+      "control": "simultaneous scleral coil and analog DPI",
+      "measurement": "estimated retinal displacement due to lens motion",
+      "unit": "degree",
+      "effect": {
+        "reported_upper_example": 0.5
+      },
+      "uncertainty": null,
+      "access": "abstract only",
+      "confounders": [
+        "coil back-action/slippage",
+        "age and accommodation dependence",
+        "upper example not population bound"
+      ]
+    },
+    {
+      "doi": "10.1167/10.4.14",
+      "pmid": "20465334",
+      "date": "2010-04-27",
+      "citation": "He et al., Saccadic lens instability increases with accommodative stimulus in presbyopes",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2913422/",
+      "type": "within-subject human measurement and ray tracing",
+      "species": "human",
+      "n": 10,
+      "n_unit": "participants",
+      "control": "different accommodative demands within participant",
+      "measurement": "post-saccadic P4 minus P1; ray-traced equivalent lens motions",
+      "unit": "degree tilt or mm translation",
+      "effect": {
+        "ray_tracing_tilt_deg": [
+          2,
+          4
+        ],
+        "ray_tracing_translation_mm": [
+          0.1,
+          0.2
+        ],
+        "association": "positive with accommodative demand"
+      },
+      "uncertainty": null,
+      "access": "indexed full-text abstract; direct PMC open captcha",
+      "confounders": [
+        "tilt and translation not independently resolved",
+        "accommodative effort not direct ciliary measurement",
+        "presbyopic population",
+        "repeated saccades nested in subjects"
+      ]
+    },
+    {
+      "doi": "10.1136/bjo.2006.110791",
+      "pmid": "17215266",
+      "date": "2007-01-10",
+      "citation": "Schachar et al., The effect of human in vivo accommodation on crystalline lens stability",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC1955590/",
+      "type": "within-subject human optical measurement",
+      "species": "human",
+      "n": 37,
+      "n_unit": "participants",
+      "control": "near vs far fixation during rotations or saccades",
+      "measurement": "phase difference and P4/P1 overshoot ratio",
+      "unit": "ratio; phase time",
+      "effect": {
+        "direction": "both overshoot amplitudes rose at near focus; ratio decreased; authors infer stability"
+      },
+      "uncertainty": null,
+      "access": "indexed full-text abstract",
+      "confounders": [
+        "young emmetropic cohort",
+        "different endpoint and age from He",
+        "ratio can change with both numerator and denominator",
+        "not a direct refutation of lens movement"
+      ]
+    },
+    {
+      "doi": "10.1371/journal.pone.0095764",
+      "pmid": "24755771",
+      "date": "2014-04-22",
+      "citation": "Tabernero and Artal, Lens Oscillations in the Human Eye",
+      "url": "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0095764",
+      "type": "within-subject optical measurement plus ray tracing",
+      "species": "human",
+      "n": 8,
+      "n_unit": "participants",
+      "control": "three saccade directions; stationary corneal reflection after saccade as reference",
+      "measurement": "relative Purkinje image displacement, settling time and fitted oscillator parameters",
+      "unit": "micrometre; ms; Hz",
+      "effect": {
+        "up_amplitude_um": 123,
+        "down_amplitude_um": 194,
+        "temporal_amplitude_um": 255,
+        "up_settling_ms": 52,
+        "down_settling_ms": 84,
+        "mean_settling_ms": 65,
+        "natural_frequency_Hz": [
+          15,
+          20
+        ],
+        "damping_ratio": [
+          0.3,
+          0.7
+        ],
+        "ray_traced_retinal_shift_deg": 0.3
+      },
+      "uncertainty": {
+        "up_amplitude_plusminus": 60,
+        "down_amplitude_plusminus": 103,
+        "temporal_amplitude_plusminus": 60,
+        "up_settling_plusminus": 28,
+        "down_settling_plusminus": 40,
+        "note": "as published; paired covariance unavailable"
+      },
+      "access": "publisher full text methods/results; supplementary video links identified, not downloaded",
+      "confounders": [
+        "corneal stability assumption",
+        "direction dependent acceleration",
+        "optical displacement is not direct anatomical translation",
+        "ray-traced retinal displacement not directly measured"
+      ]
+    }
+  ],
+  "new_evidence": {
+    "unique_dois": 6,
+    "unique_pmids": 6,
+    "new_human_studies": 5,
+    "new_animal_studies": 1,
+    "independent_cohort_count": null,
+    "summary": "Noncontact DPI improves intersaccadic measurement in paired macaque recordings, but is not an invariant globe reference during lens motion. Human optical data show direction-specific lens dynamics and different endpoints for accommodation. No independent paired reference-status contrast for M and B."
+  },
+  "data_access": {
+    "platforms": [
+      "PubMed",
+      "PMC",
+      "PLOS",
+      "public GitHub"
+    ],
+    "open_code": {
+      "url": "https://github.com/ryan-ressmeyer/OpenIrisDPI",
+      "readme_blob": "e2c060d9cac0fc97bf36575e97ef2792120f7105",
+      "status": "README retrieved; code not executed; linked external material not accessed"
+    },
+    "raw_human_waveforms": false,
+    "held_out_human_benchmark": false,
+    "published_summary_reanalysis": true,
+    "reason": "No simultaneous independent signed globe/lens/retina/reference-status waveform acquired. Supplementary processed videos identified but not analyzed."
+  },
+  "mechanism_graph": {
+    "nodes": [
+      {
+        "id": "u",
+        "type": "volitional_command"
+      },
+      {
+        "id": "v",
+        "type": "external_feedback"
+      },
+      {
+        "id": "g",
+        "type": "globe_angle"
+      },
+      {
+        "id": "l1",
+        "type": "lens_translation_mode"
+      },
+      {
+        "id": "l2",
+        "type": "lens_tilt_mode"
+      },
+      {
+        "id": "p",
+        "type": "pupil_decentration"
+      },
+      {
+        "id": "a",
+        "type": "accommodation"
+      },
+      {
+        "id": "D",
+        "type": "DPI_readout"
+      },
+      {
+        "id": "P",
+        "type": "P_CR_readout"
+      },
+      {
+        "id": "R",
+        "type": "retinal_readout"
+      },
+      {
+        "id": "LGN",
+        "type": "neural_readout"
+      },
+      {
+        "id": "w",
+        "type": "disturbance"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "g",
+        "sign": "context-dependent",
+        "evidence": "ordinary oculomotor task, not newly learned access",
+        "condition": "saccade command"
+      },
+      {
+        "from": "g",
+        "to": "l1",
+        "sign": "phase-dependent",
+        "evidence": "Tabernero 2014; He 2010",
+        "condition": "acceleration and elastic lens dynamics"
+      },
+      {
+        "from": "g",
+        "to": "l2",
+        "sign": "phase-dependent",
+        "evidence": "He 2010 ray tracing; actual mode split unmeasured",
+        "condition": "acceleration"
+      },
+      {
+        "from": "a",
+        "to": "l1",
+        "sign": "uncertain",
+        "evidence": "He 2010 vs Schachar 2007 different endpoints",
+        "condition": "accommodative demand"
+      },
+      {
+        "from": "p",
+        "to": "P",
+        "sign": "geometry-dependent",
+        "evidence": "Ressmeyer 2026",
+        "condition": "pupil decentration"
+      },
+      {
+        "from": "l1",
+        "to": "D",
+        "sign": "geometry-dependent",
+        "evidence": "Deubel 1995; Tabernero 2014",
+        "condition": "post-saccade"
+      },
+      {
+        "from": "l2",
+        "to": "D",
+        "sign": "geometry-dependent",
+        "evidence": "He 2010 ray tracing",
+        "condition": "post-saccade"
+      },
+      {
+        "from": "g",
+        "to": "D",
+        "sign": "calibrated positive",
+        "evidence": "Wu 2023",
+        "condition": "local calibration"
+      },
+      {
+        "from": "g",
+        "to": "P",
+        "sign": "calibrated positive",
+        "evidence": "Ressmeyer 2026",
+        "condition": "local calibration"
+      },
+      {
+        "from": "g",
+        "to": "R",
+        "sign": "coordinate dependent",
+        "evidence": "Deubel 1995 interpretation",
+        "condition": "retinal image motion"
+      },
+      {
+        "from": "l1",
+        "to": "R",
+        "sign": "geometry-dependent",
+        "evidence": "Tabernero 2014 model",
+        "condition": "not direct measurement"
+      },
+      {
+        "from": "l2",
+        "to": "R",
+        "sign": "geometry-dependent",
+        "evidence": "optical model hypothesis",
+        "condition": "not independently calibrated"
+      },
+      {
+        "from": "R",
+        "to": "LGN",
+        "sign": "stimulus-dependent",
+        "evidence": "Ressmeyer 2026",
+        "condition": "visual receptive field analysis"
+      },
+      {
+        "from": "v",
+        "to": "u",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "future supervised feedback"
+      },
+      {
+        "from": "w",
+        "to": "g",
+        "sign": "unknown",
+        "evidence": "model",
+        "condition": "unobserved arousal and motion"
+      }
+    ]
+  },
+  "model": {
+    "state": "x=(g,dg/dt,l1,dl1/dt,l2,dl2/dt,p,a); local scalar axis",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); illustrative lens mode l_i''+2*zeta_i*omega_i*l_i'+omega_i^2*l_i=-k_i*g''+w_i; other dynamics unspecified",
+    "measurement": "y=H(x)+epsilon; illustrative contrast H below; not physiological fit",
+    "u": "volitional command",
+    "v": "external feedback",
+    "w": "unmeasured perturbations including arousal, lens dynamics and head motion"
+  },
+  "mathematical_synthesis": {
+    "id": "BKM-M0169",
+    "type": "conditional linear algebra and counterexample; known row-space identifiability, not novelty claim",
+    "assumptions": [
+      "local calibrated linear contrasts, one axis, four free scaled latent contrasts (g,l1,l2,p)",
+      "D=g+l1+l2, R=g+l1+2*l2, P=g+p; coefficients illustrative only, R denotes calibrated retinal-image contrast",
+      "additive bounded errors for conditional interval, no sign restriction on latent contrasts",
+      "l1 bound L independently supplied; unknown dynamic forcing prevents treating illustrative oscillator as extra observed equation"
+    ],
+    "derivation": "H has rank 3 (minor columns g,l2,p determinant magnitude 1) and null vector (1,-1,0,-1). Hence g is not in row span and can change without changing any of three observations. l2=R-D and g+l1=2D-R in noiseless model. With |l1|<=L, |eD|<=ED, |eR|<=ER, g lies in [2D-R-(L+2ED+ER),2D-R+(L+2ED+ER)]. For unrestricted other states and rectangular independent bounds this is sharp (choose endpoints, solve l2,p); P cannot shrink it without a bound on p. A fourth independent measurement of g or calibrated restriction on l1 resolves the null mode. For any linear H, a target c^T x identifiable iff c belongs to row(H).",
+    "falsifier": "Real independently calibrated optical Jacobian of P,D,R may have target vector in row space, falsifying applicability of chosen countermodel; independent tilt/translation/globe measurement or validated dynamic forcing bounds may remove null mode. Test on participant-held-out signed waveforms and pre-specified target, do not substitute SNR.",
+    "computation": {
+      "executed": true,
+      "language": "JavaScript",
+      "method": "exact integer checks and direct ratios of published summary values",
+      "code": "const H=[[1,0,0,1],[1,1,1,0],[1,1,2,0]], n=[1,-1,0,-1];\nconst mv=(A,x)=>A.map(r=>r.reduce((s,v,i)=>s+v*x[i],0));\nconst xA=[1,0,0,0],xB=[-1,2,0,2];\nconst yA=mv(H,xA),yB=mv(H,xB),kernel=mv(H,n);\nif(JSON.stringify(yA)!==JSON.stringify(yB)||kernel.some(Boolean))throw Error(\"counterexample failed\");\nlet checks=0,violations=0;\nfor(let g=-2;g<=2;g++)for(let l=-2;l<=2;l++)for(let t=-2;t<=2;t++)for(let p=-2;p<=2;p++)for(let ed=-1;ed<=1;ed++)for(let er=-1;er<=1;er++){\n const [,d,r]=mv(H,[g,l,t,p]);const C=2*(d+ed)-(r+er),radius=2+2*1+1;\n checks++;if(g<C-radius||g>C+radius)violations++;\n}\nreturn {kernel,xA,xB,yA,yB,checks,violations,rank_minor:1,empirical_summary_ratios:{RMS_az:1.55/.39,RMS_el:1.82/.44,SNR_after_ratio:1.874/1.29,SNR_improvement_difference_pp:87.4-29.0,temporal_up_wobble_ratio:255/123,down_up_settling_ratio:84/52}};",
+      "output": {
+        "kernel": [
+          0,
+          0,
+          0
+        ],
+        "xA": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "xB": [
+          -1,
+          2,
+          0,
+          2
+        ],
+        "yA": [
+          1,
+          1,
+          1
+        ],
+        "yB": [
+          1,
+          1,
+          1
+        ],
+        "checks": 5625,
+        "violations": 0,
+        "rank_minor": 1,
+        "empirical_summary_ratios": {
+          "RMS_az": 3.9743589743589745,
+          "RMS_el": 4.136363636363637,
+          "SNR_after_ratio": 1.4527131782945737,
+          "SNR_improvement_difference_pp": 58.400000000000006,
+          "temporal_up_wobble_ratio": 2.073170731707317,
+          "down_up_settling_ratio": 1.6153846153846154
+        }
+      },
+      "scope": "illustrative finite grid, not physiological validation or equal-resource comparison"
+    }
+  },
+  "control_axes": {
+    "measurement": "noncontact human gaze and lens movement measurable; globe-vs-retinal target distinction unresolved",
+    "modulation": "ordinary commanded saccades only",
+    "causal_effect": "no new intentional target-specific causal effect",
+    "selective_control": "not established",
+    "bidirectionality": "not established for lens modes or autonomic target",
+    "retention_without_feedback": "not measured",
+    "generalization": "not established across humans, devices, dynamic regime or species"
+  },
+  "red_team": [
+    "Measurement precision and LGN tuning quality are not independent globe-angle ground truth; shared video/corneal reflection may correlate errors.",
+    "Animal n=2, not n=11; no independent replication on humans for this implementation.",
+    "Published lens optical shift and ray-traced retinal shift cannot be converted into universal signed M/B budgets; no safe universal threshold.",
+    "He and Schachar differ in age and endpoints; no claim of mechanistic adjudication.",
+    "Arousal, accommodation, illumination, head movement, selection due to P4 occlusion, publication bias and actual sensor cost unresolved.",
+    "Toy model coefficients and grid chosen by analyst; no resource superiority claim. No clinical/self-experiment instructions."
+  ],
+  "negative_null_findings": [
+    "No new access channel or feedback-free retention demonstrated.",
+    "Noncontact and pupil-center independent does not imply lens-independent, passive, or target-identifying measurement.",
+    "Independent empirical M and B remain null; no paired reference-status signed human waveform benchmark.",
+    "No data acquisition from external materials or supplementary movies; no empirical model fit."
+  ],
+  "next_frontier": "F09",
+  "next_question": "Can a reference-free learning experiment distinguish target-specific pupil or autonomic modulation from shared arousal using a calibrated target row-space test, and can a public independent signed waveform dataset estimate optical nuisance rank? Prioritize human sham-controlled transfer and explicit target definitions rather than additional synthetic sweeps; keep M/B gap open.",
+  "decisions": [
+    "Shift from transport-budget estimation to target-specific identifiability because lens modes undermine the notion of universal optical truth.",
+    "Six previously unlisted DOI/PMID; five human papers and one animal paper, not six verified independent cohorts.",
+    "Exact slot path checked twice; directory listing failed, no exhaustive directory-wide duplicate search.",
+    "No paper full text copied; only original synthesis and numeric summaries."
+  ],
+  "sync_scope": {
+    "repository": "burakcakay/sapien-research-forge",
+    "branch": "bkm-research-20261204",
+    "append_only": true,
+    "main": false
+  }
+}
