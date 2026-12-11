@@ -77,3 +77,8 @@ This generalizes a binary parity example to a (q)-ary modular-sum residual famil
 ## Literature positioning
 
 This result is a scoped encoding-count derivation, not a new synthesis paradigm. It sits within established bounded-synthesis encodings (Finkbeiner and Schewe, 2013, [DOI 10.1007/s10009-012-0228-z](https://doi.org/10.1007/s10009-012-0228-z)) and SAT-based exact minimization of incompletely specified Mealy machines (Abel and Reineke, 2015, [DOI 10.1109/ICCAD.2015.7372555](https://doi.org/10.1109/ICCAD.2015.7372555)). The proposed next BDD baseline is motivated by Bryant's ROBDD manipulation framework (1986, [DOI 10.1109/TC.1986.1676819](https://doi.org/10.1109/TC.1986.1676819)), whose worst-case exponential representation bound prevents assuming universal compactness. The present exact formulas concern this pair of encodings and this residual family only.
+
+
+## Execution correction
+
+The first V8 execution caught a `Number`/`BigInt` type mismatch in the DAG-count assertion. The checker was corrected to use an integer literal (`1n`), then rerun. The corrected checker passed all nine profiles and the binary depth-8 predecessor control. The failed first execution is retained here as a test-development correction, not counted as a mathematical counterexample.
