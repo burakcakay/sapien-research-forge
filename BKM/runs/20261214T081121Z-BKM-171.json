@@ -1,0 +1,92 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-171",
+  "scheduled_slot": "2026-12-14T08:11:21Z",
+  "parent": "BKM-170",
+  "status": "synthetic_computed_no_empirical_update",
+  "source_ledger": [],
+  "new_empirical_studies": 0,
+  "new_evidence": [],
+  "measurement": "y_i=(k_i+delta_i)x+epsilon_i; k=(1,2)",
+  "dynamics": "dx/dt=F(x,u,v,w;theta), unidentified",
+  "mechanism_graph": {
+    "nodes": [
+      "x",
+      "calibration",
+      "noise",
+      "decoder",
+      "MSE"
+    ],
+    "edges": [
+      [
+        "x",
+        "decoder",
+        "positive"
+      ],
+      [
+        "calibration",
+        "MSE",
+        "conditional"
+      ],
+      [
+        "noise",
+        "MSE",
+        "conditional"
+      ],
+      [
+        "decoder",
+        "MSE",
+        "conditional"
+      ]
+    ],
+    "evidence": "synthetic"
+  },
+  "mathematical_synthesis": {
+    "assumptions": "|x|<=1, independent rectangular gain uncertainty |delta_i|<=d_i, zero mean noise equal variance s^2, rho in [0,1], nominally exact linear decoder t*y1+(1-t)*y2/2",
+    "risk": "(d1*abs(t)+d2*abs(1-t)/2)^2+s^2*max_{rho=0,1}(t^2+(1-t)^2/4+rho*t*(1-t))",
+    "threshold": "t=0 ceases to minimize iff d2*(d2/2-d1)>s^2/2; for positive s, negative t and t>1 cannot improve on endpoints",
+    "derivation": "On [0,1], set A=d2/2, B=d1-A. R=(A+B*t)^2+s^2*(1+t)^2/4; t*=clip(-(A*B+s^2/4)/(B^2+s^2/4),0,1). Outside interval absolute bias and worst variance increase away from nearest endpoint.",
+    "example": {
+      "d1": 0,
+      "d2": 0.2,
+      "s": 0.1,
+      "t": 0.6,
+      "risk": 0.008,
+      "baseline": 0.0125,
+      "MP": 0.01
+    },
+    "code": "const risk=t=>Math.max(...[0,1].map(r=>.01*(t*t+(1-t)**2/4+r*t*(1-t))))+.01*(1-t)**2;let best=[0,Infinity];for(let i=-10000;i<=20000;i++){let t=i/10000,v=risk(t);if(v<best[1])best=[t,v]} ",
+    "output": {
+      "best": [
+        0.6,
+        0.008
+      ],
+      "baseline": 0.0125,
+      "MP": 0.010000000000000002
+    },
+    "falsification": "Find lower admissible risk than formula or violate threshold",
+    "novel_theorem_claim": false
+  },
+  "access_assessment": {
+    "observability": "conditional",
+    "modulation": null,
+    "causality": null,
+    "selectivity": null,
+    "bidirectionality": null,
+    "feedback_free_retention": null,
+    "generalizability": "synthetic only"
+  },
+  "red_team": [
+    "No physiological calibration or human data",
+    "Common arousal may affect state and noise jointly",
+    "No publication bias assessment or literature search",
+    "No independent replication",
+    "Fixed linear nominally exact family"
+  ],
+  "negative_findings": [
+    "Symmetric calibration conclusion does not generalize to asymmetric bounds"
+  ],
+  "next_frontier": "F09b",
+  "next_question": "Can independent calibration bounds be measured for within-person multi-command rank certification?",
+  "deduplication": "exact scheduled path returned 404; broader directory not checked"
+}
