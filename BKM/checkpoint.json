@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-171",
-  "last_path": "BKM/runs/20261214T081121Z-BKM-171.json",
-  "last_commit": "c0096dd6bff8e5f70b4f412e8916034c8be1f7ce",
+  "last_run": "BKM-172",
+  "last_path": "BKM/runs/20261215T001121Z-BKM-172.json",
+  "last_commit": "1d6b9c2f409bbe2834c148ad8c669615ad742357",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -743,7 +743,10 @@
     "10.1109/TBME.2026.3704419",
     "10.1016/j.ijpsycho.2026.113337",
     "10.1007/s10484-026-09788-4",
-    "10.1117/1.NPh.12.4.045009"
+    "10.1117/1.NPh.12.4.045009",
+    "10.1371/journal.pcbi.1009032",
+    "10.1007/s11538-025-01415-3",
+    "10.1371/journal.pcbi.1005153"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1055,7 +1058,8 @@
     "F09 M0170: 3 new primary human studies + 1 secondary report (4 DOI/PMID). Aguilar Gonzales n=36 noncontingent sham vs no feedback alpha modulation. Zhang n=37 randomized training beta1 interaction p=.020 eta2p=.093, extra RT gains 46.44/48.17 ms, task beta1 three-way p=.095/.204 not transfer certificate. Li 104 randomized/88 analyzed; post-treatment selected HI vs nonintervention BDI at 3mo -7.508 [−13.891,−1.125]; no neural retention or sham, no anticipatory motivation effect; responder trajectory contrast circular. Lieberman secondary cohort not independent. Exact rank mixture countermodel: rank1 individual matrices yield rank2 group mean identical to all-rank2 world; sigma2=.5 at mean, 0 each. Known EYM spectral-norm criterion for individual calibrated uncertainty, fixed local scalar pathway only; not selective control. No raw data, delayed command transfer, nuisance calibration, equivalent-cost benchmark, or independent signed optical validation. Preserve prior gaps.",
     "F09a completed: task-family transfer is not broad transfer; separate learned neural-state transition control from adjacent-stimulus generalization and autonomic modulation. New independent datasets for within-person multi-command nuisance-residualized rank certification remain absent.",
     "F09b: pre-register within-person randomized multi-command, feedback-free pre/post and delayed follow-up; independent respiration/EMG/expectancy calibration; active sham and passive comparator; simultaneous confidence bounds on singular values and equivalence margins on off-target outputs.",
-    "BKM-171: asymmetric calibration synthetic minimax witness; no empirical update; F09b remains open."
+    "BKM-171: asymmetric calibration synthetic minimax witness; no empirical update; F09b remains open.",
+    "BKM-172: bounded reference calibration threshold; synthetic only. How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1771,14 +1775,16 @@
     "42301851",
     "41621596",
     "42080970",
-    "41347227"
+    "41347227",
+    "34648496",
+    "39913007"
   ],
   "next_question": "Can a preregistered within-person randomized multi-command study estimate a feedback-free post-training control matrix whose second singular-value lower bound exceeds independently measured nuisance/error bounds, while all off-target outputs satisfy equivalence margins and the effect replicates at delayed follow-up?",
   "last_delta": {
-    "new_dois": 0,
-    "new_pmids": 0,
+    "new_dois": 3,
+    "new_pmids": 2,
     "new_empirical_studies": 0,
-    "math": "BKM-171 asymmetric calibration",
+    "math": "reference calibration minimax threshold",
     "computed": true,
     "new_selective_control": false
   },
