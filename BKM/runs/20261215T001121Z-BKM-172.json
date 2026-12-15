@@ -1,0 +1,177 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-172",
+  "scheduled_slot": "2026-12-15T00:11:21Z",
+  "parent": "BKM-171",
+  "status": "synthetic_computed_no_empirical_update",
+  "source_ledger": [
+    {
+      "doi": "10.1371/journal.pcbi.1009032",
+      "pmid": "34648496",
+      "date": "2021-10-14",
+      "type": "formal_comment",
+      "finding": "Non-scaling symmetries can defeat scaling-only identifiability tests.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1009032",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": null,
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "doi": "10.1007/s11538-025-01415-3",
+      "pmid": "39913007",
+      "date": "2025-02-06",
+      "type": "methods",
+      "finding": "A priori experimental information can be incorporated in observability rank analysis.",
+      "url": "https://doi.org/10.1007/s11538-025-01415-3",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": null,
+      "new_doi": true,
+      "new_pmid": true
+    },
+    {
+      "doi": "10.1371/journal.pcbi.1005153",
+      "pmid": null,
+      "date": "2016-10-28",
+      "type": "methods",
+      "finding": "Structural identifiability analysis via extended observability methods.",
+      "url": "https://doi.org/10.1371/journal.pcbi.1005153",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": null,
+      "new_doi": true,
+      "new_pmid": null
+    }
+  ],
+  "new_empirical_studies": 0,
+  "new_evidence": [],
+  "measurement": "y=g*x+e; z=a*g+q; |x|<=1, 1<=g<=2, |e|,|q|<=1/4; a>=0 known synthetic reference",
+  "dynamics": "dx/dt=F(x,u,v,w;theta), unidentified; static witness dx/dt=0",
+  "mechanism_graph": {
+    "nodes": [
+      "x",
+      "g",
+      "e",
+      "a",
+      "q",
+      "y",
+      "z",
+      "estimator"
+    ],
+    "edges": [
+      [
+        "x",
+        "y",
+        "+"
+      ],
+      [
+        "g",
+        "y",
+        "state-dependent"
+      ],
+      [
+        "e",
+        "y",
+        "+"
+      ],
+      [
+        "a",
+        "z",
+        "+"
+      ],
+      [
+        "g",
+        "z",
+        "nonnegative"
+      ],
+      [
+        "q",
+        "z",
+        "+"
+      ],
+      [
+        "y",
+        "estimator",
+        "informational"
+      ],
+      [
+        "z",
+        "estimator",
+        "informational"
+      ]
+    ],
+    "evidence": "synthetic"
+  },
+  "mathematical_synthesis": {
+    "result": "R(a)=(1-1/(2*(1+d)))/2, d=min(1,1/(2a)), d=1 at a=0",
+    "proof": "Two indistinguishable states require |gx-hx'|<=1/2 and a|g-h|<=1/2. For x>=x'>=0, x-x'<=min(1,(1/2+(h-g)x)/h) when h>=g; maximized at x=1,g=1,h=1+d. Opposite signs imply separation <=1/2; same-sign negative by symmetry; h<g cannot improve. Pair x=1,x'=1/(2*(1+d)) attains bound. Feasible state midpoint attains half maximal diameter.",
+    "code": "for(const a of [0,.5,1,2,4]){let best=0;for(let i=0;i<=200;i++)for(let j=i;j<=200;j++){let g=1+i/200,h=1+j/200;if(a*(h-g)>.5+1e-10)continue;best=Math.max(best,(1-(g-.5)/h)/2)};console.log(a,best)}",
+    "output": [
+      [
+        0,
+        0.375
+      ],
+      [
+        0.5,
+        0.375
+      ],
+      [
+        1,
+        0.33333333333333337
+      ],
+      [
+        2,
+        0.3
+      ],
+      [
+        4,
+        0.2777777777777778
+      ]
+    ],
+    "method": "analytic proof plus gain-pair grid check",
+    "falsification": "admissible indistinguishable pair with separation above 2R or estimator with lower global risk",
+    "novel_theorem_claim": false
+  },
+  "access_assessment": {
+    "observability": "conditional bounded identification",
+    "modulation": null,
+    "causality": null,
+    "selectivity": null,
+    "bidirectionality": null,
+    "feedback_free_retention": null,
+    "generalizability": "synthetic only"
+  },
+  "red_team": [
+    "Reference assumed nonperturbing and same gain; not established in physiology",
+    "No human data, replication or publication bias assessment",
+    "Reference amplitude changes information budget; not equal physical cost",
+    "Scaling symmetry removal not sufficient in general nonlinear models"
+  ],
+  "negative_findings": [
+    "Reference a<=1/2 gives no worst-case gain",
+    "Even perfect gain calibration leaves error 1/4"
+  ],
+  "next_frontier": "F09b",
+  "next_question": "How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?",
+  "deduplication": "exact scheduled path returned 404; broader directory not checked"
+}
