@@ -1,0 +1,149 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-174",
+  "scheduled_slot": "2026-12-16T01:11:21Z",
+  "parent": "BKM-173",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "doi": "10.1137/S0895479896313978",
+      "year": 1999,
+      "finding": "interval regularity algorithm; numerical examples up to dimension 50",
+      "url": "https://doi.org/10.1137/S0895479896313978",
+      "access": "abstract_or_excerpt",
+      "type": "mathematical_methods",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "matrix rank or perturbation",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "assumed perturbation structure",
+      "new_doi": true
+    },
+    {
+      "doi": "10.3390/app14041417",
+      "year": 2024,
+      "finding": "componentwise SVD bounds; norm replacement can be conservative",
+      "url": "https://doi.org/10.3390/app14041417",
+      "access": "abstract_or_excerpt",
+      "type": "mathematical_methods",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "matrix rank or perturbation",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "assumed perturbation structure",
+      "new_doi": true
+    },
+    {
+      "doi": "10.1137/S089547989222758X",
+      "year": 1994,
+      "finding": "structured rank-reducing perturbation algorithm; local minima possible",
+      "url": "https://doi.org/10.1137/S089547989222758X",
+      "access": "abstract_or_excerpt",
+      "type": "mathematical_methods",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "matrix rank or perturbation",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "assumed perturbation structure",
+      "new_doi": true
+    },
+    {
+      "doi": "10.1137/S0895479802405744",
+      "year": 2003,
+      "finding": "structured componentwise distance to singularity can differ greatly from unstructured",
+      "url": "https://doi.org/10.1137/S0895479802405744",
+      "access": "abstract_or_excerpt",
+      "type": "mathematical_methods",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "matrix rank or perturbation",
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "assumed perturbation structure",
+      "new_doi": true
+    }
+  ],
+  "new_empirical_studies": 0,
+  "new_evidence": [],
+  "measurement": "Y=D C + E; D=diag(g1,g2), g_i in [1/2,3/2], ||E||2<=rho; C=diag(1,1/4)",
+  "dynamics": "dx/dt=F(x,u,v,w;theta), unidentified; C local command-response map",
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "x",
+      "C",
+      "D",
+      "E",
+      "Y"
+    ],
+    "edges": [
+      [
+        "u",
+        "x",
+        "unknown"
+      ],
+      [
+        "C",
+        "Y",
+        "linear"
+      ],
+      [
+        "D",
+        "Y",
+        "positive row scaling"
+      ],
+      [
+        "E",
+        "Y",
+        "additive"
+      ]
+    ],
+    "evidence": "synthetic"
+  },
+  "mathematical_synthesis": {
+    "result": "inf sigma_min(D C+E)=max(0,1/8-rho); shared positive row gains alone preserve rank. Unstructured additive envelope for gain error includes singular matrices.",
+    "proof": "sigma_min(D C)>=min(g1,g2)*sigma_min(C)>=1/8. Weyl bound subtracts rho. Equality attained at D=I/2 and E=diag(0,-min(rho,1/8)). Gain-only additive envelope radius 1/2 contains diag(0,-1/4) which makes C singular but is not an admissible row scaling.",
+    "code": "let min=Infinity,n=0;for(let i=-100;i<=100;i++)for(let j=-100;j<=100;j++){let a=i/200,b=j/200;min=Math.min(min,Math.abs(1+a),Math.abs(.25*(1+b)));n++}",
+    "output": {
+      "grid_pairs": 40401,
+      "min_sigma": 0.125
+    },
+    "falsification": "admissible D,E violating lower bound",
+    "novel_theorem_claim": false
+  },
+  "access_assessment": {
+    "observability": "conditional",
+    "modulation": null,
+    "causality": null,
+    "selectivity": "synthetic local rank only",
+    "bidirectionality": null,
+    "feedback_free_retention": null,
+    "generalizability": null
+  },
+  "negative_findings": [
+    "unstructured norm envelope loses rank certificate even though structured gain errors preserve rank",
+    "additive cross-talk rho>=1/8 permits singularity",
+    "no new physiological evidence"
+  ],
+  "red_team": [
+    "positive row gain structure must be independently validated",
+    "shared arousal and command-dependent gain not excluded",
+    "rank not reachability",
+    "no human sample or replication",
+    "publication bias not assessed"
+  ],
+  "next_frontier": "F09b",
+  "next_question": "Can independent held-out calibration bound additive cross-talk after shared row-gain correction, with simultaneous confidence coverage?",
+  "deduplication": "exact slot path returned 404; directory not enumerated; slot inferred from latest elapsed scheduled time"
+}
