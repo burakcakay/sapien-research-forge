@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-173",
-  "last_path": "BKM/runs/20261215T011121Z-BKM-173.json",
-  "last_commit": "5db1e8f0c34014404d1e8f0424e9a7e7261db996",
+  "last_run": "BKM-174",
+  "last_path": "BKM/runs/20261216T011121Z-BKM-174.json",
+  "last_commit": "f5dcf962858cbfa000aa1ffb84a5635360dafb4b",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -749,7 +749,11 @@
     "10.1371/journal.pcbi.1005153",
     "10.1016/j.ijcard.2005.07.014",
     "10.1016/j.aca.2016.11.025",
-    "10.1088/0031-9155/53/7/012"
+    "10.1088/0031-9155/53/7/012",
+    "10.1137/S0895479896313978",
+    "10.3390/app14041417",
+    "10.1137/S089547989222758X",
+    "10.1137/S0895479802405744"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1062,7 +1066,8 @@
     "F09a completed: task-family transfer is not broad transfer; separate learned neural-state transition control from adjacent-stimulus generalization and autonomic modulation. New independent datasets for within-person multi-command nuisance-residualized rank certification remain absent.",
     "F09b: pre-register within-person randomized multi-command, feedback-free pre/post and delayed follow-up; independent respiration/EMG/expectancy calibration; active sham and passive comparator; simultaneous confidence bounds on singular values and equivalence margins on off-target outputs.",
     "BKM-171: asymmetric calibration synthetic minimax witness; no empirical update; F09b remains open.",
-    "BKM-172: bounded reference calibration threshold; synthetic only. How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?"
+    "BKM-172: bounded reference calibration threshold; synthetic only. How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?",
+    "BKM-174: structured positive row gain rank certificate; additive cross-talk bound remains unvalidated in humans."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1785,12 +1790,12 @@
     "27998484",
     "18354243"
   ],
-  "next_question": "Can independent channel mismatch bounds certify second singular value of individual command matrix under correlated calibration errors?",
+  "next_question": "Can independent held-out calibration bound additive cross-talk after shared row-gain correction, with simultaneous confidence coverage?",
   "last_delta": {
-    "new_dois": 3,
-    "new_pmids": 3,
-    "new_empirical_studies": 1,
-    "math": "R=1/2-1/(4*(1+d)), d=min(1,2*b+1/(2*a)); a=0 gives d=1. Improvement iff b<1/2 and a>1/(2*(1-2*b)). Infinite amplitude floor uses d=min(1,2*b).",
+    "new_dois": 4,
+    "new_pmids": 0,
+    "new_empirical_studies": 0,
+    "math": "inf sigma_min(D C+E)=max(0,1/8-rho); shared positive row gains alone preserve rank. Unstructured additive envelope for gain error includes singular matrices.",
     "computed": true,
     "new_selective_control": false
   },
