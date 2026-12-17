@@ -1,0 +1,167 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-175",
+  "scheduled_slot": "2026-12-17T07:11:21Z",
+  "parent": "BKM-174",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "id": "pmlr-v128-vovk20a",
+      "year": 2020,
+      "url": "https://proceedings.mlr.press/v128/vovk20a.html",
+      "finding": "adaptive split predictive calibration",
+      "doi": null,
+      "pmid": null,
+      "type": "statistical_methods",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "distribution shift; no physiological validation",
+      "new_id": true
+    },
+    {
+      "id": "pmlr-v329-azizi26a",
+      "year": 2026,
+      "url": "https://proceedings.mlr.press/v329/azizi26a.html",
+      "finding": "predefined modality strata require exchangeability",
+      "doi": null,
+      "pmid": null,
+      "type": "statistical_methods",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "distribution shift; no physiological validation",
+      "new_id": true
+    },
+    {
+      "id": "pmlr-v162-marx22a",
+      "year": 2022,
+      "url": "https://proceedings.mlr.press/v162/marx22a.html",
+      "finding": "held-out modular calibration; 17 regression datasets",
+      "doi": null,
+      "pmid": null,
+      "type": "statistical_methods",
+      "access": "abstract",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": null,
+      "units": null,
+      "effect_size": null,
+      "uncertainty": null,
+      "confounders": "distribution shift; no physiological validation",
+      "new_id": true
+    }
+  ],
+  "new_empirical_studies": 0,
+  "new_evidence": [],
+  "measurement": "Y=D C+E; independent reference R=D C+N; ||N||2<=b; score S=||Y-R||2+b",
+  "dynamics": "dx/dt=F(x,u,v,w;theta), unidentified; u voluntary, v external feedback, w disturbances",
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "x",
+      "C",
+      "D",
+      "E",
+      "N",
+      "Y",
+      "R",
+      "S"
+    ],
+    "edges": [
+      [
+        "u",
+        "x",
+        "unknown"
+      ],
+      [
+        "C",
+        "Y",
+        "linear"
+      ],
+      [
+        "D",
+        "Y",
+        "positive row gain"
+      ],
+      [
+        "E",
+        "Y",
+        "additive"
+      ],
+      [
+        "C",
+        "R",
+        "linear"
+      ],
+      [
+        "D",
+        "R",
+        "positive row gain"
+      ],
+      [
+        "N",
+        "R",
+        "additive"
+      ],
+      [
+        "Y",
+        "S",
+        "norm difference"
+      ],
+      [
+        "R",
+        "S",
+        "norm difference"
+      ]
+    ],
+    "evidence": "synthetic"
+  },
+  "mathematical_synthesis": {
+    "result": "For exchangeable whole-matrix calibration blocks, q=max of 19 scores gives >=19/20 marginal coverage for next block. If sigma_min(Y)>q, false rank certification probability <=1/20 unconditionally, not conditional on approval. Reference error bound b required.",
+    "proof": "Triangle inequality bounds ||E||2 by S. Exchangeable rank gives coverage; Weyl implies full rank of DC and hence C for positive D. Conditional false approval can be 1 if approval occurs only on the 1/20 miscoverage event.",
+    "counterexample": "Two independent endpoint ranks uniform on 1..20; each misses at rank 20; joint failure 39/400, not 1/20.",
+    "code": "let count=0,violations=0;for(let i=0;i<20;i++)for(let j=0;j<20;j++){count++;if(Math.max(i,j)>18)violations++}",
+    "output": {
+      "count": 400,
+      "violations": 39,
+      "joint_failure": 0.0975
+    },
+    "novel_theorem_claim": false,
+    "falsification": "Under stated exchangeability and reference bound, unconditional false certificate rate exceeding 1/20 in exact probability model"
+  },
+  "access_assessment": {
+    "observability": "conditional reference calibration",
+    "modulation": null,
+    "causality": null,
+    "selectivity": "local rank certificate only",
+    "bidirectionality": null,
+    "feedback_free_retention": null,
+    "generalizability": null
+  },
+  "negative_findings": [
+    "Marginal coverage is not conditional approval reliability",
+    "Separate 95% endpoints can yield 90.25% joint coverage",
+    "No physiological validation"
+  ],
+  "red_team": [
+    "Reference may share bias or alter target",
+    "Exchangeability fails under learning or drift",
+    "Common arousal not separated",
+    "No human sample or effect sizes",
+    "Publication bias not assessed"
+  ],
+  "next_frontier": "F09b",
+  "next_question": "How many independent calibration blocks are needed to certify conditional false approval risk with a separate validation set?"
+}
