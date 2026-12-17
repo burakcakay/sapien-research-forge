@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-174",
-  "last_path": "BKM/runs/20261216T011121Z-BKM-174.json",
-  "last_commit": "f5dcf962858cbfa000aa1ffb84a5635360dafb4b",
+  "last_run": "BKM-175",
+  "last_path": "BKM/runs/20261217T071121Z-BKM-175.json",
+  "last_commit": "6c076d0c91e5709c76a116b06cdbc0669f5f30ad",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1067,7 +1067,8 @@
     "F09b: pre-register within-person randomized multi-command, feedback-free pre/post and delayed follow-up; independent respiration/EMG/expectancy calibration; active sham and passive comparator; simultaneous confidence bounds on singular values and equivalence margins on off-target outputs.",
     "BKM-171: asymmetric calibration synthetic minimax witness; no empirical update; F09b remains open.",
     "BKM-172: bounded reference calibration threshold; synthetic only. How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?",
-    "BKM-174: structured positive row gain rank certificate; additive cross-talk bound remains unvalidated in humans."
+    "BKM-174: structured positive row gain rank certificate; additive cross-talk bound remains unvalidated in humans.",
+    "BKM-175: joint matrix calibration gives marginal false rank approval bound, not conditional reliability; independent reference error and exchangeability unvalidated."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1790,12 +1791,13 @@
     "27998484",
     "18354243"
   ],
-  "next_question": "Can independent held-out calibration bound additive cross-talk after shared row-gain correction, with simultaneous confidence coverage?",
+  "next_question": "How many independent calibration blocks are needed to certify conditional false approval risk with a separate validation set?",
   "last_delta": {
-    "new_dois": 4,
+    "new_dois": 0,
     "new_pmids": 0,
+    "new_other_ids": 3,
     "new_empirical_studies": 0,
-    "math": "inf sigma_min(D C+E)=max(0,1/8-rho); shared positive row gains alone preserve rank. Unstructured additive envelope for gain error includes singular matrices.",
+    "math": "For exchangeable whole-matrix calibration blocks, q=max of 19 scores gives >=19/20 marginal coverage for next block. If sigma_min(Y)>q, false rank certification probability <=1/20 unconditionally, not conditional on approval. Reference error bound b required.",
     "computed": true,
     "new_selective_control": false
   },
@@ -1804,6 +1806,9 @@
     "pmlr-v204-tebjou23a",
     "10.26078/beqj-ye69",
     "pmlr-v258-timans25a",
-    "pmlr-v267-dheur25a"
+    "pmlr-v267-dheur25a",
+    "pmlr-v128-vovk20a",
+    "pmlr-v329-azizi26a",
+    "pmlr-v162-marx22a"
   ]
 }
