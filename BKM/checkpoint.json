@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-175",
-  "last_path": "BKM/runs/20261217T071121Z-BKM-175.json",
-  "last_commit": "6c076d0c91e5709c76a116b06cdbc0669f5f30ad",
+  "last_run": "BKM-176",
+  "last_path": "BKM/runs/20261229T131121Z-BKM-176.json",
+  "last_commit": "6987e440388e4890abb7b1ba2ab61e4ecc9f78ad",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -753,7 +753,12 @@
     "10.1137/S0895479896313978",
     "10.3390/app14041417",
     "10.1137/S089547989222758X",
-    "10.1137/S0895479802405744"
+    "10.1137/S0895479802405744",
+    "10.1007/s11121-026-01957-5",
+    "10.1007/s42761-024-00291-9",
+    "10.1192/j.eurpsy.2023.2",
+    "10.3390/jpm16010023",
+    "10.1016/j.brat.2021.103863"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1068,7 +1073,8 @@
     "BKM-171: asymmetric calibration synthetic minimax witness; no empirical update; F09b remains open.",
     "BKM-172: bounded reference calibration threshold; synthetic only. How does uncertain reference-to-target gain transport change the calibration threshold and within-person rank certificate?",
     "BKM-174: structured positive row gain rank certificate; additive cross-talk bound remains unvalidated in humans.",
-    "BKM-175: joint matrix calibration gives marginal false rank approval bound, not conditional reliability; independent reference error and exchangeability unvalidated."
+    "BKM-175: joint matrix calibration gives marginal false rank approval bound, not conditional reliability; independent reference error and exchangeability unvalidated.",
+    "BKM-176: frozen IID independent approved audit CP; 59 zero-failure approvals, 93 with one, 124 with two at alpha=delta=.05. At a=.2, 354 total opportunities for >=59 with 95% planning probability. Conservative missing audit failure and independent reference bound required; no physiological validation. Five abstract-level studies, personalized main null and no durable selective control. Prior F09b gaps retained."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1789,15 +1795,20 @@
     "39913007",
     "16229910",
     "27998484",
-    "18354243"
+    "18354243",
+    "42576136",
+    "40605941",
+    "36645098",
+    "41590516",
+    "33872957"
   ],
-  "next_question": "How many independent calibration blocks are needed to certify conditional false approval risk with a separate validation set?",
+  "next_question": "F09b: independently calibrate audit reference errors and acceptance prevalence by participant/context; test whether certified selector improves net benefit versus fixed operator policy on new subjects, with feedback-free delayed endpoint.",
   "last_delta": {
-    "new_dois": 0,
-    "new_pmids": 0,
-    "new_other_ids": 3,
-    "new_empirical_studies": 0,
-    "math": "For exchangeable whole-matrix calibration blocks, q=max of 19 scores gives >=19/20 marginal coverage for next block. If sigma_min(Y)>q, false rank certification probability <=1/20 unconditionally, not conditional on approval. Reference error bound b required.",
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_other_ids": 1,
+    "new_empirical_studies": 5,
+    "math": "conditional approval CP; independent audit and acceptance-cost planning",
     "computed": true,
     "new_selective_control": false
   },
@@ -1809,6 +1820,13 @@
     "pmlr-v267-dheur25a",
     "pmlr-v128-vovk20a",
     "pmlr-v329-azizi26a",
-    "pmlr-v162-marx22a"
-  ]
+    "pmlr-v162-marx22a",
+    "arXiv:2110.01052"
+  ],
+  "ATARAXIA": {
+    "candidate": "v0.31-CERTIFICATA",
+    "status": "research_candidate_not_validated",
+    "last_path": "BKM/runs/20261229T131121Z-BKM-176.json",
+    "next_question": "Does a cheap context gate achieve lower total validated cost at equal target performance and risk than fixed control?"
+  }
 }
