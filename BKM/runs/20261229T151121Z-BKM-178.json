@@ -1,0 +1,385 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-178",
+  "scheduled_slot": "2026-12-29T15:11:21Z",
+  "parent": "BKM-177",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "doi": "10.1002/smi.3507",
+      "pmid": "39707816",
+      "date": "2025-02",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39707816/",
+      "type": "micro_randomized_trial",
+      "species": "human",
+      "n": 161,
+      "control": "health information snippets; 60:40 exercise/control randomization",
+      "measurement": "positive and negative emotion EMA",
+      "unit": "1-5 scale points",
+      "effect": {
+        "positive_beta": 0.09,
+        "negative_beta": -0.07,
+        "ema_missing_fraction": 0.35,
+        "participants_completing_flows": 146,
+        "exercise_flows": 2352,
+        "control_flows": 1694,
+        "defusion_positive_p": 0.072,
+        "defusion_negative_beta": -0.05,
+        "positive_day_interaction_p": 0.04,
+        "negative_day_interaction_p": 0.21
+      },
+      "uncertainty": {
+        "positive_CI95": [
+          0.06,
+          0.12
+        ],
+        "negative_CI95": [
+          -0.1,
+          -0.04
+        ],
+        "defusion_negative_CI95": [
+          -0.1,
+          -0.01
+        ]
+      },
+      "confounder": "MAR imputation not independently verified; repeated measures; some participants reported distress from routine; no separate long-term control; category comparisons not individual benefit certification",
+      "access": "publisher_methods_results",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1016/j.invent.2026.100903",
+      "pmid": "41583131",
+      "date": "2026-01-08",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41583131/",
+      "type": "three_arm_RCT",
+      "species": "human",
+      "n": 194,
+      "control": "stress psychoeducation; one vs three prompts/day",
+      "measurement": "CES-D, PSS-10, DERS-18",
+      "unit": "scale scores",
+      "effect": {
+        "both_training_arms_better_than_control_post": true,
+        "frequency_between_arm_post_difference_detected": false,
+        "three_month_ER_improvement_sustained_only_three_prompt_arm": true
+      },
+      "uncertainty": null,
+      "confounder": "bundled ER skills, self-report, sustained within-arm finding alone not proof of between-arm difference or feedback-free retention",
+      "access": "abstract",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1016/j.janxdis.2024.102858",
+      "pmid": "38657408",
+      "date": "2024-03-24",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38657408/",
+      "type": "parallel_RCT",
+      "species": "human",
+      "n": 191,
+      "control": "self-monitoring app; 96 vs 95",
+      "measurement": "momentary depression, anxiety, mindfulness; SAD and comorbid symptoms",
+      "unit": "Cohen d",
+      "effect": {
+        "momentary_between_group_d_range": [
+          -0.1,
+          0.11
+        ],
+        "sustained_between_group_effect_detected": false
+      },
+      "uncertainty": null,
+      "confounder": "self-reported SAD and outcomes; monitoring active; within-arm improvement not between-arm evidence",
+      "access": "abstract",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1093/abm/kay067",
+      "pmid": "30192907",
+      "date": "2019-05-03",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30192907/",
+      "type": "micro_randomized_trial_behavioral_analogue",
+      "species": "human",
+      "n": 44,
+      "control": "no suggestion and antisedentary suggestion",
+      "measurement": "30-minute step count",
+      "unit": "steps",
+      "effect": {
+        "any_suggestion_steps": 35,
+        "any_suggestion_p": 0.06,
+        "walking_steps": 59,
+        "walking_p": 0.02,
+        "initial_walking_steps": 271,
+        "declines_over_time": true,
+        "antisedentary_effect_detected": false
+      },
+      "uncertainty": null,
+      "confounder": "walking behavior not physiological selective control; opportunity and history dependence; small cohort",
+      "access": "abstract",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    }
+  ],
+  "new_empirical_publications": 4,
+  "new_empirical_studies": 4,
+  "independent_cohort_overlap_audit": "distinct reports, overlap not independently verified",
+  "BKM": {
+    "classification": "application_of_bounded_outcome_partial_identification_and_randomized_policy_evaluation",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "observation": "y=H(x)+epsilon",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbance"
+    },
+    "types": {
+      "G": "frozen pre-assignment recommendation 1=A,0=B",
+      "T": "randomized assigned operator A/B",
+      "Y": "bounded utility [0,1], safety separately constrained",
+      "R": "outcome observed indicator",
+      "q": "P(G=1) in deployment population",
+      "r": "P(R=1|G,T)",
+      "m": "E[Y|R=1,G,T]",
+      "d_g": "E[Y(A)-Y(B)|G=g]",
+      "c": "incremental cost per opportunity",
+      "K": "incremental setup and verification cost",
+      "tau": "independently bounded absolute transport drift in conditional contrasts"
+    },
+    "assumptions": [
+      "consistency and well-defined assignment versions",
+      "randomized assignment within predeclared G or correct logged propensity and standardization",
+      "no interference; fixed one-step history or randomized blocks with common history distribution",
+      "bounded outcomes, roster of all eligible opportunities",
+      "positivity both arms in each G",
+      "population cell moments treated as known for identification; finite sampling needs simultaneous cluster-level uncertainty",
+      "q and tau independently transported; not inferred from trial fit",
+      "all policies share eligible opportunity definition; safety and target noninferiority separately established"
+    ],
+    "equations": {
+      "cell_interval": "[r*m,r*m+1-r]",
+      "contrast_interval": "[L_A-U_B,U_A-L_B]",
+      "covariance": "Cov(G,Y(A)-Y(B))=q(1-q)(d1-d0)",
+      "gain_vs_B": "q*d1-c",
+      "gain_vs_A": "-(1-q)*d0-c",
+      "transport": "d_g_target in [l_g-tau_g,u_g+tau_g] intersect [-1,1]",
+      "robust_gain": "min over q endpoints of min(q*(l1-tau1),-(1-q)*(u0+tau0))-c (clip contrast bounds if needed)",
+      "amortization": "N*g>K",
+      "symmetric_audit_gate": "r>(1+tau+(c+K/N)/q_min)/1.4 for m_high=.8,m_low=.4, symmetric q range with q_min=min(q_L,1-q_U), positive gains"
+    },
+    "derivation": "Missing conditional outcome can take any mean in [0,1]; mixtures give sharp cell bounds. Cross-cell potential-outcome couplings unconstrained, hence difference extrema attainable. Conditioning on frozen recommendation before randomization identifies marginal potential-outcome means without gate-effect independence. Gain identities follow by cancellation on strata selecting comparator. Transport extrema attained at box endpoints. These are identification bounds, not confidence intervals; known methods, no new general theorem claim.",
+    "tests": {
+      "language": "JavaScript integer arithmetic",
+      "code": "function test(){const out=[];for(const r of [90,75]){let m=100-r,a=8*r/10,b=4*r/10;let lo=a-b-m,hi=a-b+m;let count=0,viol=0,minB=Infinity,minA=Infinity,minCov=Infinity,maxCov=-Infinity;for(const q of [40,50,60])for(let i=0;i<=m;i++)for(let j=0;j<=m;j++)for(let k=0;k<=m;k++)for(let l=0;l<=m;l++){let A1=a+i,B1=b+j,A0=b+k,B0=a+l;let gate=q*A1+(100-q)*B0-400;let gb=gate-(q*B1+(100-q)*B0),ga=gate-(q*A1+(100-q)*A0);let cov=q*(100-q)*(A1-B1-A0+B0);count++;if(gb<q*lo-400||ga<(100-q)*lo-400||gb>q*hi-400||ga>(100-q)*hi-400||cov<2*q*(100-q)*lo||cov>2*q*(100-q)*hi)viol++;minB=Math.min(minB,gb);minA=Math.min(minA,ga);if(q===50){minCov=Math.min(minCov,cov);maxCov=Math.max(maxCov,cov)}}let tau=6;let tlo=lo-tau;let lower=Math.min(40*tlo,60*tlo)-400;out.push({observed_percent:r,completions_times_q:count,violations:viol,delta1_bounds:[lo/100,hi/100],delta0_bounds:[-hi/100,-lo/100],cov_q_half_bounds:[minCov/1e6,maxCov/1e6],min_gain_q_range:[minB/10000,minA/10000],transport_tau:.06,transport_lower_gain:lower/10000,horizon_K6:lower>0?Math.floor(60000/lower)+1:null})}return out}",
+      "output": [
+        {
+          "observed_percent": 90,
+          "completions_times_q": 43923,
+          "violations": 0,
+          "delta1_bounds": [
+            0.26,
+            0.46
+          ],
+          "delta0_bounds": [
+            -0.46,
+            -0.26
+          ],
+          "cov_q_half_bounds": [
+            0.13,
+            0.23
+          ],
+          "min_gain_q_range": [
+            0.064,
+            0.064
+          ],
+          "transport_tau": 0.06,
+          "transport_lower_gain": 0.04,
+          "horizon_K6": 151
+        },
+        {
+          "observed_percent": 75,
+          "completions_times_q": 1370928,
+          "violations": 0,
+          "delta1_bounds": [
+            0.05,
+            0.55
+          ],
+          "delta0_bounds": [
+            -0.55,
+            -0.05
+          ],
+          "cov_q_half_bounds": [
+            0.025,
+            0.275
+          ],
+          "min_gain_q_range": [
+            -0.02,
+            -0.02
+          ],
+          "transport_tau": 0.06,
+          "transport_lower_gain": -0.046,
+          "horizon_K6": null
+        }
+      ],
+      "elapsed_ms": 360,
+      "resource": "integer enumeration of every binary missing-success-count completion for four 100-opportunity synthetic cells and three prevalence values; no raw human data"
+    },
+    "access_assessment": {
+      "observability": "bounded outcome only; independent reference needed",
+      "causality": "conditional randomized proximal assignment effect design, not biological mediation",
+      "selectivity": null,
+      "bidirectionality": null,
+      "retention": null,
+      "generalization": null
+    },
+    "biological_validation": false,
+    "novel_theorem_claim": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.33-CELLULA",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "change": "freeze and log recommendation before random assignment; retain missing and abstained opportunities; LEARNER stores bounded recommendation-by-assignment contrasts; GUARD rejects unsupported superiority and separate safety violations",
+    "traditional_function_mapping": {
+      "focused_attention": "LOCK",
+      "open_monitoring": "SCAN/SILENT",
+      "decentering": "DECOUPLE",
+      "relaxation": "RELEASE",
+      "positive_experience": "EUPHORIA",
+      "daily_routine": "TRANSFER"
+    },
+    "outcomes_separate": [
+      "attention",
+      "mind_wandering_recovery",
+      "acceptance",
+      "emotional_regulation",
+      "interoceptive_accuracy",
+      "positive_affect",
+      "cognitive_cost",
+      "safety"
+    ],
+    "design": {
+      "arms": [
+        "fixed A",
+        "fixed B",
+        "frozen gate",
+        "active neutral control",
+        "yoked prompts"
+      ],
+      "embedded_audit": "log G and eligibility before assignment, randomize A/B in both recommendation cells, log propensity, all allocated slots and reason for missing; one randomized audit block per participant/day initially; cluster inference at participant level; separate no-prompt/neutral comparisons",
+      "ablation": "LOCK external neutral attention vs natural-breath attention, same duration and expectancy, randomize sequence in separate blocks; compare observation burden and cost; no respiratory manipulation",
+      "measurements": "attention task accuracy/RT, recovery latency, acceptance scale, emotional regulation score, calibrated interoceptive discrimination not counting, positive affect, time and dual-task load, adverse events separately",
+      "bias": "blinded outcome assessors where possible; matched expectancy, independently measured shared arousal/respiration/movement and measurement reactivity; missingness worst-case bounds; participant-level simultaneous uncertainty",
+      "transfer": "delayed no-feedback first test, new context, randomized policy-level ITT, no-prompt context with independent low-reactivity measurement, separate equivalence and safety gates",
+      "safety": "natural breathing, low intensity only, stop on distress, supervised when needed, not clinical care",
+      "independent_replication": true
+    },
+    "superiority_established": false
+  },
+  "mechanism_graph": [
+    {
+      "from": "missing_outcome_mass",
+      "to": "identified_contrast_width",
+      "sign": "+",
+      "evidence": "analytic",
+      "condition": "bounded outcomes no MAR assumption"
+    },
+    {
+      "from": "preassignment_randomization_in_recommendation_cells",
+      "to": "gate_effect_identifiability",
+      "sign": "+",
+      "evidence": "analytic",
+      "condition": "positivity, consistency, common eligible history and complete or bounded outcomes"
+    },
+    {
+      "from": "transport_drift",
+      "to": "certified_net_advantage",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "independent rectangular drift cap"
+    },
+    {
+      "from": "ROOM_exercise_assignment",
+      "to": "proximal_positive_affect",
+      "sign": "+",
+      "evidence": "PMID:39707816",
+      "condition": "WCLS, 35% missing EMA, MAR imputation"
+    },
+    {
+      "from": "ROOM_defusion_assignment",
+      "to": "positive_affect",
+      "sign": null,
+      "evidence": "PMID:39707816",
+      "condition": "p=.072, no equivalence"
+    },
+    {
+      "from": "mindfulness_vs_monitoring",
+      "to": "sustained_SAD_outcome_advantage",
+      "sign": null,
+      "evidence": "PMID:38657408",
+      "condition": "no detected between-group effect"
+    },
+    {
+      "from": "prompt_frequency",
+      "to": "post_ER_advantage",
+      "sign": null,
+      "evidence": "PMID:41583131",
+      "condition": "no detected between-training-arm difference"
+    },
+    {
+      "from": "study_day",
+      "to": "walking_prompt_effect",
+      "sign": "-",
+      "evidence": "PMID:30192907",
+      "condition": "behavioral analogue not physiological control"
+    }
+  ],
+  "negative": [
+    "complete-case success can coexist with nonpositive worst-case net value",
+    "randomized proximal self-report not evidence of durable selective control",
+    "additional prompts do not guarantee immediate incremental benefit",
+    "MAR is not established by observed missingness predictors",
+    "no new human experiments or raw analysis"
+  ],
+  "red_team": [
+    "recommendation changes after audit prompts",
+    "positivity failure in rare strata",
+    "treatment affects later eligibility and histories; proximal values not full policy effects",
+    "unknown outcome scale weights; report vector and independent safety",
+    "informative missingness and uncalibrated transport drift",
+    "shared arousal/expectancy and observer reactivity",
+    "reference error; independent replication absent"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "missingness- and transport-aware gate acceptance",
+    "ATARAXIA_to_BKM": "allocate audit budget to binding recommendation strata without selective inference or lost positivity"
+  },
+  "next_frontier": "F09b",
+  "next_question": "How can stratified randomized audits allocate scarce observations to the binding comparator while preserving positive assignment probability, valid cluster-level simultaneous uncertainty and no-prompt transport calibration?",
+  "open_questions": [
+    "How can stratified randomized audits allocate scarce observations to the binding comparator while preserving positive assignment probability, valid cluster-level simultaneous uncertainty and no-prompt transport calibration?",
+    "independent nuisance/reference calibration",
+    "delayed signed feedback-free transfer",
+    "measure physical audit and monitoring cost",
+    "verify cohort overlap and audit source pairings"
+  ],
+  "human_experiments": 0
+}
