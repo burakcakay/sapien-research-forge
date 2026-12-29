@@ -1,0 +1,350 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-176",
+  "scheduled_slot": "2026-12-29T13:11:21Z",
+  "parent": "BKM-175",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "pmid": "42576136",
+      "doi": "10.1007/s11121-026-01957-5",
+      "date": "2026-08-10",
+      "authors": "Tran et al.",
+      "n": 75,
+      "type": "micro_randomized",
+      "species": "human",
+      "control": "brief reminder and no intervention",
+      "measurement": "momentary stress",
+      "unit": "self-report scale",
+      "effect": {
+        "main_effect": "not detected",
+        "stressor_interaction": "smaller reported increase with guided practice"
+      },
+      "uncertainty": null,
+      "confounder": "self-report; stressor exposure not randomized; no durable endpoint",
+      "access": "indexed_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42576136/",
+      "new_id": true
+    },
+    {
+      "pmid": "40605941",
+      "doi": "10.1007/s42761-024-00291-9",
+      "date": "2025-01-24",
+      "authors": "Bolzenkötter et al.",
+      "n": 91,
+      "type": "micro_randomized",
+      "species": "human",
+      "control": "active control task",
+      "measurement": "rumination and negative affect",
+      "unit": "self-report scale",
+      "effect": {
+        "levels": "lower",
+        "dynamics": "no reliable effect"
+      },
+      "uncertainty": null,
+      "confounder": "proximal self-report; repeated prompts; no autonomic measure",
+      "access": "indexed_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40605941/",
+      "new_id": true
+    },
+    {
+      "pmid": "36645098",
+      "doi": "10.1192/j.eurpsy.2023.2",
+      "date": "2023-01-16",
+      "authors": "Zainal and Newman",
+      "n": 110,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "self-monitoring placebo",
+      "measurement": "GAD severity, perseveration, inhibition",
+      "unit": "standardized d",
+      "effect": {
+        "severity_perseveration_d": [
+          0.393,
+          0.394
+        ],
+        "trait_mindfulness_inhibition_d": [
+          0.28,
+          0.303
+        ]
+      },
+      "uncertainty": null,
+      "confounder": "bundled training; continued practice not excluded; clinical sample",
+      "access": "indexed_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36645098/",
+      "new_id": true
+    },
+    {
+      "pmid": "41590516",
+      "doi": "10.3390/jpm16010023",
+      "date": "2026-01-04",
+      "authors": "Goodwin et al.",
+      "n": 212,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "standard care",
+      "measurement": "EMA stress",
+      "unit": "scale not extracted",
+      "effect": {
+        "primary_p": 0.496,
+        "recommendation_follower_B": -0.67,
+        "SE": 0.34,
+        "p": 0.049
+      },
+      "uncertainty": {
+        "primary_CI": null
+      },
+      "confounder": "postrandomization adherence selection; bundled meditation/yoga/walking",
+      "access": "indexed_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41590516/",
+      "new_id": true
+    },
+    {
+      "pmid": "33872957",
+      "doi": "10.1016/j.brat.2021.103863",
+      "date": "2021-04-10",
+      "authors": "Stewart et al.",
+      "n": 78,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "control recording",
+      "measurement": "worry and attentional measures",
+      "unit": null,
+      "effect": "no superiority on measured endpoints",
+      "uncertainty": null,
+      "confounder": "probable GAD sample; one-week intervention; not identical to mindfulness",
+      "access": "indexed_abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33872957/",
+      "new_id": true
+    },
+    {
+      "id": "arXiv:2110.01052",
+      "date": "2025-06",
+      "doi": null,
+      "pmid": null,
+      "url": "https://www.gsb.stanford.edu/faculty-research/publications/learn-then-test-calibrating-predictive-algorithms-achieve-risk",
+      "type": "statistical_methods",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "finite_sample_risk_control",
+      "unit": null,
+      "effect": null,
+      "uncertainty": null,
+      "confounder": "requires independent validation for application",
+      "access": "abstract",
+      "finding": "Learn then Test precedent; no novel statistical theorem claim"
+    }
+  ],
+  "new_empirical_studies": 5,
+  "BKM": {
+    "classification": "known_exact_binomial_risk_control_applied",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "observation": "y=H(x)+epsilon; Y=D*C+E; R=D*C+N",
+    "types": {
+      "u": "voluntary_input",
+      "v": "feedback",
+      "w": "disturbance",
+      "C": "local control response matrix",
+      "D": "positive diagonal row gain",
+      "Y": "measured matrix",
+      "R": "audit reference",
+      "b": "independent spectral error bound",
+      "A": "frozen approval event",
+      "Z": "conservative failure indicator among approvals",
+      "a": "approval probability",
+      "alpha": "risk tolerance",
+      "delta": "confidence error"
+    },
+    "assumptions": [
+      "fixed approval rule before validation",
+      "independent identically distributed whole participant or independently sampled blocks in same deployment regime",
+      "independent reference error bound holds on all audited blocks or separately budget its failure",
+      "missing or ambiguous audit counted as failure",
+      "positive diagonal D",
+      "no adaptive threshold reuse"
+    ],
+    "derivation": "A=1[sigma_min(Y)>q]. Z=1[sigma_min(R)<=b OR reference unavailable] among approvals. Under ||N||_2<=b, true rank failure implies Z=1. Given m approvals from fixed IID validation, K=sum Z ~ Bin(m,r_Z), condition on m. One-sided CP U=Beta^{-1}(1-delta;K+1,m-K) (U=1 if K=m). Certify P(rank failure|A)<=r_Z<=U when U<=alpha. For K=0 U=1-delta^(1/m); m>=ceil(log(delta)/log(1-alpha)). With approval prevalence a, fixed total N gives M~Bin(N,a); choose min N:P(M>=m)>=0.95 for separate planning target. If reference bound probabilistic only, add separately valid conditional error budget or count uncertainty as failure; unconditional bound does not suffice.",
+    "cost_model": "expected validation opportunities m/a; cost K0+c*E[N]; amortization deployment horizon H*(net savings per opportunity)>K0+c*E[N], conditional on independently demonstrated safety and target performance. Fixed-N design replaces E[N] with N. Costs are illustrative only.",
+    "computed": {
+      "language": "Python scipy",
+      "code": "from scipy.stats import binom,beta\nimport numpy as np\nfor k in [0,1,2]:\n n=k+1\n while binom.cdf(k,n,.05)>.05:n+=1\n print(k,n,beta.ppf(.95,k+1,n-k))\nfor a in [.1,.2,.5,.8]:\n N=59\n while binom.sf(58,N,a)<.95:N+=1\n print(a,59/a,N,binom.sf(58,N,a))\np=np.linspace(.050001,1,1000);mx=0;checks=0\nfor n in range(1,201):\n ks=np.arange(n+1);accepted=ks[binom.cdf(ks,n,.05)<=.05]\n if len(accepted):\n  mx=max(mx,float(binom.cdf(accepted[-1],n,p).max()));checks+=len(p)\nprint(checks,mx)",
+      "output": {
+        "min_approved_by_failures": [
+          [
+            0,
+            59,
+            0.04950760988822693
+          ],
+          [
+            1,
+            93,
+            0.049993978387988317
+          ],
+          [
+            2,
+            124,
+            0.04990017122831202
+          ]
+        ],
+        "planning_a_expected_fixedN_probability": [
+          [
+            0.1,
+            590,
+            715,
+            0.950600415597298
+          ],
+          [
+            0.2,
+            295,
+            354,
+            0.9514480008701395
+          ],
+          [
+            0.5,
+            118,
+            137,
+            0.9564333867623266
+          ],
+          [
+            0.8,
+            73.75,
+            81,
+            0.9557394010567583
+          ]
+        ],
+        "grid_checks": 142000,
+        "max_false_certification_probability": 0.04997177666460028
+      }
+    },
+    "falsification": "Reject application if independently audited reference error/transport fails, audit outcome distribution shifts, or prospectively sampled independent deployment blocks exceed prespecified risk; CP proof conditional on assumptions.",
+    "access_assessment": {
+      "observability": "conditional",
+      "causality": null,
+      "selectivity": "local rank conditional certificate not actuator count",
+      "bidirectionality": null,
+      "retention": null,
+      "generalization": null
+    },
+    "novel_theorem_claim": false,
+    "biological_validation": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.31-CERTIFICATA",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "change": "freeze selector, audit approval-conditioned errors conservatively, abstain or revert to neutral safe control when unsupported; compare coverage, validation cost and benefits",
+    "outcomes_separate": [
+      "attention",
+      "mind_wandering_recovery",
+      "acceptance",
+      "emotional_regulation",
+      "interoceptive_accuracy",
+      "positive_affect",
+      "cognitive_cost",
+      "safety"
+    ],
+    "design": {
+      "arms": [
+        "fixed operator",
+        "adaptive frozen selector",
+        "yoked nonadaptive schedule",
+        "active neutral control"
+      ],
+      "randomized": true,
+      "matched_duration_and_expectancy": true,
+      "common_arousal_and_measurement_bias": true,
+      "participant_block_independence": true,
+      "operator_ablation": "prespecified SCAN vs SCAN+DECOUPLE, independent validation",
+      "delayed_no_prompt_followup": true,
+      "held_out_context": true,
+      "adverse_events": true,
+      "independent_replication": true,
+      "natural_breathing_only": true,
+      "stop_on_discomfort": true,
+      "clinical_supervision_when_needed": true
+    },
+    "superiority_established": false
+  },
+  "mechanism_graph": [
+    {
+      "from": "approval_prevalence",
+      "to": "validation_cost",
+      "sign": "-",
+      "evidence": "binomial_model",
+      "condition": "fixed approved quota and positive per opportunity cost"
+    },
+    {
+      "from": "uncertain_audit",
+      "to": "conservative_failure_count",
+      "sign": "+",
+      "evidence": "definition",
+      "condition": "missing counted as failure"
+    },
+    {
+      "from": "guided_mindfulness_assignment",
+      "to": "stressor_associated_reported_stress",
+      "sign": "-",
+      "evidence": "PMID:42576136",
+      "condition": "moderation; no main effect"
+    },
+    {
+      "from": "momentary_mindfulness_assignment",
+      "to": "negative_affect_level",
+      "sign": "-",
+      "evidence": "PMID:40605941",
+      "condition": "proximal self-report"
+    },
+    {
+      "from": "personalized_intervention_assignment",
+      "to": "stress",
+      "sign": null,
+      "evidence": "PMID:41590516",
+      "condition": "primary null"
+    }
+  ],
+  "negative": [
+    "marginal guarantee not conditional",
+    "rare approval can make validation prohibitively expensive",
+    "uncertain audit cannot be coded success",
+    "personalized intervention superiority not demonstrated",
+    "proximal subjective benefit not retained selective control"
+  ],
+  "red_team": [
+    "reference may alter target or share bias",
+    "correlated repeated sessions not independent blocks",
+    "conditional risk pooled over approvals not individual guarantee",
+    "adaptive selection or distribution shift invalidates frozen audit",
+    "cost weights unmeasured",
+    "source abstracts only; cohort overlap not formally audited"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "approval-conditioned audit plus coverage and amortization gate",
+    "ATARAXIA_to_BKM": "Does a cheap context gate achieve lower total validated cost at equal target performance and risk than fixed control?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "F09b: independently calibrate audit reference errors and acceptance prevalence by participant/context; test whether certified selector improves net benefit versus fixed operator policy on new subjects, with feedback-free delayed endpoint.",
+  "open_questions": [
+    "independent physiological reference bound b",
+    "separate strata and deployment prevalence lower bounds",
+    "no-feedback delayed signed control and off-target equivalence",
+    "real physical costs and independent randomized selector utility"
+  ],
+  "canonical_unique_new_sources": 5,
+  "human_experiments": 0
+}
