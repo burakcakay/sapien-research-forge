@@ -1,0 +1,369 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-180",
+  "scheduled_slot": "2026-12-29T17:11:21Z",
+  "parent": "BKM-179",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "author": "Jones et al.",
+      "date": "2026-11-24",
+      "doi": "10.1177/10731911261503855",
+      "pmid": "43075819",
+      "n": 460,
+      "control": "randomized EMA frequencies",
+      "measurement": "stress, anger, happiness; health behaviors",
+      "unit": "scale scores/behavior",
+      "effect": {
+        "stress_anger": "lower with higher frequency",
+        "happiness": "higher",
+        "health_behavior_substantive_effect": false
+      },
+      "uncertainty": null,
+      "confounder": "no no-measurement arm established from abstract; precision and reactivity not separated; raw data on request; OSF 27kbw code listed",
+      "access": "abstract and data availability",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43075819/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "author": "Greve and Was",
+      "date": "2022-06-18",
+      "doi": "10.1016/j.concog.2022.103355",
+      "pmid": "35728359",
+      "n": null,
+      "control": "four randomized probe frequencies (1–6) in two experiments",
+      "measurement": "reported mind wandering",
+      "unit": "frequency",
+      "effect": {
+        "fewer_probes_operation_span": "less reported wandering",
+        "fewer_probes_video_lecture": "more reported wandering"
+      },
+      "uncertainty": null,
+      "confounder": "task-specific report vs latent change; sample sizes not inspected; no physiological reference",
+      "access": "abstract",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35728359/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "author": "Ottenstein et al.",
+      "date": "2024-01-30",
+      "doi": "10.3758/s13428-024-02346-y",
+      "pmid": "38291223",
+      "n": 313,
+      "control": "3 vs 9 mood prompts/day for 7 days; emotional clarity items 3/day",
+      "measurement": "emotional clarity, mood",
+      "unit": "7-point mood scale; clarity scale not extracted",
+      "effect": {
+        "clarity_time_trend": "increase",
+        "frequency_moderation_detected": false,
+        "systematic_mood_trend_detected": false
+      },
+      "uncertainty": null,
+      "confounder": "clarity sampled equally in groups; both prompted; no zero-prompt arm; student sample",
+      "access": "abstract and publisher methods",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38291223/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "author": "Eisele et al.",
+      "date": "2022-09-29",
+      "doi": "10.1037/pas0001177",
+      "pmid": "36174163",
+      "n": 151,
+      "control": "randomized 30/60 items x 3/6/9 prompts per day for 14 days",
+      "measurement": "response variance, completion time, awareness, affect",
+      "unit": "scale scores/time",
+      "effect": {
+        "interview_n": 50,
+        "within_person_variance": "decrease",
+        "positive_affect": "decrease over time",
+        "reported_awareness": "interview increase versus ESM decrease"
+      },
+      "uncertainty": null,
+      "confounder": "time trends not randomized no-prompt contrast; qualitative subset; potential same-cohort companion reports not counted",
+      "access": "abstract",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36174163/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "author": "Yu and Potts",
+      "date": "2025-12-04",
+      "doi": "10.1177/15500594251393583",
+      "pmid": "41342774",
+      "n": 121,
+      "control": "10-min guided mindful breathing vs green-living talk; randomized",
+      "measurement": "acceptance, ERN, Pe, PES, reaction time",
+      "unit": "self-report/EEG/behavior",
+      "effect": {
+        "acceptance": "higher after mindfulness",
+        "ERN_PES_change_detected": false,
+        "both_groups": "faster RT and larger Pe"
+      },
+      "uncertainty": null,
+      "confounder": "expectancy and repeated-task practice; no delayed or independent selective physiological endpoint; print November 2026",
+      "access": "abstract",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41342774/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "author": "Robison et al.",
+      "date": "2019-02",
+      "doi": "10.3758/s13428-019-01212-6",
+      "pmid": "30788799",
+      "n": null,
+      "control": "three experiments manipulating probe frequency, options and framing",
+      "measurement": "probe responses, behavioral performance",
+      "unit": null,
+      "effect": {
+        "frequency_framing_effect_detected": false
+      },
+      "uncertainty": null,
+      "confounder": "null not equivalence, no absolute zero-probe reference for reports; sample size not extracted",
+      "access": "abstract",
+      "type": "primary_human_experimental_report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30788799/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    }
+  ],
+  "delta": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_empirical_publications": 6,
+    "computed": true,
+    "new_selective_control": false,
+    "math": "two-phase silent audit allocation with passive proxy, independent audit and direct-only economic comparator"
+  },
+  "independent_cohort_overlap_audit": "distinct primary reports, no independent cohort overlap certification; no raw human reanalysis",
+  "BKM": {
+    "classification": "known two-phase regression/control variate estimation and cost allocation application, not a new general theorem",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x,a)",
+    "observation": "y=H(x)+epsilon; X is a passive proxy block contrast; Y is a common endpoint block contrast",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbance",
+      "a": "measurement/assessment intervention, separately randomized"
+    },
+    "types": {
+      "Y": "signed endpoint contrast of two independently randomized policy arms in a participant-pair block; bounded [-1,1]",
+      "X": "cheap passive proxy contrast in same kind of block, bounded [-1,1]",
+      "n": "independent paired X,Y blocks",
+      "m": "independent proxy-only blocks, no participant reused",
+      "N": "n+m",
+      "c": "cost per proxy block",
+      "d": "incremental endpoint cost; direct-only comparator d assumes endpoint can be obtained without proxy",
+      "rho": "within-block population correlation",
+      "beta": "fixed coefficient from independent pilot and planned counts"
+    },
+    "assumptions": [
+      "frozen policy, randomized allocation within each pair, independent blocks, no interference, no anticipatory effect from terminal endpoint sampling; reference measures same endpoint before any perturbing report",
+      "random assignment to paired versus proxy-only audit, same population and identical measurement exposure through target time; no missingness or prespecified pessimistic completion that changes estimand",
+      "X acquisition does not change target relative to direct-only deployment (requires independent factorial sensor/no-sensor validation); no visible prompts; consent required",
+      "covariance and cost estimates from independent pilot, not confirmatory truth; if beta is fixed independently unbiasedness does not require correct covariance but variance-optimality does",
+      "for two fixed comparators, separate signed estimates and simultaneous error allocation; no pooling repeated windows as independent",
+      "common arousal, expectancy, respiration, movement, instrument drift and response-dependent missingness require independent calibration"
+    ],
+    "equations": {
+      "estimator": "T=mean(Y_n)+beta*(mean(X_m)-mean(X_n)); m=0 => T=mean(Y_n)",
+      "bias_if_shift": "E[T]-E[Y_n]=beta*(E[X_m]-E[X_n]); if E[Y_n]-mu_silent=b then total bias=b+beta*delta_X",
+      "variance": "Var(T)=sY^2/n+beta^2*sX^2*(1/n+1/m)-2*beta*Cov(X,Y)/n",
+      "optimal_beta": "beta*=Cov(X,Y)/sX^2*m/(n+m)",
+      "optimal_variance": "V/sY^2=(1-rho^2)/n+rho^2/N",
+      "budget": "c*N+d*n<=B; 0<n<=N",
+      "continuous_ratio": "n/N=sqrt(c*(1-rho^2)/(d*rho^2)), clipped at 1; rho^2=1 boundary infimum n->0, finite n>=1",
+      "continuous_floor": "if rho^2>c/(c+d), V/sY^2=(sqrt(d*(1-rho^2))+sqrt(c*rho^2))^2/B; otherwise (c+d)/B",
+      "direct_only_threshold": "assuming direct endpoint-only cost d, c<d and rho^2>4*c*d/(c+d)^2 is iff strict continuous variance advantage (integer feasibility and independent pilot costs extra); equality no strict gain",
+      "bias_robust": "if independently calibrated |b|<=B0, |delta_X|<=D, subtract B0+|beta|D from lower bound; if no bound cannot claim silent target",
+      "inference": "fixed beta and independent blocks allow Hoeffding on bounded Y-beta X and beta X or Chebyshev with independently certified variance cap; variance planning alone not a CI or amortization proof"
+    },
+    "derivation": "Independence gives variance by splitting T into paired residual mean and proxy-only mean. Differentiate quadratic in beta. Substitute and use Cauchy-Schwarz on (d*n+c*N)((1-rho^2)/n+rho^2/N) with n<=N. Compare with direct cost d/B and square the nonnegative inequality; finite allocation enumerated. A common sensor effect can shift both proxy cohorts identically and leave their agreement perfect while shifting Y; no-prompt is not no measurement.",
+    "falsification": "Under validated randomized audit exposure and common means, repeated population variance above formula under fixed beta contradicts independent model/calibration; if sensor/no-sensor effect exceeds prespecified equivalence margin or independent lower bound fails, reject transport or abstain.",
+    "tests": {
+      "language": "JavaScript",
+      "code": "function audit(){\n let grid=0,alloc=0,violations=0,thresholdViolations=0,maxMomentError=0,momentCases=0,main=null,weak=null;\n for(const B of [200,500,1000])for(const c of [1,2,4])for(const d of [5,9,20])for(const t of [0,.04,.16,.36,.64,.81,1]){\n  grid++;let best=Infinity,bn=null;\n  for(let n=1;n<=Math.floor(B/(c+d));n++){let N=Math.floor((B-d*n)/c);if(N<n)continue;let v=(1-t)/n+t/N;alloc++;if(v<best){best=v;bn=[n,N-n,N]}}\n  let cont=t>c/(c+d)?(Math.sqrt(d*(1-t))+Math.sqrt(c*t))**2/B:(c+d)/B;\n  if(best+1e-12<cont)violations++;\n  let direct=1/Math.floor(B/d),directCont=d/B,criterion=c<d&&t>4*c*d/(c+d)**2;\n  if(Math.abs(cont-directCont)>1e-12&&((cont<directCont)!==criterion))thresholdViolations++;\n  if(B===1000&&c===1&&d===9&&[.81,.16].includes(t)){let row={B,c,d,rho2:t,n:bn[0],m:bn[1],N:bn[2],variance:best,direct_variance:direct,relative_variance_reduction:1-best/direct,continuous_lower:cont};if(t===.81)main=row;else weak=row;}\n }\n for(const rho of [-.8,-.3,0,.3,.8])for(const n of [1,2,3])for(const m of [1,2,3]){\n   let beta=rho*m/(m+n),mean=0,second=0,prob=0;\n   const rec=(i,sy,sx,sm,p)=>{if(i===n+m){let est=sy/n+beta*(sm/m-sx/n);mean+=p*est;second+=p*est*est;prob+=p;return}\n    if(i<n){for(const x of [-1,1])for(const y of [-1,1])rec(i+1,sy+y,sx+x,sm,p*(1+rho*x*y)/4)}\n    else for(const x of [-1,1])rec(i+1,sy,sx,sm+x,p/2)\n   };rec(0,0,0,0,1);let theoretical=(1-rho*rho)/n+rho*rho/(n+m);maxMomentError=Math.max(maxMomentError,Math.abs(second-mean*mean-theoretical),Math.abs(prob-1));momentCases++;\n }\n return {grid,alloc,violations,thresholdViolations,momentCases,maxMomentError,main,weak}\n}",
+      "output": {
+        "grid": 189,
+        "alloc": 9709,
+        "violations": 0,
+        "thresholdViolations": 0,
+        "momentCases": 45,
+        "maxMomentError": 3.9968028886505635e-15,
+        "main": {
+          "B": 1000,
+          "c": 1,
+          "d": 9,
+          "rho2": 0.81,
+          "n": 66,
+          "m": 340,
+          "N": 406,
+          "variance": 0.004873861770413494,
+          "direct_variance": 0.009009009009009009,
+          "relative_variance_reduction": 0.45900134348410215,
+          "continuous_lower": 0.0048738054295119635
+        },
+        "weak": {
+          "B": 1000,
+          "c": 1,
+          "d": 9,
+          "rho2": 0.16,
+          "n": 97,
+          "m": 30,
+          "N": 127,
+          "variance": 0.009919636334118027,
+          "direct_variance": 0.009009009009009009,
+          "relative_variance_reduction": -0.1010796330871011,
+          "continuous_lower": 0.009919636333578803
+        }
+      }
+    },
+    "access_assessment": {
+      "observability": "passive proxy not biological ground truth",
+      "causality": "randomized policy assignment effect on measured silent endpoint only",
+      "selectivity": null,
+      "bidirectionality": null,
+      "feedback_free_retention": null,
+      "generalizability": null
+    },
+    "biological_validation": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.35-SILENTIA",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "change": "OBSERVER passive proxy without prompts is a separately testable instrument, not SCAN/SILENT intervention. Add two-phase silent audit option only after independent cost, covariance and reactivity calibration. Keep direct-only baseline and no-prompt policy arms; GUARD abstains on invalid transport or endpoint safety.",
+    "traditional_function_mapping": {
+      "focused_attention": "LOCK",
+      "open_monitoring": "SCAN/SILENT",
+      "decentering": "DECOUPLE",
+      "relaxation": "RELEASE",
+      "positive_experience": "EUPHORIA",
+      "daily_transfer": "TRANSFER"
+    },
+    "outcomes_separate": [
+      "attention",
+      "mind_wandering_recovery",
+      "acceptance",
+      "emotional_regulation",
+      "interoceptive_accuracy",
+      "positive_affect",
+      "cognitive_cost",
+      "safety"
+    ],
+    "design": {
+      "pilot": "independent sensor/no-sensor and prompt/no-prompt randomized factorial crossed with fixed/adaptive policy; common blinded terminal measure, assess task performance separately from subjective report; explicit consent, no concealed recording",
+      "confirmatory": "participant-level randomized independent blocks; fixed A/B and adaptive policy comparisons, equal-duration active controls, yoked neutral prompt arm; prespecified random audit selection; separate delayed first test without feedback or prompts",
+      "ablation": "direct-only audit versus paired+proxy-only at equal total cost including pilot, consent, attrition and device overhead; freeze beta; compare error coverage and independent endpoint variance",
+      "measurement": "eight separate outcomes, endpoint before potentially reactive questionnaires where feasible; track timing, missingness, respiration, movement, expectancy, common arousal, adverse effects; independent replication and multiplicity",
+      "safety": "low intensity natural breathing, stop on distress, supervised when appropriate, not clinical treatment"
+    },
+    "superiority_established": false
+  },
+  "mechanism_graph": [
+    {
+      "from": "passive_proxy_endpoint_correlation_squared",
+      "to": "optimal_variance_at_fixed_counts",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "same distribution, independent groups, m>0, fixed optimal beta"
+    },
+    {
+      "from": "proxy_cost",
+      "to": "minimum_advantage_threshold",
+      "sign": "+",
+      "evidence": "analytic",
+      "condition": "0<c<d"
+    },
+    {
+      "from": "assessment_frequency",
+      "to": "reported_mind_wandering",
+      "sign": "context-dependent",
+      "evidence": "PMID:35728359",
+      "condition": "opposite task contexts; latent change unverified"
+    },
+    {
+      "from": "assessment_frequency",
+      "to": "health_behavior",
+      "sign": null,
+      "evidence": "PMID:43075819",
+      "condition": "no substantive effects in reported outcomes"
+    },
+    {
+      "from": "mindfulness_training",
+      "to": "self_report_acceptance",
+      "sign": "+",
+      "evidence": "PMID:41342774",
+      "condition": "brief randomized intervention; no parallel ERN/PES change detected"
+    },
+    {
+      "from": "sensor_exposure",
+      "to": "silent_target",
+      "sign": null,
+      "evidence": "hypothesis",
+      "condition": "requires randomized sensor/no-sensor equivalence test"
+    }
+  ],
+  "negative": [
+    "No-prompt group still may change due to sensor, consent/expectation or terminal measurement; shared bias cannot be removed by two-phase adjustment.",
+    "Weak proxy can lose against direct-only even when it improves over all-proxy audit; high correlation with prompted measurement is not sufficient.",
+    "Mixed empirical reactivity, task sign reversal, frequency nulls and subjective/EEG dissociation; no new human selective control or retention."
+  ],
+  "red_team": [
+    "independent pilot covariance uncertainty can erase gains; pilot and equipment costs unmeasured",
+    "beta tuned on same outcome invalidates fixed design argument",
+    "outcome-dependent audit sampling and missingness defeat common-mean assumption",
+    "sensor reactivity, shared nuisance and reference-induced target change can shift both cohorts",
+    "endpoint report may not measure pre-report state; no universal observationally silent sensor",
+    "no evidence of physiological admin access"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "use direct-only comparator and cost threshold to decide whether passive proxy audit is worth acquisition; freeze beta, validate sensor reactivity and transport independently",
+    "ATARAXIA_to_BKM": "Can paired passive-proxy estimates be certified when sensor exposure itself changes the state, using a factorial sensor/no-sensor bridge with independently bounded reference error and full cost?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "Can paired passive-proxy estimates be certified when sensor exposure itself changes the state, using a factorial sensor/no-sensor bridge with independently bounded reference error and full cost?",
+  "open_questions": [
+    "independent sensor/no-sensor reference and prompt interaction calibration",
+    "pilot covariance/cost uncertainty and direct comparator",
+    "delayed signed feedback-free transfer",
+    "independent raw physiological reference and bibliography audit"
+  ],
+  "human_experiments": 0
+}
