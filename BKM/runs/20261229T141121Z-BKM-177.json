@@ -1,0 +1,383 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-177",
+  "scheduled_slot": "2026-12-29T14:11:21Z",
+  "parent": "BKM-176",
+  "status": "synthetic_computed_and_literature",
+  "source_ledger": [
+    {
+      "doi": "10.2196/69582",
+      "pmid": "40773285",
+      "date": "2025-08-07",
+      "url": "https://www.jmir.org/2025/1/e69582/",
+      "type": "two_preregistered_microrandomized_trials",
+      "species": "human",
+      "n": [
+        60,
+        50
+      ],
+      "control": "random prompt; study 2 randomized external attention vs mindful breathing; offline virtual trigger comparison, not randomized no-treatment",
+      "measurement": "lnRMSSD; self-rated stress and rumination",
+      "unit": "log RMSSD; 1–5 ratings",
+      "effect": {
+        "study1_trigger_time_during_b": 0.08,
+        "study1_after_b": 0.12,
+        "study2_trigger_type_time_during_b": 0.1,
+        "study2_after_three_way_b": 0.04,
+        "study2_stress_three_way_p": 0.81,
+        "study2_rumination_three_way_p": 0.18,
+        "offline_virtual_trigger_difference_b": [
+          0.08,
+          0.07
+        ],
+        "trigger_recipient_counts": [
+          [
+            20,
+            60
+          ],
+          [
+            44,
+            50
+          ]
+        ]
+      },
+      "uncertainty": {
+        "study1_after_CI95": [
+          0.07,
+          0.16
+        ],
+        "study2_during_CI95": [
+          0.01,
+          0.18
+        ],
+        "study2_after_three_way_CI95": [
+          -0.02,
+          0.1
+        ]
+      },
+      "confounder": "state-trigger selection, spontaneous rebound, offline virtual control, missing prompts, respiration, no randomized no-treatment, young sample, 10-minute horizon",
+      "access": "full_text_methods_results",
+      "new_id": true,
+      "prior_doi": false,
+      "prior_pmid": false
+    },
+    {
+      "doi": "10.2196/98056",
+      "pmid": "42456167",
+      "date": "2026-07-15",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42456167/",
+      "type": "parallel_RCT",
+      "species": "human",
+      "n": 686,
+      "control": "traditional mindfulness, psychoeducation, waitlist",
+      "measurement": "depression, anxiety, engagement, practice time",
+      "unit": "psychometric scores",
+      "effect": {
+        "post_depression_group_partial_eta2": 0.11,
+        "post_anxiety_group_partial_eta2": 0.12,
+        "traditional_vs_habitual_anxiety_p": 0.04,
+        "depression_p": 0.63,
+        "engagement_duration_advantage_detected": false,
+        "post_available": [
+          379,
+          686
+        ],
+        "active_followup_available": [
+          124,
+          515
+        ]
+      },
+      "uncertainty": null,
+      "confounder": "substantial attrition, self-report, no established equivalence or objective automaticity",
+      "access": "abstract",
+      "new_id": true,
+      "prior_doi": false,
+      "prior_pmid": false
+    },
+    {
+      "doi": "10.1038/s41562-024-01907-7",
+      "pmid": "38862815",
+      "date": "2024-06-11",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38862815/",
+      "type": "preregistered_multisite_RCT",
+      "species": "human",
+      "n": 2239,
+      "control": "active control; four standalone mindfulness exercises",
+      "measurement": "acute self-reported stress",
+      "unit": "standardized mean difference",
+      "effect": {
+        "body_scan_d": -0.56,
+        "sites": 37
+      },
+      "uncertainty": {
+        "CI95": [
+          -0.69,
+          -0.43
+        ]
+      },
+      "confounder": "acute self-report, no feedback-free retention or context-specific benefit; correction 2024-07-09 not separately audited",
+      "access": "abstract",
+      "new_id": true,
+      "prior_doi": false,
+      "prior_pmid": false
+    },
+    {
+      "doi": "10.2196/47371",
+      "pmid": "37831493",
+      "date": "2023-10-13",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37831493/",
+      "type": "five_arm_RCT",
+      "species": "human",
+      "n": 163,
+      "control": "audiobook, waitlist, breathing and two mindfulness programs",
+      "measurement": "PSS-10, PSQI, MAAS, HRV stress reactivity",
+      "unit": "scale scores and HRV; exact HRV unit null",
+      "effect": {
+        "MAAS_between_group_p": 0.13,
+        "managing_stress_within_group_HRV_p": "<.001",
+        "basics_within_group_HRV_p": 0.01
+      },
+      "uncertainty": null,
+      "confounder": "within-arm significance is not between-arm contrast, bundled programs, app affiliation, acute task",
+      "access": "abstract",
+      "new_id": true,
+      "prior_doi": false,
+      "prior_pmid": false
+    }
+  ],
+  "new_empirical_publications": 4,
+  "new_empirical_studies": 5,
+  "independent_cohort_overlap_audit": "not established across papers; no pooled effect",
+  "BKM": {
+    "classification": "analytic_application_of_multiaffine_extrema_and_policy_value",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "observation": "y=H(x)+epsilon",
+    "inputs": {
+      "u": "voluntary",
+      "v": "feedback",
+      "w": "disturbance"
+    },
+    "estimand": "incremental net utility of frozen gate vs best fixed A or B in new population, safety separately constrained",
+    "types": {
+      "p": "P(context=1)",
+      "d1": "E[utility(A)-utility(B)|context=1]",
+      "d0": "E[utility(A)-utility(B)|context=0]",
+      "s": "P(gate=A|context=1)",
+      "f": "P(gate=A|context=0)",
+      "c": "per-opportunity incremental monitoring/maintenance cost",
+      "K": "one-time incremental acquisition and independent validation cost",
+      "N": "opportunities"
+    },
+    "equations": {
+      "gain_vs_B": "p*s*d1+(1-p)*f*d0-c",
+      "gain_vs_A": "-p*(1-s)*d1-(1-p)*(1-f)*d0-c",
+      "robust_gain": "g=min over both comparators and all vertices of independent box",
+      "amortization": "N*g>K; N_min=floor(K/g)+1 if g>0"
+    },
+    "assumptions": [
+      "stationary within-stratum effects and gate rates",
+      "within-stratum conditional mean independence of gate and individual treatment effect or randomized gate conditional on stratum",
+      "matched target and safety separately",
+      "fixed cost units and horizon",
+      "simultaneously valid rectangular parameter bounds; correlations may make box conservative",
+      "no carryover"
+    ],
+    "derivation": "Each comparator difference is affine in each parameter separately, so extrema on a box are attained at vertices. Pointwise minimum across two comparators equals gain against the better fixed comparator. Minima commute with min over comparator; box bound exact for this model.",
+    "counterexample": {
+      "description": "In context 1, equal proportions have individual A-B effects -4 and +12. Gate selects A only in -4 subgroup, s=.5, d1=4. Product predicts +2; true selected contribution -2. Sensitivity and mean effect alone do not identify utility.",
+      "status": "analytic"
+    },
+    "tests": {
+      "language": "Python exact rational arithmetic",
+      "code": "from itertools import product\nfrom fractions import Fraction as F\nfrom math import floor\nfor pl in ['.25','.15']:\n    bounds=[(F(pl),F('.45')),(F(4),F(6)),(F(-3),F(-2)),(F('.85'),F('.95')),(F('.05'),F('.15'))]\n    def gains(v):\n        p,a,b,s,f=v;c=F('.2')\n        return p*s*a+(1-p)*f*b-c,-p*(1-s)*a-(1-p)*(1-f)*b-c\n    corners=[gains(v) for v in product(*bounds)]\n    minima=[min(x[i] for x in corners) for i in range(2)]\n    grid=[tuple(l+(u-l)*F(k,4) for k in range(5)) for l,u in bounds]\n    vals=[gains(v) for v in product(*grid)]\n    violations=sum(any(x[i]<minima[i] for i in range(2)) for x in vals)\n    m=min(minima)\n    print(pl,len(corners),len(vals),violations,minima,floor(60/m)+1 if m>0 else None)",
+      "output": [
+        {
+          "p": [
+            0.25,
+            0.45
+          ],
+          "corners": 32,
+          "grid": 3125,
+          "violations": 0,
+          "min_vs_B": 0.3125,
+          "min_vs_A": 0.33,
+          "net": 0.3125,
+          "horizon": 193
+        },
+        {
+          "p": [
+            0.15,
+            0.45
+          ],
+          "corners": 32,
+          "grid": 3125,
+          "violations": 0,
+          "min_vs_B": -0.0725,
+          "min_vs_A": 0.33,
+          "net": -0.0725,
+          "horizon": null
+        }
+      ],
+      "parameters": {
+        "d1": [
+          4,
+          6
+        ],
+        "d0": [
+          -3,
+          -2
+        ],
+        "s": [
+          0.85,
+          0.95
+        ],
+        "f": [
+          0.05,
+          0.15
+        ],
+        "c": 0.2,
+        "K": 60
+      },
+      "resource": "6250 grid points plus 64 corners; no measured runtime or human resource costs"
+    },
+    "access_assessment": {
+      "observability": "conditional on independent pre-state reference",
+      "causality": null,
+      "selectivity": null,
+      "bidirectionality": null,
+      "retention": null,
+      "generalization": null
+    },
+    "novel_theorem_claim": false,
+    "biological_validation": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.32-DUPLEX",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "change": "compare frozen context gate against BOTH fixed operators, include audit and recurring cost, independently bound context prevalence and gate-by-benefit dependence; abstain when unsupported",
+    "traditional_function_mapping": {
+      "focused_attention": "LOCK",
+      "open_monitoring": "SCAN/SILENT",
+      "decentering": "DECOUPLE",
+      "relaxation": "RELEASE",
+      "positive_experience": "EUPHORIA",
+      "daily_routine": "TRANSFER"
+    },
+    "outcomes_separate": [
+      "attention",
+      "mind_wandering_recovery",
+      "acceptance",
+      "emotional_regulation",
+      "interoceptive_accuracy",
+      "positive_affect",
+      "cognitive_cost",
+      "safety"
+    ],
+    "design": {
+      "arms": [
+        "fixed A",
+        "fixed B",
+        "frozen gate",
+        "yoked schedule",
+        "active neutral control"
+      ],
+      "embedded_factorial": "within each prespecified pre-state stratum and frozen gate recommendation, randomize A/B/neutral at eligible points; estimate E[gate*individual_effect|context] by treatment contrasts within recommendation cells; randomize timing vs no prompt with passive endpoint where possible",
+      "operator_ablation": "natural-breath attention vs external neutral object attention; prespecify order/dose, match duration and expectancy; no breathing manipulation",
+      "primary_policy": "participant-level randomized policy ITT, all opportunities including abstentions; compare both fixed policies; delayed feedback-free and held-out context outcomes",
+      "outcome_bias": "blinded assessors, independent respiration/movement/arousal proxies, missingness bounds, no prompt-selection leakage",
+      "cost": "measure setup/audit time, prompt burden, dual-task cost, adherence, device overhead; report vector before scalar weights",
+      "safety": "natural breathing only, independent adverse event endpoint and GUARD stop on discomfort; clinical supervision when needed; not treatment",
+      "independent_replication": true
+    },
+    "superiority_established": false
+  },
+  "mechanism_graph": [
+    {
+      "from": "context_gate",
+      "to": "net_policy_value",
+      "sign": null,
+      "evidence": "analytic",
+      "condition": "depends on both comparator gaps and transport"
+    },
+    {
+      "from": "monitoring_cost",
+      "to": "net_policy_value",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "positive incremental cost"
+    },
+    {
+      "from": "gate_effect_dependence",
+      "to": "product_estimator_validity",
+      "sign": "-",
+      "evidence": "analytic_counterexample",
+      "condition": "unmeasured within-stratum effect heterogeneity"
+    },
+    {
+      "from": "HRV_trigger",
+      "to": "acute_lnRMSSD_change",
+      "sign": "+",
+      "evidence": "PMID:40773285",
+      "condition": "specific study, not causal timing policy proof; 10 minute window"
+    },
+    {
+      "from": "routine_embedding",
+      "to": "engagement",
+      "sign": null,
+      "evidence": "PMID:42456167",
+      "condition": "no detected superiority; attrition"
+    },
+    {
+      "from": "standalone_mindfulness",
+      "to": "acute_subjective_stress",
+      "sign": "-",
+      "evidence": "PMID:38862815",
+      "condition": "acute self report"
+    }
+  ],
+  "negative": [
+    "no demonstrated superiority of routine embedding on engagement/time",
+    "JITAI psychological trigger interactions null; delayed operator-specific HRV interaction null",
+    "product of detector performance and average treatment effect can reverse sign",
+    "no new selective control or delayed feedback-free physiological evidence"
+  ],
+  "red_team": [
+    "unmeasured gate-effect dependence",
+    "context misclassification and shift",
+    "optimistic scalar utilities or unequal safety",
+    "correlated repeated observations",
+    "missing prompts and outcome attrition",
+    "regression to mean and passive control selection",
+    "no physical cost calibration"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "two-comparator robust cost gate, test gate-specific treatment effect rather than average times sensitivity",
+    "ATARAXIA_to_BKM": "Can pre-state recommendation cells bound gate-by-effect covariance with a cheap randomized audit and transport to unprompted contexts?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "Estimate recommendation-conditioned causal effects in randomized blocks; bound gate-effect covariance and transported net utility with missingness, independently measured cost and delayed no-feedback safety/performance.",
+  "open_questions": [
+    "independent physiological reference calibration",
+    "context and recommendation conditioned causal effects",
+    "cost and risk on new participants",
+    "retention without prompting",
+    "actual sample size for independent gate-strata validation"
+  ],
+  "human_experiments": 0
+}
