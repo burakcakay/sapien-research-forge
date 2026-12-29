@@ -1,0 +1,308 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-182",
+  "scheduled_slot": "2026-12-29T19:11:21Z",
+  "parent": "BKM-181",
+  "status": "synthetic_computed_research_candidate",
+  "source_ledger": [
+    {
+      "authors": "Schneider et al.",
+      "date": "2025-01-03",
+      "doi": "10.3389/fpsyg.2024.1503411",
+      "pmid": "39830851",
+      "type": "primary observational paired EMA and accelerometry",
+      "species": "human",
+      "n": 339,
+      "control": "prompt vs delayed response; continuous movement monitor",
+      "measurement": "physical activity, EMA report, delay",
+      "units": null,
+      "effect": "higher activity at prompt predicts delay; activity decreases before response; no significant systematic reported activity level bias; greater random error with delay",
+      "uncertainty": null,
+      "confounders": "self-selected delay, both monitored, no randomization of latency",
+      "access": "abstract and publisher results excerpts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39830851/",
+      "new_id": true
+    },
+    {
+      "authors": "Clifford, Maisto, Davis",
+      "date": "2007-07",
+      "doi": "10.15288/jsad.2007.68.519",
+      "pmid": "17568955",
+      "type": "primary randomized 2x2 factorial",
+      "species": "human",
+      "n": 235,
+      "control": "frequent/infrequent by comprehensive/brief assessment",
+      "measurement": "alcohol use and related consequences",
+      "units": null,
+      "effect": "infrequent-brief group reported poorest outcomes; significant assessment exposure effect reported",
+      "uncertainty": null,
+      "confounders": "treatment context and self report, no sensor-free latent physiological target",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17568955/",
+      "new_id": true
+    },
+    {
+      "authors": "Meier et al.",
+      "date": "2016-12-02",
+      "print_date": "2017-04",
+      "doi": "10.1016/j.addbeh.2016.11.025",
+      "pmid": "27992833",
+      "type": "primary five-arm randomized assessment battery study",
+      "species": "human",
+      "n": 290,
+      "control": "minimal vs consequences/norms/diagnostic/combined; all completed baseline drinking grid",
+      "measurement": "self-reported drinks and consequences",
+      "units": "drinks, frequency, scale",
+      "effect": {
+        "time_by_group": "null for all outcomes",
+        "peak_drinks_time_F": 13.9,
+        "peak_drinks_time_df": [
+          1,
+          280
+        ],
+        "peak_drinks_time_eta2p": 0.05,
+        "drinks_per_week_time_p": 0.09
+      },
+      "uncertainty": null,
+      "confounders": "74 no follow-up,72 unmatched identifiers,40 baseline eligibility exclusions reported; roster overlap/denominator unclear; 89 age/gender missing; no unassessed control; regression to mean",
+      "access": "methods/results excerpts and abstract",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5798432/",
+      "new_id": true
+    },
+    {
+      "authors": "Eisele et al.",
+      "date": "2021-02-26",
+      "doi": "10.3389/fpsyg.2021.580684",
+      "pmid": "33716852",
+      "type": "secondary pooled analysis of nine experience sampling studies",
+      "species": "human",
+      "n": 1528,
+      "control": "response latency variation, nonrandomized",
+      "measurement": "positive and negative affect, within-person variability and context associations",
+      "units": null,
+      "effect": "positive affect falls and negative affect rises with delay; variability and contextual association depend on depression status",
+      "uncertainty": null,
+      "confounders": "self-selected delay, paper diaries, cohort overlap with prior reports unverified",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33716852/",
+      "new_id": true
+    }
+  ],
+  "delta": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "new_empirical_publications": 4,
+    "new_primary_reports": 3,
+    "new_selective_control": false,
+    "computed": true
+  },
+  "independent_cohort_overlap_audit": "Three separate primary recruitment designs; pooled secondary Eisele not independent replication; no raw cohort deduplication or pooled effect.",
+  "BKM": {
+    "measurement": "y=H(x,S,R,A,t)+epsilon; A terminal anchor readout, t delay",
+    "dynamics": "dx/dt=F(x,u,v,w,S,R,A;theta), u voluntary, v feedback, w disturbance",
+    "estimand": "h0 = operator × sensor × reference factorial interaction at end of target window (normalize by 4 for [0,1] cell outcome). All three BKM-181 operator contrasts and interaction must use the same scale if inserted into bridge.",
+    "model": "Terminal factorial contrast g(t) follows g(0+)=h0+j, |j|<=J, |g''(t)|<=M on [0,t2] in right-hand extension. z_i=g(t_i)+e_i, |e_i|<=E_i, 0<t1<t2. j includes differential readout onset/transport jump, not assumed zero. Separate randomized participant blocks for each delay with one terminal assessment, eight U×S×R cells at each delay; delay randomized before outcome, concealed until relevant where ethically consented, no anticipation or interference; same reference scale and target window.",
+    "derivation": "Linear extrapolation zhat=(t2*z1-t1*z2)/(t2-t1). Interpolation remainder at zero <= M*t1*t2/2; triangle yields radius B=J+M*t1*t2/2+(t2*E1+t1*E2)/(t2-t1). Quadratic functions plus opposite signed extreme endpoint errors and extreme jump attain both endpoints absent additional constraints; intersection with physical range may narrow. H_b<=abs(zhat)+B, conditional on calibration. Direct anchor estimate h0 may also be used to bound theta with all four cells rather than double-counting evidence.",
+    "countermodel": "Any constant a added to h0 and subtracted from j yields identical g(t) at every positive delay; smoothness and even arbitrarily many perfect delayed measurements cannot bound an unrestricted onset jump (apart from physical outcome range). A third delayed point can reject a curvature bound, but cannot prove its transport to t=0 or bound j.",
+    "cost": {
+      "single": "With independently bounded |g'|<=L, one-delay radius J+L*t1+b+sqrt(2 log(2/alpha)/n); range [-1,1] independent normalized block score; same alpha as joint design.",
+      "double": "Two-delay radius B uses E_i=b_i+sqrt(2 log(4/alpha)/n_i); union bound. For slack T>0, weights w1=t2/(t2-t1),w2=t1/(t2-t1), a_i=w_i sqrt(2 log(4/alpha)); continuous min sampling cost (sum k_i^(1/3)*a_i^(2/3))^3/T^2. Integer optimization fixes n1 and computes smallest n2. Each unit is full independent factorial block, not individual participant; same endpoint and matched safety required.",
+      "example": {
+        "t1": 1,
+        "t2": 3,
+        "J": 0.02,
+        "M": 0.02,
+        "L": 0.24,
+        "b1": 0.01,
+        "b2": 0.01,
+        "alpha": 0.05,
+        "k1": 1,
+        "k2": 1.5,
+        "rows": [
+          {
+            "radius": 0.3,
+            "single_cost": 8198,
+            "double_cost": 1389,
+            "n1": 894,
+            "n2": 330
+          },
+          {
+            "radius": 0.35,
+            "single_cost": 1153,
+            "double_cost": 937.5,
+            "n1": 597,
+            "n2": 227
+          },
+          {
+            "radius": 0.4,
+            "single_cost": 437,
+            "double_cost": 675,
+            "n1": 429,
+            "n2": 164
+          }
+        ]
+      },
+      "amortization": "If matched-width repeat audits are required N times with reusable extra calibration cost K and per-audit maintenance increment m, strict advantage N*(C_single-C_double-m)>K only when positive; at r=.35, m=0,K=1000 hypothetical units, threshold 5 audits. Transport across audits and reuse not established."
+    },
+    "test": {
+      "language": "Python",
+      "code": "from fractions import Fraction as F\nfrom itertools import product\nfrom math import sqrt,log,ceil\nn=bad=0; maxerr=0; witness=set()\nfor h,j,s,q,e1,e2 in product(range(-3,4),range(-1,2),range(-3,4),range(-2,3),range(-1,2),range(-1,2)):\n a=F(h+j+s)+F(q,2)+e1; b=F(h+j+3*s)+F(9*q,2)+e2\n est=(3*a-b)/2; err=abs(est-h); bound=F(6)\n n+=1; bad+=err>bound; maxerr=max(maxerr,err)\n if err==bound:witness.add(est-h)\nprint(n,bad,maxerr,witness)\nz=sqrt(2*log(4/.05))\nfor R in [.30,.35,.40]:\n S=R-.02-.24-.01; D=R-.02-.02*3/2-2*.01\n single=ceil(2*log(2/.05)/S**2)\n best=(float('inf'),None,None)\n for n1 in range(1,100000):\n  if n1>=best[0]:break\n  rem=D-1.5*z/sqrt(n1)\n  if rem<=0:continue\n  n2=ceil((.5*z/rem)**2)\n  cost=n1+1.5*n2\n  if cost<best[0]:best=(cost,n1,n2)\n print(R,single,best)\n",
+      "output": {
+        "exact_quadratic_grid": 6615,
+        "violations": 0,
+        "max_absolute_error": 6,
+        "attained_endpoints": [
+          -6,
+          6
+        ],
+        "integer_cost_rows": [
+          [
+            0.3,
+            8198,
+            1389,
+            894,
+            330
+          ],
+          [
+            0.35,
+            1153,
+            937.5,
+            597,
+            227
+          ],
+          [
+            0.4,
+            437,
+            675,
+            429,
+            164
+          ]
+        ]
+      },
+      "scope": "Actual local execution; cost comparison used separate correct single-arm and two-arm Hoeffding constants. Synthetic, not biological."
+    },
+    "falsification": "Any admissible function and errors violating bound disproves algebra; independently measured held-out anchor beyond bound rejects calibrated model. Unbounded J implies no nontrivial delayed-only certificate.",
+    "novel_theorem_claim": false,
+    "access_assessment": {
+      "observability": "conditional anchor bound",
+      "causality": "randomized assignment contrast design only",
+      "selectivity": null,
+      "bidirectionality": null,
+      "feedback_free_retention": null,
+      "generalizability": null
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.37-ANCORA",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate target-window state and terminal readout; record consented delay and modality",
+      "SELECTOR": "freeze policy; randomize readout timing independently of operator and sensor/reference exposure",
+      "OPERATOR": "unchanged low-intensity natural breathing, matched active control",
+      "LEARNER": "estimate interaction at delayed times on disjoint blocks, transport only with independently calibrated jump/curvature bounds; compare cost at equal precision",
+      "GUARD": "abstain if J unknown, incompatible scale, missing outcomes without bounds, distress, safety uncertainty or failed holdout; no live physiological feedback during retention assessment"
+    },
+    "endpoints": [
+      "objective attention",
+      "return from mind wandering latency",
+      "acceptance",
+      "emotion regulation",
+      "interoceptive discrimination accuracy",
+      "positive affect",
+      "cognitive/time cost",
+      "adverse events"
+    ],
+    "design": "Randomized terminal timing, prespecified one assessment per block, matched active comparator, expectations and common arousal separately measured in independent calibration; all-assigned bounded outcomes, no device-free window measurement presumed; day-separated feedback-free first assessment and independent replication. No risky experiments.",
+    "superiority_established": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "S",
+      "R",
+      "A",
+      "t",
+      "x",
+      "y",
+      "h0",
+      "j",
+      "g",
+      "B",
+      "cost"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "A",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "assessment reactivity analogues, not physiological calibration"
+      },
+      {
+        "from": "t",
+        "to": "y",
+        "sign": "context dependent",
+        "evidence": "Schneider and Eisele observational"
+      },
+      {
+        "from": "j",
+        "to": "B",
+        "sign": "+",
+        "evidence": "analytic conditional"
+      },
+      {
+        "from": "M",
+        "to": "B",
+        "sign": "+",
+        "evidence": "analytic conditional"
+      },
+      {
+        "from": "cost",
+        "to": "sampling error",
+        "sign": "-",
+        "evidence": "fixed independent bounded score model"
+      }
+    ]
+  },
+  "negative": [
+    "Self-selected delay is not randomized delay; mean bias null not equivalence.",
+    "Assessment exposure effects vary across populations and measures; Meier active comparison null.",
+    "No delayed-only solution for unrestricted jump; no new human physiological control or calibrated H."
+  ],
+  "red_team": [
+    "Finite sampled delays cannot verify global curvature near zero",
+    "unobserved common jump",
+    "factorial cell score bounds and transport require independent calibration",
+    "anticipation, missingness and response selection",
+    "sampling cost excludes calibration, overhead and burden unless added",
+    "no raw data analysis"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "conditional two-delay anchor and matched precision cost decision; keep abstention until jump bound validated",
+    "ATARAXIA_to_BKM": "Can independent randomized terminal-readout modes bound the instantaneous contrast jump J and transport it to held-out sensor-free contexts, or does an unobservable common jump make the anchor uneconomic?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "Can independent randomized terminal-readout modes bound the instantaneous contrast jump J and transport it to held-out sensor-free contexts, or does an unobservable common jump make the anchor uneconomic?",
+  "open_questions": [
+    "Independent J, L, M and endpoint scale calibration; held-out cross-context transport",
+    "F09b independent signed physiological reference, selective bidirectionality and delayed no-feedback retention",
+    "Real acquisition/maintenance burden and raw data replication"
+  ],
+  "human_experiments": 0,
+  "safety": "Literature, mathematics, simulation and consented safe design only; no clinical or selective control claim."
+}
