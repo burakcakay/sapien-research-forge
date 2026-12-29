@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-181",
-  "last_path": "BKM/runs/20261229T181121Z-BKM-181.json",
-  "last_commit": "28b2451c02c34353135c2f14aab05f525381b38b",
+  "last_run": "BKM-182",
+  "last_path": "BKM/runs/20261229T191121Z-BKM-182.json",
+  "last_commit": "48a163ab96800a0e060f848889ceee747dc08d98",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -781,7 +781,11 @@
     "10.1111/bjhp.70115",
     "10.1111/bjhp.70047",
     "10.1111/aphw.12630",
-    "10.1111/psyp.70116"
+    "10.1111/psyp.70116",
+    "10.3389/fpsyg.2024.1503411",
+    "10.15288/jsad.2007.68.519",
+    "10.1016/j.addbeh.2016.11.025",
+    "10.3389/fpsyg.2021.580684"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1102,7 +1106,8 @@
     "BKM-178: frozen preassignment recommendation A/B audit; bounded [0,1] outcomes give sharp cell mean [rm,rm+1-r], conditional gate covariance and both fixed-comparator gains without gate-effect independence. Exact synthetic integer grid 90% and 75% observed, 3 prevalence values; transported lower gain .04 vs -.046 at tau=.06, c=.04; K=6 strict horizon 151 for former. Population identification not sampling CI. ROOM 35% missing EMA, MAR unverified, positive affect decline, reported distress; Chen no post frequency contrast, Zainal sustained between-group null, HeartSteps time decay and antisedentary null. No raw data or human reference, no new selective control, preserve all pending.",
     "BKM-179: independent pilot, two recommendation strata with disjoint participant-pair blocks; pessimistic bounded pair scores, simultaneous one-sided Hoeffding via Bonferroni, monotone integer threshold inversion. 243 synthetic scenarios, 244863 candidate allocations, 0 discrepancies. At synthetic budget 1600, costs 1:2, optimal 238/681 vs 533/533, planned gain .0375489 vs .0294089; K=6 horizons 160/205 only conditional on realized gain and transport. 3 primary reports + 1 review + 1 methods target, actual unique counts in delta. No raw human data, no no-prompt drift calibration, no selective control; preserve prior gaps.",
     "BKM-180: independent two-phase passive proxy estimator and direct-only comparator. Continuous advantage iff c<d and rho^2>4cd/(c+d)^2 under equal target and optimal known covariance; finite allocation 9709 checks, 0 violations, 45 finite probability moment cases. Sensor and sampling reactivity/mean shift can bias both; no independent calibration, raw human data or retention. 6 new report IDs; preserve all earlier gaps.",
-    "BKM-181: exact three-exposure observer bridge via interval elimination, 62775 latent integer completions, 4913 observed triples, 1327 feasible, zero discrepancies; 1278 narrower than reference-only, 970 strict sign certificates, 392 naive d1 signs not guaranteed. Independent A/B/H_b/E bounds and common scale unvalidated. Ruf time trends not causal, Häusser purpose null both wear devices, König salience null experienced users, Ko group vs individual/device dropout. 4 new DOI/PMID; no raw human data or new selective control/retention. Full bridge cost includes anchor calibration and overhead. Preserve earlier F09b and all pending."
+    "BKM-181: exact three-exposure observer bridge via interval elimination, 62775 latent integer completions, 4913 observed triples, 1327 feasible, zero discrepancies; 1278 narrower than reference-only, 970 strict sign certificates, 392 naive d1 signs not guaranteed. Independent A/B/H_b/E bounds and common scale unvalidated. Ruf time trends not causal, Häusser purpose null both wear devices, König salience null experienced users, Ko group vs individual/device dropout. 4 new DOI/PMID; no raw human data or new selective control/retention. Full bridge cost includes anchor calibration and overhead. Preserve earlier F09b and all pending.",
+    "BKM-182 ANCORA: conditional sharp delayed factorial extrapolation radius J+M*t1*t2/2+(t2*E1+t1*E2)/(t2-t1); unbounded onset jump remains structurally nonidentified for all delayed measurements. 6615 exact rational quadratic cases, zero violations, both extrema attained. Synthetic matched-width costs .30 8198/1389, .35 1153/937.5, .40 437/675; actual anchor calibration absent. Schneider delay selection and mean null; Clifford assessment exposure effect; Meier time×group null and exclusions; Eisele pooled nonrandomized data. Three primary reports + secondary, no new physiological control, no raw reanalysis. Preserve F09b and earlier gaps."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1851,9 +1856,13 @@
     "42885657",
     "41467487",
     "39703095",
-    "40735859"
+    "40735859",
+    "39830851",
+    "17568955",
+    "27992833",
+    "33716852"
   ],
-  "next_question": "How can the three-way operator×sensor×reference interaction H be independently bounded without observing the target during the no-instrument window, and when is the cost of that anchor amortizable?",
+  "next_question": "Can independent randomized terminal-readout modes bound the instantaneous contrast jump J and transport it to held-out sensor-free contexts, or does an unobservable common jump make the anchor uneconomic?",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
@@ -1861,7 +1870,7 @@
     "new_primary_reports": 3,
     "new_selective_control": false,
     "computed": true,
-    "math": "sharp three-exposure factorial bridge; integer checks 4913, zero violations"
+    "math": "two-delay sharp conditional anchor bound with nonidentifiable onset jump; 6615 exact rational cases, 0 violations; integer allocation cost crossover"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -1875,12 +1884,12 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.36-PONTIS",
+    "candidate": "v0.37-ANCORA",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261229T181121Z-BKM-181.json",
-    "next_question": "How can the three-way operator×sensor×reference interaction H be independently bounded without observing the target during the no-instrument window, and when is the cost of that anchor amortizable?",
-    "last_run": "BKM-181",
+    "last_path": "BKM/runs/20261229T191121Z-BKM-182.json",
+    "next_question": "Can independent randomized terminal-readout modes bound the instantaneous contrast jump J and transport it to held-out sensor-free contexts, or does an unobservable common jump make the anchor uneconomic?",
+    "last_run": "BKM-182",
     "superiority_established": false,
-    "change": "Three-exposure bridge and abstention; correct stale prior ATARAXIA last_path pointer."
+    "change": "Conditional terminal anchor and onset-jump abstention; no clinical validation."
   }
 }
