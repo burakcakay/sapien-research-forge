@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-177",
-  "last_path": "BKM/runs/20261229T141121Z-BKM-177.json",
-  "last_commit": "dd07a2364ade8013683b21d4e73ae0d04425c218",
+  "last_run": "BKM-178",
+  "last_path": "BKM/runs/20261229T151121Z-BKM-178.json",
+  "last_commit": "db28ec1e8b2965ccb278520182da8e2e4aa2125e",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -762,7 +762,11 @@
     "10.2196/69582",
     "10.2196/98056",
     "10.1038/s41562-024-01907-7",
-    "10.2196/47371"
+    "10.2196/47371",
+    "10.1002/smi.3507",
+    "10.1016/j.invent.2026.100903",
+    "10.1016/j.janxdis.2024.102858",
+    "10.1093/abm/kay067"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1079,7 +1083,8 @@
     "BKM-174: structured positive row gain rank certificate; additive cross-talk bound remains unvalidated in humans.",
     "BKM-175: joint matrix calibration gives marginal false rank approval bound, not conditional reliability; independent reference error and exchangeability unvalidated.",
     "BKM-176: frozen IID independent approved audit CP; 59 zero-failure approvals, 93 with one, 124 with two at alpha=delta=.05. At a=.2, 354 total opportunities for >=59 with 95% planning probability. Conservative missing audit failure and independent reference bound required; no physiological validation. Five abstract-level studies, personalized main null and no durable selective control. Prior F09b gaps retained.",
-    "BKM-177: two-fixed-comparator multiaffine box extrema, 6250 exact rational grid checks and 64 corners, zero violations; hypothetical gain .3125 and strict amortization 193 opportunities, prevalence shift to .15 eliminates guarantee. Within-stratum gate-effect dependence reverses product estimate; independent recommendation-conditioned randomized contrast required. JITAI delayed operator-specific HRV interaction and psychological interaction nulls; routine embedding engagement null with high attrition. No human reference, actual costs or selective feedback-free retention; preserve F09b and previous gaps."
+    "BKM-177: two-fixed-comparator multiaffine box extrema, 6250 exact rational grid checks and 64 corners, zero violations; hypothetical gain .3125 and strict amortization 193 opportunities, prevalence shift to .15 eliminates guarantee. Within-stratum gate-effect dependence reverses product estimate; independent recommendation-conditioned randomized contrast required. JITAI delayed operator-specific HRV interaction and psychological interaction nulls; routine embedding engagement null with high attrition. No human reference, actual costs or selective feedback-free retention; preserve F09b and previous gaps.",
+    "BKM-178: frozen preassignment recommendation A/B audit; bounded [0,1] outcomes give sharp cell mean [rm,rm+1-r], conditional gate covariance and both fixed-comparator gains without gate-effect independence. Exact synthetic integer grid 90% and 75% observed, 3 prevalence values; transported lower gain .04 vs -.046 at tau=.06, c=.04; K=6 strict horizon 151 for former. Population identification not sampling CI. ROOM 35% missing EMA, MAR unverified, positive affect decline, reported distress; Chen no post frequency contrast, Zainal sustained between-group null, HeartSteps time decay and antisedentary null. No raw data or human reference, no new selective control, preserve all pending."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1809,15 +1814,19 @@
     "40773285",
     "42456167",
     "38862815",
-    "37831493"
+    "37831493",
+    "39707816",
+    "41583131",
+    "38657408",
+    "30192907"
   ],
-  "next_question": "Estimate recommendation-conditioned causal effects in randomized blocks; bound gate-effect covariance and transported net utility with missingness, independently measured cost and delayed no-feedback safety/performance.",
+  "next_question": "How can stratified randomized audits allocate scarce observations to the binding comparator while preserving positive assignment probability, valid cluster-level simultaneous uncertainty and no-prompt transport calibration?",
   "last_delta": {
     "new_dois": 4,
     "new_pmids": 4,
     "new_empirical_publications": 4,
-    "new_empirical_studies": 5,
-    "math": "robust comparator box extrema and gate-effect dependence counterexample",
+    "new_empirical_studies": 4,
+    "math": "recommendation-stratified randomized contrasts, sharp missing-outcome bounds and independent transport drift gate",
     "computed": true,
     "new_selective_control": false
   },
@@ -1833,9 +1842,9 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.32-DUPLEX",
+    "candidate": "v0.33-CELLULA",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261229T141121Z-BKM-177.json",
-    "next_question": "Can pre-state recommendation cells bound gate-by-effect covariance with a cheap randomized audit and transport to unprompted contexts?"
+    "last_path": "BKM/runs/20261229T151121Z-BKM-178.json",
+    "next_question": "How can stratified randomized audits allocate scarce observations to the binding comparator while preserving positive assignment probability, valid cluster-level simultaneous uncertainty and no-prompt transport calibration?"
   }
 }
