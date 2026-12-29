@@ -1,0 +1,315 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-181",
+  "scheduled_slot": "2026-12-29T18:11:21Z",
+  "parent": "BKM-180",
+  "status": "synthetic_computed_research_candidate",
+  "source_ledger": [
+    {
+      "authors": "Ruf et al.",
+      "date": "2026-10-16",
+      "doi": "10.1111/bjhp.70115",
+      "pmid": "42885657",
+      "type": "secondary longitudinal analysis",
+      "n": 354,
+      "control": "early vs later days, no sensor-free randomized control",
+      "measurement": "steps, LPA minutes, MVPA, sedentary time",
+      "effect": {
+        "steps_per_day_slope": -122,
+        "LPA_minutes_per_day_slope": -3,
+        "MVPA_percent_per_day": -1.9,
+        "subjective_no_intentional_change": "335/351",
+        "sedentary": "null"
+      },
+      "uncertainty": {
+        "partial_R2": [
+          0.001,
+          0.003,
+          0.0009
+        ]
+      },
+      "confounders": "time trends, expectancy of eventual feedback, existing cohorts; not causal device effect",
+      "access": "full text results",
+      "species": "human",
+      "url": "https://doi.org/10.1111/bjhp.70115",
+      "new_id": true
+    },
+    {
+      "authors": "Häusser et al.",
+      "date": "2025-12-30",
+      "doi": "10.1111/bjhp.70047",
+      "pmid": "41467487",
+      "type": "two randomized-order field experiments",
+      "n": [
+        108,
+        91
+      ],
+      "analyzed": [
+        94,
+        75
+      ],
+      "control": "same accelerometer; different stated measurement purpose",
+      "measurement": "steps/day, MVPA min, sleep duration min, efficiency percent",
+      "effect": {
+        "study1_steps_difference": -78.25,
+        "study1_steps_t": -0.397,
+        "study1_steps_p_one_sided": 0.654,
+        "study1_steps_BF01": 11.658,
+        "overall": "no evidence for purpose-specific reactivity"
+      },
+      "uncertainty": {
+        "df": 93
+      },
+      "confounders": "both arms wear sensors; questionnaires differ; exclusions; no device-free baseline",
+      "access": "full text methods/results",
+      "data_url": "https://osf.io/tkx3z/?view_only=90aa40dd54bc44aebf7a6828e4010ca1",
+      "species": "human",
+      "url": "https://doi.org/10.1111/bjhp.70047",
+      "new_id": true
+    },
+    {
+      "authors": "König et al.",
+      "date": "2024-12-19",
+      "doi": "10.1111/aphw.12630",
+      "pmid": "39703095",
+      "type": "randomized salience experiment with historical within-person comparator",
+      "n": 252,
+      "control": "low vs high researcher observation salience, established device users",
+      "measurement": "daily steps",
+      "effect": "no meaningful overall period or randomized condition change",
+      "uncertainty": null,
+      "confounders": "selection of existing tracker owners; no randomized sensor presence; prior period retrospective",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://doi.org/10.1111/aphw.12630",
+      "new_id": true
+    },
+    {
+      "authors": "Ko et al.",
+      "date": "2025-07-30",
+      "doi": "10.1111/psyp.70116",
+      "pmid": "40735859",
+      "type": "paired device validation",
+      "n": 55,
+      "analyzed_EDA": 35,
+      "control": "concurrent Equivital EQ02, rest and task contexts",
+      "measurement": "HR bpm; EDA microsiemens",
+      "effect": {
+        "HR_r": [
+          0.45,
+          0.58
+        ],
+        "EDA_r": [
+          0.42,
+          0.5
+        ],
+        "HR_mean_bias_magnitude_bpm": [
+          4.9,
+          10.62
+        ],
+        "HR_agreement_limit_magnitude_reported_bpm": [
+          23.59,
+          32.26
+        ],
+        "individual_correlations": "none significant"
+      },
+      "uncertainty": {
+        "group_HR_slope": 0.91,
+        "SE": 0.04,
+        "group_EDA_slope": 0.72,
+        "EDA_SE": 0.09
+      },
+      "confounders": "proprietary processing, dropout, restricted age, few per-person task observations, both devices worn; nonsignificance not equivalence",
+      "access": "full text methods/results",
+      "species": "human",
+      "url": "https://doi.org/10.1111/psyp.70116",
+      "new_id": true
+    }
+  ],
+  "delta": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "new_empirical_publications": 4,
+    "new_primary_reports": 3,
+    "new_selective_control": false
+  },
+  "independent_cohort_overlap_audit": "Distinct reports and recruitment designs; historical cohorts in Ruf and possible overlap with canonical literature not resolved; no pooled estimate.",
+  "BKM": {
+    "measurement": "y=H(x,S,R)+epsilon; H is measurement map, separate from interaction bound H_b",
+    "dynamics": "dx/dt=F(x,u,v,w,S,R;theta); u voluntary, v feedback, w disturbance, S cheap sensor exposure, R reference exposure",
+    "estimand": "theta=Delta00, population randomized operator contrast without sensor/reference, common normalized endpoint scale",
+    "model": "d0=theta+b+e0, x=theta+a+e1, d1=theta+a+b+h+e2. a,b are changes in operator contrast caused by S,R; h is three-way interaction; |a|<=A, |b|<=B, |h|<=H_b, |e_i|<=E_i.",
+    "assumptions": [
+      "randomized operator and instrument exposure; common target population, no interference, prespecified window and no unmodeled carryover",
+      "independently calibrated joint rectangular bounds, all-assigned outcomes or conservative missingness bounds",
+      "x is calibrated cheap-only contrast, not merely correlated proxy",
+      "no claims of independent physiological actuators"
+    ],
+    "derivation": "Let C=H_b+E2. Feasible a in [-A,A] intersect [x-theta-E1,x-theta+E1]; b analogous using d0. Require sum of these intervals to intersect [d1-theta-C,d1-theta+C]. Expanding max/min yields exact intersection of four theta intervals and two cross-checks.",
+    "sharp_interval": {
+      "lower": "max(d0-B-E0,x-A-E1,d1-A-B-C,d0+x-d1-E0-E1-C)",
+      "upper": "min(d0+B+E0,x+A+E1,d1+A+B+C,d0+x-d1+E0+E1+C)",
+      "compatibility": "|x-d1|<=B+E1+C and |d0-d1|<=A+E0+C; lower<=upper"
+    },
+    "countermodel": "With d0=x=d1=1, all errors zero, theta=1,a=b=h=0 and theta=-1,a=b=2,h=-2 yield same observables, opposite target sign. Without an independently bounded interaction, agreement is not truth.",
+    "cost": {
+      "status": "analytic only",
+      "formula": "Full C_bridge=K_cal+K_setup+sum_i k_i n_i+maintenance+participant burden; compare at matched certified interval width and safety with C_direct; do not assume savings. If no validated H_b or no positive slack, no budget can certify through bridge alone.",
+      "optional_planning": "For independent bounded [-1,1] contrast blocks, E_i=b_i+z/sqrt(n_i), z=sqrt(2 log(6/alpha)); union bound at fixed n. For bridge halfwidth r, slack t=r-H_b-sum b_i>0, continuous minimum sampling cost z^2*(sum k_i^(1/3))^3/t^2, n_i proportional to k_i^(-2/3); overhead and integer rounding separate."
+    },
+    "test": {
+      "language": "Python",
+      "code": "from itertools import product\nA=B=2; H=E0=E1=E2=1\nobs={}\nfor t,a,b,h,e0,e1,e2 in product(range(-15,16),range(-2,3),range(-2,3),range(-1,2),range(-1,2),range(-1,2),range(-1,2)):\n d0=t+b+e0; x=t+a+e1; d1=t+a+b+h+e2\n obs.setdefault((d0,x,d1),set()).add(t)\nviol=cases=improved=cert=naivewrong=feasible=0\nfor d0,x,d1 in product(range(-8,9),repeat=3):\n cases+=1; C=H+E2\n lo=max(d0-B-E0,x-A-E1,d1-A-B-C,d0+x-d1-E0-E1-C)\n hi=min(d0+B+E0,x+A+E1,d1+A+B+C,d0+x-d1+E0+E1+C)\n valid=abs(x-d1)<=B+E1+C and abs(d0-d1)<=A+E0+C\n pred=set(range(lo,hi+1)) if valid else set()\n viol+=pred!=obs.get((d0,x,d1),set())\n if pred:\n  feasible+=1; improved+=hi-lo<2*(B+E0); cert+=lo>0 or hi<0\n  naivewrong+=(d1>0 and min(pred)<=0) or (d1<0 and max(pred)>=0)\nprint(cases,feasible,viol,improved,cert,naivewrong)",
+      "output": {
+        "latent_completions": 62775,
+        "observation_triples": 4913,
+        "feasible": 1327,
+        "violations": 0,
+        "narrower_than_direct": 1278,
+        "sign_certificates": 970,
+        "naive_sign_not_guaranteed": 392
+      },
+      "example": {
+        "d0": 4,
+        "x": 4,
+        "d1": 8,
+        "A": 2,
+        "B": 2,
+        "H_b": 1,
+        "E0": 1,
+        "E1": 1,
+        "E2": 1,
+        "direct_interval": [
+          1,
+          7
+        ],
+        "bridge_exact": [
+          2,
+          4
+        ]
+      },
+      "scope": "integer lattice checks; continuous proof by interval elimination, not clinical evidence"
+    },
+    "falsification": "Any feasible continuous parameter tuple outside stated interval, or empty interval with a feasible tuple, falsifies algebra; independent held-out anchor outside certificate invalidates calibration or transport",
+    "novel_theorem_claim": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.36-PONTIS",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate sensor presence, feedback, prompts and reference exposure; no unconsented covert collection",
+      "SELECTOR": "freeze assignment before measurement, randomize safe operator vs matched active control within exposure cells",
+      "OPERATOR": "same low-intensity natural-breathing protocol; sensor-free cell only if independent delayed anchor validated",
+      "LEARNER": "all-assigned effects, interaction bounds and day-separated retention",
+      "GUARD": "abstain if incompatible, unknown interaction, adverse event or uncertain safety; stop on distress"
+    },
+    "endpoints": [
+      "attention objective task",
+      "return from mind wandering latency",
+      "acceptance scale",
+      "emotion regulation",
+      "interoceptive discrimination accuracy",
+      "positive affect",
+      "cognitive/time cost",
+      "adverse events"
+    ],
+    "design": "factorial operator × S × R, with three observed exposure cells and fourth missing target; independent consented terminal readout after target window to bound H_b and transport, not assumed nonreactive. Equal attention/expectancy controls, no live feedback, independent participant blocks, day-separated feedback-free first assessment and holdout replication. No risky self-experiment.",
+    "superiority_established": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "S",
+      "R",
+      "v",
+      "w",
+      "x",
+      "y",
+      "a",
+      "b",
+      "h",
+      "theta",
+      "cost"
+    ],
+    "edges": [
+      {
+        "from": "S",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "Ruf temporal association; not causal"
+      },
+      {
+        "from": "R",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "unidentified"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "Ko device comparison conditional on tasks"
+      },
+      {
+        "from": "S",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "R",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "h",
+        "to": "theta uncertainty",
+        "sign": "+",
+        "evidence": "analytic"
+      }
+    ]
+  },
+  "negative": [
+    "Null effect of monitoring purpose does not identify physical sensor effect",
+    "No-sensor target is not identified by three observed cells without interaction/error bounds",
+    "Group device agreement is not within-person validity; no actual physiological retention or new control certificate"
+  ],
+  "red_team": [
+    "common measurement scale can be invalid",
+    "anchor itself may perturb target",
+    "overlap, selection, time trends and missingness",
+    "bounds not yet independently estimated",
+    "three observed cell design cannot empirically estimate missing three-way interaction"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "sharp three-exposure bridge certificate and incompatibility gate",
+    "ATARAXIA_to_BKM": "How can the three-way operator×sensor×reference interaction H be independently bounded without observing the target during the no-instrument window, and when is the cost of that anchor amortizable?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "How can the three-way operator×sensor×reference interaction H be independently bounded without observing the target during the no-instrument window, and when is the cost of that anchor amortizable?",
+  "open_questions": [
+    "F09b human independent nuisance and signed reference calibration, selective bidirectionality and delayed retention remain unproven",
+    "Observer bridge interaction H and error bounds A/B/E uncalibrated; no raw reanalysis",
+    "Independent terminal anchor may alter readout or target; validate timing and transport",
+    "Actual acquisition, maintenance, calibration, prompt burden and adverse-event costs unavailable"
+  ],
+  "human_experiments": 0,
+  "safety": "literature, math, simulation and consented safe study design only; no clinical claims"
+}
