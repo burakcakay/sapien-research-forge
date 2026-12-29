@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-179",
-  "last_path": "BKM/runs/20261229T161121Z-BKM-179.json",
-  "last_commit": "f7eeec0f2fc5d53f886221de9bc5fdc71ea52289",
+  "last_run": "BKM-180",
+  "last_path": "BKM/runs/20261229T171121Z-BKM-180.json",
+  "last_commit": "ec24d31566ef3a17640d98b0d02bb46e959c7178",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -771,7 +771,13 @@
     "10.1186/s41043-026-01433-4",
     "10.3389/fspor.2026.1774292",
     "10.1111/aphw.70153",
-    "10.1007/s11065-026-09714-9"
+    "10.1007/s11065-026-09714-9",
+    "10.1177/10731911261503855",
+    "10.1016/j.concog.2022.103355",
+    "10.3758/s13428-024-02346-y",
+    "10.1037/pas0001177",
+    "10.1177/15500594251393583",
+    "10.3758/s13428-019-01212-6"
   ],
   "next_frontier": "F09b",
   "pending": [
@@ -1090,7 +1096,8 @@
     "BKM-176: frozen IID independent approved audit CP; 59 zero-failure approvals, 93 with one, 124 with two at alpha=delta=.05. At a=.2, 354 total opportunities for >=59 with 95% planning probability. Conservative missing audit failure and independent reference bound required; no physiological validation. Five abstract-level studies, personalized main null and no durable selective control. Prior F09b gaps retained.",
     "BKM-177: two-fixed-comparator multiaffine box extrema, 6250 exact rational grid checks and 64 corners, zero violations; hypothetical gain .3125 and strict amortization 193 opportunities, prevalence shift to .15 eliminates guarantee. Within-stratum gate-effect dependence reverses product estimate; independent recommendation-conditioned randomized contrast required. JITAI delayed operator-specific HRV interaction and psychological interaction nulls; routine embedding engagement null with high attrition. No human reference, actual costs or selective feedback-free retention; preserve F09b and previous gaps.",
     "BKM-178: frozen preassignment recommendation A/B audit; bounded [0,1] outcomes give sharp cell mean [rm,rm+1-r], conditional gate covariance and both fixed-comparator gains without gate-effect independence. Exact synthetic integer grid 90% and 75% observed, 3 prevalence values; transported lower gain .04 vs -.046 at tau=.06, c=.04; K=6 strict horizon 151 for former. Population identification not sampling CI. ROOM 35% missing EMA, MAR unverified, positive affect decline, reported distress; Chen no post frequency contrast, Zainal sustained between-group null, HeartSteps time decay and antisedentary null. No raw data or human reference, no new selective control, preserve all pending.",
-    "BKM-179: independent pilot, two recommendation strata with disjoint participant-pair blocks; pessimistic bounded pair scores, simultaneous one-sided Hoeffding via Bonferroni, monotone integer threshold inversion. 243 synthetic scenarios, 244863 candidate allocations, 0 discrepancies. At synthetic budget 1600, costs 1:2, optimal 238/681 vs 533/533, planned gain .0375489 vs .0294089; K=6 horizons 160/205 only conditional on realized gain and transport. 3 primary reports + 1 review + 1 methods target, actual unique counts in delta. No raw human data, no no-prompt drift calibration, no selective control; preserve prior gaps."
+    "BKM-179: independent pilot, two recommendation strata with disjoint participant-pair blocks; pessimistic bounded pair scores, simultaneous one-sided Hoeffding via Bonferroni, monotone integer threshold inversion. 243 synthetic scenarios, 244863 candidate allocations, 0 discrepancies. At synthetic budget 1600, costs 1:2, optimal 238/681 vs 533/533, planned gain .0375489 vs .0294089; K=6 horizons 160/205 only conditional on realized gain and transport. 3 primary reports + 1 review + 1 methods target, actual unique counts in delta. No raw human data, no no-prompt drift calibration, no selective control; preserve prior gaps.",
+    "BKM-180: independent two-phase passive proxy estimator and direct-only comparator. Continuous advantage iff c<d and rho^2>4cd/(c+d)^2 under equal target and optimal known covariance; finite allocation 9709 checks, 0 violations, 45 finite probability moment cases. Sensor and sampling reactivity/mean shift can bias both; no independent calibration, raw human data or retention. 6 new report IDs; preserve all earlier gaps."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1829,18 +1836,22 @@
     "43188354",
     "42453615",
     "42118010",
-    "42993403"
+    "42993403",
+    "43075819",
+    "35728359",
+    "38291223",
+    "36174163",
+    "41342774",
+    "30788799"
   ],
-  "next_question": "Can independent silent/no-prompt randomized policy blocks calibrate transport without changing behavior through measurement, and how should their cost be jointly optimized with prompted audit allocation?",
+  "next_question": "Can paired passive-proxy estimates be certified when sensor exposure itself changes the state, using a factorial sensor/no-sensor bridge with independently bounded reference error and full cost?",
   "last_delta": {
-    "new_dois": 5,
-    "new_pmids": 5,
-    "new_empirical_publications": 3,
-    "new_review_publications": 1,
-    "new_methods_publications": 1,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_empirical_publications": 6,
     "computed": true,
     "new_selective_control": false,
-    "math": "fixed independent pilot, matched pair cluster lower score, integer maximin audit allocation and target threshold inversion"
+    "math": "two-phase silent audit allocation with passive proxy, independent audit and direct-only economic comparator"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -1854,11 +1865,12 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.34-ALLOCATIO",
+    "candidate": "v0.35-SILENTIA",
     "status": "research_candidate_not_validated",
     "last_path": "BKM/runs/20261229T161121Z-BKM-179.json",
-    "next_question": "Can independent silent/no-prompt randomized policy blocks calibrate transport without changing behavior through measurement, and how should their cost be jointly optimized with prompted audit allocation?",
-    "last_run": "BKM-179",
-    "superiority_established": false
+    "next_question": "Can paired passive-proxy estimates be certified when sensor exposure itself changes the state, using a factorial sensor/no-sensor bridge with independently bounded reference error and full cost?",
+    "last_run": "BKM-180",
+    "superiority_established": false,
+    "change": "OBSERVER passive proxy without prompts is a separately testable instrument, not SCAN/SILENT intervention. Add two-phase silent audit option only after independent cost, covariance and reactivity calibration. Keep direct-only baseline and no-prompt policy arms; GUARD abstains on invalid transport or endpoint safety."
   }
 }
