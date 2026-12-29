@@ -1,0 +1,288 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-186",
+  "scheduled_slot": "2026-12-29T23:11:21Z",
+  "parent": "BKM-185",
+  "status": "synthetic_computed",
+  "delta": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_primary_reports": 5,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "paired anchor change contrast with residual transport bound; prospective multi-anchor memory and jump audit counterexample"
+  },
+  "sources": [
+    {
+      "author": "Müller et al.",
+      "date": "2026-10-05",
+      "doi": "10.1016/j.ijpsycho.2026.113485",
+      "pmid": "42833377",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42833377/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 48,
+      "control": "randomized post-learning stress vs control within high/low symptom strata",
+      "measurement": "heartbeat discrimination and counting; 30 min/24 h",
+      "effect": "discrimination improvement only high-symptom stress subgroup",
+      "uncertainty": null,
+      "confounder": "small subgroups, all trained, stress manipulation not a proposed protocol",
+      "access": "abstract",
+      "role": "context-dependent learning, not safe intervention recommendation"
+    },
+    {
+      "author": "Hughes et al.",
+      "date": "2025-09-16",
+      "doi": "10.3390/jintelligence13090119",
+      "pmid": "41003259",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41003259/",
+      "type": "controlled_human",
+      "population": "human",
+      "n": 117,
+      "control": "brief mindfulness vs active task",
+      "measurement": "SART reaction time, mind wandering, flanker accuracy/RT, rebus scores",
+      "effect": "attention/inhibition improved; convergent thinking no significant difference",
+      "uncertainty": null,
+      "confounder": "immediate outcomes, no delayed transfer",
+      "access": "abstract",
+      "role": "endpoint-specific dissociation"
+    },
+    {
+      "author": "Suksasilp et al.",
+      "date": "2026-05-01",
+      "doi": "10.1016/j.biopsycho.2026.109275",
+      "pmid": "42070707",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42070707/",
+      "type": "controlled_human",
+      "population": "human",
+      "n": 54,
+      "control": "28 trained vs 26 passive control",
+      "measurement": "heartbeat discrimination, computational precision weighting, anxiety",
+      "effect": "improved task accuracy and trait anxiety; model implicates precision weighting",
+      "uncertainty": null,
+      "confounder": "passive control; latent model estimates not direct physiology",
+      "access": "abstract",
+      "role": "learning vs measurement model"
+    },
+    {
+      "author": "Jahani et al.",
+      "date": "2026-05-07",
+      "doi": "10.1080/07448481.2026.2667451",
+      "pmid": "42096451",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42096451/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 137,
+      "control": "neurofeedback meditation vs conventional meditation vs passive",
+      "measurement": "MAAS and PSS-10 postintervention",
+      "effect": "no significant group differences",
+      "uncertainty": "MAAS F(2,134)=.423 p=.656; PSS F=.269 p=.765",
+      "confounder": "post-only; null not equivalence",
+      "access": "abstract",
+      "role": "counterevidence to extra device benefit"
+    },
+    {
+      "author": "Rudnicki et al.",
+      "date": "2025-07-11",
+      "doi": "10.1007/s10484-025-09728-8",
+      "pmid": "40643841",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40643841/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 105,
+      "control": "cardiac feedback meditation vs app meditation vs nonmeditation",
+      "measurement": "heartbeat discrimination accuracy, awareness, sensibility",
+      "effect": "awareness rose in all arms; sensibility unchanged; accuracy improvements conditional on positive device experience",
+      "uncertainty": null,
+      "confounder": "post-treatment user-experience subgroup; practice effects",
+      "access": "abstract",
+      "role": "counterevidence to universal learning"
+    },
+    {
+      "author": "Murphy and Bird",
+      "date": "2025-03-25",
+      "doi": "10.1016/j.neubiorev.2025.106126",
+      "pmid": "40147694",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40147694/",
+      "type": "review",
+      "population": "human",
+      "n": null,
+      "control": "methodological review",
+      "measurement": "cardiac interoception tasks",
+      "effect": "score improvement may arise without perceptual improvement",
+      "uncertainty": null,
+      "confounder": "review not independent cohort",
+      "access": "abstract",
+      "role": "construct validity"
+    }
+  ],
+  "source_screen": {
+    "screened": 9,
+    "duplicates": [
+      "42833463",
+      "41928425",
+      "42232075"
+    ],
+    "cohort_overlap": "not verified; report-level unique only"
+  },
+  "BKM": {
+    "measurement": "y=H(x)+epsilon; z_t=h_t+b_t+r_t+e_t; a_t=b_t+xi_t after subtracting independently known anchor effect; delta h=h_t-h_s",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary instruction, v feedback, w disturbance; feedback-free test v=0, not necessarily device-free. Skill state may evolve independently of bias.",
+    "assumptions": [
+      "common scale, randomized operator vs active comparator at both times",
+      "independent anchor true contrast known, not assumed inert",
+      "|r_t-r_s|<=Gamma; bounded target and anchor errors; no causal attribution to training without randomized training allocation"
+    ],
+    "derivation": "D=(z_t-z_s)-(a_t-a_s)=delta h+(r_t-r_s)+(e_t-e_s)-(xi_t-xi_s). Thus |D-delta h|<=Gamma+E_t+E_s+A_t+A_s; sharp under independent box errors. Without bound, gauge h_t -> h_t+c_t, r_t -> r_t-c_t preserves observations even with exact common anchor. Use independently randomized training vs matched active training to estimate differential changes; anchor probes randomized independently of training/operator; held-out context mismatch rejects joint assumptions, not identifies bias alone.",
+    "test": {
+      "runtime": "executed JS",
+      "code": "function test(){\nlet count=0,viol=0,naiveFalse=0,boundary=0;\nfor(let h=-3;h<=3;h++)for(let b=-3;b<=3;b++)for(let d=-3;d<=3;d++)for(let g=-1;g<=1;g++)for(let et=-1;et<=1;et++)for(let es=-1;es<=1;es++)for(let at=-1;at<=1;at++)for(let as=-1;as<=1;as++){\nconst z0=b+es,z1=h+b+d+g+et,a0=b+as,a1=b+d+at;\nconst naive=z1-z0,corrected=naive-(a1-a0),R=5;\ncount++;if(Math.abs(corrected-h)>R)viol++;if(Math.abs(corrected-h)===R)boundary++;if(Math.abs(naive)>2&&Math.sign(naive)!==Math.sign(h))naiveFalse++;\n}\nfunction policy(q,multi,jump){\nlet mem=[],cost=0,cert=0,refresh=0,reject=0,wrong=0;\nfor(let t=0;t<q.length;t++){\nconst b=Math.floor(t/4)+3*q[t]+(jump&&t>=7?8:0);\nconst dist=a=>Math.abs(t-a.t)+3*Math.abs(q[t]-a.q);\nconst lo=mem.length?Math.max(...mem.map(a=>a.b-dist(a))):-Infinity;\nconst hi=mem.length?Math.min(...mem.map(a=>a.b+dist(a))):Infinity;\nconst scheduled=t===4||t===9;\nif(scheduled||hi-lo>6||lo>hi){\nif(scheduled&&mem.length&&(b<lo||b>hi)){reject++;mem=[]}\nconst a={t,q:q[t],b};mem=multi?[...mem.filter(x=>t-x.t<=6),a]:[a];cost+=70;refresh++;cert++;\n}else{cert++;if(b<lo||b>hi)wrong++}\nif(multi)cost+=1*mem.length;\n}return {net:30*cert-cost,refresh,reject,wrong,cert,cost}\n}\nlet totals={single:0,multi:0,singleRefresh:0,multiRefresh:0,singleWrong:0,multiWrong:0,singleReject:0,multiReject:0,better:0,equal:0,worse:0},stableWrong=0;\nfor(let mask=0;mask<4096;mask++){const q=Array.from({length:12},(_,i)=>(mask>>i)&1);for(const jump of [false,true]){\nconst a=policy(q,false,jump),b=policy(q,true,jump);totals.single+=a.net;totals.multi+=b.net;totals.singleRefresh+=a.refresh;totals.multiRefresh+=b.refresh;totals.singleWrong+=a.wrong;totals.multiWrong+=b.wrong;totals.singleReject+=a.reject;totals.multiReject+=b.reject;if(b.net>a.net)totals.better++;else if(b.net<a.net)totals.worse++;else totals.equal++;if(!jump)stableWrong+=a.wrong+b.wrong;\n}}\nconst q=Array.from({length:12},(_,i)=>i%2);\nreturn {count,viol,naiveFalse,boundary,policyScenarios:8192,totals,stableWrong,reference:{single:policy(q,false,false),multi:policy(q,true,false),singleJump:policy(q,false,true),multiJump:policy(q,true,true)}}\n}",
+      "output": {
+        "count": 83349,
+        "viol": 0,
+        "naiveFalse": 6678,
+        "boundary": 686,
+        "policyScenarios": 8192,
+        "totals": {
+          "single": -1387520,
+          "multi": -489849,
+          "singleRefresh": 61952,
+          "multiRefresh": 45704,
+          "singleWrong": 2816,
+          "multiWrong": 5269,
+          "singleReject": 576,
+          "multiReject": 3632,
+          "better": 7011,
+          "equal": 0,
+          "worse": 1181
+        },
+        "stableWrong": 0,
+        "reference": {
+          "single": {
+            "net": -480,
+            "refresh": 12,
+            "reject": 0,
+            "wrong": 0,
+            "cert": 12,
+            "cost": 840
+          },
+          "multi": {
+            "net": -21,
+            "refresh": 5,
+            "reject": 0,
+            "wrong": 0,
+            "cert": 12,
+            "cost": 381
+          },
+          "singleJump": {
+            "net": -480,
+            "refresh": 12,
+            "reject": 0,
+            "wrong": 0,
+            "cert": 12,
+            "cost": 840
+          },
+          "multiJump": {
+            "net": -157,
+            "refresh": 7,
+            "reject": 1,
+            "wrong": 0,
+            "cert": 12,
+            "cost": 517
+          }
+        }
+      },
+      "units": "synthetic integer outcome and tenths of utility; costs 7 refresh, value 3 per issued certificate, multi memory .1 per stored anchor per slot; no actual biological values",
+      "limitations": "fixed audit at t=4,9, not optimized/randomized; exact synthetic anchors, 12 slots, online policies know only current context; jump scenario violates transport assumption; memory cost charged only multi (conservative); certifications after jump can be wrong; no distributional generalization"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.41-MNEMA",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "prototype": "ATARAXIA-12 unchanged",
+    "architecture": {
+      "OBSERVER": "record separate instrument, expectation, context and anchor history; no real-time feedback during transfer test",
+      "SELECTOR": "preregister target operator and anchor audit allocation independently",
+      "OPERATOR": "low intensity natural breathing only; matched attention/time control",
+      "LEARNER": "paired change correction; report target and anchor slopes separately; held-out context and no-feedback follow-up",
+      "GUARD": "abstain on inconsistent anchor envelope, quarantine prior epoch prospectively; do not retroactively certify unobserved periods"
+    },
+    "experiment": "proposed parallel randomized operator training vs credible active control, baseline/post/followup identical measurement mode, independent random anchor audit, order balanced, assessment-only subset or separate audit cohort to quantify practice; expectancy, shared arousal, missingness, adverse events and independent replication; no human experiment performed",
+    "endpoints": [
+      "attention task accuracy/RT",
+      "return from mind wandering latency",
+      "acceptance scale",
+      "emotion regulation task",
+      "interoceptive discrimination separate from beliefs",
+      "positive affect",
+      "time/effort burden",
+      "adverse events"
+    ],
+    "cost": "compare matched certificate precision and coverage, include pilot/anchor overhead, storage, maintenance and failed certificates; no clinical superiority"
+  },
+  "mechanism_graph": [
+    {
+      "from": "training",
+      "to": "feedback_free_skill",
+      "sign": "?",
+      "type": "hypothesis",
+      "condition": "randomized active comparator and retention",
+      "evidence": [
+        "42070707"
+      ]
+    },
+    {
+      "from": "common_bias",
+      "to": "observed_change",
+      "sign": "+",
+      "type": "model",
+      "condition": "additive same scale"
+    },
+    {
+      "from": "anchor_difference",
+      "to": "common_bias_component",
+      "sign": "-",
+      "type": "conditional_algebra",
+      "condition": "validated independent anchor"
+    },
+    {
+      "from": "time/arousal",
+      "to": "EEG_score",
+      "sign": "?",
+      "type": "empirical association",
+      "evidence": [],
+      "condition": "single-session task; mechanism not isolated"
+    }
+  ],
+  "negative": "common-anchor subtraction cannot identify unbounded operator-specific drift; unannounced jumps can invalidate certificates before next audit; no new selective control/clinical proof",
+  "red_team": [
+    "reliable score can measure beliefs rather than sensation",
+    "randomization of probe timing does not establish anchor invariance",
+    "fixed audits may miss brief jumps; model consistency not validity",
+    "same device-present outcome does not prove sensor-free control",
+    "missing data and selective certification need explicit denominator"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "paired anchor change contrasts and prospective multi-anchor memory with explicit rejection",
+    "ATARAXIA_to_BKM": "Can an independently randomized, budgeted audit schedule bound detection delay after unannounced context-specific bias jumps, while preserving feedback-free learning estimation and avoiding selective audit missingness?"
+  },
+  "next_frontier": "Ξ-AUDIT-DELAY",
+  "next_question": "Can an independently randomized, budgeted audit schedule bound detection delay after unannounced context-specific bias jumps, while preserving feedback-free learning estimation and avoiding selective audit missingness?",
+  "open_questions": [
+    "independent physiological anchor existence and transfer Gamma",
+    "audit delay under transient jumps",
+    "retention and generalization independent of feedback",
+    "all earlier checkpoint pending preserved"
+  ],
+  "human_experiments": 0,
+  "safety": "literature and synthetic analysis only; no risky self-experiment, stop on discomfort; not clinical treatment"
+}
