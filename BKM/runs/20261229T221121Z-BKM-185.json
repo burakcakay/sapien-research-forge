@@ -1,0 +1,327 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-185",
+  "scheduled_slot": "2026-12-29T22:11:21Z",
+  "parent": "BKM-184",
+  "status": "synthetic_computed",
+  "delta": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_primary_reports": 5,
+    "new_empirical_publications": 5,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "sharp metric Lipschitz interval envelope and context-aware calibration/abstention planning"
+  },
+  "sources": [
+    {
+      "author": "Lee et al.",
+      "date": "2026-10-27",
+      "doi": "10.3390/bioengineering13111269",
+      "pmid": "43087994",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43087994/",
+      "type": "controlled_human_repeated_measure",
+      "population": "human healthy young men",
+      "n": 60,
+      "control": "ECG; three sessions five days apart",
+      "measurement": "HR absolute error, bpm; ICC",
+      "effect": "MAE 1.94–2.32 bpm before and 8.71–25.43 bpm 5 s after exercise; no significant session effect; proportional bias",
+      "uncertainty": "ICC 0.771–0.892 across brands; confidence intervals not extracted",
+      "confounder": "activity and temporal transition; not sensor-free; nonsignificance is not equivalence",
+      "access": "abstract",
+      "role": "counterevidence to inevitable temporal drift; context error persists"
+    },
+    {
+      "author": "Acan et al.",
+      "date": "2026-07-16",
+      "doi": "10.3758/s13428-026-03097-8",
+      "pmid": "42463554",
+      "url": "https://link.springer.com/article/10.3758/s13428-026-03097-8",
+      "type": "human_concurrent_device_validation",
+      "population": "human",
+      "n": 31,
+      "control": "two simultaneous research-grade wearables up to 48 h",
+      "measurement": "CCC, coherence; BVP, EDA, temperature, accelerometry",
+      "effect": "BVP CCC near 1, phasic EDA CCC .85–.99; tonic EDA and other channels exhibit systematic differences",
+      "uncertainty": null,
+      "confounder": "alignment and standardization can mask absolute offsets; no independent sensor-free reference",
+      "access": "abstract and selected methods",
+      "role": "modality-specific transport"
+    },
+    {
+      "author": "Kiviniemi et al.",
+      "date": "2014-12-03",
+      "doi": "10.3389/fphys.2014.00473",
+      "pmid": "25520670",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25520670/",
+      "type": "controlled_human_paired",
+      "population": "human",
+      "n": 19,
+      "control": "simultaneous two-device Physiocal ON/OFF plus matched interpolation",
+      "measurement": "relative deviation of low-frequency systolic BP spectral power, percent",
+      "effect": "median deviation 14.7% with calibration vs 0.9% interpolation-only; group mean power did not differ",
+      "uncertainty": "IQR 4.6–38.6 vs 0.5–1.8%; p<.05",
+      "confounder": "two fingers/arms and device algorithm; not a biological intervention",
+      "access": "abstract",
+      "role": "calibration can alter derived endpoints"
+    },
+    {
+      "author": "Gorny et al.",
+      "date": "2017-10-20",
+      "doi": "10.2196/mhealth.8233",
+      "pmid": "29055881",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29055881/",
+      "type": "human_free_living_validation",
+      "population": "human",
+      "n": 10,
+      "control": "Polar H6 paired 2509 one-minute epochs over 3–6 hours",
+      "measurement": "HR bias bpm, ICC",
+      "effect": "overall bias -5.96 bpm; low intensity -4.22, MVPA -16.2; declining adherence during month follow-up",
+      "uncertainty": "overall SE .18; ICC .83 (95% CI .63–.91); SE does not establish person-level bounds",
+      "confounder": "small sample, nested epochs, comparator imperfect; context and time confounded",
+      "access": "abstract",
+      "role": "context-dependent error and missingness"
+    },
+    {
+      "author": "Vinatzer et al.",
+      "date": "2022-07",
+      "doi": "10.1109/EMBC48229.2022.9871629",
+      "pmid": "36086137",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36086137/",
+      "type": "human_device_validation",
+      "population": "human",
+      "n": 5,
+      "control": "six commercial devices, reference sensor, 14h recordings; repeated tests",
+      "measurement": "HR timestamp offsets and residual agreement",
+      "effect": "offsets of seconds to minutes as well as hours/days; residual discrepancies after synchronization",
+      "uncertainty": null,
+      "confounder": "small sample, device time zones and aggregation; no physiological common-bias anchor",
+      "access": "abstract",
+      "role": "separate clock drift from state bias"
+    },
+    {
+      "author": "Zhang et al.",
+      "date": "2020-06-19",
+      "doi": "10.1080/02640414.2020.1767348",
+      "pmid": "32552580",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32552580/",
+      "type": "systematic_review_meta_analysis",
+      "population": "human studies",
+      "n": null,
+      "study_count": 44,
+      "control": "ECG or chest strap",
+      "measurement": "mean HR difference, bpm",
+      "effect": "rest -0.01, sleep -0.40, resistance exercise -7.26",
+      "uncertainty": "95% CI rest [-.02,0], sleep [-1.64,.83], resistance [-10.46,-4.07]",
+      "confounder": "heterogeneous brands and pooled averages; cannot give individual bounds; overlap with primary sources possible",
+      "access": "abstract",
+      "role": "counterevidence to universal large measurement bias"
+    }
+  ],
+  "source_screen": {
+    "screened": 6,
+    "duplicates": [],
+    "cohort_overlap": "not fully audited; secondary evidence may overlap; no count of independent cohorts inferred"
+  },
+  "BKM": {
+    "measurement": "y=H(x)+epsilon; z_a(t,q)=h_a(t,q)+b(t,q)+eta_a; anchor r_i=z_i-P_i with independently known P_i (not necessarily zero); b in interval [l_i,u_i]; h_T never assumed inert",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u voluntary instruction, v external feedback, w disturbance. z is randomized contrast; observation may also alter x. b(t,q) represents net measurement contrast bias, not simply hardware offset.",
+    "estimand": "sensor-free randomized effect h_T at (t,q), separately report device-present contrast if no validated transport",
+    "assumptions": [
+      "same construct and scale; independently validated true anchor effects and error bounds",
+      "metric d(i,j)=D_t*|t_i-t_j|+D_q*distance(q_i,q_j), fixed a priori; |b_i-b_j|<=d(i,j) across anchor and target contexts",
+      "finite anchor interval errors and target E_T; no guarantee from empirical correlation or non-significant drift",
+      "anchor contexts have independently justified relation to operator context; calibration acquisition and maintenance costs included"
+    ],
+    "derivation": "Feasibility iff l_i <= u_j+d(i,j) for all ordered pairs: b_-(s)=max_i(l_i-d(i,s)) is 1-Lipschitz and belongs to all anchor intervals; b_+(s)=min_i(u_i+d(i,s)) likewise. Both sharp at target, intermediate values via convex combination. Target h in [z_T-E_T-b_+(T),z_T+E_T-b_-(T)]. Holdout interval disjoint from envelope falsifies conjunction of transport/error assumptions; overlap cannot validate unseen targets. For any finite sampled anchors without external regularity, a bump in b at target can reverse h with same observations. Known Lipschitz extension/interval method, not claimed new theorem.",
+    "cost": {
+      "units": "synthetic utility equivalent",
+      "model": "single retained anchor, exact context schedule known for planning only; reuse iff age + 3*context mismatch <=3; refresh at current context costs 7, valid certificate worth 3, abstention zero; refresh cost includes independent anchor audit; DP maximizes net value, brute force checks optimum; no implication of real-time performance or clinical benefit",
+      "limitations": "independent anchor at each context may not exist; prospective holdout cost must be included in K, drift estimation costs not separately modeled; future context known in toy example"
+    },
+    "test": {
+      "runtime": "executed JavaScript exact integer grid and exhaustive finite policy enumeration",
+      "code": "const p=[[0,0],[3,0],[0,3],[2,1]], d=(i,j)=>Math.abs(p[i][0]-p[j][0])+2*Math.abs(p[i][1]-p[j][1]);const e=[1,2,1];let sets=0,feasible=0,mismatch=0,strictImprovement=0,holdoutReject=0,holdoutTotal=0,completions=0;\nfor(let a=-3;a<=3;a++)for(let b=-3;b<=3;b++)for(let c=-3;c<=3;c++){sets++;const z=[a,b,c],l=z.map((v,i)=>v-e[i]),u=z.map((v,i)=>v+e[i]);let ok=true;for(let i=0;i<3;i++)for(let j=0;j<3;j++)if(l[i]>u[j]+d(i,j))ok=false;const low=Math.max(...l.map((v,i)=>v-d(i,3))),high=Math.min(...u.map((v,i)=>v+d(i,3)));let vals=new Set();for(let i=l[0];i<=u[0];i++)for(let j=l[1];j<=u[1];j++)for(let k=l[2];k<=u[2];k++)for(let t=-15;t<=15;t++){const x=[i,j,k,t];let pass=true;for(let m=0;m<4;m++)for(let n=m+1;n<4;n++)if(Math.abs(x[m]-x[n])>d(m,n))pass=false;completions++;if(pass)vals.add(t)}if(ok!==Boolean(vals.size)||ok&&(Math.min(...vals)!==low||Math.max(...vals)!==high||vals.size!==high-low+1))mismatch++;if(ok){feasible++;if(high-low<Math.min(...e.map((v,i)=>2*(v+d(i,3)))))strictImprovement++;for(let h=-12;h<=12;h++){holdoutTotal++;if(h+1<low||h-1>high)holdoutReject++;}}}\nconst q=[0,0,0,1,0,0,1,1,1,1,0,1,1,1,0,0];const K=7,g=3,cap=3,dist=(i,j)=>j-i+3*Math.abs(q[i]-q[j]);const valid=(i,j)=>i>=0&&dist(i,j)<=cap;const memo=new Map();function opt(t,a){if(t===q.length)return {v:0,acts:[]};const key=t+','+a;if(memo.has(key))return memo.get(key);const opts=[{act:'abstain',gain:0,a}];if(valid(a,t))opts.push({act:'reuse',gain:g,a});opts.push({act:'refresh',gain:g-K,a:t});let best=null;for(const o of opts){const r=opt(t+1,o.a),v=o.gain+r.v;if(best===null||v>best.v)best={v,acts:[o.act,...r.acts]}}memo.set(key,best);return best}\nlet greedy=0,a=-1,refreshes=0;for(let t=0;t<q.length;t++){if(!valid(a,t)){a=t;greedy-=K;refreshes++}greedy+=g}\nconst best=opt(0,-1);let brute=-Infinity,branches=0;function rec(t,a,v){if(t===q.length){branches++;brute=Math.max(brute,v);return}rec(t+1,a,v);if(valid(a,t))rec(t+1,a,v+g);rec(t+1,t,v+g-K)}rec(0,-1,0);return {sets,feasible,mismatch,strictImprovement,holdoutReject,holdoutTotal,completions,cost:{q,K,g,cap,greedy,greedyRefreshes:refreshes,optimum:best.v,actions:best.acts,brute,branches}};",
+      "output": {
+        "sets": 343,
+        "feasible": 343,
+        "mismatch": 0,
+        "strictImprovement": 314,
+        "holdoutReject": 5000,
+        "holdoutTotal": 8575,
+        "completions": 478485,
+        "cost": {
+          "q": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            1,
+            1,
+            1,
+            1,
+            0,
+            1,
+            1,
+            1,
+            0,
+            0
+          ],
+          "K": 7,
+          "g": 3,
+          "cap": 3,
+          "greedy": -1,
+          "greedyRefreshes": 7,
+          "optimum": 9,
+          "actions": [
+            "abstain",
+            "abstain",
+            "refresh",
+            "abstain",
+            "reuse",
+            "reuse",
+            "refresh",
+            "reuse",
+            "reuse",
+            "reuse",
+            "abstain",
+            "refresh",
+            "reuse",
+            "reuse",
+            "abstain",
+            "abstain"
+          ],
+          "brute": 9,
+          "branches": 1144150
+        }
+      },
+      "scope": "synthetic only"
+    },
+    "falsification": "prospectively reserve anchor sites/time blocks, blind predictions, compare independent anchor intervals to envelope; invalidate if disjoint, do not fit bound using holdout; new independent replication, simultaneous uncertainty across endpoints and sites required; if bounds fail or cannot be established use device-present estimand",
+    "classification": {
+      "fact": "source observations as in ledger; mathematical result conditional on stated axioms",
+      "inference": "separate time and context in GUARD rather than elapsed time only",
+      "hypothesis": "context-aware anchor reuse saves net utility at real attainable bounds; unverified"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.40-VIGILIA",
+    "status": "research_candidate_not_validated",
+    "prototype": "ATARAXIA-12; unchanged 7 operators SCAN LOCK DECOUPLE RELEASE EUPHORIA SILENT TRANSFER",
+    "architecture": {
+      "OBSERVER": "log operator, feedback visibility, sensor/firmware/time and context; independent anchor labels",
+      "SELECTOR": "reuse, refresh or abstain using metric radius and resource cost; pre-register operator and schedule",
+      "OPERATOR": "low intensity natural breathing only; active time/attention matched comparator",
+      "LEARNER": "fit candidate distances on separate pilot; freeze then test prospective holdout",
+      "GUARD": "fail closed for unsupported sensor-free claims, out-of-support contexts, discomfort or adverse events; distinguish feedback-free retention from calibrated observation"
+    },
+    "design": "factorial randomized operator vs active control and independent measurement mode/time; equal expectations measured separately, common arousal and movement logged, blinded endpoint assessment; no assumption control inert. Independent calibration set, prospective context/time holdout, untouched replication cohort. Compare calendar-only refresh, context-only, metric envelope and no calibration at matched error criterion; report abstention and burden. Test feedback-free retention and daily transfer separately; no superiority claim.",
+    "endpoints": [
+      [
+        "attention",
+        "independent task accuracy/RT"
+      ],
+      [
+        "return_from_wandering",
+        "return latency with prespecified probes; reactivity modeled"
+      ],
+      [
+        "acceptance",
+        "validated self-report"
+      ],
+      [
+        "emotion_regulation",
+        "separate affect change"
+      ],
+      [
+        "interoceptive_accuracy",
+        "validated task separate from confidence"
+      ],
+      [
+        "positive_affect",
+        "separate scale"
+      ],
+      [
+        "cognitive_cost",
+        "time/effort and performance"
+      ],
+      [
+        "safety",
+        "adverse events and withdrawals"
+      ]
+    ],
+    "dose": "unchanged prototype; no clinical dose optimization",
+    "safety": "stop on discomfort, appropriate expert oversight, no risky experiments"
+  },
+  "mechanism_graph": [
+    {
+      "from": "elapsed_time",
+      "to": "bias_uncertainty",
+      "sign": "+",
+      "evidence": "hypothesis conditional on D_t; Lee session null challenges universal drift",
+      "conditions": "fixed metric, independent anchor"
+    },
+    {
+      "from": "context_distance",
+      "to": "bias_uncertainty",
+      "sign": "+",
+      "evidence": [
+        "10.3390/bioengineering13111269",
+        "10.2196/mhealth.8233",
+        "10.1080/02640414.2020.1767348"
+      ],
+      "conditions": "device and endpoint specific; not calibrated numeric bounds"
+    },
+    {
+      "from": "independent_anchor",
+      "to": "feasible_bias_interval_width",
+      "sign": "-",
+      "evidence": "conditional mathematical result",
+      "conditions": "consistent intervals and valid metric; nonincrease only"
+    },
+    {
+      "from": "calibration_operation",
+      "to": "derived_endpoint",
+      "sign": "unknown",
+      "evidence": [
+        "10.3389/fphys.2014.00473"
+      ],
+      "conditions": "algorithm and endpoint dependent"
+    },
+    {
+      "from": "holdout_disjoint",
+      "to": "sensor_free_certificate",
+      "sign": "-",
+      "evidence": "logical falsifier",
+      "conditions": "joint uncertainty valid"
+    }
+  ],
+  "negative": [
+    "Anchor agreement cannot establish the external distance bound; unobserved bump counterexample.",
+    "Even if mean or session differences are statistically null, individual/transition error can remain large.",
+    "No biological selective control, bidirectionality, feedback-free retention or clinical superiority established."
+  ],
+  "red_team": [
+    "D_t,D_q not inferable as universal upper bounds from finite data; holdout acceptance is not verification.",
+    "Measurement offsets and biological observer reactivity differ; cited sensors validate only the former, not sensor-free causal anchor.",
+    "DP assumes known schedule, single retained anchor and deterministic bounds; compare online policy and multiple anchors later.",
+    "No raw data reanalysis; independent participants/cohort overlap not established; confidence intervals for repeated endpoints required."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "metric-based anchor envelope, prospective holdout rejection and context-triggered reuse/abstain",
+    "ATARAXIA_to_BKM": "Can independently randomized operator-specific anchor probes produce valid context-distance bounds under changing feedback-free skill, without confounding genuine learning with measurement drift? Compare prospective multi-anchor memory versus single-anchor recalibration with held-out contexts, change-point rejection and bounded resource costs."
+  },
+  "next_frontier": "Ξ-ANCHOR-MEMORY",
+  "next_question": "Can independently randomized operator-specific anchor probes produce valid context-distance bounds under changing feedback-free skill, without confounding genuine learning with measurement drift? Compare prospective multi-anchor memory versus single-anchor recalibration with held-out contexts, change-point rejection and bounded resource costs.",
+  "open_questions": [
+    "independent sensor-free anchor feasibility",
+    "valid cross-operator/time metric bound and prospective coverage",
+    "feedback-free retention and generalization",
+    "cost of multi-anchor storage, calibration, revalidation and abstention",
+    "retain prior unresolved questions in checkpoint"
+  ],
+  "human_experiments": 0,
+  "safety": "literature, math and synthetic computation only; no risky self experiments, no personal data, no clinical advice"
+}
