@@ -1,0 +1,377 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-179",
+  "scheduled_slot": "2026-12-29T16:11:21Z",
+  "parent": "BKM-178",
+  "status": "synthetic_computed",
+  "source_ledger": [
+    {
+      "doi": "10.1016/j.cct.2026.108351",
+      "pmid": "42184899",
+      "date": "2026-05-25",
+      "type": "methods_simulation",
+      "species": null,
+      "n": null,
+      "control": "alternative resource constraints and trial lengths",
+      "measurement": "power",
+      "unit": "probability",
+      "effect": {
+        "power": 0.84,
+        "hypothetical_n": 100,
+        "weeks": 40,
+        "target_change_glucose_control": 0.02,
+        "reported_power_increase_16_to_40_weeks": ">50%"
+      },
+      "uncertainty": null,
+      "confounder": "simulated pediatric diabetes design; no new physiological or meditation trial",
+      "access": "abstract",
+      "author": "Bunning et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42184899/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1186/s41043-026-01433-4",
+      "pmid": "43188354",
+      "date": "2026-09-13",
+      "type": "micro_randomized_trial_behavioral_analogue",
+      "species": "human",
+      "n": 160,
+      "control": "eligible decision point no prompt",
+      "measurement": "30-minute steps, sedentary break, SWLS, WHO-5",
+      "unit": "steps/scale scores",
+      "effect": {
+        "proximal_steps_increase": true,
+        "sedentary_break_increase": true,
+        "serious_intervention_related_adverse_events_reported": 0
+      },
+      "uncertainty": null,
+      "confounder": "adult women; device/index validation needed; longitudinal wellbeing change and mediation not randomized policy contrast; no independent signed physiological readout",
+      "access": "abstract_and_ethics_statement",
+      "author": "Unlocking action and well-being",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188354/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.3389/fspor.2026.1774292",
+      "pmid": "42453615",
+      "date": "2026-06-30",
+      "type": "three_arm_randomized_online_study",
+      "species": "human",
+      "n": 131,
+      "control": "7-minute endurance-strength and yoga mobility versus mindfulness",
+      "measurement": "PSQ, PANAS, STAI group-by-time",
+      "unit": "scale scores and partial eta squared",
+      "effect": {
+        "analyzed_group_n": [
+          40,
+          45,
+          46
+        ],
+        "dropout_fraction": 0.1679,
+        "stress_interaction_p": 0.051,
+        "positive_affect_interaction_p": 0.05,
+        "negative_affect_interaction_p": 0.842,
+        "anxiety_interaction_p": 0.513,
+        "positive_affect_interaction_eta2p": 0.06
+      },
+      "uncertainty": null,
+      "confounder": "pandemic context, no inactive arm, attrition, 65/group target not reached, null not equivalence; stress trend not reproduced by ANCOVA",
+      "access": "publisher_methods_results",
+      "author": "Marschin and Herbert",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42453615/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1111/aphw.70153",
+      "pmid": "42118010",
+      "date": "2026-06",
+      "type": "three_arm_RCT",
+      "species": "human",
+      "n": 97,
+      "control": "neutral podcast or no audio with exercise",
+      "measurement": "affective valence, enjoyment, intention, behavior",
+      "unit": null,
+      "effect": {
+        "mindfulness_higher_valence_than_both": true,
+        "enjoyment_intention_vs_no_audio": "smaller or nonsignificant",
+        "behavior_declined_at_one_month": true
+      },
+      "uncertainty": null,
+      "confounder": "exercise bundled with audio; mediation assumptions; no verified prompt-free physiological retention",
+      "access": "abstract",
+      "author": "Liu et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42118010/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    },
+    {
+      "doi": "10.1007/s11065-026-09714-9",
+      "pmid": "42993403",
+      "date": "2026-11-06",
+      "type": "systematic_review_three_level_meta_analysis",
+      "species": "human",
+      "n": 5014,
+      "control": "varied control conditions",
+      "measurement": "executive function",
+      "unit": "Hedges g",
+      "effect": {
+        "k": 66,
+        "effect_sizes": 187,
+        "g": 0.09,
+        "state_mindfulness_moderator_detected": false
+      },
+      "uncertainty": {
+        "CI95": [
+          0.03,
+          0.16
+        ]
+      },
+      "confounder": "secondary synthesis, possible overlap with prior ledger, moderator power, heterogeneous comparisons; not independent primary replication",
+      "access": "abstract",
+      "author": "Shi et al.",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42993403/",
+      "prior_doi": false,
+      "prior_pmid": false,
+      "new_id": true
+    }
+  ],
+  "delta": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_empirical_publications": 3,
+    "new_review_publications": 1,
+    "new_methods_publications": 1,
+    "computed": true,
+    "new_selective_control": false,
+    "math": "fixed independent pilot, matched pair cluster lower score, integer maximin audit allocation and target threshold inversion"
+  },
+  "independent_cohort_overlap_audit": "distinct reports; overlap not verified; meta-analysis secondary",
+  "BKM": {
+    "classification": "known Hoeffding/Bonferroni and separable monotone resource allocation application; not novel general theorem",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)",
+    "observation": "y=H(x)+epsilon",
+    "inputs": {
+      "u": "voluntary input",
+      "v": "feedback",
+      "w": "disturbance"
+    },
+    "types": {
+      "G": "frozen recommendation 1=A,0=B",
+      "j": "recommendation stratum",
+      "D": "paired contrast in favor of recommended operator",
+      "D_lower": "observed recommended outcome or 0 minus observed comparator outcome or 1",
+      "n_j": "independent matched participant-pair blocks per stratum, no participant reused",
+      "mu_j": "independent pilot planning mean of D_lower; not truth",
+      "w_j": "deployment stratum mass, fixed or independently bounded",
+      "tau_j": "independently calibrated upper transport loss on true signed contrast",
+      "k_j": "cost per independent audit block",
+      "B": "audit budget",
+      "c": "incremental deployment monitoring cost",
+      "K": "setup and audit expenditure expressed in same deployment utility units, synthetic example holds K fixed across allocations of same budget"
+    },
+    "assumptions": [
+      "independent participant pairs within fixed strata, two eligible participants per pair randomly assigned one A one B with probability 1/2; pair average effect identified in expectation under consistency/no interference",
+      "one observation per participant or prespecified bounded participant score; no repeated windows as independent units",
+      "all eligible sampled pairs retained, missing outcomes pessimistically bounded; sample transport to deployment requires separate calibration",
+      "pilot independent of confirmatory data; sample counts, stratum probabilities and selection policy fixed before confirmatory outcomes; actual achieved sample counts not selected by outcomes",
+      "randomized assignment within each sampled stratum, no postassignment selection; natural stratum availability may constrain feasibility",
+      "two one-sided bounds only for primary scalar pair contrasts; additional safety and eight endpoints require separate prespecified simultaneous error allocation",
+      "conditional on externally valid tau, q, reference and costs; extra failure probabilities must be included"
+    ],
+    "equations": {
+      "pair_lower": "D_lower <= D in [-1,1]",
+      "hoeffding": "L_j=mean(D_lower_j)-sqrt(2 log(2/alpha)/n_j); P(all E[D_j]>=L_j)>=1-alpha",
+      "planning_gain": "g(n)=min_j w_j*(mu_j-tau_j-sqrt(2 log(2/alpha)/n_j))-c",
+      "cost": "sum k_j*n_j<=B, n_j>=n_min",
+      "required": "n_j(z)=max(n_min,ceil(2 log(2/alpha)/(mu_j-tau_j-(z+c)/w_j)^2)) if denominator before squaring >0, otherwise infinity",
+      "threshold": "z feasible iff sum k_j*n_j(z)<=B (plus independent availability caps if imposed)",
+      "deployment": "replace pilot mu with held-out sample means for actual certificate; N*g>K only when g>0"
+    },
+    "derivation": "Matched pair random assignment yields expected average pair causal contrast. Pessimistic completion never exceeds realized contrast. Hoeffding on independent bounded lower scores and union bound give simultaneous lower bounds. Each planning inequality is increasing in n and can be inverted separately; minimal integer sample count in each stratum implies exact feasibility. Bisection and brute enumeration cross-check. For uncertain prevalence use min over endpoints of each weighted contrast, not simply lower weight if negative. No guarantee pilot means reproduce.",
+    "falsification": "If under fixed independent design and valid transport bounds the simultaneous false lower-certificate rate exceeds alpha, investigate assumptions or arithmetic; empirical gain <=0 invalidates amortization.",
+    "tests": {
+      "language": "JavaScript",
+      "code": "function test(){const alpha=.05,a=2*Math.log(2/alpha),floor=20;let checks=0,violations=0,maxGap=0,main=null;for(const B of [600,1000,1600])for(const w of [.3,.4,.5])for(const mu1 of [.28,.36,.44])for(const mu0 of [.16,.24,.32])for(const k0 of [1,2,3]){const tau=.04,c=.02,k1=1;const f=(n1,n0)=>Math.min(w*(mu1-tau-Math.sqrt(a/n1)),(1-w)*(mu0-tau-Math.sqrt(a/n0)))-c;let best=-Infinity,bn=null;for(let n1=floor;n1<=B-k0*floor;n1++){let n0=Math.floor((B-n1)/k0);let g=f(n1,n0);if(g>best){best=g;bn=[n1,n0]}checks++}const need=(z,weight,mu)=>{let d=mu-tau-(z+c)/weight;return d<=0?Infinity:Math.max(floor,Math.ceil(a/(d*d)))};let lo=-2,hi=1;for(let t=0;t<60;t++){let z=(lo+hi)/2;if(need(z,w,mu1)+k0*need(z,1-w,mu0)<=B)lo=z;else hi=z}let gap=Math.abs(best-lo);maxGap=Math.max(maxGap,gap);if(gap>1e-10)violations++;if(B===1600&&w===.4&&mu1===.36&&mu0===.24&&k0===2){let n=Math.floor(B/(1+k0)),eq=f(n,n);main={B,w,mu1,mu0,k0,tau,c,best,bn,equal:[n,n],equal_gain:eq,strict_horizon_K6:Math.floor(6/best)+1,equal_horizon_K6:Math.floor(6/eq)+1}}}return {scenarios:243,checks,violations,maxGap,main}}",
+      "output": {
+        "scenarios": 243,
+        "checks": 244863,
+        "violations": 0,
+        "maxGap": 2.7755575615628914e-17,
+        "main": {
+          "B": 1600,
+          "w": 0.4,
+          "mu1": 0.36,
+          "mu0": 0.24,
+          "k0": 2,
+          "tau": 0.04,
+          "c": 0.02,
+          "best": 0.03754892420633843,
+          "bn": [
+            238,
+            681
+          ],
+          "equal": [
+            533,
+            533
+          ],
+          "equal_gain": 0.029408912024127817,
+          "strict_horizon_K6": 160,
+          "equal_horizon_K6": 205
+        }
+      },
+      "resource": "243 synthetic planning scenarios, 60 bisection iterations each; no physiological data"
+    },
+    "access_assessment": {
+      "observability": "bounded proxy; independent calibration absent",
+      "causality": "randomized assignment effect only",
+      "selectivity": null,
+      "bidirectionality": null,
+      "feedback_free_retention": null,
+      "generalizability": null
+    },
+    "biological_validation": false
+  },
+  "ATARAXIA": {
+    "candidate": "v0.34-ALLOCATIO",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "change": "pilot-only estimate and freeze audit plan; allocation optimization by binding comparator rather than accuracy; equal positive randomized assignment within sampled strata; GUARD abstains from superiority certification if transport, sample size or safety fails; no extra operator",
+    "traditional_function_mapping": {
+      "focused_attention": "LOCK",
+      "open_monitoring": "SCAN/SILENT",
+      "decentering": "DECOUPLE",
+      "relaxation": "RELEASE",
+      "positive_experience": "EUPHORIA",
+      "daily_transfer": "TRANSFER"
+    },
+    "outcomes_separate": [
+      "attention",
+      "mind_wandering_recovery",
+      "acceptance",
+      "emotional_regulation",
+      "interoceptive_accuracy",
+      "positive_affect",
+      "cognitive_cost",
+      "safety"
+    ],
+    "design": {
+      "pilot": "independent cohort to estimate bounded pessimistic mean/cost/eligibility in each frozen recommendation stratum",
+      "confirmatory": "two separate participant-pair strata, one natural-breath LOCK or external-neutral attention LOCK per participant, equal duration, matched expectation and randomized active comparison; evaluate fixed A, fixed B, frozen adaptive and neutral policy in separately randomized policy-level clusters",
+      "ablation": "compare equal audit allocation vs optimized at matched budget; separate calibration of no-prompt transport; no prompt/yoked prompt control, measure reactivity separately",
+      "measurement": "task accuracy and RT; recovery latency; acceptance/emotional regulation scores; validated interoceptive discrimination; positive affect; time/load; all adverse events and missingness retained",
+      "bias": "independent blinded assessor if possible, respiration/movement/arousal and expectancy measured; independent calibration and preregistered multiplicity; no tuning on confirmatory sample; policy-level ITT for long-term claims",
+      "retention": "delayed first no-feedback test and separate no-prompt cohort; independent replication required",
+      "safety": "natural breathing, low intensity, stop on distress; supervised if needed, not clinical treatment"
+    },
+    "superiority_established": false
+  },
+  "mechanism_graph": [
+    {
+      "from": "audit_budget",
+      "to": "feasible_pair_counts",
+      "sign": "+",
+      "evidence": "analytic",
+      "condition": "fixed block costs and availability"
+    },
+    {
+      "from": "independent_pair_count",
+      "to": "Hoeffding_penalty",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "bounded independent scores"
+    },
+    {
+      "from": "transport_loss",
+      "to": "net_advantage_lower_bound",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "independent calibrated upper cap"
+    },
+    {
+      "from": "missing_outcomes",
+      "to": "pessimistic_score",
+      "sign": "-",
+      "evidence": "analytic",
+      "condition": "replacement of missing recommended with 0/comparator with 1 versus complete underlying outcomes"
+    },
+    {
+      "from": "prompt_assignment",
+      "to": "proximal_steps",
+      "sign": "+",
+      "evidence": "PMID:43188354",
+      "condition": "eligible decision points, behavioral analogue"
+    },
+    {
+      "from": "mindfulness_exercise",
+      "to": "affective_valence",
+      "sign": "+",
+      "evidence": "PMID:42118010",
+      "condition": "exercise plus audio, not direct selective physiology"
+    },
+    {
+      "from": "brief_mindfulness",
+      "to": "executive_function",
+      "sign": "+",
+      "evidence": "PMID:42993403",
+      "condition": "secondary pooled g=.09, small"
+    },
+    {
+      "from": "modality",
+      "to": "negative_affect_differential",
+      "sign": null,
+      "evidence": "PMID:42453615",
+      "condition": "interaction p=.842 not equivalence"
+    }
+  ],
+  "negative": [
+    "allocation can improve precision of the binding comparison but cannot rescue negative asymptotic gain or absent stratum availability",
+    "pilot predictions not confirmatory certificates",
+    "prompted effects not unprompted retention",
+    "short meditation has very small pooled executive function effect; stress/anxiety differential null not equivalence",
+    "no human raw data reanalysis or physiological reference"
+  ],
+  "red_team": [
+    "same-person repeated blocks violate independent-pair count",
+    "pilot selection and adaptive stopping invalidate fixed-sample coverage if reused",
+    "rare stratum recruitment and eligibility cost may dominate",
+    "cost B and K unit conversion not calibrated",
+    "no-prompt transport and observer reactivity unmeasured",
+    "shared arousal, expectation, source overlap and off-target effects uncalibrated"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "budget-optimal independent audit allocation with prespecified positivity and lower-bound gate",
+    "ATARAXIA_to_BKM": "Can independent silent/no-prompt randomized policy blocks calibrate transport without changing behavior through measurement, and how should their cost be jointly optimized with prompted audit allocation?"
+  },
+  "next_frontier": "F09b",
+  "next_question": "Can independent silent/no-prompt randomized policy blocks calibrate transport without changing behavior through measurement, and how should their cost be jointly optimized with prompted audit allocation?",
+  "open_questions": [
+    "Can independent silent/no-prompt randomized policy blocks calibrate transport without changing behavior through measurement, and how should their cost be jointly optimized with prompted audit allocation?",
+    "independent nuisance/reference calibration",
+    "delayed signed feedback-free transfer",
+    "physical audit cost and transport",
+    "bibliography/cohort audit"
+  ],
+  "human_experiments": 0
+}
