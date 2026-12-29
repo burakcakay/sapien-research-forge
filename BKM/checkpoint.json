@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-184",
-  "last_path": "BKM/runs/20261229T211121Z-BKM-184.json",
-  "last_commit": "e769e8fbd04524337f070b9c6abc94280a1506ba",
+  "last_run": "BKM-185",
+  "last_path": "BKM/runs/20261229T221121Z-BKM-185.json",
+  "last_commit": "af1b13cb71557d309eb4f3bac3f08cd1991dee64",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -798,9 +798,15 @@
     "10.2466/PMS.108.2.531-539",
     "10.2466/pms.1981.53.2.387",
     "10.1016/j.jclinepi.2023.111228",
-    "10.1007/s40264-013-0097-8"
+    "10.1007/s40264-013-0097-8",
+    "10.3390/bioengineering13111269",
+    "10.3758/s13428-026-03097-8",
+    "10.3389/fphys.2014.00473",
+    "10.2196/mhealth.8233",
+    "10.1109/EMBC48229.2022.9871629",
+    "10.1080/02640414.2020.1767348"
   ],
-  "next_frontier": "F09b",
+  "next_frontier": "Ξ-ANCHOR-MEMORY",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1888,17 +1894,23 @@
     "19544958",
     "7312525",
     "38040387",
-    "24166222"
+    "24166222",
+    "43087994",
+    "42463554",
+    "25520670",
+    "29055881",
+    "36086137",
+    "32552580"
   ],
-  "next_question": "Can a separately validated anchor family bound curvature of common bias and calibration drift across operators and time without assuming the target intervention is biologically inert? Optimize re-calibration and prospective holdout checks under nonstationarity; if no transport bound, use explicitly device-present estimand.",
+  "next_question": "Can independently randomized operator-specific anchor probes produce valid context-distance bounds under changing feedback-free skill, without confounding genuine learning with measurement drift? Compare prospective multi-anchor memory versus single-anchor recalibration with held-out contexts, change-point rejection and bounded resource costs.",
   "last_delta": {
-    "new_dois": 8,
-    "new_pmids": 8,
-    "new_primary_reports": 6,
-    "new_empirical_publications": 6,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_primary_reports": 5,
+    "new_empirical_publications": 5,
     "new_selective_control": false,
     "computed": true,
-    "math": "negative/positive anchor interpolation conditional sharp error, gauge counterexample, finite reuse economics"
+    "math": "sharp metric Lipschitz interval envelope and context-aware calibration/abstention planning"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -1912,12 +1924,13 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.39-NULLA",
+    "candidate": "v0.40-VIGILIA",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261229T211121Z-BKM-184.json",
-    "next_question": "Can a separately validated anchor family bound curvature of common bias and calibration drift across operators and time without assuming the target intervention is biologically inert? Optimize re-calibration and prospective holdout checks under nonstationarity; if no transport bound, use explicitly device-present estimand.",
-    "last_run": "BKM-184",
+    "last_path": "BKM/runs/20261229T221121Z-BKM-185.json",
+    "next_question": "Can independently randomized operator-specific anchor probes produce valid context-distance bounds under changing feedback-free skill, without confounding genuine learning with measurement drift? Compare prospective multi-anchor memory versus single-anchor recalibration with held-out contexts, change-point rejection and bounded resource costs.",
+    "last_run": "BKM-185",
     "superiority_established": false,
-    "change": "Anchor transport GUARD; separate sensor-present estimand; recalibration economics; no clinical validation."
-  }
+    "change": "Metric anchor envelope, context/time holdout and resource-aware refresh/reuse/abstention; no clinical validation."
+  },
+  "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY."
 }
