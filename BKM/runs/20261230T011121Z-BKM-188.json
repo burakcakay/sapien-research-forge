@@ -1,0 +1,282 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-188",
+  "scheduled_slot": "2026-12-30T01:11:21Z",
+  "parent": "BKM-187",
+  "status": "synthetic_computed_not_peer_reviewed",
+  "delta": {
+    "new_dois": 5,
+    "new_pmids": 4,
+    "new_primary_reports": 3,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "sharp finite-table partial identification of joint audit miss, randomized backup thinning, amortization with false-alarm cost"
+  },
+  "sources": [
+    {
+      "author": "Cho et al.",
+      "date": "2025-10-30",
+      "doi": "10.2196/65350",
+      "pmid": "41167252",
+      "url": "https://mhealth.jmir.org/2025/1/e65350",
+      "type": "secondary_longitudinal_human",
+      "population": "human young adults",
+      "n": 218,
+      "control": "246 recruited, 218 retained; observational, joint model versus alternative missingness models",
+      "measurement": "daily activity and energy, missing days; probit coefficients",
+      "effect": "18.4% activity days missing; 90/218 had >=7 consecutive missing activity days; lower activity associated with missingness (model 95% CrI -1.528 to -1.441)",
+      "uncertainty": "model-dependent CrI, not direct causal identification",
+      "confounder": "selection exclusions, wear time, unobserved health/context; shared TIME cohort not audited against all prior reports",
+      "access": "methods_results"
+    },
+    {
+      "author": "Park, Zheng, Lee",
+      "date": "2025-05-28",
+      "doi": "10.1038/s41597-025-05152-z",
+      "pmid": "40436887",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12119839/",
+      "type": "primary_human_dataset",
+      "population": "human healthy young adults",
+      "n": 24,
+      "control": "concurrent two wrist PPG and chest ECG; wrist assignment randomized",
+      "measurement": "missing signal fractions; bpm; ECG/PPG",
+      "effect": "Galaxy Watch HR missing 21.43%; raw PPG/BVP/ECG had low missingness; one participant's entire Galaxy Watch recording absent owing to misconfiguration, excluded from technical validation",
+      "uncertainty": null,
+      "confounder": "motion, device-specific software, wrist location, selected sample; no event-level rescue estimate",
+      "access": "methods_results",
+      "data_url": "https://doi.org/10.5281/zenodo.14635823"
+    },
+    {
+      "author": "Guo et al.",
+      "date": "2026-11-20",
+      "doi": "10.2196/101911",
+      "pmid": null,
+      "url": "https://biomedeng.jmir.org/2026/1/e101911",
+      "type": "primary_human_validation",
+      "population": "human healthy participants",
+      "n": 62,
+      "control": "concurrent lab ECG/EDA, interleaved rest and controlled tasks",
+      "measurement": "Pearson r for HR, HRV, EDA; agreement",
+      "effect": "Nowatch HR r=.87 versus lab ECG, RMSSD r=.42; Empatica RMSSD .36, Oura .41; Nowatch EDA unavailable and Empatica EDA excluded as unreliable",
+      "uncertainty": "correlations, not sensitivity or agreement guarantees; CI not extracted",
+      "confounder": "laboratory context, exclusions, device recording settings, arousal and motion",
+      "access": "methods_results",
+      "role": "counterevidence to universal poor performance: HR agreement can be good in controlled settings"
+    },
+    {
+      "author": "Thomas, Holder, Cook",
+      "date": "2022-10-11",
+      "doi": "10.1055/s-0042-1756649",
+      "pmid": "36220111",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9847015/",
+      "type": "primary_human_data_method_validation",
+      "population": "human older adult volunteers",
+      "n": 14,
+      "control": "reconstruction of omitted recorded data; no randomized clinical comparator",
+      "measurement": "normalized MAE, prediction correlation",
+      "effect": "mean normalized MAE .0197 on omitted data; clinical prediction r=.1230 to .7623",
+      "uncertainty": null,
+      "confounder": "small sample, artificial omission cannot validate actual unobserved events or correlated outages",
+      "access": "abstract_and_background",
+      "role": "counterevidence to blanket rejection of imputation; no proof of MNAR event recovery"
+    },
+    {
+      "author": "Collins et al.",
+      "date": "2021-05-27",
+      "doi": "10.3233/SHTI210352",
+      "pmid": "34042845",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34042845/",
+      "type": "human_wearable_measurement_report",
+      "population": "human",
+      "n": null,
+      "control": null,
+      "measurement": "gaps in HR recording in minutes",
+      "effect": "gaps >=5 min 41.6% of time; >=15 min 3.8%",
+      "uncertainty": null,
+      "confounder": "device and sampling details not extracted",
+      "access": "abstract"
+    }
+  ],
+  "source_screen": {
+    "screened": 7,
+    "duplicate_parent_reports": [
+      "10.3390/s24051526",
+      "10.2196/81123"
+    ],
+    "cohort_overlap": "not fully audited; four DOI/PMID pairs and one DOI-only record; no raw data reanalysis"
+  },
+  "BKM": {
+    "measurement": "y=H(x)+epsilon; z=h+b+r+e; audit outcomes P,R in {0,1}, 1=detect, 0=miss including unavailable; truth E in {0,1,unknown} from separately validated event label; y, event and physiological state not interchangeable",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u voluntary input, v external feedback (0 during transfer), w disturbances; observation and common outage may depend on x,w",
+    "types": {
+      "a": "known E=1 counts by (P,R) class (0,0),(0,1),(1,*)",
+      "b": "unknown E counts in same classes",
+      "x": "unknown positive completions, integer 0<=x_j<=b_j",
+      "r": "independent backup activation probability in [0,1], not physiological feedback"
+    },
+    "assumptions": [
+      "paired reference calibration windows randomly selected with known inclusion probability; illustrative bound applies to finite sampled table, not population CI",
+      "truth labels when available correct; missing truth unrestricted; known positives >0; audit outputs observed or unavailable coded miss",
+      "backup activation independent of event and potential audit outputs within modeled stratum; no interference or observation-induced change; transport requires independent validation",
+      "no independence between P and R failures, no MAR assumption"
+    ],
+    "derivation": "M(r,x)=(a0+x0+(1-r)*(a1+x1))/(sum(a+x)). Ratio monotone or constant in each coordinate holding others fixed; extrema attained at 8 corners of x box, giving sharp finite-table bounds. With complete truth, M=q-r*delta=q(1-r*s), s=P(R=1|P=0,E=1), delta=P(P=0,R=1|E=1); marginal sensitivity does not identify s.",
+    "economics": "If p>=pL and delta>=deltaL and incremental false positive rate f<=fU conditional E=0, per-window lower net r*(pL*V*deltaL-(1-pL)*W*fU-c)-m. Strict amortization N>K/net if positive. Costs and p bounds synthetic; c per eligible window activation, m fixed maintenance; if selective triggering instead of independent thinning rederive.",
+    "test": {
+      "runtime": "JavaScript exact integer cross multiplication (small integers)",
+      "code": "function test(){let tables=0,completions=0,violations=0,sharpFailures=0;const cmp=(x,y)=>x[0]*y[1]-y[0]*x[1];for(let a=0;a<=3;a++)for(let b=0;b<=3;b++)for(let c=0;c<=3;c++){if(a+b+c===0)continue;for(let d=0;d<=3;d++)for(let e=0;e<=3;e++)for(let f=0;f<=3;f++)for(let k=0;k<=4;k++){tables++;let lo=null,hi=null;for(let m=0;m<8;m++){let x=m&1?d:0,y=m&2?e:0,z=m&4?f:0;let v=[4*(a+x)+(4-k)*(b+y),4*(a+b+c+x+y+z)];if(!lo||cmp(v,lo)<0)lo=v;if(!hi||cmp(v,hi)>0)hi=v}let min=null,max=null;for(let x=0;x<=d;x++)for(let y=0;y<=e;y++)for(let z=0;z<=f;z++){completions++;let v=[4*(a+x)+(4-k)*(b+y),4*(a+b+c+x+y+z)];if(cmp(v,lo)<0||cmp(v,hi)>0)violations++;if(!min||cmp(v,min)<0)min=v;if(!max||cmp(v,max)>0)max=v}if(cmp(min,lo)||cmp(max,hi))sharpFailures++}}return{tables,completions,violations,sharpFailures}}",
+      "output": {
+        "tables": 20160,
+        "completions": 315000,
+        "violations": 0,
+        "sharpFailures": 0,
+        "example": {
+          "known_event": [
+            15,
+            25,
+            60
+          ],
+          "unknown_truth": [
+            12,
+            8,
+            10
+          ],
+          "primary_only": [
+            0.36363636363636365,
+            0.5
+          ],
+          "full_reference": [
+            0.1271186440677966,
+            0.24107142857142858
+          ],
+          "rstar": 0.74,
+          "bound": [
+            0.19545454545454546,
+            0.29910714285714285
+          ],
+          "deltaL": 0.20491803278688525,
+          "margin": 0.628393442622951,
+          "amortization": 48
+        }
+      }
+    },
+    "falsification": "Independent holdout with validated event labels and randomized reference assignment: reject if out-of-sample joint miss exceeds calibrated bound accounting for finite-sample error; test feedback reactivity and paired modality dependence separately; no universal transport claim"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.43-DUPLEX",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "functional_cores": {
+      "SCAN": "nonjudgmental monitoring",
+      "LOCK": "focused attention",
+      "DECOUPLE": "decentering",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "receptivity to positive experience",
+      "SILENT": "open awareness without suppression",
+      "TRANSFER": "generalization without feedback"
+    },
+    "architecture": {
+      "OBSERVER": "separate unavailable, negative, and unverified truth; context and endpoint specific",
+      "SELECTOR": "choose backup sampling rate by worst-case error and cost, not average sensor correlation",
+      "OPERATOR": "unchanged low intensity natural breathing, no feedback during transfer",
+      "LEARNER": "retain paired counts and unidentified truth; compute interval, never impute successful audit",
+      "GUARD": "quarantine certificate if bound exceeds tolerance; safety independent of sensor alarms; no clinical monitoring reliance"
+    },
+    "experiment": {
+      "design": "preregistered randomized operator vs time/expectancy matched active control; crossed randomized backup presence vs no backup; separate truth-label subsample independent of primary outcomes; low-intensity conditions only; measure feedback-free follow-up; independent replication",
+      "outcomes": [
+        "attention objective task",
+        "mind wandering return latency or probe outcome",
+        "acceptance scale",
+        "emotion regulation scale",
+        "interoceptive accuracy validated task distinct from belief",
+        "positive affect scale",
+        "cognitive cost task/time",
+        "adverse events and withdrawal separately"
+      ],
+      "confounds": [
+        "expectancy",
+        "shared arousal",
+        "measurement reactivity",
+        "missingness and device quality",
+        "participant clustering",
+        "order and carryover"
+      ],
+      "ablation": "primary-only versus full backup versus randomized low-rate backup; compare paired rescue/false-alarm rate, cost, abstention and missing truth; no device is mandatory for meditation"
+    }
+  },
+  "mechanism_graph": [
+    {
+      "from": "common context/outage",
+      "to": "joint audit failure",
+      "sign": "+",
+      "status": "hypothesis_with_observational_analogs",
+      "evidence": [
+        "10.2196/65350",
+        "10.1038/s41597-025-05152-z"
+      ],
+      "conditions": "context and device specific"
+    },
+    {
+      "from": "independent backup activation",
+      "to": "joint miss",
+      "sign": "-",
+      "status": "conditional_mathematical",
+      "conditions": "only if delta>0 and no reactivity; not independence of failure",
+      "evidence": [
+        "BKM-188"
+      ]
+    },
+    {
+      "from": "device/endpoint choice",
+      "to": "measurement agreement",
+      "sign": "mixed",
+      "status": "observed_association",
+      "conditions": "laboratory and endpoint specific",
+      "evidence": [
+        "10.2196/101911"
+      ]
+    },
+    {
+      "from": "imputation",
+      "to": "held-out reconstruction error",
+      "sign": "-",
+      "status": "reported_method_result",
+      "conditions": "not actual missing event truth",
+      "evidence": [
+        "10.1055/s-0042-1756649"
+      ]
+    }
+  ],
+  "negative": [
+    "P and R each sensitivity .75 permits perfectly overlapping failures with joint miss .25; independent failures .0625 is not guaranteed",
+    "unknown E concentrated in joint failures can raise residual miss despite high marginal agreement; true selective control remains unproven"
+  ],
+  "red_team": [
+    "finite-table bounds are not confidence bounds; truth may itself be fallible; partial backup observation requires design weights or separate randomized paired sample",
+    "common power or motion can defeat both channels; selection by primary alarm can induce bias",
+    "true event definition and calibration transport unvalidated; false alarms and event prevalence numbers hypothetical; no physiological controller efficacy claim"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "endpoint-specific backup rescue and unknown-truth bounds govern audit-only acceptance, not physiological control",
+    "ATARAXIA_to_BKM": "How can a randomized validation design supply simultaneous finite-sample upper confidence bounds for joint miss and incremental false alarms under context shift, without pooling dependent windows or inducing measurement reactivity?"
+  },
+  "next_frontier": "Ξ-STRATIFIED-AUDIT-CI",
+  "next_question": "How can a randomized validation design supply simultaneous finite-sample upper confidence bounds for joint miss and incremental false alarms under context shift, without pooling dependent windows or inducing measurement reactivity?",
+  "open_questions": [
+    "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
+    "How can a randomized validation design supply simultaneous finite-sample upper confidence bounds for joint miss and incremental false alarms under context shift, without pooling dependent windows or inducing measurement reactivity?",
+    "Independent event truth, conditional transport, false alarm cost, feedback-free retention and generalization remain open."
+  ],
+  "human_experiments": 0,
+  "safety": "Literature and synthetic calculation only; no risky experiments, clinical claims or personal data; discontinue discomfort and seek appropriate professional review."
+}
