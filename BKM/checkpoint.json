@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-206",
-  "last_path": "BKM/runs/20261230T191121Z-BKM-206.json",
-  "last_commit": "bb1103108b1d5b43f5fc1e3fa570a850c1a489bd",
+  "last_run": "BKM-207",
+  "last_path": "BKM/runs/20261230T201121Z-BKM-207.json",
+  "last_commit": "128896d26bf0ef98b94e16b34953241162f51e29",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -944,9 +944,14 @@
     "10.7554/eLife.84822",
     "10.7554/eLife.90912",
     "10.7554/elife.78717",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.1371/journal.pone.0363440",
+    "10.1007/s10484-026-09820-7",
+    "10.1016/j.concog.2016.09.009",
+    "10.1016/j.compbiomed.2026.111547",
+    "10.1080/00221309.2026.2754782"
   ],
-  "next_frontier": "Ξ-DECISION-RELEVANT-TRANSPORT",
+  "next_frontier": "Ξ-PAIRED-REGRET-TRANSPORT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2179,10 +2184,15 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "43118178",
+    "43180982",
+    "27662584",
+    "41678954",
+    "42985964"
   ],
-  "next_question": "Can independently validated context-specific likelihood separation be transported to a later deployment population, and can sequential stopping based on a guaranteed decision-value lower bound beat fixed sample sizes under time-varying retention and mandatory safety gates?",
-  "last_delta": "Sharp confidence-box envelope for individual reactivity; robust decision-relevant value of sample information under persistent context and explicit opportunity costs.",
+  "next_question": "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
+  "last_delta": "Stopped-trajectory total variation transport certificate with policy-specific expected observation cost; exact sequential vs fixed-sample economic counterexample.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2195,15 +2205,15 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.61-PRUDENTIA",
+    "candidate": "v0.62-TRANSITUS",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T191121Z-BKM-206.json",
-    "next_question": "Can independently validated context-specific likelihood separation be transported to a later deployment population, and can sequential stopping based on a guaranteed decision-value lower bound beat fixed sample sizes under time-varying retention and mandatory safety gates?",
-    "last_run": "BKM-206",
+    "last_path": "BKM/runs/20261230T201121Z-BKM-207.json",
+    "next_question": "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
+    "last_run": "BKM-207",
     "superiority_established": false,
-    "change": "Sharp confidence-box envelope for individual reactivity; robust decision-relevant value of sample information under persistent context and explicit opportunity costs.",
-    "last_commit": "bb1103108b1d5b43f5fc1e3fa570a850c1a489bd",
-    "next_frontier": "Ξ-DECISION-RELEVANT-TRANSPORT"
+    "change": "Stopped-trajectory total variation transport certificate with policy-specific expected observation cost; exact sequential vs fixed-sample economic counterexample.",
+    "last_commit": "128896d26bf0ef98b94e16b34953241162f51e29",
+    "next_frontier": "Ξ-PAIRED-REGRET-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2245,7 +2255,8 @@
     "Actual route-specific acquisition and maintenance costs, reference truth, safety, selectivity, bidirectionality, feedback-free retention and generalization remain unresolved.",
     "Can independently validated pretreatment strata and sequential audit confidence sets reduce the combined worst-case reactivity bound and cost of deciding whether to acquire a route, without adaptive selection leakage, and how much is a new validation sample worth under persistent context uncertainty?",
     "Can independently validated context-specific likelihood separation be transported to a later deployment population, and can sequential stopping based on a guaranteed decision-value lower bound beat fixed sample sizes under time-varying retention and mandatory safety gates?",
-    "Actual route-specific costs, selectivity, bidirectionality, independent truth, feedback-free retention and generalization remain unestablished."
+    "Actual route-specific costs, selectivity, bidirectionality, independent truth, feedback-free retention and generalization remain unestablished.",
+    "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -3615,5 +3626,6 @@
       "Sources mostly abstract only; Lindsay likely sample overlap; meta-analysis overlaps earlier evidence; no independent human reanalysis.",
       "No real cost, harm, biological parameter estimates; finite grid tests not a general proof."
     ]
-  }
+  },
+  "bkm207_open_question": "{\"question\":\"Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?\",\"output\":{\"checks\":9610,\"viol\":0,\"pairChecks\":961,\"pairViol\":0,\"adaptive\":{\"value\":5.243949537967705,\"n\":2.877568,\"conditional\":[{\"v\":4.093601042742336,\"n\":2.877568000000001,\"lo\":-2.3428949562163197,\"hi\":4.6605},{\"v\":6.394298033193074,\"n\":2.8775679999999997,\"lo\":0.09206534790698995,\"hi\":7.1328}]},\"fixedBest\":{\"n\":3,\"value\":4.942806587999999,\"conditional\":[{\"v\":3.802914432,\"n\":3.0000000000000004,\"lo\":-2.129472,\"hi\":4.491495},{\"v\":6.082698743999998,\"n\":3,\"lo\":0.610299,\"hi\":6.7178879999999985}]},\"rows\":[{\"d\":0,\"adaptive\":5.243949537967705,\"fixed\":4.942806587999999,\"cert_vs_no_research\":2.243949537967705,\"cert_vs_fixed\":0.30114294996770585},{\"d\":0.01,\"adaptive\":5.182946631078678,\"fixed\":4.880576677715999,\"cert_vs_no_research\":2.0418848482240874,\"cert_vs_fixed\":-0.09185007977591148},{\"d\":0.02,\"adaptive\":5.118827619395519,\"fixed\":4.816131998687999,\"cert_vs_no_research\":1.83982015848047,\"cert_vs_fixed\":-0.4848431095195288},{\"d\":0.05,\"adaptive\":4.907753330735609,\"fixed\":4.610273062499999,\"cert_vs_no_research\":1.233626089249618,\"cert_vs_fixed\":-1.663822198750381},{\"d\":0.1,\"adaptive\":4.495063132576533,\"fixed\":4.230007452,\"cert_vs_no_research\":0.22330264053153126,\"cert_vs_fixed\":-3.6287873474684678},{\"d\":0.2,\"adaptive\":3.474947610358993,\"fixed\":3.364465644,\"cert_vs_no_research\":-1.7973442569046423,\"cert_vs_fixed\":-7.558717644904641},{\"d\":0.3,\"adaptive\":2.308956732208528,\"fixed\":2.4225524999999997,\"cert_vs_no_research\":-3.817991154340815,\"cert_vs_fixed\":-11.488647942340812}]},\"limits\":[\"Transport bounds require independently justified conditional kernel TV bounds, not merely marginal AUC or average agreement; no assumed empirical bound.\",\"Persistent latent context, unchanged prior/payoffs and source-derived fixed policy; target shift in prior, utility, hazards or retention needs separate bounds; unobserved histories cannot be certified by the grid.\",\"The simulated stopping policy optimizes source Bayesian expected value, not minimax target value; certificate is sufficient and conservative, failure is not proof of inferiority.\",\"Retention factors, acquisition/use net payoffs, costs and horizon are synthetic. No physiological or clinical estimate. Mandatory safety monitoring is never reduced by economic objective.\",\"Abstract-level sources; DOI/PMID uniqueness is not proof of historical sample independence; no new human trial or participant-level reanalysis.\",\"No new evidence for selective/bidirectional physiology, feedback-free durable biological modulation, clinical superiority or neurochemical access.\"]}"
 }
