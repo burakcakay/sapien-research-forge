@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-190",
-  "last_path": "BKM/runs/20261230T031121Z-BKM-190.json",
-  "last_commit": "f3c070730334798db15b1d924523305c0dad7ba9",
+  "last_run": "BKM-191",
+  "last_path": "BKM/runs/20261230T041121Z-BKM-191.json",
+  "last_commit": "7fdb4170606fe02724067e278252f35471d097ee",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -832,9 +832,14 @@
     "10.1016/j.concog.2026.104058",
     "10.3758/s13428-022-01829-0",
     "10.1111/add.12996",
-    "10.1080/02640414.2012.721931"
+    "10.1080/02640414.2012.721931",
+    "10.3390/ijerph120606561",
+    "10.1371/journal.pone.0075398",
+    "10.1186/s12874-017-0378-5",
+    "10.1037/pas0000957",
+    "10.1371/journal.pone.0025223"
   ],
-  "next_frontier": "Ξ-REFERENCE-REACTIVITY-FACTORIAL",
+  "next_frontier": "Ξ-ORTHOGONAL-REFERENCE-FEEDBACK",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1958,16 +1963,21 @@
     "41997084",
     "35381955",
     "26011583",
-    "22963409"
+    "22963409",
+    "26067990",
+    "24066178",
+    "28693500",
+    "33271042",
+    "22039407"
   ],
-  "next_question": "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
+  "next_question": "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?",
   "last_delta": {
-    "new_dois": 6,
+    "new_dois": 5,
     "new_pmids": 5,
-    "new_primary_reports": 3,
+    "new_primary_reports": 4,
     "new_selective_control": false,
     "computed": true,
-    "math": "participant-weighted bounded cluster averages, empirical Bernstein and cost-ICC allocation; missing truth brackets; reactivity interaction"
+    "math": "factorial policy contrast; sharp discrete-curvature extrapolation; endpoint bias and sampling radius; cost allocation"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -1981,14 +1991,14 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.45-CLUSTER",
+    "candidate": "v0.46-TERTIA",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T031121Z-BKM-190.json",
-    "next_question": "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
-    "last_run": "BKM-190",
+    "last_path": "BKM/runs/20261230T041121Z-BKM-191.json",
+    "next_question": "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?",
+    "last_run": "BKM-191",
     "superiority_established": false,
-    "change": "bounded participant cluster means, reference-dose factorial, variance-cost allocation",
-    "last_commit": "f3c070730334798db15b1d924523305c0dad7ba9"
+    "change": "zero-policy arms, factorial policy contrast and conditional extrapolation cost",
+    "last_commit": "7fdb4170606fe02724067e278252f35471d097ee"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -1998,10 +2008,14 @@
     "Independent event truth, conditional transport, false alarm cost, feedback-free retention and generalization remain open.",
     "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?",
     "Independent label accuracy, reactivity, selective control, feedback-free retention and generalization remain unestablished.",
-    "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?"
+    "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
+    "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?",
+    "How can zero-policy transport be separated from terminal measurement reactivity and common arousal?",
+    "How can actual acquisition/maintenance and cognitive burden costs be estimated without imposing a universal value per endpoint?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
   "bkm189_open_question": "BKM-189 STRATA: 3960 binomial coverage cases (max failure .0049978607 at alpha=.005), 5600 adversarial label completions, zero violations. Perfectly correlated repeated windows: naive one-sided undercoverage .3917469981 vs correct 0 in n=20,p=.1,20 copies. Simultaneous 5 endpoints x 2 contexts, independent participant random windows, arbitrary dependence across contexts; context A feasible backup r>=.81951; context B infeasible and negative conservative margin. Reference truth, reactivity, transport, independent selective control and feedback-free retention unestablished. Next Ξ-CLUSTER-REFERENCE.",
-  "bkm190_open_question": "BKM-190 CLUSTER: 436340 multinomial states, 72 coverage cases, 4096 missing completions, zero violations. Six DOI / five PMID. Cost-ICC allocation planning only; reference-by-operator interaction and independently valid truth not established. Next Ξ-REFERENCE-REACTIVITY-FACTORIAL"
+  "bkm190_open_question": "BKM-190 CLUSTER: 436340 multinomial states, 72 coverage cases, 4096 missing completions, zero violations. Six DOI / five PMID. Cost-ICC allocation planning only; reference-by-operator interaction and independently valid truth not established. Next Ξ-REFERENCE-REACTIVITY-FACTORIAL",
+  "bkm191_open_question": "TERTIA: {\"checked\":194481,\"violations\":0,\"sharp\":7611,\"sharpFailures\":0,\"signReversals\":25820,\"allocations\":89700,\"best\":{\"n1\":352,\"n2\":124,\"R\":0.26770900724779084,\"cost\":1200},\"direct\":{\"n0\":600,\"R\":0.07841002756996855},\"alpha\":0.05,\"B\":1200,\"M\":0.08,\"eps\":0.01,\"delta\":0.2,\"extRadius\":0.40770900724779086,\"directRadius\":0.09841002756996856,\"continuousMinBudget\":{\"extrapolation\":23889.29452252953,\"direct\":227.708608278638},\"counterexample\":{\"tau1\":0.2,\"tau2\":0.3,\"tau0\":[0.1,-0.3],\"interaction\":0.1,\"curvature\":[0,-0.4]}}; M and e not empirically validated; joint policy not mechanism; direct zero-policy comparator; no human trial. Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?"
 }
