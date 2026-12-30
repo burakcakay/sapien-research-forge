@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-197",
-  "last_path": "BKM/runs/20261230T101121Z-BKM-197.json",
-  "last_commit": "feeb328d1f57f758d7736102e32b0a89be83e22c",
+  "last_run": "BKM-198",
+  "last_path": "BKM/runs/20261230T111121Z-BKM-198.json",
+  "last_commit": "49a6402498f5f4c3fc8769419aa56d98bbea3784",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -882,9 +882,14 @@
     "10.7554/eLife.84822",
     "10.7554/eLife.90912",
     "10.7554/elife.78717",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.2196/95628",
+    "10.1080/10615806.2026.2655786",
+    "10.1177/10499091261471078",
+    "10.1037/xap0000587",
+    "10.3389/fpsyg.2017.01343"
   ],
-  "next_frontier": "Ξ-NOISY-ABLATION-GATE",
+  "next_frontier": "Ξ-ADAPTIVE-HOLDOUT-HARM",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2058,10 +2063,15 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "42735902",
+    "41946514",
+    "42487163",
+    "42821399",
+    "28848465"
   ],
-  "next_question": "Can noisy independently randomized full-package deletion contrasts provide simultaneous noninferiority and harm bounds across contexts at lower cost than sequential edge measurements; how does adaptive selection affect coverage?",
-  "last_delta": "BKM-197 ABLATIO: direct package-deletion contrast vs edge queries under hard safety gate; 54 states, 432 policy-state checks, 196 interval checks, 0 violations; six unique DOI and five PMID; conditional synthetic model only.",
+  "next_question": "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?",
+  "last_delta": "BKM-198 LIMEN: IUT versus simultaneous bounds, adaptive selection counterexample and independent confirmation; 5 unique DOI/PMID; synthetic only.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2074,14 +2084,14 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.52-ABLATIO",
+    "candidate": "v0.53-LIMEN",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T101121Z-BKM-197.json",
-    "next_question": "Can noisy independently randomized full-package deletion contrasts provide simultaneous noninferiority and harm bounds across contexts at lower cost than sequential edge measurements; how does adaptive selection affect coverage?",
-    "last_run": "BKM-197",
+    "last_path": "BKM/runs/20261230T111121Z-BKM-198.json",
+    "next_question": "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?",
+    "last_run": "BKM-198",
     "superiority_established": false,
-    "change": "direct package ablation query value and hard gate",
-    "last_commit": "feeb328d1f57f758d7736102e32b0a89be83e22c"
+    "change": "locked independent confirmation and noisy hard ablation gate",
+    "last_commit": "49a6402498f5f4c3fc8769419aa56d98bbea3784"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2106,7 +2116,8 @@
     "Can a preregistered sparse order graph use independently validated residual bounds and multi-lag first probes to certify context-specific operator deletion, retaining a hard safety gate, and what is the value of measuring the next edge?",
     "Validate rmax and stable persistent component independently; estimate actual acquisition, maintenance, cognitive costs, harm margins, context transport and reference reactivity.",
     "Can noisy independently randomized full-package deletion contrasts provide simultaneous noninferiority and harm bounds across contexts at lower cost than sequential edge measurements; how does adaptive selection affect coverage?",
-    "How to validate higher-order residual bounds, actual route cost and adverse-event upper limits?"
+    "How to validate higher-order residual bounds, actual route cost and adverse-event upper limits?",
+    "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -2375,6 +2386,40 @@
       "direct contrast is a policy effect and not mechanism/biological selectivity",
       "adaptive selection may overfit; lock confirmatory sample and multiplicity plan",
       "synthetic regret is not a clinical safety score; idealized safety bit does not replace endpoint-specific margins"
+    ]
+  },
+  "bkm198_open_question": {
+    "output": {
+      "checks": 2793,
+      "viol": 0,
+      "naive": 186,
+      "maxNaive": 0.2984071218396276,
+      "maxCorrect": 0.04936857335269451,
+      "continuousWitness": {
+        "single": 0.05,
+        "seven": 0.3016627039062503,
+        "split": 0.05
+      },
+      "planning": {
+        "directIUT": 469,
+        "directJoint": 902,
+        "allCandidatesJoint": 1206,
+        "allCandidatesIUT": 773,
+        "edge3Each": 6181,
+        "zeroEvents": {
+          "individual": 59,
+          "joint": 113,
+          "allCandidates": 151,
+          "upperAt20": 0.13910834066826516
+        }
+      }
+    },
+    "question": "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?",
+    "limits": [
+      "IUT does not guarantee simultaneous coverage or individual harm absence; multiple candidates or optional stopping invalidate nominal gate.",
+      "Absolute zero-event bound assumes complete ascertainment; missing adverse outcomes need worst-case sensitivity.",
+      "No clinical margins or costs established; no sample size power claim; active control assay sensitivity required.",
+      "Short-term package response does not identify selective, bidirectional, durable biological control. Historical study sample overlap unknown."
     ]
   }
 }
