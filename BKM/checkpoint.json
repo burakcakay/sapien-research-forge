@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-209",
-  "last_path": "BKM/runs/20261230T221121Z-BKM-209.json",
-  "last_commit": "313572056844767adb196d51fa7b164a4ff10db2",
+  "last_run": "BKM-210",
+  "last_path": "BKM/runs/20261230T231121Z-BKM-210.json",
+  "last_commit": "05165d598c8b72c956d543aaad73a775fe234258",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -968,9 +968,18 @@
     "10.1093/abm/kaaf025",
     "10.1037/ccp0000857",
     "10.1186/s40814-021-00807-1",
-    "10.1016/j.humov.2025.103442"
+    "10.1016/j.humov.2025.103442",
+    "10.3390/s26216795",
+    "10.3758/s13428-019-01263-9",
+    "10.1016/j.ijpsycho.2025.113197",
+    "10.1007/s44192-026-00444-1",
+    "10.2196/78244",
+    "10.1111/j.0006-341X.2004.00187.x",
+    "10.1002/(sici)1097-0258(19971015)16:19<2157::aid-sim653>3.0.co;2-x",
+    "10.3109/00207458808985757",
+    "10.1007/s10484-008-9054-1"
   ],
-  "next_frontier": "Ξ-CORRELATED-ANCHOR-IDENTIFIABILITY",
+  "next_frontier": "Ξ-EXCLUSION-ANCHOR-CALIBRATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2227,10 +2236,19 @@
     "40257119",
     "39347788",
     "33762016",
-    "41353792"
+    "41353792",
+    "43029593",
+    "31290128",
+    "40523405",
+    "41965433",
+    "42214068",
+    "15180668",
+    "9330426",
+    "3209371",
+    "18379873"
   ],
-  "next_question": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
-  "last_delta": "Decision-direction anchor allocation with bounded systematic bias, exact finite integer allocation, and differential-retention amortization.",
+  "next_question": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
+  "last_delta": "Common-mode anchor gauge nonidentifiability, sharp conditional mean rectangles, covariance ambiguity witness and correlation-aware acquisition amortization.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2243,15 +2261,15 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.64-ANCORA",
+    "candidate": "v0.65-GAUGE",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T221121Z-BKM-209.json",
-    "next_question": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
-    "last_run": "BKM-209",
+    "last_path": "BKM/runs/20261230T231121Z-BKM-210.json",
+    "next_question": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
+    "last_run": "BKM-210",
     "superiority_established": false,
-    "change": "Decision-direction anchor allocation with bounded systematic bias, exact finite integer allocation, and differential-retention amortization.",
-    "last_commit": "313572056844767adb196d51fa7b164a4ff10db2",
-    "next_frontier": "Ξ-CORRELATED-ANCHOR-IDENTIFIABILITY"
+    "change": "OBSERVER tracks independent calibration provenance and paired observed covariance separately from latent error covariance; LEARNER stores identification regions; SELECTOR considers pair cost and abstains without external bounds; GUARD independent.",
+    "last_commit": "05165d598c8b72c956d543aaad73a775fe234258",
+    "next_frontier": "Ξ-EXCLUSION-ANCHOR-CALIBRATION"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2296,7 +2314,8 @@
     "Actual route-specific costs, selectivity, bidirectionality, independent truth, feedback-free retention and generalization remain unestablished.",
     "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
     "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
-    "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?"
+    "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
+    "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -3965,6 +3984,170 @@
       "All costs, biases, decay, margins and sample sizes synthetic, not clinical study planning estimates. Safety is a separate hard gate.",
       "Historical DOI/PMID uniqueness does not prove independent cohorts; Goldberg secondary analysis and reviews not counted as new primary cohorts. No raw human data or new human experiment.",
       "No proof of selective/bidirectional biological control, durable biological modulation, neurotransmitter control or clinical superiority."
+    ]
+  },
+  "bkm210_open_question": {
+    "question": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
+    "output": {
+      "tables": 625,
+      "checks": 48125,
+      "viol": 0,
+      "feasible": 329,
+      "gaugeChecks": 24010,
+      "gaugeViol": 0,
+      "covariance": [
+        {
+          "latent_variance": 0,
+          "error_variance": 1,
+          "error_covariance": 0.8,
+          "error_correlation": 0.8,
+          "observed_var": 1,
+          "observed_cov": 0.8
+        },
+        {
+          "latent_variance": 0.4,
+          "error_variance": 0.6,
+          "error_covariance": 0.4,
+          "error_correlation": 0.6666666666666667,
+          "observed_var": 1,
+          "observed_cov": 0.8
+        },
+        {
+          "latent_variance": 0.8,
+          "error_variance": 0.19999999999999996,
+          "error_covariance": 0,
+          "error_correlation": 0,
+          "observed_var": 1,
+          "observed_cov": 0.8
+        },
+        {
+          "latent_variance": 0.9,
+          "error_variance": 0.09999999999999998,
+          "error_covariance": -0.09999999999999998,
+          "error_correlation": -1,
+          "observed_var": 1,
+          "observed_cov": 0.8
+        }
+      ],
+      "economics": [
+        {
+          "rho": 0,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.26447954622615105,
+          "selected": "pair",
+          "net": 0.10509201452535752,
+          "first": 11
+        },
+        {
+          "rho": 0,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.26447954622615105,
+          "selected": "pair",
+          "net": -0.713202596083013,
+          "first": null
+        },
+        {
+          "rho": 0.2,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.28017831543255334,
+          "selected": "pair",
+          "net": -0.03922360351134746,
+          "first": null
+        },
+        {
+          "rho": 0.2,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.28017831543255334,
+          "selected": "pair",
+          "net": -0.8029742540137356,
+          "first": null
+        },
+        {
+          "rho": 0.4,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.2946148236323862,
+          "selected": "pair",
+          "net": -0.17193551077992336,
+          "first": null
+        },
+        {
+          "rho": 0.4,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.2946148236323862,
+          "selected": "pair",
+          "net": -0.8855278133909216,
+          "first": null
+        },
+        {
+          "rho": 0.6,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.3080519978342359,
+          "selected": "single",
+          "net": -0.18466915766355968,
+          "first": null
+        },
+        {
+          "rho": 0.6,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.3080519978342359,
+          "selected": "single",
+          "net": -0.8934487897051946,
+          "first": null
+        },
+        {
+          "rho": 0.8,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.32067246776199565,
+          "selected": "single",
+          "net": -0.18466915766355968,
+          "first": null
+        },
+        {
+          "rho": 0.8,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.32067246776199565,
+          "selected": "single",
+          "net": -0.8934487897051946,
+          "first": null
+        },
+        {
+          "rho": 1,
+          "retention": 0.95,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.3326092050059953,
+          "selected": "single",
+          "net": -0.18466915766355968,
+          "first": null
+        },
+        {
+          "rho": 1,
+          "retention": 0.85,
+          "singleR": 0.29600000000000004,
+          "pairR": 0.3326092050059953,
+          "selected": "single",
+          "net": -0.8934487897051946,
+          "first": null
+        }
+      ],
+      "threshold_continuous": 0.4285714285714286,
+      "threshold_integer": 0.41999999999999993
+    },
+    "limits": [
+      "Randomized operator/reference exposure identifies observed marginal policy contrasts, not latent biological contrasts or individual reactivity. r=0 still includes common terminal evaluation.",
+      "Mean rectangle sharp only with independent rectangular bounds on baseline and incremental biases, exact population means, no additional constraints; finite sample uncertainty needs simultaneous confidence sets. Unsupported strata HOLD or independently bounded; no empirical bias bound.",
+      "Observed paired-estimate covariance is estimable with independent participants; covariance of latent errors is not identified from joint observations alone. Known variance Gaussian planning and fixed bias bounds synthetic; pairing may itself alter state.",
+      "Source reports are distinct by DOI/PMID; participant overlap across history cannot be verified. Small samples, measurement selection and null not equivalence.",
+      "No new human trial, clinical superiority, selective/bidirectional physiological control, neurochemical control or durable feedback-free physiological transfer. Safety monitoring never subject to cost gate."
     ]
   }
 }
