@@ -1,0 +1,491 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-199",
+  "scheduled_slot": "2026-12-30T12:11:21Z",
+  "parent": "BKM-198",
+  "parent_commit": "49a6402498f5f4c3fc8769419aa56d98bbea3784",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "VIGILIA: split alpha budget plus exact randomized double sampling of missing harm outcomes; consent and reference error constraints.",
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Aizik-Reebs et al.",
+      "date": "2021-10",
+      "doi": "10.1016/j.brat.2021.103941",
+      "pmid": "34385088",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34385088/",
+      "type": "human_primary_experience_sampling",
+      "species": "human",
+      "n": 82,
+      "control": "within-person baseline; no randomized comparator established in abstract",
+      "measurement": "RCI adverse experience, %",
+      "effect": "87% at least one momentary adverse effect; 25% sustained deterioration; momentary not predictive of sustained",
+      "uncertainty": null,
+      "confounders": "self-report, attribution, awareness changes",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S2",
+      "citation": "Baer et al.",
+      "date": "2021-03",
+      "doi": "10.1007/s12671-020-01547-8",
+      "pmid": "33747251",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33747251/",
+      "type": "human_primary_uncontrolled_two_cohorts",
+      "species": "human",
+      "n": 158,
+      "control": "none (84 teachers, 74 students)",
+      "measurement": "self-rated harm and reliable symptom deterioration, %",
+      "effect": "3–7% self-rated harm; 2–7% deterioration; only one participant in both",
+      "uncertainty": null,
+      "confounders": "uncontrolled, self-report and different endpoints",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S3",
+      "citation": "Goldberg et al.",
+      "date": "2022-03",
+      "doi": "10.1080/10503307.2021.1933646",
+      "pmid": "34074221",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34074221/",
+      "type": "human_primary_cross_sectional",
+      "species": "human",
+      "n": 434,
+      "control": "general versus specific items in same survey; no unexposed comparison",
+      "measurement": "self-reported adverse experience and functional impairment, %",
+      "effect": "32.3% general item vs 50% specific item; 10.6% impairment; 1.2% impairment >=1 month",
+      "uncertainty": null,
+      "confounders": "recall, selection, reporting, noncausal",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S4",
+      "citation": "Hirshberg et al.",
+      "date": "2022-04",
+      "doi": "10.1017/S0033291720002834",
+      "pmid": "32807249",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32807249/",
+      "type": "human_secondary_analysis_of_trials_and_observational",
+      "species": "human",
+      "n": 2429,
+      "control": "156 MBSR vs 118 waitlist across 3 RCTs; 2155 community observational",
+      "measurement": "symptom worsening and clinical harm",
+      "effect": "No evidence of excess on assessed measures relative to waitlist; counterevidence to universal harm assertion",
+      "uncertainty": null,
+      "confounders": "multiple imputation assumptions, waitlist not matched active control, symptom measures not exhaustive",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S5",
+      "citation": "Lam et al.",
+      "date": "2022-11",
+      "doi": "10.1007/s12671-022-01970-z",
+      "pmid": "36506616",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36506616/",
+      "type": "human_meta_analysis",
+      "species": "human",
+      "n": 11288,
+      "control": "114 RCTs with matched active controls",
+      "measurement": "attrition %, odds ratio",
+      "effect": "19.1% vs 18.6%; OR 1.05",
+      "uncertainty": "95% CI 0.92–1.19; MBI attrition CI 16–22%; sensitivity OR 1.10–1.25",
+      "confounders": "attrition not equivalent to harm; pooling, study heterogeneity",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S6",
+      "citation": "Dwork et al.",
+      "date": "2015-08-07",
+      "doi": "10.1126/science.aaa9375",
+      "pmid": "26250683",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26250683/",
+      "type": "mathematical_method",
+      "species": null,
+      "n": null,
+      "control": null,
+      "measurement": "adaptive holdout validity",
+      "effect": "Controlled disclosure can enable reuse; not a guarantee for arbitrary repeated testing",
+      "uncertainty": null,
+      "confounders": "assumptions of reusable mechanism and distribution; not a clinical validation",
+      "access": "abstract",
+      "independent_sample_verified": false
+    }
+  ],
+  "source_screen": {
+    "candidates": 6,
+    "accepted": 6,
+    "duplicate": 0,
+    "independence": "Primary reports from distinct study groups; overlap across historical corpus unverified."
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(latent skill vector s, arousal a, actual binary harm H, context c); M=initial missingness; R=random audit among M=1; Y=reported endpoint or missing; audit unresolved is coded 1 for upper bound only.",
+      "observation": "y=H_obs(x)+epsilon; missingness may depend on true harm and context",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u=voluntary low intensity operator, v=external feedback, w=context/disturbance; no fitted F",
+      "types": {
+        "harm": "Bernoulli per independent participant at fixed horizon",
+        "N": "positive integer",
+        "M": "integer 0..N",
+        "k": "integer 0..M",
+        "A": "confirmed observed adverse events",
+        "y": "audited adverse or unresolved count"
+      },
+      "causal": "Randomized assignment estimates policy effects; audit randomization identifies missing-stratum counts probabilistically, not neural mechanism."
+    },
+    "derivation": {
+      "label": "known hypergeometric inversion, Clopper-Pearson, union bound and total variation inequality applied together; not new general theorem",
+      "finite_cohort": "Conditional on realized cohort including arbitrary informative initial missingness, X|H~Hypergeom(M,H,k). U=max{h: P_h(X<=y)>alpha_a}; if y>=X due to unresolved coded harm, monotonicity gives P(U<H)<=alpha_a. Cohort total T<=A+U except probability alpha_a.",
+      "population": "For iid participants and accurate endpoint labels, T~Bin(N,p); CP_upper(N,A+U,alpha_p) is monotone and valid with error <=alpha_a+alpha_p by union bound, no independence of two errors needed. If context distribution total variation <=d for joint outcome under same policy, target risk <=min(1,upper+d).",
+      "adaptive": "Before each fresh independent confirmation block j, lock candidate and analysis using past only. alpha_j=.05/[j(j+1)], split across audit/pop and any required simultaneous arms/contexts/endpoints; sum alpha_j=.05. Conditional validity then union bound controls ever falsely certifying; unrestricted reuse of the same data not covered.",
+      "comparative": "For excess risk additionally estimate control lower bound, use worst-case missing outcomes as non-events for its lower bound, allocate separate alpha; absolute risk not causal harm."
+    },
+    "assumptions": [
+      "independent participants for population step; simple random audit without replacement at fixed k, selected before seeing audit data",
+      "Consent respected; refusals/withdrawn consent cannot be contacted, unresolved including ineligible counted conservatively; if audit restricted to consent-eligible stratum, separately add all ineligible as unresolved rather than sample as if exchangeable",
+      "accurate observed and audited endpoint classification or separately validated error allowance",
+      "fixed horizon and no audit altering already-defined outcome",
+      "drift allowance is assumed, not estimated",
+      "no unsafe actions"
+    ],
+    "economics": {
+      "audit_unit_cost": 2,
+      "first_zero_event_pass": {
+        "k": 30,
+        "h": 8,
+        "p": 0.048723732251660434,
+        "cost": 60
+      },
+      "zero_event_scenario": [
+        {
+          "k": 0,
+          "missing_harm_upper": 80,
+          "cohort_upper": 0.205,
+          "pop_upper": 0.25416142899162936,
+          "with_drift_01": 0.26416142899162937,
+          "audit_cost": 0
+        },
+        {
+          "k": 10,
+          "missing_harm_upper": 26,
+          "cohort_upper": 0.07,
+          "pop_upper": 0.10404781086379773,
+          "with_drift_01": 0.11404781086379773,
+          "audit_cost": 20
+        },
+        {
+          "k": 20,
+          "missing_harm_upper": 13,
+          "cohort_upper": 0.0375,
+          "pop_upper": 0.06474947206455978,
+          "with_drift_01": 0.07474947206455977,
+          "audit_cost": 40
+        },
+        {
+          "k": 30,
+          "missing_harm_upper": 8,
+          "cohort_upper": 0.025,
+          "pop_upper": 0.048723732251660434,
+          "with_drift_01": 0.058723732251660436,
+          "audit_cost": 60
+        },
+        {
+          "k": 40,
+          "missing_harm_upper": 6,
+          "cohort_upper": 0.02,
+          "pop_upper": 0.042055615545031406,
+          "with_drift_01": 0.05205561554503141,
+          "audit_cost": 80
+        },
+        {
+          "k": 50,
+          "missing_harm_upper": 4,
+          "cohort_upper": 0.015,
+          "pop_upper": 0.03516401404353726,
+          "with_drift_01": 0.04516401404353726,
+          "audit_cost": 100
+        },
+        {
+          "k": 60,
+          "missing_harm_upper": 3,
+          "cohort_upper": 0.0125,
+          "pop_upper": 0.031604373746635224,
+          "with_drift_01": 0.041604373746635226,
+          "audit_cost": 120
+        },
+        {
+          "k": 70,
+          "missing_harm_upper": 2,
+          "cohort_upper": 0.01,
+          "pop_upper": 0.027942210489066033,
+          "with_drift_01": 0.037942210489066035,
+          "audit_cost": 140
+        },
+        {
+          "k": 80,
+          "missing_harm_upper": 0,
+          "cohort_upper": 0.005,
+          "pop_upper": 0.020150872195962736,
+          "with_drift_01": 0.030150872195962734,
+          "audit_cost": 160
+        }
+      ],
+      "nonresponse": [
+        {
+          "audit_harm_or_unresolved": 0,
+          "h": 6,
+          "p": 0.042055615545031406
+        },
+        {
+          "audit_harm_or_unresolved": 1,
+          "h": 9,
+          "p": 0.05199336330375298
+        },
+        {
+          "audit_harm_or_unresolved": 2,
+          "h": 12,
+          "p": 0.0616021128088739
+        },
+        {
+          "audit_harm_or_unresolved": 4,
+          "h": 17,
+          "p": 0.07712217169690788
+        }
+      ],
+      "limits": "Synthetic units; conditional on zero audited events, not expected cost or clinical threshold; full audit and independent future blocks may cost more; actual acquisition, maintenance and feedback-free utility unknown."
+    },
+    "falsification": [
+      "audit selection not random, outcome false negatives, audit changes endpoint, clustering, or unvalidated distribution shift invalidate respective guarantee",
+      "prospective independent replication with active control and preregistered endpoints, subgroup coverage and retention"
+    ],
+    "test": {
+      "language": "JavaScript",
+      "executed": true,
+      "code": "\nfunction C(n,k){if(k<0||k>n)return 0;k=Math.min(k,n-k);let z=1;for(let i=1;i<=k;i++)z=z*(n-k+i)/i;return z}\nfunction hg(M,H,k,y){return C(H,y)*C(M-H,k-y)/C(M,k)}\nfunction cdf(M,H,k,y){let s=0;for(let z=0;z<=y;z++)s+=hg(M,H,k,z);return Math.min(1,s)}\nfunction upper(M,k,y,a){let u=y;for(let H=y;H<=M;H++)if(cdf(M,H,k,y)>a)u=H;return u}\nfunction binCdf(N,h,p){if(p===0)return 1;if(p===1)return h===N?1:0;let s=0;for(let i=0;i<=h;i++)s+=C(N,i)*p**i*(1-p)**(N-i);return s}\nfunction cp(N,h,a){if(h>=N)return 1;let l=0,r=1;for(let i=0;i<60;i++){let p=(l+r)/2;if(binCdf(N,h,p)>a)l=p;else r=p}return r}\nlet cases=0,outcomes=0,viol=0,mono=0,maxFail=0;\nfor(const a of [.0125,.025,.05])for(let M=1;M<=25;M++)for(let k=0;k<=M;k++){\n const U=Array.from({length:k+1},(_,y)=>upper(M,k,y,a));\n for(let y=1;y<=k;y++)if(U[y]<U[y-1])mono++;\n for(let H=0;H<=M;H++){let fail=0;for(let y=0;y<=k;y++){const p=hg(M,H,k,y);if(p>0){outcomes++;if(U[y]<H)fail+=p}}cases++;maxFail=Math.max(maxFail,fail);if(fail>a+1e-10)viol++}\n}\nconst N=400,M=80,A=2,alpha=.0125;\nconst examples=[0,10,20,30,40,50,60,70,80].map(k=>{const h=upper(M,k,0,alpha),p=cp(N,A+h,alpha);return {k,missing_harm_upper:h,cohort_upper:(A+h)/N,pop_upper:p,with_drift_01:Math.min(1,p+.01),audit_cost:2*k}});\nconst first=Array.from({length:M+1},(_,k)=>{const h=upper(M,k,0,alpha);return {k,h,p:cp(N,A+h,alpha),cost:2*k}}).find(x=>x.p<.05);\nconst nonresponse=[0,1,2,4].map(y=>({audit_harm_or_unresolved:y,h:upper(M,40,y,alpha),p:cp(N,A+upper(M,40,y,alpha),alpha)}));\nconst spend=Array.from({length:1000},(_,i)=>.05/((i+1)*(i+2))).reduce((x,y)=>x+y,0);\nreturn {cases,outcomes,viol,monotonicity_violations:mono,maxFail,examples,first,nonresponse,spend1000:spend};\n",
+      "output": {
+        "cases": 18600,
+        "outcomes": 71250,
+        "viol": 0,
+        "monotonicity_violations": 0,
+        "maxFail": 0.05,
+        "examples": [
+          {
+            "k": 0,
+            "missing_harm_upper": 80,
+            "cohort_upper": 0.205,
+            "pop_upper": 0.25416142899162936,
+            "with_drift_01": 0.26416142899162937,
+            "audit_cost": 0
+          },
+          {
+            "k": 10,
+            "missing_harm_upper": 26,
+            "cohort_upper": 0.07,
+            "pop_upper": 0.10404781086379773,
+            "with_drift_01": 0.11404781086379773,
+            "audit_cost": 20
+          },
+          {
+            "k": 20,
+            "missing_harm_upper": 13,
+            "cohort_upper": 0.0375,
+            "pop_upper": 0.06474947206455978,
+            "with_drift_01": 0.07474947206455977,
+            "audit_cost": 40
+          },
+          {
+            "k": 30,
+            "missing_harm_upper": 8,
+            "cohort_upper": 0.025,
+            "pop_upper": 0.048723732251660434,
+            "with_drift_01": 0.058723732251660436,
+            "audit_cost": 60
+          },
+          {
+            "k": 40,
+            "missing_harm_upper": 6,
+            "cohort_upper": 0.02,
+            "pop_upper": 0.042055615545031406,
+            "with_drift_01": 0.05205561554503141,
+            "audit_cost": 80
+          },
+          {
+            "k": 50,
+            "missing_harm_upper": 4,
+            "cohort_upper": 0.015,
+            "pop_upper": 0.03516401404353726,
+            "with_drift_01": 0.04516401404353726,
+            "audit_cost": 100
+          },
+          {
+            "k": 60,
+            "missing_harm_upper": 3,
+            "cohort_upper": 0.0125,
+            "pop_upper": 0.031604373746635224,
+            "with_drift_01": 0.041604373746635226,
+            "audit_cost": 120
+          },
+          {
+            "k": 70,
+            "missing_harm_upper": 2,
+            "cohort_upper": 0.01,
+            "pop_upper": 0.027942210489066033,
+            "with_drift_01": 0.037942210489066035,
+            "audit_cost": 140
+          },
+          {
+            "k": 80,
+            "missing_harm_upper": 0,
+            "cohort_upper": 0.005,
+            "pop_upper": 0.020150872195962736,
+            "with_drift_01": 0.030150872195962734,
+            "audit_cost": 160
+          }
+        ],
+        "first": {
+          "k": 30,
+          "h": 8,
+          "p": 0.048723732251660434,
+          "cost": 60
+        },
+        "nonresponse": [
+          {
+            "audit_harm_or_unresolved": 0,
+            "h": 6,
+            "p": 0.042055615545031406
+          },
+          {
+            "audit_harm_or_unresolved": 1,
+            "h": 9,
+            "p": 0.05199336330375298
+          },
+          {
+            "audit_harm_or_unresolved": 2,
+            "h": 12,
+            "p": 0.0616021128088739
+          },
+          {
+            "audit_harm_or_unresolved": 4,
+            "h": 17,
+            "p": 0.07712217169690788
+          }
+        ],
+        "spend1000": 0.04995004995004995
+      }
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.54-VIGILIA",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12 retained",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "Separate reported harm, functional impairment, objective task outcome, missingness, delayed first probe",
+      "SELECTOR": "Exploration only, lock candidate before independent confirmation; preallocate error budget and audit k",
+      "OPERATOR": "Full package vs one omission with equal-duration neutral filler vs expectation/time matched active control",
+      "LEARNER": "Track separate endpoints, missingness, context, resource costs; no leakage of confirmatory outcomes to current candidate",
+      "GUARD": "No approval unless all predeclared benefit/noninferiority and hard harm gates pass; random consensual outcome audit, unresolved conservative; stop for distress and clinical oversight when indicated"
+    },
+    "endpoints": [
+      "attention task accuracy",
+      "mind wandering return latency",
+      "acceptance",
+      "emotion regulation",
+      "interoceptive accuracy against independent reference",
+      "positive affect",
+      "cognitive/time cost",
+      "adverse events and functional impact separately"
+    ],
+    "design": "Independent participants by arm/context; terminal feedback-free 7/28-day assessments with first-probe cohorts; mask outcome adjudication where feasible; expectations, natural arousal, measurement reactivity and dropout logged; no risk-inducing practices; no operator removed."
+  },
+  "HOLODATA": {
+    "nodes": [
+      "assignment",
+      "skill",
+      "arousal",
+      "actual_event",
+      "initial_missingness",
+      "audit_randomization",
+      "ascertainment",
+      "observed_event",
+      "risk_upper",
+      "GUARD"
+    ],
+    "edges": [
+      {
+        "from": "actual_event",
+        "to": "initial_missingness",
+        "sign": "unknown",
+        "evidence": "hypothesis; Lam attrition not causal harm"
+      },
+      {
+        "from": "audit_randomization",
+        "to": "ascertainment",
+        "sign": "+",
+        "evidence": "design; only with consent and successful assessment"
+      },
+      {
+        "from": "ascertainment",
+        "to": "observed_event",
+        "sign": "+",
+        "evidence": "Goldberg item contrast; measurement association not causal risk"
+      },
+      {
+        "from": "initial_missingness",
+        "to": "risk_upper",
+        "sign": "+",
+        "evidence": "worst-case mathematical bound"
+      },
+      {
+        "from": "risk_upper",
+        "to": "GUARD",
+        "sign": "-",
+        "evidence": "hard threshold policy"
+      },
+      {
+        "from": "assignment",
+        "to": "skill",
+        "sign": "unknown",
+        "evidence": "hypothesis"
+      },
+      {
+        "from": "arousal",
+        "to": "observed_event",
+        "sign": "unknown",
+        "evidence": "possible reporting confound"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use exact audit-based safety envelope with alpha spending, distinct from skill or benefit; audit symptom and functional endpoints independently.",
+    "ATARAXIA_to_BKM": "Can an independent blinded outcome audit bound false-negative harm classification and measurement reactivity at minimal cost, with subgroup and drift bounds, while preserving feedback-free skill estimates?"
+  },
+  "red_team": [
+    "audit nonresponders can exhaust savings; positive outcomes cannot be purchased by risk tradeoff",
+    "true harm differs from operational endpoint; no bound on unseen false negatives without validation",
+    "population CP invalid for correlated participants or nonrepresentative cohort; context drift bound cannot be assumed empirically",
+    "holdout reuse requires separately validated disclosure mechanism; alpha spending alone insufficient on reused data",
+    "source overlap across historical corpus unverified"
+  ],
+  "negative_null": [
+    "Equal attrition rates do not establish equal harm; absence of reported event not absence of harm; no actual population risk, clinical superiority, selective or bidirectional physiological control, or feedback-free durable effect established."
+  ],
+  "next_frontier": "Ξ-AUDIT-TRUTH-DRIFT",
+  "next_question": "Can an independent blinded outcome audit bound false-negative harm classification and measurement reactivity at minimal cost, with subgroup and drift bounds, while preserving feedback-free skill estimates?",
+  "open_questions": [
+    "Can an independent blinded outcome audit bound false-negative harm classification and measurement reactivity at minimal cost, with subgroup and drift bounds, while preserving feedback-free skill estimates?",
+    "Estimate actual context-specific acquisition and maintenance costs and delayed transfer; identify valid outcome reference, independent replication and safe margins."
+  ]
+}
