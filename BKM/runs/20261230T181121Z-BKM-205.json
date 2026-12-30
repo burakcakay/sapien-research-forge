@@ -1,0 +1,402 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-205",
+  "scheduled_slot": "2026-12-30T18:11:21Z",
+  "parent": "BKM-204",
+  "parent_commit": "6d163475be6d311bd2c411422759cd01795ade1f",
+  "status": "research_candidate_not_validated",
+  "delta": "Conditional sharp Frechet bounds on individual measurement reactivity; rectangular robust finite-horizon audit economics with a hard independent certification gate and abstention.",
+  "sources": [
+    {
+      "citation": "Kaiser, West, Pohl",
+      "date": "2026-04-30",
+      "doi": "10.1037/met0000808",
+      "pmid": "42060453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42060453/",
+      "type": "methodological tutorial",
+      "population": "human",
+      "n": null,
+      "control": null,
+      "measurement": "binary potential outcomes / probability",
+      "effect": "bounds on individual benefit/harm; pre-treatment covariates can narrow bounds",
+      "uncertainty": null,
+      "confounder": "counterfactual joint distribution not identified; extra assumptions required",
+      "read_level": "abstract",
+      "role": "method"
+    },
+    {
+      "citation": "Maas et al.",
+      "date": "2013-01-11",
+      "doi": "10.1016/j.jbtep.2012.12.002",
+      "pmid": "23388468",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23388468/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": null,
+      "control": "monitor alcohol rather than snacks for 15 days",
+      "measurement": "reported consumption, implicit evaluation",
+      "effect": "snack consumption decreased only in snack-monitoring group; implicit ratings changed in both",
+      "uncertainty": null,
+      "confounder": "different target habits, self-report, no unmonitored group",
+      "read_level": "abstract",
+      "role": "context dependent reactivity"
+    },
+    {
+      "citation": "Cajita et al.",
+      "date": "2023-02-27",
+      "doi": "10.1007/s40519-023-01556-1",
+      "pmid": "36849665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36849665/",
+      "type": "observational secondary analysis",
+      "population": "human",
+      "n": 132,
+      "control": "no randomized dose control",
+      "measurement": "TFEQ eating behavior scores; completed random EMA count",
+      "effect": "no significant association; mean 1062 surveys over 12 months",
+      "uncertainty": null,
+      "confounder": "selection, completion correlated with participant characteristics; null not equivalence",
+      "read_level": "abstract",
+      "role": "counter"
+    },
+    {
+      "citation": "Nechita and Matu",
+      "date": "2025-08-06",
+      "doi": "10.1016/j.appet.2025.108252",
+      "pmid": "40780664",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40780664/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 93,
+      "control": "EMA-only monitoring",
+      "measurement": "body checking after high shame; self-reported behavior",
+      "effect": "significant reduction in body checking after high shame with self-compassion prompts",
+      "uncertainty": null,
+      "confounder": "elevated eating symptoms, short follow-up, self-report",
+      "read_level": "abstract",
+      "role": "active control transfer"
+    },
+    {
+      "citation": "Buyse et al.",
+      "date": "2021-03-24",
+      "doi": "10.1016/j.jclinepi.2021.03.018",
+      "pmid": "33774140",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33774140/",
+      "type": "methodological examples with trial data",
+      "population": "human",
+      "n": null,
+      "control": "simulated trial and two oncology trial examples",
+      "measurement": "generalized pairwise comparisons / net benefit",
+      "effect": "dependence and priority of outcomes change net benefit; illustrative sign reversal",
+      "uncertainty": null,
+      "confounder": "not meditation; model and priorities specific",
+      "read_level": "abstract",
+      "role": "method"
+    },
+    {
+      "citation": "Franzen and Lenferink",
+      "date": "2025-10-02",
+      "doi": "10.1016/j.invent.2025.100877",
+      "pmid": "41104310",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41104310/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 184,
+      "control": "waitlist 94 versus ESM 90, 5/day for 2 weeks",
+      "measurement": "PGD, PTSD, depression symptoms; reliable change indices",
+      "effect": "no significant group reactivity; most showed no clinically relevant pre/post change",
+      "uncertainty": null,
+      "confounder": "waitlist not expectation matched; within-person change not individual causal effect",
+      "read_level": "abstract",
+      "role": "counter"
+    },
+    {
+      "citation": "Asselmann et al.",
+      "date": "2023-06-08",
+      "doi": "10.1371/journal.pone.0286750",
+      "pmid": "37289760",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37289760/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 277,
+      "control": "assessment-only 138 versus applied relaxation 139",
+      "measurement": "daily EMA regression coefficients; scale-specific",
+      "effect": "positive affect beta=0.19 post; only depression beta=-0.10 and anger beta=-0.09 remained among symptom effects at follow-up",
+      "uncertainty": null,
+      "confounder": "assessment-only not matched for expectancy/contact, missingness not MCAR, no direct control assay",
+      "read_level": "abstract",
+      "role": "RELEASE/TRANSFER"
+    }
+  ],
+  "source_screen": {
+    "candidates": 9,
+    "new_unique": 7,
+    "duplicates": [
+      {
+        "doi": "10.1016/j.addbeh.2016.11.025",
+        "pmid": "27992833",
+        "reason": "canonical duplicate"
+      },
+      {
+        "doi": "10.1037/pas0001177",
+        "pmid": "36174163",
+        "reason": "canonical duplicate"
+      }
+    ],
+    "independent_sample_overlap": "not fully audited; methodological articles not independent new human cohorts"
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(latent skill, context, audit certificate lifetime, measurement-reactivity latent response, cumulative resources)",
+      "u": "voluntary safe operator",
+      "v": "external feedback; optional measurement exposure d separate from mandatory care",
+      "w": "context, expectancy, arousal, noise, dropout",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); optional measurement dose d is an additional input via v or w, not assumed inert",
+      "observation": "y=H_d(x)+epsilon; operational binary terminal T(d) measured identically in independent randomized groups",
+      "types": "T(0),T(1) in {0,1}; pretreatment Z in finite strata; p_d(z)=P(T(d)=1|Z=z); weights pi_z; K=P(T(0)!=T(1))"
+    },
+    "derivation": {
+      "classification": "known Frechet bounds applied to BKM-204; not novel theorem",
+      "formula": "sum_z pi_z abs(p1(z)-p0(z)) <= K <= sum_z pi_z min(p0(z)+p1(z),2-p0(z)-p1(z))",
+      "proof": "Within each stratum joint positive mass j lies between max(0,p0+p1-1) and min(p0,p1); K=p0+p1-2j. Weighted sums are sharp since couplings can independently attain endpoints. Convexity/concavity implies conditional bounds no wider than pooled bounds for true known marginals.",
+      "confidence": "For independently sampled participants use simultaneous binomial confidence intervals for p_d(z), predeclared strata and external weights; maximize upper/minimize lower over joint confidence set; small strata can worsen estimated bound. Imperfect endpoint requires independent error budget.",
+      "falsification": "Independent repeat trial can falsify hypothesized stratum rates; if endpoint transport error or randomization/positivity fails, identification claim not applicable. K is bounded, not individual identity."
+    },
+    "economics": {
+      "state": "(t,l), l certified remaining slots",
+      "actions": "hold; use only if l>0; audit if l=0; acquisition chosen only when robust net >0, abstain option 0",
+      "recursion": "V(t,l)=max admissible actions; audit value=-cost+min_{p in [lo,hi]} [p V(t+1,ttl)+(1-p)V(t+1,0)] ; use=value(t)-maintenance+V(t+1,l-1); hold=V(t+1,max(l-1,0)); V(H,l)=0; deduct acquisition",
+      "assumptions": "PASS independently established certificate, not predicted safety. FAIL and INCONCLUSIVE both leave no certificate, log separately in empirical work. Audit consumes one slot; lower and upper p hypothetical, not fitted; ambiguity rectangular across state/time, conservative under fixed unknown p contained in set; maintenance paid on use; no hold-induced changes other than time decay.",
+      "confidence_design": "estimate each audit action's pass rate in separate preregistered strata using simultaneous exact binomial intervals; dependence, adaptive sampling and shift require cluster/time-uniform methods; never substitute pass probability for safety certificate."
+    },
+    "execution": {
+      "language": "JavaScript",
+      "code": "function experiment(){\n let tables=0,viol=0,pairs=0,sharp=0,tight=0;\n const cells=[];\n for(let a=0;a<=10;a++)for(let b=0;b<=10;b++){\n  let l=Infinity,h=-Infinity;\n  for(let joint=Math.max(0,a+b-10);joint<=Math.min(a,b);joint++){let k=a+b-2*joint;tables++;l=Math.min(l,k);h=Math.max(h,k);if(k<Math.abs(a-b)||k>Math.min(a+b,20-a-b))viol++}\n  if(l!==Math.abs(a-b)||h!==Math.min(a+b,20-a-b))sharp++;\n  cells.push({a,b,l,h});\n }\n for(const x of cells)for(const y of cells){\n  pairs++;const a=x.a+y.a,b=x.b+y.b;\n  const lo=x.l+y.l,hi=x.h+y.h,pl=Math.abs(a-b),ph=Math.min(a+b,40-a-b);\n  if(lo<pl||hi>ph)viol++;\n  if(lo>pl||hi<ph)tight++;\n }\n const routes=[\n {name:\"A\",gain:2.4,decay:.98,maintenance:.2,acquisition:4,ttl:2,audits:[{cost:.7,point:.65,lo:.28,hi:.90},{cost:2,point:.94,lo:.50,hi:1}]},\n {name:\"B\",gain:1.65,decay:.98,maintenance:.15,acquisition:3,ttl:4,audits:[{cost:.7,point:.75,lo:.55,hi:.90},{cost:2,point:.94,lo:.78,hi:1}]}];\n function plan(route,H,mode,brute=false){\n  const memo=new Map(),policy=new Map();\n  const value=(t,l)=>{\n   if(t===H)return 0;\n   const key=t+\":\"+l;if(!brute&&memo.has(key))return memo.get(key);\n   const next=value(t+1,Math.max(l-1,0));\n   let best=next,act=\"hold\";\n   if(l>0){const v=route.gain*route.decay**t-route.maintenance+next;if(v>best){best=v;act=\"use\"}}\n   if(l===0)route.audits.forEach((a,i)=>{\n    const yes=value(t+1,route.ttl),no=value(t+1,0);\n    const p=mode===\"point\"?a.point:(yes>=no?a.lo:a.hi);\n    const v=-a.cost+p*yes+(1-p)*no;\n    if(v>best){best=v;act=\"audit\"+i}\n   });\n   policy.set(key,act);memo.set(key,best);return best;\n  };\n  const gross=value(0,0);\n  function evalPolicy(t,l){\n   if(t===H)return 0;\n   const act=policy.get(t+\":\"+l);\n   if(act===\"hold\")return evalPolicy(t+1,Math.max(l-1,0));\n   if(act===\"use\"){if(l===0)throw Error(\"invalid use\");return route.gain*route.decay**t-route.maintenance+evalPolicy(t+1,l-1)}\n   const a=route.audits[Number(act.slice(5))],yes=evalPolicy(t+1,route.ttl),no=evalPolicy(t+1,0),p=yes>=no?a.lo:a.hi;\n   return -a.cost+p*yes+(1-p)*no;\n  }\n  return {net:gross-route.acquisition,worst_fixed_policy:evalPolicy(0,0)-route.acquisition,first:policy.get(\"0:0\"),states:memo.size}\n }\n const examples=routes.map(r=>({route:r,point:plan(r,12,\"point\"),robust:plan(r,12,\"robust\")}));\n let dpChecks=0,dpViol=0;\n for(const r of routes)for(let H=1;H<=7;H++)for(const mode of [\"point\",\"robust\"]){\n  const a=plan(r,H,mode),b=plan(r,H,mode,true);dpChecks++;if(Math.abs(a.net-b.net)>1e-10)dpViol++;\n }\n const p0=[.1,.9],p1=[.1,.9];\n return {tables,viol,pairs,sharp,tight,dpChecks,dpViol,examples,witness:{weights:[.5,.5],p0,p1,pooled:[0,1],stratified:[0,.2]},abstain:0};\n}",
+      "output": {
+        "tables": 286,
+        "viol": 0,
+        "pairs": 14641,
+        "sharp": 0,
+        "tight": 9600,
+        "dpChecks": 28,
+        "dpViol": 0,
+        "examples": [
+          {
+            "route": {
+              "name": "A",
+              "gain": 2.4,
+              "decay": 0.98,
+              "maintenance": 0.2,
+              "acquisition": 4,
+              "ttl": 2,
+              "audits": [
+                {
+                  "cost": 0.7,
+                  "point": 0.65,
+                  "lo": 0.28,
+                  "hi": 0.9
+                },
+                {
+                  "cost": 2,
+                  "point": 0.94,
+                  "lo": 0.5,
+                  "hi": 1
+                }
+              ]
+            },
+            "point": {
+              "net": 4.819449415591436,
+              "worst_fixed_policy": -1.5282556205017612,
+              "first": "audit0",
+              "states": 33
+            },
+            "robust": {
+              "net": -1.3884927704796999,
+              "worst_fixed_policy": -1.3884927704796999,
+              "first": "audit0",
+              "states": 33
+            }
+          },
+          {
+            "route": {
+              "name": "B",
+              "gain": 1.65,
+              "decay": 0.98,
+              "maintenance": 0.15,
+              "acquisition": 3,
+              "ttl": 4,
+              "audits": [
+                {
+                  "cost": 0.7,
+                  "point": 0.75,
+                  "lo": 0.55,
+                  "hi": 0.9
+                },
+                {
+                  "cost": 2,
+                  "point": 0.94,
+                  "lo": 0.78,
+                  "hi": 1
+                }
+              ]
+            },
+            "point": {
+              "net": 5.7864068484904205,
+              "worst_fixed_policy": 4.41421269261275,
+              "first": "audit0",
+              "states": 50
+            },
+            "robust": {
+              "net": 4.434522297037257,
+              "worst_fixed_policy": 4.434522297037257,
+              "first": "audit0",
+              "states": 50
+            }
+          }
+        ],
+        "witness": {
+          "weights": [
+            0.5,
+            0.5
+          ],
+          "p0": [
+            0.1,
+            0.9
+          ],
+          "p1": [
+            0.1,
+            0.9
+          ],
+          "pooled": [
+            0,
+            1
+          ],
+          "stratified": [
+            0,
+            0.2
+          ]
+        },
+        "abstain": 0
+      }
+    },
+    "control_status": "no new evidence of selective/bidirectional biological control or feedback-free retention; mathematical observation/decision bounds only"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.60-FRECHET",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "pre-treatment strata and common terminal endpoint; optional audit exposure randomized",
+      "SELECTOR": "worst-case amortized net, abstain if nonpositive",
+      "OPERATOR": "low intensity natural breathing only; candidate sequence unchanged pending evidence",
+      "LEARNER": "independent calibration probability intervals, retention and context separate",
+      "GUARD": "mandatory safety observation and care never randomized away; only valid certificates permit research use; stop discomfort, clinical review as needed"
+    },
+    "design": {
+      "factorial": "2x2 ATARAXIA-12 vs time/expectancy matched neutral active control; optional low vs higher research measurement burden, identical mandatory safety monitoring and common blinded terminal test. Independent 7/28-day first-probe cohorts without external feedback; preregister two pretreatment strata based on independently measured baseline outcome probability, not post-treatment reports; separate replication.",
+      "outcomes": [
+        "attention: task accuracy/latency",
+        "return from mind wandering: probe-to-return latency",
+        "acceptance: prespecified scale",
+        "emotion regulation: task and report",
+        "interoceptive accuracy: independently validated nonprovocative task",
+        "positive affect: scale",
+        "cognitive cost: task time/effort",
+        "safety: adverse event and functional impairment separately"
+      ],
+      "controls": "expectancy, common arousal, measurement bias, missingness and adverse event ascertainment; blinded adjudication; no unsafe manipulation; no sample-size claim",
+      "ablation": "after independent confirmation compare full sequence vs remove optional measurement/feedback exposure; no necessary safety monitoring removed",
+      "hypothesis": "stratification narrows true individual reactivity bound when within-stratum marginals extreme; extra measurement may add benefit or bias; no asserted superiority"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "pretreatment Z",
+      "measurement exposure d",
+      "terminal T",
+      "latent joint reactivity K",
+      "audit probability interval",
+      "certificate",
+      "net resources",
+      "SCAN",
+      "RELEASE",
+      "TRANSFER",
+      "GUARD"
+    ],
+    "edges": [
+      {
+        "from": "pretreatment Z",
+        "to": "latent joint reactivity K",
+        "sign": "conditional bound narrowing or null",
+        "evidence": [
+          "10.1037/met0000808"
+        ],
+        "condition": "true marginals, pretreatment strata; finite samples may widen intervals"
+      },
+      {
+        "from": "measurement exposure d",
+        "to": "terminal T",
+        "sign": "context-dependent +/-/null",
+        "evidence": [
+          "10.1016/j.jbtep.2012.12.002",
+          "10.1016/j.invent.2025.100877",
+          "10.1007/s40519-023-01556-1"
+        ],
+        "condition": "behavioral outcomes not direct physiology"
+      },
+      {
+        "from": "RELEASE",
+        "to": "TRANSFER",
+        "sign": "candidate positive or null",
+        "evidence": [
+          "10.1371/journal.pone.0286750"
+        ],
+        "condition": "applied relaxation not identical to RELEASE, comparator limitations"
+      },
+      {
+        "from": "audit probability interval",
+        "to": "net resources",
+        "sign": "wider uncertainty cannot improve maximin",
+        "evidence": "analytic DP",
+        "condition": "nested ambiguity sets"
+      },
+      {
+        "from": "certificate",
+        "to": "GUARD",
+        "sign": "+ admissibility",
+        "evidence": "design rule",
+        "condition": "independently established"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "stratified individual-reactivity bound and independent certification plus robust acquisition/hold decision",
+    "ATARAXIA_to_BKM": "Can independently validated pretreatment strata and sequential audit confidence sets reduce the combined worst-case reactivity bound and cost of deciding whether to acquire a route, without adaptive selection leakage, and how much is a new validation sample worth under persistent context uncertainty?"
+  },
+  "red_team": [
+    "Randomized groups identify conditional marginals only, not individual effects; strata chosen after outcome inflate apparent gain.",
+    "All economics synthetic; rectangularity may overconservative for persistent hidden context; state l not a clinical safety measure.",
+    "Self-report endpoints and pre/post change are not operational physiological truth; reference calibration still necessary.",
+    "Bounds with many sparse strata may worsen uncertainty; missingness, transport and reference error not solved.",
+    "No evidence of root access, neurochemical control or clinical superiority."
+  ],
+  "negative_null": [
+    "Zero average effect does not imply zero individual reactivity; counterexample pooled rates .5 and .5 permit K=1.",
+    "Null reactivity in grief trial and observational eating cohort does not establish equivalence or individual invariance.",
+    "No human experiment or biological capability gain this round."
+  ],
+  "next_frontier": "Ξ-STRATIFIED-BRIDGE-VALUE-OF-INFORMATION",
+  "next_question": "Can independently validated pretreatment strata and sequential audit confidence sets reduce the combined worst-case reactivity bound and cost of deciding whether to acquire a route, without adaptive selection leakage, and how much is a new validation sample worth under persistent context uncertainty?",
+  "open_questions": [
+    "Can independently validated pretreatment strata and sequential audit confidence sets reduce the combined worst-case reactivity bound and cost of deciding whether to acquire a route, without adaptive selection leakage, and how much is a new validation sample worth under persistent context uncertainty?",
+    "Actual acquisition, maintenance, audit cost and pass distribution; reference validity; feedback-free retention, selectivity, generalization remain unresolved."
+  ],
+  "safety": "literature and synthetic modeling only; independent ethics oversight, consent, natural breathing, stop on distress; no withholding care."
+}
