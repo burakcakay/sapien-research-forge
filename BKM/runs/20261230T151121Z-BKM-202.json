@@ -1,0 +1,439 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-202",
+  "scheduled_slot": "2026-12-30T15:11:21Z",
+  "parent": "BKM-201",
+  "parent_commit": "b1e5804dd644e2184ab0a3ebe20cdbbccd42bf3d",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "LIMES: unconditional target-context reference error budget, sharp finite-table sensitivity via adversarial label flips, discrete age-specific simultaneous validation and prefix-gated refresh economics.",
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Proença et al.",
+      "date": "2026-09-25",
+      "doi": "10.1080/08037051.2026.2707794",
+      "pmid": "42775845",
+      "type": "validation_human",
+      "species": "human",
+      "n": 30,
+      "control": "paired PPG versus validated oscillometric cuff over four visits in six weeks",
+      "measurement": "change in BP mmHg; direction concordance %",
+      "effect": "mean±SD difference in changes: SBP 0.2±12.8, DBP −0.1±7.4; direction concordance 83%,86%; no observed temporal drift",
+      "uncertainty": "SD as reported; CI null",
+      "confounders": "imperfect cuff reference, small clinical sample, no proof of equivalence",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42775845/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S2",
+      "citation": "Walzel et al.",
+      "date": "2026-01-22",
+      "doi": "10.1177/20552076261415923",
+      "pmid": "41602947",
+      "type": "validation_human",
+      "species": "human",
+      "n": 37,
+      "control": "paired smartwatch versus Omron M4 across 28-day protocol",
+      "measurement": "BP mmHg",
+      "effect": "mean differences −0.34/0.62; drift −0.19/1.02; 10 mmHg departure from calibration: bias 3.4/5.1",
+      "uncertainty": "CI null",
+      "confounders": "42 enrolled, 5 excluded; repeated measures nested in persons; self-selected; imperfect cuff reference",
+      "access": "full_text_selected_sections",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41602947/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S3",
+      "citation": "Han et al.",
+      "date": "2023-02-13",
+      "doi": "10.1038/s41440-023-01215-z",
+      "pmid": "36781979",
+      "type": "observational_human",
+      "species": "human",
+      "n": 760,
+      "control": "within-person before versus after recalibration; no randomized comparator",
+      "measurement": "BP mmHg; readings",
+      "effect": "35797 readings; mean pre-post calibration difference SBP 6.8±5.6 mmHg",
+      "uncertainty": "SD as reported",
+      "confounders": "daily BP changes, measurement timing, self-selection, no concurrent independent truth in this contrast",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36781979/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S4",
+      "citation": "Wang et al.",
+      "date": "2023-02-25",
+      "doi": "10.3390/bios13030321",
+      "pmid": "36979533",
+      "type": "validation_human",
+      "species": "human",
+      "n": null,
+      "control": "paired upper-arm PPG versus cuff, baseline and four weekly assessments",
+      "measurement": "BP error mmHg",
+      "effect": "baseline SBP −1.36±7.24; DBP −2.11±5.71; reported stable differences weeks 2–5",
+      "uncertainty": "SD as reported",
+      "confounders": "device-specific calibration and model; external transport unknown",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36979533/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S7",
+      "citation": "Levi et al.",
+      "date": "2021-07",
+      "doi": "10.1097/PSY.0000000000000912",
+      "pmid": "34213862",
+      "type": "observational_human",
+      "species": "human",
+      "n": 82,
+      "control": "within-person experience sampling in 21-day mindfulness training; dose not randomized",
+      "measurement": "state mindfulness, decentering, affect regression",
+      "effect": "same-day mindfulness B=.004 SE=.001, decentering B=.004 SE=.001; no next-day dose association or cumulative effect",
+      "uncertainty": "SE as reported",
+      "confounders": "self-selected dose, self-report, possible shared cohort with Aizik-Reebs et al.; no selective control evidence",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34213862/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S10",
+      "citation": "Schwartz et al.",
+      "date": "2025-03-07",
+      "doi": "10.1097/PSY.0000000000001381",
+      "pmid": "40052719",
+      "type": "systematic_review",
+      "species": "human",
+      "n": 2411,
+      "control": "41 studies, 112 effects, mixed RCT and observational comparisons",
+      "measurement": "correlation of mindfulness and interoceptive accuracy",
+      "effect": "r=.13, p=.002; prediction interval −.36 to .62",
+      "uncertainty": "prediction interval as reported",
+      "confounders": "heterogeneity, publication bias, low measurement quality, indirect measures; not independent primary sample",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40052719/",
+      "independent_sample_verified": false
+    }
+  ],
+  "source_screen": {
+    "candidates": 10,
+    "duplicates": [
+      {
+        "doi": "10.1080/02640414.2012.721931",
+        "pmid": "22963409",
+        "citation": "Cipryan and Litschmannova"
+      },
+      {
+        "doi": "10.1016/j.arcmed.2006.07.009",
+        "pmid": "17174734",
+        "citation": "Guijt et al."
+      },
+      {
+        "doi": "10.1007/s10484-025-09728-8",
+        "pmid": "40643841",
+        "citation": "Rudnicki et al."
+      },
+      {
+        "doi": "10.1037/pas0001177",
+        "pmid": "36174163",
+        "citation": "Eisele et al."
+      }
+    ],
+    "new_dois": 6,
+    "new_pmids": 6,
+    "independent_samples_verified": null,
+    "source_overlap": "Levi may overlap Aizik-Reebs n=82; not counted as independent. No historical participant-level deduplication."
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(physiology, acquired skill, context, calibration age, reference error)",
+      "measurement": "y=H(x)+epsilon; operational event T=1{h(x) exceeds prespecified criterion}; A,R are binary detector/reference outputs",
+      "dynamics": "dx/dt=F(x,u,v,w;theta), u voluntary action, v external feedback, w disturbance; F not identified; age is discrete time since refresh",
+      "assumptions": [
+        "Target sample drawn independently of A,R outputs; fixed external reference error budget P(R!=T)<=e validated independently in same population and age",
+        "No independence of A and R required for triangle bound",
+        "For sampling confidence: one participant-level Bernoulli observation per age/route, independent participants within cells; fixed ten cells",
+        "No interpolation, monotone drift, or continuous validity claim"
+      ]
+    },
+    "derivation": {
+      "classification_error": "Since 1{A!=T} lies between 1{A!=R}-1{R!=T} and their sum, P(A!=T) in [max(0,d-e), min(1,d+e)]; sharp with unrestricted binary truth by flipping agreement or disagreement cells.",
+      "sensitivity": "Cells a=A+R+, b=A-R+, c=A+R-, d=A-R-. At most E reference labels may be wrong. For a+b>0 and true positives>0, minimize (a-i)/(a-i+b+l) over 0<=i<=a, 0<=l<=d,i+l<=E and positive denominator; maximize (a+k)/(a+k+b-j) over 0<=j<=b,0<=k<=c,j+k<=E and positive denominator. Removing true positives in A+ or adding in A- cannot increase sensitivity; reverse for maximum. Degenerate reference-empty case handled separately. Finite population, no claim of sampling coverage for these cell counts.",
+      "expiry": "U_j=min(1,dhat_j+sqrt(log(K/alpha)/(2n_j))+e_j). First prefix of discrete ages with U_j<=tau; union bound over K fixed cells, condition on independently justified e_j. If e_j estimated, split confidence budget. No guarantee between ages or future populations.",
+      "economics": "Choose integer renewal interval L<=prefix; net=-K_acq+sum_t(g lambda^t-c_use)-c_refresh floor((T-1)/L). Initial calibration included in acquisition cost; safety is hard constraint, not traded against benefit."
+    },
+    "falsification": [
+      "Blinded random target-context audits of both proxy-negative and positive observations contradict e budget",
+      "Independent first-probe cells show threshold violation at previously claimed age",
+      "Adverse outcome or other prespecified safety gate failure forces HOLD irrespective of cost",
+      "If exact table enumeration disagrees with extrema, reject mathematical claim"
+    ],
+    "execution": {
+      "language": "JavaScript",
+      "code": "function run(){\n let tables=0, completions=0, checks=0,viol=0,sharp=0;\n const N=8;\n for(let a=0;a<=N;a++)for(let b=0;b<=N-a;b++)for(let c=0;c<=N-a-b;c++){let d=N-a-b-c;tables++;\n  for(let E=0;E<=N;E++){let lo=1,hi=0,elo=1,ehi=0,have=false;let dis=b+c;\n   for(let i=0;i<=a;i++)for(let j=0;j<=b;j++)for(let k=0;k<=c;k++)for(let l=0;l<=d;l++){\n    if(i+j+k+l>E)continue;completions++;\n    let errors=b+c+i-j-k+l;\n    if(errors<Math.max(0,dis-E)||errors>Math.min(N,dis+E))viol++;\n    let tp=a-i+k,fn=b-j+l;\n    if(tp+fn>0){have=true;lo=Math.min(lo,tp/(tp+fn));hi=Math.max(hi,tp/(tp+fn))}\n   }\n   if(!have)continue;\n   for(let i=0;i<=a;i++)for(let l=0;l<=d;l++)if(i+l<=E&&a-i+b+l>0)elo=Math.min(elo,(a-i)/(a-i+b+l));\n   for(let j=0;j<=b;j++)for(let k=0;k<=c;k++)if(j+k<=E&&a+k+b-j>0)ehi=Math.max(ehi,(a+k)/(a+k+b-j));\n   // Degenerate all-reference-negative or all reference positives can require otherwise dominated flip to make denominator positive.\n   if(a+b===0){elo=d>0&&E>0?0:1;ehi=c>0&&E>0?1:0}\n   if(a+b>0&&Math.abs(lo-elo)>1e-12||a+b>0&&Math.abs(hi-ehi)>1e-12)sharp++;\n   checks++;\n  }\n }\n const eps=Math.sqrt(Math.log(10/.05)/(2*1000)),e=.02,threshold=.12;\n const routes=[{name:\"A\",counts:[20,40,90,30,50],gain:2,refresh:3},{name:\"B\",counts:[10,25,35,45,55],gain:1.6,refresh:1.5}].map(r=>{let bounds=r.counts.map(x=>x/1000+eps+e);let prefix=0;while(prefix<bounds.length&&bounds[prefix]<=threshold)prefix++;\n let policies=[];for(let L=1;L<=prefix;L++){let gross=0,refreshes=0,first=null,net=-4;for(let t=0;t<12;t++){let v=r.gain*.98**t-.1;gross+=v;net+=v;if(t>0&&t%L===0){refreshes++;net-=r.refresh}if(first===null&&net>0)first=t+1}policies.push({L,refreshes,net,first})}return {...r,bounds,prefix,policies,best:policies.reduce((a,b)=>!a||b.net>a.net?b:a,null)}});\n return {tables,completions,checks,viol,sharp,eps,threshold,anchor_error:e,routes,counterexample:{observed_disagreement:.02,world1_true_error:.02,world2_true_error:.42,world2_reference_error:.4},sensitivity_example:{cells:[4,2,1,1],E:1,lower:3/5,upper:4/5},note:\"All counts synthetic; true sensitivity conditional on true event exists. Simultaneous 10-cell Hoeffding assumes independent participant-level Bernoulli measurements and independently valid fixed target reference error bound.\"}\n}\nconsole.log(JSON.stringify(run()));",
+      "output": {
+        "tables": 165,
+        "completions": 32175,
+        "checks": 1476,
+        "viol": 0,
+        "sharp": 0,
+        "eps": 0.05146997846583985,
+        "threshold": 0.12,
+        "anchor_error": 0.02,
+        "routes": [
+          {
+            "name": "A",
+            "counts": [
+              20,
+              40,
+              90,
+              30,
+              50
+            ],
+            "gain": 2,
+            "refresh": 3,
+            "bounds": [
+              0.09146997846583986,
+              0.11146997846583985,
+              0.16146997846583985,
+              0.10146997846583986,
+              0.12146997846583986
+            ],
+            "prefix": 2,
+            "policies": [
+              {
+                "L": 1,
+                "refreshes": 11,
+                "net": -16.671672373480007,
+                "first": null
+              },
+              {
+                "L": 2,
+                "refreshes": 5,
+                "net": 1.3283276265199933,
+                "first": 4
+              }
+            ],
+            "best": {
+              "L": 2,
+              "refreshes": 5,
+              "net": 1.3283276265199933,
+              "first": 4
+            }
+          },
+          {
+            "name": "B",
+            "counts": [
+              10,
+              25,
+              35,
+              45,
+              55
+            ],
+            "gain": 1.6,
+            "refresh": 1.5,
+            "bounds": [
+              0.08146997846583985,
+              0.09646997846583986,
+              0.10646997846583986,
+              0.11646997846583985,
+              0.12646997846583985
+            ],
+            "prefix": 4,
+            "policies": [
+              {
+                "L": 1,
+                "refreshes": 11,
+                "net": -4.477337898784004,
+                "first": null
+              },
+              {
+                "L": 2,
+                "refreshes": 5,
+                "net": 4.522662101215996,
+                "first": 4
+              },
+              {
+                "L": 3,
+                "refreshes": 3,
+                "net": 7.522662101215996,
+                "first": 3
+              },
+              {
+                "L": 4,
+                "refreshes": 2,
+                "net": 9.022662101215996,
+                "first": 3
+              }
+            ],
+            "best": {
+              "L": 4,
+              "refreshes": 2,
+              "net": 9.022662101215996,
+              "first": 3
+            }
+          }
+        ],
+        "counterexample": {
+          "observed_disagreement": 0.02,
+          "world1_true_error": 0.02,
+          "world2_true_error": 0.42,
+          "world2_reference_error": 0.4
+        },
+        "sensitivity_example": {
+          "cells": [
+            4,
+            2,
+            1,
+            1
+          ],
+          "E": 1,
+          "lower": 0.6,
+          "upper": 0.8
+        },
+        "note": "All counts synthetic; true sensitivity conditional on true event exists. Simultaneous 10-cell Hoeffding assumes independent participant-level Bernoulli measurements and independently valid fixed target reference error bound."
+      },
+      "classification": "executed_synthetic_not_human_data"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.57-LIMES",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "delta": "Route/age/context-specific first-probe validity map, unconditional reference sampling, no automatic interpolation. Preserve all operators until independent noninferiority/safety gates pass.",
+    "design": {
+      "arms": "LOCK+DECOUPLE full versus one-component ablation with neutral filler and equal-duration active attention control; factorial randomization to calibration age/first terminal probe and feedback visibility at acquisition; compare prespecified operator order as separate factor if powered",
+      "dose": "equal duration, low-intensity natural breathing; no dose or physiological manipulation prescribed",
+      "outcomes": [
+        "attention: task accuracy/RT",
+        "return from mind wandering: task lapse/recovery separately",
+        "acceptance: prespecified scale",
+        "emotional regulation: state and recovery scale",
+        "interoceptive accuracy: validated behavioral discrimination separate from confidence",
+        "positive affect: scale",
+        "cognitive cost: time, perceived effort, dropout",
+        "safety: structured adverse event and functional impairment assessment"
+      ],
+      "followup": "independent participant cohorts at discrete calibration ages, day 7 and 28 first feedback-free probes in familiar and new context; mandatory safety follow-up in every arm; optional probe exposure randomized separately",
+      "controls": "expectancy measured and matched where feasible, assessors blinded, common arousal and breathing monitored without manipulation; report missingness, reference disagreements and subgroup estimates; independent replication before deletion",
+      "GUARD": "HOLD for unknown error budget, failed bound, missing safety data or distress; stop if uncomfortable, seek appropriate professional support; not clinical care"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "age",
+        "type": "context"
+      },
+      {
+        "id": "disagreement",
+        "type": "measurement"
+      },
+      {
+        "id": "anchor_error",
+        "type": "uncertainty"
+      },
+      {
+        "id": "error_upper",
+        "type": "bound"
+      },
+      {
+        "id": "expiry",
+        "type": "decision"
+      },
+      {
+        "id": "refresh_cost",
+        "type": "resource"
+      },
+      {
+        "id": "skill",
+        "type": "latent_biological_state"
+      }
+    ],
+    "edges": [
+      {
+        "from": "disagreement",
+        "to": "error_upper",
+        "sign": "+",
+        "evidence": "analytic triangle bound",
+        "condition": "independent valid anchor error budget"
+      },
+      {
+        "from": "anchor_error",
+        "to": "error_upper",
+        "sign": "+",
+        "evidence": "analytic",
+        "condition": "same target sample"
+      },
+      {
+        "from": "error_upper",
+        "to": "expiry",
+        "sign": "-",
+        "evidence": "analytic gate",
+        "condition": "fixed threshold, discrete ages"
+      },
+      {
+        "from": "expiry",
+        "to": "refresh_cost",
+        "sign": "-",
+        "evidence": "synthetic periodic policy",
+        "condition": "fixed reset, same context"
+      },
+      {
+        "from": "age",
+        "to": "disagreement",
+        "sign": "unknown",
+        "evidence": [
+          "S1",
+          "S2",
+          "S4"
+        ],
+        "condition": "device and context specific"
+      },
+      {
+        "from": "skill",
+        "to": "disagreement",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "cannot infer skill from measurement agreement"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Age-specific reference error gate plus independent first-probe sampling without selecting reference positives.",
+    "ATARAXIA_to_BKM": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?"
+  },
+  "red_team": [
+    "Even zero disagreement cannot establish sensitivity or specificity without external truth constraints; rare events can have high conditional error despite small unconditional error.",
+    "Age-cell confidence is not continuous-time safety, selection or reuse without correction invalidates confidence; conditional bias and common arousal may persist.",
+    "Renewal does not guarantee restoration; source studies concern sensors/measurement, not biological controllability.",
+    "Costs, error budgets, thresholds and retention synthetic; safety not monetized."
+  ],
+  "negative_null": [
+    "No universal monotonic drift; stable average differences in several device studies do not prove individual accuracy or future validity.",
+    "No new human experiment or selective bidirectional control evidence; no superiority or operator deletion."
+  ],
+  "next_frontier": "Ξ-RARE-EVENT-REFERENCE-BRIDGE",
+  "next_question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+  "open_questions": [
+    "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+    "Estimate real route acquisition, maintenance, calibration refresh costs and independently validated rare-event reference error; retain safety and delayed transfer."
+  ]
+}
