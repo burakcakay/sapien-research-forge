@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-202",
-  "last_path": "BKM/runs/20261230T151121Z-BKM-202.json",
-  "last_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715",
+  "last_run": "BKM-203",
+  "last_path": "BKM/runs/20261230T161121Z-BKM-203.json",
+  "last_commit": "76e499d6073f6c22c47e23a3b47e44fb12ca5dd6",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -911,9 +911,19 @@
     "10.1038/s41440-023-01215-z",
     "10.3390/bios13030321",
     "10.1097/PSY.0000000000000912",
-    "10.1097/PSY.0000000000001381"
+    "10.1097/PSY.0000000000001381",
+    "10.1016/j.jacep.2022.09.011",
+    "10.1016/j.hlc.2026.02.016",
+    "10.1161/circulationaha.122.060291",
+    "10.1161/circep.118.006834",
+    "10.2196/90602",
+    "10.1002/sim.4422",
+    "10.1016/j.jclinepi.2022.01.022",
+    "10.1016/j.hrthm.2025.11.003",
+    "10.1016/j.hroo.2026.01.006",
+    "10.1177/20552076251345894"
   ],
-  "next_frontier": "Ξ-RARE-EVENT-REFERENCE-BRIDGE",
+  "next_frontier": "Ξ-BRIDGE-REACTIVITY-ECONOMICS",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2114,10 +2124,20 @@
     "36781979",
     "36979533",
     "34213862",
-    "40052719"
+    "40052719",
+    "36858690",
+    "42350250",
+    "36148649",
+    "31113234",
+    "42284591",
+    "22139832",
+    "35124189",
+    "41207649",
+    "42038677",
+    "40433303"
   ],
-  "next_question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
-  "last_delta": "LIMES: unconditional target-context reference error budget, sharp finite-table sensitivity via adversarial label flips, discrete age-specific simultaneous validation and prefix-gated refresh economics.",
+  "next_question": "Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?",
+  "last_delta": "PONS-RARUS: stratified finite-cohort conditional reference error envelopes, exact random audit inversion, rare-event impossibility floor, and discrete HOLD/re-entry planning under independently valid context gates.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2132,12 +2152,14 @@
   "ATARAXIA": {
     "candidate": "v0.57-LIMES",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T151121Z-BKM-202.json",
+    "last_path": "BKM/runs/20261230T161121Z-BKM-203.json",
     "next_question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
-    "last_run": "BKM-202",
+    "last_run": "BKM-203",
     "superiority_established": false,
     "change": "LIMES: unconditional target-context reference error budget, sharp finite-table sensitivity via adversarial label flips, discrete age-specific simultaneous validation and prefix-gated refresh economics.",
-    "last_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715"
+    "last_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715",
+    "version": "v0.58-PONS-RARUS",
+    "next_frontier": "Ξ-BRIDGE-REACTIVITY-ECONOMICS"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2172,7 +2194,9 @@
     "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
     "Estimate real route acquisition, maintenance and independent calibration refresh costs; retain safety and delayed transfer.",
     "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
-    "Estimate real route acquisition, maintenance, calibration refresh costs and independently validated rare-event reference error; retain safety and delayed transfer."
+    "Estimate real route acquisition, maintenance, calibration refresh costs and independently validated rare-event reference error; retain safety and delayed transfer.",
+    "Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?",
+    "Actual route-specific acquisition/maintenance costs, reference truth, context reactivity, safety, selectivity, bidirectionality, retention and generalization remain unresolved."
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -3304,5 +3328,6 @@
       "Renewal does not guarantee restoration; source studies concern sensors/measurement, not biological controllability.",
       "Costs, error budgets, thresholds and retention synthetic; safety not monetized."
     ]
-  }
+  },
+  "bkm203_open_question": "{\"output\":{\"cases\":4956,\"outcomes\":12236,\"violations\":0,\"maxFail\":0.1,\"rectangles\":14699,\"truthCompletions\":333900,\"sharpFailures\":0,\"scenarios\":[{\"E\":0,\"allowed\":3,\"firstExcluded\":4,\"k\":506,\"cost\":546,\"zeroProbability\":0.04967086744212168},{\"E\":1,\"allowed\":3,\"firstExcluded\":3,\"k\":606,\"cost\":646,\"zeroProbability\":0.049872975720620605},{\"E\":2,\"allowed\":3,\"firstExcluded\":2,\"k\":745,\"cost\":785,\"zeroProbability\":0.049976103580118184},{\"E\":3,\"allowed\":3,\"firstExcluded\":1,\"k\":912,\"cost\":952,\"zeroProbability\":0.05},{\"E\":4,\"allowed\":3,\"firstExcluded\":0,\"k\":null,\"cost\":null,\"zeroProbability\":null}],\"policyCases\":72,\"policyViol\":0,\"example\":{\"mask\":[true,true,false,true,false],\"horizon\":12,\"acquisition\":4,\"refresh\":3,\"gain\":1.6,\"prefix\":{\"value\":2.968,\"seq\":\"UUHHHHHHHHHH\",\"refreshes\":0,\"states\":46,\"actions\":104},\"gap\":{\"value\":6.061357800813521,\"seq\":\"UUHURUHURUHU\",\"refreshes\":2,\"states\":46,\"actions\":113}},\"witness\":{\"N\":1000,\"detectorPositive\":40,\"TP\":32,\"FN\":[0,20],\"PPV\":0.8,\"sensitivity\":[1,0.6153846153846154]}},\"question\":\"Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?\",\"limits\":[\"No independent biological truth without operational definition and independently validated error budget. Two fallible references can agree and both be wrong.\",\"Finite cohort confidence is not automatic population transport; participant rather than correlated windows required.\",\"Example audit costs conditional on zero negative-stratum reports, not study power or expected cost. Calibration can be economically infeasible.\",\"A+ and A- sampling assumes classifications available without changing target. Separate research auditing from mandatory safety care.\",\"High conditional sensitivity in a clinical device study does not establish selective or voluntary physiological control.\",\"No evidence that holding an operator preserves skill or permits re-entry after a gap; require independently confirmed history-conditioned gate.\"]}"
 }
