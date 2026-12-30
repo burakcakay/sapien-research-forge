@@ -1,0 +1,298 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-192",
+  "scheduled_slot": "2026-12-30T05:11:21Z",
+  "parent": "BKM-191",
+  "parent_commit": "7fdb4170606fe02724067e278252f35471d097ee",
+  "status": "synthetic_computed_not_peer_reviewed",
+  "delta": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_primary_reports": 5,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "saturated 2x2x3 randomized policy contrasts; diagonal nonidentification; targeted allocation and finite-life acquisition amortization"
+  },
+  "sources": [
+    {
+      "author": "Megías et al.",
+      "date": "2018-02",
+      "doi": "10.1016/j.ijpsycho.2018.01.003",
+      "pmid": "29330008",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 60,
+      "control": "contingent vs noncontingent vs no feedback, continuous EEG in all",
+      "measurement": "decision response bias; ERP amplitudes (units not extracted)",
+      "effect": "contingent feedback shifted choices toward safety; larger N400; lower SPN and larger FRN relative to noncontingent",
+      "uncertainty": null,
+      "confounder": "driving task; expectancy and predictability may differ; no retention endpoint in abstract",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29330008"
+    },
+    {
+      "author": "van Dijk and Hermens",
+      "date": "2006-02",
+      "doi": "10.1097/01.phm.0000197959.17247.5b",
+      "pmid": "16428906",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 32,
+      "control": "concurrent versus terminal EMG feedback; 16 young,16 older",
+      "measurement": "trapezius EMG activity; 10 min and 1 week feedback-free retention",
+      "effect": "younger adults lower activity with retention; older adults no improvement; timing interaction not detected",
+      "uncertainty": null,
+      "confounder": "age not randomized; no no-training control; gross motor task not autonomic control",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16428906"
+    },
+    {
+      "author": "Van den Berghe et al.",
+      "date": "2024-04-27",
+      "doi": "10.1080/02640414.2024.2323849",
+      "pmid": "38678312",
+      "type": "quasi_randomized_human",
+      "population": "human",
+      "n": 20,
+      "control": "faded music biofeedback versus tempo-synchronized music",
+      "measurement": "peak tibial acceleration and vertical loading rate, relative % change at 6 months",
+      "effect": {
+        "recall_acceleration_percent": -32,
+        "recall_loading_rate_percent": -34,
+        "uncued_retention": "no statistically significant change"
+      },
+      "uncertainty": {
+        "p_acceleration": 0.018,
+        "p_loading_rate": 0.006
+      },
+      "confounder": "small sample, quasi-randomization, recall cue vs unaided retention; motor task; no equivalence",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38678312"
+    },
+    {
+      "author": "Park, Shea and Wright",
+      "date": "2000-09",
+      "doi": "10.1080/00222890009601379",
+      "pmid": "10975276",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 84,
+      "control": "two experiments n=48 and n=36, varying concurrent/terminal feedback frequency",
+      "measurement": "force waveform reproduction; retention after feedback withdrawal",
+      "effect": "continuous concurrent guidance produced dependence; reduced frequency mitigated dependence; alternating concurrent/terminal with no-feedback trials improved learning",
+      "uncertainty": null,
+      "confounder": "two experiments; no effect size extracted; motor task",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10975276"
+    },
+    {
+      "author": "Ballard et al.",
+      "date": "2012-01",
+      "doi": "10.1123/mcj.16.1.106",
+      "pmid": "22402216",
+      "type": "controlled_human",
+      "population": "human",
+      "n": 12,
+      "control": "speech training with versus without electropalatography kinematic feedback",
+      "measurement": "production accuracy pre, 1 day, 1 week",
+      "effect": "group by time interaction consistent with continuous kinematic feedback interfering with retention",
+      "uncertainty": null,
+      "confounder": "small sample; allocation method not confirmed in abstract; motor task, not meditation",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22402216"
+    }
+  ],
+  "source_screen": {
+    "unique_candidates": 7,
+    "duplicates": [
+      {
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "pmid": "42833463"
+      },
+      {
+        "doi": "10.1023/a:1021063416558",
+        "pmid": "12557453"
+      }
+    ],
+    "independent_sample_overlap_verified": false,
+    "search_date": "2026-12-30"
+  },
+  "method_reference": "Established factorial causal contrasts, randomized intention-to-treat, finite geometric series; not a new general theorem.",
+  "BKM": {
+    "frontier": "Ξ-ORTHOGONAL-REFERENCE-FEEDBACK",
+    "model": {
+      "state": "x=(learned skill k, acute arousal a, attention d, cue dependence q, target physiology z)",
+      "observation": "y=H(x)+epsilon; common passive sensor and identical terminal assessor-masked protocol",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary operator; v=(hidden, replayed noncontingent, contingent) external feedback; w=(context, spontaneous state, expectancy, measurement prompts, disturbances); k' = learning(u,v,m,x)-decay(k) is a hypothesis",
+      "typed_policy": "u in {0 active matched control,1 LOCK+DECOUPLE}; m in {0 no extra interim prompts,1 extra prompts}; f in {H no display,Y consented noncontingent replay,R contingent display}; terminal f=H for all; m refers only to additional probes, not physical sensor absence",
+      "estimand": "tau_mf(t)=E[Y_t|do(u=1,m,f)]-E[Y_t|do(u=0,m,f)]; total=tau_mR-tau_mH, visibility=tau_mY-tau_mH, contingency=tau_mR-tau_mY; prompt interaction= (tau_1R-tau_1Y)-(tau_0R-tau_0Y)"
+    },
+    "assumptions": [
+      "randomized independent participants, consistency, no interference, common sensor and terminal assessment, full follow-up or prespecified missing outcome bounds",
+      "Y matched display marginal content, timing and burden, but credibility and predictability may differ; contrast identifies policy, not pure informational mediation",
+      "terminal assessment can itself perturb state; no claim about unmeasured state or mechanism",
+      "unit variance and costs H=1,Y=2,R=3, extra prompt +1 in synthetic planning only"
+    ],
+    "derivation": "Algebra: (tau_mR-tau_mY)+(tau_mY-tau_mH)=tau_mR-tau_mH. Observing only tau_0H and tau_1R leaves tau_0Y and tau_0R free; all 9 possible observed pairs in ternary grid admit either sign of contingency at m=0. Full design is required for unrestricted prompt interaction; 6-cell design identifies only m=0 policy contrasts. Unit variance independent cells gives Var(delta)=4/n. Lifetime payoff G(N)=V*D*(1-lambda^N)/(1-lambda)-c*N-K, 0<=lambda<1; without recurring cost, K>=V*D/(1-lambda) precludes strictly positive amortization. With c>0, max attained before marginal payoff becomes nonpositive; synthetic examples computed.",
+    "falsification": "Independent randomized 12-cell trial with predeclared contrasts, common concealed terminal readout and day 7/28 retention. If lower confidence bound for contingent vs replay at m=0 does not exceed predeclared meaningful threshold, withhold route advantage; a detected prompt interaction falsifies prompt-invariant model; no significance does not establish equivalence.",
+    "negative": "Diagonal design cannot identify feedback contingency. No guaranteed amortization with rapid decay; motor evidence does not establish autonomic selectivity.",
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){const groups=new Map();let checked=0,identityViolations=0,opposite=0,nonzero=0;\nfor(let j=0;j<729;j++){let z=j;const t=Array.from({length:6},()=>{const x=z%3-1;z=Math.floor(z/3);return x});const [h0,y0,r0,h1,y1,r1]=t;const g=r0-y0,vis=y0-h0,total=r0-h0;checked++;if(g+vis!==total)identityViolations++;const k=h0+','+r1;if(!groups.has(k))groups.set(k,new Set());groups.get(k).add(Math.sign(g));const naive=r1-h0;if(naive!==0){nonzero++;if(naive*g<0)opposite++}}\nconst cost=(m,f)=>1+m+f;const budget=1200;const sum=(ms)=>ms.reduce((a,m)=>a+2*[0,1,2].reduce((s,f)=>s+cost(m,f),0),0);const nFull=Math.floor(budget/sum([0,1])),nSparse=Math.floor(budget/sum([0]));const pay=(lambda)=>{let net=-20,first=null,best=net,bestN=0;for(let i=0;i<500;i++){net+=2*Math.pow(lambda,i)-.2;if(net>best){best=net;bestN=i+1}if(first===null&&net>0)first=i+1}return {lambda,first,best,bestN,lifetimeGross:2/(1-lambda)}};\nreturn {checked,identityViolations,diagonalGroups:groups.size,ambiguousGroups:[...groups.values()].filter(s=>s.has(-1)&&s.has(1)).length,nonzeroNaive:nonzero,opposite,nFull,nSparse,varianceFull:4/nFull,varianceSparse:4/nSparse,economics:[pay(.95),pay(.85)]}}",
+      "output": {
+        "checked": 729,
+        "identityViolations": 0,
+        "diagonalGroups": 9,
+        "ambiguousGroups": 9,
+        "nonzeroNaive": 486,
+        "opposite": 162,
+        "nFull": 40,
+        "nSparse": 100,
+        "varianceFull": 0.1,
+        "varianceSparse": 0.04,
+        "economics": [
+          {
+            "lambda": 0.95,
+            "first": 18,
+            "best": 7.022389720516274,
+            "bestN": 45,
+            "lifetimeGross": 39.999999999999964
+          },
+          {
+            "lambda": 0.85,
+            "first": null,
+            "best": -10.831389588016687,
+            "bestN": 15,
+            "lifetimeGross": 13.333333333333332
+          }
+        ]
+      },
+      "resource": "729 exact integer grid surfaces; two 500-iteration payoff paths; closed-form allocation; no human data"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.47-ORTHA",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "fixed passive measurement and explicit extra prompts flag; assessor masked",
+      "SELECTOR": "start with six cells if only zero-extra-prompt contrast is target; expand independently randomized 12 cells for interaction; no unvalidated adaptation",
+      "OPERATOR": "low intensity natural breathing, active time- and attention-matched comparator; consented replay control",
+      "LEARNER": "estimate policy contrasts separately at each time/context; separate spontaneous deployment, cued retrieval and external feedback",
+      "GUARD": "no improvement claim from acute feedback, no imputation-as-observed, record adverse events and stop for discomfort"
+    },
+    "baseline": "ATARAXIA-12 unchanged; no user-facing feedback prescription",
+    "design": {
+      "primary": "LOCK+DECOUPLE vs active control x extra prompts x three feedback policies, 12 arms; staged six cells only if no prompt interaction is claimed",
+      "endpoints": [
+        "attention task accuracy",
+        "mind-wandering return latency",
+        "acceptance score",
+        "emotion regulation",
+        "interoceptive discrimination accuracy",
+        "positive affect",
+        "cognitive burden/time",
+        "adverse events"
+      ],
+      "followup": "independent day 7 and day 28 feedback-free endpoint cohorts or randomize prior assessment to avoid reactivity; novel daily-life context; cue randomization next round",
+      "controls": "expectancy/credibility measured separately, common arousal monitored without coaching, equal time, independent assessor, preregistration, ITT, missing data sensitivity, independent replication; no clinical superiority claim"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "m",
+        "type": "randomized_measurement_policy"
+      },
+      {
+        "id": "f",
+        "type": "randomized_feedback_policy"
+      },
+      {
+        "id": "k",
+        "type": "latent_skill"
+      },
+      {
+        "id": "a",
+        "type": "arousal_expectancy"
+      },
+      {
+        "id": "y",
+        "type": "terminal_observation"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      }
+    ],
+    "edges": [
+      {
+        "from": "f",
+        "to": "k",
+        "sign": "conditional_positive_or_null",
+        "evidence": [
+          "29330008",
+          "10975276",
+          "16428906"
+        ],
+        "conditions": "task dependent; behavioral and motor evidence only"
+      },
+      {
+        "from": "f",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis; replay may be active"
+      },
+      {
+        "from": "m",
+        "to": "a",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "randomize extra prompts; sensor fixed"
+      },
+      {
+        "from": "k",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": [
+          "38678312"
+        ],
+        "conditions": "retrieval may require cue; no automatic transfer"
+      },
+      {
+        "from": "f",
+        "to": "cost",
+        "sign": "positive_assumed",
+        "evidence": [],
+        "conditions": "synthetic cost only"
+      }
+    ]
+  },
+  "transfers": {
+    "BKM_to_ATARAXIA": "Use fixed sensing with separately randomized extra prompts and H/Y/R display to test acquisition after withdrawal; budget only for the required estimand.",
+    "ATARAXIA_to_BKM": "Can independently randomized reminder cues at delayed feedback-free evaluation distinguish spontaneously deployed skill from cue-retrievable capacity, and can heterogeneous retention/maintenance costs predict route-specific amortization without overclaiming transfer?"
+  },
+  "red_team": [
+    "replay contrast includes expectancy and predictability, not pure information",
+    "no-sensor counterfactual remains unidentified",
+    "terminal cue and prior testing may change behavior",
+    "synthetic costs, decay and unit variance not physiological estimates",
+    "uncued null not equivalence; independent sample overlap not checked"
+  ],
+  "safety": "Research design only; no risky self-experiment, forced breathing, autonomic or neurochemical manipulation, drug change; stop for discomfort, supervised research and adverse event recording.",
+  "next_frontier": "Ξ-CUE-RETRIEVAL-AMORTIZATION",
+  "open_questions": [
+    "Can independently randomized reminder cues at delayed feedback-free evaluation distinguish spontaneously deployed skill from cue-retrievable capacity, and can heterogeneous retention/maintenance costs predict route-specific amortization without overclaiming transfer?",
+    "How can common terminal measurement reactivity be independently bounded?",
+    "What are actual route-specific acquisition, maintenance, cognitive burden and context transport costs?"
+  ]
+}
