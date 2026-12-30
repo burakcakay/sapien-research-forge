@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-186",
-  "last_path": "BKM/runs/20261229T231121Z-BKM-186.json",
-  "last_commit": "6e49a64ba7739416912edb808af64d0f3c30cd23",
+  "last_run": "BKM-187",
+  "last_path": "BKM/runs/20261230T001121Z-BKM-187.json",
+  "last_commit": "f64607e7f694d2f5d71accacc4173deb9bef1524",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -810,9 +810,16 @@
     "10.1016/j.biopsycho.2026.109275",
     "10.1080/07448481.2026.2667451",
     "10.1007/s10484-025-09728-8",
-    "10.1016/j.neubiorev.2025.106126"
+    "10.1016/j.neubiorev.2025.106126",
+    "10.3390/s24051526",
+    "10.2196/81123",
+    "10.3233/SHTI251279",
+    "10.1016/j.arcmed.2006.07.009",
+    "10.1016/j.biopsycho.2020.107905",
+    "10.1088/1361-6579/adae51",
+    "10.2196/30863"
   ],
-  "next_frontier": "Ξ-AUDIT-DELAY",
+  "next_frontier": "Ξ-AUDIT-DEPENDENCE",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1913,9 +1920,16 @@
     "42070707",
     "42096451",
     "40643841",
-    "40147694"
+    "40147694",
+    "38475061",
+    "41915671",
+    "40776296",
+    "17174734",
+    "32505705",
+    "39854840",
+    "34994703"
   ],
-  "next_question": "Can an independently randomized, budgeted audit schedule bound detection delay after unannounced context-specific bias jumps, while preserving feedback-free learning estimation and avoiding selective audit missingness?",
+  "next_question": "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
   "last_delta": {
     "new_dois": 6,
     "new_pmids": 6,
@@ -1945,5 +1959,14 @@
     "change": "Paired anchor change and prospective multi-anchor audit, conditional bounds only"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
-  "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps."
+  "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
+  "open_questions": [
+    "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?"
+  ],
+  "ataraxia": {
+    "candidate": "v0.42-VIGIL-LEX",
+    "last_path": "BKM/runs/20261230T001121Z-BKM-187.json",
+    "last_run": "BKM-187",
+    "last_commit": "f64607e7f694d2f5d71accacc4173deb9bef1524"
+  }
 }
