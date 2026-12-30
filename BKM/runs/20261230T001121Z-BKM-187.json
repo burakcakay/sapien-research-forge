@@ -1,0 +1,278 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-187",
+  "scheduled_slot": "2026-12-30T00:11:21Z",
+  "parent": "BKM-186",
+  "status": "synthetic_computed",
+  "delta": {
+    "new_dois": 7,
+    "new_pmids": 7,
+    "new_primary_reports": 7,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "exact minimax balanced randomized-phase audit schedule for exogenous finite-duration jumps"
+  },
+  "sources": [
+    {
+      "author": "Braem et al.",
+      "date": "2024-02-27",
+      "doi": "10.3390/s24051526",
+      "pmid": "38475061",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38475061/",
+      "n": 77,
+      "type": "observational_human",
+      "population": "human",
+      "control": "two weeks CGM and Fitbit, no randomized control",
+      "measurement": "gap length/count; glucose, HR, steps",
+      "effect": "HR and steps gap frequency differed p<0.001; authors classify as MNAR",
+      "uncertainty": "p<0.001; missingness mechanism not definitively identified by observed data",
+      "confounder": "sync frequency; diabetes cohort; model assumptions",
+      "access": "abstract",
+      "role": "availability may depend on context"
+    },
+    {
+      "author": "Mobley et al.",
+      "date": "2026-03-31",
+      "doi": "10.2196/81123",
+      "pmid": "41915671",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41915671/",
+      "n": 299,
+      "type": "observational_human",
+      "population": "human",
+      "control": "300 recruited; 299 analyzed; 5 nights",
+      "measurement": "missing sleep nights",
+      "effect": "455/1495 nights missing; 22% first night and 47% fifth night",
+      "uncertainty": "Little p<0.001; RF AUC .70",
+      "confounder": "MAR consistent, MNAR not ruled out; no randomized comparison",
+      "access": "methods_results",
+      "role": "selective availability and time"
+    },
+    {
+      "author": "Haas and Deserno",
+      "date": "2025-08-07",
+      "doi": "10.3233/SHTI251279",
+      "pmid": "40776296",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40776296/",
+      "n": 48,
+      "type": "controlled_human_measurement",
+      "population": "human",
+      "control": "within-subject sitting/standing/walking/running",
+      "measurement": "10-second ECG windows; rated useful fraction",
+      "effect": "26.01% overall; sitting 46.68%, running 1.51%",
+      "uncertainty": "at least two raters agreed 96.61%; CI null",
+      "confounder": "shirt-specific quality criterion; motion and activity correlated",
+      "access": "abstract",
+      "role": "quality trigger cannot guarantee usable anchor"
+    },
+    {
+      "author": "Guijt et al.",
+      "date": "2007-01",
+      "doi": "10.1016/j.arcmed.2006.07.009",
+      "pmid": "17174734",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17174734/",
+      "n": 26,
+      "type": "validation_human",
+      "population": "human",
+      "control": "repeat measurements seven days apart in three contexts",
+      "measurement": "SDNN, RMSSD and respiratory rate ICC",
+      "effect": "SDNN ICC .74-.85; RMSSD .75-.98; respiration .77-.96",
+      "uncertainty": "ICC ranges; CI null",
+      "confounder": "small healthy cohort; reliability not sensitivity for abrupt jumps",
+      "access": "abstract",
+      "role": "counterevidence to universal instability"
+    },
+    {
+      "author": "Uhlig et al.",
+      "date": "2020-07",
+      "doi": "10.1016/j.biopsycho.2020.107905",
+      "pmid": "32505705",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32505705/",
+      "n": 103,
+      "type": "observational_human",
+      "population": "human",
+      "control": "five sessions across eleven months, three postures",
+      "measurement": "HRV test-retest ICC",
+      "effect": "supine .49-.64, sitting .40-.57, standing .35-.56; no systematic mean shift",
+      "uncertainty": "ICC ranges; CI null",
+      "confounder": "young cohort; biological variation and measurement error not isolated",
+      "access": "abstract",
+      "role": "mean stability masks individual variability"
+    },
+    {
+      "author": "Schumann et al.",
+      "date": "2025-02-06",
+      "doi": "10.1088/1361-6579/adae51",
+      "pmid": "39854840",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39854840/",
+      "n": 49,
+      "type": "observational_human",
+      "population": "human",
+      "control": "two ECG lab sessions within one week; same time of day",
+      "measurement": "HRV ICC and coefficient of variation",
+      "effect": "rest ICC .50-.83; CV 5%-41%; time domain generally more stable",
+      "uncertainty": "no significant stability difference between rest and deep breathing; CI null",
+      "confounder": "healthy volunteers; no sudden jump labels; breathing protocol not transferred",
+      "access": "abstract",
+      "role": "endpoint-specific reliability"
+    },
+    {
+      "author": "Haveman et al.",
+      "date": "2022-01-07",
+      "doi": "10.2196/30863",
+      "pmid": "34994703",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34994703/",
+      "n": 20,
+      "type": "validation_human",
+      "population": "human",
+      "control": "concurrent reference measurements across standardized activities",
+      "measurement": "missing HR points; MAPE; Bland-Altman",
+      "effect": "Fitbit HR 4807/13680 missing (35.14%); VitalPatch HR mean difference .1 bpm",
+      "uncertainty": "Fitbit HR limits of agreement -53.8 to 30.9 bpm with reported underestimation 11.4 bpm",
+      "confounder": "small sample and device-specific performance; activity mix",
+      "access": "abstract",
+      "role": "availability and accuracy distinct"
+    }
+  ],
+  "source_screen": {
+    "screened": 7,
+    "duplicates": [],
+    "cohort_overlap": "not verified; distinct report identifiers; not direct anchor sensitivity estimates"
+  },
+  "BKM": {
+    "measurement": "y=H(x)+epsilon; z_t=h_t+b_t+r_t+e_t; independent anchor audit a_t=b_t+xi_t only after subtraction of known anchor effect; observed alarm D_t=A_t R_t C_t where A=scheduled, R=available, C=detects jump",
+    "dynamics": "dx/dt=F(x,u,v,w;theta), u voluntary input, v external feedback (zero in transfer), w disturbance; separate bias jump b_t; no selective control inferred",
+    "assumptions": [
+      "T cyclic slots, exactly K scheduled audits, onset independent of secret random phase and schedule; L consecutive affected slots, 1<=L<=T",
+      "Each audit in affected window independently succeeds with probability s=availability times conditional detection sensitivity; or conditional lower bound s for conservative upper bound; equal per-audit cost; no audit-induced change to jump",
+      "No claim on false-alarm control; sensitivity must be calibrated for each context and endpoint; windows outside cycle not covered without continuous phase"
+    ],
+    "derivation": "Let N_L be audit count in a window, E across uniform onset=KL/T=m+r. For independent success probability s, miss=(1-s)^N_L. Convex discrete function implies mean miss >= (1-r)(1-s)^m+r(1-s)^(m+1). Maximum over onset >= mean for any randomized schedule. Balanced binary word A_i=floor((i+1)K/T)-floor(iK/T) has every cyclic L-window count m or m+1. Uniform secret phase makes onset-specific expectation equal to bound. Thus exact minimax miss for fixed K in model. For unknown but conditionally lower-bounded s, balanced schedule gives upper bound; iid equality is allowed worst case. Persistent jump delay tail for d<=T equals formula with L=d; beyond horizon requires separate assumptions. K*=min K satisfying miss<=delta; if infeasible abstain. Fixed audit cost C=K*c+pilot+maintenance; add false-alarm and missing audit cost separately. With T=12,L=5,s=.75,delta=.1, K*=5. K=4 misses .125, K=5 .05859375. Correlated common blackout with probability .25 can yield miss>=.25 even if every probe marginally succeeds .75. No increase in K cures it. Adversary knowing phase can pick minimum-count window; no phase-independent guarantee for endogenous jumps.",
+    "test": {
+      "runtime": "executed JavaScript exact integer arithmetic (powers <=4^12), floating conversion for reporting",
+      "code": "function test(){\n let masks=0,comparisons=0,violations=0,balancedViolations=0;\n const ref={};\n for(let T=2;T<=12;T++)for(let K=1;K<=T;K++){\n  const balanced=Array.from({length:T},(_,i)=>Math.floor((i+1)*K/T)-Math.floor(i*K/T));\n  const count=(a,t,L)=>{let n=0;for(let i=0;i<L;i++)n+=a[(t+i)%T];return n};\n  for(let L=1;L<=T;L++)for(let q=1;q<=3;q++){\n   const m=Math.floor(K*L/T),r=K*L-m*T,weight=n=>q**n*4**(K-n);\n   const lower=(T-r)*weight(m)+(r? r*weight(m+1):0);\n   const actual=balanced.reduce((sum,_,t)=>sum+weight(count(balanced,t,L)),0);\n   if(actual!==lower)balancedViolations++;\n   if(T===12&&L===5&&q===1)ref[K]=actual/(T*4**K);\n   for(let mask=1;mask<(1<<T);mask++){\n    let pop=0;for(let x=mask;x;x&=x-1)pop++;if(pop!==K)continue;\n    const a=Array.from({length:T},(_,i)=>(mask>>i)&1);\n    let sum=0;for(let t=0;t<T;t++)sum+=weight(count(a,t,L));\n    comparisons++;if(sum<lower)violations++;\n   }\n  }\n  masks+=Math.round(Array.from({length:K},(_,i)=>(T-i)/(i+1)).reduce((a,b)=>a*b,1));\n }\n const T=12,K=5,L=5;let uniformSum=0,uniformN=0;for(let mask=0;mask<(1<<T);mask++){let n=0,total=0;for(let i=0;i<T;i++){if((mask>>i)&1){total++;if(i<L)n++}}if(total===K){uniformSum+=4**(K-n);uniformN++}}\n return {masks,comparisons,violations,balancedViolations,ref,uniformMiss:uniformSum/(uniformN*4**K),uniformN,bernoulliMiss:(1-.75*K/T)**L,correlatedBlackoutMiss:.25}\n}",
+      "output": {
+        "masks": 8177,
+        "comparisons": 270105,
+        "violations": 0,
+        "balancedViolations": 0,
+        "ref": {
+          "1": 0.6875,
+          "2": 0.375,
+          "3": 0.203125,
+          "4": 0.125,
+          "5": 0.05859375,
+          "6": 0.0390625,
+          "7": 0.01953125,
+          "8": 0.01171875,
+          "9": 0.0068359375,
+          "10": 0.00341796875,
+          "11": 0.002197265625,
+          "12": 0.0009765625
+        },
+        "uniformMiss": 0.11369185014204546,
+        "uniformN": 792,
+        "bernoulliMiss": 0.15359020233154297,
+        "correlatedBlackoutMiss": 0.25
+      },
+      "units": "dimensionless probabilities and discrete audit slots",
+      "limitations": "chosen synthetic T,L,s; no clinical thresholds or measured cost; finite cyclic model; exact K, no context heterogeneity in base model; enumeration covers T<=12 only, derivation general"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.42-VIGIL-LEX",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "prototype": "ATARAXIA-12 unchanged",
+    "architecture": {
+      "OBSERVER": "log scheduled, attempted, available, failed and detected anchors separately; sensor/algorithm version and context",
+      "SELECTOR": "independent precommitted random phase and equal-cost audit baseline, not operator-dependent",
+      "OPERATOR": "low intensity natural breathing only; identical time and contact active comparator",
+      "LEARNER": "estimate outcome-specific change under randomized training and blinded reference audit; hold-out feedback-free follow-up",
+      "GUARD": "missed audit is unknown not negative; quarantine when anchor inconsistent; no certification if calibrated conditional sensitivity or required coverage absent"
+    },
+    "experiment": "Proposed simulation then supervised low intensity randomized factorial operator vs active attention control crossed with equal-budget fixed-phase vs concealed randomized balanced audit; separate no-feedback transfer and independent reference cohort; baseline/post/follow-up, order counterbalanced; assess expectancy, arousal, operator-specific measurement bias, missingness, adverse events. Simulate abrupt shifts and correlated failures before any study. No induced physiological jumps or human study in this run.",
+    "endpoints": [
+      "attention accuracy/RT",
+      "return from mind wandering latency",
+      "acceptance",
+      "emotion regulation",
+      "interoceptive discrimination separate from belief",
+      "positive affect",
+      "time/effort and audit burden",
+      "adverse events"
+    ],
+    "cost": "choose K only under calibrated miss threshold, compare equal precision and coverage; include pilot calibration, false alerts, missed opportunities, hardware, storage, refresh and cognitive interruption; synthetic K not a recommendation"
+  },
+  "mechanism_graph": [
+    {
+      "from": "audit_count",
+      "to": "miss_probability",
+      "sign": "-",
+      "type": "mathematical",
+      "condition": "independent positive sensitivity, fixed affected window"
+    },
+    {
+      "from": "audit_clustering",
+      "to": "mean_miss",
+      "sign": "+",
+      "type": "mathematical",
+      "condition": "fixed K; count variability in cyclic windows; convex miss"
+    },
+    {
+      "from": "activity",
+      "to": "usable_measurement",
+      "sign": "-",
+      "type": "empirical_association",
+      "condition": "specific sensors and activities",
+      "evidence": [
+        "40776296",
+        "34994703"
+      ]
+    },
+    {
+      "from": "common_blackout",
+      "to": "miss_floor",
+      "sign": "+",
+      "type": "counterexample",
+      "condition": "all audits fail jointly"
+    },
+    {
+      "from": "feedback_free_training",
+      "to": "retained_skill",
+      "sign": "?",
+      "type": "hypothesis",
+      "condition": "independent active comparator and anchor; not established"
+    }
+  ],
+  "negative": "randomizing audit time cannot fix outcome-dependent availability, correlated failures, endogenous onset or unknown anchor sensitivity; no selective biological control evidence",
+  "red_team": [
+    "known phase allows onset selection",
+    "short transient can fit between audits",
+    "false alarms unmodeled",
+    "missingness may be MAR or MNAR; no empirical s lower bound",
+    "randomized measurement itself may alter physiology; causal attribution still requires independent trial",
+    "audit floor applies to bias jumps, not safety monitoring or clinical diagnosis"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "balanced randomly phased audit schedule as minimum-budget benchmark; missing attempts recorded; GUARD abstains absent validated conditional sensitivity",
+    "ATARAXIA_to_BKM": "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?"
+  },
+  "next_frontier": "Ξ-AUDIT-DEPENDENCE",
+  "next_question": "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
+  "open_questions": [
+    "independent reference under correlated blackout",
+    "context-specific minimum audit sensitivity and false positive rate",
+    "audit-induced reactivity and feedback-free retention",
+    "previous checkpoint questions preserved"
+  ],
+  "human_experiments": 0,
+  "safety": "literature and simulation only; no physiological manipulation, no clinical advice; stop on discomfort; supervised research when needed"
+}
