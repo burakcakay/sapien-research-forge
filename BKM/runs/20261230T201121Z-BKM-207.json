@@ -1,0 +1,613 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-207",
+  "scheduled_slot": "2026-12-30T20:11:21Z",
+  "parent": "BKM-206",
+  "parent_commit": "bb1103108b1d5b43f5fc1e3fa570a850c1a489bd",
+  "status": "research_candidate_not_validated",
+  "delta": "Stopped-trajectory total variation transport certificate with policy-specific expected observation cost; exact sequential vs fixed-sample economic counterexample.",
+  "sources": [
+    {
+      "citation": "Hasani et al.",
+      "date": "2026-12-01",
+      "doi": "10.1371/journal.pone.0363440",
+      "pmid": "43118178",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43118178",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 30,
+      "control": "SMR, high-alpha, prerecorded sham",
+      "measurement": "dart score at baseline, post fatigue, 24h, one week",
+      "effect": "Both active groups higher than sham at 24h and one week after renewed fatigue; 27 complete cases",
+      "uncertainty": "group/time/interaction p<=.002; numerical between-group estimate and CI null",
+      "confounder": "small complete-case sample; repeated testing; neurophysiological persistence not established",
+      "read_level": "abstract",
+      "role": "positive behavioral transfer, not selective biological control"
+    },
+    {
+      "citation": "Wang et al.",
+      "date": "2026-12-13",
+      "doi": "10.1007/s10484-026-09820-7",
+      "pmid": "43180982",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180982",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 36,
+      "control": "positive versus negative comparative feedback versus no training",
+      "measurement": "putting performance, self-efficacy, 8-13 Hz EEG power, trials to criterion",
+      "effect": "Positive comparative feedback improved performance and reduced trials versus negative feedback; EEG change did not differ between feedback groups",
+      "uncertainty": "numerical effect and CI null",
+      "confounder": "no sham-matched no-training comparator; expectancy; single session",
+      "read_level": "abstract",
+      "role": "counter to neural mediation inference; acquisition cost"
+    },
+    {
+      "citation": "Frederick et al.",
+      "date": "2016-09-20",
+      "doi": "10.1016/j.concog.2016.09.009",
+      "pmid": "27662584",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27662584",
+      "type": "controlled_human",
+      "population": "human",
+      "n": null,
+      "control": "control-first versus discrimination-first versus combined",
+      "measurement": "Pz alpha 8-12 Hz control/discrimination training",
+      "effect": "Control-first improved discrimination; reverse transfer not shown; combined training not better",
+      "uncertainty": "numeric effect and CI null",
+      "confounder": "sample size and assignment method not extracted; laboratory transfer",
+      "read_level": "abstract",
+      "role": "asymmetric transfer; counter to awareness implying control"
+    },
+    {
+      "citation": "Germaine et al.",
+      "date": "2026-02-11",
+      "doi": "10.1016/j.compbiomed.2026.111547",
+      "pmid": "41678954",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41678954",
+      "type": "external_validation_human",
+      "population": "human",
+      "n": null,
+      "control": "reciprocal Australia/Ireland model exchange",
+      "measurement": "AUROC, calibration slope, prevalence",
+      "effect": "AUC 0.93 to 0.77 and 0.82 to 0.69; prevalence 21.1% vs 11.7%; slopes 1.278 and .55",
+      "uncertainty": "CI null",
+      "confounder": "observational clinical prediction; covariate/label/process shifts not isolated",
+      "read_level": "abstract",
+      "role": "methodological analogy only; transport counterevidence"
+    },
+    {
+      "citation": "Dang et al.",
+      "date": "2026-11-05",
+      "doi": "10.1080/00221309.2026.2754782",
+      "pmid": "42985964",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42985964",
+      "type": "controlled_human",
+      "population": "human",
+      "n": 108,
+      "control": "focused attention, open monitoring, control, baseline groups",
+      "measurement": "prospective memory by stimulus overlap",
+      "effect": "FA benefit reported in low-overlap task, OM in high-overlap and dual-stimulus tasks",
+      "uncertainty": "effect magnitude and CI null",
+      "confounder": "randomization and long-term retention not established from abstract",
+      "read_level": "abstract",
+      "role": "operator by context hypothesis"
+    }
+  ],
+  "source_screen": {
+    "screened": 9,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "duplicates": [
+      {
+        "doi": "10.1177/15500594251393583",
+        "pmid": "41342774"
+      },
+      {
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "pmid": "42833463"
+      },
+      {
+        "doi": "10.1162/IMAG.a.1258",
+        "pmid": "42232075"
+      },
+      {
+        "doi": "10.2196/98056",
+        "pmid": "42456167"
+      }
+    ],
+    "historical_participant_overlap": "unverified",
+    "prior_evidence_used": [
+      {
+        "citation": "Yu and Potts",
+        "doi": "10.1177/15500594251393583",
+        "effect": "Acceptance increased; no corresponding ERN or PES change; practice effects in both groups"
+      },
+      {
+        "citation": "McDermott et al.",
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "effect": "early target engagement d=.66,.62; no group advantage at transfer or on emotional cognitive control"
+      },
+      {
+        "citation": "Maaz et al.",
+        "doi": "10.1162/IMAG.a.1258",
+        "effect": "alpha increased regardless of target direction or feedback authenticity"
+      },
+      {
+        "citation": "Wu et al.",
+        "doi": "10.2196/98056",
+        "effect": "no engagement or duration advantage for routine-embedded; formal lower anxiety at posttest p=.04; 3 month follow-up 124/515 active"
+      }
+    ]
+  },
+  "BKM": {
+    "fact": "Published evidence differentiates behavioral retention, target engagement, discrimination and physiological control; these are not interchangeable.",
+    "model": {
+      "state": "x=(physiology,skill,arousal,measurement_context); z persistent latent context; x continuous, z categorical",
+      "observation": "y=H(x)+epsilon; Z_t in {0,1} is discretized research signal, not truth",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary behavioral input, v feedback, w disturbances; model not fitted",
+      "decision": "a in {route A, route B, abstain}; tau<=H stopping time; G_z=R[z,a]*lambda[a]^tau-c*tau; GUARD hard precondition"
+    },
+    "derivation": {
+      "type": "analytic_application_of_coupling_and_bounded_expectation",
+      "assumptions": [
+        "same persistent context and mixture in source and target; fixed causal policy; source and target transition kernels conditioned on common history differ by at most d_z in TV",
+        "same bounded conditional net utility G_z across domains; deterministic policy or common randomized seed; H finite",
+        "all modeled actions independently safety-certified; no money substitutes for safety"
+      ],
+      "formula": "For fixed policy pi, with T_z=E_source[tau|z], B_z=max G_z-min G_z over reachable histories: |V_target(pi)-V_source(pi)| <= sum_z prior_z B_z min(1,1-(1-d_z)^H,d_z*T_z). For two frozen policies subtract both penalties for a sufficient lower bound on their target value difference.",
+      "proof": "Maximal coupling at each shared history gives mismatch probability <=d_z. Probability of first mismatch by H <=1-(1-d_z)^H; union bound weighted by source probability of reaching each step gives <=d_z sum_t P_source(tau>=t)=d_z E_source[tau]. On no mismatch through stopping, outputs and net utility equal. On mismatch difference bounded by B_z. Average conditional bounds; triangle inequality for paired comparison. For Bernoulli signal, separation target >=max(0,abs(p1-p0)-d0-d1). Not a new probability theorem.",
+      "falsification": "A target held-out conditional discrepancy exceeding declared d, violation of same-payoff/retention assumption, or policy-level target value outside simultaneous confidence envelope invalidates certificate. Test with independently defined context labels, subject-level validation, frozen policies, and first terminal probe."
+    },
+    "execution": {
+      "language": "JavaScript",
+      "code": "function run(){\n const H=8,c=.12,ret=[.96,.99,1],R=[[-2,5,0],[8,1,0]],P=[.2,.8],prior=[.5,.5];\n const reward=(z,a,t)=>R[z][a]*ret[a]**t;\n const post=(t,k)=>{let a=P[0]**k*(1-P[0])**(t-k),b=P[1]**k*(1-P[1])**(t-k);return b/(a+b)};\n const make=(fixed)=>{const memo={};function f(t,k){let key=t+\",\"+k;if(memo[key])return memo[key];let q=post(t,k),s=[0,1,2].map(a=>(1-q)*reward(0,a,t)+q*reward(1,a,t)),a=s.indexOf(Math.max(...s)),v=s[a];if(t<H&&(fixed===null||t<fixed)){let p=(1-q)*P[0]+q*P[1],w=-c+p*f(t+1,k+1).v+(1-p)*f(t+1,k).v;if(fixed!==null||w>v+1e-12){a=3;v=w}}return memo[key]={a,v}} f(0,0);return memo};\n const ev=(m,z,p)=>{function g(t,k){const a=m[t+\",\"+k].a;if(a!==3){let v=reward(z,a,t)-t*c;return {v,n:t,lo:v,hi:v}}let x=g(t+1,k),y=g(t+1,k+1);return {v:(1-p)*x.v+p*y.v,n:(1-p)*x.n+p*y.n,lo:Math.min(x.lo,y.lo),hi:Math.max(x.hi,y.hi)}}return g(0,0)};\n const policies=[make(null),...Array.from({length:H+1},(_,i)=>make(i))];\n const evalp=(m,p)=>[ev(m,0,p[0]),ev(m,1,p[1])];const avg=(a,key)=>.5*(a[0][key]+a[1][key]);\n const src=policies.map(m=>evalp(m,P)); const fixedBest=1+src.slice(1).map(a=>avg(a,\"v\")).indexOf(Math.max(...src.slice(1).map(a=>avg(a,\"v\"))));\n let checks=0,viol=0,pairChecks=0,pairViol=0,rows=[];\n const loss=(a,d)=>.5*a.reduce((s,x,z)=>s+(x.hi-x.lo)*Math.min(1,1-(1-d[z])**H,d[z]*x.n),0);\n for(let i=0;i<=30;i++)for(let j=0;j<=30;j++){let p=[i/30,j/30],d=p.map((v,z)=>Math.abs(v-P[z]));let a=policies.map(m=>evalp(m,p));for(let h=0;h<policies.length;h++){checks++;if(Math.abs(avg(a[h],\"v\")-avg(src[h],\"v\"))>loss(src[h],d)+1e-10)viol++}pairChecks++;if(avg(a[0],\"v\")-avg(a[fixedBest],\"v\")<avg(src[0],\"v\")-avg(src[fixedBest],\"v\")-loss(src[0],d)-loss(src[fixedBest],d)-1e-10)pairViol++}\n for(let d of [0,.01,.02,.05,.1,.2,.3]){let a=evalp(policies[0],[P[0]+d,P[1]-d]),b=evalp(policies[fixedBest],[P[0]+d,P[1]-d]);rows.push({d,adaptive:avg(a,\"v\"),fixed:avg(b,\"v\"),cert_vs_no_research:avg(src[0],\"v\")-3-loss(src[0],[d,d]),cert_vs_fixed:avg(src[0],\"v\")-avg(src[fixedBest],\"v\")-loss(src[0],[d,d])-loss(src[fixedBest],[d,d])})}\n return {H,c,ret,R,P,prior,checks,viol,pairChecks,pairViol,adaptive:{value:avg(src[0],\"v\"),n:avg(src[0],\"n\"),conditional:src[0]},fixedBest:{n:fixedBest-1,value:avg(src[fixedBest],\"v\"),conditional:src[fixedBest]},fixedValues:src.slice(1).map(a=>avg(a,\"v\")),rows,policy:policies[0]};\n}\nconsole.log(JSON.stringify(run()));",
+      "output": {
+        "H": 8,
+        "c": 0.12,
+        "ret": [
+          0.96,
+          0.99,
+          1
+        ],
+        "R": [
+          [
+            -2,
+            5,
+            0
+          ],
+          [
+            8,
+            1,
+            0
+          ]
+        ],
+        "P": [
+          0.2,
+          0.8
+        ],
+        "prior": [
+          0.5,
+          0.5
+        ],
+        "checks": 9610,
+        "viol": 0,
+        "pairChecks": 961,
+        "pairViol": 0,
+        "adaptive": {
+          "value": 5.243949537967705,
+          "n": 2.877568,
+          "conditional": [
+            {
+              "v": 4.093601042742336,
+              "n": 2.877568000000001,
+              "lo": -2.3428949562163197,
+              "hi": 4.6605
+            },
+            {
+              "v": 6.394298033193074,
+              "n": 2.8775679999999997,
+              "lo": 0.09206534790698995,
+              "hi": 7.1328
+            }
+          ]
+        },
+        "fixedBest": {
+          "n": 3,
+          "value": 4.942806587999999,
+          "conditional": [
+            {
+              "v": 3.802914432,
+              "n": 3.0000000000000004,
+              "lo": -2.129472,
+              "hi": 4.491495
+            },
+            {
+              "v": 6.082698743999998,
+              "n": 3,
+              "lo": 0.610299,
+              "hi": 6.7178879999999985
+            }
+          ]
+        },
+        "fixedValues": [
+          3,
+          4.839,
+          4.61109,
+          4.942806587999999,
+          4.703043957,
+          4.692671294544624,
+          4.448487619444477,
+          4.3085143847287,
+          4.064469792502972
+        ],
+        "rows": [
+          {
+            "d": 0,
+            "adaptive": 5.243949537967705,
+            "fixed": 4.942806587999999,
+            "cert_vs_no_research": 2.243949537967705,
+            "cert_vs_fixed": 0.30114294996770585
+          },
+          {
+            "d": 0.01,
+            "adaptive": 5.182946631078678,
+            "fixed": 4.880576677715999,
+            "cert_vs_no_research": 2.0418848482240874,
+            "cert_vs_fixed": -0.09185007977591148
+          },
+          {
+            "d": 0.02,
+            "adaptive": 5.118827619395519,
+            "fixed": 4.816131998687999,
+            "cert_vs_no_research": 1.83982015848047,
+            "cert_vs_fixed": -0.4848431095195288
+          },
+          {
+            "d": 0.05,
+            "adaptive": 4.907753330735609,
+            "fixed": 4.610273062499999,
+            "cert_vs_no_research": 1.233626089249618,
+            "cert_vs_fixed": -1.663822198750381
+          },
+          {
+            "d": 0.1,
+            "adaptive": 4.495063132576533,
+            "fixed": 4.230007452,
+            "cert_vs_no_research": 0.22330264053153126,
+            "cert_vs_fixed": -3.6287873474684678
+          },
+          {
+            "d": 0.2,
+            "adaptive": 3.474947610358993,
+            "fixed": 3.364465644,
+            "cert_vs_no_research": -1.7973442569046423,
+            "cert_vs_fixed": -7.558717644904641
+          },
+          {
+            "d": 0.3,
+            "adaptive": 2.308956732208528,
+            "fixed": 2.4225524999999997,
+            "cert_vs_no_research": -3.817991154340815,
+            "cert_vs_fixed": -11.488647942340812
+          }
+        ],
+        "policy": {
+          "8,8": {
+            "a": 0,
+            "v": 5.771006558236081
+          },
+          "8,7": {
+            "a": 0,
+            "v": 5.769355856720597
+          },
+          "7,7": {
+            "a": 0,
+            "v": 6.01112120571477
+          },
+          "8,6": {
+            "a": 0,
+            "v": 5.743046998447172
+          },
+          "7,6": {
+            "a": 0,
+            "v": 6.004248629956907
+          },
+          "6,6": {
+            "a": 0,
+            "v": 6.26015175425412
+          },
+          "8,5": {
+            "a": 0,
+            "v": 5.346769820703706
+          },
+          "7,5": {
+            "a": 0,
+            "v": 5.895972520540947
+          },
+          "6,5": {
+            "a": 0,
+            "v": 6.231604816023407
+          },
+          "5,5": {
+            "a": 0,
+            "v": 6.515026725213657
+          },
+          "8,4": {
+            "a": 1,
+            "v": 2.768234083283761
+          },
+          "7,4": {
+            "a": 0,
+            "v": 4.508684868648958
+          },
+          "6,4": {
+            "a": 0,
+            "v": 5.801616558923293
+          },
+          "5,4": {
+            "a": 0,
+            "v": 6.397539627323075
+          },
+          "4,4": {
+            "a": 0,
+            "v": 6.7617239757198435
+          },
+          "8,3": {
+            "a": 1,
+            "v": 4.396607073450679
+          },
+          "7,3": {
+            "a": 1,
+            "v": 3.914674461209358
+          },
+          "6,3": {
+            "a": 3,
+            "v": 4.091679664929158
+          },
+          "5,3": {
+            "a": 3,
+            "v": 5.134436752845169
+          },
+          "4,3": {
+            "a": 0,
+            "v": 6.295156856470587
+          },
+          "3,3": {
+            "a": 0,
+            "v": 6.941774769230768
+          },
+          "8,2": {
+            "a": 1,
+            "v": 4.599361687012317
+          },
+          "7,2": {
+            "a": 1,
+            "v": 4.602968871971442
+          },
+          "6,2": {
+            "a": 1,
+            "v": 4.485876005969471
+          },
+          "5,2": {
+            "a": 3,
+            "v": 4.239733176836571
+          },
+          "4,2": {
+            "a": 3,
+            "v": 4.56708496484087
+          },
+          "3,2": {
+            "a": 3,
+            "v": 5.6221738511490775
+          },
+          "2,2": {
+            "a": 0,
+            "v": 6.830682352941176
+          },
+          "8,1": {
+            "a": 1,
+            "v": 4.612822574219729
+          },
+          "7,1": {
+            "a": 1,
+            "v": 4.656689411347995
+          },
+          "6,1": {
+            "a": 1,
+            "v": 4.6927473594656846
+          },
+          "5,1": {
+            "a": 1,
+            "v": 4.696427784890768
+          },
+          "4,1": {
+            "a": 1,
+            "v": 4.576957459411765
+          },
+          "3,1": {
+            "a": 3,
+            "v": 4.453798261149078
+          },
+          "2,1": {
+            "a": 3,
+            "v": 4.917986056149077
+          },
+          "1,1": {
+            "a": 3,
+            "v": 6.098619537967705
+          },
+          "8,0": {
+            "a": 1,
+            "v": 4.613667153132357
+          },
+          "7,0": {
+            "a": 1,
+            "v": 4.660099198406378
+          },
+          "6,0": {
+            "a": 1,
+            "v": 4.706481557208172
+          },
+          "5,0": {
+            "a": 1,
+            "v": 4.751239068817463
+          },
+          "4,0": {
+            "a": 1,
+            "v": 4.788029139338521
+          },
+          "3,0": {
+            "a": 1,
+            "v": 4.7917842923076925
+          },
+          "2,0": {
+            "a": 1,
+            "v": 4.669888235294117
+          },
+          "1,0": {
+            "a": 3,
+            "v": 4.6292795379677045
+          },
+          "0,0": {
+            "a": 3,
+            "v": 5.243949537967705
+          }
+        }
+      }
+    },
+    "economics": {
+      "method": "route-specific synthetic net lifetime value discounted with research delay; explicit observation cost; no extra safety monitoring monetized",
+      "result": "Source adaptive 5.24395 vs best fixed n=3 4.94281, E tau=2.877568; 1 percentage point uncertainty destroys sufficient superiority certificate though exact symmetric shift remains positive. At d=.3 equal signal likelihoods and both research policies lose against baseline 3."
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.62-TRANSITUS",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate measurement/operational reference; context labels defined before outcome",
+      "SELECTOR": "choose frozen research stopping policy only when target value lower bound beats baseline; comparison with fixed policy separate",
+      "OPERATOR": "low-intensity natural breathing only; no forced change",
+      "LEARNER": "separate cue retrieval, task transfer, physiological retention and context drift; independently estimate kernels and costs",
+      "GUARD": "mandatory safety ascertainment regardless of stop, abstain if uncertain; no clinical deployment"
+    },
+    "experiment": {
+      "status": "design only",
+      "arms": "factorial LOCK vs SCAN/open-monitoring-like component vs time/expectancy-matched active control; fixed versus frozen adaptive optional research assessment, with identical mandatory safety assessment; independent randomization to source and new everyday-task context; separate 7/28-day first-probe cohorts",
+      "outcomes": [
+        "attention task accuracy/RT",
+        "return from mind wandering: latency and frequency",
+        "acceptance validated self-report",
+        "emotion regulation behavior and affect",
+        "interoceptive discrimination and confidence calibration, not heartbeat-count alone",
+        "positive affect separately",
+        "cognitive cost minutes/task effort",
+        "adverse events and functional impairment"
+      ],
+      "covariates": "baseline context, arousal, expectation, sensor/reference error, missingness, prior testing, task order; blinded assessor and independently replicated locked analysis",
+      "gate": "No operator removed. Test operator-by-context contrast, fixed-vs-adaptive optional-measurement burden and prespecified margins; independent target validation, no stopping based solely on unblinded outcomes; safety stop immediate."
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "context",
+      "signal_likelihood",
+      "measurement",
+      "skill",
+      "retention",
+      "optional_research",
+      "decision_value",
+      "expectancy",
+      "reported_acceptance",
+      "physiological_control",
+      "behavioral_transfer",
+      "guard"
+    ],
+    "edges": [
+      {
+        "from": "context",
+        "to": "signal_likelihood",
+        "sign": "conditional",
+        "evidence": [
+          "10.1016/j.compbiomed.2026.111547"
+        ],
+        "condition": "external model validation analogy, not biological kernel proof"
+      },
+      {
+        "from": "signal_likelihood",
+        "to": "decision_value",
+        "sign": "conditional positive",
+        "evidence": "analytic coupling and synthetic calculation",
+        "condition": "separation must be decision-relevant and independently transportable"
+      },
+      {
+        "from": "optional_research",
+        "to": "decision_value",
+        "sign": "mixed",
+        "evidence": "synthetic exact DP",
+        "condition": "information versus delay/cost; no safety measurement removed"
+      },
+      {
+        "from": "expectancy",
+        "to": "behavioral_transfer",
+        "sign": "unknown/conditional",
+        "evidence": [
+          "10.1007/s10484-026-09820-7"
+        ],
+        "condition": "comparative feedback intervention confounds pathway"
+      },
+      {
+        "from": "skill",
+        "to": "behavioral_transfer",
+        "sign": "conditional positive",
+        "evidence": [
+          "10.1371/journal.pone.0363440",
+          "10.1016/j.concog.2016.09.009"
+        ],
+        "condition": "specific tasks; direction matters"
+      },
+      {
+        "from": "reported_acceptance",
+        "to": "physiological_control",
+        "sign": "unestablished",
+        "evidence": [
+          "10.1177/15500594251393583",
+          "10.1016/j.neuroimage.2026.122269"
+        ],
+        "condition": "distinct endpoints; no causal link"
+      }
+    ]
+  },
+  "negative_null": [
+    "No new verified biological control pathway.",
+    "Same likelihoods imply no decision information even if classifier worked in source.",
+    "Adaptive source superiority not robustly certified by a 1-point kernel uncertainty in this example.",
+    "Behavioral persistence not evidence of retained neural control."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Policy-specific transport bound and research stopping gate; independently test context shift and measure optional assessment burden.",
+    "ATARAXIA_to_BKM": "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?"
+  },
+  "red_team": [
+    "Transport bounds require independently justified conditional kernel TV bounds, not merely marginal AUC or average agreement; no assumed empirical bound.",
+    "Persistent latent context, unchanged prior/payoffs and source-derived fixed policy; target shift in prior, utility, hazards or retention needs separate bounds; unobserved histories cannot be certified by the grid.",
+    "The simulated stopping policy optimizes source Bayesian expected value, not minimax target value; certificate is sufficient and conservative, failure is not proof of inferiority.",
+    "Retention factors, acquisition/use net payoffs, costs and horizon are synthetic. No physiological or clinical estimate. Mandatory safety monitoring is never reduced by economic objective.",
+    "Abstract-level sources; DOI/PMID uniqueness is not proof of historical sample independence; no new human trial or participant-level reanalysis.",
+    "No new evidence for selective/bidirectional physiology, feedback-free durable biological modulation, clinical superiority or neurochemical access."
+  ],
+  "safety": "Literature, math and synthetic research design only. No risky self-experiment, drug manipulation, breath manipulation, thermal stress, rhythm manipulation. Natural breathing low intensity only, stop on discomfort, expert oversight when needed; not a clinical substitute.",
+  "next_frontier": "Ξ-PAIRED-REGRET-TRANSPORT",
+  "open_questions": [
+    "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
+    "Empirical conditional drift, actual route-specific costs, physiological selectivity, bidirectionality, valid independent reference, feedback-free retention and safe daily transfer remain unknown."
+  ]
+}
