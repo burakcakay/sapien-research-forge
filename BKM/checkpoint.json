@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-208",
-  "last_path": "BKM/runs/20261230T211121Z-BKM-208.json",
-  "last_commit": "64f1490f98b095b9dc58339fe6deccc55dd34fb3",
+  "last_run": "BKM-209",
+  "last_path": "BKM/runs/20261230T221121Z-BKM-209.json",
+  "last_commit": "313572056844767adb196d51fa7b164a4ff10db2",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -953,7 +953,7 @@
     "10.3389/fpsyg.2025.1629282",
     "10.1016/j.actpsy.2023.104006",
     "10.1007/s12671-026-02781-2",
-    "10.1097/EDE.0000000000001863",
+    "10.1097/ede.0000000000001863",
     "10.1111/psyp.13873",
     "10.1093/braincomms/fcad101",
     "10.1016/j.neulet.2010.05.026",
@@ -962,9 +962,15 @@
     "10.1016/j.humov.2026.103533",
     "10.1080/00222895.2026.2724877",
     "10.2196/92098",
-    "10.1080/09658211.2014.921713"
+    "10.1080/09658211.2014.921713",
+    "10.1186/s40359-026-04631-1",
+    "10.1016/j.explore.2024.103022",
+    "10.1093/abm/kaaf025",
+    "10.1037/ccp0000857",
+    "10.1186/s40814-021-00807-1",
+    "10.1016/j.humov.2025.103442"
   ],
-  "next_frontier": "Ξ-DIFFERENTIAL-ANCHOR-ALLOCATION",
+  "next_frontier": "Ξ-CORRELATED-ANCHOR-IDENTIFIABILITY",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2215,10 +2221,16 @@
     "42691817",
     "42758562",
     "43159712",
-    "24885307"
+    "24885307",
+    "42057149",
+    "38981179",
+    "40257119",
+    "39347788",
+    "33762016",
+    "41353792"
   ],
-  "next_question": "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
-  "last_delta": "Paired contrast oscillation transport certificate, exact finite TV-ball adversary, and differential retention amortization.",
+  "next_question": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
+  "last_delta": "Decision-direction anchor allocation with bounded systematic bias, exact finite integer allocation, and differential-retention amortization.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2231,15 +2243,15 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.63-COMMUNIS",
+    "candidate": "v0.64-ANCORA",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T211121Z-BKM-208.json",
-    "next_question": "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
-    "last_run": "BKM-208",
+    "last_path": "BKM/runs/20261230T221121Z-BKM-209.json",
+    "next_question": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
+    "last_run": "BKM-209",
     "superiority_established": false,
-    "change": "Paired contrast oscillation transport certificate, exact finite TV-ball adversary, and differential retention amortization.",
-    "last_commit": "64f1490f98b095b9dc58339fe6deccc55dd34fb3",
-    "next_frontier": "Ξ-DIFFERENTIAL-ANCHOR-ALLOCATION"
+    "change": "Decision-direction anchor allocation with bounded systematic bias, exact finite integer allocation, and differential-retention amortization.",
+    "last_commit": "313572056844767adb196d51fa7b164a4ff10db2",
+    "next_frontier": "Ξ-CORRELATED-ANCHOR-IDENTIFIABILITY"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2283,7 +2295,8 @@
     "Can independently validated context-specific likelihood separation be transported to a later deployment population, and can sequential stopping based on a guaranteed decision-value lower bound beat fixed sample sizes under time-varying retention and mandatory safety gates?",
     "Actual route-specific costs, selectivity, bidirectionality, independent truth, feedback-free retention and generalization remain unestablished.",
     "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
-    "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?"
+    "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
+    "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -3771,6 +3784,187 @@
       "All economic values, TV budgets, decay rates and differential-error reserve synthetic. No calibrated physiological bounds; safety is a hard separate gate.",
       "DOI/PMID uniqueness does not establish independent historical participants; secondary analyses and reviews are not independent new cohorts. No raw human data analysis or new experiment.",
       "No evidence here of selective/bidirectional physiological control, feedback-free durable biological modulation, neurochemical access or clinical superiority."
+    ]
+  },
+  "bkm209_open_question": {
+    "question": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
+    "output": {
+      "checks": 156,
+      "viol": 0,
+      "gridChecks": 1756,
+      "gridViol": 0,
+      "cornerChecks": 14048,
+      "cornerViol": 0,
+      "rows": [
+        {
+          "B": 10,
+          "unbiased": {
+            "n": [
+              5,
+              5,
+              0
+            ],
+            "t": 0,
+            "R": 0.2479225685572009
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              5
+            ],
+            "t": 1,
+            "R": 0.3136418943426615
+          },
+          "split": 0.3679225685572009,
+          "direct": 0.3136418943426615
+        },
+        {
+          "B": 20,
+          "unbiased": {
+            "n": [
+              10,
+              10,
+              0
+            ],
+            "t": 0,
+            "R": 0.17530772943598352
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              10
+            ],
+            "t": 1,
+            "R": 0.22470724254202512
+          },
+          "split": 0.2953077294359835,
+          "direct": 0.22470724254202512
+        },
+        {
+          "B": 30,
+          "unbiased": {
+            "n": [
+              15,
+              15,
+              0
+            ],
+            "t": 0,
+            "R": 0.1431381616946834
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              15
+            ],
+            "t": 1,
+            "R": 0.18530772943598353
+          },
+          "split": 0.2631381616946834,
+          "direct": 0.18530772943598353
+        },
+        {
+          "B": 40,
+          "unbiased": {
+            "n": [
+              20,
+              20,
+              0
+            ],
+            "t": 0,
+            "R": 0.12396128427860045
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              20
+            ],
+            "t": 1,
+            "R": 0.16182094717133075
+          },
+          "split": 0.24396128427860045,
+          "direct": 0.16182094717133075
+        },
+        {
+          "B": 80,
+          "unbiased": {
+            "n": [
+              40,
+              40,
+              0
+            ],
+            "t": 0,
+            "R": 0.08765386471799176
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              40
+            ],
+            "t": 1,
+            "R": 0.11735362127101255
+          },
+          "split": 0.20765386471799174,
+          "direct": 0.11735362127101255
+        },
+        {
+          "B": 160,
+          "unbiased": {
+            "n": [
+              80,
+              80,
+              0
+            ],
+            "t": 0,
+            "R": 0.06198064213930023
+          },
+          "robust": {
+            "n": [
+              0,
+              0,
+              80
+            ],
+            "t": 1,
+            "R": 0.08591047358566536
+          },
+          "split": 0.1819806421393002,
+          "direct": 0.08591047358566536
+        }
+      ],
+      "first": 32,
+      "firstSplit": 172,
+      "econ": [
+        {
+          "rho": 0.95,
+          "b": 40,
+          "R": 0.16182094717133075,
+          "g": 0.18817905282866923,
+          "K": 1.8,
+          "net": -0.4301079330820499,
+          "first": null
+        },
+        {
+          "rho": 0.85,
+          "b": 40,
+          "R": 0.16182094717133075,
+          "g": 0.18817905282866923,
+          "K": 1.8,
+          "net": -1.0839191086793416,
+          "first": null
+        }
+      ]
+    },
+    "limits": [
+      "Gaussian known variance, independent participant-level anchor samples, fixed preregistered design, valid linear calibration and deterministic bias bounds assumed; real biological calibration absent.",
+      "Anchor estimates of gain and retention must be in common prespecified utility units and independent of treatment-induced measurement effects; direct anchor is operational policy contrast, not individual or mechanistic truth.",
+      "Unobserved strata require explicit external bounds or HOLD; no transport proof by proxy accuracy. Correlated repeated observations and adaptive allocation require separate valid inference.",
+      "All costs, biases, decay, margins and sample sizes synthetic, not clinical study planning estimates. Safety is a separate hard gate.",
+      "Historical DOI/PMID uniqueness does not prove independent cohorts; Goldberg secondary analysis and reviews not counted as new primary cohorts. No raw human data or new human experiment.",
+      "No proof of selective/bidirectional biological control, durable biological modulation, neurotransmitter control or clinical superiority."
     ]
   }
 }
