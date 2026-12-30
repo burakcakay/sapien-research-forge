@@ -1,0 +1,477 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-203",
+  "scheduled_slot": "2026-12-30T16:11:21Z",
+  "parent": "BKM-202",
+  "parent_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "PONS-RARUS: stratified finite-cohort conditional reference error envelopes, exact random audit inversion, rare-event impossibility floor, and discrete HOLD/re-entry planning under independently valid context gates.",
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Mannhart et al.",
+      "date": "2023-01-18",
+      "doi": "10.1016/j.jacep.2022.09.011",
+      "pmid": "36858690",
+      "type": "validation_human",
+      "species": "human",
+      "n": 201,
+      "control": "paired 5 devices versus physician-read 12-lead ECG",
+      "measurement": "AF sensitivity/specificity %, inconclusive %",
+      "effect": "sensitivity 58–85%; specificity 69–79%; inconclusive 17–26%; manual review resolved 955/969 inconclusive tracings",
+      "uncertainty": "p<.01 for inconclusive rate comparison; CI null",
+      "confounders": "tertiary referral sample, AF prevalence 31%, device-specific",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36858690/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S2",
+      "citation": "Turnbull et al.",
+      "date": "2026-06-26",
+      "doi": "10.1016/j.hlc.2026.02.016",
+      "pmid": "42350250",
+      "type": "validation_human",
+      "species": "human",
+      "n": 32,
+      "control": "paired watch readings against intracardiac electrograms and 12-lead ECG during supervised electrophysiology",
+      "measurement": "HR within ±10% of reference, %",
+      "effect": "322 rhythms; sinus rhythm accuracy 100% vs 87%, VT 41% vs 16%; neither watch detected HR changes during VF or asystole",
+      "uncertainty": "p=.007 for VT comparison; CI null",
+      "confounders": "clinical induced rhythms; clustered observations; no self-experiment or consumer safety inference",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42350250/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S3",
+      "citation": "Lubitz et al.",
+      "date": "2022-09-23",
+      "doi": "10.1161/circulationaha.122.060291",
+      "pmid": "36148649",
+      "type": "prospective_human",
+      "species": "human",
+      "n": 455699,
+      "control": "ECG patch offered after irregular rhythm notification",
+      "measurement": "concurrent PPV %",
+      "effect": "4728 initial alerts; 1057 analyzable follow-up patches; 221/225 concurrent alert-positive ECG matches, PPV 98.2%",
+      "uncertainty": "95% CI 95.5–99.5%",
+      "confounders": "notification-selected verification, attrition, not population sensitivity",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36148649/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S4",
+      "citation": "Wasserlauf et al.",
+      "date": "2019-06",
+      "doi": "10.1161/circep.118.006834",
+      "pmid": "31113234",
+      "type": "validation_human",
+      "species": "human",
+      "n": 24,
+      "control": "simultaneous implantable cardiac monitor in known paroxysmal AF",
+      "measurement": "episode and participant sensitivity %, PPV %",
+      "effect": "80/82 episodes ≥1h detected while worn; participant sensitivity 83.3%; PPV 39.9%",
+      "uncertainty": "CI null",
+      "confounders": "selected patients, wear gaps, episode clustering; counterevidence to universal low sensitivity",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31113234/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S5",
+      "citation": "Beloborodova et al.",
+      "date": "2026-06-12",
+      "doi": "10.2196/90602",
+      "pmid": "42284591",
+      "type": "secondary_analysis_randomized_trials_human",
+      "species": "human",
+      "n": 909,
+      "control": "two trial datasets; study 2 compared actual meditation completers with noncompleters",
+      "measurement": "self-reported adverse experiences and functional impairment %",
+      "effect": "88/315 and 40/396 reported adverse experiences; functional impairment 21/315 and 12/396; no significant difference by actual guided meditation completion in study 2",
+      "uncertainty": "CI null",
+      "confounders": "594 recruited in study 2, 396 outcome denominator; exposure not randomized in this contrast, baseline distress, incomplete follow-up; null not equivalence",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42284591/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S6",
+      "citation": "Katki et al.",
+      "date": "2011-12-04",
+      "doi": "10.1002/sim.4422",
+      "pmid": "22139832",
+      "type": "statistical_methods",
+      "species": null,
+      "n": null,
+      "control": "stratified two-phase subsampling vs naive estimators",
+      "measurement": "diagnostic accuracy/agreement estimation",
+      "effect": "inverse-probability-weighted estimation illustrated in three examples and simulation",
+      "uncertainty": null,
+      "confounders": "valid sampling fractions and reference assumptions required; not new theorem",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22139832/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S7",
+      "citation": "Kohn",
+      "date": "2022-02-03",
+      "doi": "10.1016/j.jclinepi.2022.01.022",
+      "pmid": "35124189",
+      "type": "statistical_methods",
+      "species": null,
+      "n": null,
+      "control": "test-result-based sampling versus full verification",
+      "measurement": "verification bias",
+      "effect": "random sample of index-negative cases plus positive verification can estimate accuracy when sampling fractions accounted for",
+      "uncertainty": null,
+      "confounders": "reference validity and response needed",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35124189/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S8",
+      "citation": "Doggart et al.",
+      "date": "2025-11-07",
+      "doi": "10.1016/j.hrthm.2025.11.003",
+      "pmid": "41207649",
+      "type": "prospective_validation_human",
+      "species": "human",
+      "n": 296,
+      "control": "same ECG recordings analyzed under exclude-inconclusive, count-as-error, and up-to-three-attempt frameworks",
+      "measurement": "sensitivity/specificity %",
+      "effect": "native algorithm: naive 96.1/97.9, pragmatic 78.1/81.0, up-to-three-attempt 92.2/91.0",
+      "uncertainty": "CI null",
+      "confounders": "single site, policy changes endpoint; repetition dependence",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41207649/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S9",
+      "citation": "Lambert et al.",
+      "date": "2026-01-13",
+      "doi": "10.1016/j.hroo.2026.01.006",
+      "pmid": "42038677",
+      "type": "prospective_validation_human",
+      "species": "human",
+      "n": 356,
+      "control": "wrist ECG versus 12-lead ECG at four sites",
+      "measurement": "AF sensitivity and detection probability %",
+      "effect": "sensitivity 99.3%, specificity 100%, inconclusive 5%; AF detection probability 89.7%",
+      "uncertainty": "sensitivity 95% CI 96.3–100, specificity 97.8–100",
+      "confounders": "22 excluded noise/other rhythms, enriched AF sample, manufacturer involvement; high conditional accuracy counterevidence",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42038677/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S11",
+      "citation": "Lukka et al.",
+      "date": "2025-05-25",
+      "doi": "10.1177/20552076251345894",
+      "pmid": "40433303",
+      "type": "observational_human",
+      "species": "human",
+      "n": 1001,
+      "control": "four voluntary reporting channels within digital intervention RCT",
+      "measurement": "participants reporting adverse events %",
+      "effect": "148/1001 any; prompted one-item 113, email 41, questionnaire 11, phone 4",
+      "uncertainty": "CI null",
+      "confounders": "channel choice not randomized; overlapping reports; reporting rate not true harm rate",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40433303/",
+      "independent_sample_verified": false
+    }
+  ],
+  "source_screen": {
+    "candidates": 11,
+    "duplicates": [
+      {
+        "id": "S10",
+        "doi": "10.1016/j.jacep.2026.03.036",
+        "pmid": "42283663"
+      }
+    ],
+    "new_dois": 10,
+    "new_pmids": 10,
+    "independent_samples_verified": null,
+    "source_overlap": "Distinct reports by DOI/PMID; participant-level overlap with historical corpus unknown. Beloborodova is secondary analysis of two trials, not two newly verified independent samples."
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(physiology, skill, arousal, context, calibration age, reference error)",
+      "measurement": "y=H(x)+epsilon; T=operational binary event, A=detector, R=adjudicator, bridge B=separately justified reference; inconclusive explicit",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary action, v external feedback, w disturbances; F not identified",
+      "assumptions": [
+        "Finite target cohort, fixed time/context, strata A=1 and A=0 measured for all; independent simple random audit without replacement within each stratum; all sampled outcomes resolved or otherwise bounded adversarially",
+        "Reference error budgets E1,E0 are integer upper bounds on total disagreement between R and T within each stratum independently justified with explicit confidence budget; no conditional independence assumed; B not absolute biological truth",
+        "For two one-sided count limits split alpha if both estimated; if A+ fully audited use all alpha on A-; bridge calibration error confidence additional",
+        "Nonmonotone age planner assumes deterministic age cells, no HOLD-induced change other than elapsed age, certificates apply to actually traversed history; HOLD is abstention from research operator, never withholding safety monitoring or treatment"
+      ]
+    },
+    "derivation": {
+      "bridge": "Let H_a be full-cohort R-positive count within detector stratum a; X_a~Hypergeom(N_a,H_a,k_a). Exact inversion of upper/lower tails yields L_a,U_a. True event count Q_a lies in [max(0,L_a-E_a),min(N_a,U_a+E_a)] on simultaneous coverage event. Sensitivity lower Q1_lower/(Q1_lower+Q0_upper), upper Q1_upper/(Q1_upper+Q0_lower), if true event count positive; if denominator endpoint zero and other stratum impossible, limit 0 or 1 as appropriate. If no event possible sensitivity undefined. Rectangular extrema sharp given only rectangular count budgets, not necessarily sharp under extra joint information.",
+      "gate": "For q in (0,1), sufficient and sharp rectangle gate (1-q)*Q1_lower >= q*Q0_upper with Q1_lower>0. An unconditional error budget cannot imply a useful negative-stratum conditional error when event is rare. E0 alone can prevent any certification even at complete R audit. Positive-only verification cannot identify FN.",
+      "cost": "For a fixed N,H, zero probability P(X=0)=C(N-H,k)/C(N,k). Minimize k conditional on zero observed R positives in negative stratum and known fully audited positive stratum. This is conditional certificate cost, not expected power or expected cost; real observations may require HOLD. Independently validated nonmonotone age cells permit U=use, H=hold, R=refresh+use; Bellman recursion chooses maximum of three actions subject to validity. Net subtract acquisition. No interpolation or history-free assumption outside model."
+    },
+    "falsification": [
+      "Exact hypergeom tail inversion violates stated one-sided alpha on enumerated grid",
+      "Independent stratified bridge audit rejects E budgets; invalidate certificate",
+      "Randomized first-probe feedback-hidden validation shows context/age/history interaction beyond certificate; disallow re-entry",
+      "Any serious discomfort or unsafe event triggers safety response independent of economics"
+    ],
+    "execution": {
+      "language": "JavaScript",
+      "code": "function run(){\n function C(n,k){if(k<0||k>n)return 0;let v=1;for(let i=1;i<=Math.min(k,n-k);i++)v=v*(n-i+1)/i;return v}\n function p(N,H,k,x){return C(H,x)*C(N-H,k-x)/C(N,k)}\n function limits(N,k,x,a){let lo=N,hi=0;for(let H=0;H<=N;H++){let lower=0,upper=0;for(let j=0;j<=k;j++){const f=p(N,H,k,j);if(j<=x)lower+=f;if(j>=x)upper+=f}if(upper>a+1e-12)lo=Math.min(lo,H);if(lower>a+1e-12)hi=Math.max(hi,H)}return [lo,hi]}\n let cases=0,outcomes=0,violations=0,maxFail=0;\n for(let N=1;N<=14;N++)for(let k=0;k<=N;k++)for(const a of [.01,.025,.05,.1]){\n  let b=Array.from({length:k+1},(_,x)=>limits(N,k,x,a));\n  for(let H=0;H<=N;H++){let fL=0,fU=0;for(let x=0;x<=k;x++){let pr=p(N,H,k,x);if(pr===0)continue;outcomes++;if(b[x][0]>H)fL+=pr;if(b[x][1]<H)fU+=pr}cases++;maxFail=Math.max(maxFail,fL,fU);if(fL>a+1e-10||fU>a+1e-10)violations++}\n }\n let rectangles=0,truthCompletions=0,sharpFailures=0;\n for(let l1=0;l1<=4;l1++)for(let u1=l1;u1<=4;u1++)for(let l0=0;l0<=6;l0++)for(let u0=l0;u0<=6;u0++)for(let e1=0;e1<=4;e1++)for(let e0=0;e0<=6;e0++){\n  const L1=Math.max(0,l1-e1),U1=Math.min(4,u1+e1),L0=Math.max(0,l0-e0),U0=Math.min(6,u0+e0);\n  if(U1+U0===0)continue;\n  let mn=1,mx=0;for(let tp=L1;tp<=U1;tp++)for(let fn=L0;fn<=U0;fn++)if(tp+fn){let q=tp/(tp+fn);mn=Math.min(mn,q);mx=Math.max(mx,q);truthCompletions++}\n  const lo=L1+U0?L1/(L1+U0):1,hi=U1+L0?U1/(U1+L0):0;\n  rectangles++;if(Math.abs(lo-mn)>1e-12||Math.abs(hi-mx)>1e-12)sharpFailures++;\n }\n const zero=(N,H,k)=>{if(N-k<H)return 0;let p=1;for(let i=0;i<H;i++)p*=(N-k-i)/(N-i);return p};\n const scenarios=[0,1,2,3,4].map(E=>{const N=960,TPmin=30,q=.9,allowed=Math.floor(TPmin*(1-q)/q+1e-10),exclude=allowed-E+1;let k=null;if(exclude>0)for(let j=0;j<=N;j++)if(zero(N,exclude,j)<=.05){k=j;break}return {E,allowed,firstExcluded:exclude,k,cost:k===null?null:40+k,zeroProbability:k===null?null:zero(N,exclude,k)}});\n // Offline decision horizon. HOLD permits age to advance but assumes no physiological/certificate state effects beyond age and time.\n function policy(mask,T,refresh,gain,allowGap,brute=false){let memo=new Map(),states=0,actions=0;\n  let prefix=0;while(prefix<mask.length&&mask[prefix])prefix++;\n  function valid(a){return a<mask.length&&(allowGap?mask[a]:a<prefix)}\n  function rec(t,a){if(t===T)return {value:0,seq:\"\",refreshes:0};let key=t+\",\"+a;if(!brute&&memo.has(key))return memo.get(key);states++;let g=gain*.98**t-.1;let choices=[[\"H\",0,a+1,0]];if(valid(a))choices.push([\"U\",g,a+1,0]);if(valid(0))choices.push([\"R\",g-refresh,1,1]);let best=null;for(let [c,v,b,r] of choices){actions++;let z=rec(t+1,Math.min(b,mask.length)),candidate={value:v+z.value,seq:c+z.seq,refreshes:r+z.refreshes};if(!best||candidate.value>best.value+1e-10)best=candidate}memo.set(key,best);return best}\n  return {...rec(0,0),states,actions}\n }\n let policyCases=0,policyViol=0;for(let m=1;m<16;m+=2){let mask=Array.from({length:4},(_,i)=>!!(m&(1<<i)));for(let c of [.5,1.5,3])for(let g of [.8,1.6,2.4]){let dp=policy(mask,7,c,g,true),br=policy(mask,7,c,g,true,true),prefix=policy(mask,7,c,g,false);policyCases++;if(Math.abs(dp.value-br.value)>1e-9||dp.value<prefix.value-1e-9)policyViol++}}\n let mask=[true,true,false,true,false];return {cases,outcomes,violations,maxFail,rectangles,truthCompletions,sharpFailures,scenarios,policyCases,policyViol,example:{mask,horizon:12,acquisition:4,refresh:3,gain:1.6,prefix:policy(mask,12,3,1.6,false),gap:policy(mask,12,3,1.6,true)},witness:{N:1000,detectorPositive:40,TP:32,FN:[0,20],PPV:.8,sensitivity:[1,32/52]}}\n}\nrun();",
+      "output": {
+        "cases": 4956,
+        "outcomes": 12236,
+        "violations": 0,
+        "maxFail": 0.1,
+        "rectangles": 14699,
+        "truthCompletions": 333900,
+        "sharpFailures": 0,
+        "scenarios": [
+          {
+            "E": 0,
+            "allowed": 3,
+            "firstExcluded": 4,
+            "k": 506,
+            "cost": 546,
+            "zeroProbability": 0.04967086744212168
+          },
+          {
+            "E": 1,
+            "allowed": 3,
+            "firstExcluded": 3,
+            "k": 606,
+            "cost": 646,
+            "zeroProbability": 0.049872975720620605
+          },
+          {
+            "E": 2,
+            "allowed": 3,
+            "firstExcluded": 2,
+            "k": 745,
+            "cost": 785,
+            "zeroProbability": 0.049976103580118184
+          },
+          {
+            "E": 3,
+            "allowed": 3,
+            "firstExcluded": 1,
+            "k": 912,
+            "cost": 952,
+            "zeroProbability": 0.05
+          },
+          {
+            "E": 4,
+            "allowed": 3,
+            "firstExcluded": 0,
+            "k": null,
+            "cost": null,
+            "zeroProbability": null
+          }
+        ],
+        "policyCases": 72,
+        "policyViol": 0,
+        "example": {
+          "mask": [
+            true,
+            true,
+            false,
+            true,
+            false
+          ],
+          "horizon": 12,
+          "acquisition": 4,
+          "refresh": 3,
+          "gain": 1.6,
+          "prefix": {
+            "value": 2.968,
+            "seq": "UUHHHHHHHHHH",
+            "refreshes": 0,
+            "states": 46,
+            "actions": 104
+          },
+          "gap": {
+            "value": 6.061357800813521,
+            "seq": "UUHURUHURUHU",
+            "refreshes": 2,
+            "states": 46,
+            "actions": 113
+          }
+        },
+        "witness": {
+          "N": 1000,
+          "detectorPositive": 40,
+          "TP": 32,
+          "FN": [
+            0,
+            20
+          ],
+          "PPV": 0.8,
+          "sensitivity": [
+            1,
+            0.6153846153846154
+          ]
+        }
+      },
+      "classification": "synthetic deterministic exhaustive checks; no human observations"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.58-PONS-RARUS",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "prototype": "ATARAXIA-12 unchanged",
+    "architecture": {
+      "OBSERVER": "record event, no event and inconclusive separately; define blinded reference at participant level",
+      "SELECTOR": "choose stratified bridge audit and conditional age/context gate; no selection solely on proxy positive; budget acquisition/use/refresh/validation",
+      "OPERATOR": "only low-intensity natural breathing in supervised research as applicable; HOLD optional research operator if unsupported; no delay of needed safety follow-up",
+      "LEARNER": "maintain separate skill and detector validity; no-feedback first-probe at days 7 and 28 with independent samples and daily-life transfer",
+      "GUARD": "hard adverse-event and functional impairment gates; calibrated conditional miss/false alarm bounds, subgroup/transport check, unknown=HOLD"
+    },
+    "experiment": {
+      "design": "Randomize full package vs prespecified ablation (duration-matched neutral replacement) vs active control, independently assign additional blinded research-reference sampling with known positive probabilities within A-positive/A-negative/inconclusive strata after first terminal outcome where possible; all arms get mandatory safety monitoring. Use separate cohorts for early and delayed first probes. Compare extra audit vs routine audit to test reactivity; independently replicate with preregistration and held-out site.",
+      "outcomes": [
+        "attention task accuracy/RT",
+        "return from mind wandering (probe-based latency)",
+        "acceptance scale",
+        "emotion regulation scale/behavior",
+        "interoceptive discrimination accuracy, not self-report alone",
+        "positive affect scale",
+        "cognitive load/time",
+        "adverse experience, deterioration, functional impairment and unresolved follow-up"
+      ],
+      "controls": [
+        "time/attention and expectation matched active control",
+        "measure arousal independently; do not condition blindly on post-treatment mediator",
+        "mask adjudicators and analysis where feasible",
+        "fixed event definition and denominators",
+        "independent replication; individual/subgroup results; explicit inconclusive and missing labels"
+      ],
+      "safety": "consent, stop on distress, clinician oversight when needed; no risky self-experiment, no clinical claim; do not restrict ordinary safety reporting",
+      "cost": "Record staff minutes, participant burden, verification acquisition and refresh time separately; plan conditional costs only, estimate expected costs empirically."
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "A",
+        "type": "proxy_detector"
+      },
+      {
+        "id": "T",
+        "type": "operational_target"
+      },
+      {
+        "id": "R",
+        "type": "adjudication"
+      },
+      {
+        "id": "B",
+        "type": "independent_bridge"
+      },
+      {
+        "id": "E0",
+        "type": "conditional_error_budget"
+      },
+      {
+        "id": "S",
+        "type": "sensitivity_bound"
+      },
+      {
+        "id": "G",
+        "type": "gate"
+      },
+      {
+        "id": "C",
+        "type": "resource_cost"
+      },
+      {
+        "id": "P",
+        "type": "skill_state"
+      }
+    ],
+    "edges": [
+      {
+        "from": "E0",
+        "to": "S",
+        "sign": "-",
+        "evidence": "math finite rectangle",
+        "conditions": "fixed other counts"
+      },
+      {
+        "from": "B",
+        "to": "E0",
+        "sign": "?",
+        "evidence": "hypothesis",
+        "conditions": "independently justified bridge validity"
+      },
+      {
+        "from": "A",
+        "to": "R",
+        "sign": "?",
+        "evidence": "screened literature; accepted source IDs: S1,S2,S3,S8,S9",
+        "conditions": "device context; not causal biological control"
+      },
+      {
+        "from": "S",
+        "to": "G",
+        "sign": "+",
+        "evidence": "math threshold",
+        "conditions": "other safety gates passed"
+      },
+      {
+        "from": "C",
+        "to": "G",
+        "sign": "0",
+        "evidence": "design hard gate",
+        "conditions": "cost never substitutes for safety"
+      },
+      {
+        "from": "R",
+        "to": "P",
+        "sign": "?",
+        "evidence": "hypothesis",
+        "conditions": "measure reactivity separately"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Stratified bridge count intervals plus explicit inconclusive strata and age/context-specific HOLD; avoid treating missing events or low aggregate error as safe.",
+    "ATARAXIA_to_BKM": "Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?"
+  },
+  "red_team": [
+    "No independent biological truth without operational definition and independently validated error budget. Two fallible references can agree and both be wrong.",
+    "Finite cohort confidence is not automatic population transport; participant rather than correlated windows required.",
+    "Example audit costs conditional on zero negative-stratum reports, not study power or expected cost. Calibration can be economically infeasible.",
+    "A+ and A- sampling assumes classifications available without changing target. Separate research auditing from mandatory safety care.",
+    "High conditional sensitivity in a clinical device study does not establish selective or voluntary physiological control.",
+    "No evidence that holding an operator preserves skill or permits re-entry after a gap; require independently confirmed history-conditioned gate."
+  ],
+  "negative_null": [
+    "Positive-only validation leaves true false negatives unidentified; high PPV compatible with low sensitivity.",
+    "If negative-stratum reference error alone exceeds permissible false-negative budget, full audit cannot pass.",
+    "No new human experiment, clinical superiority, bidirectional selectivity, feedback-free retention or biological admin access established."
+  ],
+  "next_frontier": "Ξ-BRIDGE-REACTIVITY-ECONOMICS",
+  "next_question": "Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?",
+  "open_questions": [
+    "Can independently randomized, feedback-hidden bridge sampling plus fixed terminal clinical outcome ascertainment identify conditional reference errors without changing the target skill or its context, and can a policy value the expected (rather than all-zero-path) cost of calibration including inconclusive and failed audits?",
+    "Actual route-specific acquisition/maintenance costs, reference truth, context reactivity, safety, selectivity, bidirectionality, retention and generalization remain unresolved."
+  ]
+}
