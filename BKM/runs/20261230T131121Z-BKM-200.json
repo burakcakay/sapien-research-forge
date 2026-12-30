@@ -1,0 +1,539 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-200",
+  "scheduled_slot": "2026-12-30T13:11:21Z",
+  "parent": "BKM-199",
+  "parent_commit": "506f975f7a1d904cc1e01bbd7ca787a9ea149933",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "VERITAS: finite-population noisy audit inversion with calibrated sensitivity, drift and explicit common-mode failure; audit all unconfirmed participants, not only initial missing.",
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "Bent et al.",
+      "date": "2006-02-21",
+      "doi": "10.7326/0003-4819-144-4-200602210-00007",
+      "pmid": "16490911",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16490911/",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 214,
+      "control": "three randomized elicitation methods during placebo run-in",
+      "measurement": "% reporting any event; counts",
+      "effect": "77% checklist vs 14% and 13% open questions; 238 vs 11 and 14 events",
+      "uncertainty": "p<0.001",
+      "confounders": "older male urology sample; reports are not ground truth; different prompting",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S2",
+      "citation": "Kivelä et al.",
+      "date": "2024-09",
+      "doi": "10.1177/10731911231216053",
+      "pmid": "38098238",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38098238/",
+      "type": "observational_human",
+      "species": "human",
+      "n": 82,
+      "control": "within-person EMA trend and retrospective report; no randomized no-monitoring arm",
+      "measurement": "% reporting mood worsening; affect trend",
+      "effect": "22% retrospectively reported mood worsening, no affect trend in EMA",
+      "uncertainty": null,
+      "confounders": "clinical high-risk population; retrospective recall and no causal comparator",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S3",
+      "citation": "Hatwan et al.",
+      "date": "2026-08-17",
+      "doi": "10.1037/adb0001179",
+      "pmid": "42606857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42606857/",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 192,
+      "control": "133 intensive vs 59 minimal assessment",
+      "measurement": "behavior outcomes and covariance tests",
+      "effect": "no significant group or group-by-time effects on key behavioral outcomes; 1/30 mean contrasts significant",
+      "uncertainty": null,
+      "confounders": "population and assessment schedule specific; null not equivalence; assignment mechanism not verified from abstract",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S4",
+      "citation": "Heron and Smyth",
+      "date": "2013-01",
+      "doi": "10.1016/j.bodyim.2012.08.006",
+      "pmid": "22999225",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22999225/",
+      "type": "observational_human_two_studies",
+      "species": "human",
+      "n": 194,
+      "control": "pre/post and within EMA trends in two samples n=63 and 131",
+      "measurement": "body dissatisfaction, mood, attitudes",
+      "effect": "no systematic changes across 1–2 weeks of EMA",
+      "uncertainty": null,
+      "confounders": "women only, no unmeasured counterfactual; null not equivalence",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S5",
+      "citation": "Van Dam et al.",
+      "date": "2025-01-06",
+      "doi": "10.1177/21677026241298269",
+      "pmid": null,
+      "url": "https://doi.org/10.1177/21677026241298269",
+      "type": "cross_sectional_human",
+      "species": "human",
+      "n": 886,
+      "control": "within survey different instruments; no unexposed control",
+      "measurement": "% self-report",
+      "effect": "58.4% IME adverse experience, 78.3% at least one MRAES item, 31.4% distress item, 9.1% functional impairment",
+      "uncertainty": null,
+      "confounders": "recall, self-selection, endpoint non-equivalence; same cohort likely as IME validation",
+      "access": "abstract",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S6",
+      "citation": "Van Dam et al.",
+      "date": "2024-06-12",
+      "doi": "10.1007/s12671-024-02384-9",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/s12671-024-02384-9",
+      "type": "psychometric_human",
+      "species": "human",
+      "n": 886,
+      "control": "within survey validation, no independent clinical truth anchor",
+      "measurement": "103 candidate experiences, intensity and valence",
+      "effect": "supports measuring intensity and valence separately",
+      "uncertainty": null,
+      "confounders": "same authors and sample size as 2025 report, count as one cohort conservatively; psychometric validity not criterion sensitivity",
+      "access": "publisher methods excerpts",
+      "independent_sample_verified": false
+    }
+  ],
+  "source_screen": {
+    "candidates": 8,
+    "accepted": 6,
+    "duplicate": 2,
+    "duplicate_dois": [
+      "10.1037/pas0001177",
+      "10.1177/10731911261503855"
+    ],
+    "independence": "Distinct author groups except likely shared 886-person Van Dam sample; independent sampling against historical corpus not verified. PMID null when not located."
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(latent skill vector, arousal, harm at fixed horizon, context, detector state); H=unconfirmed true harm count, M=all participants without confirmed harm, k=random audit size, s=conditional sensitivity lower bound; y=observed detections plus unresolved",
+      "observation": "y=H_obs(x)+epsilon, binary observed harm with false negatives and false positives, observation channel context dependent",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary low-intensity operator, v external feedback, w context/disturbance; audit exposure also changes dynamics potentially; no fitted F",
+      "types": {
+        "M": "nonnegative integer",
+        "H": "integer 0..M",
+        "k": "integer 0..M",
+        "s": "probability 0..1",
+        "a": "one-sided error budget",
+        "d": "assumed sensitivity drift bound",
+        "r": "assumed target risk drift bound"
+      }
+    },
+    "derivation": {
+      "label": "Known hypergeometric sampling, binomial thinning, stochastic dominance and exact one-sided binomial inversion; project synthesis not new general theorem.",
+      "formula": "J~Hypergeom(M,H,k); Z|J~Bin(J,s); G_h(y)=sum_j P(J=j)P(Bin(j,s)<=y); U=max{h:G_h(y)>a}. Conditional per-event detection probability >=s even given sample identities and all preceding detections implies actual count stochastically dominates Z by sequential uniform coupling. Count unresolved and false positives conservatively for upper bound. Therefore P(U<H)<=a. For calibrated s0 on m iid true positives with all detected, s_L=a_cal^(1/m); use s=max(0,s_L-d) only if independent evidence bounds transport and conditional failure, not just average sensitivity. For iid cohort of N with A confirmed true positives, total <= A+U; CP upper(N,A+U,a_pop)+r capped at 1, union error <=a_cal+a+a_pop. Stratify and split alpha as needed. Unreachable consent-excluded individuals add to worst-case count separately.",
+      "reactivity": "Randomize permissible extra audit intensity independently of training, never withhold mandatory clinical monitoring; terminal common blinded assessment after horizon and before disclosure; use separate independent first-probe cohorts for retention. Estimates policy interaction not pure skill or truth."
+    },
+    "assumptions": [
+      "Random sample of all unconfirmed eligible participants (including initially negative labels), fixed k and endpoint before audit.",
+      "Calibration positives independently adjudicated, representative of target positive case spectrum, no outcome leakage. Marginal calibration alone cannot certify conditional sensitivity; common-mode failures require separate bound or abstain.",
+      "For population step iid participants and accurate confirmed positive labels or conservative upper coding, fixed horizon; risk and sensitivity drift allowances require independent validation.",
+      "Safety gates are hard constraints; consent, adverse-event reporting, mandatory monitoring never withheld."
+    ],
+    "falsification": [
+      "Held-out blinded adjudication finds sensitivity below assumed conditional floor or common-mode failure; certificate invalid.",
+      "Randomization of optional audit intensity alters terminal outcome or feedback-free skill; no measurement invariance.",
+      "Subgroup drift or calibration spectrum mismatch exceeds bounds; HOLD."
+    ],
+    "economics": {
+      "planning": "N=400,A=2,M=398,a_cal=a_audit=a_pop=.0125, total <=.0375 before additional comparisons. Synthetic threshold .05; only conditional on all m calibration detections and no audit detections, not expected cost. Cheap audit cost 2, calibration cost 4 per already-adjudicated positive, perfect reference cost 5 per audit. Costs arbitrary; actual acquisition/maintenance, adjudication and screening costs unknown.",
+      "output": [
+        {
+          "sensitivity_drift": 0,
+          "risk_drift": 0,
+          "best": {
+            "m": 19,
+            "s": 0.7940308371471839,
+            "k": 192,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012468791018460441,
+            "cost": 460
+          },
+          "perfect_reference": {
+            "k": 152,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012437518382721136,
+            "cost": 760
+          }
+        },
+        {
+          "sensitivity_drift": 0,
+          "risk_drift": 0.01,
+          "best": {
+            "m": 22,
+            "s": 0.819399905785847,
+            "k": 251,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012415154894643485,
+            "cost": 590
+          },
+          "perfect_reference": {
+            "k": 205,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012485631894142346,
+            "cost": 1025
+          }
+        },
+        {
+          "sensitivity_drift": 0.1,
+          "risk_drift": 0,
+          "best": {
+            "m": 23,
+            "s": 0.7265268323954831,
+            "k": 210,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012493605169863342,
+            "cost": 512
+          },
+          "perfect_reference": {
+            "k": 152,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012437518382721136,
+            "cost": 760
+          }
+        },
+        {
+          "sensitivity_drift": 0.1,
+          "risk_drift": 0.01,
+          "best": {
+            "m": 24,
+            "s": 0.7331142901951025,
+            "k": 281,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012375544747384493,
+            "cost": 658
+          },
+          "perfect_reference": {
+            "k": 205,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012485631894142346,
+            "cost": 1025
+          }
+        },
+        {
+          "sensitivity_drift": 0.2,
+          "risk_drift": 0,
+          "best": {
+            "m": 26,
+            "s": 0.6448979011648388,
+            "k": 237,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012464096397417194,
+            "cost": 578
+          },
+          "perfect_reference": {
+            "k": 152,
+            "total_harm_allowed": 10,
+            "zero_probability_at_first_excluded_H": 0.012437518382721136,
+            "cost": 760
+          }
+        },
+        {
+          "sensitivity_drift": 0.2,
+          "risk_drift": 0.01,
+          "best": {
+            "m": 27,
+            "s": 0.6501884206028983,
+            "k": 317,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012422013081423449,
+            "cost": 742
+          },
+          "perfect_reference": {
+            "k": 205,
+            "total_harm_allowed": 7,
+            "zero_probability_at_first_excluded_H": 0.012485631894142346,
+            "cost": 1025
+          }
+        }
+      ]
+    },
+    "test": {
+      "language": "JavaScript",
+      "executed": true,
+      "code": "function run(){\n function C(n,k){if(k<0||k>n)return 0;k=Math.min(k,n-k);let z=1;for(let i=1;i<=k;i++)z=z*(n-k+i)/i;return z}\n function hg(M,H,k,j){return C(H,j)*C(M-H,k-j)/C(M,k)}\n function pmf(M,H,k,s,y){let p=0;for(let j=y;j<=Math.min(H,k);j++)p+=hg(M,H,k,j)*C(j,y)*s**y*(1-s)**(j-y);return p}\n function cdf(M,H,k,s,y){let p=0;for(let j=0;j<=y;j++)p+=pmf(M,H,k,s,j);return Math.min(1,p)}\n function U(M,k,s,y,a){let u=0;for(let H=0;H<=M;H++)if(cdf(M,H,k,s,y)>a)u=H;return u}\n let cases=0,outcomes=0,viol=0,mono=0,maxFail=0;\n for(const a of [.0125,.05])for(const s of [.4,.7,1])for(let M=1;M<=14;M++)for(let k=0;k<=M;k++){\n const us=Array.from({length:k+1},(_,y)=>U(M,k,s,y,a));for(let y=1;y<=k;y++)if(us[y]<us[y-1])mono++;\n for(let H=0;H<=M;H++)for(const actual of [s,(1+s)/2,1]){let f=0;for(let y=0;y<=k;y++){const p=pmf(M,H,k,actual,y);if(p>0){outcomes++;if(us[y]<H)f+=p}}cases++;maxFail=Math.max(maxFail,f);if(f>a+1e-10)viol++}\n }\n function zero(M,H,k,s){let p=0;for(let j=0;j<=Math.min(H,k);j++)p+=hg(M,H,k,j)*(1-s)**j;return p}\n function bc(N,h,p){let z=0;for(let i=0;i<=h;i++)z+=C(N,i)*p**i*(1-p)**(N-i);return z}\n const N=400,A=2,M=N-A,a=.0125;\n function plan(s,driftRisk){const target=.05-driftRisk;let allowed=-1;for(let h=0;h<=N;h++){if(bc(N,h,target)<=a)allowed=h;else break}const H=allowed-A+1;if(H<=0)return null;if(zero(M,H,M,s)>a)return null;let l=0,r=M;while(l<r){let k=Math.floor((l+r)/2);if(zero(M,H,k,s)<=a)r=k;else l=k+1}return {k:l,total_harm_allowed:allowed,zero_probability_at_first_excluded_H:zero(M,H,l,s)}}\n const scenarios=[];let allocations=0;\n for(const d of [0,.1,.2])for(const r of [0,.01]){let best=null;for(let m=1;m<=120;m++){allocations++;const s=Math.max(0,a**(1/m)-d),p=plan(s,r);if(p){const v={m,s,...p,cost:4*m+2*p.k};if(!best||v.cost<best.cost)best=v}}let perfect=plan(1,r);scenarios.push({sensitivity_drift:d,risk_drift:r,best,perfect_reference:perfect?{...perfect,cost:5*perfect.k}:null})}\n const witness={M:100,H:20,k:100,s:.8,independent_zero:zero(100,20,100,.8),shared_blackout_zero:.2};\n return {cases,outcomes,viol,mono,maxFail,allocations,scenarios,witness,nonidentification:{observed_positive_rate:.02,models:[{true_prevalence:.025,sensitivity:.8},{true_prevalence:.1,sensitivity:.2}],specificity:1}};\n}\nrun();",
+      "output": {
+        "cases": 22302,
+        "outcomes": 74102,
+        "viol": 0,
+        "mono": 0,
+        "maxFail": 0.05,
+        "allocations": 720,
+        "scenarios": [
+          {
+            "sensitivity_drift": 0,
+            "risk_drift": 0,
+            "best": {
+              "m": 19,
+              "s": 0.7940308371471839,
+              "k": 192,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012468791018460441,
+              "cost": 460
+            },
+            "perfect_reference": {
+              "k": 152,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012437518382721136,
+              "cost": 760
+            }
+          },
+          {
+            "sensitivity_drift": 0,
+            "risk_drift": 0.01,
+            "best": {
+              "m": 22,
+              "s": 0.819399905785847,
+              "k": 251,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012415154894643485,
+              "cost": 590
+            },
+            "perfect_reference": {
+              "k": 205,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012485631894142346,
+              "cost": 1025
+            }
+          },
+          {
+            "sensitivity_drift": 0.1,
+            "risk_drift": 0,
+            "best": {
+              "m": 23,
+              "s": 0.7265268323954831,
+              "k": 210,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012493605169863342,
+              "cost": 512
+            },
+            "perfect_reference": {
+              "k": 152,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012437518382721136,
+              "cost": 760
+            }
+          },
+          {
+            "sensitivity_drift": 0.1,
+            "risk_drift": 0.01,
+            "best": {
+              "m": 24,
+              "s": 0.7331142901951025,
+              "k": 281,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012375544747384493,
+              "cost": 658
+            },
+            "perfect_reference": {
+              "k": 205,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012485631894142346,
+              "cost": 1025
+            }
+          },
+          {
+            "sensitivity_drift": 0.2,
+            "risk_drift": 0,
+            "best": {
+              "m": 26,
+              "s": 0.6448979011648388,
+              "k": 237,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012464096397417194,
+              "cost": 578
+            },
+            "perfect_reference": {
+              "k": 152,
+              "total_harm_allowed": 10,
+              "zero_probability_at_first_excluded_H": 0.012437518382721136,
+              "cost": 760
+            }
+          },
+          {
+            "sensitivity_drift": 0.2,
+            "risk_drift": 0.01,
+            "best": {
+              "m": 27,
+              "s": 0.6501884206028983,
+              "k": 317,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012422013081423449,
+              "cost": 742
+            },
+            "perfect_reference": {
+              "k": 205,
+              "total_harm_allowed": 7,
+              "zero_probability_at_first_excluded_H": 0.012485631894142346,
+              "cost": 1025
+            }
+          }
+        ],
+        "witness": {
+          "M": 100,
+          "H": 20,
+          "k": 100,
+          "s": 0.8,
+          "independent_zero": 1.0485759999999954e-14,
+          "shared_blackout_zero": 0.2
+        },
+        "nonidentification": {
+          "observed_positive_rate": 0.02,
+          "models": [
+            {
+              "true_prevalence": 0.025,
+              "sensitivity": 0.8
+            },
+            {
+              "true_prevalence": 0.1,
+              "sensitivity": 0.2
+            }
+          ],
+          "specificity": 1
+        }
+      }
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.55-VERITAS",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "prototype": "ATARAXIA-12 retained; no deletion or clinical superiority",
+    "architecture": {
+      "OBSERVER": "separate detection, severity, duration, functional impact and attribution; blinded terminal measurement",
+      "SELECTOR": "choose lowest cost valid calibration/audit plan subject to subgroup GUARD",
+      "OPERATOR": "full vs ablation vs matched active control; natural breathing, low intensity only",
+      "LEARNER": "independent delayed first-probe data, no adaptive reuse without valid mechanism",
+      "GUARD": "abstain if conditional sensitivity or drift unvalidated, consent respected, stop on distress and seek appropriate professional support"
+    },
+    "design": "Preregister operator assignment x optional audit intensity factorial; all arms retain standard safety monitoring; terminal blind independent reference after fixed horizon; delayed 7/28 day separate cohorts without performance feedback; match expectancy, duration and arousal, assess reporting bias, independent replication. Separate 8 outcomes: attention, return from mind wandering, acceptance, regulation, interoceptive accuracy, positive affect, cognitive cost, safety. Assess adverse outcomes and severity separately, no risk manipulation.",
+    "hypothesis": "Independent adjudication and calibrated audit reduce false safety certification without necessarily improving biological control."
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "audit",
+        "type": "measurement_policy"
+      },
+      {
+        "id": "detection",
+        "type": "observed_endpoint"
+      },
+      {
+        "id": "harm",
+        "type": "latent_endpoint"
+      },
+      {
+        "id": "context",
+        "type": "disturbance"
+      },
+      {
+        "id": "skill",
+        "type": "latent_capacity"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      },
+      {
+        "id": "calibration",
+        "type": "reference_validation"
+      }
+    ],
+    "edges": [
+      {
+        "from": "audit",
+        "to": "detection",
+        "sign": "+",
+        "evidence": [
+          "S1",
+          "S5"
+        ],
+        "condition": "more specific elicitation can increase reports, not proven sensitivity"
+      },
+      {
+        "from": "harm",
+        "to": "detection",
+        "sign": "+",
+        "evidence": [],
+        "condition": "conditional sensitivity floor model assumption"
+      },
+      {
+        "from": "context",
+        "to": "detection",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "transport unvalidated"
+      },
+      {
+        "from": "audit",
+        "to": "skill",
+        "sign": "unknown",
+        "evidence": [
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "condition": "mixed indirect EMA results, not skill transfer"
+      },
+      {
+        "from": "calibration",
+        "to": "cost",
+        "sign": "+",
+        "evidence": [],
+        "condition": "synthetic cost model"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Noisy audit bound and calibration/transport gate; do not treat negative labels as truth.",
+    "ATARAXIA_to_BKM": "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?"
+  },
+  "red_team": [
+    "Same marginal 80% sensitivity but shared blackout can yield 20% chance of no detections even with all 20 true events audited; independent model grossly overconfident.",
+    "Clinical adjudication is itself fallible; no infinite regress solution without explicit operational endpoint, independent validity and uncertainty.",
+    "Calibration selected on severe positives can fail on mild or atypical harm; no claim of complete biological control.",
+    "Null reactivity findings are context-specific, not equivalence; more reports can reflect elicitation or demand rather than real harm."
+  ],
+  "negative_null": [
+    "No valid biological sensitivity, subgroup drift, reference-free retention, selective bidirectional control or clinical superiority established.",
+    "No raw human data analysis; illustrative model and source synthesis only."
+  ],
+  "next_frontier": "Ξ-REFERENCE-CALIBRATION-TRANSPORT",
+  "next_question": "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
+  "open_questions": [
+    "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
+    "Can conditional sensitivity be certified without assuming independent detector failures?",
+    "Estimate true route acquisition, maintenance and calibration-refresh costs; verify delayed transfer and independent safety."
+  ]
+}
