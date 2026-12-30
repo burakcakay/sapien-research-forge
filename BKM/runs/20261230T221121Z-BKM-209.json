@@ -1,0 +1,499 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-209",
+  "scheduled_slot": "2026-12-30T22:11:21Z",
+  "parent": "BKM-208",
+  "parent_commit": "64f1490f98b095b9dc58339fe6deccc55dd34fb3",
+  "status": "research_candidate_not_validated",
+  "delta": "Decision-direction anchor allocation with bounded systematic bias, exact finite integer allocation, and differential-retention amortization.",
+  "sources": [
+    {
+      "citation": "Schillings et al.",
+      "date": "2026-04-29",
+      "doi": "10.1186/s40359-026-04631-1",
+      "pmid": "42057149",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42057149/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 121,
+      "control": "waitlist",
+      "measurement": "mindfulness scale, perceived stress scale, hair cortisol, heartbeat perception, confidence",
+      "effect": "Mindfulness beta=3.137 p=.002; stress beta=-.989 p<.001, maintained at six months; no significant cortisol or interoception effects",
+      "uncertainty": "p values as stated; CI not extracted",
+      "confounder": "inactive comparator; self-report vs objective dissociation; absence of significance not equivalence",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Merrigan et al.",
+      "date": "2024-06-23",
+      "doi": "10.1016/j.explore.2024.103022",
+      "pmid": "38981179",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38981179/",
+      "type": "observational_human",
+      "population": "human",
+      "n": 66,
+      "control": "within-program nights before/after; no parallel comparator in abstract",
+      "measurement": "nocturnal physiology, HRV ms, stress and mood",
+      "effect": "No longitudinal physiological changes p>.05; post-session HRV 33.00 vs 34.50 ms p=.004, reported effect .033; perceived stress lower",
+      "uncertainty": "SD 15.59 and 17.04 ms respectively",
+      "confounder": "exclusion below 75% adherence; alcohol/medications, no causal device contrast",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Zawadzki et al.",
+      "date": "2025-04-21",
+      "doi": "10.1093/abm/kaaf025",
+      "pmid": "40257119",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40257119/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 138,
+      "control": "waitlist",
+      "measurement": "EMA stress, coping, perseverative cognitions, stressor appraisal",
+      "effect": "subjective stress and perseveration improvements by week 2, coping by week 5, maintained through week 8; appraisal null; 6260 observations",
+      "uncertainty": null,
+      "confounder": "inactive control, self-report and prompt reactivity, repeated observations not independent participants",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Goldberg et al.",
+      "date": "2024-08",
+      "doi": "10.1037/ccp0000857",
+      "pmid": "39347788",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39347788/",
+      "type": "secondary_human_analysis",
+      "population": "human",
+      "n": 243,
+      "control": "single intervention arm of parent RCT",
+      "measurement": "in-practice affect, distress at posttest and 3 months",
+      "effect": "negative affect decreased; mean positive affect unchanged; within-arm change associated with distress outcomes",
+      "uncertainty": null,
+      "confounder": "nonrandom mediator; possible parent cohort reuse; not causal EUPHORIA evidence",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Lin et al.",
+      "date": "2021-03-24",
+      "doi": "10.1186/s40814-021-00807-1",
+      "pmid": "33762016",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33762016/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 39,
+      "control": "mindfulness only n=21 versus mindfulness plus device n=18",
+      "measurement": "stress outcomes and adherence over 2 weeks",
+      "effect": "no group-by-time effects; no demonstrated additional device benefit",
+      "uncertainty": null,
+      "confounder": "small pilot, low adherence and data access; not equivalence; NCT02837016",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Sato-Klemm et al.",
+      "date": "2025-12-07",
+      "doi": "10.1016/j.humov.2025.103442",
+      "pmid": "41353792",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41353792/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 36,
+      "control": "constant vs faded knowledge of results",
+      "measurement": "walking peak foot-height precision, retention and transfer at 24/48h",
+      "effect": "both improved immediate acquisition; faded group better retention and transfer at 24 and 48h",
+      "uncertainty": null,
+      "confounder": "motor task, not autonomic or meditation; no biological extrapolation",
+      "read_level": "abstract"
+    }
+  ],
+  "source_screen": {
+    "candidates": 8,
+    "new_doi": 6,
+    "new_pmid": 6,
+    "duplicates": [
+      {
+        "citation": "Rudnicki et al.",
+        "doi": "10.1007/s10484-025-09728-8",
+        "pmid": "40643841"
+      },
+      {
+        "citation": "Schwartz et al.",
+        "doi": "10.1097/PSY.0000000000001381",
+        "pmid": "40052719"
+      }
+    ],
+    "new_primary_reports": 5,
+    "independence": "distinct publications and author groups; historic cohort overlap not verified"
+  },
+  "BKM": {
+    "state_space": {
+      "x": "latent skill, context, arousal, retained differential policy gain",
+      "u": "voluntary low-intensity action",
+      "v": "external feedback; v=0 in delayed terminal test",
+      "w": "context, expectancy, measurement exposure, disturbance",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "observation": "y=H(x)+epsilon; separate research anchors and mandatory safety ascertainment"
+    },
+    "model": {
+      "type": "analytic_application_of_standard_bias_variance_and_linear_contrast",
+      "theta": "(d_gain,d_retention) in prespecified utility units",
+      "target": "D=theta1+theta2",
+      "anchors": [
+        {
+          "h": [
+            1,
+            0
+          ],
+          "variance": 0.04,
+          "bias_bound": 0.06,
+          "cost": 1
+        },
+        {
+          "h": [
+            0,
+            1
+          ],
+          "variance": 0.04,
+          "bias_bound": 0.06,
+          "cost": 1
+        },
+        {
+          "h": [
+            1,
+            1
+          ],
+          "variance": 0.12,
+          "bias_bound": 0.01,
+          "cost": 2
+        }
+      ],
+      "observation": "Y_j=h_j^T theta+b_j+e_j; independent e_j~N(0,sigma_j^2/n_j), |b_j|<=beta_j",
+      "certificate": "For fixed design Dhat=(1-t)(Y1+Y2)+tY3, R=(1-t)(beta1+beta2)+t beta3+1.96 sqrt((1-t)^2(sigma1^2/n1+sigma2^2/n2)+t^2 sigma3^2/n3), 0<=t<=1; P(D>=Dhat-R)>=.975 under assumptions (two-sided coverage >=.95). If a component is not observed its coefficient must be zero.",
+      "derivation": "Unbiased linear weights solve H^T a=(1,1); hence a=(1-t,1-t,t). Worst-case bias is sum absolute weighted bounds, exact for rectangular bias set. Gaussian error gives conservative radius. Clipping t to [0,1] weakly reduces both absolute weights and variance. Equal first two costs and variances imply balanced integer n1,n2 minimize 1/n1+1/n2 for fixed n3. Enumerate n3 and convex one-dimensional t. If target includes unsupported stratum mass pi with contrast in [-M,M], population lower bound is (1-pi)L_supported-pi*M.",
+      "counterexample": "Even infinite proxy samples leave split bias floor .12; e.g. theta=(.03,.03), b=(.06,.06) and theta=(.15,.15), b=(-.06,-.06) produce identical proxy means (.09,.09) but D=.06 vs .30. Direct independently calibrated anchor can narrow interval; an unvalidated direct anchor cannot.",
+      "falsification": "Held-out anchor calibration rejects claimed bias bounds, normal variance or linear measurement mapping; compare direct target randomized contrast against model interval; any violated premise invalidates certificate."
+    },
+    "execution": {
+      "language": "javascript",
+      "code": "function test(){\n const z=1.96;\n function rad(n,t,b=[.06,.06,.01]){if((t<1&&(!n[0]||!n[1]))||(t>0&&!n[2]))return Infinity;const A=t===1?0:.04/n[0]+.04/n[1],C=t===0?0:.12/n[2];return (1-t)*(b[0]+b[1])+t*b[2]+z*Math.sqrt((1-t)**2*A+t*t*C)}\n function opt(n,b){if(!n[0]||!n[1])return {t:1,R:rad(n,1,b)};if(!n[2])return {t:0,R:rad(n,0,b)};let l=0,h=1;for(let i=0;i<70;i++){let p=(2*l+h)/3,q=(l+2*h)/3;if(rad(n,p,b)<=rad(n,q,b))h=q;else l=p}let t=(l+h)/2;return [0,t,1].map(t=>({t,R:rad(n,t,b)})).sort((x,y)=>x.R-y.R)[0]}\n function best(B,b,balanced){let v={R:Infinity};for(let k=0;k<=Math.floor(B/2);k++){let m=B-2*k;for(let i=0;i<=m;i++){if(balanced&&i!==Math.floor(m/2))continue;let n=[i,m-i,k],r=opt(n,b);if(r.R<v.R)v={n,...r}}}return v}\n let checks=0,viol=0,gridChecks=0,gridViol=0,cornerChecks=0,cornerViol=0;\n for(let B=2;B<=40;B++)for(const b of [[0,0,0],[.06,.06,.01],[.01,.02,.12],[.2,.05,.02]]){const x=best(B,b,true),y=best(B,b,false);checks++;if(Math.abs(x.R-y.R)>1e-9)viol++;\n for(let k=0;k<=Math.floor(B/2);k++){let m=B-2*k,n=[Math.floor(m/2),Math.ceil(m/2),k],o=opt(n,b);if(!Number.isFinite(o.R))continue;let g=Infinity;for(let j=0;j<=100;j++)g=Math.min(g,rad(n,j/100,b));gridChecks++;if(o.R>g+1e-9||g-o.R>.01)gridViol++;\n for(const s1 of [-1,1])for(const s2 of [-1,1])for(const s3 of [-1,1]){let bias=(1-o.t)*(s1*b[0]+s2*b[1])+o.t*s3*b[2];cornerChecks++;if(Math.abs(bias)>(1-o.t)*(b[0]+b[1])+o.t*b[2]+1e-12)cornerViol++}\n }}\n const rows=[10,20,30,40,80,160].map(B=>({B,unbiased:best(B,[0,0,0],true),robust:best(B,[.06,.06,.01],true),split:rad([B/2,B/2,0],0),direct:rad([0,0,B/2],1)}));\n let first=null,firstSplit=null;for(let B=2;B<=400;B+=2){if(first===null&&best(B,[.06,.06,.01],true).R<.18)first=B;if(firstSplit===null&&rad([B/2,B/2,0],0)<.18)firstSplit=B;if(first!==null&&firstSplit!==null)break}\n const econ=[.95,.85].map(rho=>{let b=40,R=best(b,[.06,.06,.01],true).R,g=.35-R,K=1+b*.02,maintenance=.03,net=-K,first=null;for(let t=0;t<12;t++){net+=g*rho**t-maintenance;if(net>=0&&first===null)first=t+1}return {rho,b,R,g,K,net,first}});\n return {checks,viol,gridChecks,gridViol,cornerChecks,cornerViol,rows,first,firstSplit,econ}\n}\nconsole.log(JSON.stringify(test()));",
+      "output": {
+        "checks": 156,
+        "viol": 0,
+        "gridChecks": 1756,
+        "gridViol": 0,
+        "cornerChecks": 14048,
+        "cornerViol": 0,
+        "rows": [
+          {
+            "B": 10,
+            "unbiased": {
+              "n": [
+                5,
+                5,
+                0
+              ],
+              "t": 0,
+              "R": 0.2479225685572009
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                5
+              ],
+              "t": 1,
+              "R": 0.3136418943426615
+            },
+            "split": 0.3679225685572009,
+            "direct": 0.3136418943426615
+          },
+          {
+            "B": 20,
+            "unbiased": {
+              "n": [
+                10,
+                10,
+                0
+              ],
+              "t": 0,
+              "R": 0.17530772943598352
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                10
+              ],
+              "t": 1,
+              "R": 0.22470724254202512
+            },
+            "split": 0.2953077294359835,
+            "direct": 0.22470724254202512
+          },
+          {
+            "B": 30,
+            "unbiased": {
+              "n": [
+                15,
+                15,
+                0
+              ],
+              "t": 0,
+              "R": 0.1431381616946834
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                15
+              ],
+              "t": 1,
+              "R": 0.18530772943598353
+            },
+            "split": 0.2631381616946834,
+            "direct": 0.18530772943598353
+          },
+          {
+            "B": 40,
+            "unbiased": {
+              "n": [
+                20,
+                20,
+                0
+              ],
+              "t": 0,
+              "R": 0.12396128427860045
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                20
+              ],
+              "t": 1,
+              "R": 0.16182094717133075
+            },
+            "split": 0.24396128427860045,
+            "direct": 0.16182094717133075
+          },
+          {
+            "B": 80,
+            "unbiased": {
+              "n": [
+                40,
+                40,
+                0
+              ],
+              "t": 0,
+              "R": 0.08765386471799176
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                40
+              ],
+              "t": 1,
+              "R": 0.11735362127101255
+            },
+            "split": 0.20765386471799174,
+            "direct": 0.11735362127101255
+          },
+          {
+            "B": 160,
+            "unbiased": {
+              "n": [
+                80,
+                80,
+                0
+              ],
+              "t": 0,
+              "R": 0.06198064213930023
+            },
+            "robust": {
+              "n": [
+                0,
+                0,
+                80
+              ],
+              "t": 1,
+              "R": 0.08591047358566536
+            },
+            "split": 0.1819806421393002,
+            "direct": 0.08591047358566536
+          }
+        ],
+        "first": 32,
+        "firstSplit": 172,
+        "econ": [
+          {
+            "rho": 0.95,
+            "b": 40,
+            "R": 0.16182094717133075,
+            "g": 0.18817905282866923,
+            "K": 1.8,
+            "net": -0.4301079330820499,
+            "first": null
+          },
+          {
+            "rho": 0.85,
+            "b": 40,
+            "R": 0.16182094717133075,
+            "g": 0.18817905282866923,
+            "K": 1.8,
+            "net": -1.0839191086793416,
+            "first": null
+          }
+        ]
+      },
+      "interpretation": "finite deterministic numerical checks, not empirical or universal validation"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.64-ANCORA",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce engagement with thoughts",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical control claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "separate validated behavioral, subjective and physiological anchors; record reference burden",
+      "SELECTOR": "minimize prespecified contrast radius per resource budget, then compare net retained benefit",
+      "OPERATOR": "fixed low-intensity natural-breathing assignment or HOLD",
+      "LEARNER": "estimate gain and retention separately using independent delayed first-probe cohorts",
+      "GUARD": "independent adverse event ascertainment; stop for discomfort; no economic override"
+    },
+    "outcomes": [
+      "attention objective accuracy/RT",
+      "mind-wandering return task and self-report separately",
+      "acceptance validated questionnaire",
+      "emotion regulation task and EMA separately",
+      "interoceptive accuracy validated discrimination with confidence separately",
+      "positive affect scale",
+      "cognitive effort/time/adherence",
+      "adverse events and functional impairment"
+    ],
+    "design": "Preregister parallel randomized LOCK-heavy vs SCAN-heavy vs time/expectancy-matched active control, and independent factorial randomized optional interim anchor exposure vs none. Independent terminal cohorts at immediate/7/28 days, no feedback during outcome assessment; blinded assessors where feasible; natural unforced breathing only. Match duration and contact, measure expectancy and common arousal without conditioning away post-treatment mediators in primary ITT. Prespecify cost units, decision contrast and margin, attrition bounds, endpoint-specific multiplicity and safety. Use independent pilot for variance/bias calibration and design choice, lock design then independent confirmation and replication. Compare low-burden subjective report against validated task and independent direct policy outcome; do not substitute self-report for physiology. No operators removed yet.",
+    "ablation": "Compare full ATARAXIA-12 against duration-matched deletion only after independent safety and noninferiority criteria; separate order, dose and delayed transfer in subsequent factorial study.",
+    "superiority_established": false
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent",
+      "skill",
+      "feedback",
+      "context",
+      "anchor_exposure",
+      "measurement_bias",
+      "direct_contrast",
+      "retention",
+      "cost",
+      "decision_radius",
+      "safety"
+    ],
+    "edges": [
+      {
+        "from": "feedback",
+        "to": "skill",
+        "sign": "?",
+        "evidence": "Lin 2021 incremental benefit null; Sato-Klemm motor evidence",
+        "conditions": "specific task and schedule; no meditation transfer assumed"
+      },
+      {
+        "from": "anchor_exposure",
+        "to": "measurement_bias",
+        "sign": "?",
+        "evidence": "hypothesis, prior reactivity frontier",
+        "conditions": "randomize optional exposure; reference itself may be reactive"
+      },
+      {
+        "from": "measurement_bias",
+        "to": "decision_radius",
+        "sign": "+ ",
+        "evidence": "analytic L1 bound",
+        "conditions": "valid rectangular bias bounds"
+      },
+      {
+        "from": "direct_contrast",
+        "to": "decision_radius",
+        "sign": "-",
+        "evidence": "synthetic optimizer",
+        "conditions": "independently calibrated and useful at specified budget"
+      },
+      {
+        "from": "retention",
+        "to": "net_value",
+        "sign": "+",
+        "evidence": "synthetic positive retained benefit",
+        "conditions": "fixed positive initial benefit"
+      },
+      {
+        "from": "cost",
+        "to": "net_value",
+        "sign": "-",
+        "evidence": "definition",
+        "conditions": "common resource units"
+      },
+      {
+        "from": "safety",
+        "to": "OPERATOR",
+        "sign": "gate",
+        "evidence": "research design",
+        "conditions": "independent mandatory monitoring"
+      }
+    ],
+    "source_links": [
+      {
+        "doi": "10.1186/s40359-026-04631-1",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      },
+      {
+        "doi": "10.1016/j.explore.2024.103022",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      },
+      {
+        "doi": "10.1093/abm/kaaf025",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      },
+      {
+        "doi": "10.1037/ccp0000857",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      },
+      {
+        "doi": "10.1186/s40814-021-00807-1",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      },
+      {
+        "doi": "10.1016/j.humov.2025.103442",
+        "relation": "contextual evidence, not validation of synthetic bounds"
+      }
+    ]
+  },
+  "negative_null": [
+    "Objective physiology/interoception can remain null while subjective outcomes improve; no inference of equivalence.",
+    "More samples cannot remove unvalidated systematic differential bias; even a precise proxy can lead to a wrong decision.",
+    "No biological calibration, no clinical superiority; no clinical pilot performed."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Select independent anchors by differential decision width rather than marginal reliability; hold if calibration or unsupported-context bounds absent.",
+    "ATARAXIA_to_BKM": "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?"
+  },
+  "red_team": [
+    "Gaussian known variance, independent participant-level anchor samples, fixed preregistered design, valid linear calibration and deterministic bias bounds assumed; real biological calibration absent.",
+    "Anchor estimates of gain and retention must be in common prespecified utility units and independent of treatment-induced measurement effects; direct anchor is operational policy contrast, not individual or mechanistic truth.",
+    "Unobserved strata require explicit external bounds or HOLD; no transport proof by proxy accuracy. Correlated repeated observations and adaptive allocation require separate valid inference.",
+    "All costs, biases, decay, margins and sample sizes synthetic, not clinical study planning estimates. Safety is a separate hard gate.",
+    "Historical DOI/PMID uniqueness does not prove independent cohorts; Goldberg secondary analysis and reviews not counted as new primary cohorts. No raw human data or new human experiment.",
+    "No proof of selective/bidirectional biological control, durable biological modulation, neurotransmitter control or clinical superiority."
+  ],
+  "safety": "Literature, math, simulation and supervised research design only. Natural unforced breathing; stop for discomfort and seek expert support when appropriate. Not treatment. No risky physiological manipulation.",
+  "next_frontier": "Ξ-CORRELATED-ANCHOR-IDENTIFIABILITY",
+  "open_questions": [
+    "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
+    "How to obtain valid differential anchor bias bounds without circular reference calibration?",
+    "Can correlated shared nuisance be exploited while retaining honest uncertainty for new contexts?"
+  ]
+}
