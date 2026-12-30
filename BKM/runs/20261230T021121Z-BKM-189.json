@@ -1,0 +1,278 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-189",
+  "scheduled_slot": "2026-12-30T02:11:21Z",
+  "parent": "BKM-188",
+  "status": "synthetic_computed_not_peer_reviewed",
+  "delta": {
+    "new_dois": 4,
+    "new_pmids": 3,
+    "new_primary_reports": 3,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "stratified simultaneous one-sided exact binomial bounds with adversarial missing truth, random participant-level windows, resource margin"
+  },
+  "sources": [
+    {
+      "author": "Zuo et al.",
+      "date": "2026-06-11",
+      "doi": "10.1016/j.jacep.2026.03.036",
+      "pmid": "42283663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42283663/",
+      "type": "primary_human_observational_validation",
+      "population": "human AF ablation cohort",
+      "n": 728,
+      "control": "concurrent patch ECG",
+      "measurement": "validity, sensitivity and specificity; percent",
+      "effect": "PPG valid 62.5%, patch ECG valid 96.2%; interval sensitivity 98.70%, individual sensitivity 91.73%",
+      "uncertainty": "interval sensitivity 95% CI 98.66–98.73%; individual 88.89–94.15%",
+      "confounder": "different estimands; selected clinical cohort; dependence among 1,440,826 intervals; not proof that published interval CI was computed incorrectly",
+      "access": "abstract"
+    },
+    {
+      "author": "Abu-Alrub et al.",
+      "date": "2022-02-04",
+      "doi": "10.3389/fcvm.2022.836375",
+      "pmid": "35187135",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35187135/",
+      "type": "primary_human_nonrandomized_blinded_validation",
+      "population": "human AF and sinus rhythm",
+      "n": 200,
+      "control": "12-lead ECG, randomized smartwatch order, blinded adjudication",
+      "measurement": "automated sensitivity/specificity percent",
+      "effect": "Apple 87/86; Samsung 88/81; Withings 78/80; more inconclusive readings in Withings",
+      "uncertainty": "comparison p<0.05; confidence intervals not extracted",
+      "confounder": "balanced clinical sample, atrial flutter excluded, device-specific algorithms; no meditation endpoint",
+      "access": "abstract"
+    },
+    {
+      "author": "Wouters et al.",
+      "date": "2025-01-09",
+      "doi": "10.2196/65139",
+      "pmid": "39791483",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39791483/",
+      "type": "primary_human_comparative_validation",
+      "population": "human outpatient cardiology",
+      "n": 122,
+      "control": "simultaneous 12-lead reference ECG; randomized device sequence",
+      "measurement": "AF sensitivity, sinus rhythm specificity and inadequate quality percent",
+      "effect": "reported AF sensitivity 100% for all four devices; inadequate quality 7.4–14.8%; specificity 96.4–98.9%",
+      "uncertainty": "specificity comparison p=.50; inadequate quality comparison p=.21; 30 AF participants",
+      "confounder": "small event denominator, selected clinic population, inadequate quality separate outcome; not unconditional perfect detection",
+      "access": "abstract",
+      "role": "counterevidence to universal poor detection"
+    },
+    {
+      "author": "Ling et al.",
+      "date": "2026-09-20",
+      "doi": "10.1038/s41598-026-71659-z",
+      "pmid": null,
+      "url": "https://www.nature.com/articles/s41598-026-71659-z",
+      "type": "secondary_human_data_method_validation",
+      "population": "human smartwatch HR time series",
+      "n": null,
+      "control": "five imputation algorithms; synthetic missing masks",
+      "measurement": "RMSE and MAE of HR imputation; participant-month series 558 and 1957",
+      "effect": "RMSE 7.53 versus 8.18–10.01 high adherence; 8.81 versus 9.02–15.86 low adherence",
+      "uncertainty": "adjusted p<.05; not confidence limits for event recovery",
+      "confounder": "synthetic masks; repeated participant-months; actual missing event truth unknown",
+      "access": "abstract_and_methods_overview",
+      "role": "counterevidence to blanket rejection of imputation",
+      "data_url": "https://github.com/eeddaann/Periodic-Multi-Scale-Imputation"
+    }
+  ],
+  "source_screen": {
+    "screened": 4,
+    "duplicates": [],
+    "cohort_overlap": "different primary study sites, not exhaustively checked against all historical cohorts; Ling PMID not verified"
+  },
+  "BKM": {
+    "measurement": "y=H(x)+epsilon; label E in {0,1,unknown}; A,B binary detection outputs including unavailable as no detection, not physiological absence; z=H(x)+bias+error",
+    "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary action; v external feedback, zero during transfer; w disturbances; reference measurement may change x",
+    "types": {
+      "a": "known E=1 counts by joint class j=(A=0,B=0),(A=0,B=1),(A=1,*)",
+      "b": "known E=0 counts, same classes",
+      "c": "unknown truth counts, same classes",
+      "r": "independent backup activation probability",
+      "U": "one-sided Clopper-Pearson upper probability bound",
+      "L": "one-sided lower probability bound"
+    },
+    "assumptions": [
+      "fixed contexts and endpoints declared before analysis; one randomly selected eligible window per independently sampled participant per context, with target participant-uniform then window-uniform estimand; dependencies across contexts allowed by union bound",
+      "paired audit outputs fixed before reference label release, reference label correct if available; missing truth unrestricted; no intervention-induced shift or interference for silent backup activation; otherwise revalidate",
+      "fixed sample size and exchangeability within context; no adaptive stopping without alpha spending; no transport to new contexts without data"
+    ],
+    "derivation": "For binary miss D, replace unknown E by 1 if D=1 and 0 otherwise. This maximizes conditional miss probability over unknown truth completions at the population level, not just sample. Among the selected pseudo-positive labels, K|N is binomial under iid participant windows. U(K,N,alpha) bounds the true miss rate. For false incremental alarm define C=1 iff primary=0 and backup=1; reverse E labels and use identical construction. For unconditional rescue lower count only known E=1,C=1, and unconditional incremental false upper include E=0 or unknown with C=1. Bonferroni alpha=.05/(5*2)=.005 yields joint >=.95 coverage for 5 endpoints in 2 contexts. For randomized thinning r, M(r)<=(1-r)*Uprimary+r*Udual; false increment<=r*Ufalse; lower net per window r*(V*Lrescue-W*UfalseJoint-cost)-maintenance. All r covered simultaneously by same bounds; no extra grid multiplicity. Arbitrary mixing of already validated contexts bounded by max conditional bound when denominators nonzero. No claim of transport within a shifted stratum.",
+    "falsification": "Pre-register held-out sites and contexts; assess truth adjudication disagreement, compare reference visible versus concealed without changing physiological task, use participant-level replication; model cannot certify if exchangeability, label correctness, or silent activation fails.",
+    "economics": "Example uses V=50, W=5, activation cost=1, capital cost=30, maintenance=0, miss threshold=.22, incremental conditional false threshold=.12. Synthetic units only. Require positive conservative margin and feasible r; choose maximum margin subject to constraints or abstain.",
+    "test": {
+      "runtime": "JavaScript deterministic binomial probability enumeration and integer cross multiplication; no human data",
+      "code": "function cdf(k,n,p){if(k<0)return 0;if(k>=n)return 1;if(p<=0)return 1;if(p>=1)return 0;let v=0,logC=0;for(let j=0;j<=k;j++){if(j)logC+=Math.log(n-j+1)-Math.log(j);v+=Math.exp(logC+j*Math.log(p)+(n-j)*Math.log1p(-p));}return Math.min(1,v)}\nfunction U(k,n,a){if(n===0||k===n)return 1;let l=0,h=1;for(let i=0;i<48;i++){const m=(l+h)/2;if(cdf(k,n,m)>a)l=m;else h=m}return h}\nfunction L(k,n,a){return 1-U(n-k,n,a)}\nfunction test(){let cases=0,viol=0,maxFailure=0;const alpha=.005;for(let n=1;n<=40;n++){const ups=Array.from({length:n+1},(_,k)=>U(k,n,alpha));for(let j=1;j<100;j++){const p=j/100;let k=-1;while(k+1<=n&&ups[k+1]<p)k++;const fail=cdf(k,n,p);cases++;maxFailure=Math.max(maxFailure,fail);if(fail>alpha+1e-10)viol++}}let completions=0,domViol=0;for(let a=0;a<=4;a++)for(let b=0;b<=4;b++)for(let u=0;u<=4;u++)for(let v=0;v<=4;v++)for(let x=0;x<=u;x++)for(let y=0;y<=v;y++){if(a+b+x+y===0)continue;completions++;if((a+x)*(a+b+u)>(a+u)*(a+b+x+y))domViol++}let failCorrect=0,failNaive=0;for(let k=0;k<=20;k++){const mass=cdf(k,20,.1)-cdf(k-1,20,.1);if(U(k,20,alpha)<.1)failCorrect+=mass;if(U(20*k,400,alpha)<.1)failNaive+=mass}return{cases,viol,maxFailure,completions,domViol,clusterCounterexample:{nIndependent:20,duplicatesEach:20,p:.1,alpha,failCorrect,failNaive}}}\nfunction example(a,b,c){const alpha=.005,n=a.reduce((s,x)=>s+x,0)+b.reduce((s,x)=>s+x,0)+c.reduce((s,x)=>s+x,0),pos=a.reduce((s,x)=>s+x,0),neg=b.reduce((s,x)=>s+x,0);const p=U(a[0]+a[1]+c[0]+c[1],pos+c[0]+c[1],alpha),m=U(a[0]+c[0],pos+c[0],alpha),f=U(b[1]+c[1],neg+c[1],alpha),benefit=L(a[1],n,alpha),falseJoint=U(b[1]+c[1],n,alpha);const net=50*benefit-5*falseJoint-1;const rMin=p<=.22?0:m>.22?null:(p-.22)/(p-m);const rMax=f===0?1:Math.min(1,.12/f);return {a,b,c,n,primaryUpper:p,dualUpper:m,conditionalFalseUpper:f,rescueJointLower:benefit,falseJointUpper:falseJoint,netPerFullActivation:net,rMin,rMax,feasible:rMin!==null&&rMin<=rMax,amortizationFull:net>0?Math.floor(30/net)+1:null}}\nconsole.log(test(),example([4,24,72],[85,2,13],[4,2,4]),example([18,12,70],[75,8,17],[12,5,3]));",
+      "output": {
+        "cases": 3960,
+        "viol": 0,
+        "maxFailure": 0.004997860734779173,
+        "completions": 5600,
+        "domViol": 0,
+        "clusterCounterexample": {
+          "nIndependent": 20,
+          "duplicatesEach": 20,
+          "p": 0.1,
+          "alpha": 0.005,
+          "failCorrect": 0,
+          "failNaive": 0.39174699812516767
+        },
+        "strata": [
+          {
+            "a": [
+              4,
+              24,
+              72
+            ],
+            "b": [
+              85,
+              2,
+              13
+            ],
+            "c": [
+              4,
+              2,
+              4
+            ],
+            "n": 210,
+            "primaryUpper": 0.4484137858625097,
+            "dualUpper": 0.1696927745781167,
+            "conditionalFalseUpper": 0.11836747115462742,
+            "rescueJointLower": 0.06465473543579137,
+            "falseJointUpper": 0.058755973393918026,
+            "netPerFullActivation": 1.9389569048199782,
+            "rMin": 0.8195068782577274,
+            "rMax": 1,
+            "feasible": true,
+            "amortizationFull": 16
+          },
+          {
+            "a": [
+              18,
+              12,
+              70
+            ],
+            "b": [
+              75,
+              8,
+              17
+            ],
+            "c": [
+              12,
+              5,
+              3
+            ],
+            "n": 220,
+            "primaryUpper": 0.5248242912742107,
+            "dualUpper": 0.3885416467887879,
+            "conditionalFalseUpper": 0.22851419029894515,
+            "rescueJointLower": 0.022785355823948805,
+            "falseJointUpper": 0.11261819291240371,
+            "netPerFullActivation": -0.4238231733645783,
+            "rMin": null,
+            "rMax": 0.5251315020875267,
+            "feasible": false,
+            "amortizationFull": null
+          }
+        ],
+        "zeroFailuresNForUpper10pct": 51
+      }
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.44-STRATA",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "prototype": "ATARAXIA-12 unchanged; EUPHORIA is openness to positive experience, not neurochemical control",
+    "architecture": {
+      "OBSERVER": "record independent participant ID and randomly selected context-specific window, separate unknown truth from negative outcomes",
+      "SELECTOR": "apply simultaneous endpoint bounds, optimize backup activation only within predeclared contexts and feasible thresholds",
+      "OPERATOR": "unchanged low-intensity natural breathing; independent assessor and masked backup outputs",
+      "LEARNER": "separate feedback-free retention and daily-life transfer from sensor performance; no learning label based on unresolved truth",
+      "GUARD": "abstain on unseen context, insufficient labels, adverse event, reactivity or reference uncertainty"
+    },
+    "design": "Pre-register low-intensity natural breathing ATARAXIA-12 versus duration/expectancy matched active control; nested randomized masked reference sampling, blinded adjudication, independent replication. Compare one-window-per-participant vs naïve all-windows vs proposed clustered design only after valid estimator; no manipulation of physiological state for validation. Measure attention task accuracy, return-from-wandering latency, acceptance scale, affect regulation, independently validated interoceptive discrimination, positive affect, cognitive effort and adverse events separately; control expectation, common arousal and assessment burden. Assess feedback-free retention and everyday transfer on separate sessions; stop on discomfort, clinician supervision if needed. No clinical substitution."
+  },
+  "mechanism_graph": [
+    {
+      "from": "unknown_truth",
+      "to": "conditional_miss_upper",
+      "sign": "+",
+      "evidence": "mathematical_derivation",
+      "condition": "unknown true events allocated adversarially among miss outputs"
+    },
+    {
+      "from": "duplicated_correlated_windows",
+      "to": "naive_precision",
+      "sign": "+",
+      "evidence": "synthetic_counterexample",
+      "condition": "perfectly correlated copies; apparent not real precision"
+    },
+    {
+      "from": "backup_activation",
+      "to": "joint_miss",
+      "sign": "-",
+      "evidence": "conditional mathematical model",
+      "condition": "paired fixed potential outputs, independent thinning"
+    },
+    {
+      "from": "backup_activation",
+      "to": "incremental_false_alarm",
+      "sign": "+",
+      "evidence": "conditional mathematical model",
+      "condition": "same assumptions"
+    },
+    {
+      "from": "reference_reactivity",
+      "to": "physiological_state",
+      "sign": "unknown",
+      "evidence": "hypothesis",
+      "condition": "requires independent randomization and assessment"
+    },
+    {
+      "from": "imputation",
+      "to": "reconstruction_error",
+      "sign": "-",
+      "evidence": "Ling et al. DOI 10.1038/s41598-026-71659-z",
+      "condition": "synthetic masks and reported comparator; not missing event recovery"
+    }
+  ],
+  "negative": [
+    "Repeated windows cannot substitute for independent participants; zero observed misses does not imply zero risk; no population guarantee for unknown contexts or imperfect truth",
+    "Higher detection accuracy does not establish volitional or selective biological control"
+  ],
+  "red_team": [
+    "one participant-window wastes some data; target differs from time-weighted risk",
+    "CP conservatism and missing truth can make certification impossible",
+    "context definitions and endpoints must be predeclared; reference measurement may itself change state",
+    "separate sensor validation from clinical efficacy; synthetic costs are analyst-selected"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "simultaneous participant-level uncertainty certificate and abstention per context; compare false alarm and rescue net value at equal budget",
+    "ATARAXIA_to_BKM": "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?"
+  },
+  "next_frontier": "Ξ-CLUSTER-REFERENCE",
+  "next_question": "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?",
+  "open_questions": [
+    "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
+    "How can a randomized validation design supply simultaneous finite-sample upper confidence bounds for joint miss and incremental false alarms under context shift, without pooling dependent windows or inducing measurement reactivity?",
+    "Independent event truth, conditional transport, false alarm cost, feedback-free retention and generalization remain open.",
+    "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?",
+    "Independent label accuracy, reactivity, selective control, feedback-free retention and generalization remain unestablished."
+  ],
+  "human_experiments": 0,
+  "safety": "Research and simulation only; no risky autonomic intervention, drug manipulation, or personal records."
+}
