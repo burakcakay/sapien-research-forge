@@ -1,0 +1,352 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-191",
+  "scheduled_slot": "2026-12-30T04:11:21Z",
+  "parent": "BKM-190",
+  "parent_commit": "f3c070730334798db15b1d924523305c0dad7ba9",
+  "status": "synthetic_computed_not_peer_reviewed",
+  "delta": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_primary_reports": 4,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "factorial policy contrast; sharp discrete-curvature extrapolation; endpoint bias and sampling radius; cost allocation"
+  },
+  "sources": [
+    {
+      "author": "Van Hoye et al.",
+      "date": "2015-06-09",
+      "doi": "10.3390/ijerph120606561",
+      "pmid": "26067990",
+      "type": "randomized_human",
+      "population": "human adults",
+      "n": 227,
+      "control": "no feedback vs step feedback vs detailed display vs display+coaching",
+      "measurement": "steps/day, activity minutes, energy expenditure",
+      "effect": "early step increase with pedometer; no significant no-feedback vs pedometer group-by-time interaction; coaching group higher activity than display group",
+      "uncertainty": null,
+      "confounder": "coaching adds social support; no isolated biological control; nonsignificance not equivalence",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26067990/"
+    },
+    {
+      "author": "Godino et al.",
+      "date": "2013-09-16",
+      "doi": "10.1371/journal.pone.0075398",
+      "pmid": "24066178",
+      "type": "randomized_human",
+      "population": "human adults",
+      "n": 466,
+      "n_complete": 391,
+      "control": "no personalized feedback vs three feedback variants, assessor masked",
+      "measurement": "PAEE kJ/kg/day; awareness odds ratio",
+      "effect": {
+        "PAEE_beta": -0.92,
+        "awareness_OR": 1.74
+      },
+      "uncertainty": {
+        "PAEE_CI95": [
+          -3.5,
+          1.66
+        ],
+        "awareness_OR_CI95": [
+          1.05,
+          2.89
+        ]
+      },
+      "confounder": "open participant allocation; missing outcomes, BMI-related exclusion; awareness and activity distinct; no meditation",
+      "access": "PMC selected methods/results and abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24066178/"
+    },
+    {
+      "author": "Vanhelst et al.",
+      "date": "2017-07-11",
+      "doi": "10.1186/s12874-017-0378-5",
+      "pmid": "28693500",
+      "type": "randomized_human",
+      "population": "human youth 10–18 years",
+      "n": 80,
+      "n_complete": 78,
+      "control": "accelerometer awareness vs masked purpose, four days",
+      "measurement": "wear time and activity durations",
+      "effect": "no detected between-group differences in wear time, total, sedentary or moderate-vigorous activity",
+      "uncertainty": null,
+      "confounder": "short follow-up, two missing participants, no equivalence margin; no test of meditation or long-term reactivity",
+      "access": "PubMed abstract and PMC abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28693500/"
+    },
+    {
+      "author": "Isbel et al.",
+      "date": "2020-12",
+      "doi": "10.1037/pas0000957",
+      "pmid": "33271042",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 86,
+      "control": "8-week mindfulness training n=53 vs computerized attention training n=33",
+      "measurement": "MAAS, FFMQ, breath counting performance",
+      "effect": "both interventions affected questionnaire scores; breath counting uniquely responsive to mindfulness group",
+      "uncertainty": null,
+      "confounder": "task overlap with training, construct validity and expectancy; no feedback-free biological selectivity claim",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33271042/"
+    },
+    {
+      "author": "McCambridge et al.",
+      "date": "2011-10-19",
+      "doi": "10.1371/journal.pone.0025223",
+      "pmid": "22039407",
+      "type": "systematic_review",
+      "population": "human behavioral studies",
+      "n": null,
+      "n_studies": 10,
+      "control": "Solomon four-group designs",
+      "measurement": "behavioral outcomes and assessment-by-intervention interactions",
+      "effect": "inconsistent main assessment effects and sparse evidence for interactions; insufficient high-quality evidence for firm conclusion",
+      "uncertainty": null,
+      "confounder": "heterogeneity, few studies, not specific to meditation",
+      "access": "publisher and PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22039407/"
+    }
+  ],
+  "source_screen": {
+    "unique_candidates": 7,
+    "duplicates": [
+      {
+        "doi": "10.1037/pas0001177",
+        "pmid": "36174163"
+      },
+      {
+        "doi": "10.3758/s13428-024-02346-y",
+        "pmid": "38291223"
+      }
+    ],
+    "independent_sample_overlap_verified": false,
+    "search_date": "2026-12-30"
+  },
+  "method_reference": "Solomon four-group design, Hoeffding inequality, Cauchy-Schwarz allocation, discrete second difference; established methods, not new general theorem",
+  "BKM": {
+    "frontier": "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
+    "model": {
+      "state": "x=(target skill, arousal, attention, feedback dependence, physiological outputs)",
+      "observation": "y=H(x)+epsilon; held-out Y in [0,1], possible arm-mean measurement bias <= e",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x,a;theta); a=reference prompt/exposure, u=intent/operator, v=external feedback, w=disturbances; conceptual, not fitted",
+      "types": {
+        "u": "assigned binary operator vs active control",
+        "d": "ordered joint interim measurement/feedback policy index 0,1,2; zero=no interim reference or feedback, common terminal assessment",
+        "mu": "mean potential terminal Y under assigned policy",
+        "tau": "mu(1,d)-mu(0,d)"
+      }
+    },
+    "assumptions": [
+      "independent participants, random assignment within six possible policy cells, consistency, no interference, same terminal endpoint and time, bounded Y; complete data or explicit worst-case missing bounds",
+      "four observed arms d=1,2 only identify tau1,tau2 and I=tau2-tau1; d=0 target only under externally justified M>=abs(tau0-2*tau1+tau2)",
+      "terminal assessment independent of interim feedback but may itself react; arm-specific mean bias <= e independently justified; no feedback during terminal measurement",
+      "fixed policy, no causal separation of measurement dose and feedback visibility if varied jointly"
+    ],
+    "derivation": {
+      "interaction": "I=(mu12-mu02)-(mu11-mu01)",
+      "zero_policy_bound": "tau0 in [-1,1] intersect [2*tau1-tau2-M,2*tau1-tau2+M]; sharp for unrestricted bounded mean potentials and discrete curvature restriction",
+      "sampling": "a=(-2,2,1,-1), arm order (01,11,02,12); R=sqrt(log(2/alpha)/2 * sum a_j^2/n_j); single predeclared contrast, independent observations",
+      "total_radius": "R+M+6e; direct d=0 two-arm radius sqrt(log(2/alpha)/2*(1/n00+1/n10))+2e; for multiple endpoints allocate alpha in advance",
+      "allocation": "continuous n_j proportional to |a_j|/sqrt(c_j); integer symmetric pairs searched; direct sampling compared only for zero-policy target, not interaction identification",
+      "missing": "for Y in [0,1], each assigned arm full-sample mean bracket [sum observed/n,(sum observed+missing)/n]; propagate signs and sampling uncertainty, do not treat missing as zero"
+    },
+    "test": {
+      "language": "JavaScript",
+      "code": "function trial(){\nlet checked=0,violations=0,sharp=0,sharpFailures=0,signReversals=0;\nfor(let t1=-10;t1<=10;t1++)for(let t2=-10;t2<=10;t2++)for(let M=0;M<=20;M++){\n const feasible=[];const lo=Math.max(-10,2*t1-t2-M),hi=Math.min(10,2*t1-t2+M);\n for(let t0=-10;t0<=10;t0++){checked++;if(Math.abs(t0-2*t1+t2)<=M){feasible.push(t0);if(t0<lo||t0>hi)violations++;if(t0*t1<0)signReversals++;}}\n if(feasible.length){sharp++;if(Math.min(...feasible)!==lo||Math.max(...feasible)!==hi)sharpFailures++}else if(lo<=hi)sharpFailures++;\n}\nconst alpha=.05,B=1200,C=Math.log(2/alpha)/2;let best=null;let allocations=0;\nfor(let n1=1;2*n1+4<=B;n1++)for(let n2=1;2*n1+4*n2<=B;n2++){allocations++;const R=Math.sqrt(C*(8/n1+2/n2));if(!best||R<best.R)best={n1,n2,R,cost:2*n1+4*n2}}\nconst direct={n0:B/2,R:Math.sqrt(C*2/(B/2))};\nconst M=.08,eps=.01,delta=.2;const extRadius=best.R+M+6*eps,directRadius=direct.R+2*eps;\nconst continuousMinBudget={extrapolation:C*(4+2*Math.sqrt(2))**2/(delta-M-6*eps)**2,direct:C*4/(delta-2*eps)**2};\nreturn {checked,violations,sharp,sharpFailures,signReversals,allocations,best,direct,alpha,B,M,eps,delta,extRadius,directRadius,continuousMinBudget,counterexample:{tau1:.2,tau2:.3,tau0:[.1,-.3],interaction:.1,curvature:[0,-.4]}}\n}",
+      "output": {
+        "checked": 194481,
+        "violations": 0,
+        "sharp": 7611,
+        "sharpFailures": 0,
+        "signReversals": 25820,
+        "allocations": 89700,
+        "best": {
+          "n1": 352,
+          "n2": 124,
+          "R": 0.26770900724779084,
+          "cost": 1200
+        },
+        "direct": {
+          "n0": 600,
+          "R": 0.07841002756996855
+        },
+        "alpha": 0.05,
+        "B": 1200,
+        "M": 0.08,
+        "eps": 0.01,
+        "delta": 0.2,
+        "extRadius": 0.40770900724779086,
+        "directRadius": 0.09841002756996856,
+        "continuousMinBudget": {
+          "extrapolation": 23889.29452252953,
+          "direct": 227.708608278638
+        },
+        "counterexample": {
+          "tau1": 0.2,
+          "tau2": 0.3,
+          "tau0": [
+            0.1,
+            -0.3
+          ],
+          "interaction": 0.1,
+          "curvature": [
+            0,
+            -0.4
+          ]
+        }
+      },
+      "label": "executed synthetic exact integer grid and finite cost enumeration"
+    },
+    "falsification": "independent randomized zero-interim-reference arm pair can reject assumed M or transfer prediction; held-out endpoint validation can reject e; one finite study cannot establish universal bound",
+    "negative": "positive tau1 and tau2 do not imply positive tau0, even with no noise; four-arm randomization identifies policy interaction but not zero-policy effect without extrapolation assumptions; no biological admin access"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.46-TERTIA",
+    "status": "research_candidate_not_validated",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate policy dose, feedback visibility, terminal measure, missingness",
+      "SELECTOR": "compare direct zero-policy arms to extrapolation under budget; no claim of superiority",
+      "OPERATOR": "LOCK+DECOUPLE vs expectancy/time-matched neutral active control; low-intensity natural breathing",
+      "LEARNER": "estimate factorial contrast, retention and transfer separately",
+      "GUARD": "no positive direction certificate if sampling+structural+measurement bounds include zero; adverse events trigger stop"
+    },
+    "design": {
+      "arms": "2 operator assignments x 3 interim policies including zero; if measurement-vs-feedback separation required, add independently randomized visible/masked feedback at nonzero dose; terminal common assessor masked, no feedback",
+      "outcomes": [
+        "attention task accuracy",
+        "return from mind wandering task/probe (measurement reactivity noted)",
+        "acceptance scale",
+        "emotion regulation",
+        "interoceptive discrimination with independent reference",
+        "positive affect",
+        "time/subjective cognitive load",
+        "adverse events and withdrawal"
+      ],
+      "followup": "feedback-free delayed outcome and daily-life transfer separately; preregister endpoints and multiplicity, record expectancy, arousal and attrition, independent replication",
+      "ablation": "compare joint operator vs active control first; separate LOCK and DECOUPLE only if budget and independent hypothesis justify",
+      "clinical_superiority": false
+    },
+    "new_question": "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?"
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "reference_policy",
+        "type": "assigned_policy"
+      },
+      {
+        "id": "feedback_awareness",
+        "type": "subjective_or_behavioral"
+      },
+      {
+        "id": "activity",
+        "type": "objective_behavior"
+      },
+      {
+        "id": "terminal_outcome",
+        "type": "bounded_measure"
+      },
+      {
+        "id": "operator",
+        "type": "assigned_intervention"
+      },
+      {
+        "id": "zero_policy",
+        "type": "unobserved_counterfactual"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      }
+    ],
+    "edges": [
+      {
+        "from": "reference_policy",
+        "to": "feedback_awareness",
+        "sign": "+",
+        "evidence": [
+          "24066178"
+        ],
+        "conditions": "personalized physical activity feedback, not meditation"
+      },
+      {
+        "from": "reference_policy",
+        "to": "activity",
+        "sign": "null_or_context_dependent",
+        "evidence": [
+          "24066178",
+          "28693500",
+          "26067990"
+        ],
+        "conditions": "short-term physical activity; null not equivalence"
+      },
+      {
+        "from": "operator",
+        "to": "terminal_outcome",
+        "sign": "measure_dependent",
+        "evidence": [
+          "33271042"
+        ],
+        "conditions": "mindfulness vs attention training, breath-counting vs questionnaire; not physiological selectivity"
+      },
+      {
+        "from": "reference_policy",
+        "to": "terminal_outcome",
+        "sign": "unknown",
+        "evidence": [
+          "22039407"
+        ],
+        "conditions": "assessment-by-intervention evidence sparse"
+      },
+      {
+        "from": "reference_policy",
+        "to": "cost",
+        "sign": "+",
+        "evidence": [
+          "synthetic"
+        ],
+        "conditions": "assumed positive marginal burden"
+      },
+      {
+        "from": "terminal_outcome",
+        "to": "zero_policy",
+        "sign": "conditional",
+        "evidence": [
+          "analytic"
+        ],
+        "conditions": "M and endpoint validity required"
+      }
+    ]
+  },
+  "transfers": {
+    "BKM_to_ATARAXIA": "direct zero-interim-reference arms rather than assuming extrapolated retained ability; explicit cost/bias/curvature guard",
+    "ATARAXIA_to_BKM": "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?"
+  },
+  "red_team": [
+    "no valid M or e for human biology; model counterexample reverses direction",
+    "d=0 still terminal assessment and trial awareness, not fully unobserved everyday life",
+    "a joint policy is not a mechanism; expectancy, arousal, learning carryover and selective attrition remain",
+    "cost units, bounded score, M, e and alpha selected synthetically; continuous budget is planning lower bound, not sample size recommendation",
+    "literature predominantly abstract, no raw data; no new human study, selectivity, bidirectional control or clinical efficacy"
+  ],
+  "safety": "public literature, mathematics and synthetic simulation only; low-intensity natural breathing if future ethics-approved research; stop on discomfort, appropriate clinical oversight; no treatment replacement or risky physiology manipulation",
+  "next_frontier": "Ξ-ORTHOGONAL-REFERENCE-FEEDBACK",
+  "open_questions": [
+    "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?",
+    "How can zero-policy transport be separated from terminal measurement reactivity and common arousal?",
+    "How can actual acquisition/maintenance and cognitive burden costs be estimated without imposing a universal value per endpoint?"
+  ]
+}
