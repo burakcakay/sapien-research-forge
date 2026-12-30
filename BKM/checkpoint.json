@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-201",
-  "last_path": "BKM/runs/20261230T141121Z-BKM-201.json",
-  "last_commit": "b1e5804dd644e2184ab0a3ebe20cdbbccd42bf3d",
+  "last_run": "BKM-202",
+  "last_path": "BKM/runs/20261230T151121Z-BKM-202.json",
+  "last_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -905,9 +905,15 @@
     "10.3390/bioengineering13101099",
     "10.1016/j.biopsycho.2023.108662",
     "10.1038/s41746-020-0226-6",
-    "10.1002/sim.4444"
+    "10.1002/sim.4444",
+    "10.1080/08037051.2026.2707794",
+    "10.1177/20552076261415923",
+    "10.1038/s41440-023-01215-z",
+    "10.3390/bios13030321",
+    "10.1097/PSY.0000000000000912",
+    "10.1097/PSY.0000000000001381"
   ],
-  "next_frontier": "Ξ-REFERENCE-SELECTION-EXPIRY",
+  "next_frontier": "Ξ-RARE-EVENT-REFERENCE-BRIDGE",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2102,10 +2108,16 @@
     "42938956",
     "37598881",
     "32047863",
-    "22351623"
+    "22351623",
+    "42775845",
+    "41602947",
+    "36781979",
+    "36979533",
+    "34213862",
+    "40052719"
   ],
-  "next_question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
-  "last_delta": "PONTIS: sharp detector sensitivity envelope with imperfect reference precision and coverage; true-event mixture transport under total variation; selective calibration refresh as constrained finite-horizon control.",
+  "next_question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+  "last_delta": "LIMES: unconditional target-context reference error budget, sharp finite-table sensitivity via adversarial label flips, discrete age-specific simultaneous validation and prefix-gated refresh economics.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2118,14 +2130,14 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.56-PONTIS",
+    "candidate": "v0.57-LIMES",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T141121Z-BKM-201.json",
-    "next_question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
-    "last_run": "BKM-201",
+    "last_path": "BKM/runs/20261230T151121Z-BKM-202.json",
+    "next_question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+    "last_run": "BKM-202",
     "superiority_established": false,
-    "change": "PONTIS: sharp detector sensitivity envelope with imperfect reference precision and coverage; true-event mixture transport under total variation; selective calibration refresh as constrained finite-horizon control.",
-    "last_commit": "b1e5804dd644e2184ab0a3ebe20cdbbccd42bf3d"
+    "change": "LIMES: unconditional target-context reference error budget, sharp finite-table sensitivity via adversarial label flips, discrete age-specific simultaneous validation and prefix-gated refresh economics.",
+    "last_commit": "ab65cc1c378791a30f7de0f2221b4cfda47cf715"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2158,7 +2170,9 @@
     "Can conditional sensitivity be certified without assuming independent detector failures?",
     "Estimate true route acquisition, maintenance and calibration-refresh costs; verify delayed transfer and independent safety.",
     "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
-    "Estimate real route acquisition, maintenance and independent calibration refresh costs; retain safety and delayed transfer."
+    "Estimate real route acquisition, maintenance and independent calibration refresh costs; retain safety and delayed transfer.",
+    "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+    "Estimate real route acquisition, maintenance, calibration refresh costs and independently validated rare-event reference error; retain safety and delayed transfer."
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -3158,6 +3172,137 @@
       "Repeated participants and common-mode failure need cluster/conditional inference, not independent binomial extrapolation.",
       "Reference exposure may alter skill; terminal first-probe factorial tests joint policy, not no-measurement counterfactual.",
       "DP assumes deterministic refresh success, costs and drift; not validated or clinical."
+    ]
+  },
+  "bkm202_open_question": {
+    "question": "Can a randomized reference-bridge design estimate conditional error budgets for rare true outcomes without reference-positive selection, and can a safe policy exploit nonmonotonic calibration ages using independently confirmed context-specific gates rather than fixed renewal intervals?",
+    "output": {
+      "tables": 165,
+      "completions": 32175,
+      "checks": 1476,
+      "viol": 0,
+      "sharp": 0,
+      "eps": 0.05146997846583985,
+      "threshold": 0.12,
+      "anchor_error": 0.02,
+      "routes": [
+        {
+          "name": "A",
+          "counts": [
+            20,
+            40,
+            90,
+            30,
+            50
+          ],
+          "gain": 2,
+          "refresh": 3,
+          "bounds": [
+            0.09146997846583986,
+            0.11146997846583985,
+            0.16146997846583985,
+            0.10146997846583986,
+            0.12146997846583986
+          ],
+          "prefix": 2,
+          "policies": [
+            {
+              "L": 1,
+              "refreshes": 11,
+              "net": -16.671672373480007,
+              "first": null
+            },
+            {
+              "L": 2,
+              "refreshes": 5,
+              "net": 1.3283276265199933,
+              "first": 4
+            }
+          ],
+          "best": {
+            "L": 2,
+            "refreshes": 5,
+            "net": 1.3283276265199933,
+            "first": 4
+          }
+        },
+        {
+          "name": "B",
+          "counts": [
+            10,
+            25,
+            35,
+            45,
+            55
+          ],
+          "gain": 1.6,
+          "refresh": 1.5,
+          "bounds": [
+            0.08146997846583985,
+            0.09646997846583986,
+            0.10646997846583986,
+            0.11646997846583985,
+            0.12646997846583985
+          ],
+          "prefix": 4,
+          "policies": [
+            {
+              "L": 1,
+              "refreshes": 11,
+              "net": -4.477337898784004,
+              "first": null
+            },
+            {
+              "L": 2,
+              "refreshes": 5,
+              "net": 4.522662101215996,
+              "first": 4
+            },
+            {
+              "L": 3,
+              "refreshes": 3,
+              "net": 7.522662101215996,
+              "first": 3
+            },
+            {
+              "L": 4,
+              "refreshes": 2,
+              "net": 9.022662101215996,
+              "first": 3
+            }
+          ],
+          "best": {
+            "L": 4,
+            "refreshes": 2,
+            "net": 9.022662101215996,
+            "first": 3
+          }
+        }
+      ],
+      "counterexample": {
+        "observed_disagreement": 0.02,
+        "world1_true_error": 0.02,
+        "world2_true_error": 0.42,
+        "world2_reference_error": 0.4
+      },
+      "sensitivity_example": {
+        "cells": [
+          4,
+          2,
+          1,
+          1
+        ],
+        "E": 1,
+        "lower": 0.6,
+        "upper": 0.8
+      },
+      "note": "All counts synthetic; true sensitivity conditional on true event exists. Simultaneous 10-cell Hoeffding assumes independent participant-level Bernoulli measurements and independently valid fixed target reference error bound."
+    },
+    "limits": [
+      "Even zero disagreement cannot establish sensitivity or specificity without external truth constraints; rare events can have high conditional error despite small unconditional error.",
+      "Age-cell confidence is not continuous-time safety, selection or reuse without correction invalidates confidence; conditional bias and common arousal may persist.",
+      "Renewal does not guarantee restoration; source studies concern sensors/measurement, not biological controllability.",
+      "Costs, error budgets, thresholds and retention synthetic; safety not monetized."
     ]
   }
 }
