@@ -1,0 +1,380 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-190",
+  "scheduled_slot": "2026-12-30T03:11:21Z",
+  "parent": "BKM-189",
+  "parent_commit": "be196f53eb676b06839ed0a0c1434be752dd31a8",
+  "status": "synthetic_computed_not_peer_reviewed",
+  "delta": {
+    "new_dois": 6,
+    "new_pmids": 5,
+    "new_primary_reports": 3,
+    "new_selective_control": false,
+    "computed": true,
+    "math": "participant-weighted bounded cluster averages, empirical Bernstein and cost-ICC allocation; missing truth brackets; reactivity interaction"
+  },
+  "sources": [
+    {
+      "author": "Soltani et al.",
+      "date": "2025-05-21",
+      "doi": "10.2196/60284",
+      "pmid": "40397926",
+      "url": "https://www.jmir.org/2025/1/e60284/",
+      "type": "primary_secondary_analysis_human_observational_natural_experiment",
+      "population": "human wearable cohort",
+      "n": 46217,
+      "control": "weekday/weekend; within-person vs aggregated comparisons",
+      "measurement": "heart rate, sample-pair count, standardized effect size",
+      "effect": "within-person comparison required about 40-fold fewer sample pairs at significance, with 4–5-fold larger effect size at significance",
+      "uncertainty": null,
+      "confounder": "nonrandom weekend behaviors, cohort selection; different estimands and tests; not a meditation experiment or transferable effect size",
+      "access": "publisher full text selected methods/results"
+    },
+    {
+      "author": "McKiernan et al.",
+      "date": "2026-09-01",
+      "doi": "10.31349/revmexfis.72.051102",
+      "pmid": null,
+      "url": "https://rmf.smf.mx/ojs/index.php/rmf/article/view/8266",
+      "type": "method_demonstration_human_and_animal",
+      "population": "human ECG volunteers and Drosophila larvae",
+      "n": null,
+      "control": "pooled vs subject-representative analysis",
+      "measurement": "physiological signal distributions",
+      "effect": "subject-level distribution comparison avoids treating repeated observations as separate subjects",
+      "uncertainty": null,
+      "confounder": "no extracted numerical effect or sample size; demonstration not causal control",
+      "access": "publisher abstract and figure caption"
+    },
+    {
+      "author": "Ch et al.",
+      "date": "2026-04-16",
+      "doi": "10.1016/j.concog.2026.104058",
+      "pmid": "41997084",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41997084/",
+      "type": "primary_human_longitudinal_EMA",
+      "population": "human",
+      "n": null,
+      "control": "variation in study duration, sample size, daily probes and compliance",
+      "measurement": "self-reported thought dimensions, affective valence, reliability",
+      "effect": "thought reports became more reliable with duration; relationships changed with duration and to lesser extent probe frequency",
+      "uncertainty": null,
+      "confounder": "self-report reactivity, nonrandom compliance; reliability not accuracy",
+      "access": "indexed abstract"
+    },
+    {
+      "author": "Pirla et al.",
+      "date": "2022-04-05",
+      "doi": "10.3758/s13428-022-01829-0",
+      "pmid": "35381955",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35381955/",
+      "type": "secondary_human_data_empirical_sampling_analysis",
+      "population": "human experience sampling dataset",
+      "n": 7016,
+      "control": "alternative time schedules and sample sizes",
+      "measurement": "affect dynamics, power and estimate accuracy",
+      "effect": "200 participants and 20 observations adequate for medium associations for most studied measures; dispersed sampling benefited time-independent variability; no universal temporal design advantage",
+      "uncertainty": null,
+      "confounder": "dataset-specific effect and compliance; not confirmatory prospective comparison",
+      "access": "abstract"
+    },
+    {
+      "author": "McCarthy et al.",
+      "date": "2015-07-23",
+      "doi": "10.1111/add.12996",
+      "pmid": "26011583",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26011583/",
+      "type": "primary_human_randomized",
+      "population": "adult smoking cessation study",
+      "n": 110,
+      "control": "once versus six EMA prompts/day for four weeks",
+      "measurement": "cessation odds ratio; positive affect rating regression coefficient",
+      "effect": "cessation OR 1.367; prolonged abstinence OR 1.040; positive affect B=-0.430, SE=.196, p=.03 with frequent EMA",
+      "uncertainty": "cessation 95% CI .603–3.098; prolonged abstinence .453–2.388",
+      "confounder": "cessation context, secondary subjective outcomes, n=94 secondary analysis, multiplicity; null not equivalence",
+      "access": "abstract",
+      "role": "counterevidence to universal behavioral reactivity, also evidence of endpoint-specific reactivity"
+    },
+    {
+      "author": "Cipryan and Litschmannova",
+      "date": "2012-09-11",
+      "doi": "10.1080/02640414.2012.721931",
+      "pmid": "22963409",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22963409/",
+      "type": "primary_human_test_retest",
+      "population": "human young adults",
+      "n": 99,
+      "control": "immediate versus several-day retest",
+      "measurement": "short-term HRV indices, ICC and agreement",
+      "effect": "substantial within-person variation despite relatively smaller contribution to total variation for most indices",
+      "uncertainty": null,
+      "confounder": "postural protocol and young sample; no extracted numeric ICC; no meditation control",
+      "access": "abstract"
+    }
+  ],
+  "source_screen": {
+    "screened_unique_ids": 9,
+    "duplicate": [
+      "10.1037/pas0001177"
+    ],
+    "not_added_method_only": [
+      "10.1186/s12874-021-01414-7",
+      "10.1002/sim.1154"
+    ],
+    "sample_independence_verified": false,
+    "ledger_comparison_sha": "8c5e661a7d879fc87c6136307139312e31da4f78"
+  },
+  "method_reference": {
+    "author": "Maurer and Pontil",
+    "year": 2009,
+    "url": "https://arxiv.org/abs/0907.3740",
+    "type": "known theorem, not counted as new biological evidence"
+  },
+  "BKM": {
+    "frontier": "Ξ-CLUSTER-REFERENCE",
+    "question": "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?",
+    "model": {
+      "x": "latent physiological state, learned skill and reference-reactive state",
+      "u": "voluntary low-intensity operator input",
+      "v": "feedback/reference exposure",
+      "w": "context, arousal, disturbance",
+      "theta": "unknown pathway, variance and measurement parameters",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "observation": "y=H(x)+epsilon; separate instrument error and physiological reference reactivity",
+      "estimand": "participant-uniform, window-uniform event-conditioned miss M=E[A_i]/E[D_i]; not mean per-participant conditional miss or pooled unequal-window estimand",
+      "A": "cluster average of true event times detector-negative",
+      "D": "cluster average of true event",
+      "sampling": "iid participants within each prespecified stratum; same fixed m randomly selected target windows per participant; no shared shocks across participants; arbitrary within-person dependence for bounded mean inference; sampling does not change target for this estimand unless explicitly indexed by reference schedule",
+      "missing": "A- verified positive detector-negative, A+ adds missing truth detector-negative; D- verified positive, D+ adds all missing truth; per-window indicators averaged per subject",
+      "bound": "For each endpoint and stratum obtain one-sided empirical Bernstein bounds separately on means of A+,D-,A-,D+; r=sqrt(2*S²*ln(2/alpha)/n)+7*ln(2/alpha)/(3*(n-1)); S² unbiased across independent cluster averages. Combine fixed known strata weights by summation, then ratio [max(0,L_A/U_D),min(1,U_A/L_D)]; if denominator lower <=0 abstain from upper certification. Four bounds x 8 endpoints x 2 strata: alpha=.05/64. Hoeffding alternative must be prespecified or separately allocate error if selecting min. No MAR assumption; correct verified truth assumed.",
+      "derivation": "A-<=A<=A+, D-<=D<=D+ pointwise; bound each iid cluster mean via known empirical Bernstein inequality and union bound; ratios monotone for positive denominator. Equal cluster weights target participant-uniform population.",
+      "cost_model": "Under exchangeable windows with variance sigma² and common ICC rho>=0, Var(mean)=sigma²*(rho+(1-rho)/m)/n; cost n(c0+c1*m), continuous optimum m*=sqrt(c0(1-rho)/(c1*rho)), clipped to >=1 and feasibility. With floor budget enumerate integer designs. rho=0 boundary, rho=1 one window. Planning model only, not confidence guarantee. Added fixed acquisition K and maintenance per batch must be subtracted from avoided batch cost; amortization iff positive net recurring savings.",
+      "falsification": "External replication with equal-cost randomized designs; compare actual variance and coverage, randomization protocol, reference-by-operator interaction and independent outcome. Invalid verified label, unequal selection or correlated subjects violate theorem assumptions."
+    },
+    "negative": [
+      "Dense reference cannot be treated as independent information when rho=1; no guaranteed variance reduction.",
+      "Same true effect 0 with reference-by-operator interaction +0.2 produces observed +0.2, indistinguishable from true +0.2 without interaction at a single intensity.",
+      "Unequal informative cluster sizes: participant A 1/1 miss, participant B 0/9 miss; participant-uniform mean .5 versus pooled .1 (all windows true events).",
+      "No proof of selective/bidirectional physiological access, retention or transfer."
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "function compute(){\nconst bin=(n,k)=>{let z=1;for(let j=1;j<=k;j++)z*=(n-j+1)/j;return z};\nlet cases=0,states=0,maxFailure=0,maxMassError=0,violations=0;\nfor(const n of [12,40,80])for(const m of [1,2,3])for(const mix of [[.1,.2,.7],[.4,.5,.1],[.05,.9,.05],[.49,.02,.49]]){\nconst probs=Array.from({length:m+1},(_,k)=>mix.reduce((a,w,j)=>a+w*bin(m,k)*(j/2)**k*(1-j/2)**(m-k),0));\nconst mu=mix[1]/2+mix[2],lf=[0];for(let j=1;j<=n;j++)lf.push(lf[j-1]+Math.log(j));\nlet mass=0,fail=[0,0],hf=[0,0],cnt=0;const alphas=[.05,.005];\nfunction rec(k,left,sum,sq,lp){if(k===m){const p=Math.exp(lf[n]+lp-lf[left]+left*Math.log(probs[k]));const x=(sum+k*left)/(n*m);const v=Math.max(0,((sq+k*k*left)/(m*m)-n*x*x)/(n-1));mass+=p;cnt++;alphas.forEach((a,i)=>{const l=Math.log(2/a),r=Math.sqrt(2*v*l/n)+7*l/(3*(n-1));if(x+r<mu-1e-12)fail[i]+=p;if(x+Math.sqrt(Math.log(1/a)/(2*n))<mu-1e-12)hf[i]+=p});return;}for(let j=0;j<=left;j++)rec(k+1,left-j,sum+k*j,sq+k*k*j,lp-lf[j]+j*Math.log(probs[k]));}\nrec(0,n,0,0,0);states+=cnt;cases+=2;maxMassError=Math.max(maxMassError,Math.abs(mass-1));alphas.forEach((a,i)=>{maxFailure=Math.max(maxFailure,fail[i]/a);if(fail[i]>a+1e-10||hf[i]>a+1e-10)violations++});}\nconst B=1200,c0=20,c1=1,rows=[];for(const rho of [0,.02,.2,.8,1]){const all=Array.from({length:30},(_,i)=>{const m=i+1,n=Math.floor(B/(c0+c1*m));return {m,n,varFactor:(rho+(1-rho)/m)/n,cost:n*(c0+c1*m)}});const best=all.reduce((a,b)=>b.varFactor<a.varFactor?b:a);rows.push({rho,best,one:all[0],reduction:1-best.varFactor/all[0].varFactor});}\nlet missingCases=0,missingViolations=0;for(let obs=0;obs<6**4;obs++){let x=obs;const w=[];for(let j=0;j<4;j++){w.push(x%6);x=Math.floor(x/6);}const lowerA=w.filter(z=>z===2).length,upperA=lowerA+w.filter(z=>z===4).length,lowerD=w.filter(z=>z===2||z===3).length,upperD=lowerD+w.filter(z=>z>=4).length;const unknown=w.filter(z=>z>=4).length;for(let b=0;b<2**unknown;b++){let j=0,aa=0,dd=0;for(const z of w){const truth=z>=4?((b>>j++)&1):+(z>=2);aa+=truth*(1-z%2);dd+=truth;}missingCases++;if(aa<lowerA||aa>upperA||dd<lowerD||dd>upperD)missingViolations++;}}\nreturn {cases,states,maxFailureRatio:maxFailure,maxMassError,violations,missingCases,missingViolations,rows};} compute();",
+      "output": {
+        "cases": 72,
+        "states": 436340,
+        "maxFailureRatio": 0.00009869985570604587,
+        "maxMassError": 3.8191672047105385e-14,
+        "violations": 0,
+        "missingCases": 4096,
+        "missingViolations": 0,
+        "rows": [
+          {
+            "rho": 0,
+            "best": {
+              "m": 30,
+              "n": 24,
+              "varFactor": 0.001388888888888889,
+              "cost": 1200
+            },
+            "one": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "reduction": 0.9208333333333333
+          },
+          {
+            "rho": 0.02,
+            "best": {
+              "m": 30,
+              "n": 24,
+              "varFactor": 0.0021944444444444446,
+              "cost": 1200
+            },
+            "one": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "reduction": 0.8749166666666667
+          },
+          {
+            "rho": 0.2,
+            "best": {
+              "m": 10,
+              "n": 40,
+              "varFactor": 0.007000000000000001,
+              "cost": 1200
+            },
+            "one": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "reduction": 0.601
+          },
+          {
+            "rho": 0.8,
+            "best": {
+              "m": 2,
+              "n": 54,
+              "varFactor": 0.016666666666666666,
+              "cost": 1188
+            },
+            "one": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "reduction": 0.04999999999999993
+          },
+          {
+            "rho": 1,
+            "best": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "one": {
+              "m": 1,
+              "n": 57,
+              "varFactor": 0.017543859649122806,
+              "cost": 1197
+            },
+            "reduction": 0
+          }
+        ]
+      },
+      "scope": "exact multinomial enumeration in floating point of finite synthetic distributions; not empirical evidence or universal proof; missing assignment exhaustive; no human data",
+      "cost_assumptions": {
+        "budget": 1200,
+        "participant_setup": 20,
+        "window_cost": 1,
+        "max_windows": 30
+      }
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.45-CLUSTER",
+    "status": "research_candidate_not_validated",
+    "prototype": "ATARAXIA-12 preserved",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate subject, window, reference exposure, missingness and reference quality",
+      "SELECTOR": "pre-register equal-cost allocation and known strata weights; choose based on pilot variance independent of confirmatory sample",
+      "OPERATOR": "natural breathing, low intensity, unchanged seven operators",
+      "LEARNER": "cluster-level bounded estimates and retention/transfer separately",
+      "GUARD": "abstain when denominator weak or missingness prevents bound; do not equate repeated reports with independent people"
+    },
+    "experiment": {
+      "design": "parallel randomized 2x2 operator (LOCK+DECOUPLE vs matched neutral attention active control) x sparse/dense noninvasive report schedules, 12-minute session same duration; natural breathing; independently scheduled held-out outcome and delayed feedback-free test; pre-register dose, order and primary endpoint; assess expectancy before assignment disclosure where feasible, common arousal separately, blinded outcome adjudication, record adverse events and burden; replication by independent team",
+      "endpoints": [
+        "attention accuracy",
+        "return from mind wandering latency",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy vs independently validated reference",
+        "positive affect",
+        "cognitive time/effort",
+        "adverse events"
+      ],
+      "ablation": "compare dense vs sparse within each operator; interaction difference-in-differences; factorial does not identify no-monitoring counterfactual without additional assumptions or arm",
+      "null": "no demonstrated superiority, optimum biological dose, or independent control; budget example only"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "rho",
+        "type": "dependence_parameter"
+      },
+      {
+        "id": "variance",
+        "type": "sampling_uncertainty"
+      },
+      {
+        "id": "reference_dose",
+        "type": "measurement_exposure"
+      },
+      {
+        "id": "observed_effect",
+        "type": "measurement"
+      },
+      {
+        "id": "missing",
+        "type": "verification_gap"
+      },
+      {
+        "id": "interval_width",
+        "type": "identification_uncertainty"
+      },
+      {
+        "id": "operator",
+        "type": "voluntary_input"
+      }
+    ],
+    "edges": [
+      {
+        "from": "rho",
+        "to": "variance",
+        "sign": "+",
+        "evidence": "analytic exchangeable model",
+        "conditions": "m>1, fixed n,m"
+      },
+      {
+        "from": "missing",
+        "to": "interval_width",
+        "sign": "+",
+        "evidence": "pointwise brackets",
+        "conditions": "fixed sample and verified labels; identification interval weakly expands, not necessarily empirical variance radius"
+      },
+      {
+        "from": "reference_dose",
+        "to": "observed_effect",
+        "sign": "unknown",
+        "evidence": [
+          "10.1111/add.12996",
+          "10.1016/j.concog.2026.104058"
+        ],
+        "conditions": "endpoint and population dependent, not causal physiological selectivity"
+      },
+      {
+        "from": "operator",
+        "to": "observed_effect",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "randomized factorial and independent outcome needed"
+      }
+    ]
+  },
+  "transfers": {
+    "BKM_to_ATARAXIA": "participant-weighted verification and pre-registered equal-cost repeated sampling; no false independence; separate measurement interaction",
+    "ATARAXIA_to_BKM": "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?"
+  },
+  "red_team": [
+    "Bound depends on independent clusters, honest target sampling, valid verified labels; informative missingness is bracketed but participant selection remains unaddressed.",
+    "Synthetic coverage grid is conservative and small; cannot prove universal coverage or optimal design.",
+    "ICC exchangeability and known costs are planning hypotheses; clustered shocks, temporal order, dropout, reactivity and calibration maintenance can erase gains.",
+    "Factorial contrasts compare reference doses, not an unobserved reference-free state; active control may affect attention."
+  ],
+  "safety": "No risky self-experiment, chemical manipulation or clinical substitution; low-intensity natural breathing only; stop on distress and seek expert oversight if needed.",
+  "next_frontier": "Ξ-REFERENCE-REACTIVITY-FACTORIAL",
+  "open_questions": [
+    "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
+    "Independent label accuracy, selective control, feedback-free retention, generalization and clinical superiority remain open."
+  ]
+}
