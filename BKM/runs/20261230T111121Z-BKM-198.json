@@ -1,0 +1,350 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-198",
+  "scheduled_slot": "2026-12-30T11:11:21Z",
+  "parent": "BKM-197",
+  "parent_commit": "feeb328d1f57f758d7736102e32b0a89be83e22c",
+  "status": "research_candidate_not_validated",
+  "delta": "Ξ-NOISY-ABLATION-GATE: distinguish intersection-union certification from simultaneous bounds; adaptive deletion selection and independent confirmation; compare direct vs edge planning.",
+  "sources": [
+    {
+      "authors": "Simonsson et al.",
+      "date": "2026-09-14",
+      "doi": "10.2196/95628",
+      "pmid": "42735902",
+      "n": 5049,
+      "control": "internet as usual; randomized 5 vs 10 minute meditation",
+      "measurement": "distressing experience, negative affect",
+      "unit": "OR; event proportion",
+      "effect": "204/4925 distress; meditation vs control OR 1.05; 10 vs 5 min OR 1.42",
+      "uncertainty": "95% CI 0.76–1.47 and 1.07–1.89 respectively",
+      "confounders": [
+        "secondary analysis",
+        "self-report",
+        "short exposure",
+        "same cohort as PMID 42585723"
+      ],
+      "role": "positive and negative evidence: dose safety gate; null group difference not equivalence",
+      "id": "S1",
+      "type": "randomized_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42735902",
+      "read": "abstract",
+      "source_independence_verified": null
+    },
+    {
+      "authors": "Zhou et al.",
+      "date": "2026-04-07 online; 2026-11 issue",
+      "doi": "10.1080/10615806.2026.2655786",
+      "pmid": "41946514",
+      "n": 85,
+      "control": "neutral audio",
+      "measurement": "PSS, PANAS, HRV LF/HF, cortisol, FFMQ",
+      "unit": "scale points; dimensionless LF/HF",
+      "effect": "PSS -5.00; LF/HF -0.65; positive affect +7.39",
+      "uncertainty": "95% CI [-9.50,-0.52], [-1.16,-0.13], [3.81,10.97]",
+      "confounders": [
+        "young men only",
+        "LF/HF is not selective autonomic control",
+        "mediation assumptions; respiration and expectancy"
+      ],
+      "role": "context-specific physiological and subjective outcomes",
+      "id": "S2",
+      "type": "randomized_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41946514",
+      "read": "abstract",
+      "source_independence_verified": null
+    },
+    {
+      "authors": "Ang et al.",
+      "date": "2026-07-22",
+      "doi": "10.1177/10499091261471078",
+      "pmid": "42487163",
+      "n": 40,
+      "control": "attention-matched supportive listening",
+      "measurement": "overall suffering score; FACIT-Sp12; adverse events",
+      "unit": "scale points",
+      "effect": "median overall suffering change -2.5 vs -1.0; no adverse events reported",
+      "uncertainty": "p<.001 for suffering; CI not extracted",
+      "confounders": [
+        "open label",
+        "acute palliative care setting",
+        "small sample"
+      ],
+      "role": "rare-event zero-count illustration",
+      "id": "S3",
+      "type": "randomized_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42487163",
+      "read": "abstract",
+      "source_independence_verified": null
+    },
+    {
+      "authors": "Laulan et al.",
+      "date": "2026-10-01 online; 2026-12 issue",
+      "doi": "10.1037/xap0000587",
+      "pmid": "42821399",
+      "n": 113,
+      "analyzed_n": 106,
+      "control": "matched active control",
+      "measurement": "associative memory accuracy, coherence, emotional ratings",
+      "unit": "accuracy; ratings",
+      "effect": "no reliable attenuation of sadness-related memory costs; Bayesian evidence favored null for accuracy",
+      "uncertainty": null,
+      "confounders": [
+        "acute combined induction",
+        "young adults",
+        "task-specific outcome"
+      ],
+      "role": "counterevidence to generalized transfer",
+      "id": "S4",
+      "type": "randomized_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42821399",
+      "read": "abstract",
+      "source_independence_verified": null
+    },
+    {
+      "authors": "Demarzo et al.",
+      "date": "2017-08-08",
+      "doi": "10.3389/fpsyg.2017.01343",
+      "pmid": "28848465",
+      "n": 141,
+      "control": "8 vs 4 sessions and matched no-treatment",
+      "measurement": "mindfulness, affect, self-compassion, resilience, anxiety, depression",
+      "unit": "scale points",
+      "effect": "similar mindfulness and positive affect improvements; self-kindness at 6 months favored standard course",
+      "uncertainty": "no adequately powered noninferiority design",
+      "confounders": [
+        "quasi-experimental",
+        "undergraduates",
+        "no-treatment comparator"
+      ],
+      "role": "abbreviation candidate; nonsignificance not equivalence",
+      "type": "controlled_human",
+      "id": "S5",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28848465",
+      "read": "abstract",
+      "source_independence_verified": null
+    }
+  ],
+  "source_screen": {
+    "candidates": [
+      {
+        "doi": "10.2196/95628",
+        "pmid": "42735902",
+        "new": true
+      },
+      {
+        "doi": "10.1177/15500594251393583",
+        "pmid": "41342774",
+        "new": false
+      },
+      {
+        "doi": "10.1080/10615806.2026.2655786",
+        "pmid": "41946514",
+        "new": true
+      },
+      {
+        "doi": "10.1177/10499091261471078",
+        "pmid": "42487163",
+        "new": true
+      },
+      {
+        "doi": "10.1037/xap0000587",
+        "pmid": "42821399",
+        "new": true
+      },
+      {
+        "doi": "10.3389/fpsyg.2017.01343",
+        "pmid": "28848465",
+        "new": true
+      }
+    ],
+    "historical_independent_samples": null,
+    "overlap": "Simonsson adverse analysis shares cohort with PMID 42585723; independent publication not necessarily independent participants."
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(s,a,z): retained skill, accessibility, transient state",
+      "observation": "y=H(x)+epsilon; bounded endpoint scores [0,1] after prespecified transformation",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); unknown, not fitted; illustrative ds/dt=-Lambda*s+B*u+C*v+J(s,u), da/dt=f(s,a,u,w), dz/dt=-Gamma*z+G*u+Gv*v+Gw*w",
+      "u": "voluntary low intensity operator assignment",
+      "v": "external feedback",
+      "w": "context, arousal, disturbances",
+      "theta": null
+    },
+    "derivation": "For a fixed deletion candidate define D_j=E[Y_delete]-E[Y_full] for favorable-oriented endpoints, noninferiority D_j> -delta_j. Include separate absolute adverse-event upper bound and, if required, excess harm bound. Under any failed criterion, all-pass certification is subset of rejecting one true null, so intersection-union test at alpha controls false certification for ONE fixed candidate without endpoint multiplicity correction (not simultaneous confidence intervals). For simultaneous one-sided coverage use alpha/J by union bound; for 7 data-selected candidates alpha/(7J) or independent locked confirmatory sample with conditional coverage. For n independent participants per arm and bounded independent observations, Hoeffding lower bound Dhat-sqrt(log(1/a)/n)-b for independently justified contrast bias b. Zero observed events among n independent complete observations: exact one-sided upper 1-a^(1/n). Safety gate independent of economics. Three-edge additive reconstruction with zero residual and zero bias requires individual radii r/3 and a=alpha/(3J), contrast errors sum; direct estimate with b=.02 still cheaper in illustrative equal-cost design. This is known IUT/Bonferroni/Hoeffding/Clopper-Pearson, not novel theorem.",
+    "assumptions": [
+      "independent participants, fixed n and prespecified bounded outcomes, margins, contexts, analysis and direction",
+      "independent confirmation sample and locked choice, no repeated peeking",
+      "complete accurate adverse-event ascertainment; no informative dropout",
+      "synthetic independent candidate nulls for counterexample; exact binomial proxy, not clinical design power",
+      "edge additivity and zero residual optimistic; equal cost per independent contrast; planning radius not power"
+    ],
+    "economics": "For fixed horizon N, deletion net lower bound D_econ=S_total-sum_j V_j*loss_upper_j; only after every safety and noninferiority gate passes. New test amortizes if expected/worst-case decision loss reduction exceeds its acquisition plus burden; no clinical safety tradeoff. Direct vs 3-edge contrast sample planning at r=.10, b=.02 direct, zero edge bias; actual cost parameters unknown.",
+    "falsification": "Reject model assumptions if blinded holdout violates bias calibration, correlated participant windows are treated independently, dropout differs by arm, or preregistered delayed endpoint falls below margin. Reject deletion if any criterion fails; failure to certify is not evidence of inferiority.",
+    "test": {
+      "language": "JavaScript",
+      "code": "function test(){\nconst alpha=.05;\nfunction tail(n,p,k){let s=0;for(let i=k;i<=n;i++){let b=1;for(let j=1;j<=i;j++)b*= (n-j+1)/j;s+=b*p**i*(1-p)**(n-i)}return s}\nlet checks=0,viol=0,naive=0,maxNaive=0,maxCorrect=0;\nfor(let n=10;n<=100;n+=5)for(let m=1;m<=7;m++){\n let k=n+1,kb=n+1;for(let i=0;i<=n;i++){if(k===n+1&&tail(n,.5,i)<=alpha)k=i;if(kb===n+1&&tail(n,.5,i)<=alpha/m)kb=i}\n for(let j=0;j<=20;j++){const p=j/40,t=tail(n,p,k),b=tail(n,p,kb),f=1-(1-t)**m,g=1-(1-b)**m;checks++;if(f>alpha+1e-12)naive++;if(g>alpha+1e-12||t>alpha+1e-12)viol++;maxNaive=Math.max(maxNaive,f);maxCorrect=Math.max(maxCorrect,g)}\n}\nconst m=7,J=16,r=.10,bias=.02;\nconst n=a=>Math.ceil(Math.log(1/a)/(r-bias)**2);\nconst nZero=(a,p)=>Math.ceil(Math.log(a)/Math.log(1-p));\nconst planning={directIUT:n(alpha),directJoint:n(alpha/J),allCandidatesJoint:n(alpha/(J*m)),allCandidatesIUT:n(alpha/m),edge3Each:Math.ceil(Math.log(3*J/alpha)/(r/3)**2),zeroEvents:{individual:nZero(alpha,.05),joint:nZero(alpha/J,.05),allCandidates:nZero(alpha/(J*m),.05),upperAt20:1-alpha**(1/20)}};\nreturn {checks,viol,naive,maxNaive,maxCorrect,continuousWitness:{single:alpha,seven:1-(1-alpha)**7,split:alpha},planning};\n} ",
+      "output": {
+        "checks": 2793,
+        "viol": 0,
+        "naive": 186,
+        "maxNaive": 0.2984071218396276,
+        "maxCorrect": 0.04936857335269451,
+        "continuousWitness": {
+          "single": 0.05,
+          "seven": 0.3016627039062503,
+          "split": 0.05
+        },
+        "planning": {
+          "directIUT": 469,
+          "directJoint": 902,
+          "allCandidatesJoint": 1206,
+          "allCandidatesIUT": 773,
+          "edge3Each": 6181,
+          "zeroEvents": {
+            "individual": 59,
+            "joint": 113,
+            "allCandidates": 151,
+            "upperAt20": 0.13910834066826516
+          }
+        }
+      },
+      "kind": "executed finite exact binomial enumeration and analytic planning; not empirical"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.53-LIMEN",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "base": "ATARAXIA-12 unchanged",
+    "architecture": {
+      "OBSERVER": "separate endpoints, participant-level records, adverse events and missingness",
+      "SELECTOR": "screen candidates on discovery data; lock one before independent confirmation",
+      "OPERATOR": "full package vs one deletion with matched neutral time; active comparator to check assay sensitivity; natural breathing only",
+      "LEARNER": "7 and 28 day first-probe feedback-free and daily-life transfer; independent replication",
+      "GUARD": "prespecified endpoint-specific NI and adverse event margins, all pass; no safety tradeoff"
+    },
+    "endpoints": [
+      "attention",
+      "return from mind wandering",
+      "acceptance",
+      "emotion regulation",
+      "interoceptive accuracy",
+      "positive affect",
+      "cognitive cost",
+      "safety"
+    ],
+    "design": "Randomize independent participants across full and deletion packages plus matched active control; stratify by two prespecified contexts (or appropriately model repeated participant observations); measure expectancy and common arousal, blind endpoint raters, preregister missingness sensitivity and separate safety event surveillance. J=16 is illustrative one-sided bounds for 8 endpoints x2 contexts; if additional endpoints/times/harm contrasts are required J increases. Safety absolute and excess risk may need both; no actual margins chosen. No component deletion authorized."
+  },
+  "HOLODATA": {
+    "nodes": [
+      "assignment",
+      "retained_skill",
+      "transient_state",
+      "expectancy",
+      "arousal",
+      "endpoint",
+      "adverse_event",
+      "cost",
+      "screen_selection"
+    ],
+    "edges": [
+      {
+        "from": "assignment",
+        "to": "endpoint",
+        "sign": "context-dependent",
+        "evidence": [
+          "S2"
+        ],
+        "condition": "randomized package effects, not selective control"
+      },
+      {
+        "from": "assignment",
+        "to": "adverse_event",
+        "sign": "context-dependent",
+        "evidence": [
+          "S1",
+          "S3"
+        ],
+        "condition": "acute exposure and self-report"
+      },
+      {
+        "from": "screen_selection",
+        "to": "naive_false_certification",
+        "sign": "+",
+        "evidence": [
+          "mathematical_counterexample"
+        ],
+        "condition": "reuse unadjusted selection data"
+      },
+      {
+        "from": "expectancy",
+        "to": "endpoint",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis/confounder"
+      },
+      {
+        "from": "arousal",
+        "to": "endpoint",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis/confounder"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "IUT all-pass gate for single locked candidate versus simultaneous bounds when reporting all criteria; use independent confirmatory group after screening.",
+    "ATARAXIA_to_BKM": "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?"
+  },
+  "red_team": [
+    "IUT does not guarantee simultaneous coverage or individual harm absence; multiple candidates or optional stopping invalidate nominal gate.",
+    "Absolute zero-event bound assumes complete ascertainment; missing adverse outcomes need worst-case sensitivity.",
+    "No clinical margins or costs established; no sample size power claim; active control assay sensitivity required.",
+    "Short-term package response does not identify selective, bidirectional, durable biological control. Historical study sample overlap unknown."
+  ],
+  "negative_null": [
+    "At least one failed criterion prevents certification; no deletion established.",
+    "Endpoint improvement not transferable by assumption; null EEG/memory and adverse-event uncertainty.",
+    "No raw human data or new physiological control evidence."
+  ],
+  "next_frontier": "Ξ-ADAPTIVE-HOLDOUT-HARM",
+  "next_question": "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?",
+  "open_questions": [
+    "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
+    "How can a randomized validation design supply simultaneous finite-sample upper confidence bounds for joint miss and incremental false alarms under context shift, without pooling dependent windows or inducing measurement reactivity?",
+    "Independent event truth, conditional transport, false alarm cost, feedback-free retention and generalization remain open.",
+    "How can participant-level random reference sampling be made more efficient with bounded cluster averages or stratified inclusion weights, while preserving finite-sample bounds and quantifying reference reactivity separately?",
+    "Independent label accuracy, reactivity, selective control, feedback-free retention and generalization remain unestablished.",
+    "Can a randomized sparse/dense reference schedule crossed with an operator and independently measured held-out outcome identify a reference-by-operator interaction, bound transport to no-feedback context, and determine when extra measurement cost is justified?",
+    "Can independently randomized reference dose and feedback visibility, with zero-interim-reference arms, isolate measurement reactivity from feedback-dependent skill acquisition and quantify retention across time and context without assuming bounded curvature?",
+    "How can zero-policy transport be separated from terminal measurement reactivity and common arousal?",
+    "How can actual acquisition/maintenance and cognitive burden costs be estimated without imposing a universal value per endpoint?",
+    "Can independently randomized reminder cues at delayed feedback-free evaluation distinguish spontaneously deployed skill from cue-retrievable capacity, and can heterogeneous retention/maintenance costs predict route-specific amortization without overclaiming transfer?",
+    "How can common terminal measurement reactivity be independently bounded?",
+    "What are actual route-specific acquisition, maintenance, cognitive burden and context transport costs?",
+    "Can a randomized learned cue versus perceptually matched neutral cue, with a separately randomized training-control arm and first-probe-only delayed testing, distinguish cue-specific incremental benefit from acute state change and estimate participant-level harm or conservative bounds across contexts?",
+    "Independent terminal measurement reactivity, true storage, bidirectionality, selectivity, generalization, actual costs remain open.",
+    "Can an independently randomized prior-probe exposure and a common delayed first terminal probe distinguish persistent cue-induced updating from acute performance and identify cross-operator interference, with independently bounded measurement reactivity and minimal cost?",
+    "Actual route-specific acquisition/maintenance/cognitive costs, selectivity, bidirectionality, retention, context transfer and independent reference validity remain unknown.",
+    "Can sparse independently randomized operator-order probes identify bounded, context-specific cross-interference and distinguish persistent skill competition from common arousal and transient switching cost; when is a two-route policy worth acquiring after robust cost and harm gates?",
+    "Can a preregistered sparse order graph use independently validated residual bounds and multi-lag first probes to certify context-specific operator deletion, retaining a hard safety gate, and what is the value of measuring the next edge?",
+    "Validate rmax and stable persistent component independently; estimate actual acquisition, maintenance, cognitive costs, harm margins, context transport and reference reactivity.",
+    "Can noisy independently randomized full-package deletion contrasts provide simultaneous noninferiority and harm bounds across contexts at lower cost than sequential edge measurements; how does adaptive selection affect coverage?",
+    "How to validate higher-order residual bounds, actual route cost and adverse-event upper limits?",
+    "Can independent confirmation after adaptive screening be made less expensive with predictable alpha spending or reusable held-out information while retaining population harm bounds under informative dropout, context drift and delayed feedback-free transfer?"
+  ]
+}
