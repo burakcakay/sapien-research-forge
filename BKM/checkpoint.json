@@ -1142,7 +1142,8 @@
     "BKM-182 ANCORA: conditional sharp delayed factorial extrapolation radius J+M*t1*t2/2+(t2*E1+t1*E2)/(t2-t1); unbounded onset jump remains structurally nonidentified for all delayed measurements. 6615 exact rational quadratic cases, zero violations, both extrema attained. Synthetic matched-width costs .30 8198/1389, .35 1153/937.5, .40 437/675; actual anchor calibration absent. Schneider delay selection and mean null; Clifford assessment exposure effect; Meier time×group null and exclusions; Eisele pooled nonrandomized data. Three primary reports + secondary, no new physiological control, no raw reanalysis. Preserve F09b and earlier gaps.",
     "BKM-183 GEMINA: z_i=h+b+lambda_i*j+e_i with independently calibrated distinct positive loadings and bounded common jump B. Exact intersection of all pair-projected intervals for s=h+b by 1D interval Helly, then expand by B. 1331 observed triples, 531 feasible, 0 vertex enumeration mismatches, 400 strict sign certificates, 100 first-mode signs not certified. Common bias gauge survives any number of modalities; unbounded B cannot certify sign absent physical range. Hypothetical matched radius .20/.25/.30 single costs 2952/738/328 vs best two-mode 1972/1156/759; at K=1500,m=0,R=.20 strict amortization 2 audits. Independent J for single comparator and lambda/B for pair required; no real calibration. Veerman 17 onset/effort, Charmoy n68 arm/wrist context null, Gazzola n50 residual repeated inflation, Green n133 attendance null, Deragon 15-study heterogeneity/outlier sensitivity; 5 new DOI/PMID, 4 primary reports plus secondary (cohort overlap not fully audited). No raw human data or new selective control/retention. Preserve F09b and previous gaps.",
     "BKM-184 NULLA: independently known anchors plus bounded transport curvature and independently bounded loading error imply conditional sharp interval. 118125 integer cases, 0 violations, 11550 boundary hits, 400 false strict sign certificates ignoring curvature. Anchor gauge counterexample; distinct device-present estimand and synthetic recalibration economics; no raw human reanalysis, no physiological anchor, no new selective control or retention. 8 new DOI/PMID, 6 primary reports, overlap not fully audited. Preserve earlier gaps.",
-    "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY."
+    "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
+    "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -1931,12 +1932,12 @@
   ],
   "next_question": "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
   "last_delta": {
-    "new_dois": 6,
-    "new_pmids": 6,
-    "new_primary_reports": 5,
+    "new_dois": 7,
+    "new_pmids": 7,
+    "new_primary_reports": 7,
     "new_selective_control": false,
     "computed": true,
-    "math": "paired anchor change contrast with residual transport bound; prospective multi-anchor memory and jump audit counterexample"
+    "math": "exact minimax balanced audit schedule; correlated blackout floor"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -1950,23 +1951,19 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.41-MNEMA",
+    "candidate": "v0.42-VIGIL-LEX",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261229T231121Z-BKM-186.json",
-    "next_question": "Can an independently randomized, budgeted audit schedule bound detection delay after unannounced context-specific bias jumps, while preserving feedback-free learning estimation and avoiding selective audit missingness?",
-    "last_run": "BKM-186",
+    "last_path": "BKM/runs/20261230T001121Z-BKM-187.json",
+    "next_question": "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?",
+    "last_run": "BKM-187",
     "superiority_established": false,
-    "change": "Paired anchor change and prospective multi-anchor audit, conditional bounds only"
+    "change": "balanced randomized-phase fixed-budget audit benchmark; conditional sensitivity and correlated blackout guard",
+    "last_commit": "f64607e7f694d2f5d71accacc4173deb9bef1524"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
   "open_questions": [
     "How can a small independent reference channel bound correlated audit outages and context-dependent probe sensitivity without assuming missing at random, and when does that redundancy amortize?"
   ],
-  "ataraxia": {
-    "candidate": "v0.42-VIGIL-LEX",
-    "last_path": "BKM/runs/20261230T001121Z-BKM-187.json",
-    "last_run": "BKM-187",
-    "last_commit": "f64607e7f694d2f5d71accacc4173deb9bef1524"
-  }
+  "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE."
 }
