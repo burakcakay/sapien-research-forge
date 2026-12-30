@@ -1,0 +1,873 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-201",
+  "scheduled_slot": "2026-12-30T14:11:21Z",
+  "parent": "BKM-200",
+  "parent_commit": "df7eef7e97e736cc937f90a973f6f19598bd0b47",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "PONTIS: sharp detector sensitivity envelope with imperfect reference precision and coverage; true-event mixture transport under total variation; selective calibration refresh as constrained finite-horizon control.",
+  "sources": [
+    {
+      "id": "S1",
+      "citation": "McClure et al.",
+      "date": "2026-12-17",
+      "doi": "10.2196/100120",
+      "pmid": "43203472",
+      "type": "validation_human",
+      "species": "human",
+      "n": 29,
+      "control": "paired wrist PPG vs ECG, two modalities; 33 recruited",
+      "measurement": "HR bpm, MAPE %, correlation",
+      "effect": "Xiaomi mean bias −1.27 cycling vs −5.75 treadmill; Fitbit treadmill bias −8.74, LoA −40.71 to +23.23 bpm",
+      "uncertainty": "LoA as reported; no a priori power calculation",
+      "confounders": "missing readings excluded; young healthy adults; timing and skin characteristics not measured",
+      "access": "full_text_selected_sections",
+      "url": "https://formative.jmir.org/2026/1/e100120/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S2",
+      "citation": "Moghaddam et al.",
+      "date": "2025-12-26",
+      "doi": "10.3390/s26010176",
+      "pmid": "41516615",
+      "type": "validation_human",
+      "species": "human",
+      "n": 28,
+      "control": "within-participant multiple optical placements vs chest strap",
+      "measurement": "CCC, HR bpm",
+      "effect": "rest CCC >0.99; brief full-body movement CCC <0.50; identical device placement mattered",
+      "uncertainty": null,
+      "confounders": "chest strap itself fallible; young healthy sample; activity order",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41516615/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S3",
+      "citation": "Yun et al.",
+      "date": "2026-09-23",
+      "doi": "10.3390/bioengineering13101099",
+      "pmid": "42938956",
+      "type": "validation_human",
+      "species": "human",
+      "n": 70,
+      "control": "paired watch HR vs ECG; energy expenditure vs indirect calorimetry",
+      "measurement": "HR MAE bpm; ICC",
+      "effect": "best device mean HR MAE 1.81 bpm vs dynamic MAE 4.95; energy expenditure ICC 0.021–0.033",
+      "uncertainty": null,
+      "confounders": "healthy male sample; task-specific; agreement not causal control",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42938956/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S4",
+      "citation": "Parfenov and Duncan",
+      "date": "2023-08-19",
+      "doi": "10.1016/j.biopsycho.2023.108662",
+      "pmid": "37598881",
+      "type": "controlled_human",
+      "species": "human",
+      "n": 79,
+      "control": "seven repetitions of heartbeat and visual counting; preregistered",
+      "measurement": "task score, Spearman rho",
+      "effect": "heartbeat task did not improve with repetition; cross-task rho=0.27",
+      "uncertainty": null,
+      "confounders": "no independent sensory ground truth; null not equivalence; counterevidence to inevitable practice-driven measurement changes",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37598881/",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S5",
+      "citation": "Bent et al.",
+      "date": "2020-02-10",
+      "doi": "10.1038/s41746-020-0226-6",
+      "pmid": "32047863",
+      "type": "validation_human",
+      "species": "human",
+      "n": 53,
+      "control": "six wearable devices vs ECG, within-person activities; 56 recruited",
+      "measurement": "absolute HR error",
+      "effect": "activity error ~30% higher than rest; no significant skin-tone difference",
+      "uncertainty": null,
+      "confounders": "device order/placement, small subgroup samples, three incomplete ECG excluded; null not invariance",
+      "access": "full_text_selected_sections",
+      "url": "https://www.nature.com/articles/s41746-020-0226-6",
+      "independent_sample_verified": false
+    },
+    {
+      "id": "S6",
+      "citation": "Walter et al.",
+      "date": "2012-02-21",
+      "doi": "10.1002/sim.4444",
+      "pmid": "22351623",
+      "type": "mathematical_derivation_empirical_example",
+      "species": "human",
+      "n": null,
+      "control": "imperfect reference, correlated errors; breast screening example",
+      "measurement": "apparent sensitivity/specificity",
+      "effect": "bias may have either sign depending on prevalence and error covariance",
+      "uncertainty": null,
+      "confounders": "clinical example not meditation; no effect transfer",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22351623/",
+      "independent_sample_verified": false
+    }
+  ],
+  "source_screen": {
+    "screened": 6,
+    "unique": 6,
+    "skipped": [],
+    "independence": "distinct author groups; historic sample overlap unverified; wearable validation not human control evidence"
+  },
+  "BKM": {
+    "frontier": "Ξ-REFERENCE-CALIBRATION-TRANSPORT",
+    "previous_question": "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
+    "model": {
+      "type": "partial_identification_and_robust_finite_horizon_control",
+      "state": "x=(skill, physiological state, context, true endpoint, calibration age)",
+      "observation": "y=H(x,c,R)+epsilon; D and R binary fallible endpoint detectors",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary input; v external feedback; w disturbance; calibration expiry is separate epistemic state, not physiological decay",
+      "definitions": {
+        "T": "operational true binary event",
+        "R": "reference-positive label",
+        "D": "index detector",
+        "q": "P(D=1|R=1)",
+        "pi": "lower bound on P(T=1|R=1)",
+        "r": "lower bound on P(R=1|T=1)",
+        "s": "P(D=1|T=1)",
+        "W": "true-event stratum mixture, NOT all-participant or reference-positive mixture"
+      },
+      "assumptions": [
+        "q known or lower/upper confidence bounds substituted; pi>0, r>0 jointly independently justified",
+        "no conditional independence of D,R assumed; shared error allowed",
+        "bounds on within-stratum target sensitivity and total variation of true-event mixture independently justified; else HOLD",
+        "sharp with only these constraints and no extra prevalence/marginal restrictions; not a population confidence interval without joint inference"
+      ],
+      "derivation": "q=p*a+(1-p)*b with p>=pi and b in [0,1]; therefore a>=max(0,1-(1-q)/pi), a<=min(1,q/pi). s=c*a+(1-c)*d with c>=r and d in [0,1]. Hence L=r*max(0,1-(1-q)/pi), U=1-r*max(0,1-q/pi). Endpoints attained by choosing p=pi,c=r, boundary b,d, and feasible sufficiently small prevalence. Target lower is min_{W':TV(W',W)<=rho} sum W'_g L_g, attained by moving probability mass from high L to low L. If no defensible target mixture, use min L. If no reference constraints, trivial bound.",
+      "falsification": "Independent adjudication with true endpoint and blinded paired detectors yields s outside claimed interval, or target stratum/drift exceeds prespecified bound; revoke certificate. Reference validity never inferred from agreement alone."
+    },
+    "simulation": {
+      "language": "JavaScript",
+      "code": "function run(){\n const clip=x=>Math.max(0,Math.min(1,x));\n const bound=(q,pi,r)=>[r*clip(1-(1-q)/pi),1-r*clip(1-q/pi)];\n let tables=0,eligible=0,checks=0,viol=0,maxgap=0;\n const N=12;\n function en(a,left){\n  if(a.length===7){const b=[...a,left];tables++;const tr=b[6]+b[7],t=b[4]+b[5]+tr,ref=b[2]+b[3]+tr;if(!t||!tr||!ref)return;eligible++;\n   const q=(b[3]+b[7])/ref,pi=tr/ref,r=tr/t,s=(b[5]+b[7])/t;\n   for(const p of [pi,.5,.75,.9,1])for(const v of [r,.5,.75,.9,1])if(p<=pi+1e-12&&v<=r+1e-12){const [l,h]=bound(q,p,v);checks++;if(s<l-1e-12||s>h+1e-12)viol++;maxgap=Math.max(maxgap,h-l);}\n   return;\n  }for(let i=0;i<=left;i++)en([...a,i],left-i);\n }en([],N);\n const w=[.7,.25,.05],rho=.2;\n function worst(L,W=w,R=rho){\n  const x=W.slice(),lo=[0,1,2].sort((i,j)=>L[i]-L[j]),hi=lo.slice().reverse();let z=R,i=0,j=0;\n  while(z>1e-10&&i<3&&j<3){const l=lo[i],h=hi[j];if(L[l]>=L[h])break;const m=Math.min(z,1-x[l],x[h]);x[l]+=m;x[h]-=m;z-=m;if(1-x[l]<1e-10)i++;if(x[h]<1e-10)j++;}\n  return {value:x.reduce((s,p,i)=>s+p*L[i],0),weights:x};\n }\n let mixChecks=0,mixViol=0;\n const weights=[];for(let i=0;i<=20;i++)for(let j=0;j<=20-i;j++)weights.push([i/20,j/20,(20-i-j)/20]);\n for(const a of [0,.25,.5,.75,1])for(const b of [0,.25,.5,.75,1])for(const d of [0,.25,.5,.75,1])for(const W of [[.7,.25,.05],[.05,.05,.9],[0,.5,.5],[.35,.35,.3]])for(const R of [0,.05,.2,.5,1]){\n   const L=[a,b,d],g=worst(L,W,R).value;let brute=Infinity;\n   for(const X of weights)if(X.reduce((s,p,i)=>s+Math.abs(p-W[i]),0)/2<=R+1e-10)brute=Math.min(brute,X.reduce((s,p,i)=>s+p*L[i],0));\n   mixChecks++;if(Math.abs(brute-g)>1e-10)mixViol++;\n }\n const start=[95,85,55],reset=[95,90,88],dr=[1,2,4],costs=[2,2,3],T=12,acq=8;\n const gate=s=>Math.min(...s)>=75&&worst(s.map(x=>x/100)).value>=.82-1e-10;\n const gain=t=>4*.97**t-.3;\n const memo=new Map();let actions=0;\n function dp(t,s){if(t===T)return {value:0,plan:[]};const key=t+\":\"+s.join(\",\");if(memo.has(key))return memo.get(key);let best={value:-Infinity};\n  for(let m=0;m<8;m++){const n=s.map((x,i)=>m&(1<<i)?reset[i]:x),cost=costs.reduce((v,c,i)=>v+(m&(1<<i)?c:0),0),ok=gate(n),v=ok?gain(t):0;\n   const tail=dp(t+1,n.map((x,i)=>Math.max(0,x-dr[i]))),value=v-cost+tail.value;actions++;if(value>best.value+1e-10)best={value,plan:[{t,mask:m,bounds:n,deploy:ok,cost},...tail.plan]};\n  }memo.set(key,best);return best;\n }\n const optimum=dp(0,start);\n function policy(name,select){let s=start.slice(),net=-acq,refresh=0,deploy=0,plan=[];for(let t=0;t<T;t++){const m=select(s,t);s=s.map((x,i)=>m&(1<<i)?reset[i]:x);const c=costs.reduce((v,k,i)=>v+(m&(1<<i)?k:0),0),ok=gate(s);net-=c;if(ok){net+=gain(t);deploy++}refresh+=c;plan.push({t,mask:m,bounds:s.slice(),deploy:ok});s=s.map((x,i)=>Math.max(0,x-dr[i]));}return {name,net,refresh,deploy,plan}}\n const opt={name:\"selective_DP\",net:optimum.value-acq,refresh:optimum.plan.reduce((a,b)=>a+b.cost,0),deploy:optimum.plan.filter(x=>x.deploy).length,plan:optimum.plan};\n const baselines=[policy(\"no_refresh\",()=>0),policy(\"all_every_slot\",()=>7),policy(\"all_when_gate_fails\",s=>gate(s)?0:7)];\n return {tables,eligible,checks,viol,mixChecks,mixViol,maxgap,witness:{q:.95,pi:.8,r:.6,bounds:bound(.95,.8,.6),perfect_agreement_bound:bound(1,.8,.6)},transport:{source: .905,lower:worst([.95,.85,.55]),unrestricted:.55},economics:{states:memo.size,actions,acquisition:acq,opt,baselines,not_acquire:0}};\n}",
+      "output": {
+        "tables": 50388,
+        "eligible": 44200,
+        "checks": 214329,
+        "viol": 0,
+        "mixChecks": 2500,
+        "mixViol": 0,
+        "maxgap": 1,
+        "witness": {
+          "q": 0.95,
+          "pi": 0.8,
+          "r": 0.6,
+          "bounds": [
+            0.5625,
+            1
+          ],
+          "perfect_agreement_bound": [
+            0.6,
+            1
+          ]
+        },
+        "transport": {
+          "source": 0.905,
+          "lower": {
+            "value": 0.825,
+            "weights": [
+              0.49999999999999994,
+              0.25,
+              0.25
+            ]
+          },
+          "unrestricted": 0.55
+        },
+        "economics": {
+          "states": 5435,
+          "actions": 43480,
+          "acquisition": 8,
+          "opt": {
+            "name": "selective_DP",
+            "net": 16.221018533941592,
+            "refresh": 13,
+            "deploy": 12,
+            "plan": [
+              {
+                "t": 0,
+                "mask": 4,
+                "bounds": [
+                  95,
+                  85,
+                  88
+                ],
+                "deploy": true,
+                "cost": 3
+              },
+              {
+                "t": 1,
+                "mask": 0,
+                "bounds": [
+                  94,
+                  83,
+                  84
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 2,
+                "mask": 0,
+                "bounds": [
+                  93,
+                  81,
+                  80
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 3,
+                "mask": 0,
+                "bounds": [
+                  92,
+                  79,
+                  76
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 4,
+                "mask": 4,
+                "bounds": [
+                  91,
+                  77,
+                  88
+                ],
+                "deploy": true,
+                "cost": 3
+              },
+              {
+                "t": 5,
+                "mask": 0,
+                "bounds": [
+                  90,
+                  75,
+                  84
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 6,
+                "mask": 2,
+                "bounds": [
+                  89,
+                  90,
+                  80
+                ],
+                "deploy": true,
+                "cost": 2
+              },
+              {
+                "t": 7,
+                "mask": 0,
+                "bounds": [
+                  88,
+                  88,
+                  76
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 8,
+                "mask": 4,
+                "bounds": [
+                  87,
+                  86,
+                  88
+                ],
+                "deploy": true,
+                "cost": 3
+              },
+              {
+                "t": 9,
+                "mask": 0,
+                "bounds": [
+                  86,
+                  84,
+                  84
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 10,
+                "mask": 0,
+                "bounds": [
+                  85,
+                  82,
+                  80
+                ],
+                "deploy": true,
+                "cost": 0
+              },
+              {
+                "t": 11,
+                "mask": 1,
+                "bounds": [
+                  95,
+                  80,
+                  76
+                ],
+                "deploy": true,
+                "cost": 2
+              }
+            ]
+          },
+          "baselines": [
+            {
+              "name": "no_refresh",
+              "net": -8,
+              "refresh": 0,
+              "deploy": 0,
+              "plan": [
+                {
+                  "t": 0,
+                  "mask": 0,
+                  "bounds": [
+                    95,
+                    85,
+                    55
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 1,
+                  "mask": 0,
+                  "bounds": [
+                    94,
+                    83,
+                    51
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 2,
+                  "mask": 0,
+                  "bounds": [
+                    93,
+                    81,
+                    47
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 3,
+                  "mask": 0,
+                  "bounds": [
+                    92,
+                    79,
+                    43
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 4,
+                  "mask": 0,
+                  "bounds": [
+                    91,
+                    77,
+                    39
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 5,
+                  "mask": 0,
+                  "bounds": [
+                    90,
+                    75,
+                    35
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 6,
+                  "mask": 0,
+                  "bounds": [
+                    89,
+                    73,
+                    31
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 7,
+                  "mask": 0,
+                  "bounds": [
+                    88,
+                    71,
+                    27
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 8,
+                  "mask": 0,
+                  "bounds": [
+                    87,
+                    69,
+                    23
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 9,
+                  "mask": 0,
+                  "bounds": [
+                    86,
+                    67,
+                    19
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 10,
+                  "mask": 0,
+                  "bounds": [
+                    85,
+                    65,
+                    15
+                  ],
+                  "deploy": false
+                },
+                {
+                  "t": 11,
+                  "mask": 0,
+                  "bounds": [
+                    84,
+                    63,
+                    11
+                  ],
+                  "deploy": false
+                }
+              ]
+            },
+            {
+              "name": "all_every_slot",
+              "net": -54.77898146605841,
+              "refresh": 84,
+              "deploy": 12,
+              "plan": [
+                {
+                  "t": 0,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 1,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 2,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 3,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 4,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 5,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 6,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 7,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 8,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 9,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 10,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 11,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                }
+              ]
+            },
+            {
+              "name": "all_when_gate_fails",
+              "net": 8.221018533941596,
+              "refresh": 21,
+              "deploy": 12,
+              "plan": [
+                {
+                  "t": 0,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 1,
+                  "mask": 0,
+                  "bounds": [
+                    94,
+                    88,
+                    84
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 2,
+                  "mask": 0,
+                  "bounds": [
+                    93,
+                    86,
+                    80
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 3,
+                  "mask": 0,
+                  "bounds": [
+                    92,
+                    84,
+                    76
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 4,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 5,
+                  "mask": 0,
+                  "bounds": [
+                    94,
+                    88,
+                    84
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 6,
+                  "mask": 0,
+                  "bounds": [
+                    93,
+                    86,
+                    80
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 7,
+                  "mask": 0,
+                  "bounds": [
+                    92,
+                    84,
+                    76
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 8,
+                  "mask": 7,
+                  "bounds": [
+                    95,
+                    90,
+                    88
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 9,
+                  "mask": 0,
+                  "bounds": [
+                    94,
+                    88,
+                    84
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 10,
+                  "mask": 0,
+                  "bounds": [
+                    93,
+                    86,
+                    80
+                  ],
+                  "deploy": true
+                },
+                {
+                  "t": 11,
+                  "mask": 0,
+                  "bounds": [
+                    92,
+                    84,
+                    76
+                  ],
+                  "deploy": true
+                }
+              ]
+            }
+          ],
+          "not_acquire": 0
+        }
+      },
+      "resources": {
+        "external_compute": "none",
+        "human_data": "none",
+        "tables": 50388,
+        "dp_states": 5435,
+        "wall_seconds": null,
+        "cost_parameters": "synthetic; no biological cost claims"
+      }
+    },
+    "negative": "Even perfect reference agreement cannot guarantee sensitivity above reference coverage; pooled accuracy may pass while a weak subgroup fails. No physiological selective, bidirectional, feedback-free control demonstrated."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.56-PONTIS",
+    "status": "research_candidate_not_validated",
+    "prototype": "ATARAXIA-12 unchanged",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "record context-stratified signal quality, missingness and independent endpoint evidence; no device score equated to truth",
+      "SELECTOR": "choose refresh only for uncertain strata when hard gates permit; abstain if unsupported",
+      "OPERATOR": "low-intensity natural breathing and existing operators; no risky perturbation",
+      "LEARNER": "separate skill retention and calibration validity; estimate mixture/expiry from independent data",
+      "GUARD": "require each essential endpoint and subgroup gate, adverse-event surveillance, stop on discomfort, independent review; no economic tradeoff against safety"
+    },
+    "design": {
+      "type": "preregistered randomized operator/control plus reference schedule factorial, parallel terminal cohorts",
+      "arms": "full vs candidate ablation vs duration/expectancy matched active control; within each assign no interim reference vs sparse blinded reference, keep mandatory safety reporting identical; no feedback visible at terminal assessment",
+      "terminal": "independent first probes at days 7 and 28; stratify rest vs naturally occurring daily-life contexts; no induced physiological stress",
+      "outcomes": [
+        "attention (behavioral task)",
+        "return from mind wandering (probe-latency)",
+        "acceptance (validated scale)",
+        "emotion regulation (separate task/scale)",
+        "interoceptive discrimination and confidence calibration (separate from beliefs and stimulus amplitude)",
+        "positive affect (validated scale)",
+        "cognitive cost (time/errors/burden)",
+        "safety (severity, functional impact, adverse events and missingness)"
+      ],
+      "controls": "mask adjudicators and analysts; measure expectancy, spontaneous respiration and common arousal without manipulating; assess missingness, measurement reactivity, active-control assay sensitivity, independent replication; no clinical thresholds derived from simulation",
+      "ablation": "compare full vs one component removed, matched contact and time; no removal without prespecified noninferiority and hard safety criteria"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "T",
+        "type": "latent_operational_endpoint"
+      },
+      {
+        "id": "R",
+        "type": "fallible_reference"
+      },
+      {
+        "id": "D",
+        "type": "fallible_detector"
+      },
+      {
+        "id": "C",
+        "type": "context"
+      },
+      {
+        "id": "A",
+        "type": "calibration_age"
+      },
+      {
+        "id": "S",
+        "type": "retained_skill"
+      },
+      {
+        "id": "G",
+        "type": "decision_gate"
+      }
+    ],
+    "edges": [
+      {
+        "from": "T",
+        "to": "R",
+        "sign": "+",
+        "status": "model_assumption",
+        "condition": "coverage r independently bounded"
+      },
+      {
+        "from": "T",
+        "to": "D",
+        "sign": "+",
+        "status": "model_assumption",
+        "condition": "sensitivity unknown"
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "sign": "context_dependent",
+        "evidence": [
+          "S1",
+          "S2",
+          "S3",
+          "S5"
+        ],
+        "condition": "HR agreement, not endpoint sensitivity"
+      },
+      {
+        "from": "C",
+        "to": "R",
+        "sign": "unknown",
+        "status": "hypothesis",
+        "condition": "reference transport not established"
+      },
+      {
+        "from": "A",
+        "to": "G",
+        "sign": "-",
+        "status": "synthetic_assumption",
+        "condition": "bounded expiry only"
+      },
+      {
+        "from": "S",
+        "to": "G",
+        "sign": "+",
+        "status": "hypothesis",
+        "condition": "separate delayed performance test"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Do not transport pooled or reference-positive agreement; use imperfect-reference envelope, true-event mixture and subgroup gates; refresh or abstain.",
+    "ATARAXIA_to_BKM": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?"
+  },
+  "red_team": [
+    "No perfect reference; truth defined operationally and independent bounds on PPV/coverage required; without them identification fails.",
+    "Pooled mixture can hide a weak subgroup; TV is not measurable from proxy mixture without further assumptions.",
+    "Repeated participants and common-mode failure need cluster/conditional inference, not independent binomial extrapolation.",
+    "Reference exposure may alter skill; terminal first-probe factorial tests joint policy, not no-measurement counterfactual.",
+    "DP assumes deterministic refresh success, costs and drift; not validated or clinical."
+  ],
+  "negative_null": [
+    "No clinical superiority or new human experiment.",
+    "No proof of direct or full physiological control.",
+    "Null familiarity result is context-specific, not equivalence."
+  ],
+  "next_frontier": "Ξ-REFERENCE-SELECTION-EXPIRY",
+  "next_question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+  "open_questions": [
+    "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+    "Estimate real route acquisition, maintenance and independent calibration refresh costs; retain safety and delayed transfer."
+  ]
+}
