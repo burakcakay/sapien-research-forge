@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-200",
-  "last_path": "BKM/runs/20261230T131121Z-BKM-200.json",
-  "last_commit": "df7eef7e97e736cc937f90a973f6f19598bd0b47",
+  "last_run": "BKM-201",
+  "last_path": "BKM/runs/20261230T141121Z-BKM-201.json",
+  "last_commit": "b1e5804dd644e2184ab0a3ebe20cdbbccd42bf3d",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -899,9 +899,15 @@
     "10.7554/eLife.84822",
     "10.7554/eLife.90912",
     "10.7554/elife.78717",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.2196/100120",
+    "10.3390/s26010176",
+    "10.3390/bioengineering13101099",
+    "10.1016/j.biopsycho.2023.108662",
+    "10.1038/s41746-020-0226-6",
+    "10.1002/sim.4444"
   ],
-  "next_frontier": "Ξ-REFERENCE-CALIBRATION-TRANSPORT",
+  "next_frontier": "Ξ-REFERENCE-SELECTION-EXPIRY",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2090,10 +2096,16 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "43203472",
+    "41516615",
+    "42938956",
+    "37598881",
+    "32047863",
+    "22351623"
   ],
-  "next_question": "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
-  "last_delta": "VERITAS: finite-population noisy audit inversion with calibrated sensitivity, drift and explicit common-mode failure; audit all unconfirmed participants, not only initial missing.",
+  "next_question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+  "last_delta": "PONTIS: sharp detector sensitivity envelope with imperfect reference precision and coverage; true-event mixture transport under total variation; selective calibration refresh as constrained finite-horizon control.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2106,14 +2118,14 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.55-VERITAS",
+    "candidate": "v0.56-PONTIS",
     "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T131121Z-BKM-200.json",
-    "next_question": "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
-    "last_run": "BKM-200",
+    "last_path": "BKM/runs/20261230T141121Z-BKM-201.json",
+    "next_question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+    "last_run": "BKM-201",
     "superiority_established": false,
-    "change": "VERITAS: finite-population noisy audit inversion with calibrated sensitivity, drift and explicit common-mode failure; audit all unconfirmed participants, not only initial missing.",
-    "last_commit": "df7eef7e97e736cc937f90a973f6f19598bd0b47"
+    "change": "PONTIS: sharp detector sensitivity envelope with imperfect reference precision and coverage; true-event mixture transport under total variation; selective calibration refresh as constrained finite-horizon control.",
+    "last_commit": "b1e5804dd644e2184ab0a3ebe20cdbbccd42bf3d"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2144,7 +2156,9 @@
     "Estimate actual context-specific acquisition and maintenance costs and delayed transfer; identify valid outcome reference, independent replication and safe margins.",
     "Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?",
     "Can conditional sensitivity be certified without assuming independent detector failures?",
-    "Estimate true route acquisition, maintenance and calibration-refresh costs; verify delayed transfer and independent safety."
+    "Estimate true route acquisition, maintenance and calibration-refresh costs; verify delayed transfer and independent safety.",
+    "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+    "Estimate real route acquisition, maintenance and independent calibration refresh costs; retain safety and delayed transfer."
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -2569,5 +2583,581 @@
       "source overlap across historical corpus unverified"
     ]
   },
-  "bkm200_open_question": "{\"output\":{\"cases\":22302,\"outcomes\":74102,\"viol\":0,\"mono\":0,\"maxFail\":0.05,\"allocations\":720,\"scenarios\":[{\"sensitivity_drift\":0,\"risk_drift\":0,\"best\":{\"m\":19,\"s\":0.7940308371471839,\"k\":192,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012468791018460441,\"cost\":460},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0,\"risk_drift\":0.01,\"best\":{\"m\":22,\"s\":0.819399905785847,\"k\":251,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012415154894643485,\"cost\":590},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}},{\"sensitivity_drift\":0.1,\"risk_drift\":0,\"best\":{\"m\":23,\"s\":0.7265268323954831,\"k\":210,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012493605169863342,\"cost\":512},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0.1,\"risk_drift\":0.01,\"best\":{\"m\":24,\"s\":0.7331142901951025,\"k\":281,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012375544747384493,\"cost\":658},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}},{\"sensitivity_drift\":0.2,\"risk_drift\":0,\"best\":{\"m\":26,\"s\":0.6448979011648388,\"k\":237,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012464096397417194,\"cost\":578},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0.2,\"risk_drift\":0.01,\"best\":{\"m\":27,\"s\":0.6501884206028983,\"k\":317,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012422013081423449,\"cost\":742},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}}],\"witness\":{\"M\":100,\"H\":20,\"k\":100,\"s\":0.8,\"independent_zero\":1.0485759999999954e-14,\"shared_blackout_zero\":0.2},\"nonidentification\":{\"observed_positive_rate\":0.02,\"models\":[{\"true_prevalence\":0.025,\"sensitivity\":0.8},{\"true_prevalence\":0.1,\"sensitivity\":0.2}],\"specificity\":1}},\"question\":\"Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?\",\"limits\":[\"Same marginal 80% sensitivity but shared blackout can yield 20% chance of no detections even with all 20 true events audited; independent model grossly overconfident.\",\"Clinical adjudication is itself fallible; no infinite regress solution without explicit operational endpoint, independent validity and uncertainty.\",\"Calibration selected on severe positives can fail on mild or atypical harm; no claim of complete biological control.\",\"Null reactivity findings are context-specific, not equivalence; more reports can reflect elicitation or demand rather than real harm.\"]}"
+  "bkm200_open_question": "{\"output\":{\"cases\":22302,\"outcomes\":74102,\"viol\":0,\"mono\":0,\"maxFail\":0.05,\"allocations\":720,\"scenarios\":[{\"sensitivity_drift\":0,\"risk_drift\":0,\"best\":{\"m\":19,\"s\":0.7940308371471839,\"k\":192,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012468791018460441,\"cost\":460},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0,\"risk_drift\":0.01,\"best\":{\"m\":22,\"s\":0.819399905785847,\"k\":251,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012415154894643485,\"cost\":590},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}},{\"sensitivity_drift\":0.1,\"risk_drift\":0,\"best\":{\"m\":23,\"s\":0.7265268323954831,\"k\":210,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012493605169863342,\"cost\":512},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0.1,\"risk_drift\":0.01,\"best\":{\"m\":24,\"s\":0.7331142901951025,\"k\":281,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012375544747384493,\"cost\":658},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}},{\"sensitivity_drift\":0.2,\"risk_drift\":0,\"best\":{\"m\":26,\"s\":0.6448979011648388,\"k\":237,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012464096397417194,\"cost\":578},\"perfect_reference\":{\"k\":152,\"total_harm_allowed\":10,\"zero_probability_at_first_excluded_H\":0.012437518382721136,\"cost\":760}},{\"sensitivity_drift\":0.2,\"risk_drift\":0.01,\"best\":{\"m\":27,\"s\":0.6501884206028983,\"k\":317,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012422013081423449,\"cost\":742},\"perfect_reference\":{\"k\":205,\"total_harm_allowed\":7,\"zero_probability_at_first_excluded_H\":0.012485631894142346,\"cost\":1025}}],\"witness\":{\"M\":100,\"H\":20,\"k\":100,\"s\":0.8,\"independent_zero\":1.0485759999999954e-14,\"shared_blackout_zero\":0.2},\"nonidentification\":{\"observed_positive_rate\":0.02,\"models\":[{\"true_prevalence\":0.025,\"sensitivity\":0.8},{\"true_prevalence\":0.1,\"sensitivity\":0.2}],\"specificity\":1}},\"question\":\"Can a blinded reference validation sample certify subgroup-specific conditional sensitivity under correlated detector failures and transport to a new operator/context without altering delayed feedback-free skill; what is the net acquisition/maintenance value after calibration refresh costs?\",\"limits\":[\"Same marginal 80% sensitivity but shared blackout can yield 20% chance of no detections even with all 20 true events audited; independent model grossly overconfident.\",\"Clinical adjudication is itself fallible; no infinite regress solution without explicit operational endpoint, independent validity and uncertainty.\",\"Calibration selected on severe positives can fail on mild or atypical harm; no claim of complete biological control.\",\"Null reactivity findings are context-specific, not equivalence; more reports can reflect elicitation or demand rather than real harm.\"]}",
+  "bkm201_open_question": {
+    "question": "Can independently sampled target-context reference disagreement and event-mixture data tighten the transport envelope without circular selection of reference positives, and can we identify route-specific calibration expiry using first-probe feedback-free outcomes without assuming a fixed drift rate?",
+    "output": {
+      "tables": 50388,
+      "eligible": 44200,
+      "checks": 214329,
+      "viol": 0,
+      "mixChecks": 2500,
+      "mixViol": 0,
+      "maxgap": 1,
+      "witness": {
+        "q": 0.95,
+        "pi": 0.8,
+        "r": 0.6,
+        "bounds": [
+          0.5625,
+          1
+        ],
+        "perfect_agreement_bound": [
+          0.6,
+          1
+        ]
+      },
+      "transport": {
+        "source": 0.905,
+        "lower": {
+          "value": 0.825,
+          "weights": [
+            0.49999999999999994,
+            0.25,
+            0.25
+          ]
+        },
+        "unrestricted": 0.55
+      },
+      "economics": {
+        "states": 5435,
+        "actions": 43480,
+        "acquisition": 8,
+        "opt": {
+          "name": "selective_DP",
+          "net": 16.221018533941592,
+          "refresh": 13,
+          "deploy": 12,
+          "plan": [
+            {
+              "t": 0,
+              "mask": 4,
+              "bounds": [
+                95,
+                85,
+                88
+              ],
+              "deploy": true,
+              "cost": 3
+            },
+            {
+              "t": 1,
+              "mask": 0,
+              "bounds": [
+                94,
+                83,
+                84
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 2,
+              "mask": 0,
+              "bounds": [
+                93,
+                81,
+                80
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 3,
+              "mask": 0,
+              "bounds": [
+                92,
+                79,
+                76
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 4,
+              "mask": 4,
+              "bounds": [
+                91,
+                77,
+                88
+              ],
+              "deploy": true,
+              "cost": 3
+            },
+            {
+              "t": 5,
+              "mask": 0,
+              "bounds": [
+                90,
+                75,
+                84
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 6,
+              "mask": 2,
+              "bounds": [
+                89,
+                90,
+                80
+              ],
+              "deploy": true,
+              "cost": 2
+            },
+            {
+              "t": 7,
+              "mask": 0,
+              "bounds": [
+                88,
+                88,
+                76
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 8,
+              "mask": 4,
+              "bounds": [
+                87,
+                86,
+                88
+              ],
+              "deploy": true,
+              "cost": 3
+            },
+            {
+              "t": 9,
+              "mask": 0,
+              "bounds": [
+                86,
+                84,
+                84
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 10,
+              "mask": 0,
+              "bounds": [
+                85,
+                82,
+                80
+              ],
+              "deploy": true,
+              "cost": 0
+            },
+            {
+              "t": 11,
+              "mask": 1,
+              "bounds": [
+                95,
+                80,
+                76
+              ],
+              "deploy": true,
+              "cost": 2
+            }
+          ]
+        },
+        "baselines": [
+          {
+            "name": "no_refresh",
+            "net": -8,
+            "refresh": 0,
+            "deploy": 0,
+            "plan": [
+              {
+                "t": 0,
+                "mask": 0,
+                "bounds": [
+                  95,
+                  85,
+                  55
+                ],
+                "deploy": false
+              },
+              {
+                "t": 1,
+                "mask": 0,
+                "bounds": [
+                  94,
+                  83,
+                  51
+                ],
+                "deploy": false
+              },
+              {
+                "t": 2,
+                "mask": 0,
+                "bounds": [
+                  93,
+                  81,
+                  47
+                ],
+                "deploy": false
+              },
+              {
+                "t": 3,
+                "mask": 0,
+                "bounds": [
+                  92,
+                  79,
+                  43
+                ],
+                "deploy": false
+              },
+              {
+                "t": 4,
+                "mask": 0,
+                "bounds": [
+                  91,
+                  77,
+                  39
+                ],
+                "deploy": false
+              },
+              {
+                "t": 5,
+                "mask": 0,
+                "bounds": [
+                  90,
+                  75,
+                  35
+                ],
+                "deploy": false
+              },
+              {
+                "t": 6,
+                "mask": 0,
+                "bounds": [
+                  89,
+                  73,
+                  31
+                ],
+                "deploy": false
+              },
+              {
+                "t": 7,
+                "mask": 0,
+                "bounds": [
+                  88,
+                  71,
+                  27
+                ],
+                "deploy": false
+              },
+              {
+                "t": 8,
+                "mask": 0,
+                "bounds": [
+                  87,
+                  69,
+                  23
+                ],
+                "deploy": false
+              },
+              {
+                "t": 9,
+                "mask": 0,
+                "bounds": [
+                  86,
+                  67,
+                  19
+                ],
+                "deploy": false
+              },
+              {
+                "t": 10,
+                "mask": 0,
+                "bounds": [
+                  85,
+                  65,
+                  15
+                ],
+                "deploy": false
+              },
+              {
+                "t": 11,
+                "mask": 0,
+                "bounds": [
+                  84,
+                  63,
+                  11
+                ],
+                "deploy": false
+              }
+            ]
+          },
+          {
+            "name": "all_every_slot",
+            "net": -54.77898146605841,
+            "refresh": 84,
+            "deploy": 12,
+            "plan": [
+              {
+                "t": 0,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 1,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 2,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 3,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 4,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 5,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 6,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 7,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 8,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 9,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 10,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 11,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              }
+            ]
+          },
+          {
+            "name": "all_when_gate_fails",
+            "net": 8.221018533941596,
+            "refresh": 21,
+            "deploy": 12,
+            "plan": [
+              {
+                "t": 0,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 1,
+                "mask": 0,
+                "bounds": [
+                  94,
+                  88,
+                  84
+                ],
+                "deploy": true
+              },
+              {
+                "t": 2,
+                "mask": 0,
+                "bounds": [
+                  93,
+                  86,
+                  80
+                ],
+                "deploy": true
+              },
+              {
+                "t": 3,
+                "mask": 0,
+                "bounds": [
+                  92,
+                  84,
+                  76
+                ],
+                "deploy": true
+              },
+              {
+                "t": 4,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 5,
+                "mask": 0,
+                "bounds": [
+                  94,
+                  88,
+                  84
+                ],
+                "deploy": true
+              },
+              {
+                "t": 6,
+                "mask": 0,
+                "bounds": [
+                  93,
+                  86,
+                  80
+                ],
+                "deploy": true
+              },
+              {
+                "t": 7,
+                "mask": 0,
+                "bounds": [
+                  92,
+                  84,
+                  76
+                ],
+                "deploy": true
+              },
+              {
+                "t": 8,
+                "mask": 7,
+                "bounds": [
+                  95,
+                  90,
+                  88
+                ],
+                "deploy": true
+              },
+              {
+                "t": 9,
+                "mask": 0,
+                "bounds": [
+                  94,
+                  88,
+                  84
+                ],
+                "deploy": true
+              },
+              {
+                "t": 10,
+                "mask": 0,
+                "bounds": [
+                  93,
+                  86,
+                  80
+                ],
+                "deploy": true
+              },
+              {
+                "t": 11,
+                "mask": 0,
+                "bounds": [
+                  92,
+                  84,
+                  76
+                ],
+                "deploy": true
+              }
+            ]
+          }
+        ],
+        "not_acquire": 0
+      }
+    },
+    "limits": [
+      "No perfect reference; truth defined operationally and independent bounds on PPV/coverage required; without them identification fails.",
+      "Pooled mixture can hide a weak subgroup; TV is not measurable from proxy mixture without further assumptions.",
+      "Repeated participants and common-mode failure need cluster/conditional inference, not independent binomial extrapolation.",
+      "Reference exposure may alter skill; terminal first-probe factorial tests joint policy, not no-measurement counterfactual.",
+      "DP assumes deterministic refresh success, costs and drift; not validated or clinical."
+    ]
+  }
 }
