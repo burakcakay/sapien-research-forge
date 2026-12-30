@@ -1,0 +1,505 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-193",
+  "scheduled_slot": "2026-12-30T06:11:21Z",
+  "parent": "BKM-192",
+  "parent_commit": "09153e3e874665873f4814d4dce00bb6b46886e7",
+  "status": "research_candidate_not_validated",
+  "delta": {
+    "new_dois": 10,
+    "new_pmids": 10,
+    "new_primary_reports": 10,
+    "new_selective_control": false,
+    "computed": true
+  },
+  "sources": [
+    {
+      "author": "Lewis-Hoeber et al.",
+      "date": "2026-06-11",
+      "doi": "10.1152/jn.00158.2026",
+      "pmid": "42275012",
+      "n": 101,
+      "n_analyzed": 90,
+      "control": "no cue, mismatched cue, no-learning",
+      "measurement": "retention ratio (R-B)/(L-B), movement direction",
+      "unit": "ratio",
+      "effect": "matched 30-degree cue improved reproduction; early/overshoot cues and no-learning cue did not",
+      "uncertainty": null,
+      "confounders": [
+        "11 exclusions/replacements",
+        "immediate testing",
+        "limited amplitude feedback remains",
+        "passive cue can alter state"
+      ],
+      "access": "publisher methods/results excerpts and PubMed abstract",
+      "role": "support and specificity null",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42275012/"
+    },
+    {
+      "author": "Howard et al.",
+      "date": "2013-02-27",
+      "doi": "10.1152/jn.00773.2012",
+      "pmid": "23446696",
+      "n": null,
+      "control": "same versus distinct contextual cues",
+      "measurement": "force compensation and perpendicular error",
+      "unit": "percent and distance",
+      "effect": "color and peripheral motion cues did not reduce interference; spatial/proprioceptive changes did",
+      "uncertainty": null,
+      "confounders": [
+        "motor task specificity",
+        "acquisition and retrieval combined"
+      ],
+      "access": "PubMed abstract and figure captions",
+      "role": "counterevidence",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23446696/"
+    },
+    {
+      "author": "Kumar et al.",
+      "date": "2026-07-03",
+      "doi": "10.1016/j.isci.2026.116281",
+      "pmid": "42437005",
+      "n": null,
+      "control": "blocked/interleaved training, stable/dynamic testing",
+      "measurement": "motor memory expression across six experiments",
+      "unit": null,
+      "effect": "cue-based retrieval failed under mismatch in transition statistics; interleaved high-entropy practice supported expression",
+      "uncertainty": null,
+      "confounders": [
+        "shared motor-learning research lineage",
+        "laboratory contexts"
+      ],
+      "access": "abstract and discussion excerpt",
+      "role": "counterevidence",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42437005/"
+    },
+    {
+      "author": "Kumar, van Vugt & Ostry",
+      "date": "2021-03-04",
+      "doi": "10.1016/j.cub.2021.01.097",
+      "pmid": "33667372",
+      "n": null,
+      "control": "recognition versus reproduction; passive playback cues",
+      "measurement": "24h motor memory accuracy",
+      "unit": "relative accuracy",
+      "effect": "recognition estimates approximately twice recall estimates; passive cues improved recall",
+      "uncertainty": null,
+      "confounders": [
+        "different test constructs",
+        "same research lineage as Lewis-Hoeber"
+      ],
+      "access": "PubMed abstract",
+      "role": "support",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33667372/"
+    },
+    {
+      "author": "Ogasa et al.",
+      "date": "2024-06-11",
+      "doi": "10.1038/s41562-024-01911-x",
+      "pmid": "38862814",
+      "n": 189,
+      "control": "certain versus uncertain decision context; matched novel stimuli",
+      "measurement": "normalized force compensation",
+      "unit": "ratio",
+      "effect": "partial transfer across uncertainty levels, transfer to novel stimuli matched on uncertainty",
+      "uncertainty": null,
+      "confounders": [
+        "task-specific",
+        "post-enrollment exclusions"
+      ],
+      "access": "publisher methods and results excerpts",
+      "role": "context moderation",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38862814/"
+    },
+    {
+      "author": "Schmidt et al.",
+      "date": "2021-02-17",
+      "doi": "10.5334/joc.152",
+      "pmid": "33634232",
+      "n": 136,
+      "control": "four groups varying intentional and incidental contextual matches",
+      "measurement": "sequence recall",
+      "unit": "items",
+      "effect": "context affected recall; reinstatement was not invariably immediately beneficial",
+      "uncertainty": null,
+      "confounders": [
+        "student sample",
+        "serial retrieval interference"
+      ],
+      "access": "PMC methods excerpts and PubMed abstract",
+      "role": "counterevidence",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33634232/"
+    },
+    {
+      "author": "Stecher et al.",
+      "date": "2021-12-22",
+      "doi": "10.2196/32794",
+      "pmid": "34941558",
+      "n": 167,
+      "n_analyzed": 101,
+      "control": "personalized anchor, fixed anchor, no anchor; all received app reminders",
+      "measurement": "odds of daily meditation",
+      "unit": "OR",
+      "effect": 1.14,
+      "uncertainty": {
+        "CI95": [
+          1.02,
+          1.33
+        ]
+      },
+      "confounders": [
+        "differential attrition",
+        "commercial author affiliation",
+        "practice frequency not skill",
+        "all arms prompted"
+      ],
+      "access": "publisher methods/results excerpts",
+      "role": "ATARAXIA support",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34941558/"
+    },
+    {
+      "author": "Kraft et al.",
+      "date": "2017-05-02",
+      "doi": "10.2196/mhealth.7095",
+      "pmid": "28465278",
+      "n": 41,
+      "n_analyzed": 35,
+      "control": "standard practice vs text reinforcement",
+      "measurement": "used SMS at least once",
+      "unit": "fraction",
+      "effect": 0.8095238095238095,
+      "uncertainty": null,
+      "confounders": [
+        "pilot",
+        "mixed clinical effects",
+        "reporting adherence"
+      ],
+      "access": "publisher abstract and PMC results excerpts",
+      "role": "ATARAXIA counterevidence",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28465278/"
+    },
+    {
+      "author": "Militello et al.",
+      "date": "2022-03-21",
+      "doi": "10.2196/30606",
+      "pmid": "35311675",
+      "n": 16,
+      "n_onboarded": 10,
+      "control": "daily 50% random prompt vs none",
+      "measurement": "self-reported app engagement on prompt vs no-prompt days",
+      "unit": "fraction",
+      "effect": {
+        "prompt": 0.5,
+        "no_prompt": 0.32038834951456313
+      },
+      "uncertainty": null,
+      "confounders": [
+        "small feasibility sample",
+        "missing reports",
+        "engagement not efficacy"
+      ],
+      "access": "PMC abstract/methods",
+      "role": "ATARAXIA feasibility",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35311675/"
+    },
+    {
+      "author": "Robin et al.",
+      "date": "2019-11-21",
+      "doi": "10.1123/japa.2019-0002",
+      "pmid": "31756716",
+      "n": null,
+      "control": "placebo message and mindfulness prompt conditions",
+      "measurement": "self-reported weekly aerobic activity",
+      "unit": "minutes/week",
+      "effect": "higher reported activity and motivation in mindfulness group",
+      "uncertainty": null,
+      "confounders": [
+        "self-report",
+        "prompt includes practice",
+        "fitness-center recruitment"
+      ],
+      "access": "PubMed abstract",
+      "role": "ATARAXIA support",
+      "type": "controlled_human_primary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31756716/"
+    }
+  ],
+  "source_screen": {
+    "candidates": 10,
+    "duplicates": [],
+    "independent_sample_overlap": "not established; distinct reports, not proven independent cohorts",
+    "full_text": "excerpts only"
+  },
+  "BKM": {
+    "type": "partial_identification_known_Frechet_bounds_project_application",
+    "state_space": {
+      "x": [
+        "latent retained skill S",
+        "retrieval probability A",
+        "physiological state X",
+        "common arousal Q"
+      ],
+      "u": "voluntary operator",
+      "v": "external feedback, zero during terminal evaluation",
+      "w": "context, fatigue, disturbance",
+      "y": "H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); dS/dt=learning(u,v,w)-decay*S; expression= S*A(cue,context)+acute(cue,w) [hypothesis]"
+    },
+    "estimand": "binary prespecified endpoint at first delayed test, within randomized training stratum; p0=P(Y(0)=1), p1=P(Y(1)=1); 1=cue, 0=no cue",
+    "derivation": [
+      "Let j=P(Y0=1,Y1=1). max(0,p0+p1-1)<=j<=min(p0,p1).",
+      "Benefit b=p1-j; harm h=p0-j. h in [max(0,p0-p1),min(p0,1-p1)].",
+      "For gain value V and loss penalty L>=V, gross=V*(p1-p0)-(L-V)*h; sharp lower bound at maximal h. No monotonicity needed.",
+      "Training-by-cue difference in differences identifies policy interaction, not pure retrieval nor individual responder type.",
+      "Conditional decay economics G(N)=gross_lower*(1-lambda^N)/(1-lambda)-c*N-K; assumes both gain and harm shrink in common proportion via mixture with no-effect state. Abstention baseline=0."
+    ],
+    "assumptions": [
+      "random allocation",
+      "consistent endpoint",
+      "no interference",
+      "valid terminal assessment",
+      "known marginal probabilities in analytical model, finite sample uncertainty not included",
+      "synthetic decay, cost, asymmetric loss utility, not actual values"
+    ],
+    "negative": "same p0=.4,p1=.7 allows 30% benefit and 0% harm OR 60% benefit and 30% harm; average +.3 cannot identify individual safety or stored skill",
+    "test": {
+      "language": "JavaScript",
+      "code": "function test(){let tables=0,margins=0,viol=0,sharp=0;for(let n=1;n<=32;n++)for(let a=0;a<=n;a++)for(let b=0;b<=n;b++){let lo=Infinity,hi=-Infinity,plo=Infinity,phi=-Infinity;for(let j=Math.max(0,a+b-n);j<=Math.min(a,b);j++){let gain=b-j,harm=a-j,value=4*gain-8*harm;tables++;lo=Math.min(lo,value);hi=Math.max(hi,value);plo=Math.min(plo,harm);phi=Math.max(phi,harm);if(harm<Math.max(0,a-b)||harm>Math.min(a,n-b))viol++}let l=4*(b-a)-4*Math.min(a,n-b),u=4*(b-a)-4*Math.max(0,a-b);margins++;if(l!==lo||u!==hi||plo!==Math.max(0,a-b)||phi!==Math.min(a,n-b))sharp++}const econ=[{name:\"A\",p0:.4,p1:.7,lambda:.95,K:10},{name:\"B\",p0:.2,p1:.8,lambda:.95,K:10},{name:\"B-fast-decay\",p0:.2,p1:.8,lambda:.85,K:10}].map(({name,p0,p1,lambda,K})=>{let gross=4*(p1-p0)-4*Math.min(p0,1-p1),optimistic=4*(p1-p0)-4*Math.max(0,p0-p1);let v=n=>gross*(1-lambda**n)/(1-lambda)-.2*n-K;let first=null,bestN=0,best=v(0);for(let n=1;n<=200;n++){let z=v(n);if(z>0&&first===null)first=n;if(z>best){best=z;bestN=n}}return {name,p0,p1,lambda,K,gross,optimistic,netFirst:gross-.2,first,best,bestN}});return {tables,margins,viol,sharp,econ}}",
+      "output": {
+        "tables": 58904,
+        "margins": 12528,
+        "viol": 0,
+        "sharp": 0,
+        "econ": [
+          {
+            "name": "A",
+            "p0": 0.4,
+            "p1": 0.7,
+            "lambda": 0.95,
+            "K": 10,
+            "gross": -4.440892098500626e-16,
+            "optimistic": 1.1999999999999997,
+            "netFirst": -0.20000000000000046,
+            "first": null,
+            "best": -10,
+            "bestN": 0
+          },
+          {
+            "name": "B",
+            "p0": 0.2,
+            "p1": 0.8,
+            "lambda": 0.95,
+            "K": 10,
+            "gross": 1.6000000000000005,
+            "optimistic": 2.4000000000000004,
+            "netFirst": 1.4000000000000006,
+            "first": 9,
+            "best": 9.893230440420844,
+            "bestN": 41
+          },
+          {
+            "name": "B-fast-decay",
+            "p0": 0.2,
+            "p1": 0.8,
+            "lambda": 0.85,
+            "K": 10,
+            "gross": 1.6000000000000005,
+            "optimistic": 2.4000000000000004,
+            "netFirst": 1.4000000000000006,
+            "first": null,
+            "best": -3.222991931367959,
+            "bestN": 13
+          }
+        ]
+      }
+    },
+    "falsification": "Reject assumed context transport or common decay if independent held-out delayed strata violate prospectively set bounds; no-learning cue effect and cue-by-control interaction challenge retrieval-only explanation."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.48-CLAVIS",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "prototype": "ATARAXIA-12 unchanged; validation only",
+    "design": {
+      "training": [
+        "LOCK+DECOUPLE",
+        "time/contact/expectancy matched active control"
+      ],
+      "delayed_cue": [
+        "none",
+        "neutral matched cue",
+        "training-associated cue"
+      ],
+      "delay_days": [
+        7,
+        28
+      ],
+      "allocation": "independent participant randomized 2x3 at each delay; separate cohorts to avoid first test training later test; same terminal masked outcome; preregister no cue performance and cue contrast; prior ORTHA feedback arm can be stratified in later replication",
+      "outcomes": {
+        "attention": "independent task accuracy/RT",
+        "return": "return latency from thought probe, separate reactivity",
+        "acceptance": "validated scale",
+        "emotion_regulation": "independent task and scale",
+        "interoceptive_accuracy": "validated discrimination, not self-confidence",
+        "positive_affect": "validated scale",
+        "cognitive_cost": "time and workload",
+        "safety": "adverse events, distress, dropout, stop rule"
+      },
+      "controls": [
+        "match duration and sensory intensity",
+        "measure expectation and common arousal without claiming mediation",
+        "mask assessor",
+        "predefine missing-label sensitivity and participant-level simultaneous bounds",
+        "record all adverse events; stop on distress",
+        "independent replication",
+        "no high intensity or physiological manipulation"
+      ],
+      "ablation": "neutral cue vs learned cue isolates policy specificity conditional on randomization, not pure recall; no cue arm tests unprompted performance under assessment, not everyday spontaneous deployment"
+    },
+    "guard": "Never infer zero harm from positive average; use simultaneous marginal intervals and sharp worst-case harm bound; no individual classification without validated assumptions; clinical safety cannot be traded off with utility."
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "cue",
+        "type": "randomized_policy"
+      },
+      {
+        "id": "expression",
+        "type": "behavioral_endpoint"
+      },
+      {
+        "id": "storage",
+        "type": "latent_state"
+      },
+      {
+        "id": "acute",
+        "type": "confounder"
+      },
+      {
+        "id": "context",
+        "type": "moderator"
+      },
+      {
+        "id": "practice",
+        "type": "behavioral_adherence"
+      },
+      {
+        "id": "physiology",
+        "type": "latent_physiological_state"
+      }
+    ],
+    "edges": [
+      {
+        "from": "cue",
+        "to": "expression",
+        "sign": "+/0",
+        "evidence": [
+          "10.1152/jn.00158.2026",
+          "10.1152/jn.00773.2012",
+          "10.1016/j.isci.2026.116281",
+          "10.1016/j.cub.2021.01.097",
+          "10.5334/joc.152"
+        ],
+        "condition": "motor task and cue match; not autonomic transfer"
+      },
+      {
+        "from": "context",
+        "to": "expression",
+        "sign": "+/-",
+        "evidence": [
+          "10.1016/j.isci.2026.116281",
+          "10.1016/j.cub.2021.01.097",
+          "10.1038/s41562-024-01911-x",
+          "10.5334/joc.152"
+        ],
+        "condition": "context-specific motor retrieval"
+      },
+      {
+        "from": "cue",
+        "to": "practice",
+        "sign": "+/0",
+        "evidence": [
+          "10.2196/32794",
+          "10.2196/mhealth.7095",
+          "10.2196/30606",
+          "10.1123/japa.2019-0002"
+        ],
+        "condition": "prompt/anchor policy; practice not control"
+      },
+      {
+        "from": "storage",
+        "to": "expression",
+        "sign": "+",
+        "evidence": [],
+        "condition": "hypothesis, latent not identified"
+      },
+      {
+        "from": "cue",
+        "to": "acute",
+        "sign": "+/-",
+        "evidence": [],
+        "condition": "alternative explanation"
+      },
+      {
+        "from": "acute",
+        "to": "physiology",
+        "sign": "+/-",
+        "evidence": [],
+        "condition": "hypothesis"
+      }
+    ]
+  },
+  "transfers": {
+    "BKM_to_ATARAXIA": "sharp individual harm bound from randomized marginal endpoints; learned/neutral/no cue separate delayed tests",
+    "ATARAXIA_to_BKM": "Can a randomized learned cue versus perceptually matched neutral cue, with a separately randomized training-control arm and first-probe-only delayed testing, distinguish cue-specific incremental benefit from acute state change and estimate participant-level harm or conservative bounds across contexts?"
+  },
+  "red_team": [
+    "positive mean can conceal worsening",
+    "cue may induce new acute behavior rather than retrieve memory",
+    "terminal measurement not no-sensor counterfactual",
+    "no physiological mechanism or clinical superiority",
+    "unmeasured individual cue response dependence",
+    "cost parameters arbitrary; clinical safety hard constraint"
+  ],
+  "safety": "literature, math and low intensity natural breathing research design only; stop for distress; clinician oversight when indicated; not clinical care",
+  "next_frontier": "Ξ-CUE-SPECIFICITY-CARRYOVER",
+  "open_questions": [
+    "Can a randomized learned cue versus perceptually matched neutral cue, with a separately randomized training-control arm and first-probe-only delayed testing, distinguish cue-specific incremental benefit from acute state change and estimate participant-level harm or conservative bounds across contexts?",
+    "Independent terminal measurement reactivity, true storage, bidirectionality, selectivity, generalization, actual costs remain open."
+  ]
+}
