@@ -1,0 +1,318 @@
+{
+  "schema": "bkm.ataraxia.duplex.v1",
+  "id": "BKM-194",
+  "scheduled_slot": "2026-12-30T07:11:21Z",
+  "parent": "BKM-193",
+  "parent_commit": "3c40770249835b6ce25b612f56eb73bd2f892083",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": {
+    "new_dois": 5,
+    "new_pmids": 5,
+    "new_primary_reports": 5,
+    "computed": true,
+    "new_selective_control": false
+  },
+  "sources": [
+    {
+      "authors": "Herszage et al.",
+      "date": "2021-06-04",
+      "doi": "10.1073/pnas.2102242118",
+      "pmid": "34088842",
+      "n": 60,
+      "control": "45 main: 15 each reactivation, no interim practice, full practice; additional 15 replication",
+      "measurement": "correct sequences per 30 s, first retest trial minus last baseline trial",
+      "effect": {
+        "reactivation": 4.33,
+        "control": 0.8,
+        "full_practice": 8
+      },
+      "uncertainty": {
+        "SE_each": 0.73,
+        "reactivation_vs_own_baseline_p": "<0.001",
+        "control_p": 0.28,
+        "transfer_replication_interaction_p": 0.08
+      },
+      "confounder": "active reactivation includes practice; continuity subgroup not randomized; within-group change not causal contrast",
+      "access": "full-text methods/results excerpts",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8201955/",
+      "type": "primary_controlled_human",
+      "species": "human",
+      "effect_scope": "motor learning, not selective autonomic control",
+      "independent_sample_overlap_verified": false
+    },
+    {
+      "authors": "de Beukelaar et al.",
+      "date": "2016-08-17",
+      "doi": "10.3389/fnhum.2016.00408",
+      "pmid": "27582698",
+      "n": 48,
+      "control": "randomized four delay groups with common interfering task",
+      "measurement": "speed-accuracy composite; day 3 first trial and subsequent trials",
+      "effect": "first-trial degradation with short reactivation-interference delay; rapid improvement over later trials; group main effect across trials not significant",
+      "uncertainty": {
+        "group_p": 0.19,
+        "trial_group_p": 0.27,
+        "trial_p": "<0.001"
+      },
+      "confounder": "all groups exposed to interference; active movement reactivation; no evidence for meditation or selective autonomic control",
+      "access": "full-text methods/results excerpts",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4987356/",
+      "type": "primary_controlled_human",
+      "species": "human",
+      "effect_scope": "motor learning, not selective autonomic control",
+      "independent_sample_overlap_verified": false
+    },
+    {
+      "authors": "Neuroscience 2023 study",
+      "date": "2023-07-23",
+      "doi": "10.1016/j.neuroscience.2023.07.021",
+      "pmid": "37487822",
+      "n": 60,
+      "control": "six groups; reactivation presence and original/modified task practice",
+      "measurement": "sequential visual isometric pinch task performance at 24h",
+      "effect": "moderate task variation produced greater skill gain than repetitive original-task training",
+      "uncertainty": null,
+      "confounder": "intervention includes active task practice and prediction error; mechanism not separately identified",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37487822/",
+      "type": "primary_controlled_human",
+      "species": "human",
+      "effect_scope": "motor learning, not selective autonomic control",
+      "independent_sample_overlap_verified": false
+    },
+    {
+      "authors": "Tempel and Frings",
+      "date": "2012-10-22",
+      "doi": "10.1037/a0030336",
+      "pmid": "23088546",
+      "n": null,
+      "control": "unpracticed movements of practiced vs other hand",
+      "measurement": "recall of learned finger sequences",
+      "effect": "three experiments reported retrieval practice impaired recall of unpracticed movements of practiced hand",
+      "uncertainty": null,
+      "confounder": "motor sequence interference and retrieval practice; no direct physiological or clinical harm inference",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23088546/",
+      "type": "primary_controlled_human",
+      "species": "human",
+      "effect_scope": "motor learning, not selective autonomic control",
+      "independent_sample_overlap_verified": false
+    },
+    {
+      "authors": "Criscimagna-Hemminger and Shadmehr",
+      "date": "2008-09-24",
+      "doi": "10.1523/JNEUROSCI.3071-08.2008",
+      "pmid": "18815247",
+      "n": null,
+      "control": "tool A training vs A followed by B; error-clamp testing",
+      "measurement": "motor output in error-clamp trials",
+      "effect": "apparent extinction followed by spontaneous recovery; competing memory interpretation",
+      "uncertainty": null,
+      "confounder": "specific reaching adaptation model and error-clamp probe; not a direct measurement of memory storage",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18815247/",
+      "type": "primary_controlled_human",
+      "species": "human",
+      "effect_scope": "motor learning, not selective autonomic control",
+      "independent_sample_overlap_verified": false
+    }
+  ],
+  "source_screen": {
+    "unique_against_checkpoint": true,
+    "checkpoint_blob": "5df1b25f72c779414e91e1cf8aad842210dcd947",
+    "independent_sample_overlap_verified": false,
+    "excluded": "previously indexed Kumar study; hypothesis article not admitted as primary evidence",
+    "negative": [
+      "10.3389/fnhum.2016.00408",
+      "10.1037/a0030336"
+    ]
+  },
+  "BKM": {
+    "frontier_from": "Ξ-CUE-SPECIFICITY-CARRYOVER",
+    "model": {
+      "state": "x=(S,A,J,Z), stored capacity, accessibility, acute state, other outputs",
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dS/dt=-lambda*S+L(u,v,w)+P(cue,probe,w); dA/dt=f_A(S,cue,w); dJ/dt=f_J(cue,u,w); dZ/dt=f_Z(x,u,v,w); dx/dt=F(x,u,v,w;theta)",
+      "types": "u voluntary behavior; v external feedback; w disturbance incl context, cue/probe assignment exogenous experimental inputs; parameters unestimated",
+      "causal_estimand": "I=p11-p10-p01+p00; T=training assignment, C=learned vs neutral cue; delayed first trial, no interim feedback. I=R+J_interaction, not uniquely identified R.",
+      "assumptions": [
+        "independent randomization T,C, consistency, no interference across participants, common endpoint, prespecified binary success",
+        "individual I_i = Y11-Y10-Y01+Y00; counterfactual dependence unrestricted",
+        "sensitivity bound |J_interaction|<=B requires independent evidence"
+      ],
+      "derivation": "Let R_i=(1-Y11)+Y10+Y01+(1-Y00). I_i=2-R_i; negative I_i iff R_i>=3. For any j of largest marginal probabilities removed, event requires >=3-j remaining successes. Markov yields U_k(p)=min(1,min_{j=0..k-1} sum of smallest 4-j probabilities/(k-j)). Lower bound by complement, 1-U_2(1-p). Known extremal Bernoulli threshold/Fréchet inequalities; finite-grid sharpness checked, no new general theorem claimed. Negative interaction is not clinical harm or necessarily cue-induced worsening. I-B<=retrieval component<=I+B if additive model and external bound valid.",
+      "falsification": "observed violation of independently specified acute bound, instability across cue identities or contexts, or difference after prior probe falsifies zero-interaction/carryover assumptions."
+    },
+    "computed": {
+      "language": "JavaScript",
+      "code": "function test(){\nconst N=6, types=Array.from({length:16},(_,i)=>Array.from({length:4},(_,j)=>(i>>j)&1)),map=new Map();let tables=0;\nfunction visit(i,left,m,h){if(i===15){const a=types[i],p=m.map((x,j)=>x+left*a[j]),z=h+left*(a.reduce((s,x)=>s+x,0)>=3?1:0),key=p.join(\",\");let r=map.get(key);if(!r)map.set(key,{p,min:z,max:z});else{r.min=Math.min(r.min,z);r.max=Math.max(r.max,z)}tables++;return}const a=types[i],hit=a.reduce((s,x)=>s+x,0)>=3?1:0;for(let k=0;k<=left;k++)visit(i+1,left-k,m.map((x,j)=>x+k*a[j]),h+k*hit)}\nvisit(0,N,[0,0,0,0],0);\nfunction upper(p,k,total){const s=p.slice().sort((a,b)=>a-b);return Math.min(total,...Array.from({length:k},(_,j)=>s.slice(0,4-j).reduce((a,b)=>a+b,0)/(k-j)))}\nlet violations=0,integerSharpFailures=0;for(const {p,min,max} of map.values()){const hi=upper(p,3,N),lo=N-upper(p.map(x=>N-x),2,N);if(min<lo-1e-9||max>hi+1e-9)violations++;if(min!==Math.ceil(lo-1e-9)||max!==Math.floor(hi+1e-9))integerSharpFailures++}\nconst example=[.1,.5,.5,.6];const interval=[1-upper(example.map(x=>1-x),2,1),upper(example,3,1)];\nfunction econ(p0,p1,lambda=.95){const h=Math.min(p0,1-p1),g=4*(p1-p0)-4*h;let best=-10,bestN=0,first=null;for(let n=1;n<=100;n++){const v=g*(1-lambda**n)/(1-lambda)-.2*n-10;if(v>best){best=v;bestN=n}if(v>0&&first===null)first=n}return {p0,p1,lambda,h,g,first,best,bestN}}\nreturn {N,tables,margins:map.size,violations,integerSharpFailures,example:{p00:.4,p01:.5,p10:.5,p11:.9,meanInteraction:.3,negativeInteractionBounds:interval},economics:[econ(.5,.9),econ(.5,.65),econ(.5,.9,.85)],acuteWitness:{sameMeans:[.4,.5,.5,.9],retrievalModel:{retrieval:.3,acuteInteraction:0},acuteModel:{retrieval:0,acuteInteraction:.3},sensitivityBound:.4,retrievalInterval:[-.1,.7]}}}",
+      "output": {
+        "N": 6,
+        "tables": 54264,
+        "margins": 2401,
+        "violations": 0,
+        "integerSharpFailures": 0,
+        "example": {
+          "p00": 0.4,
+          "p01": 0.5,
+          "p10": 0.5,
+          "p11": 0.9,
+          "meanInteraction": 0.3,
+          "negativeInteractionBounds": [
+            0,
+            0.55
+          ]
+        },
+        "economics": [
+          {
+            "p0": 0.5,
+            "p1": 0.9,
+            "lambda": 0.95,
+            "h": 0.09999999999999998,
+            "g": 1.2000000000000002,
+            "first": 16,
+            "best": 3.0139987842974136,
+            "bestN": 35
+          },
+          {
+            "p0": 0.5,
+            "p1": 0.65,
+            "lambda": 0.95,
+            "h": 0.35,
+            "g": -0.7999999999999998,
+            "first": null,
+            "best": -10,
+            "bestN": 0
+          },
+          {
+            "p0": 0.5,
+            "p1": 0.9,
+            "lambda": 0.85,
+            "h": 0.09999999999999998,
+            "g": 1.2000000000000002,
+            "first": null,
+            "best": -5.537934057089377,
+            "bestN": 12
+          }
+        ],
+        "acuteWitness": {
+          "sameMeans": [
+            0.4,
+            0.5,
+            0.5,
+            0.9
+          ],
+          "retrievalModel": {
+            "retrieval": 0.3,
+            "acuteInteraction": 0
+          },
+          "acuteModel": {
+            "retrieval": 0,
+            "acuteInteraction": 0.3
+          },
+          "sensitivityBound": 0.4,
+          "retrievalInterval": [
+            -0.1,
+            0.7
+          ]
+        }
+      }
+    },
+    "economics": "Gross lower value in trained arm only V*(p1-p0)-(L-V)*min(p0,1-p1), V=4,L=8; K=10,c=.2, common geometric decay assumed, 100 use cap, clinical safety separate hard gate. Context-specific parameters synthetic.",
+    "negative": "Positive interaction neither identifies retrieval nor excludes negative individual interactions. Probe may train or interfere; repeated endpoint is an intervention."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.49-VESTIGIA",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "base": "ATARAXIA-12",
+    "design": {
+      "phase1": "2x2 between-person randomize LOCK+DECOUPLE vs time/expectancy matched active control; counterbalanced perceptually matched learned cue vs neutral cue, same exposure in both training arms. First terminal probe only; separate day 7 and 28 and novel context cohorts. No interim feedback.",
+      "phase2": "separate randomized prior probe vs equal-time no-probe control, crossed with terminal cue assignment; identical delayed terminal measurement. Estimates policy carryover, not storage itself. Randomize cue identity, measure expectancy and arousal, blinded outcome scoring, monitor adverse events, preregister and independently replicate. No deception without ethics approval.",
+      "outcomes": [
+        "attention",
+        "return from mind wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy independent of confidence",
+        "positive affect",
+        "cognitive/time burden",
+        "adverse events"
+      ],
+      "minimum": "first 2x2 contrast before expanding; separate endpoints, no pooled success score; delayed retention and transfer cohorts; individual worsening bounds and uncertainty; abstain if inadequate data."
+    },
+    "guard": "no clinical superiority, no physiological root access, stop on distress; low intensity natural breathing only, no risky self-experiments."
+  },
+  "HOLODATA": {
+    "edges": [
+      {
+        "from": "active reactivation",
+        "to": "later motor performance",
+        "sign": "+",
+        "evidence": [
+          "10.1073/pnas.2102242118",
+          "10.1016/j.neuroscience.2023.07.021"
+        ],
+        "condition": "specific motor practice, time and quality dependent"
+      },
+      {
+        "from": "reactivation plus interference",
+        "to": "first-probe performance",
+        "sign": "-",
+        "evidence": [
+          "10.3389/fnhum.2016.00408",
+          "10.1037/a0030336"
+        ],
+        "condition": "motor tasks, not universal"
+      },
+      {
+        "from": "competing memory",
+        "to": "observed access",
+        "sign": "-",
+        "evidence": [
+          "10.1523/JNEUROSCI.3071-08.2008"
+        ],
+        "condition": "model interpretation in reaching adaptation"
+      },
+      {
+        "from": "cue-specific acute interaction",
+        "to": "observed T×C",
+        "sign": "unknown",
+        "evidence": [],
+        "condition": "hypothesis; countermodel"
+      }
+    ]
+  },
+  "transfers": {
+    "BKM_to_ATARAXIA": "Bound individual negative interactions separately from trained-arm worsening; reserve first-probe cohorts, randomize prior probe exposure.",
+    "ATARAXIA_to_BKM": "Can an independently randomized prior-probe exposure and a common delayed first terminal probe distinguish persistent cue-induced updating from acute performance and identify cross-operator interference, with independently bounded measurement reactivity and minimal cost?"
+  },
+  "red_team": [
+    "Factorial interaction is policy effect, not pure retrieval; additive decomposition and B not verified.",
+    "Negative interaction not harm; participant-level counterfactuals not jointly observed.",
+    "Terminal testing itself reactive; finite grid does not establish sampling coverage.",
+    "No raw human data, no new clinical or selective control results, no cost estimates; motor evidence transfer hypothetical.",
+    "Need active controls, masking, independent replication and separate safety endpoint."
+  ],
+  "safety": "Public research and synthetic computation only. No personal health data. Stop if distress; supervised research where appropriate.",
+  "next_frontier": "Ξ-PROBE-INTERFERENCE-TRANSFER",
+  "open_questions": [
+    "Can an independently randomized prior-probe exposure and a common delayed first terminal probe distinguish persistent cue-induced updating from acute performance and identify cross-operator interference, with independently bounded measurement reactivity and minimal cost?",
+    "Actual route-specific acquisition/maintenance/cognitive costs, selectivity, bidirectionality, retention, context transfer and independent reference validity remain unknown."
+  ]
+}
