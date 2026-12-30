@@ -1,0 +1,485 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-210",
+  "scheduled_slot": "2026-12-30T23:11:21Z",
+  "parent": "BKM-209",
+  "parent_commit": "313572056844767adb196d51fa7b164a4ff10db2",
+  "status": "research_candidate_not_validated",
+  "delta": "Common-mode anchor gauge nonidentifiability, sharp conditional mean rectangles, covariance ambiguity witness and correlation-aware acquisition amortization.",
+  "sources": [
+    {
+      "citation": "Peeters et al.",
+      "date": "2026-10-27",
+      "doi": "10.3390/s26216795",
+      "pmid": "43029593",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43029593/",
+      "type": "controlled_human_validation",
+      "population": "human",
+      "n": 53,
+      "control": "simultaneous Shimmer3 wrist EDA; 41 valid paired recordings",
+      "measurement": "EDA cross-correlation; SCL, SCR amplitude/min and count/min",
+      "effect": "r=0.30; 44%,24%,5% within prespecified limits; event responses depend on device and task",
+      "uncertainty": "p<.001 for all four comparator stress-task metrics; CI not extracted",
+      "confounder": "12 excluded paired recordings; comparator not infallible; same site and stressor",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "van Lier et al.",
+      "date": "2019-07-09",
+      "doi": "10.3758/s13428-019-01263-9",
+      "pmid": "31290128",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31290128/",
+      "type": "controlled_human_validation",
+      "population": "human",
+      "n": 77,
+      "control": "laboratory ECG and finger EDA simultaneous with E4; 60 included",
+      "measurement": "HR, RMSSD, SD, EDA signal/parameter/event agreement",
+      "effect": "HR, RMSSD, SD valid at parameter/event levels per protocol; EDA total response amplitude valid at event level under strong sustained stressors",
+      "uncertainty": "17/77 nonresponders excluded; exact CI not extracted",
+      "confounder": "site differences, exclusion and shared context; no proof of absolute latent stress",
+      "read_level": "methods_and_abstract"
+    },
+    {
+      "citation": "Duda et al.",
+      "date": "2025-06-14",
+      "doi": "10.1016/j.ijpsycho.2025.113197",
+      "pmid": "40523405",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40523405/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 42,
+      "control": "music active control; 21 per arm",
+      "measurement": "EEG alpha 8–13 Hz amplitude; SCL",
+      "effect": "alpha fell during meditation versus rest; SCL stable; no significant alpha/SCL association; SCL reduced in both groups after training",
+      "uncertainty": null,
+      "confounder": "small sample; SCL proxy for arousal; possible cohort overlap with same group",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Gao et al.",
+      "date": "2026-04-11",
+      "doi": "10.1007/s44192-026-00444-1",
+      "pmid": "41965433",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41965433/",
+      "type": "randomized_human",
+      "population": "human",
+      "n": 25,
+      "control": "six-week MBI vs active control",
+      "measurement": "DFA alpha1, RMSSD, HR, sample entropy; perceived stress",
+      "effect": "lower DFA alpha1 during stress vs active control; no between-group HR or RMSSD differences; both groups reported less stress/anxiety",
+      "uncertainty": null,
+      "confounder": "small pilot; metric dependence; no selective or persistent feedback-free control",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Takezawa et al.",
+      "date": "2026-05-29",
+      "doi": "10.2196/78244",
+      "pmid": "42214068",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42214068/",
+      "type": "observational_human",
+      "population": "human",
+      "n": 90,
+      "control": "19 meditators, 32 runners, 39 non-practicing controls",
+      "measurement": "PSS score, smartwatch HRV, 4557 EMA reports",
+      "effect": "PSS medians 21,22,25 respectively",
+      "uncertainty": "IQR 17–24,19–25,21–30; omnibus p=.02",
+      "confounder": "self-selection, device affiliation, shared context and repeated measures; no causal identification",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Albert and Dodd",
+      "date": "2004-06",
+      "doi": "10.1111/j.0006-341X.2004.00187.x",
+      "pmid": "15180668",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15180668/",
+      "type": "methodological",
+      "population": null,
+      "n": null,
+      "control": null,
+      "measurement": "latent class diagnostic sensitivity, specificity, prevalence",
+      "effect": "misspecified conditional dependence can bias estimates; model checks may not discriminate structures with few tests",
+      "uncertainty": null,
+      "confounder": "model-specific; not human physiological trial",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Torrance-Rynard and Walter",
+      "date": "1997-10-15",
+      "doi": "10.1002/(sici)1097-0258(19971015)16:19<2157::aid-sim653>3.0.co;2-x",
+      "pmid": "9330426",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9330426/",
+      "type": "methodological",
+      "population": null,
+      "n": null,
+      "control": null,
+      "measurement": "diagnostic parameter bias with dependent errors",
+      "effect": "bias often small but may be serious under low prevalence and low specificity",
+      "uncertainty": null,
+      "confounder": "conditional results, not general equivalence",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Barrett et al.",
+      "date": "1988-09",
+      "doi": "10.3109/00207458808985757",
+      "pmid": "3209371",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3209371/",
+      "type": "pooled_human",
+      "population": "human",
+      "n": 52,
+      "control": "prefeedback instructional control; three pooled experiments",
+      "measurement": "skin temperature change, prefeedback variability",
+      "effect": "standard error of estimate explained 14% of mean temperature change variance",
+      "uncertainty": null,
+      "confounder": "pooled related studies; predictive correlation not selective causal control",
+      "read_level": "abstract"
+    },
+    {
+      "citation": "Heilman et al.",
+      "date": "2008-04-01",
+      "doi": "10.1007/s10484-008-9054-1",
+      "pmid": "18379873",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18379873/",
+      "type": "controlled_human_validation",
+      "population": "human",
+      "n": null,
+      "control": "simultaneous laboratory ECG",
+      "measurement": "interbeat intervals",
+      "effect": "high correlation between finger pulse-derived and ECG intervals",
+      "uncertainty": null,
+      "confounder": "correlation not proof of interchangeability or biological target validity",
+      "read_level": "abstract"
+    }
+  ],
+  "source_screen": {
+    "candidates": 10,
+    "unique": 9,
+    "duplicates": [
+      "22351623"
+    ],
+    "independent_cohort_overlap": "not established across historical corpus"
+  },
+  "BKM": {
+    "type": "analytic_identifiability_and_executed_synthetic_tests",
+    "state_model": {
+      "x": [
+        "latent operational skill",
+        "arousal",
+        "retention"
+      ],
+      "u": "voluntary operator assignment and actual behavior",
+      "v": "optional feedback/reference exposure",
+      "w": "context, expectancy, common artifacts",
+      "observation": "y=H(x)+epsilon; for contrast mu[j,r]=theta+gamma*r+b[j]+delta[j]*r",
+      "dynamics": "dx/dt=F(x,u,v,w;theta_dyn); F not empirically fitted"
+    },
+    "definitions": {
+      "theta": "target operator contrast at no extra reference exposure, common terminal endpoint",
+      "gamma": "true extra reference exposure by operator interaction",
+      "b": "arm-differential baseline anchor bias",
+      "delta": "arm-differential change in bias with extra exposure",
+      "r": [
+        0,
+        1
+      ]
+    },
+    "derivation": [
+      "Gauge: theta'=theta+h, gamma'=gamma+k, b'=b-h, delta'=delta-k leaves all observed means identical, even with infinitely many randomized participants and concordant channels.",
+      "Given independently validated |b_j|<=B_j, |delta_j|<=D_j, sharp rectangle theta in intersection [mu_j0-B_j,mu_j0+B_j], gamma in intersection [mu_j1-mu_j0-D_j,mu_j1-mu_j0+D_j]. Choose b and delta as residuals to construct any point; empty intersection falsifies joint assumptions (population means).",
+      "Gaussian witness: Var(Y1)=Var(Y2)=1, Cov=.8; Y=X+e, X independent of e with variance s in [0,.9]. Error covariance=.8-s, variance=1-s; observed law invariant, error correlation ranges -.999999999999999 to .8. Joint observed contrast covariance can still be directly estimated under random sampling.",
+      "For equal unit variance and single cost 1, pair cost c, budget B, pair average variance=(1+rho)/(2 floor(B/c)); single variance=1/B. Pair better iff rho<2 floor(B/c)/B-1, assuming equal bias and equivalent exposure. Bias remains a floor."
+    ],
+    "counterexample": {
+      "observed_means": [
+        [
+          0.4,
+          0.6
+        ],
+        [
+          0.4,
+          0.6
+        ]
+      ],
+      "world_A": {
+        "theta": 0.4,
+        "gamma": 0.2,
+        "b": [
+          0,
+          0
+        ],
+        "delta": [
+          0,
+          0
+        ]
+      },
+      "world_B": {
+        "theta": -0.2,
+        "gamma": -0.1,
+        "b": [
+          0.6,
+          0.6
+        ],
+        "delta": [
+          0.3,
+          0.3
+        ]
+      }
+    },
+    "falsification": "Lock independent bounds, randomize optional reference exposure, test held-out simultaneous compatibility; mismatch rejects calibration model, not automatically physiology. No empirical bound means HOLD.",
+    "test": {
+      "language": "JavaScript",
+      "code": "function test(){let tables=0,checks=0,viol=0,feasible=0;for(let a=-2;a<=2;a++)for(let b=-2;b<=2;b++)for(let c=-2;c<=2;c++)for(let d=-2;d<=2;d++){tables++;let L=Math.max(a-1,b-1),U=Math.min(a+1,b+1),G=Math.max(c-a-1,d-b-1),H=Math.min(c-a+1,d-b+1);let n=0;for(let theta=-3;theta<=3;theta++)for(let gamma=-5;gamma<=5;gamma++){let direct=Math.abs(a-theta)<=1&&Math.abs(b-theta)<=1&&Math.abs(c-a-gamma)<=1&&Math.abs(d-b-gamma)<=1;let rectangle=theta>=L&&theta<=U&&gamma>=G&&gamma<=H;checks++;if(direct!==rectangle)viol++;if(direct)n++}if(n)feasible++}\nlet gaugeChecks=0,gaugeViol=0;for(let t=-3;t<=3;t++)for(let g=-3;g<=3;g++)for(let h=-3;h<=3;h++)for(let k=-3;k<=3;k++)for(let j=-2;j<=2;j++)for(let r=0;r<=1;r++){let v=t+g*r+j+2*r, vv=t+h+(g+k)*r+(j-h)+(2-k)*r;gaugeChecks++;if(v!==vv)gaugeViol++}\nlet covariance=[];for(let s of [0,.4,.8,.9])covariance.push({latent_variance:s,error_variance:1-s,error_covariance:.8-s,error_correlation:(.8-s)/(1-s),observed_var:1,observed_cov:.8});\nlet economics=[];const B=100, z=1.96, costPair=1.4, fixed=.10;for(const rho of [0,.2,.4,.6,.8,1]){const n=Math.floor(B/costPair),singleR=fixed+z/Math.sqrt(B),pairR=fixed+z*Math.sqrt((1+rho)/(2*n));let best=Math.min(singleR,pairR);for(const retention of [.95,.85]){let net=-1.7,first=null;for(let i=0;i<12;i++){net+=(.5-best)*retention**i-.03;if(net>=0&&first===null)first=i+1}economics.push({rho,retention,singleR,pairR,selected:pairR<singleR?\"pair\":\"single\",net,first})}}return {tables,checks,viol,feasible,gaugeChecks,gaugeViol,covariance,economics,threshold_continuous:2/costPair-1,threshold_integer:2*Math.floor(B/costPair)/B-1}}",
+      "output": {
+        "tables": 625,
+        "checks": 48125,
+        "viol": 0,
+        "feasible": 329,
+        "gaugeChecks": 24010,
+        "gaugeViol": 0,
+        "covariance": [
+          {
+            "latent_variance": 0,
+            "error_variance": 1,
+            "error_covariance": 0.8,
+            "error_correlation": 0.8,
+            "observed_var": 1,
+            "observed_cov": 0.8
+          },
+          {
+            "latent_variance": 0.4,
+            "error_variance": 0.6,
+            "error_covariance": 0.4,
+            "error_correlation": 0.6666666666666667,
+            "observed_var": 1,
+            "observed_cov": 0.8
+          },
+          {
+            "latent_variance": 0.8,
+            "error_variance": 0.19999999999999996,
+            "error_covariance": 0,
+            "error_correlation": 0,
+            "observed_var": 1,
+            "observed_cov": 0.8
+          },
+          {
+            "latent_variance": 0.9,
+            "error_variance": 0.09999999999999998,
+            "error_covariance": -0.09999999999999998,
+            "error_correlation": -1,
+            "observed_var": 1,
+            "observed_cov": 0.8
+          }
+        ],
+        "economics": [
+          {
+            "rho": 0,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.26447954622615105,
+            "selected": "pair",
+            "net": 0.10509201452535752,
+            "first": 11
+          },
+          {
+            "rho": 0,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.26447954622615105,
+            "selected": "pair",
+            "net": -0.713202596083013,
+            "first": null
+          },
+          {
+            "rho": 0.2,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.28017831543255334,
+            "selected": "pair",
+            "net": -0.03922360351134746,
+            "first": null
+          },
+          {
+            "rho": 0.2,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.28017831543255334,
+            "selected": "pair",
+            "net": -0.8029742540137356,
+            "first": null
+          },
+          {
+            "rho": 0.4,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.2946148236323862,
+            "selected": "pair",
+            "net": -0.17193551077992336,
+            "first": null
+          },
+          {
+            "rho": 0.4,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.2946148236323862,
+            "selected": "pair",
+            "net": -0.8855278133909216,
+            "first": null
+          },
+          {
+            "rho": 0.6,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.3080519978342359,
+            "selected": "single",
+            "net": -0.18466915766355968,
+            "first": null
+          },
+          {
+            "rho": 0.6,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.3080519978342359,
+            "selected": "single",
+            "net": -0.8934487897051946,
+            "first": null
+          },
+          {
+            "rho": 0.8,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.32067246776199565,
+            "selected": "single",
+            "net": -0.18466915766355968,
+            "first": null
+          },
+          {
+            "rho": 0.8,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.32067246776199565,
+            "selected": "single",
+            "net": -0.8934487897051946,
+            "first": null
+          },
+          {
+            "rho": 1,
+            "retention": 0.95,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.3326092050059953,
+            "selected": "single",
+            "net": -0.18466915766355968,
+            "first": null
+          },
+          {
+            "rho": 1,
+            "retention": 0.85,
+            "singleR": 0.29600000000000004,
+            "pairR": 0.3326092050059953,
+            "selected": "single",
+            "net": -0.8934487897051946,
+            "first": null
+          }
+        ],
+        "threshold_continuous": 0.4285714285714286,
+        "threshold_integer": 0.41999999999999993
+      }
+    },
+    "economy": {
+      "assumptions": "100 budget units, per-participant paired cost 1.4, single 1; bias reserve .1, Gaussian known variance, 1.96; gross .5 minus radius, 12 uses, .03 maintenance/use, acquisition+calibration 1.7 including budget translated to same utility units; all synthetic",
+      "safety": "hard separate gate"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.65-GAUGE",
+    "status": "research_candidate_not_validated",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": [
+      "OBSERVER",
+      "SELECTOR",
+      "OPERATOR",
+      "LEARNER",
+      "GUARD"
+    ],
+    "prototype": "ATARAXIA-12 retained",
+    "change": "OBSERVER tracks independent calibration provenance and paired observed covariance separately from latent error covariance; LEARNER stores identification regions; SELECTOR considers pair cost and abstains without external bounds; GUARD independent.",
+    "experiment": {
+      "design": "independent randomized LOCK vs SCAN vs expectancy/time-matched neutral audio active control, crossed with extra passive reference exposure vs no extra reference exposure; common blinded terminal assessment; independent first-probe groups immediate/7/28 days; exploratory calibration cohort separate from locked confirmatory cohort and external replication",
+      "endpoints": [
+        "attention task accuracy/RT",
+        "mind-wandering return latency",
+        "acceptance scale",
+        "emotion regulation scale",
+        "interoceptive accuracy independently validated or HOLD",
+        "positive affect scale",
+        "cognitive burden and minutes",
+        "adverse events and functional impairment"
+      ],
+      "confounds": "expectancy, arousal, measurement reactivity, differential missingness, context and selection; no adjustment for post-treatment mediators as if baseline; analyze assignment, separately report actual adherence; no sensor removal for safety",
+      "ablation": "optional second reference only if same estimand, external bias bound, valid covariance and lower cost-adjusted uncertainty; no operator deletion this round",
+      "stop": "distress stop, expert oversight where necessary; no breath manipulation; independent adverse event follow-up"
+    }
+  },
+  "mechanism_graph": [
+    {
+      "from": "optional reference exposure",
+      "to": "observed operator contrast",
+      "sign": "unknown",
+      "condition": "randomized extra exposure, common terminal assessment",
+      "evidence": "hypothesis; observed policy interaction identifiable"
+    },
+    {
+      "from": "common arm-dependent bias",
+      "to": "both anchor contrasts",
+      "sign": "+/-",
+      "condition": "same latent nuisance loading",
+      "evidence": "analytic gauge witness"
+    },
+    {
+      "from": "observed positive covariance",
+      "to": "precision benefit of pairing",
+      "sign": "-",
+      "condition": "equal variance and cost, same target",
+      "evidence": "analytic variance formula"
+    },
+    {
+      "from": "sensor and task context",
+      "to": "EDA agreement",
+      "sign": "unknown",
+      "condition": "wrist EDA and comparator",
+      "evidence": "PMID 43029593"
+    },
+    {
+      "from": "meditation assignment",
+      "to": "DFA alpha1",
+      "sign": "-",
+      "condition": "small active-controlled pilot acute stress",
+      "evidence": "PMID 41965433; not direct control"
+    }
+  ],
+  "negative_null": "Agreement, randomization and arbitrary sample size cannot identify common treatment-dependent bias or exposure-specific bias. No additional physiological control established.",
+  "transfer": {
+    "BKM_to_ATARAXIA": "external provenance gate plus correlation-adjusted cost threshold; preregister terminal outcomes and separate calibration",
+    "ATARAXIA_to_BKM": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?"
+  },
+  "red_team": [
+    "Randomized operator/reference exposure identifies observed marginal policy contrasts, not latent biological contrasts or individual reactivity. r=0 still includes common terminal evaluation.",
+    "Mean rectangle sharp only with independent rectangular bounds on baseline and incremental biases, exact population means, no additional constraints; finite sample uncertainty needs simultaneous confidence sets. Unsupported strata HOLD or independently bounded; no empirical bias bound.",
+    "Observed paired-estimate covariance is estimable with independent participants; covariance of latent errors is not identified from joint observations alone. Known variance Gaussian planning and fixed bias bounds synthetic; pairing may itself alter state.",
+    "Source reports are distinct by DOI/PMID; participant overlap across history cannot be verified. Small samples, measurement selection and null not equivalence.",
+    "No new human trial, clinical superiority, selective/bidirectional physiological control, neurochemical control or durable feedback-free physiological transfer. Safety monitoring never subject to cost gate."
+  ],
+  "safety": "Natural breathing only; literature/model/design, no risky self experiment or treatment substitution; stop on distress. Mandatory monitoring not removable.",
+  "next_frontier": "Ξ-EXCLUSION-ANCHOR-CALIBRATION",
+  "open_questions": [
+    "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?"
+  ]
+}
