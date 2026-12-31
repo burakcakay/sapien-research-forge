@@ -1,0 +1,543 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-213",
+  "scheduled_slot": "2026-12-31T02:11:21Z",
+  "parent": "BKM-212",
+  "parent_commit": "163ace093f1a2a5fcab4f3f56e1f20e883907e07",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Joint loading/leakage support, finite trajectory certificates, and cost of transfer",
+  "sources": [
+    {
+      "citation": "Aydoğan & Villagra Povina",
+      "date": "2026-09-18",
+      "doi": "10.1088/1873-4030/aea41e",
+      "pmid": "42710527",
+      "type": "secondary_human_dataset_analysis",
+      "species": "human",
+      "n": 29,
+      "control": "matched rest versus protocol stress; held-out exercise",
+      "measurement": "participant false stress rate, proportion",
+      "effect": {
+        "exercise": 0.84,
+        "rest": 0.221,
+        "paired_difference": 0.619
+      },
+      "uncertainty": {
+        "paired_interval": [
+          0.537,
+          0.699
+        ]
+      },
+      "confounders": [
+        "exercise-associated activation",
+        "protocol labels imperfect",
+        "public cohort overlap"
+      ],
+      "role": "counterevidence_to_specificity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42710527/",
+      "access": "abstract_only",
+      "publication_type": "secondary_human_dataset_analysis"
+    },
+    {
+      "citation": "Maier et al.",
+      "date": "2026-02",
+      "doi": "10.1002/smi.70145",
+      "pmid": "41631519",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 78,
+      "control": "minimal-instruction meditation vs self-soothing touch",
+      "measurement": "EMA momentary stress; regression coefficient, scale unit not extracted",
+      "effect": {
+        "touch": -0.41,
+        "meditation": -0.56,
+        "between_group_significance": "all p >= .212",
+        "retrospective": "no significant effect"
+      },
+      "uncertainty": {
+        "touch_se": 0.08,
+        "meditation_se": 0.09
+      },
+      "confounders": [
+        "self-report",
+        "expectancy",
+        "predominantly female",
+        "no physiological endpoint established"
+      ],
+      "role": "counterevidence_to_meditation_specificity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41631519/",
+      "access": "abstract_only",
+      "publication_type": "randomized_human"
+    },
+    {
+      "citation": "Amin et al.",
+      "date": "2025-07",
+      "doi": "10.1109/embc58623.2025.11252853",
+      "pmid": "41336883",
+      "type": "primary_human_validation_conference",
+      "species": "human",
+      "n": 35,
+      "control": "research-grade versus consumer devices; pretrained vs leave-one-subject-out",
+      "measurement": "AUROC, unitless",
+      "effect": {
+        "empatica_loso_up_to": 0.953,
+        "empatica_pretrained": 0.723,
+        "garmin_mental_arithmetic_loso_up_to": 0.961
+      },
+      "uncertainty": null,
+      "confounders": [
+        "different validation schemes",
+        "student sample",
+        "lab tasks",
+        "device/model compatibility"
+      ],
+      "role": "conditional_transport_and_positive_counterexample",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41336883/",
+      "access": "abstract_only",
+      "publication_type": "primary_human_validation_conference"
+    },
+    {
+      "citation": "Bamert et al.",
+      "date": "2026-04-13",
+      "doi": "10.1080/08870446.2026.2653702",
+      "pmid": "41972357",
+      "type": "micro_randomized_human",
+      "species": "human",
+      "n": 67,
+      "control": "no-exercise control times",
+      "measurement": "subjective stress and vagally mediated HRV; units not extracted",
+      "effect": {
+        "stress": "lower per protocol",
+        "vmHRV": "no significant difference versus control times",
+        "observations": 804
+      },
+      "uncertainty": null,
+      "confounders": [
+        "per-protocol analysis",
+        "repeated observations",
+        "self-report",
+        "no long-term retention"
+      ],
+      "role": "counterevidence_to_physiological_inference",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41972357/",
+      "access": "abstract_only",
+      "publication_type": "micro_randomized_human"
+    }
+  ],
+  "source_screen": {
+    "candidates": 7,
+    "duplicates": [
+      {
+        "doi": "10.2196/101911",
+        "pmid": "43122697",
+        "doi_seen": true,
+        "pmid_seen": false
+      },
+      {
+        "doi": "10.1080/10615806.2026.2655786",
+        "pmid": "41946514",
+        "doi_seen": true,
+        "pmid_seen": true
+      },
+      {
+        "doi": "10.1007/s10484-025-09728-8",
+        "pmid": "40643841",
+        "doi_seen": true,
+        "pmid_seen": true
+      }
+    ],
+    "unique": 4,
+    "cohort_independence_across_history": null
+  },
+  "BKM": {
+    "state_model": {
+      "x": "(target physiology, nuisance b, learned skill, context)",
+      "u": "voluntary attention/behavior",
+      "v": "external feedback",
+      "w": "natural disturbances",
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "specialization": "Y=tau+b; Z=(1+Delta)b+ell; estimator Y-Z"
+    },
+    "model": {
+      "type": "joint_zonotope_support_known_convex_geometry_application",
+      "assumptions": [
+        "b in [L,U] independently admissible of s,t in [-1,1]",
+        "Delta=d*s, ell=-d*s+e*t, d,e>=0",
+        "nominal loading 1; no random error in toy witness",
+        "joint geometry must be independently justified in target context, not fit from observed agreement"
+      ],
+      "derivation": "error=-(Delta*b+ell)=-d*s*(b-1)-e*t. Exact supremum R=d*max(|L-1|,|U-1|)+e, attained at endpoints with aligned signs. Rectangular relaxation gives Rbox=d*max(|L|,|U|)+d+e. General affine joint set {M q: |q_i|<=1} has support ||M^T [b;1]||_1 for a fixed decision direction, maximum over vertices of bounded b polytope by convexity.",
+      "counterexample": "If b in [-1,1], d=.2,e=.02, joint and box both .42; cancellation near b=1 is not universal. At Z=1, both (b=1,Delta=0,ell=0) and (b=.8,Delta=.25,ell=0) generate identical reference, while Y fixed implies different tau; independent anchor needed.",
+      "falsification": "Held-out independently referenced residual beyond claimed deterministic support invalidates that set. Unsupported contexts HOLD; no forced physiological perturbations."
+    },
+    "trajectory_certificate": {
+      "type": "split conformal marginal rank guarantee, known method",
+      "score": "max over pre-specified trajectory times of absolute decision residual against independently bounded truth, plus reference uncertainty; geometry/model frozen before calibration",
+      "assumptions": "exchangeable independent trajectories, same observation protocol and target distribution, no adaptive selection of score after calibration; continuous scores or conservative tie handling",
+      "formula": "k=ceil((n+1)*(1-alpha)); q=kth calibration score, infinity if k>n; P(S_new<=q)>=1-alpha",
+      "example": "n=19 alpha=.05 gives k=19; for 12 future trajectories union bound requires alpha_each=.05/12, n>=239 for finite threshold. No conditional/person-specific or out-of-distribution guarantee; no economic substitution for safety.",
+      "identifiability": "Without independent truth/reference uncertainty bound, residuals only estimate agreement. Randomizing operator and measurement exposure identifies observed differences, not b and loading separately."
+    },
+    "execution": {
+      "language": "JavaScript",
+      "code": "function test(){\nlet cases=0,checks=0,viol=0,sharp=0,strict=0;\nfor(let l=-10;l<=20;l++)for(let u=l;u<=20;u++)for(let d of [.05,.1,.2,.4])for(let e of [0,.01,.02,.05]){\n let L=l/10,U=u/10, r=d*Math.max(Math.abs(L-1),Math.abs(U-1))+e, box=d*Math.max(Math.abs(L),Math.abs(U))+d+e,m=0;\n for(let b of [L,U])for(let s of [-1,1])for(let t of [-1,1]){let v=Math.abs(d*s*b-d*s+e*t);m=Math.max(m,v);checks++;if(v>r+1e-10||r>box+1e-10)viol++}\n cases++;if(Math.abs(m-r)>1e-10)sharp++;if(r<box-1e-10)strict++;\n}\nlet economics=[];for(let rho of [.85,.95,.99])for(let width of [.1,.5,1,2]){let L=1-width,U=1+width, r=.2*width+.02,box=.2*Math.max(Math.abs(L),Math.abs(U))+.22;const net=(r,c)=>-1.2-c+Array.from({length:12},(_,i)=>Math.max(0,.5*rho**i-r-.03)).reduce((a,b)=>a+b,0);economics.push({rho,width,joint_radius:r,box_radius:box,joint:net(r,.6),box:net(box,.15),decision:Math.max(net(r,.6),net(box,.15),0)===0?\"abstain\":net(r,.6)>net(box,.15)?\"joint\":\"box\"})}\nlet rankChecks=0,rankViol=0;for(let n=1;n<=100;n++)for(let k=1;k<=n;k++){rankChecks++;if(Math.abs((n+1-k)/(n+1)-(1-k/(n+1)))>1e-12)rankViol++}\nreturn {cases,checks,viol,sharp,strict,economics,rankChecks,rankViol,example:{b:[.9,1.1],joint:.04,box:.44,ratio:11},conformal:{n:19,k:19,coverage:.95,n_for_12_union_95:239}};\n}",
+      "output": {
+        "cases": 7936,
+        "checks": 63488,
+        "viol": 0,
+        "sharp": 0,
+        "strict": 6000,
+        "economics": [
+          {
+            "rho": 0.85,
+            "width": 0.1,
+            "joint_radius": 0.04000000000000001,
+            "box_radius": 0.44000000000000006,
+            "joint": 0.21919414287942596,
+            "box": -1.3199999999999998,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.85,
+            "width": 0.5,
+            "joint_radius": 0.12000000000000001,
+            "box_radius": 0.52,
+            "joint": -0.5749684167968752,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          },
+          {
+            "rho": 0.85,
+            "width": 1,
+            "joint_radius": 0.22,
+            "box_radius": 0.62,
+            "joint": -1.195684375,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          },
+          {
+            "rho": 0.85,
+            "width": 2,
+            "joint_radius": 0.42000000000000004,
+            "box_radius": 0.8200000000000001,
+            "joint": -1.7499999999999998,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          },
+          {
+            "rho": 0.95,
+            "width": 0.1,
+            "joint_radius": 0.04000000000000001,
+            "box_radius": 0.44000000000000006,
+            "joint": 1.9563991233736289,
+            "box": -1.315,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.95,
+            "width": 0.5,
+            "joint_radius": 0.12000000000000001,
+            "box_radius": 0.52,
+            "joint": 0.9963991233736298,
+            "box": -1.3499999999999999,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.95,
+            "width": 1,
+            "joint_radius": 0.22,
+            "box_radius": 0.62,
+            "joint": -0.2036008766263704,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          },
+          {
+            "rho": 0.95,
+            "width": 2,
+            "joint_radius": 0.42000000000000004,
+            "box_radius": 0.8200000000000001,
+            "joint": -1.72375,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          },
+          {
+            "rho": 0.99,
+            "width": 0.1,
+            "joint_radius": 0.04000000000000001,
+            "box_radius": 0.44000000000000006,
+            "joint": 3.0407564141935355,
+            "box": -1.2432673953495004,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.99,
+            "width": 0.5,
+            "joint_radius": 0.12000000000000001,
+            "box_radius": 0.52,
+            "joint": 2.0807564141935355,
+            "box": -1.3499999999999999,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.99,
+            "width": 1,
+            "joint_radius": 0.22,
+            "box_radius": 0.62,
+            "joint": 0.8807564141935362,
+            "box": -1.3499999999999999,
+            "decision": "joint"
+          },
+          {
+            "rho": 0.99,
+            "width": 2,
+            "joint_radius": 0.42000000000000004,
+            "box_radius": 0.8200000000000001,
+            "joint": -1.5169127129358229,
+            "box": -1.3499999999999999,
+            "decision": "abstain"
+          }
+        ],
+        "rankChecks": 5050,
+        "rankViol": 0,
+        "example": {
+          "b": [
+            0.9,
+            1.1
+          ],
+          "joint": 0.04,
+          "box": 0.44,
+          "ratio": 11
+        },
+        "conformal": {
+          "n": 19,
+          "k": 19,
+          "coverage": 0.95,
+          "n_for_12_union_95": 239
+        }
+      }
+    },
+    "economics": {
+      "formula": "net=-acquisition-calibration+sum_t max(0,.5*rho^t-R-.03); optional use only when net instantaneous lower bound positive; abstain=0",
+      "assumptions": "12 periods, synthetic normalized utility, acquisition 1.2, joint calibration .6, box .15, constant bounds, no discount or refresh, rho synthetic",
+      "results": [
+        {
+          "rho": 0.85,
+          "width": 0.1,
+          "joint_radius": 0.04000000000000001,
+          "box_radius": 0.44000000000000006,
+          "joint": 0.21919414287942596,
+          "box": -1.3199999999999998,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.85,
+          "width": 0.5,
+          "joint_radius": 0.12000000000000001,
+          "box_radius": 0.52,
+          "joint": -0.5749684167968752,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        },
+        {
+          "rho": 0.85,
+          "width": 1,
+          "joint_radius": 0.22,
+          "box_radius": 0.62,
+          "joint": -1.195684375,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        },
+        {
+          "rho": 0.85,
+          "width": 2,
+          "joint_radius": 0.42000000000000004,
+          "box_radius": 0.8200000000000001,
+          "joint": -1.7499999999999998,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        },
+        {
+          "rho": 0.95,
+          "width": 0.1,
+          "joint_radius": 0.04000000000000001,
+          "box_radius": 0.44000000000000006,
+          "joint": 1.9563991233736289,
+          "box": -1.315,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.95,
+          "width": 0.5,
+          "joint_radius": 0.12000000000000001,
+          "box_radius": 0.52,
+          "joint": 0.9963991233736298,
+          "box": -1.3499999999999999,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.95,
+          "width": 1,
+          "joint_radius": 0.22,
+          "box_radius": 0.62,
+          "joint": -0.2036008766263704,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        },
+        {
+          "rho": 0.95,
+          "width": 2,
+          "joint_radius": 0.42000000000000004,
+          "box_radius": 0.8200000000000001,
+          "joint": -1.72375,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        },
+        {
+          "rho": 0.99,
+          "width": 0.1,
+          "joint_radius": 0.04000000000000001,
+          "box_radius": 0.44000000000000006,
+          "joint": 3.0407564141935355,
+          "box": -1.2432673953495004,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.99,
+          "width": 0.5,
+          "joint_radius": 0.12000000000000001,
+          "box_radius": 0.52,
+          "joint": 2.0807564141935355,
+          "box": -1.3499999999999999,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.99,
+          "width": 1,
+          "joint_radius": 0.22,
+          "box_radius": 0.62,
+          "joint": 0.8807564141935362,
+          "box": -1.3499999999999999,
+          "decision": "joint"
+        },
+        {
+          "rho": 0.99,
+          "width": 2,
+          "joint_radius": 0.42000000000000004,
+          "box_radius": 0.8200000000000001,
+          "joint": -1.5169127129358229,
+          "box": -1.3499999999999999,
+          "decision": "abstain"
+        }
+      ]
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.68-CONJUNCTIO",
+    "status": "design_candidate",
+    "superiority_established": false,
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce thought engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily-life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "separate independent reference lineage, natural context and decision residual",
+      "LEARNER": "freeze geometry and validate trajectory scores out of sample; record unsupported strata",
+      "SELECTOR": "compare joint vs box certificate lifecycle cost; optional HOLD",
+      "OPERATOR": "unchanged seven operators",
+      "GUARD": "mandatory adverse-event/safety checks, cannot be removed; no physiological control inferred from agreement"
+    },
+    "experiment": {
+      "type": "proposal, not executed",
+      "arms": "randomized equal-duration 12-minute LOCK-heavy vs SCAN-heavy vs neutral active audio; nested randomization of optional extra reference exposure; independent terminal assessor blind to arm",
+      "ablation": "same duration, substitute neutral segment for LOCK or SCAN; no operator deletion until independent replication; sequence subtrial counterbalances order; low intensity natural breathing only",
+      "followup": "separate untrained natural task context at immediate, 7 and 28 days, no displayed feedback; preregister trajectory split by participant and site; frozen score and external validation",
+      "outcomes": [
+        "attention: task accuracy/RT",
+        "return from mind wandering: probe latency",
+        "acceptance: validated report",
+        "emotion regulation: prespecified task/report",
+        "interoceptive accuracy: validated discrimination and reference uncertainty",
+        "positive affect: scale",
+        "cognitive cost: workload/time",
+        "safety: adverse events and function"
+      ],
+      "confounders": "expectancy and credibility matched/assessed, common arousal and motion logged not assumed causal mediators; identical terminal measurement, missingness and measurement reactivity logged; participant-level inference, multiplicity, independent replication",
+      "n": null,
+      "decision": "no clinical superiority or optimal dose claim; mandatory safety not optimized"
+    }
+  },
+  "mechanism_graph": [
+    {
+      "from": "operator",
+      "to": "target",
+      "sign": "unknown",
+      "class": "hypothesis",
+      "conditions": "independent causal evidence required"
+    },
+    {
+      "from": "nuisance",
+      "to": "reference",
+      "sign": "conditional",
+      "class": "model",
+      "conditions": "loading changes by context"
+    },
+    {
+      "from": "loading_drift",
+      "to": "decision_error",
+      "sign": "conditional",
+      "class": "derivation",
+      "conditions": "joint leakage cancellation only in supported b interval"
+    },
+    {
+      "from": "exercise_arousal",
+      "to": "false_stress_label",
+      "sign": "+",
+      "class": "empirical_association",
+      "evidence": "42710527",
+      "conditions": "held-out exercise, not direct voluntary physiology"
+    },
+    {
+      "from": "meditation",
+      "to": "momentary_self_report",
+      "sign": "-",
+      "class": "controlled_human",
+      "evidence": "41631519",
+      "conditions": "both active arms improve, no specific advantage"
+    },
+    {
+      "from": "joint_certificate",
+      "to": "worst_case_radius",
+      "sign": "-",
+      "class": "derivation",
+      "conditions": "independent validation of coupling and b support"
+    }
+  ],
+  "negative_null": [
+    "Unchanged observations can conceal changes in loading and nuisance; zero residual agreement is not validation.",
+    "Joint cancellation vanishes under wider support; more calibration samples cannot rescue nonidentifiability.",
+    "Three distinct primary reports if retained by dedup (Amin new cohort, Maier, Bamert); independent participant overlap across full history unverified.",
+    "No biological effect, selective control, bidirectionality, durable transfer or clinical superiority established this round."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "compare trajectory-level joint versus rectangular certificate cost and held-out decision errors",
+    "ATARAXIA_to_BKM": "Can independently calibrated trajectory-level certificates remain valid under sequential context drift and selective reuse without treating marginal conformal coverage as conditional safety, and when is recalibration worth its cost?"
+  },
+  "red_team": [
+    "Correlation cannot establish signed joint support; hidden confounders and state-dependent feedback can invalidate it.",
+    "Exchangeability fails under device drift, repeated-person leakage or selective deployment; score calibration does not imply conditional safety.",
+    "AUC is discrimination, not calibrated physiological measurement; effects are not comparable units across sources.",
+    "All costs/retention synthetic; no raw-data or human experiment."
+  ],
+  "safety": "Literature, mathematical simulation and safe study design only; natural breathing, no intentional risky physiological manipulation; stop if discomfort, qualified oversight as needed, not clinical care.",
+  "next_frontier": "Ξ-TRAJECTORY-CERTIFICATE-DECAY",
+  "open_questions": [
+    "Can independently calibrated trajectory-level certificates remain valid under sequential context drift and selective reuse without treating marginal conformal coverage as conditional safety, and when is recalibration worth its cost?"
+  ]
+}
