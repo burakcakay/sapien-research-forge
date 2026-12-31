@@ -1,0 +1,398 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-215",
+  "scheduled_slot": "2026-12-31T04:11:21Z",
+  "parent": "BKM/runs/20261231T031121Z-BKM-214.json",
+  "parent_commit": "f0ef1205dd71f9e7c90bd827fd3b48242692d577",
+  "status": "research_design_and_synthetic_validation_not_peer_reviewed",
+  "delta": "Propensity-weighted randomized audits with adversarial delayed/missing labels; distinguish context mix and conditional error change; optimize research-only audit allocation.",
+  "sources": [
+    {
+      "author": "Siepe et al.",
+      "date": "2025-07-31",
+      "doi": "10.1037/abn0001013",
+      "pmid": "40742761",
+      "type": "longitudinal_observational",
+      "n": 781,
+      "control": "within-person contemporaneous EMA vs Garmin Vivosmart 4; no random intervention",
+      "measurement": "stress, tiredness, sleep; up to 352 EMA observations over 3 months",
+      "effect": "sleep measures aligned more strongly than tiredness; stress measures did not overlap for most individuals",
+      "uncertainty": null,
+      "confounders": [
+        "student population",
+        "self-report criterion",
+        "time alignment",
+        "sensor construct non-equivalence"
+      ],
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40742761/",
+      "species": "human",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Tutunji et al.",
+      "date": "2023-10-19",
+      "doi": "10.2196/39995",
+      "pmid": "37856180",
+      "type": "naturalistic_within_person_comparison",
+      "n": 83,
+      "control": "non-exam week vs exam week; individualized and held-out participant classification",
+      "measurement": "EMA affect and wearable arousal; exam-week classification error percent",
+      "effect": {
+        "ema_error_pct": 33.45,
+        "physiology_error_pct": 36.11,
+        "combined_error_pct": 29.87,
+        "average_arousal": "lower in exam week despite greater negative affect"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "not randomized examination timing",
+        "positive affect",
+        "activity and context",
+        "different available window counts"
+      ],
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37856180/",
+      "species": "human",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Perelman et al.",
+      "date": "2026-01-19",
+      "doi": "10.1037/emo0001628",
+      "pmid": "41556895",
+      "type": "preregistered_observational_ESM",
+      "n": 200,
+      "control": "within-person momentary stressor comparison; no assigned mindfulness",
+      "measurement": "positive/negative mood, wearable heart rate, five daily surveys for 16 days",
+      "effect": "primary registered analysis: no mindfulness buffering of stressor-mood or HR associations; secondary scale analysis suggested buffering; positive mood and women's HR association",
+      "uncertainty": null,
+      "confounders": [
+        "couple clustering",
+        "different scales",
+        "nonrandom state mindfulness",
+        "wearable HR proxy"
+      ],
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41556895/",
+      "species": "human",
+      "independent_historical_cohort": null
+    }
+  ],
+  "source_screen": {
+    "new_dois": 3,
+    "new_pmids": 3,
+    "duplicates": [
+      {
+        "doi": "10.2196/101911",
+        "pmid": "43122697"
+      },
+      {
+        "doi": "10.1016/j.jad.2026.121661",
+        "pmid": "41881110"
+      },
+      {
+        "doi": "10.1177/10731911261444953",
+        "pmid": "42145270"
+      },
+      {
+        "doi": "10.1177/10731911261503855",
+        "pmid": "43075819"
+      },
+      {
+        "doi": "10.1038/s41597-026-07711-4",
+        "pmid": "42393096"
+      }
+    ],
+    "cohort_independence": null,
+    "excluded_unresolved_identifiers": [
+      "42676108",
+      "41997084"
+    ],
+    "note": "Three different published primary reports; no randomized physiological intervention and historical cohort overlap not verified."
+  },
+  "BKM": {
+    "model": {
+      "types": {
+        "x": "latent state and learned skill",
+        "u": "voluntary safe low-intensity input",
+        "v": "external feedback",
+        "w": "context and nuisance",
+        "theta": "unknown dynamics",
+        "y": "observed signal",
+        "F_i": "binary pre-audit reference-defined measurement failure, not harm",
+        "A_i": "randomized research audit indicator",
+        "p_i": "known predictable audit probability",
+        "C_i": "label resolved by frozen deadline, may depend arbitrarily on truth",
+        "a_i": "fixed nonnegative cohort weight, sum 1"
+      },
+      "dynamics": "dx/dt=F(x,u,v,w;theta); y=H(x)+epsilon",
+      "assumptions": [
+        "Finite predeclared cohort/stratum roster and weights; F_i stable before audit and reference correct when returned; conditional randomization P(A_i=1|past,F_i)=p_i>=deterministic p_min_i; previous audits may affect probabilities but not predeclared target roster or fixed truth. No extrapolation to unobserved participants or biological safety.",
+        "At fixed deadline unresolved audited labels count as unknown, not zero. No independence assumption for label missingness. No optional stopping; use independent blocks and prespecified alpha spending if repeated. Audit must be nonreactive for target endpoint or independent bridge bounds needed."
+      ],
+      "derivation": "T=sum a_i F_i. HT=sum a_i A_i F_i/p_i, L=sum a_i A_i C_i F_i/p_i, U=sum a_i A_i[C_i F_i+(1-C_i)]/p_i. Pathwise L<=HT<=U. Martingale increments a_i F_i(A_i/p_i-1) have conditional mean zero and variance <=a_i^2(1-p_min_i)/p_min_i. V=sum upper variances, B=max a_i max(1,(1-p_min_i)/p_min_i), set zero for p_min=1. Two-sided Freedman sufficient radius R=sqrt(2 V log(2/alpha))+(2/3) B log(2/alpha). Intersect [L-R,U+R] with [0,1]. Applies to finite roster conditional randomization only; known theorem application, not novel theorem. Context decomposition: Qrisk-Prisk=sum (q_s-p_s)r_Ps+sum q_s(r_Qs-r_Ps); no identification of causal origin from conditional error change.",
+      "allocation": "Minimize worst variance sum n_s a_s^2(1-p_s)/p_s under sum n_s c_s p_s<=budget; KKT interior p_s proportional to a_s/sqrt(c_s), clipped to floor and one. Radius also depends on B, so grid optimizes actual radius rather than asserting variance optimum is confidence optimum.",
+      "falsification": "If audit changes later truth or eligibility, p is mislogged, conditional randomization fails, or label reference is wrong, the target estimand/coverage may fail. Check independent randomized audit visibility and frequency bridge, fixed terminal outcome and held-out contexts."
+    },
+    "test": {
+      "language": "JavaScript",
+      "code": "function trial(){\n const L=Math.log(40), eps=1e-10;\n let paths=0,viol=0,meanViol=0,probViol=0,coverCases=0,maxFail=0,naiveBias=0;\n // Fixed finite truth; audit probability is a predictable function of previous audit.\n for(let m=0;m<256;m++){\n  let truth=0,expect=0,probSum=0,fail=0,naive=0,naiveMass=0;\n  for(let i=0;i<8;i++)truth+=((m>>i)&1)/8;\n  let V=8*(1/8)**2*(1-.25)/.25,B=3/8;\n  let rad=Math.sqrt(2*V*L)+2*B*L/3;\n  for(let a=0;a<256;a++){\n   let pr=1,ht=0,lo=0,hi=0,obs=0,obsF=0,prev=0;\n   for(let i=0;i<8;i++){\n    let f=(m>>i)&1, r=(a>>i)&1,p=prev?.75:.25;\n    pr*=r?p:1-p;\n    // adversarial informative label loss: all audited positives on even positions are missing\n    let c=!(f&&i%2===0);\n    ht+=r*f/(8*p);lo+=r*c*f/(8*p);hi+=r*(c*f+1-c)/(8*p);\n    obs+=r*c;obsF+=r*c*f;prev=r;\n   }\n   paths++; if(lo>ht+eps||ht>hi+eps)viol++;\n   expect+=pr*ht;probSum+=pr;\n   if(truth<lo-rad-eps||truth>hi+rad+eps)fail+=pr;\n   if(obs){naive+=pr*obsF/obs;naiveMass+=pr}\n  }\n  if(Math.abs(expect-truth)>eps)meanViol++;\n  if(Math.abs(probSum-1)>eps)probViol++;\n  maxFail=Math.max(maxFail,fail);coverCases++;\n  if(naiveMass)naiveBias=Math.max(naiveBias,Math.abs(naive/naiveMass-truth))\n }\n // Exact binomial enumeration for larger fixed-propensity cohorts; nontrivial confidence radii.\n function bin(n,p){let a=[(1-p)**n];for(let k=0;k<n;k++)a.push(a[k]*(n-k)/(k+1)*p/(1-p));return a}\n let binCases=0,binStates=0,binMaxFail=0,binViol=0;\n for(let p of [.25,.5,.75])for(let k=0;k<=200;k+=5){\n  let n=200,V=(1-p)/(n*p),B=Math.max(1,(1-p)/p)/n,rad=Math.sqrt(2*V*L)+2*B*L/3;\n  let probs=bin(k,p),bad=0;for(let j=0;j<=k;j++){binStates++;if(Math.abs(j/(n*p)-k/n)>rad+eps)bad+=probs[j]}\n  binCases++;binMaxFail=Math.max(binMaxFail,bad);if(bad>.05+eps)binViol++\n }\n let n=[800,200],w=[.5,.5],c=[1,4];\n function metrics(p){let cost=0,V=0,B=0;for(let j=0;j<2;j++){let a=w[j]/n[j];cost+=n[j]*c[j]*p[j];V+=n[j]*a*a*(1-p[j])/p[j];if(p[j]<1)B=Math.max(B,a*Math.max(1,(1-p[j])/p[j]))}return {p,cost,V,B,radius:Math.sqrt(2*V*L)+2*B*L/3}}\n let budget=400,uniform=metrics([.25,.25]),varOpt=metrics([1/6,1/3]),gridBest=null,minCost=null,uniformMin=null,grid=0;\n for(let i=5;i<=100;i++)for(let j=5;j<=100;j++){\n  let o=metrics([i/100,j/100]);grid++;\n  if(o.cost<=budget+eps&&(!gridBest||o.radius<gridBest.radius))gridBest=o;\n  if(o.radius<=.15&&(!minCost||o.cost<minCost.cost))minCost=o;\n  if(i===j&&o.radius<=.15&&(!uniformMin||o.cost<uniformMin.cost))uniformMin=o\n }\n let economics=[];for(let decay of [.95,.85])for(let [name,o] of [[\"stratified\",minCost],[\"uniform\",uniformMin]]){\n  let net=-1.5,first=null;for(let t=0;t<12;t++){net+=.55*decay**t-.03-.0004*o.cost;if(net>=0&&first===null)first=t+1}economics.push({name,decay,net,first,cost_per_epoch:o.cost*.0004})\n }\n return {paths,viol,meanViol,probViol,coverCases,maxFail,naiveBias,binCases,binStates,binMaxFail,binViol,grid,uniform,varOpt,gridBest,minCost,uniformMin,economics,driftWitness:{source:{weights:[.8,.2],conditional:[.05,.25],overall:.09},target:{weights:[.8,.2],conditional:[.025,.35],overall:.09},selected_change:.10}}\n}\ntrial();",
+      "output": {
+        "paths": 65536,
+        "viol": 0,
+        "meanViol": 0,
+        "probViol": 0,
+        "coverCases": 256,
+        "maxFail": 0,
+        "naiveBias": 0.5,
+        "binCases": 123,
+        "binStates": 12423,
+        "binMaxFail": 0.004060633132423754,
+        "binViol": 0,
+        "grid": 9216,
+        "uniform": {
+          "p": [
+            0.25,
+            0.25
+          ],
+          "cost": 400,
+          "V": 0.0046875,
+          "B": 0.0075,
+          "radius": 0.20441010615884334
+        },
+        "varOpt": {
+          "p": [
+            0.16666666666666666,
+            0.3333333333333333
+          ],
+          "cost": 399.99999999999994,
+          "V": 0.0040625,
+          "B": 0.005000000000000001,
+          "radius": 0.1854209181020804
+        },
+        "gridBest": {
+          "p": [
+            0.16,
+            0.34
+          ],
+          "cost": 400,
+          "V": 0.0040670955882352935,
+          "B": 0.004852941176470587,
+          "radius": 0.18515715676061528
+        },
+        "minCost": {
+          "p": [
+            0.19,
+            0.47
+          ],
+          "cost": 528,
+          "V": 0.00274181131019037,
+          "B": 0.0028191489361702135,
+          "radius": 0.14915966040542544
+        },
+        "uniformMin": {
+          "p": [
+            0.38,
+            0.38
+          ],
+          "cost": 608,
+          "V": 0.002549342105263158,
+          "B": 0.004078947368421053,
+          "radius": 0.14717499824089098
+        },
+        "economics": [
+          {
+            "name": "stratified",
+            "decay": 0.95,
+            "net": 0.6616390357109925,
+            "first": 7,
+            "cost_per_epoch": 0.2112
+          },
+          {
+            "name": "uniform",
+            "decay": 0.95,
+            "net": 0.2776390357109927,
+            "first": 8,
+            "cost_per_epoch": 0.2432
+          },
+          {
+            "name": "stratified",
+            "decay": 0.85,
+            "net": -1.2492864428326316,
+            "first": null,
+            "cost_per_epoch": 0.2112
+          },
+          {
+            "name": "uniform",
+            "decay": 0.85,
+            "net": -1.633286442832631,
+            "first": null,
+            "cost_per_epoch": 0.2432
+          }
+        ],
+        "driftWitness": {
+          "source": {
+            "weights": [
+              0.8,
+              0.2
+            ],
+            "conditional": [
+              0.05,
+              0.25
+            ],
+            "overall": 0.09
+          },
+          "target": {
+            "weights": [
+              0.8,
+              0.2
+            ],
+            "conditional": [
+              0.025,
+              0.35
+            ],
+            "overall": 0.09
+          },
+          "selected_change": 0.1
+        }
+      },
+      "scope": "synthetic exhaustive enumeration, exact binomial probabilities, finite grid resource optimization; no raw human data or trial"
+    },
+    "economics": {
+      "assumptions": "12 epochs; synthetic .55 initial benefit, decay .95 or .85, acquisition 1.5, maintenance .03, audit unit price .0004; independent new cohort each epoch; target radius .15, complete labels assumed for economic comparison. Missing labels widen interval and can invalidate use. Costs not physiological estimates; no investment baseline zero.",
+      "results": [
+        {
+          "name": "stratified",
+          "decay": 0.95,
+          "net": 0.6616390357109925,
+          "first": 7,
+          "cost_per_epoch": 0.2112
+        },
+        {
+          "name": "uniform",
+          "decay": 0.95,
+          "net": 0.2776390357109927,
+          "first": 8,
+          "cost_per_epoch": 0.2432
+        },
+        {
+          "name": "stratified",
+          "decay": 0.85,
+          "net": -1.2492864428326316,
+          "first": null,
+          "cost_per_epoch": 0.2112
+        },
+        {
+          "name": "uniform",
+          "decay": 0.85,
+          "net": -1.633286442832631,
+          "first": null,
+          "cost_per_epoch": 0.2432
+        }
+      ]
+    }
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.70-VIGIL",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce thought engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience; no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily-life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "log frozen context and audit probability, independent hidden reference with pending labels",
+      "SELECTOR": "use cohort-specific interval; HOLD if unsupported",
+      "OPERATOR": "safe low intensity natural breathing only",
+      "LEARNER": "estimate fixed-stratum risk and distinguish mixture changes",
+      "GUARD": "mandatory safety monitoring independent of optional research audits; stop if distress, appropriate expert review"
+    },
+    "design": {
+      "arms": [
+        "LOCK-heavy",
+        "SCAN-heavy",
+        "time/expectancy matched active control"
+      ],
+      "randomization": "parallel assignment; independent research-only audit dose/visibility randomization; optional blinded passive reference where valid; no withholding required safety care",
+      "ablation": "equal-time predeclared operator sequence and one-component removal; fixed outcomes; independent confirmation after training",
+      "outcomes": [
+        "attention accuracy/RT",
+        "return from wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy vs independent reference",
+        "positive affect",
+        "cognitive cost",
+        "adverse events"
+      ],
+      "followup": "independent terminal immediate/7/28-day feedback-free cohorts; daily transfer assessed separately; expectations, common arousal, reference validity, measurement reactivity, missingness and individual heterogeneity logged",
+      "primary_test": "compare propensity-weighted interval against complete-case naive result; falsify proposed allocation if held-out coverage fails, total burden does not fall at matched precision, or audit-induced behavior changes outcome beyond prespecified margin",
+      "sample_size": null,
+      "clinical_superiority": false
+    }
+  },
+  "mechanism_graph": [
+    {
+      "from": "context",
+      "to": "wearable arousal",
+      "sign": "context-dependent",
+      "evidence": "10.2196/39995",
+      "conditions": "exam and control weeks"
+    },
+    {
+      "from": "wearable stress score",
+      "to": "felt stress",
+      "sign": "uncertain",
+      "evidence": "10.1037/abn0001013",
+      "conditions": "students; not construct equivalence"
+    },
+    {
+      "from": "state mindfulness",
+      "to": "stress buffering",
+      "sign": "null_primary",
+      "evidence": "10.1037/emo0001628",
+      "conditions": "observational primary registered scale; secondary result differs"
+    },
+    {
+      "from": "randomized audit",
+      "to": "reference information",
+      "sign": "+",
+      "evidence": "analytic model",
+      "conditions": "known positive propensity, valid reference"
+    },
+    {
+      "from": "unresolved label",
+      "to": "interval width",
+      "sign": "+",
+      "evidence": "pathwise inequality",
+      "conditions": "fixed deadline and binary label"
+    }
+  ],
+  "negative_null": [
+    "Aggregate error may remain unchanged when selected stratum error increases; witness in output.",
+    "Missingness can bias complete-case analysis despite random audit assignment. p=0 makes unaudited truth unidentifiable.",
+    "No new evidence for selective, bidirectional, feedback-free biological control or clinical superiority."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "predeclared randomized reference audits, pending-label bounds, stratified fixed-risk certificate and separate compulsory safety monitoring",
+    "ATARAXIA_to_BKM": "Can a randomized audit-dose/visibility bridge with an independent common terminal reference bound audit-induced state changes and pending-label uncertainty jointly, without sacrificing the no-feedback retention estimand or reusing the same participants for selection and confirmation?"
+  },
+  "red_team": [
+    "Finite roster risk not future patient risk, no claim of individual safety, no causal attribution of drift.",
+    "Reference validity and nonreactivity independently necessary; randomization alone does not establish counterfactual stability. Missing labels may make bound vacuous.",
+    "Repeated time points not independent human samples; fixed deadline and frozen weights; no opportunistic stopping.",
+    "Synthetic allocation and costs; grid optimum only over tested grid; no clinical cost estimates. Separate mandatory safety checks."
+  ],
+  "safety": "Public evidence, mathematical analysis and research design only; no risky self experiments, no manipulation of drugs, temperature, oxygen, respiration or heart rhythm; stop distress and seek expert care when appropriate.",
+  "next_frontier": "Ξ-AUDIT-REACTIVITY-SEQUENTIAL-BRIDGE",
+  "open_questions": [
+    "Can a randomized audit-dose/visibility bridge with an independent common terminal reference bound audit-induced state changes and pending-label uncertainty jointly, without sacrificing the no-feedback retention estimand or reusing the same participants for selection and confirmation?",
+    "Can true context-specific physiological control be independently separated from reference error changes?",
+    "How does informative label delay change net acquisition and maintenance value?"
+  ]
+}
