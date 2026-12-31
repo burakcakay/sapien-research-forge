@@ -1,0 +1,3658 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-214",
+  "scheduled_slot": "2026-12-31T03:11:21Z",
+  "observed_run_context_utc": "2026-12-31T03:06:37Z",
+  "parent": "BKM/runs/20261231T021121Z-BKM-213.json",
+  "parent_commit": "e259aa3b9804822afd77af36f177a51e28bcf68f",
+  "status": "research_design_and_synthetic_validation_not_peer_reviewed",
+  "delta": "Separate marginal rank coverage from calibration-conditional population risk and selected-context risk; price certificate lifespan.",
+  "sources": [
+    {
+      "author": "Lewis et al.",
+      "date": "2026-12-14",
+      "doi": "10.2196/103282",
+      "pmid": "43186216",
+      "type": "observational",
+      "n": 381,
+      "control": "held-out participant model; chance baseline, no randomized intervention",
+      "measurement": "EDA, movement, temperature, PSS10 points; 7/28 day windows",
+      "effect": "small significant improvement over chance for held-out stress prediction; 247942 signal hours,1693 questionnaires",
+      "uncertainty": null,
+      "confounders": [
+        "activity",
+        "temperature",
+        "adherence",
+        "self-report criterion",
+        "device manufacturer conflicts disclosed"
+      ],
+      "access": "PubMed abstract and figure captions",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186216/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Halmich et al.",
+      "date": "2026-07-02",
+      "doi": "10.1038/s41597-026-07711-4",
+      "pmid": "42393096",
+      "type": "longitudinal_dataset",
+      "n": 31,
+      "control": null,
+      "measurement": "six-week naturalistic interbeat intervals, accelerometry 52 Hz, multiple daily stress reports",
+      "effect": null,
+      "uncertainty": null,
+      "confounders": [
+        "JITAI app exposure",
+        "missingness",
+        "repeated participant dependence"
+      ],
+      "access": "abstract; data not downloaded",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42393096/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Qi et al.",
+      "date": "2026-08-26",
+      "doi": "10.3389/fpsyg.2026.1836930",
+      "pmid": "42718507",
+      "type": "randomized_human",
+      "n": 180,
+      "control": "breathing relaxation and no treatment",
+      "measurement": "self-report SAS,SDS,SMS,FFMQ-SF,ACS,EIS,CD-RISC; baseline,post,2-week follow-up",
+      "effect": "significant group-time interactions; reported post-intervention improvements relative to both controls",
+      "uncertainty": null,
+      "confounders": [
+        "expectancy",
+        "self-report",
+        "no independent physiological reference"
+      ],
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42718507/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Fisher et al.",
+      "date": "2026-01-12",
+      "doi": "10.1093/geronb/gbaf235",
+      "pmid": "41270804",
+      "type": "trial_report_possible_secondary",
+      "n": 150,
+      "control": "active training program",
+      "measurement": "sustained attention, mind wandering, Go/No-Go and CPT performance",
+      "effect": "most sustained attention and mind-wandering outcomes not differentially improved; small self-reported task-unrelated thought effect",
+      "uncertainty": null,
+      "confounders": [
+        "older adult sample",
+        "multiple outcomes",
+        "parent trial cohort reuse possible"
+      ],
+      "access": "abstract indexed in search",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41270804/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Hooi et al.",
+      "date": "2025-10-24",
+      "doi": "10.1038/s41598-025-23727-z",
+      "pmid": "41136540",
+      "type": "randomized_human_registered_report",
+      "n": 50,
+      "control": "music listening",
+      "measurement": "perceived stress, cognitive flexibility, attention, inhibition, HRV, eye tracking, three-month adherence",
+      "effect": "stress and cognitive flexibility improved; no significant attention, inhibition or HRV improvement; long-term adherence challenging",
+      "uncertainty": null,
+      "confounders": [
+        "young adult sample",
+        "adherence",
+        "different outcomes and measurement methods"
+      ],
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41136540/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Liu et al.",
+      "date": "2026-08-25",
+      "doi": "10.3390/bs16091487",
+      "pmid": "42792287",
+      "type": "randomized_human",
+      "n": 71,
+      "control": "no training",
+      "measurement": "ANT alerting, orienting, conflict RT differences (ms), accuracy",
+      "effect": "overall multivariate test nonsignificant; exploratory Holm-adjusted conflict cost lower; no consistent general performance improvement",
+      "uncertainty": null,
+      "confounders": [
+        "no active control",
+        "practice/fatigue",
+        "single university",
+        "completers",
+        "exploratory multiplicity"
+      ],
+      "access": "publisher methods and limitations plus abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42792287/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Yang et al.",
+      "date": "2026-10-09",
+      "doi": null,
+      "pmid": null,
+      "other_id": "arXiv:2610.12937",
+      "url": "https://arxiv.org/abs/2610.12937",
+      "type": "mathematical_preprint_not_peer_reviewed",
+      "species": null,
+      "n": null,
+      "control": "fresh versus reused calibration folds in nested selection",
+      "measurement": "prefix coverage",
+      "effect": "fresh folds permit exchangeability under stated nested-selection setup; adaptive survivor reuse may invalidate ranks",
+      "uncertainty": null,
+      "confounders": [
+        "not longitudinal biology",
+        "requires fresh exchangeable folds"
+      ],
+      "access": "abstract and introduction"
+    }
+  ],
+  "source_screen": {
+    "candidates": 8,
+    "new_dois": 6,
+    "new_pmids": 6,
+    "new_other": 1,
+    "duplicates": [
+      {
+        "doi": "10.1111/aphw.70153",
+        "pmid": "42118010"
+      }
+    ],
+    "cohort_independence": null
+  },
+  "BKM": {
+    "model": {
+      "types": {
+        "x": "latent physiological and skill state",
+        "u": "voluntary low-intensity operator",
+        "v": "external feedback",
+        "w": "context, disturbances, unmeasured arousal",
+        "theta": "unknown dynamics",
+        "y": "measurement",
+        "A": "frozen eligible context event on trajectory",
+        "S": "nonnegative trajectory maximum of prespecified reference-error score",
+        "P": "source trajectory law",
+        "Q": "target trajectory law",
+        "d": "total variation upper bound",
+        "p": "positive lower bound on target eligibility mass",
+        "q": "calibration maximum",
+        "r": "source error budget",
+        "beta": "calibration confidence failure budget"
+      },
+      "dynamics": "dx/dt=F(x,u,v,w;theta); y=H(x)+epsilon; S=max_t loss(y_t,independent_reference_t)",
+      "assumptions": [
+        "The certificate is population-level measurement-error risk, not individual safety, causal physiological truth or per-history conditional coverage. All true references and TV bounds must be independently valid; unknown support or drift => HOLD.",
+        "Frozen score and eligible gate before calibration, iid participant-level trajectories, continuous scores for exact rank formulas (ties conservative), same trajectory horizon; no reused calibration for fitting or selection. Conditional calibration confidence over training folds, not a guarantee about any specific participant or realized future path.",
+        "Union over up to 12 certificate confidence failures is not a bound on 12 future measurement failures. Within-certificate reuse bounds each fixed future population risk; simultaneous path guarantee requires score defined on the complete trajectory or separate error spending.",
+        "Direct selected sampling assumes source eligibility mass p and target mass >=p, independently recruited and screened trajectories; cost 0.002+0.0002/p is expected cost, not hard realized budget. Conditional TV <=2d/p is conservative and requires P(A)>0. No endogenous gate or adaptive drift inference validated."
+      ]
+    },
+    "theorem_application": {
+      "type": "known order-statistic tolerance bound + elementary conditional probability/TV, project synthesis",
+      "derivation": [
+        "For n iid continuous calibration scores and q=max, P_cal(P(S>q)>r)=(1-r)^n. For ties the inequality is conservative.",
+        "For fixed calibrated q, Q(F∩A) <= Q(F) <= P(F)+d; Q(A)>=p gives Q(F|A)<=min(1,(r+d)/p). This is sharp given only event probabilities (place all failure inside A until saturation).",
+        "For a fixed gate with P(A)>0, conditional TV <=2d/p if Q(A)>=p: |Q(B|A)-P(B|A)| <= |Q(B∩A)-P(B∩A)|/Q(A) + P(B|A)*|P(A)-Q(A)|/Q(A).",
+        "Use iid samples from P(.|A) instead, max tolerance bound gives Q(F|A)<=r_A+2d/p capped at 1. For r target and beta confidence, n>=ceil(log(beta)/log(1-r)). If target r<=0 no finite certificate by this rule.",
+        "At age a with TV <=a*d, choose source r<=p*alpha-a*d globally or r_A<=alpha-2*a*d/p for selected calibration. Allocate beta/12 to each possible fresh block; union bounds calibration failure only."
+      ]
+    },
+    "counterexample": "U~Uniform(0,1), n=19 independent source scores, q=max. Marginal failure 1/20; eligible A={U>1-p}, E[U^19|A]=(1-(1-p)^20)/(20p), p=.05 gives .641514. No drift required.",
+    "execution": {
+      "language": "JavaScript",
+      "code": "function run(){\nconst alpha=.1,beta=.05/12,T=12;\nlet tables=0,viol=0,sharp=0;\nfor(let N=1;N<=32;N++)for(let e=0;e<=N;e++)for(let a=1;a<=N;a++)for(let k=Math.max(0,e+a-N);k<=Math.min(e,a);k++){\ntables++;if(k/a>Math.min(1,e/a)+1e-12)viol++;\nif(k===Math.min(e,a))sharp++;\n}\nfunction nmin(r,b){return r<=0?Infinity:Math.ceil(Math.log(b)/Math.log1p(-r))}\nlet sizeChecks=0,sizeViol=0;\nfor(let i=1;i<=200;i++)for(const b of [.05,.01,beta]){let r=i/1000,n=nmin(r,b);sizeChecks++;if((1-r)**n>b+1e-12||(1-r)**(n-1)<=b-1e-12)sizeViol++}\nconst witness=[.5,.2,.05,.01].map(p=>({p,risk:(1-(1-p)**20)/(20*p)}));\nfunction solve(p,d,rho,mode){\nconst gain=t=>.4*rho**t-.03;\nconst block=(t,L)=>{const r=mode===\"global\"?p*alpha-d*(L-1):alpha-(2*d/p)*(L-1);const n=nmin(r,beta);const cost=n*(mode===\"global\"?.0022:.002+.0002/p);let value=-cost;for(let i=t;i<t+L;i++)value+=gain(i);return {r,n,cost,value,L,t};};\nconst dp=Array(T+1);dp[T]={value:0,blocks:[]};\nfor(let t=T-1;t>=0;t--){let best=dp[t+1];for(let L=1;L<=T-t;L++){const b=block(t,L),value=b.value+dp[t+L].value;if(value>best.value)best={value,blocks:[b,...dp[t+L].blocks]}}dp[t]=best}\nlet best=dp[0];const net=best.blocks.length?best.value-.7:0;\nreturn {p,d,rho,mode,net,optimal:Math.max(0,net),blocks:net>0?best.blocks:[],candidate:best.blocks.length?best.blocks:[],initial_cost:.7};\n}\nconst econ=[];for(const p of [.2,.5,1])for(const d of [0,.002,.01])for(const rho of [.85,.95])for(const mode of [\"global\",\"selected\"])econ.push(solve(p,d,rho,mode));\nreturn {tables,viol,sharp,sizeChecks,sizeViol,witness,n19_marginal:.05,n95_95:nmin(.05,.05),n_global_p05:nmin(.05*.05,.05),n_selected_p05:nmin(.05,.05),economics:econ};\n}",
+      "output": {
+        "tables": 58344,
+        "viol": 0,
+        "sharp": 11968,
+        "sizeChecks": 600,
+        "sizeViol": 0,
+        "witness": [
+          {
+            "p": 0.5,
+            "risk": 0.09999990463256836
+          },
+          {
+            "p": 0.2,
+            "risk": 0.24711769623848287
+          },
+          {
+            "p": 0.05,
+            "risk": 0.6415140775914581
+          },
+          {
+            "p": 0.01,
+            "risk": 0.9104653120138462
+          }
+        ],
+        "n19_marginal": 0.05,
+        "n95_95": 59,
+        "n_global_p05": 1197,
+        "n_selected_p05": 59,
+        "economics": [
+          {
+            "p": 0.2,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 0.6289553143035409,
+            "optimal": 0.6289553143035409,
+            "blocks": [
+              {
+                "r": 0.020000000000000004,
+                "n": 272,
+                "cost": 0.5984,
+                "value": 1.3289553143035409,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.020000000000000004,
+                "n": 272,
+                "cost": 0.5984,
+                "value": 1.3289553143035409,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 1.068355314303541,
+            "optimal": 1.068355314303541,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 1.7683553143035409,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 1.7683553143035409,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.018719298698903,
+            "optimal": 2.018719298698903,
+            "blocks": [
+              {
+                "r": 0.020000000000000004,
+                "n": 272,
+                "cost": 0.5984,
+                "value": 2.718719298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.020000000000000004,
+                "n": 272,
+                "cost": 0.5984,
+                "value": 2.718719298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 2.458119298698903,
+            "optimal": 2.458119298698903,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 3.158119298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 3.158119298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "global",
+            "net": -0.36534749999999994,
+            "optimal": 0,
+            "blocks": [],
+            "candidate": [
+              {
+                "r": 0.012000000000000004,
+                "n": 454,
+                "cost": 0.9988,
+                "value": 0.3346525,
+                "L": 5,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 0.2780214765781249,
+            "optimal": 0.2780214765781249,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.672,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.27493462499999993,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.031086851578124935,
+                "L": 3,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.672,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.27493462499999993,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.031086851578124935,
+                "L": 3,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 0.21959926178831957,
+            "optimal": 0.21959926178831957,
+            "blocks": [
+              {
+                "r": 0.012000000000000004,
+                "n": 454,
+                "cost": 0.9988,
+                "value": 0.6609524999999998,
+                "L": 5,
+                "t": 0
+              },
+              {
+                "r": 0.010000000000000004,
+                "n": 546,
+                "cost": 1.2012,
+                "value": 0.2586467617883197,
+                "L": 6,
+                "t": 5
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.012000000000000004,
+                "n": 454,
+                "cost": 0.9988,
+                "value": 0.6609524999999998,
+                "L": 5,
+                "t": 0
+              },
+              {
+                "r": 0.010000000000000004,
+                "n": 546,
+                "cost": 1.2012,
+                "value": 0.2586467617883197,
+                "L": 6,
+                "t": 5
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 1.5491192986989033,
+            "optimal": 1.5491192986989033,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.7839999999999999,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.6212648749999998,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.4817398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.36211457649577894,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.7839999999999999,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.6212648749999998,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.4817398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.267,
+                "value": 0.36211457649577894,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 0,
+            "optimal": 0,
+            "blocks": [],
+            "candidate": [],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": -0.16154749999999996,
+            "optimal": 0,
+            "blocks": [],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.211,
+                "L": 1,
+                "t": 0
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.15100000000000005,
+                "L": 1,
+                "t": 1
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.1,
+                "L": 1,
+                "t": 2
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.05664999999999998,
+                "L": 1,
+                "t": 3
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.019802499999999973,
+                "L": 1,
+                "t": 4
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 0,
+            "optimal": 0,
+            "blocks": [],
+            "candidate": [],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.2,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 0.7091192986989037,
+            "optimal": 0.7091192986989037,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.211,
+                "L": 1,
+                "t": 0
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.19099999999999998,
+                "L": 1,
+                "t": 1
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.17199999999999996,
+                "L": 1,
+                "t": 2
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.15394999999999995,
+                "L": 1,
+                "t": 3
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.13680249999999997,
+                "L": 1,
+                "t": 4
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.12051237499999992,
+                "L": 1,
+                "t": 5
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.10503675624999989,
+                "L": 1,
+                "t": 6
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.09033491843749991,
+                "L": 1,
+                "t": 7
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.07636817251562489,
+                "L": 1,
+                "t": 8
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.06309976388984362,
+                "L": 1,
+                "t": 9
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.05049477569535149,
+                "L": 1,
+                "t": 10
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.038520036910583866,
+                "L": 1,
+                "t": 11
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.211,
+                "L": 1,
+                "t": 0
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.19099999999999998,
+                "L": 1,
+                "t": 1
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.17199999999999996,
+                "L": 1,
+                "t": 2
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.15394999999999995,
+                "L": 1,
+                "t": 3
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.13680249999999997,
+                "L": 1,
+                "t": 4
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.12051237499999992,
+                "L": 1,
+                "t": 5
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.10503675624999989,
+                "L": 1,
+                "t": 6
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.09033491843749991,
+                "L": 1,
+                "t": 7
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.07636817251562489,
+                "L": 1,
+                "t": 8
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.06309976388984362,
+                "L": 1,
+                "t": 9
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.05049477569535149,
+                "L": 1,
+                "t": 10
+              },
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.159,
+                "value": 0.038520036910583866,
+                "L": 1,
+                "t": 11
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 0.9919553143035409,
+            "optimal": 0.9919553143035409,
+            "blocks": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.6919553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.6919553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 1.100155314303541,
+            "optimal": 1.100155314303541,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.1272,
+                "value": 1.800155314303541,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.1272,
+                "value": 1.800155314303541,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.3817192986989024,
+            "optimal": 2.3817192986989024,
+            "blocks": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 3.0817192986989026,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 3.0817192986989026,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 2.4899192986989025,
+            "optimal": 2.4899192986989025,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.1272,
+                "value": 3.1899192986989027,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.1272,
+                "value": 3.1899192986989027,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 0.8027553143035409,
+            "optimal": 0.8027553143035409,
+            "blocks": [
+              {
+                "r": 0.028000000000000004,
+                "n": 193,
+                "cost": 0.42460000000000003,
+                "value": 1.5027553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.028000000000000004,
+                "n": 193,
+                "cost": 0.42460000000000003,
+                "value": 1.5027553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 0.8001553143035409,
+            "optimal": 0.8001553143035409,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.267334625,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.23282068930354088,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.267334625,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.23282068930354088,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.192519298698903,
+            "optimal": 2.192519298698903,
+            "blocks": [
+              {
+                "r": 0.028000000000000004,
+                "n": 193,
+                "cost": 0.42460000000000003,
+                "value": 2.892519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.028000000000000004,
+                "n": 193,
+                "cost": 0.42460000000000003,
+                "value": 2.892519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 2.1899192986989036,
+            "optimal": 2.1899192986989036,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.7256648749999999,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.1642544236989036,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.7256648749999999,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 1.1642544236989036,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "global",
+            "net": -0.011065375000000044,
+            "optimal": 0,
+            "blocks": [],
+            "candidate": [
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.543,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.14593462499999993,
+                "L": 3,
+                "t": 3
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 0.14562526656249997,
+            "optimal": 0.14562526656249997,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.46640000000000004,
+                "L": 2,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.26105,
+                "L": 2,
+                "t": 2
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.11268462499999995,
+                "L": 2,
+                "t": 4
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.005490641562499954,
+                "L": 2,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.46640000000000004,
+                "L": 2,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.26105,
+                "L": 2,
+                "t": 2
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.11268462499999995,
+                "L": 2,
+                "t": 4
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.005490641562499954,
+                "L": 2,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 1.0331192986989033,
+            "optimal": 1.0331192986989033,
+            "blocks": [
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.6549999999999999,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.4922648749999998,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.3527398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.23311457649577896,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.6549999999999999,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.4922648749999998,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.3527398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.030000000000000002,
+                "n": 180,
+                "cost": 0.396,
+                "value": 0.23311457649577896,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 0.5,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 1.3355192986989037,
+            "optimal": 1.3355192986989037,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.5064,
+                "L": 2,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.4303499999999999,
+                "L": 2,
+                "t": 2
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.3617148749999999,
+                "L": 2,
+                "t": 4
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.29977167468749977,
+                "L": 2,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.2438679364054685,
+                "L": 2,
+                "t": 8
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.19341481260593535,
+                "L": 2,
+                "t": 10
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.5064,
+                "L": 2,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.4303499999999999,
+                "L": 2,
+                "t": 2
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.3617148749999999,
+                "L": 2,
+                "t": 4
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.29977167468749977,
+                "L": 2,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.2438679364054685,
+                "L": 2,
+                "t": 8
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.2136,
+                "value": 0.19341481260593535,
+                "L": 2,
+                "t": 10
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 1.1107553143035407,
+            "optimal": 1.1107553143035407,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 1.8107553143035406,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 1.8107553143035406,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 1.1107553143035407,
+            "optimal": 1.1107553143035407,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 1.8107553143035406,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 1.8107553143035406,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.5005192986989027,
+            "optimal": 2.5005192986989027,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 3.200519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 3.200519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 2.5005192986989027,
+            "optimal": 2.5005192986989027,
+            "blocks": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 3.200519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.1,
+                "n": 53,
+                "cost": 0.11660000000000001,
+                "value": 3.200519298698903,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 1.0777553143035408,
+            "optimal": 1.0777553143035408,
+            "blocks": [
+              {
+                "r": 0.07800000000000001,
+                "n": 68,
+                "cost": 0.1496,
+                "value": 1.7777553143035407,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.07800000000000001,
+                "n": 68,
+                "cost": 0.1496,
+                "value": 1.7777553143035407,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.002,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 1.016155314303541,
+            "optimal": 1.016155314303541,
+            "blocks": [
+              {
+                "r": 0.05600000000000001,
+                "n": 96,
+                "cost": 0.2112,
+                "value": 1.7161553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.05600000000000001,
+                "n": 96,
+                "cost": 0.2112,
+                "value": 1.7161553143035408,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.467519298698903,
+            "optimal": 2.467519298698903,
+            "blocks": [
+              {
+                "r": 0.07800000000000001,
+                "n": 68,
+                "cost": 0.1496,
+                "value": 3.1675192986989034,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.07800000000000001,
+                "n": 68,
+                "cost": 0.1496,
+                "value": 3.1675192986989034,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.002,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 2.405919298698903,
+            "optimal": 2.405919298698903,
+            "blocks": [
+              {
+                "r": 0.05600000000000001,
+                "n": 96,
+                "cost": 0.2112,
+                "value": 3.1059192986989026,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.05600000000000001,
+                "n": 96,
+                "cost": 0.2112,
+                "value": 3.1059192986989026,
+                "L": 12,
+                "t": 0
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "global",
+            "net": 0.7592180168276954,
+            "optimal": 0.7592180168276954,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 1.1376525000000002,
+                "L": 5,
+                "t": 0
+              },
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 0.3215655168276952,
+                "L": 6,
+                "t": 5
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 1.1376525000000002,
+                "L": 5,
+                "t": 0
+              },
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 0.3215655168276952,
+                "L": 6,
+                "t": 5
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.01,
+            "rho": 0.85,
+            "mode": "selected",
+            "net": 0.49162147657812505,
+            "optimal": 0.49162147657812505,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.7432000000000001,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.3461346249999999,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.10228685157812495,
+                "L": 3,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.7432000000000001,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.3461346249999999,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.10228685157812495,
+                "L": 3,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "global",
+            "net": 2.146319298698903,
+            "optimal": 2.146319298698903,
+            "blocks": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.7038648749999996,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.1424544236989036,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.7038648749999996,
+                "L": 6,
+                "t": 0
+              },
+              {
+                "r": 0.05,
+                "n": 107,
+                "cost": 0.23540000000000003,
+                "value": 1.1424544236989036,
+                "L": 6,
+                "t": 6
+              }
+            ],
+            "initial_cost": 0.7
+          },
+          {
+            "p": 1,
+            "d": 0.01,
+            "rho": 0.95,
+            "mode": "selected",
+            "net": 1.8339192986989035,
+            "optimal": 1.8339192986989035,
+            "blocks": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.8552,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.6924648749999999,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.5529398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.433314576495779,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "candidate": [
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.8552,
+                "L": 3,
+                "t": 0
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.6924648749999999,
+                "L": 3,
+                "t": 3
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.5529398472031247,
+                "L": 3,
+                "t": 6
+              },
+              {
+                "r": 0.060000000000000005,
+                "n": 89,
+                "cost": 0.1958,
+                "value": 0.433314576495779,
+                "L": 3,
+                "t": 9
+              }
+            ],
+            "initial_cost": 0.7
+          }
+        ]
+      },
+      "interpretation": "finite tables verify event arithmetic; sample size minimality checked on grid; analytic witness, not biological or empirical coverage test"
+    },
+    "economics": {
+      "units": "synthetic utility",
+      "horizon": 12,
+      "policy": "offline DP over contiguous certificate blocks and HOLD; acquisition optional; fresh independent folds at each block; equal per-eligible-use benefit",
+      "risk_budget": 0.1,
+      "calibration_confidence_budget": 0.05,
+      "output": [
+        {
+          "p": 0.2,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 0.6289553143035409,
+          "optimal": 0.6289553143035409,
+          "blocks": [
+            {
+              "r": 0.020000000000000004,
+              "n": 272,
+              "cost": 0.5984,
+              "value": 1.3289553143035409,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.020000000000000004,
+              "n": 272,
+              "cost": 0.5984,
+              "value": 1.3289553143035409,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 1.068355314303541,
+          "optimal": 1.068355314303541,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 1.7683553143035409,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 1.7683553143035409,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.018719298698903,
+          "optimal": 2.018719298698903,
+          "blocks": [
+            {
+              "r": 0.020000000000000004,
+              "n": 272,
+              "cost": 0.5984,
+              "value": 2.718719298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.020000000000000004,
+              "n": 272,
+              "cost": 0.5984,
+              "value": 2.718719298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 2.458119298698903,
+          "optimal": 2.458119298698903,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 3.158119298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 3.158119298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "global",
+          "net": -0.36534749999999994,
+          "optimal": 0,
+          "blocks": [],
+          "candidate": [
+            {
+              "r": 0.012000000000000004,
+              "n": 454,
+              "cost": 0.9988,
+              "value": 0.3346525,
+              "L": 5,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 0.2780214765781249,
+          "optimal": 0.2780214765781249,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.672,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.27493462499999993,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.031086851578124935,
+              "L": 3,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.672,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.27493462499999993,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.031086851578124935,
+              "L": 3,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 0.21959926178831957,
+          "optimal": 0.21959926178831957,
+          "blocks": [
+            {
+              "r": 0.012000000000000004,
+              "n": 454,
+              "cost": 0.9988,
+              "value": 0.6609524999999998,
+              "L": 5,
+              "t": 0
+            },
+            {
+              "r": 0.010000000000000004,
+              "n": 546,
+              "cost": 1.2012,
+              "value": 0.2586467617883197,
+              "L": 6,
+              "t": 5
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.012000000000000004,
+              "n": 454,
+              "cost": 0.9988,
+              "value": 0.6609524999999998,
+              "L": 5,
+              "t": 0
+            },
+            {
+              "r": 0.010000000000000004,
+              "n": 546,
+              "cost": 1.2012,
+              "value": 0.2586467617883197,
+              "L": 6,
+              "t": 5
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 1.5491192986989033,
+          "optimal": 1.5491192986989033,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.7839999999999999,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.6212648749999998,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.4817398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.36211457649577894,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.7839999999999999,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.6212648749999998,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.4817398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.267,
+              "value": 0.36211457649577894,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 0,
+          "optimal": 0,
+          "blocks": [],
+          "candidate": [],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": -0.16154749999999996,
+          "optimal": 0,
+          "blocks": [],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.211,
+              "L": 1,
+              "t": 0
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.15100000000000005,
+              "L": 1,
+              "t": 1
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.1,
+              "L": 1,
+              "t": 2
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.05664999999999998,
+              "L": 1,
+              "t": 3
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.019802499999999973,
+              "L": 1,
+              "t": 4
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 0,
+          "optimal": 0,
+          "blocks": [],
+          "candidate": [],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.2,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 0.7091192986989037,
+          "optimal": 0.7091192986989037,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.211,
+              "L": 1,
+              "t": 0
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.19099999999999998,
+              "L": 1,
+              "t": 1
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.17199999999999996,
+              "L": 1,
+              "t": 2
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.15394999999999995,
+              "L": 1,
+              "t": 3
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.13680249999999997,
+              "L": 1,
+              "t": 4
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.12051237499999992,
+              "L": 1,
+              "t": 5
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.10503675624999989,
+              "L": 1,
+              "t": 6
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.09033491843749991,
+              "L": 1,
+              "t": 7
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.07636817251562489,
+              "L": 1,
+              "t": 8
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.06309976388984362,
+              "L": 1,
+              "t": 9
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.05049477569535149,
+              "L": 1,
+              "t": 10
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.038520036910583866,
+              "L": 1,
+              "t": 11
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.211,
+              "L": 1,
+              "t": 0
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.19099999999999998,
+              "L": 1,
+              "t": 1
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.17199999999999996,
+              "L": 1,
+              "t": 2
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.15394999999999995,
+              "L": 1,
+              "t": 3
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.13680249999999997,
+              "L": 1,
+              "t": 4
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.12051237499999992,
+              "L": 1,
+              "t": 5
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.10503675624999989,
+              "L": 1,
+              "t": 6
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.09033491843749991,
+              "L": 1,
+              "t": 7
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.07636817251562489,
+              "L": 1,
+              "t": 8
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.06309976388984362,
+              "L": 1,
+              "t": 9
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.05049477569535149,
+              "L": 1,
+              "t": 10
+            },
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.159,
+              "value": 0.038520036910583866,
+              "L": 1,
+              "t": 11
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 0.9919553143035409,
+          "optimal": 0.9919553143035409,
+          "blocks": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.6919553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.6919553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 1.100155314303541,
+          "optimal": 1.100155314303541,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.1272,
+              "value": 1.800155314303541,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.1272,
+              "value": 1.800155314303541,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.3817192986989024,
+          "optimal": 2.3817192986989024,
+          "blocks": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 3.0817192986989026,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 3.0817192986989026,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 2.4899192986989025,
+          "optimal": 2.4899192986989025,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.1272,
+              "value": 3.1899192986989027,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.1272,
+              "value": 3.1899192986989027,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 0.8027553143035409,
+          "optimal": 0.8027553143035409,
+          "blocks": [
+            {
+              "r": 0.028000000000000004,
+              "n": 193,
+              "cost": 0.42460000000000003,
+              "value": 1.5027553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.028000000000000004,
+              "n": 193,
+              "cost": 0.42460000000000003,
+              "value": 1.5027553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 0.8001553143035409,
+          "optimal": 0.8001553143035409,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.267334625,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.23282068930354088,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.267334625,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.23282068930354088,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.192519298698903,
+          "optimal": 2.192519298698903,
+          "blocks": [
+            {
+              "r": 0.028000000000000004,
+              "n": 193,
+              "cost": 0.42460000000000003,
+              "value": 2.892519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.028000000000000004,
+              "n": 193,
+              "cost": 0.42460000000000003,
+              "value": 2.892519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 2.1899192986989036,
+          "optimal": 2.1899192986989036,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.7256648749999999,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.1642544236989036,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.7256648749999999,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 1.1642544236989036,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "global",
+          "net": -0.011065375000000044,
+          "optimal": 0,
+          "blocks": [],
+          "candidate": [
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.543,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.14593462499999993,
+              "L": 3,
+              "t": 3
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 0.14562526656249997,
+          "optimal": 0.14562526656249997,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.46640000000000004,
+              "L": 2,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.26105,
+              "L": 2,
+              "t": 2
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.11268462499999995,
+              "L": 2,
+              "t": 4
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.005490641562499954,
+              "L": 2,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.46640000000000004,
+              "L": 2,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.26105,
+              "L": 2,
+              "t": 2
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.11268462499999995,
+              "L": 2,
+              "t": 4
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.005490641562499954,
+              "L": 2,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 1.0331192986989033,
+          "optimal": 1.0331192986989033,
+          "blocks": [
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.6549999999999999,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.4922648749999998,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.3527398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.23311457649577896,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.6549999999999999,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.4922648749999998,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.3527398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.030000000000000002,
+              "n": 180,
+              "cost": 0.396,
+              "value": 0.23311457649577896,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 0.5,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 1.3355192986989037,
+          "optimal": 1.3355192986989037,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.5064,
+              "L": 2,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.4303499999999999,
+              "L": 2,
+              "t": 2
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.3617148749999999,
+              "L": 2,
+              "t": 4
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.29977167468749977,
+              "L": 2,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.2438679364054685,
+              "L": 2,
+              "t": 8
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.19341481260593535,
+              "L": 2,
+              "t": 10
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.5064,
+              "L": 2,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.4303499999999999,
+              "L": 2,
+              "t": 2
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.3617148749999999,
+              "L": 2,
+              "t": 4
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.29977167468749977,
+              "L": 2,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.2438679364054685,
+              "L": 2,
+              "t": 8
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.2136,
+              "value": 0.19341481260593535,
+              "L": 2,
+              "t": 10
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 1.1107553143035407,
+          "optimal": 1.1107553143035407,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 1.8107553143035406,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 1.8107553143035406,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 1.1107553143035407,
+          "optimal": 1.1107553143035407,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 1.8107553143035406,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 1.8107553143035406,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.5005192986989027,
+          "optimal": 2.5005192986989027,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 3.200519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 3.200519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 2.5005192986989027,
+          "optimal": 2.5005192986989027,
+          "blocks": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 3.200519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.1,
+              "n": 53,
+              "cost": 0.11660000000000001,
+              "value": 3.200519298698903,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 1.0777553143035408,
+          "optimal": 1.0777553143035408,
+          "blocks": [
+            {
+              "r": 0.07800000000000001,
+              "n": 68,
+              "cost": 0.1496,
+              "value": 1.7777553143035407,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.07800000000000001,
+              "n": 68,
+              "cost": 0.1496,
+              "value": 1.7777553143035407,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.002,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 1.016155314303541,
+          "optimal": 1.016155314303541,
+          "blocks": [
+            {
+              "r": 0.05600000000000001,
+              "n": 96,
+              "cost": 0.2112,
+              "value": 1.7161553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.05600000000000001,
+              "n": 96,
+              "cost": 0.2112,
+              "value": 1.7161553143035408,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.467519298698903,
+          "optimal": 2.467519298698903,
+          "blocks": [
+            {
+              "r": 0.07800000000000001,
+              "n": 68,
+              "cost": 0.1496,
+              "value": 3.1675192986989034,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.07800000000000001,
+              "n": 68,
+              "cost": 0.1496,
+              "value": 3.1675192986989034,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.002,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 2.405919298698903,
+          "optimal": 2.405919298698903,
+          "blocks": [
+            {
+              "r": 0.05600000000000001,
+              "n": 96,
+              "cost": 0.2112,
+              "value": 3.1059192986989026,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.05600000000000001,
+              "n": 96,
+              "cost": 0.2112,
+              "value": 3.1059192986989026,
+              "L": 12,
+              "t": 0
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "global",
+          "net": 0.7592180168276954,
+          "optimal": 0.7592180168276954,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 1.1376525000000002,
+              "L": 5,
+              "t": 0
+            },
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 0.3215655168276952,
+              "L": 6,
+              "t": 5
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 1.1376525000000002,
+              "L": 5,
+              "t": 0
+            },
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 0.3215655168276952,
+              "L": 6,
+              "t": 5
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.01,
+          "rho": 0.85,
+          "mode": "selected",
+          "net": 0.49162147657812505,
+          "optimal": 0.49162147657812505,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.7432000000000001,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.3461346249999999,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.10228685157812495,
+              "L": 3,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.7432000000000001,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.3461346249999999,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.10228685157812495,
+              "L": 3,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "global",
+          "net": 2.146319298698903,
+          "optimal": 2.146319298698903,
+          "blocks": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.7038648749999996,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.1424544236989036,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.7038648749999996,
+              "L": 6,
+              "t": 0
+            },
+            {
+              "r": 0.05,
+              "n": 107,
+              "cost": 0.23540000000000003,
+              "value": 1.1424544236989036,
+              "L": 6,
+              "t": 6
+            }
+          ],
+          "initial_cost": 0.7
+        },
+        {
+          "p": 1,
+          "d": 0.01,
+          "rho": 0.95,
+          "mode": "selected",
+          "net": 1.8339192986989035,
+          "optimal": 1.8339192986989035,
+          "blocks": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.8552,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.6924648749999999,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.5529398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.433314576495779,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "candidate": [
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.8552,
+              "L": 3,
+              "t": 0
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.6924648749999999,
+              "L": 3,
+              "t": 3
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.5529398472031247,
+              "L": 3,
+              "t": 6
+            },
+            {
+              "r": 0.060000000000000005,
+              "n": 89,
+              "cost": 0.1958,
+              "value": 0.433314576495779,
+              "L": 3,
+              "t": 9
+            }
+          ],
+          "initial_cost": 0.7
+        }
+      ]
+    },
+    "falsification": [
+      "Freeze score, operator and gate before independent source calibration. Test on independent held-out participants and future context blocks using independently valid references; pre-register TV envelope or externally justified bound and selected mass.",
+      "Reject transport model if prespecified independent validation supports excess selected error, invalid reference, or drift beyond bound; inconclusive intervals => HOLD. A finite validation cannot establish universal TV bound.",
+      "Compare global vs selected vs fresh calibration under equal opportunity costs and prospective active control; record actual screening burden, retention and missed outcomes."
+    ]
+  },
+  "ATARAXIA": {
+    "candidate": "v0.69-TEMPORIS",
+    "status": "design_candidate",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce thought engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience; no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily-life transfer"
+    },
+    "prototype": "ATARAXIA-12 retained",
+    "architecture": {
+      "OBSERVER": "trajectory score, reference lineage, gate eligibility, context age, missingness",
+      "LEARNER": "independent participant folds; preserve source and target risk separately",
+      "SELECTOR": "choose REUSE/REFRESH/HOLD using risk and economics; no deployment when bounds unknown",
+      "OPERATOR": "low-intensity natural breathing only",
+      "GUARD": "independent adverse-event monitoring; no economic override; no claim of clinical safety from measurement coverage"
+    },
+    "endpoints": [
+      [
+        "attention",
+        "behavioral accuracy and RT separately"
+      ],
+      [
+        "return_from_wandering",
+        "random probe and return latency"
+      ],
+      [
+        "acceptance",
+        "validated rating"
+      ],
+      [
+        "emotion_regulation",
+        "validated outcome and behavioral task"
+      ],
+      [
+        "interoceptive_accuracy",
+        "independently validated low-risk task"
+      ],
+      [
+        "positive_affect",
+        "validated scale"
+      ],
+      [
+        "cognitive_cost",
+        "time and perceived effort"
+      ],
+      [
+        "safety",
+        "adverse events, worsening, missingness separately"
+      ]
+    ],
+    "design": {
+      "arms": [
+        "LOCK-dominant",
+        "SCAN-dominant",
+        "time/attention/expectancy-matched neutral active control"
+      ],
+      "ablation": "equal duration SCAN+LOCK vs single component, randomize order in separate exploratory cohort; freeze candidate before confirmation; no deletions now",
+      "followup": "independent immediate, day 7 and day 28 feedback-free first-probe arms; ecological transfer assessed separately",
+      "validation": "participant-level frozen train/calibration/test splits; randomized reference exposure vs no interim feedback; separate calibration of eligibility strata, independent holdout; assessor blinding, expectancy and shared arousal measurement; report attrition and adverse outcomes; independent replication",
+      "dose": "ATARAXIA-12 low-intensity natural breathing; dose/order optimum unknown",
+      "superiority_established": false
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "intent",
+      "attention",
+      "arousal",
+      "skill",
+      "observed_signal",
+      "reference_error",
+      "context_drift",
+      "selection",
+      "certificate_age",
+      "decision",
+      "cost"
+    ],
+    "edges": [
+      {
+        "from": "intent",
+        "to": "attention",
+        "sign": "+?",
+        "type": "hypothesis",
+        "evidence": [
+          "10.3389/fpsyg.2026.1836930",
+          "10.3390/bs16091487"
+        ],
+        "condition": "operator-specific effect unverified"
+      },
+      {
+        "from": "arousal",
+        "to": "observed_signal",
+        "sign": "context-dependent",
+        "type": "association",
+        "evidence": [
+          "10.2196/103282"
+        ],
+        "condition": "EDA not specific to latent stress"
+      },
+      {
+        "from": "context_drift",
+        "to": "reference_error",
+        "sign": "+?",
+        "type": "hypothesis",
+        "evidence": [
+          "10.1038/s41597-026-07711-4"
+        ],
+        "condition": "data resource only; drift unmeasured here"
+      },
+      {
+        "from": "selection",
+        "to": "reference_error",
+        "sign": "+?",
+        "type": "mathematical_counterexample",
+        "evidence": [
+          "synthetic uniform witness",
+          "arXiv:2610.12937"
+        ],
+        "condition": "selection related to error"
+      },
+      {
+        "from": "certificate_age",
+        "to": "decision",
+        "sign": "-?",
+        "type": "model",
+        "evidence": [
+          "TV envelope"
+        ],
+        "condition": "positive bounded age drift"
+      },
+      {
+        "from": "cost",
+        "to": "decision",
+        "sign": "-",
+        "type": "synthetic_economics",
+        "evidence": [
+          "DP"
+        ],
+        "condition": "independent GUARD"
+      }
+    ]
+  },
+  "negative_null": [
+    "Marginal 95% coverage can imply 64.15% failure among top 5% selected contexts, even IID; no general conditional safety guarantee.",
+    "Selected calibration does not uniformly dominate; p=1,d=.01 global net exceeds selected using conservative transport bound.",
+    "Fisher, Hooi and Liu: specified null outcomes; no equivalence or proof of absence."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Frozen eligible gate + independent selected trajectory tolerance calibration; compare global and selected certificate lifespan, actual costs and selected-set errors.",
+    "ATARAXIA_to_BKM": "Can a low-cost, independently randomized reference-label audit estimate or upper-bound decision-specific target drift and selected-set risk under endogenous selection, delayed labels and informative missingness, without extrapolating a marginal certificate to a conditional safety guarantee?"
+  },
+  "red_team": [
+    "The certificate is population-level measurement-error risk, not individual safety, causal physiological truth or per-history conditional coverage. All true references and TV bounds must be independently valid; unknown support or drift => HOLD.",
+    "Frozen score and eligible gate before calibration, iid participant-level trajectories, continuous scores for exact rank formulas (ties conservative), same trajectory horizon; no reused calibration for fitting or selection. Conditional calibration confidence over training folds, not a guarantee about any specific participant or realized future path.",
+    "Union over up to 12 certificate confidence failures is not a bound on 12 future measurement failures. Within-certificate reuse bounds each fixed future population risk; simultaneous path guarantee requires score defined on the complete trajectory or separate error spending.",
+    "Direct selected sampling assumes source eligibility mass p and target mass >=p, independently recruited and screened trajectories; cost 0.002+0.0002/p is expected cost, not hard realized budget. Conditional TV <=2d/p is conservative and requires P(A)>0. No endogenous gate or adaptive drift inference validated.",
+    "Economics assumes 12 known eligible research opportunities, independently valid new calibration, specified deterministic TV envelope and per-use utility 0.4*rho^t-0.03, acquisition .7, 0.0022 global trajectory cost; all synthetic. DP optimizes fixed schedule, not adaptive real-world performance. GUARD safety constraints independent of this utility.",
+    "No raw human data or trial; distinct DOI/PMID reports do not prove participant independence; HealthyAgers may share previously studied cohort. Null findings not equivalence. No new evidence of selective or bidirectional physiological control, feedback-free biological durability, generalization, neurochemical access or clinical superiority."
+  ],
+  "safety": "No self-experiment; research design only, natural breathing low intensity; stop on discomfort, seek appropriate professional oversight; no medical treatment substitution; independent safety monitoring is mandatory.",
+  "next_frontier": "Ξ-SELECTIVE-AUDIT-DRIFT-IDENTIFICATION",
+  "open_questions": [
+    "Can a low-cost, independently randomized reference-label audit estimate or upper-bound decision-specific target drift and selected-set risk under endogenous selection, delayed labels and informative missingness, without extrapolating a marginal certificate to a conditional safety guarantee?"
+  ]
+}
