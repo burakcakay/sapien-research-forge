@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-210",
-  "last_path": "BKM/runs/20261230T231121Z-BKM-210.json",
-  "last_commit": "05165d598c8b72c956d543aaad73a775fe234258",
+  "last_run": "BKM-211",
+  "last_path": "BKM/runs/20261231T001121Z-BKM-211.json",
+  "last_commit": "260cd6bc561e4eea12c813ee2c90eedb02a6a016",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -977,9 +977,13 @@
     "10.1111/j.0006-341X.2004.00187.x",
     "10.1002/(sici)1097-0258(19971015)16:19<2157::aid-sim653>3.0.co;2-x",
     "10.3109/00207458808985757",
-    "10.1007/s10484-008-9054-1"
+    "10.1007/s10484-008-9054-1",
+    "10.1093/aje/kwag282",
+    "10.1038/s41598-026-62472-9",
+    "10.1037/tra0002348",
+    "10.1037/hea0001636"
   ],
-  "next_frontier": "Ξ-EXCLUSION-ANCHOR-CALIBRATION",
+  "next_frontier": "Ξ-ANCHOR-LEAKAGE-TRANSPORT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2245,10 +2249,14 @@
     "15180668",
     "9330426",
     "3209371",
-    "18379873"
+    "18379873",
+    "42970832",
+    "42457992",
+    "43203243",
+    "42691284"
   ],
-  "next_question": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
-  "last_delta": "Common-mode anchor gauge nonidentifiability, sharp conditional mean rectangles, covariance ambiguity witness and correlation-aware acquisition amortization.",
+  "next_question": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
+  "last_delta": "Bound shared arm-specific bias with imperfect negative-control exclusion and bounded positive loading; compute minimum calibration economics.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2261,15 +2269,15 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.65-GAUGE",
-    "status": "research_candidate_not_validated",
-    "last_path": "BKM/runs/20261230T231121Z-BKM-210.json",
-    "next_question": "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
-    "last_run": "BKM-210",
+    "candidate": "v0.66-EXCLUSIO",
+    "status": "design_candidate",
+    "last_path": "BKM/runs/20261231T001121Z-BKM-211.json",
+    "next_question": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
+    "last_run": "BKM-211",
     "superiority_established": false,
-    "change": "OBSERVER tracks independent calibration provenance and paired observed covariance separately from latent error covariance; LEARNER stores identification regions; SELECTOR considers pair cost and abstains without external bounds; GUARD independent.",
-    "last_commit": "05165d598c8b72c956d543aaad73a775fe234258",
-    "next_frontier": "Ξ-EXCLUSION-ANCHOR-CALIBRATION"
+    "change": "Add explicit exclusion-and-loading validation gate; bench negative control tests software only.",
+    "last_commit": "260cd6bc561e4eea12c813ee2c90eedb02a6a016",
+    "next_frontier": "Ξ-ANCHOR-LEAKAGE-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2315,7 +2323,8 @@
     "Can independent target-context anchor samples bound conditional trajectory drift and route-specific retention jointly, and can a paired-policy coupling or direct regret witness yield a tighter valid stopping certificate than two separate transport penalties?",
     "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
     "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
-    "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?"
+    "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
+    "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -4148,6 +4157,241 @@
       "Observed paired-estimate covariance is estimable with independent participants; covariance of latent errors is not identified from joint observations alone. Known variance Gaussian planning and fixed bias bounds synthetic; pairing may itself alter state.",
       "Source reports are distinct by DOI/PMID; participant overlap across history cannot be verified. Small samples, measurement selection and null not equivalence.",
       "No new human trial, clinical superiority, selective/bidirectional physiological control, neurochemical control or durable feedback-free physiological transfer. Safety monitoring never subject to cost gate."
+    ]
+  },
+  "bkm211_open_question": {
+    "question": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
+    "output": {
+      "cases": 2520,
+      "checks": 315000,
+      "viol": 0,
+      "sharp": 0,
+      "naiveFalse": 42,
+      "witness": {
+        "y": 0.4,
+        "z": 0,
+        "models": [
+          {
+            "theta": 0.4,
+            "b": 0,
+            "g": 1,
+            "ell": 0
+          },
+          {
+            "theta": -0.2,
+            "b": 0.6,
+            "g": 1,
+            "ell": -0.6
+          }
+        ],
+        "weakGain": {
+          "theta": -0.2,
+          "b": 0.6,
+          "g": 0,
+          "ell": 0
+        }
+      },
+      "scenarios": [
+        {
+          "retention": 0.95,
+          "leak": 0.01,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.09722429805296597,
+            "L": 0.17,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.06666666666666667,
+              0.19999999999999998
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.03,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.3270442542216472,
+            "L": 0.14500000000000002,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.05,
+              0.22499999999999998
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.08,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.9015941446433509,
+            "L": 0.08250000000000002,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.00833333333333333,
+              0.2875
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.15,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -1.7059639912337359,
+            "L": -0.004999999999999949,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              -0.075,
+              0.37499999999999994
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.01,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -0.6674056961636313,
+            "L": 0.15609193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.0615155322088903,
+              0.20772670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.03,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -0.8103654033076028,
+            "L": 0.13109193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.04484886554222363,
+              0.23272670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.08,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -1.1677646711675314,
+            "L": 0.06859193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.00318219887555696,
+              0.29522670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.15,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -1.66812364617143,
+            "L": -0.018908063035996125,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              -0.08272670168666454,
+              0.3827267016866645
+            ]
+          },
+          "first": null
+        }
+      ],
+      "example": {
+        "yInterval": [
+          0.38,
+          0.42
+        ],
+        "zInterval": [
+          0.1,
+          0.14
+        ],
+        "gain": [
+          0.8,
+          1.2
+        ],
+        "leak": 0.03,
+        "biasInterval": [
+          0.05833333333333334,
+          0.2125
+        ],
+        "thetaInterval": [
+          0.1675,
+          0.36166666666666664
+        ]
+      }
+    },
+    "limits": [
+      "Negative-control exclusion and positive loading lower bound require independent domain evidence; null proxy is not evidence of zero bias.",
+      "Scalar common bias is restrictive; multiple nuisance directions may lie in the null space; shared calibration lineage is not independent.",
+      "Confidence intervals must be simultaneous and validated in target context; numerical grid is not empirical coverage. Cost radii are deterministic planning assumptions.",
+      "Retention is a synthetic decay of a lower-bound benefit; no empirical estimate. No selective/bidirectional physiological control, feedback-free durability or clinical superiority demonstrated.",
+      "No raw human data; prior corpus cohort overlap not fully checked; Wagle is secondary analysis, Johnson review, not independent trial replications.",
+      "No risky self-experiment; mandatory safety surveillance never optimized away."
     ]
   }
 }
