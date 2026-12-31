@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-216",
-  "last_path": "BKM/runs/20261231T051121Z-BKM-216.json",
-  "last_commit": "6240e5a873c9690a688afa350df26dbf6955d041",
+  "last_run": "BKM-217",
+  "last_path": "BKM/runs/20261231T061121Z-BKM-217.json",
+  "last_commit": "0dfb9ff0a0af0203b33717f25b7742b975604d9e",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1003,9 +1003,14 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.1007/s10484-026-09774-w",
+    "10.1016/j.cogbrainres.2005.05.010",
+    "10.2466/22.23.pms.115.5.360-369",
+    "10.1371/journal.pone.0294138",
+    "10.1589/jpts.31.687"
   ],
-  "next_frontier": "Ξ-HISTORY-OVERLAP-RETENTION-CERTIFICATE",
+  "next_frontier": "Ξ-SPECTRAL-SEPARATION-DESIGN",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2297,10 +2302,15 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "41758299",
+    "15990282",
+    "23265002",
+    "38011094",
+    "31528010"
   ],
-  "next_question": "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?",
-  "last_delta": "Sequentially randomized audit histories as interventions; signed trajectory importance weights give sharp shared-missing-label contrast bounds; separate zero-interim-audit retention and audit-supported policy economics.",
+  "next_question": "Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?",
+  "last_delta": "Clipped signed trajectory contrast with explicit tail and bounded terminal proxy error; anytime participant-level confidence envelope; two-rate temporal separation and conservative amortization.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2314,16 +2324,16 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.71-INTERVENTIO",
+    "candidate": "v0.72-DUALIS",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20261231T051121Z-BKM-216.json",
-    "next_question": "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?",
-    "last_run": "BKM-216",
+    "last_path": "BKM/runs/20261231T061121Z-BKM-217.json",
+    "next_question": "Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?",
+    "last_run": "BKM-217",
     "superiority_established": false,
-    "change": "Sequentially randomized audit histories as interventions; signed trajectory importance weights give sharp shared-missing-label contrast bounds; separate zero-interim-audit retention and audit-supported policy economics.",
-    "last_commit": "6240e5a873c9690a688afa350df26dbf6955d041",
-    "next_frontier": "Ξ-HISTORY-OVERLAP-RETENTION-CERTIFICATE",
-    "version_candidate": "v0.71-INTERVENTIO"
+    "change": "Clipped signed trajectory contrast with explicit tail and bounded terminal proxy error; anytime participant-level confidence envelope; two-rate temporal separation and conservative amortization.",
+    "last_commit": "0dfb9ff0a0af0203b33717f25b7742b975604d9e",
+    "next_frontier": "Ξ-SPECTRAL-SEPARATION-DESIGN",
+    "version_candidate": "v0.72-DUALIS"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2375,7 +2385,8 @@
     "Can independently calibrated trajectory-level certificates remain valid under sequential context drift and selective reuse without treating marginal conformal coverage as conditional safety, and when is recalibration worth its cost?",
     "Can a low-cost, independently randomized reference-label audit estimate or upper-bound decision-specific target drift and selected-set risk under endogenous selection, delayed labels and informative missingness, without extrapolating a marginal certificate to a conditional safety guarantee?",
     "Can a randomized audit-dose/visibility bridge with an independent common terminal reference bound audit-induced state changes and pending-label uncertainty jointly, without sacrificing the no-feedback retention estimand or reusing the same participants for selection and confirmation?",
-    "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?"
+    "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?",
+    "Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -6567,5 +6578,6 @@
       "Economic model uses arbitrary gains, decay, cost, repeated audit-supported benefit; not biological estimates. No clinical superiority, selective control or new human experiment.",
       "Primary reports are DOI/PMID distinct, not verified independent historical cohorts; sources abstract-only. Motor/declarative memory findings cannot establish physiological transfer."
     ]
-  }
+  },
+  "bkm217_open_question": "{\"question\":\"Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?\",\"output\":{\"checks\":940800,\"viol\":0,\"temporal\":1944,\"tviol\":0,\"identityFailures\":0,\"example\":{\"D0\":0.4,\"D1\":0.16,\"slow\":[0.85,1],\"fast\":[0,0.25],\"persistent\":[0.08,0.18823529411764706],\"econ\":[{\"lambda\":0.85,\"robust\":-1.2450578742785836,\"optimistic\":-0.007194998302550104,\"naive\":2.4147106286070823},{\"lambda\":0.95,\"robust\":-0.6891522805204385,\"optimistic\":1.3008181634813207,\"naive\":5.194238597397808},{\"lambda\":1,\"robust\":-0.2400000000000001,\"optimistic\":2.357647058823529,\"naive\":7.439999999999999}]},\"confidence_example\":{\"n\":2000,\"alpha\":0.05,\"C\":1,\"radius\":0.13744520452980435}},\"limits\":[\"Proxy pointwise error bound very strong and unvalidated; external marginal accuracy insufficient; terminal assessment itself can alter behavior\",\"History overlap tail requires independent distribution evidence; no extrapolation beyond support\",\"Hoeffding assumes independent participant clusters and fixed population/policies; familywise correction across endpoints/cohorts needed; no clinical safety claim\",\"Two-rate model may fail through nonmonotone consolidation, heterogeneity, interactions or similar rates; third point needed for falsification; exact model not inferred from two means\",\"All economic numbers and time scales synthetic; no calibration cost included; no participant-level reanalysis; no historical sample independence claim\"]}"
 }
