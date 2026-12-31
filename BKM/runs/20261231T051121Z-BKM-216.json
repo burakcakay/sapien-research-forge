@@ -1,0 +1,413 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-216",
+  "scheduled_slot": "2026-12-31T05:11:21Z",
+  "parent": "BKM/runs/20261231T041121Z-BKM-215.json",
+  "parent_commit": "002a8f029d1af0eb9e38e2d0013f8600f71f6315",
+  "status": "research_design_and_synthetic_validation_not_peer_reviewed",
+  "delta": "Sequentially randomized audit histories as interventions; signed trajectory importance weights give sharp shared-missing-label contrast bounds; separate zero-interim-audit retention and audit-supported policy economics.",
+  "sources": [
+    {
+      "author": "Magnuson, Shea, Fairbrother",
+      "date": "2004-03",
+      "doi": "10.1080/02701367.2004.10609132",
+      "pmid": "15532360",
+      "type": "controlled_human",
+      "n": null,
+      "control": "one versus two timing retention tests, different delays",
+      "measurement": "key-press timing, target 925 ms",
+      "effect": "prior test at 23 h 50 min impaired second test at 24 h",
+      "uncertainty": null,
+      "confounders": [
+        "task-specific",
+        "retrieval and extra practice not separated"
+      ],
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15532360/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Fairbrother, Shea, Marzilli",
+      "date": "2007-12",
+      "doi": "10.1080/02701367.2007.10599446",
+      "pmid": "18274218",
+      "type": "randomized_human_three_experiments",
+      "n": null,
+      "control": "one versus two tests in contextual-interference motor tasks",
+      "measurement": "total time, errors, absolute and constant timing error",
+      "effect": "no repeated-testing effect in experiments 1 and 3; better two-test performance in experiment 2 with possible practice explanation",
+      "uncertainty": null,
+      "confounders": [
+        "task-specific",
+        "possible practice effects"
+      ],
+      "counterevidence": true,
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18274218/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Roediger and Karpicke",
+      "date": "2006-03",
+      "doi": "10.1111/j.1467-9280.2006.01693.x",
+      "pmid": "16507066",
+      "type": "controlled_human_two_experiments",
+      "n": null,
+      "control": "free recall testing without feedback versus restudy",
+      "measurement": "prose recall at 5 min, 2 days, 1 week",
+      "effect": "restudy better at 5 min; testing better at delayed intervals",
+      "uncertainty": null,
+      "confounders": [
+        "declarative memory not physiological modulation",
+        "retrieval effort"
+      ],
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16507066/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Fairbrother and de Camargo Barros",
+      "date": "2010-06",
+      "doi": "10.1080/02701367.2010.10599664",
+      "pmid": "20527302",
+      "type": "randomized_human",
+      "n": null,
+      "control": "one or two timing tests; with/without interpolated tasks",
+      "measurement": "timing constant and variable error, target 925 ms",
+      "effect": "variable error lower with two tests; interpolated tasks increased constant error in second test",
+      "uncertainty": null,
+      "confounders": [
+        "different task and initial encoding",
+        "extra practice"
+      ],
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/20527302/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Kapteyn, Saw, Darling",
+      "date": "2024-12-19",
+      "doi": "10.18148/srm/2024.v18i3.8308",
+      "pmid": "40520246",
+      "type": "field_experiment",
+      "n": 81,
+      "enrolled": 120,
+      "control": "feedback-providing versus no-feedback wearable for 7 days each",
+      "measurement": "daily physical activity, percent difference",
+      "effect": {
+        "relative_increase_pct": 7,
+        "p": "<0.001"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "39 lost to follow-up",
+        "device differences and period/order need assessment",
+        "complete cases"
+      ],
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40520246/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Tayler et al.",
+      "date": "2022-09-01",
+      "doi": "10.5993/ajhb.46.4.1",
+      "pmid": "36109862",
+      "type": "randomized_human",
+      "n": 90,
+      "control": "measurement awareness, awareness+recording, control; 30/group",
+      "measurement": "steps/day over two weeks",
+      "effect": "individual intervention contrasts nonsignificant; pooled intervention +388.3 steps/day, p<0.05; no additional recording benefit",
+      "uncertainty": null,
+      "confounders": [
+        "pooled comparison",
+        "young adults",
+        "abstract reports anomalous negative SE, not used"
+      ],
+      "species": "human",
+      "access": "PubMed abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36109862/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "source_screen": {
+    "new_dois": 6,
+    "new_pmids": 6,
+    "duplicates": [
+      {
+        "doi": "10.1111/aphw.12630",
+        "pmid": "39703095"
+      }
+    ],
+    "additional_duplicates": [
+      "10.1037/pas0001177",
+      "10.1177/10731911261503855",
+      "PMID:36849665"
+    ],
+    "cohort_independence": null
+  },
+  "BKM": {
+    "model": {
+      "types": {
+        "x": "latent physiological state and learned skill",
+        "u": "safe voluntary input",
+        "v": "external feedback",
+        "w": "context, expectation, arousal",
+        "theta": "unknown parameters",
+        "a": "randomized interim audit action: 0 none, H hidden result, V visible result",
+        "h": "observed history",
+        "Y": "bounded common terminal outcome in [0,1]",
+        "R": "terminal label observed by fixed deadline",
+        "g": "known behavior policy",
+        "p": "frozen candidate stochastic audit policy",
+        "q": "frozen comparator"
+      },
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+J(x,a,t;theta) at interim audit events (J interpreted as pulse or discrete state jump); y=H(x,a)+epsilon; hidden result does not imply J=0",
+      "observation": "common terminal operational endpoint, no score feedback; not latent unobserved state"
+    },
+    "derivation": {
+      "class": "known sequential importance sampling + worst-case missing outcome bounds, project application",
+      "weight": "W_pi=product_t pi(a_t|h_t)/g(a_t|h_t); D=W_p-W_q",
+      "identity": "Delta=E_g[D Y] under sequential randomization, consistency, positivity, common terminal outcome, no interference",
+      "sharp_interval": "L=E_g[R D Y+(1-R)min(0,D)], U=E_g[R D Y+(1-R)max(0,D)]",
+      "width": "E_g[(1-R)|W_p-W_q|] <= E_g[(1-R)(W_p+W_q)] (separate intervals); difference = 2 E_g[(1-R)min(W_p,W_q)]",
+      "proof": "Conditional on observed histories and R=0, Y can be any value in [0,1]. For each missing label choose Y=0 or 1 according to sign of D to attain endpoints. Importance weighting changes only assigned action kernels, so audit-induced transitions remain in trajectory law. No missing-at-random assumption. Sampling uncertainty separate.",
+      "falsification": [
+        "test logged propensities and overlap; independent audit-free arm with common terminal measure",
+        "reject claimed transfer if frozen policy fails independent context-specific retention or adverse-event gate",
+        "terminal calibration validation required; compare common terminal test versions in independent study"
+      ]
+    },
+    "execution": {
+      "language": "JavaScript",
+      "source": "function experiment(){\nlet cases=0,paths=0,viol=0,sharp=0,strict=0,maxReduction=0,example=null;\nconst gp=[.5,.5], p1=[.5,.5], q1=[.5,.5];\nconst p2=[[.8,.15,.05],[.2,.5,.3]],q2=[[.5,.3,.2],[.5,.3,.2]];\nfor(const h0 of [.1,.3,.5,.7,.9])for(const h1 of [.1,.3,.5,.7,.9])for(const b of [.1,.3,.5,.7,.9])for(const re of [-.3,-.15,0,.15,.3])for(const miss of [0,.1,.3,.6,1]){\nlet truth=0,ipw=0,lo=0,hi=0,lP=0,uP=0,lQ=0,uQ=0,WP=0,WQ=0,abs=0,missmass=0;\nfor(let a=0;a<2;a++)for(let h=0;h<2;h++)for(let k=0;k<3;k++){\nconst ph=h?(a?h1:h0):1-(a?h1:h0);\nconst g2=h?[.2,.3,.5]:[.5,.3,.2];\nconst mu=Math.max(0,Math.min(1,b+.12*h+re*a+re*k));\nconst pp=p1[a]*ph*p2[h][k],pq=q1[a]*ph*q2[h][k],g=gp[a]*ph*g2[k];\nconst wp=pp/g,wq=pq/g,d=wp-wq;WP+=g*wp;WQ+=g*wq;truth+=(pp-pq)*mu;\nfor(let y=0;y<2;y++){\n const mass=g*(y?mu:1-mu),m=miss*(y?.9:.4),obs=mass*(1-m),missing=mass*m;\n ipw+=mass*d*y;lo+=obs*d*y+missing*Math.min(0,d);hi+=obs*d*y+missing*Math.max(0,d);\n lP+=obs*wp*y;uP+=obs*wp*y+missing*wp;lQ+=obs*wq*y;uQ+=obs*wq*y+missing*wq;abs+=missing*Math.abs(d);missmass+=missing*(wp+wq);paths++;\n}}\nconst sepLo=lP-uQ,sepHi=uP-lQ;\nif(Math.abs(WP-1)>1e-9||Math.abs(WQ-1)>1e-9||Math.abs(ipw-truth)>1e-9||truth<lo-1e-9||truth>hi+1e-9||lo<sepLo-1e-9||hi>sepHi+1e-9)viol++;\nif(Math.abs(hi-lo-abs)>1e-9||Math.abs(sepHi-sepLo-missmass)>1e-9)sharp++;\nif(hi-lo<sepHi-sepLo-1e-9){strict++;maxReduction=Math.max(maxReduction,1-(hi-lo)/(sepHi-sepLo))}\nif(h0===.3&&h1===.7&&b===.5&&re===.15&&miss===.3)example={truth,lo,hi,sepLo,sepHi,ratio:(hi-lo)/(sepHi-sepLo)};\ncases++;\n}\n// Finite sample exact completions: 6 records, 3 possible signed weights each, 3 states (0,1,missing).\nlet finiteCases=0,completions=0,finiteViol=0;\nfor(let w=0;w<729;w++)for(let r=0;r<729;r++){\n let ww=w,rr=r,d=[],status=[],base=0,L=0,U=0,missing=[];\n for(let i=0;i<6;i++){let di=ww%3-1,ri=rr%3;ww=Math.floor(ww/3);rr=Math.floor(rr/3);d.push(di);status.push(ri);if(ri===2){missing.push(di);L+=Math.min(0,di);U+=Math.max(0,di)}else base+=di*ri;}\n let min=Infinity,max=-Infinity;for(let mask=0;mask<2**missing.length;mask++){let z=base;for(let j=0;j<missing.length;j++)z+=missing[j]*((mask>>j)&1);min=Math.min(min,z);max=Math.max(max,z);completions++;}\n if(min!==base+L||max!==base+U)finiteViol++;finiteCases++;\n}\nlet economics=[];\nfor(const rho of [.95,.85])for(const [route,gain,react,cost] of [[\"A\",.35,.25,.12],[\"B\",.45,-.15,.12]]){\n let real=-2,naive=-2,withAudit=-2,first=null,firstNaive=null,firstAudit=null;\n for(let t=0;t<12;t++){real+=gain*rho**t-.04;naive+=(gain+react)*rho**t-.04;withAudit+=(gain+react)*rho**t-.04-cost;if(real>=0&&first===null)first=t+1;if(naive>=0&&firstNaive===null)firstNaive=t+1;if(withAudit>=0&&firstAudit===null)firstAudit=t+1;}\n economics.push({rho,route,real,naive,withAudit,first,firstNaive,firstAudit});\n}\nreturn {cases,paths,viol,sharp,strict,maxReduction,example,finiteCases,completions,finiteViol,economics};\n}",
+      "output": {
+        "cases": 3125,
+        "paths": 75000,
+        "viol": 0,
+        "sharp": 0,
+        "strict": 2500,
+        "maxReduction": 0.7143771331058026,
+        "example": {
+          "truth": -0.006199999999999997,
+          "lo": -0.0741635,
+          "hi": 0.0641815,
+          "sepLo": -0.23479099999999997,
+          "sepHi": 0.22480899999999993,
+          "ratio": 0.30101174934725855
+        },
+        "finiteCases": 531441,
+        "completions": 2985984,
+        "finiteViol": 0,
+        "economics": [
+          {
+            "rho": 0.95,
+            "route": "A",
+            "real": 0.7374793863615405,
+            "naive": 3.0356789480483553,
+            "withAudit": 1.595678948048355,
+            "first": 8,
+            "firstNaive": 4,
+            "firstAudit": 6
+          },
+          {
+            "rho": 0.95,
+            "route": "B",
+            "real": 1.6567592110362668,
+            "naive": 0.27783947402417797,
+            "withAudit": -1.1621605259758219,
+            "first": 6,
+            "firstNaive": 10,
+            "firstAudit": null
+          },
+          {
+            "rho": 0.85,
+            "route": "A",
+            "real": -0.47856409998440186,
+            "naive": 0.951032971455311,
+            "withAudit": -0.4889670285446889,
+            "first": null,
+            "firstNaive": 5,
+            "firstAudit": null
+          },
+          {
+            "rho": 0.85,
+            "route": "B",
+            "real": 0.09327472859148357,
+            "naive": -0.7644835142723443,
+            "withAudit": -2.2044835142723445,
+            "first": 10,
+            "firstNaive": null,
+            "firstAudit": null
+          }
+        ]
+      },
+      "classification": "exact finite synthetic enumeration; no human data"
+    },
+    "amortization": {
+      "horizon": 12,
+      "acquisition": 2,
+      "maintenance": 0.04,
+      "decay": [
+        0.95,
+        0.85
+      ],
+      "audit_cost": 0.12,
+      "units": "synthetic utility",
+      "results": [
+        {
+          "rho": 0.95,
+          "route": "A",
+          "real": 0.7374793863615405,
+          "naive": 3.0356789480483553,
+          "withAudit": 1.595678948048355,
+          "first": 8,
+          "firstNaive": 4,
+          "firstAudit": 6
+        },
+        {
+          "rho": 0.95,
+          "route": "B",
+          "real": 1.6567592110362668,
+          "naive": 0.27783947402417797,
+          "withAudit": -1.1621605259758219,
+          "first": 6,
+          "firstNaive": 10,
+          "firstAudit": null
+        },
+        {
+          "rho": 0.85,
+          "route": "A",
+          "real": -0.47856409998440186,
+          "naive": 0.951032971455311,
+          "withAudit": -0.4889670285446889,
+          "first": null,
+          "firstNaive": 5,
+          "firstAudit": null
+        },
+        {
+          "rho": 0.85,
+          "route": "B",
+          "real": 0.09327472859148357,
+          "naive": -0.7644835142723443,
+          "withAudit": -2.2044835142723445,
+          "first": 10,
+          "firstNaive": null,
+          "firstAudit": null
+        }
+      ],
+      "rule": "Compare audit-free routes on audit-free data; count audit support as a separate paid policy, never as retained capacity."
+    }
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.71-INTERVENTIO",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce engagement with thoughts",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience; no neurochemical claim",
+      "SILENT": "awareness without thought suppression",
+      "TRANSFER": "daily life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "log consented audit action, history, known assignment probability, label availability",
+      "SELECTOR": "freeze target policies and use signed contrasts; HOLD for no support or uncalibrated terminal endpoint",
+      "OPERATOR": "low intensity natural breathing only; no risk manipulation",
+      "LEARNER": "estimate policy-specific outcome and zero-interim-audit retention separately",
+      "GUARD": "independent safety monitoring, adverse-event adjudication and stop; never reduce mandatory care"
+    },
+    "design": {
+      "training": "LOCK versus SCAN versus matched active control, equal duration; randomized sequence/ablation in separate discovery cohort",
+      "bridge": "randomize 0/H/V optional research audit actions at two interim times; second assignment probabilities logged conditional on history; no intervention score shown in H; equal-contact neutral control where feasible",
+      "confirmation": "separate participant cohorts with first common terminal assessment at 7 or 28 days, including direct no-interim-audit arm; independently replicate locked model; consent, no covert measurement",
+      "endpoints": [
+        "attention task accuracy",
+        "mind-wandering return latency",
+        "acceptance scale",
+        "emotion regulation",
+        "interoceptive accuracy independent task",
+        "positive affect",
+        "time/effort burden",
+        "adverse events"
+      ],
+      "controls": [
+        "expectancy",
+        "matched contact and duration",
+        "common arousal/context",
+        "measurement calibration and blinded assessors",
+        "missing labels and participant clustering",
+        "no clinical safety gate removed"
+      ],
+      "superiority_established": false
+    }
+  },
+  "mechanism_graph": {
+    "edges": [
+      {
+        "from": "audit",
+        "to": "later_operational_performance",
+        "sign": "context_dependent",
+        "evidence": [
+          "15532360",
+          "18274218",
+          "16507066",
+          "20527302"
+        ],
+        "conditions": "motor or declarative tasks only"
+      },
+      {
+        "from": "visible_feedback",
+        "to": "physical_activity",
+        "sign": "+",
+        "evidence": [
+          "40520246"
+        ],
+        "conditions": "field experiments, complete cases; not meditation"
+      },
+      {
+        "from": "shared_policy_path",
+        "to": "missing_contrast_width",
+        "sign": "-",
+        "evidence": [
+          "analytic_derivation"
+        ],
+        "conditions": "common terminal outcome, same missing label and nonnegative weights"
+      },
+      {
+        "from": "hidden_audit",
+        "to": "skill_state",
+        "sign": "unknown",
+        "evidence": [],
+        "conditions": "hypothesis; must randomize"
+      }
+    ]
+  },
+  "negative_null": [
+    "No-audit performance not identified from visible-audit outcomes without support or justified assumptions.",
+    "Missing labels can yield vacuous contrast; no automatic improvement for disjoint histories.",
+    "Repeated test effects may be positive, negative or absent; no selective physiological control established."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Separate measurement as an intervention and spontaneous retention; log history and use overlap-aware signed contrasts.",
+    "ATARAXIA_to_BKM": "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?"
+  },
+  "red_team": [
+    "Sequential randomization, consistency, positivity, no interference, frozen policies and common terminal endpoint required. Terminal assessment can itself change performance; latent unaudited biology not identified.",
+    "Missing-outcome interval is population identification (or exact observed weighted sample completion), not a sampling confidence interval; independent participant inference and bounded weights needed.",
+    "Shared prefix alone does not guarantee overlap of full paths; deterministic disjoint policies may yield no gain. No transport to new context without independent evidence.",
+    "Economic model uses arbitrary gains, decay, cost, repeated audit-supported benefit; not biological estimates. No clinical superiority, selective control or new human experiment.",
+    "Primary reports are DOI/PMID distinct, not verified independent historical cohorts; sources abstract-only. Motor/declarative memory findings cannot establish physiological transfer."
+  ],
+  "safety": "Literature, mathematics and supervised research design only. Natural breathing, low intensity; stop if discomfort; independent clinical oversight when indicated. No clinical treatment substitution or risky manipulation.",
+  "next_frontier": "Ξ-HISTORY-OVERLAP-RETENTION-CERTIFICATE",
+  "open_questions": [
+    "Can an independently validated terminal proxy and a frozen audit-history overlap constraint yield confidence sequences for policy-specific retention and transfer, while distinguishing short-lived probe reactivity from persistent skill updates and accounting for correlated dropout?"
+  ]
+}
