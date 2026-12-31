@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-211",
-  "last_path": "BKM/runs/20261231T001121Z-BKM-211.json",
-  "last_commit": "260cd6bc561e4eea12c813ee2c90eedb02a6a016",
+  "last_run": "BKM-212",
+  "last_path": "BKM/runs/20261231T011121Z-BKM-212.json",
+  "last_commit": "163ace093f1a2a5fcab4f3f56e1f20e883907e07",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -981,9 +981,12 @@
     "10.1093/aje/kwag282",
     "10.1038/s41598-026-62472-9",
     "10.1037/tra0002348",
-    "10.1037/hea0001636"
+    "10.1037/hea0001636",
+    "10.3390/s26144376",
+    "10.1016/j.sleh.2026.09.011",
+    "10.2196/88397"
   ],
-  "next_frontier": "Ξ-ANCHOR-LEAKAGE-TRANSPORT",
+  "next_frontier": "Ξ-JOINT-CALIBRATION-TRANSPORT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2253,10 +2256,13 @@
     "42970832",
     "42457992",
     "43203243",
-    "42691284"
+    "42691284",
+    "42515260",
+    "42855352",
+    "43117894"
   ],
-  "next_question": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
-  "last_delta": "Bound shared arm-specific bias with imperfect negative-control exclusion and bounded positive loading; compute minimum calibration economics.",
+  "next_question": "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?",
+  "last_delta": "Decision-direction calibration under multidimensional nuisance and context-dependent loading error; compare reusable versus refreshed calibration.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2269,15 +2275,15 @@
     "arXiv:2110.01052"
   ],
   "ATARAXIA": {
-    "candidate": "v0.66-EXCLUSIO",
+    "candidate": "v0.67-ORTHOGON",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20261231T001121Z-BKM-211.json",
-    "next_question": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
-    "last_run": "BKM-211",
+    "last_path": "BKM/runs/20261231T011121Z-BKM-212.json",
+    "next_question": "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?",
+    "last_run": "BKM-212",
     "superiority_established": false,
-    "change": "Add explicit exclusion-and-loading validation gate; bench negative control tests software only.",
-    "last_commit": "260cd6bc561e4eea12c813ee2c90eedb02a6a016",
-    "next_frontier": "Ξ-ANCHOR-LEAKAGE-TRANSPORT"
+    "change": "Require certificate for each decision direction, not full latent state reconstruction; use independent context validation and calibration-age log.",
+    "last_commit": "163ace093f1a2a5fcab4f3f56e1f20e883907e07",
+    "next_frontier": "Ξ-JOINT-CALIBRATION-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2324,7 +2330,8 @@
     "Can a target-context randomized head-to-head contrast and independent low-reactivity anchors separate common shift from differential route-specific retention and audit failure, including unobserved strata, and allocate samples by decision-relevant uncertainty rather than marginal accuracy?",
     "Can independently randomized reference exposure and cross-anchor calibration bound the covariance, differential systematic bias, and common reactivity jointly, including unsupported strata, without using the same observations for design selection and certification?",
     "Can independently calibrated negative-control channels or a reference with a justified exclusion restriction bound common-mode arm-dependent bias and its exposure interaction across unseen contexts, and what is the minimum calibration cost before a route can amortize?",
-    "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?"
+    "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?",
+    "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -4392,6 +4399,261 @@
       "Retention is a synthetic decay of a lower-bound benefit; no empirical estimate. No selective/bidirectional physiological control, feedback-free durability or clinical superiority demonstrated.",
       "No raw human data; prior corpus cohort overlap not fully checked; Wagle is secondary analysis, Johnson review, not independent trial replications.",
       "No risky self-experiment; mandatory safety surveillance never optimized away."
+    ]
+  },
+  "bkm212_open_question": {
+    "question": "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?",
+    "output": {
+      "cases": 5625,
+      "checks": 1440000,
+      "viol": 0,
+      "sharp": 0,
+      "dpChecks": 9,
+      "dpViol": 0,
+      "economics": [
+        {
+          "rho": 0.85,
+          "drift": 0,
+          "adaptive": {
+            "net": 0.9317230800187175,
+            "with_abstain": 0.9317230800187175,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          },
+          "always": {
+            "net": -0.24955000000000016,
+            "with_abstain": 0,
+            "seq": "RRRHHHHHHHHH",
+            "refreshes": 3
+          },
+          "once": {
+            "net": 0.9317230800187175,
+            "with_abstain": 0.9317230800187175,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.85,
+          "drift": 1,
+          "adaptive": {
+            "net": 0.33038415281249955,
+            "with_abstain": 0.33038415281249955,
+            "seq": "RUUUUUUHHHHH",
+            "refreshes": 1
+          },
+          "always": {
+            "net": -0.24955000000000016,
+            "with_abstain": 0,
+            "seq": "RRRHHHHHHHHH",
+            "refreshes": 3
+          },
+          "once": {
+            "net": 0.33038415281249955,
+            "with_abstain": 0.33038415281249955,
+            "seq": "RUUUUUUHHHHH",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.85,
+          "drift": 3,
+          "adaptive": {
+            "net": 0.11798135624999984,
+            "with_abstain": 0.11798135624999984,
+            "seq": "RUURUUHHHHHH",
+            "refreshes": 2
+          },
+          "always": {
+            "net": -0.24955000000000016,
+            "with_abstain": 0,
+            "seq": "RRRHHHHHHHHH",
+            "refreshes": 3
+          },
+          "once": {
+            "net": 0.05738249999999989,
+            "with_abstain": 0.05738249999999989,
+            "seq": "RUUUHHHHHHHH",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.95,
+          "drift": 0,
+          "adaptive": {
+            "net": 2.390975263633848,
+            "with_abstain": 2.390975263633848,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          },
+          "always": {
+            "net": 0.22060971039761612,
+            "with_abstain": 0.22060971039761612,
+            "seq": "RRRRRRRRRRHH",
+            "refreshes": 10
+          },
+          "once": {
+            "net": 2.390975263633848,
+            "with_abstain": 2.390975263633848,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.95,
+          "drift": 1,
+          "adaptive": {
+            "net": 1.5809752636338488,
+            "with_abstain": 1.5809752636338488,
+            "seq": "RUUUUURUUUUU",
+            "refreshes": 2
+          },
+          "always": {
+            "net": 0.22060971039761612,
+            "with_abstain": 0.22060971039761612,
+            "seq": "RRRRRRRRRRHH",
+            "refreshes": 10
+          },
+          "once": {
+            "net": 1.3239752636338484,
+            "with_abstain": 1.3239752636338484,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.95,
+          "drift": 3,
+          "adaptive": {
+            "net": 1.1589752636338484,
+            "with_abstain": 1.1589752636338484,
+            "seq": "RUURUURUURUU",
+            "refreshes": 4
+          },
+          "always": {
+            "net": 0.22060971039761612,
+            "with_abstain": 0.22060971039761612,
+            "seq": "RRRRRRRRRRHH",
+            "refreshes": 10
+          },
+          "once": {
+            "net": 0.45796671281249957,
+            "with_abstain": 0.45796671281249957,
+            "seq": "RUUUUUUHHHHH",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.99,
+          "drift": 0,
+          "adaptive": {
+            "net": 3.30183538792257,
+            "with_abstain": 3.30183538792257,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          },
+          "always": {
+            "net": 1.1018353879225693,
+            "with_abstain": 1.1018353879225693,
+            "seq": "RRRRRRRRRRRR",
+            "refreshes": 12
+          },
+          "once": {
+            "net": 3.30183538792257,
+            "with_abstain": 3.30183538792257,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.99,
+          "drift": 1,
+          "adaptive": {
+            "net": 2.4918353879225696,
+            "with_abstain": 2.4918353879225696,
+            "seq": "RUUUUURUUUUU",
+            "refreshes": 2
+          },
+          "always": {
+            "net": 1.1018353879225693,
+            "with_abstain": 1.1018353879225693,
+            "seq": "RRRRRRRRRRRR",
+            "refreshes": 12
+          },
+          "once": {
+            "net": 2.23483538792257,
+            "with_abstain": 2.23483538792257,
+            "seq": "RUUUUUUUUUUU",
+            "refreshes": 1
+          }
+        },
+        {
+          "rho": 0.99,
+          "drift": 3,
+          "adaptive": {
+            "net": 2.06983538792257,
+            "with_abstain": 2.06983538792257,
+            "seq": "RUURUURUURUU",
+            "refreshes": 4
+          },
+          "always": {
+            "net": 1.1018353879225693,
+            "with_abstain": 1.1018353879225693,
+            "seq": "RRRRRRRRRRRR",
+            "refreshes": 12
+          },
+          "once": {
+            "net": 0.8462756056870817,
+            "with_abstain": 0.8462756056870817,
+            "seq": "RUUUUUUUUHHH",
+            "refreshes": 1
+          }
+        }
+      ],
+      "witness": {
+        "G": [
+          [
+            1,
+            0
+          ]
+        ],
+        "c": [
+          0,
+          1
+        ],
+        "bA": [
+          0,
+          -1
+        ],
+        "bB": [
+          0,
+          1
+        ],
+        "Z": 0,
+        "targetA": -1,
+        "targetB": 1
+      },
+      "decision_only": {
+        "G": [
+          [
+            1,
+            1
+          ]
+        ],
+        "c": [
+          1,
+          1
+        ],
+        "rank": 1,
+        "exact_if_no_error": true
+      }
+    },
+    "limits": [
+      "Bench injection validates the measurement pipeline, not biological loading or causal exclusion; biological transport bounds require independent justification. No intentional physiological perturbation is proposed.",
+      "The exact worst-case linear-estimator bound holds for symmetric coordinate boxes and independent admissible signs of loading errors and leakage; correlated constraints can tighten it. It is not an exact conditional interval or proof that all optimal estimators are linear.",
+      "Known perturbations of latent biological nuisance are generally unavailable; finite held-out contexts cannot prove universal bounds; state-dependent loading and measurement reactivity can invalidate superposition.",
+      "All economics, drift and retention coefficients, utility units and deterministic successful refreshes are synthetic; HOLD is permitted only for optional research, never necessary care.",
+      "No new human experiment or raw data reanalysis; historical cohort overlap not verified; no new selective, bidirectional, persistent physiological control or clinical superiority established."
     ]
   }
 }
