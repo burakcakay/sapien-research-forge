@@ -1,0 +1,299 @@
+{
+  "schema": "bkm.ataraxia.run.v1",
+  "id": "BKM-217",
+  "scheduled_slot": "2026-12-31T06:11:21Z",
+  "parent": "BKM/runs/20261231T051121Z-BKM-216.json",
+  "parent_commit": "6240e5a873c9690a688afa350df26dbf6955d041",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Clipped signed trajectory contrast with explicit tail and bounded terminal proxy error; anytime participant-level confidence envelope; two-rate temporal separation and conservative amortization.",
+  "sources": [
+    {
+      "author": "Kuznetsova et al.",
+      "date": "2026-02-27",
+      "doi": "10.1007/s10484-026-09774-w",
+      "pmid": "41758299",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41758299/",
+      "type": "secondary_RCT_analysis",
+      "species": "human",
+      "n": 100,
+      "control": "ICAN trial dataset; learning profiles within training",
+      "measurement": "EEG theta/beta ratio and ADHD symptoms",
+      "effect": "Learning did not reliably predict symptom improvement",
+      "uncertainty": null,
+      "confounder": "No direct transfer test; historical cohort reused",
+      "access": "abstract_and_selected_full_text"
+    },
+    {
+      "author": "Press et al.",
+      "date": "2005-09",
+      "doi": "10.1016/j.cogbrainres.2005.05.010",
+      "pmid": "15990282",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15990282/",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "1, 4 or 12 h retest groups",
+      "measurement": "serial reaction time task; timing performance",
+      "effect": "Offline improvement at 4 and 12 h, not 1 h",
+      "uncertainty": null,
+      "confounder": "Retest and time-of-day; motor task not meditation",
+      "access": "abstract"
+    },
+    {
+      "author": "Vieira et al.",
+      "date": "2012-10",
+      "doi": "10.2466/22.23.pms.115.5.360-369",
+      "pmid": "23265002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23265002/",
+      "type": "controlled_human",
+      "species": "human",
+      "n": null,
+      "control": "five knowledge-of-results frequency groups",
+      "measurement": "timing absolute and constant errors and SD; units not extracted",
+      "effect": "Intermediate and higher feedback frequencies better at 24h test with new target time",
+      "uncertainty": null,
+      "confounder": "Different target time, motor task; no direct physiology",
+      "access": "abstract"
+    },
+    {
+      "author": "Bernardo et al.",
+      "date": "2023-11-27",
+      "doi": "10.1371/journal.pone.0294138",
+      "pmid": "38011094",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38011094/",
+      "type": "controlled_human_partial_reuse",
+      "species": "human",
+      "n": 80,
+      "control": "four reliability/order groups",
+      "measurement": "movement time per element; 24h retention/intermanual transfer",
+      "effect": "Reliable then unreliable feedback promoted motor coding; variable feedback did not damage sequence learning",
+      "uncertainty": null,
+      "confounder": "Two groups drawn from earlier study; feedback present in terminal task; n recruited not confirmed analyzed",
+      "access": "abstract_and_methods"
+    },
+    {
+      "author": "Aoyagi et al.",
+      "date": "2019-08-09",
+      "doi": "10.1589/jpts.31.687",
+      "pmid": "31528010",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31528010/",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 46,
+      "control": "100%, 50%, fading KR",
+      "measurement": "absolute error; follow-ups day 1, week 1, week 2",
+      "effect": "Within fading group improvement reported up to week 1; 100% group nonsignificant immediately",
+      "uncertainty": null,
+      "confounder": "Repeated tests; within-group significance not between-group proof; motor only",
+      "access": "abstract"
+    }
+  ],
+  "source_screen": {
+    "candidates": 10,
+    "duplicates": [
+      {
+        "doi": "10.1016/j.neuroimage.2026.122269",
+        "pmid": "42833463"
+      },
+      {
+        "doi": "10.1162/imag.a.1258",
+        "pmid": "42232075"
+      },
+      {
+        "doi": "10.1016/j.pnpbp.2026.111918",
+        "pmid": "42710733"
+      },
+      {
+        "doi": "10.1097/psy.0000000000000912",
+        "pmid": "34213862"
+      },
+      {
+        "doi": "10.1037/pas0001177",
+        "pmid": "36174163"
+      }
+    ],
+    "new_doi": 5,
+    "new_pmid": 5,
+    "independent_historical_samples": null,
+    "notes": "Bernardo partially reuses prior data; Kuznetsova secondary ICAN; no claim of independent historical samples; source effect null where unavailable"
+  },
+  "BKM": {
+    "model": {
+      "x": "(slow skill, fast state, nuisance)",
+      "y": "H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+J(x,a,t;theta)",
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbances",
+      "a": "randomized research audit",
+      "types": "Y in [0,1], D=W_p-W_q, C>0, clip d=sign(D) min(|D|,C); terminal proxy S with pointwise |S-Y|<=epsilon on observed labels"
+    },
+    "derivation": [
+      "Under consistency, sequential exchangeability, positivity and fixed policies, Delta=E_g[D Y]. For d clipped, D-d has same sign; tail lower E[min(0,D-d)] and upper E[max(0,D-d)]. For observed proxy Y in [max(0,S-eps),min(1,S+eps)]; missing Y in [0,1]. Multiply by signed d, take min/max L,U; E[L]+tailLo <= Delta <= E[U]+tailHi. Tail bounds must be independently known or separately estimated with uncertainty. For fixed C, each participant-level L,U in [-C,C]. With independent identically distributed participants and alpha_n=alpha/[n(n+1)], Hoeffding plus union bound gives simultaneous interval E[L]>=meanL-R_n and E[U]<=meanU+R_n, R_n=C sqrt(2 log(2/alpha_n)/n). Not valid for adaptive policy or thresholds reused on confirmation cohort; arbitrary within-participant dropout allowed by full missing intervals.",
+      "Temporal sensitivity model D0=P+Q; D1=lambda P+r Q; lambda in [.85,1], r in [0,.25] (synthetic). P=(D1-rD0)/(lambda-r). For rectangular D0,D1,lambda,r with positive separation, extrema attained at corners because affine or fractional linear in each coordinate. No claim that physiology follows two rates. If lambda=r, P not identified: D0=.4,D1=.2,lambda=r=.5 gives both P=0 and P=.4."
+    ],
+    "falsification": [
+      "Independent first-probe time contrast outside preregistered envelope rejects model; third or fourth timepoint required to test two-rate hypothesis rather than fit it.",
+      "Independent terminal validation violates proxy error or overlap bound => HOLD; no biological claim."
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "function test(){\n let checks=0,viol=0,temporal=0,tviol=0,sharp=0;\n // Exact history-level interval: g uniform on four histories; d signed policy mass difference / g.\n for(let a=0;a<=4;a++)for(let b=0;b<=4-a;b++)for(let c=0;c<=4-a-b;c++){\n const p=[a,b,c,4-a-b-c].map(x=>x/4);\n for(let d=0;d<=4;d++)for(let e=0;e<=4-d;e++)for(let f=0;f<=4-d-e;f++){\n const q=[d,e,f,4-d-e-f].map(x=>x/4),D=p.map((v,i)=>4*(v-q[i]));\n for(const C of [.5,1,2]) for(let mask=0;mask<16;mask++){\n const clip=D.map(v=>Math.max(-C,Math.min(C,v)));\n const tailLo=D.reduce((z,v,i)=>z+Math.min(0,v-clip[i])/4,0),tailHi=D.reduce((z,v,i)=>z+Math.max(0,v-clip[i])/4,0);\n // each observed proxy is .5, pointwise error <=.25; missing unrestricted.\n const L=clip.reduce((z,v,i)=>z+v*((mask>>i&1)?(v>=0?.25:.75):(v>=0?0:1))/4,0)+tailLo;\n const U=clip.reduce((z,v,i)=>z+v*((mask>>i&1)?(v>=0?.75:.25):(v>=0?1:0))/4,0)+tailHi;\n for(let bits=0;bits<16;bits++){const y=D.map((v,i)=>(mask>>i&1)?(bits>>i&1?.75:.25):(bits>>i&1));const t=D.reduce((z,v,i)=>z+v*y[i]/4,0);checks++;if(t<L-1e-12||t>U+1e-12)viol++;}\n }\n }\n }\n for(let p=-4;p<=4;p++)for(let q=-4;q<=4;q++)for(const l of [.85,.9,.95,1])for(const r of [0,.05,.1,.15,.2,.25]){\n const z0=(p+q)/10,z1=(l*p+r*q)/10,vals=[.85,1].flatMap(L=>[0,.25].map(R=>(z1-R*z0)/(L-R)));\n const lo=Math.min(...vals),hi=Math.max(...vals);temporal++;if(p/10<lo-1e-12||p/10>hi+1e-12)tviol++;\n if(Math.abs((z1-r*z0)/(l-r)-p/10)>1e-12)sharp++;\n }\n const corners=[.85,1].flatMap(l=>[0,.25].map(r=>(.16-r*.4)/(l-r)));\n const lo=Math.min(...corners),hi=Math.max(...corners);\n const econ=[.85,.95,1].map(l=>{const net=(g)=>-1.2+Array.from({length:12},(_,i)=>2*g*l**i-.08).reduce((a,b)=>a+b,0);return{lambda:l,robust:net(lo),optimistic:net(hi),naive:net(.4)}});\n const n=2000,alpha=.05,C=1;const radius=C*Math.sqrt(2*Math.log(2*n*(n+1)/alpha)/n);\n return {checks,viol,temporal,tviol,identityFailures:sharp,example:{D0:.4,D1:.16,slow:[.85,1],fast:[0,.25],persistent:[lo,hi],econ},confidence_example:{n,alpha,C,radius}};\n}",
+      "output": {
+        "checks": 940800,
+        "viol": 0,
+        "temporal": 1944,
+        "tviol": 0,
+        "identityFailures": 0,
+        "example": {
+          "D0": 0.4,
+          "D1": 0.16,
+          "slow": [
+            0.85,
+            1
+          ],
+          "fast": [
+            0,
+            0.25
+          ],
+          "persistent": [
+            0.08,
+            0.18823529411764706
+          ],
+          "econ": [
+            {
+              "lambda": 0.85,
+              "robust": -1.2450578742785836,
+              "optimistic": -0.007194998302550104,
+              "naive": 2.4147106286070823
+            },
+            {
+              "lambda": 0.95,
+              "robust": -0.6891522805204385,
+              "optimistic": 1.3008181634813207,
+              "naive": 5.194238597397808
+            },
+            {
+              "lambda": 1,
+              "robust": -0.2400000000000001,
+              "optimistic": 2.357647058823529,
+              "naive": 7.439999999999999
+            }
+          ]
+        },
+        "confidence_example": {
+          "n": 2000,
+          "alpha": 0.05,
+          "C": 1,
+          "radius": 0.13744520452980435
+        }
+      },
+      "execution": "executed in current run; finite grid only, not human evidence"
+    },
+    "economics": {
+      "cost": "acquisition 1.2, maintenance .08/period, payoff 2*P*lambda^t, 12 periods; no separate calibration costs included, so robust value optimistic w.r.t omitted costs",
+      "decision": "compare lower net to no investment; clinical safety separate"
+    }
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.72-DUALIS",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduced engagement with thought",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "log histories, assignment probabilities, proxy calibration and missingness",
+      "SELECTOR": "freeze policies and clip threshold; HOLD when overlap, calibration or decay separation is not supported",
+      "OPERATOR": "low intensity only, natural breathing",
+      "LEARNER": "estimate separate time contrasts and persistent component intervals, no unvalidated extrapolation",
+      "GUARD": "independent safety; stop on adverse symptoms; never economize mandatory safety care"
+    },
+    "design": {
+      "training": "equal time LOCK vs SCAN vs active matched neutral control; separately randomized order/ablation discovery",
+      "audit": "randomized optional no-interim, hidden, visible; balance contact and expectation; direct zero-interim arm",
+      "terminal": "independent first-test cohorts at immediate, day 7, day 28; same operational endpoint; separate independent proxy validation; daily-life transfer in separate cohort; blinded assessors; preregister rates or sensitivity range; independent replication",
+      "endpoints": [
+        "attention accuracy",
+        "mind wandering return latency",
+        "acceptance scale",
+        "emotion regulation",
+        "interoceptive accuracy independent task",
+        "positive affect",
+        "cognitive cost time/effort",
+        "adverse events"
+      ],
+      "controls": [
+        "expectancy",
+        "common arousal",
+        "matched contact/time",
+        "measurement bias",
+        "participant-level dropout",
+        "cluster dependence",
+        "independent confirmation"
+      ],
+      "superiority_established": false
+    }
+  },
+  "mechanism_graph": [
+    {
+      "from": "optional audit",
+      "to": "fast state",
+      "sign": "unknown",
+      "evidence": "hypothesis; previous reactivity sources",
+      "conditions": "randomized audit vs none"
+    },
+    {
+      "from": "optional audit",
+      "to": "persistent skill",
+      "sign": "unknown",
+      "evidence": "hypothesis; motor learning indirect",
+      "conditions": "delayed first probe"
+    },
+    {
+      "from": "feedback schedule",
+      "to": "motor retention/transfer",
+      "sign": "context-dependent",
+      "evidence": [
+        "10.1016/j.cogbrainres.2005.05.010",
+        "10.2466/22.23.pms.115.5.360-369",
+        "10.1371/journal.pone.0294138",
+        "10.1589/jpts.31.687"
+      ],
+      "conditions": "motor tasks only"
+    },
+    {
+      "from": "EEG training gain",
+      "to": "clinical improvement",
+      "sign": "not established",
+      "evidence": "10.1007/s10484-026-09774-w",
+      "conditions": "secondary ADHD analysis"
+    }
+  ],
+  "negative_null": [
+    "Equal decay rates yield nonidentification; no general physiological time-scale separation",
+    "No guaranteed clinical benefit from training gain; no evidence of selective biological control",
+    "Overlap clipping cannot eliminate unsupported tail; missingness can yield vacuous intervals"
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "separate persistent component from transient response via independently randomized first-probe timing with proxy and overlap uncertainty",
+    "ATARAXIA_to_BKM": "Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?"
+  },
+  "red_team": [
+    "Proxy pointwise error bound very strong and unvalidated; external marginal accuracy insufficient; terminal assessment itself can alter behavior",
+    "History overlap tail requires independent distribution evidence; no extrapolation beyond support",
+    "Hoeffding assumes independent participant clusters and fixed population/policies; familywise correction across endpoints/cohorts needed; no clinical safety claim",
+    "Two-rate model may fail through nonmonotone consolidation, heterogeneity, interactions or similar rates; third point needed for falsification; exact model not inferred from two means",
+    "All economic numbers and time scales synthetic; no calibration cost included; no participant-level reanalysis; no historical sample independence claim"
+  ],
+  "safety": "Research design only; natural breathing low intensity; no risky experiments, no medication or autonomic manipulation. Stop on discomfort; expert oversight as needed; no clinical treatment substitute.",
+  "next_frontier": "Ξ-SPECTRAL-SEPARATION-DESIGN",
+  "open_questions": [
+    "Can independent first-probe cohorts estimate or falsify a separated fast/slow decay spectrum, while optimizing audit overlap and proxy validation jointly under interval uncertainty and participant-level dropout?"
+  ]
+}
