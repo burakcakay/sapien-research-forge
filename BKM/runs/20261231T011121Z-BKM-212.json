@@ -1,0 +1,528 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-212",
+  "scheduled_slot": "2026-12-31T01:11:21Z",
+  "parent": "BKM/runs/20261231T001121Z-BKM-211.json",
+  "parent_commit": "260cd6bc561e4eea12c813ee2c90eedb02a6a016",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Decision-direction calibration under multidimensional nuisance and context-dependent loading error; compare reusable versus refreshed calibration.",
+  "sources": [
+    {
+      "citation": "Brandebusemeyer et al.",
+      "date": "2026-07-10",
+      "doi": "10.3390/s26144376",
+      "pmid": "42515260",
+      "type": "validation_human",
+      "subject": "human",
+      "n": null,
+      "control": "research-grade and consumer wearables; varied tasks",
+      "measurement": "HR, EDA, skin temperature",
+      "effect": "Strong task changes captured; subtle load and motion robustness varied",
+      "uncertainty": null,
+      "confounders": [
+        "device processing differences",
+        "task-specific validity"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42515260"
+    },
+    {
+      "citation": "Qin et al.",
+      "date": "2026-10-09",
+      "doi": "10.1016/j.sleh.2026.09.011",
+      "pmid": "42855352",
+      "type": "validation_human",
+      "subject": "human",
+      "n": 41,
+      "control": "concurrent Actiwatch; three processing pipelines",
+      "measurement": "rest-activity metrics ICC absolute agreement",
+      "effect": {
+        "ICC_range": [
+          0.67,
+          0.98
+        ],
+        "Spearman_range": [
+          0.71,
+          0.98
+        ],
+        "mean_valid_days": 10.6
+      },
+      "uncertainty": null,
+      "confounders": [
+        "zero-reference adjustment",
+        "outlier",
+        "not independent physiological truth"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42855352"
+    },
+    {
+      "citation": "Thiessen et al.",
+      "date": "2026-12-01",
+      "doi": "10.2196/88397",
+      "pmid": "43117894",
+      "type": "observational_human",
+      "subject": "human",
+      "n": 32,
+      "control": "within-person exam-period vs earlier/later",
+      "measurement": "HR bpm; PSS-10",
+      "effect": {
+        "HR_bpm": [
+          56.4,
+          58.3
+        ],
+        "PSS": "no significant change"
+      },
+      "uncertainty": {
+        "HR_FDR_p": 0.02
+      },
+      "confounders": [
+        "convenience sample",
+        "exam context not randomized",
+        "subjective vs physiological constructs"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117894"
+    }
+  ],
+  "source_screen": {
+    "candidates": 11,
+    "duplicates": [
+      "McClure et al.",
+      "Tsang et al.",
+      "Anil et al.",
+      "McDermott et al.",
+      "Maaz et al.",
+      "Guo et al.",
+      "Yu & Potts",
+      "Bots et al."
+    ],
+    "unique": 3,
+    "cohort_independence": "distinct reports; historical sample independence not verified"
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(skill,target outcome,nuisance vector)",
+      "u": "voluntary low-intensity attention",
+      "v": "feedback",
+      "w": "context, common arousal, expectancy, sensor exposure",
+      "theta": "physiology parameters",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "observation": "y=H(x)+epsilon; Y=tau+c^T b, Z=(G0+Delta)b+ell",
+      "types": {
+        "b": "R^k normalized nuisance contrast",
+        "c": "R^k target bias loading",
+        "G0": "R^(m x k) nominal reference loading",
+        "Delta": "bounded matrix perturbation",
+        "ell": "bounded exclusion leakage and simultaneous measurement error",
+        "a": "R^m linear contrast weights"
+      }
+    },
+    "assumptions": [
+      "|b_k|<=B_k, |Delta_jk|<=d_jk, |ell_j|<=E_j, simultaneous bounds in the deployment context; independent admissible signs for exact worst-case uniform error",
+      "Calibration perturbations are known inputs to a bench/replay pipeline only; no biological exclusion inferred",
+      "For a fixed linear estimator, no distributional assumption needed"
+    ],
+    "derivation": "tau_hat=Y-a^T Z. Error=(c-G0^T a)^T b-a^T Delta b-a^T ell. Sup absolute error over stated box equals sum B_k |c_k-(G0^T a)_k| + sum |a_j|(E_j+sum d_jk B_k): triangle inequality upper bound; choose each b sign to align residual, then each Delta and ell sign to align remaining errors. If exact noiseless and unbounded b, target identifiable iff c in row(G0), not necessarily rank(G0)=k; otherwise nullspace witness. For bench-only known +/-h input coordinate k, slope error bounded by independent sum of paired leakage/noise bounds /(2h), provided invariant loading and no other state changes. Held-out context drift separate.",
+    "classification": "known linear algebra and robust box norm applied to BKM; analytic proof and executed finite-vertex checks",
+    "falsification": [
+      "Independent held-out perturbation response exceeds prespecified error/transport bounds",
+      "Target contrast depends on a vector in null(G0)",
+      "Repeated blinded labels show arm-dependent pipeline effects; fail certificate rather than retune on confirmation"
+    ],
+    "computation": {
+      "language": "JavaScript",
+      "code": "function experiment(){\n const vals=[-2,-1,0,1,2],sg=[-1,1];let cases=0,checks=0,viol=0,sharp=0;\n // Nominal G = identity; true G=I+D with |D_jk|<=d; |b_k|<=1; |ell_j|<=e.\n // All vertices enumerate the exact worst absolute error for each fixed linear certificate.\n for(const c1 of vals)for(const c2 of vals)for(const a1 of vals)for(const a2 of vals)for(const d of [0,.125,.25])for(const e of [0,.125,.25]){\n  cases++; const R=Math.abs(c1-a1)+Math.abs(c2-a2)+(Math.abs(a1)+Math.abs(a2))*(2*d+e);let max=0;\n  for(const b1 of sg)for(const b2 of sg)for(const s11 of sg)for(const s12 of sg)for(const s21 of sg)for(const s22 of sg)for(const l1 of sg)for(const l2 of sg){\n    const z1=b1+d*(s11*b1+s12*b2)+e*l1,z2=b2+d*(s21*b1+s22*b2)+e*l2;\n    const err=Math.abs(c1*b1+c2*b2-a1*z1-a2*z2);checks++;max=Math.max(max,err);if(err>R+1e-10)viol++;\n  }if(Math.abs(max-R)>1e-10)sharp++;\n }\n const H=12,acq=.55,refresh=.20,maint=.025;\n const radius=(age,drift)=>Math.min(.06+.012*age*drift,.035+.04*age*drift);\n const gain=(t,age,rho,drift)=>.42*rho**t-radius(age,drift)-maint;\n function solve(rho,drift,mode){\n  const memo=new Map();\n  function f(t,age){if(t===H)return {v:0,seq:[]};const key=t+\",\"+age;if(memo.has(key))return memo.get(key);\n   const options=[];const add=(a,g,next)=>{const q=f(t+1,next);options.push({v:g+q.v,seq:[a,...q.seq]})};\n   add(\"H\",0,Math.min(H+1,age+1));\n   if(age<=H && mode!==\"always\")add(\"U\",gain(t,age,rho,drift),age+1);\n   if(mode!==\"once\"||age===H+1)add(\"R\",gain(t,0,rho,drift)-refresh,1);\n   const best=options.reduce((a,b)=>b.v>a.v+1e-12?b:a);memo.set(key,best);return best;\n  }\n  const q=f(0,H+1);return {net:q.v-acq,with_abstain:Math.max(0,q.v-acq),seq:q.seq.join(\"\"),refreshes:q.seq.filter(x=>x===\"R\").length};\n }\n // independent exhaustive action tree; 3^12 upper bound\n function brute(rho,drift,t,age){if(t===H)return 0;let m=brute(rho,drift,t+1,Math.min(H+1,age+1));if(age<=H)m=Math.max(m,gain(t,age,rho,drift)+brute(rho,drift,t+1,age+1));return Math.max(m,gain(t,0,rho,drift)-refresh+brute(rho,drift,t+1,1));}\n let dpChecks=0,dpViol=0;const economics=[];\n for(const rho of [.85,.95,.99])for(const drift of [0,1,3]){const adaptive=solve(rho,drift,\"adaptive\"),always=solve(rho,drift,\"always\"),once=solve(rho,drift,\"once\");dpChecks++;if(Math.abs(adaptive.net-(brute(rho,drift,0,H+1)-acq))>1e-9)dpViol++;economics.push({rho,drift,adaptive,always,once})}\n return {cases,checks,viol,sharp,dpChecks,dpViol,economics,witness:{G:[[1,0]],c:[0,1],bA:[0,-1],bB:[0,1],Z:0,targetA:-1,targetB:1},decision_only:{G:[[1,1]],c:[1,1],rank:1,exact_if_no_error:true}};\n}\nconsole.log(JSON.stringify(experiment()));",
+      "output": {
+        "cases": 5625,
+        "checks": 1440000,
+        "viol": 0,
+        "sharp": 0,
+        "dpChecks": 9,
+        "dpViol": 0,
+        "economics": [
+          {
+            "rho": 0.85,
+            "drift": 0,
+            "adaptive": {
+              "net": 0.9317230800187175,
+              "with_abstain": 0.9317230800187175,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            },
+            "always": {
+              "net": -0.24955000000000016,
+              "with_abstain": 0,
+              "seq": "RRRHHHHHHHHH",
+              "refreshes": 3
+            },
+            "once": {
+              "net": 0.9317230800187175,
+              "with_abstain": 0.9317230800187175,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.85,
+            "drift": 1,
+            "adaptive": {
+              "net": 0.33038415281249955,
+              "with_abstain": 0.33038415281249955,
+              "seq": "RUUUUUUHHHHH",
+              "refreshes": 1
+            },
+            "always": {
+              "net": -0.24955000000000016,
+              "with_abstain": 0,
+              "seq": "RRRHHHHHHHHH",
+              "refreshes": 3
+            },
+            "once": {
+              "net": 0.33038415281249955,
+              "with_abstain": 0.33038415281249955,
+              "seq": "RUUUUUUHHHHH",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.85,
+            "drift": 3,
+            "adaptive": {
+              "net": 0.11798135624999984,
+              "with_abstain": 0.11798135624999984,
+              "seq": "RUURUUHHHHHH",
+              "refreshes": 2
+            },
+            "always": {
+              "net": -0.24955000000000016,
+              "with_abstain": 0,
+              "seq": "RRRHHHHHHHHH",
+              "refreshes": 3
+            },
+            "once": {
+              "net": 0.05738249999999989,
+              "with_abstain": 0.05738249999999989,
+              "seq": "RUUUHHHHHHHH",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.95,
+            "drift": 0,
+            "adaptive": {
+              "net": 2.390975263633848,
+              "with_abstain": 2.390975263633848,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            },
+            "always": {
+              "net": 0.22060971039761612,
+              "with_abstain": 0.22060971039761612,
+              "seq": "RRRRRRRRRRHH",
+              "refreshes": 10
+            },
+            "once": {
+              "net": 2.390975263633848,
+              "with_abstain": 2.390975263633848,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.95,
+            "drift": 1,
+            "adaptive": {
+              "net": 1.5809752636338488,
+              "with_abstain": 1.5809752636338488,
+              "seq": "RUUUUURUUUUU",
+              "refreshes": 2
+            },
+            "always": {
+              "net": 0.22060971039761612,
+              "with_abstain": 0.22060971039761612,
+              "seq": "RRRRRRRRRRHH",
+              "refreshes": 10
+            },
+            "once": {
+              "net": 1.3239752636338484,
+              "with_abstain": 1.3239752636338484,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.95,
+            "drift": 3,
+            "adaptive": {
+              "net": 1.1589752636338484,
+              "with_abstain": 1.1589752636338484,
+              "seq": "RUURUURUURUU",
+              "refreshes": 4
+            },
+            "always": {
+              "net": 0.22060971039761612,
+              "with_abstain": 0.22060971039761612,
+              "seq": "RRRRRRRRRRHH",
+              "refreshes": 10
+            },
+            "once": {
+              "net": 0.45796671281249957,
+              "with_abstain": 0.45796671281249957,
+              "seq": "RUUUUUUHHHHH",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.99,
+            "drift": 0,
+            "adaptive": {
+              "net": 3.30183538792257,
+              "with_abstain": 3.30183538792257,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            },
+            "always": {
+              "net": 1.1018353879225693,
+              "with_abstain": 1.1018353879225693,
+              "seq": "RRRRRRRRRRRR",
+              "refreshes": 12
+            },
+            "once": {
+              "net": 3.30183538792257,
+              "with_abstain": 3.30183538792257,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.99,
+            "drift": 1,
+            "adaptive": {
+              "net": 2.4918353879225696,
+              "with_abstain": 2.4918353879225696,
+              "seq": "RUUUUURUUUUU",
+              "refreshes": 2
+            },
+            "always": {
+              "net": 1.1018353879225693,
+              "with_abstain": 1.1018353879225693,
+              "seq": "RRRRRRRRRRRR",
+              "refreshes": 12
+            },
+            "once": {
+              "net": 2.23483538792257,
+              "with_abstain": 2.23483538792257,
+              "seq": "RUUUUUUUUUUU",
+              "refreshes": 1
+            }
+          },
+          {
+            "rho": 0.99,
+            "drift": 3,
+            "adaptive": {
+              "net": 2.06983538792257,
+              "with_abstain": 2.06983538792257,
+              "seq": "RUURUURUURUU",
+              "refreshes": 4
+            },
+            "always": {
+              "net": 1.1018353879225693,
+              "with_abstain": 1.1018353879225693,
+              "seq": "RRRRRRRRRRRR",
+              "refreshes": 12
+            },
+            "once": {
+              "net": 0.8462756056870817,
+              "with_abstain": 0.8462756056870817,
+              "seq": "RUUUUUUUUHHH",
+              "refreshes": 1
+            }
+          }
+        ],
+        "witness": {
+          "G": [
+            [
+              1,
+              0
+            ]
+          ],
+          "c": [
+            0,
+            1
+          ],
+          "bA": [
+            0,
+            -1
+          ],
+          "bB": [
+            0,
+            1
+          ],
+          "Z": 0,
+          "targetA": -1,
+          "targetB": 1
+        },
+        "decision_only": {
+          "G": [
+            [
+              1,
+              1
+            ]
+          ],
+          "c": [
+            1,
+            1
+          ],
+          "rank": 1,
+          "exact_if_no_error": true
+        }
+      }
+    },
+    "economics": {
+      "model": "12 periods; gain=.42*rho^t-radius(age)-.025; radius=min(.06+.012*age*drift,.035+.04*age*drift); acquisition=.55; refresh=.20; refresh resets age to zero and allows use; hold advances age and time; abstain zero; deterministic synthetic.",
+      "comparison": "exact finite DP vs exhaustive recursion; compare refresh on demand, every use, one initial calibration; no forced use"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.67-ORTHOGON",
+    "status": "design_candidate",
+    "superiority_established": false,
+    "prototype": "ATARAXIA-12 unchanged; no deletion approved",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce thought engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience",
+      "SILENT": "awareness without thought suppression",
+      "TRANSFER": "daily life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "record separate endpoint and calibration lineage; replay orthogonal synthetic inputs and blinded labels",
+      "SELECTOR": "choose decision-direction certificate, compare optional calibration reuse/refresh costs",
+      "OPERATOR": "low-intensity natural breathing only, no physiological forcing",
+      "LEARNER": "estimate bounded context-specific drift and retention using held-out groups",
+      "GUARD": "mandatory independent safety; HOLD for unsupported decision directions or invalid calibration"
+    },
+    "design": {
+      "arms": "LOCK-heavy vs SCAN-heavy vs time/expectancy-matched active control, crossed with randomized extra interim measurement; same low-intensity duration; blinded endpoint assessor",
+      "timing": "independent first-terminal cohorts immediately, day 7, day 28 without interim feedback; daily-life task transfer and context holdout; independently reproduce at another site",
+      "outcomes": [
+        "attention: accuracy/RT",
+        "return from mind wandering: probe-based return latency",
+        "acceptance: prespecified questionnaire",
+        "emotion regulation: task and self-report separate",
+        "interoceptive accuracy: validated performance task; not self-report",
+        "positive affect: separate validated rating",
+        "cognitive cost: workload and minutes",
+        "safety: adverse events, distress, functional impact, dropout"
+      ],
+      "controls": [
+        "expectancy measured before intervention",
+        "shared arousal and measurement reactivity modeled separately",
+        "bench replay cannot calibrate latent biological nuisance",
+        "randomize order only in separate exploratory sample; lock confirmatory sequence, duration and margins",
+        "ablation only after simultaneous noninferiority and safety confirmation; no current efficacy claim"
+      ]
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "v",
+      "skill",
+      "target",
+      "context",
+      "nuisance",
+      "reference",
+      "bench_input",
+      "software_bias",
+      "decision",
+      "safety"
+    ],
+    "edges": [
+      {
+        "from": "context",
+        "to": "nuisance",
+        "sign": "unknown",
+        "type": "hypothesis",
+        "condition": "context-specific",
+        "evidence": []
+      },
+      {
+        "from": "nuisance",
+        "to": "reference",
+        "sign": "loading-dependent",
+        "type": "model",
+        "condition": "bounded Delta",
+        "evidence": []
+      },
+      {
+        "from": "bench_input",
+        "to": "reference",
+        "sign": "known by design",
+        "type": "hypothesis",
+        "condition": "software/bench only",
+        "evidence": []
+      },
+      {
+        "from": "software_bias",
+        "to": "reference",
+        "sign": "unknown",
+        "type": "hypothesis",
+        "condition": "blinded replay",
+        "evidence": []
+      },
+      {
+        "from": "v",
+        "to": "skill",
+        "sign": "mixed",
+        "type": "empirical_candidate",
+        "condition": "task-specific neurofeedback; not proof of retention",
+        "evidence": [
+          "10.1016/j.pnpbp.2026.111918",
+          "10.1111/ejn.70681",
+          "10.1016/j.neuroimage.2026.122269",
+          "10.1162/imag.a.1258"
+        ]
+      },
+      {
+        "from": "reference",
+        "to": "decision",
+        "sign": "conditional",
+        "type": "analytic",
+        "condition": "verified certificate",
+        "evidence": []
+      },
+      {
+        "from": "safety",
+        "to": "decision",
+        "sign": "gate",
+        "type": "design",
+        "condition": "independent safety mandatory",
+        "evidence": []
+      }
+    ]
+  },
+  "negative_null": [
+    "Full nuisance rank is not necessary for a particular decision, but a nullspace component along c makes exact recovery impossible without additional constraints.",
+    "Bench calibration does not prove biological transport or exclusion. No human control claim."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Require certificate for each decision direction, not full latent state reconstruction; use independent context validation and calibration-age log.",
+    "ATARAXIA_to_BKM": "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?"
+  },
+  "red_team": [
+    "Bench injection validates the measurement pipeline, not biological loading or causal exclusion; biological transport bounds require independent justification. No intentional physiological perturbation is proposed.",
+    "The exact worst-case linear-estimator bound holds for symmetric coordinate boxes and independent admissible signs of loading errors and leakage; correlated constraints can tighten it. It is not an exact conditional interval or proof that all optimal estimators are linear.",
+    "Known perturbations of latent biological nuisance are generally unavailable; finite held-out contexts cannot prove universal bounds; state-dependent loading and measurement reactivity can invalidate superposition.",
+    "All economics, drift and retention coefficients, utility units and deterministic successful refreshes are synthetic; HOLD is permitted only for optional research, never necessary care.",
+    "No new human experiment or raw data reanalysis; historical cohort overlap not verified; no new selective, bidirectional, persistent physiological control or clinical superiority established."
+  ],
+  "safety": "No risky self-experiment, no drug/temperature/oxygen/cardiac or neurochemical manipulation; stop for discomfort and seek professional assessment as needed; clinical care unaffected.",
+  "next_frontier": "Ξ-JOINT-CALIBRATION-TRANSPORT",
+  "open_questions": [
+    "Can independently held-out context trajectories establish joint (rather than rectangular) bounds on loading drift and exclusion leakage, with a decision-direction-specific calibration design that cannot be mimicked by operator-induced changes in the nuisance itself?"
+  ]
+}
