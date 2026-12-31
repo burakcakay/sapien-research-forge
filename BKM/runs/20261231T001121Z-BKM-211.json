@@ -1,0 +1,514 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-211",
+  "scheduled_slot": "2026-12-31T00:11:21Z",
+  "trigger_utc": "2026-12-31T00:07:33Z",
+  "parent": "BKM/runs/20261230T231121Z-BKM-210.json",
+  "parent_commit": "05165d598c8b72c956d543aaad73a775fe234258",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Bound shared arm-specific bias with imperfect negative-control exclusion and bounded positive loading; compute minimum calibration economics.",
+  "sources": [
+    {
+      "citation": "Nevo & Raz",
+      "date": "2026-11-02",
+      "doi": "10.1093/aje/kwag282",
+      "pmid": "42970832",
+      "type": "analytic_simulation",
+      "subject": "synthetic",
+      "n": null,
+      "control": "varied causal structures",
+      "measurement": "NCE coefficient and statistical power",
+      "effect": "Bias may increase while detection power falls; sign reversal possible",
+      "uncertainty": null,
+      "confounders": [
+        "shared causes with different pathways",
+        "model assumptions"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42970832/"
+    },
+    {
+      "citation": "Maeda et al.",
+      "date": "2026-07-15",
+      "doi": "10.1038/s41598-026-62472-9",
+      "pmid": "42457992",
+      "type": "controlled_human",
+      "subject": "human",
+      "n": 130,
+      "control": "mindfulness and active control",
+      "measurement": "psychological outcomes; cortisol; BP; subjective stress; nested lab n=50",
+      "effect": "No significant group differences on average stress responsiveness or primary subjective outcomes; exploratory signal for mindfulness",
+      "uncertainty": null,
+      "confounders": [
+        "nested subset",
+        "multiple exploratory tests",
+        "no equivalence claim"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42457992/"
+    },
+    {
+      "citation": "Wagle et al.",
+      "date": "2026-12-17",
+      "doi": "10.1037/tra0002348",
+      "pmid": "43203243",
+      "type": "secondary_analysis_randomized_trial",
+      "subject": "human",
+      "n": 37,
+      "control": "stress management education n=17 vs MBI n=20",
+      "measurement": "morning salivary cortisol AUC; OCS",
+      "effect": "Neither group significant cortisol AUC change; only active control significant within-group OCS reduction (d=-1.21)",
+      "uncertainty": {
+        "OCS_p": "<0.05 within active control",
+        "MBI_correlations_p": 0.06
+      },
+      "confounders": [
+        "small sample",
+        "subclinical OCS",
+        "within-group significance not between-group difference",
+        "parent NCT02816502 may overlap"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203243/"
+    },
+    {
+      "citation": "Johnson et al.",
+      "date": "2026-09-03",
+      "doi": "10.1037/hea0001636",
+      "pmid": "42691284",
+      "type": "systematic_review_meta_analysis",
+      "subject": "human",
+      "n": 2059,
+      "control": "active and inactive controls",
+      "measurement": "cortisol standardized Hedges g; 39 studies",
+      "effect": {
+        "between_group_g": -0.38,
+        "active_control_g": -0.29
+      },
+      "uncertainty": {
+        "between_group_CI95": [
+          -0.56,
+          -0.21
+        ],
+        "active_control_CI95": [
+          -0.54,
+          -0.04
+        ]
+      },
+      "confounders": [
+        "unexplained heterogeneity",
+        "overlap with historical primary trials"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42691284/"
+    }
+  ],
+  "source_screen": {
+    "candidates": 8,
+    "duplicates": [
+      "Bots et al.",
+      "Sanderson et al.",
+      "Hwang et al.",
+      "Zhou et al."
+    ],
+    "unique": 4,
+    "cohort_independence": "not verified across corpus; secondary and review flagged"
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(skill, target outcome, common nuisance)",
+      "u": "voluntary low-intensity attention",
+      "v": "external feedback",
+      "w": "context, arousal, expectation, measurement exposure",
+      "theta": "physiology parameters; target contrast denoted tau",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "observation": "y=H(x)+epsilon; contrasts Y=tau+b, Z=g*b+ell",
+      "typed_variables": {
+        "Y": "target contrast (normalized units)",
+        "Z": "negative control contrast (normalized units)",
+        "b": "shared differential bias",
+        "g": "positive loading (dimensionless)",
+        "ell": "exclusion leakage (normalized units)"
+      }
+    },
+    "assumptions": [
+      "Y in [Ylo,Yhi], Z in [Zlo,Zhi], g in [a,c] with 0<a<=c, abs(ell)<=E; rectangular feasible set, independently justified bounds.",
+      "No assumed statistical independence of sensors; if random uncertainty exists use simultaneous coverage.",
+      "For exposure interaction apply to each contrast separately with simultaneous calibration; no cross-context guarantee without independent bounds."
+    ],
+    "derivation": "b=(Z-ell)/g; continuous image of connected rectangle is interval; extrema at four corners of [Zlo-E,Zhi+E] x [a,c]. tau interval=[Ylo-bmax,Yhi-bmin]. Sharp under rectangular independent parameter constraints; intersection of intervals for multiple proxies sharing same scalar b is sharp if their nuisance constraints vary independently. If g may be zero, null Z permits arbitrary b (if leakage permits).",
+    "classification": "known interval arithmetic applied to BKM; analytic derivation and executed finite-grid test; not novel foundational theorem",
+    "falsification": "Blinded independently known-input reference checks in held-out contexts; out-of-envelope values invalidate assumed g/E or shared-bias model. An empty intersection is model rejection, not a reason to force a certificate.",
+    "code": "function solve(){\nfunction interval(lo,hi,glo,ghi,leak){const v=[(lo-leak)/glo,(lo-leak)/ghi,(hi+leak)/glo,(hi+leak)/ghi];return [Math.min(...v),Math.max(...v)]}\nlet cases=0,checks=0,viol=0,sharp=0,naiveFalse=0;\nfor(let l=-4;l<=4;l++)for(let h=l;h<=4;h++)for(let a=1;a<=4;a++)for(let b=a;b<=5;b++)for(let e=0;e<=3;e++){\n const I=interval(l,h,a,b,e);cases++;let mn=Infinity,mx=-Infinity;\n for(let i=0;i<=4;i++)for(let j=0;j<=4;j++)for(let k=0;k<=4;k++){const z=l+(h-l)*i/4,g=a+(b-a)*j/4,ell=-e+2*e*k/4;const x=(z-ell)/g;checks++;if(x<I[0]-1e-10||x>I[1]+1e-10)viol++;mn=Math.min(mn,x);mx=Math.max(mx,x)}\n if(Math.abs(mn-I[0])>1e-10||Math.abs(mx-I[1])>1e-10)sharp++;\n if(l===0&&h===0&&I[1]>0)naiveFalse++;\n}\nconst y=.4,z=.12;const witness={y,z:0,models:[{theta:.4,b:0,g:1,ell:0},{theta:-.2,b:.6,g:1,ell:-.6}],weakGain:{theta:-.2,b:.6,g:0,ell:0}};\nconst scenarios=[];\nfor(const rho of [.95,.85])for(const e of [.01,.03,.08,.15]){let best={net:0,n:0,decision:\"abstain\"},bestInvest={net:-Infinity};let first=null;\n for(let n=1;n<=200;n++){const r=.12/Math.sqrt(n),I=interval(z-r,z+r,.8,1.2,e),L=y-r-I[1],cost=.3+.02*n;let net=-.8-cost;for(let t=0;t<12;t++)net+=L*rho**t-.02;\n if(net>bestInvest.net)bestInvest={n,net,L,cost,decision:\"acquire\",biasInterval:I};if(net>best.net)best=bestInvest;if(net>=0&&first===null)first=n}\n scenarios.push({retention:rho,leak:e,best,bestInvest,first})\n}\nreturn {cases,checks,viol,sharp,naiveFalse,witness,scenarios,example: {yInterval:[.38,.42],zInterval:[.10,.14],gain:[.8,1.2],leak:.03,biasInterval:interval(.10,.14,.8,1.2,.03),thetaInterval:[.38-interval(.10,.14,.8,1.2,.03)[1],.42-interval(.10,.14,.8,1.2,.03)[0]]}}\n}",
+    "output": {
+      "cases": 2520,
+      "checks": 315000,
+      "viol": 0,
+      "sharp": 0,
+      "naiveFalse": 42,
+      "witness": {
+        "y": 0.4,
+        "z": 0,
+        "models": [
+          {
+            "theta": 0.4,
+            "b": 0,
+            "g": 1,
+            "ell": 0
+          },
+          {
+            "theta": -0.2,
+            "b": 0.6,
+            "g": 1,
+            "ell": -0.6
+          }
+        ],
+        "weakGain": {
+          "theta": -0.2,
+          "b": 0.6,
+          "g": 0,
+          "ell": 0
+        }
+      },
+      "scenarios": [
+        {
+          "retention": 0.95,
+          "leak": 0.01,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.09722429805296597,
+            "L": 0.17,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.06666666666666667,
+              0.19999999999999998
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.03,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.3270442542216472,
+            "L": 0.14500000000000002,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.05,
+              0.22499999999999998
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.08,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -0.9015941446433509,
+            "L": 0.08250000000000002,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              0.00833333333333333,
+              0.2875
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.95,
+          "leak": 0.15,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 16,
+            "net": -1.7059639912337359,
+            "L": -0.004999999999999949,
+            "cost": 0.62,
+            "decision": "acquire",
+            "biasInterval": [
+              -0.075,
+              0.37499999999999994
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.01,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -0.6674056961636313,
+            "L": 0.15609193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.0615155322088903,
+              0.20772670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.03,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -0.8103654033076028,
+            "L": 0.13109193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.04484886554222363,
+              0.23272670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.08,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -1.1677646711675314,
+            "L": 0.06859193696400384,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              0.00318219887555696,
+              0.29522670168666454
+            ]
+          },
+          "first": null
+        },
+        {
+          "retention": 0.85,
+          "leak": 0.15,
+          "best": {
+            "net": 0,
+            "n": 0,
+            "decision": "abstain"
+          },
+          "bestInvest": {
+            "n": 11,
+            "net": -1.66812364617143,
+            "L": -0.018908063035996125,
+            "cost": 0.52,
+            "decision": "acquire",
+            "biasInterval": [
+              -0.08272670168666454,
+              0.3827267016866645
+            ]
+          },
+          "first": null
+        }
+      ],
+      "example": {
+        "yInterval": [
+          0.38,
+          0.42
+        ],
+        "zInterval": [
+          0.1,
+          0.14
+        ],
+        "gain": [
+          0.8,
+          1.2
+        ],
+        "leak": 0.03,
+        "biasInterval": [
+          0.05833333333333334,
+          0.2125
+        ],
+        "thetaInterval": [
+          0.1675,
+          0.36166666666666664
+        ]
+      }
+    },
+    "economics": {
+      "assumptions": "12 uses, y=.4,z=.12, radii .12/sqrt(n) for both, gain [.8,1.2], one-time acquisition .8, calibration .3+.02*n, maintenance .02/use, retention .95/.85; all utility units synthetic; abstention zero; safety gate external",
+      "objective": "maximize over integer n 1..200 and abstention: sum_t L(n)*rho^t -12*.02-.8-.3-.02*n",
+      "minimum_architecture": "one target channel plus one independently justified negative control if informative, otherwise hold; no unnecessary research measurements"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.66-EXCLUSIO",
+    "status": "design candidate not clinical",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "track calibration lineage, exclude shared artifacts and record direct leakage bounds",
+      "LEARNER": "separate immediate state, retention, proxy bias, and context",
+      "SELECTOR": "allocate optional research calibration only if decision-relevant",
+      "OPERATOR": "use previously safe protocol only",
+      "GUARD": "hold unsupported inference, mandatory safety observation, stop on distress"
+    },
+    "prototype": "ATARAXIA-12 unchanged",
+    "experiment": {
+      "design": "Randomized parallel LOCK-heavy, SCAN-heavy and matched neutral audio active control; crossed with optional masked reference exposure. Independent terminal cohorts immediate, day 7, day 28 without performance feedback; separate blinded analysis and external replication. Pre-register order/dose ablation as future factorial comparison; do not modify all components now.",
+      "negative_control": "Bench replay of identical prerecorded signal through blinded pipeline with randomized sham arm labels identifies processing label artifact only; it does not identify biological shared arousal. Human candidate proxy must pass independent exclusion/leakage validation; no endpoint assumed inert.",
+      "outcomes": [
+        "attention",
+        "return from mind wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy",
+        "positive affect",
+        "cognitive cost",
+        "safety"
+      ],
+      "controls": [
+        "matched time and expectancy assessment",
+        "natural breathing; respiration and shared arousal measured as covariates without claiming mediation",
+        "mask assessors and prespecify missingness handling",
+        "separate adverse events and independent replication",
+        "measure daily-life transfer without cueing target at terminal probe"
+      ],
+      "hypothesis": "A validated negative control narrows the target contrast enough to change route decision at lower total cost; reject if leakage/load unsupported or cost exceeds incremental value.",
+      "sample_size": null,
+      "superiority_established": false
+    }
+  },
+  "mechanism_graph": {
+    "nodes": [
+      "u",
+      "skill",
+      "target_outcome",
+      "shared_bias",
+      "Y",
+      "Z",
+      "leakage",
+      "calibration",
+      "decision_uncertainty",
+      "cost"
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "skill",
+        "sign": "?",
+        "class": "hypothesis",
+        "condition": "operator/context specific",
+        "evidence": []
+      },
+      {
+        "from": "skill",
+        "to": "target_outcome",
+        "sign": "?",
+        "class": "hypothesis",
+        "condition": "feedback-free transfer unverified",
+        "evidence": []
+      },
+      {
+        "from": "shared_bias",
+        "to": "Y",
+        "sign": "+",
+        "class": "model_assumption",
+        "condition": "additive normalized contrast",
+        "evidence": []
+      },
+      {
+        "from": "shared_bias",
+        "to": "Z",
+        "sign": "+",
+        "class": "model_assumption",
+        "condition": "g>=a>0 independently established",
+        "evidence": []
+      },
+      {
+        "from": "leakage",
+        "to": "Z",
+        "sign": "±",
+        "class": "model_assumption",
+        "condition": "abs(ell)<=E",
+        "evidence": []
+      },
+      {
+        "from": "calibration",
+        "to": "decision_uncertainty",
+        "sign": "-",
+        "class": "conditional_inference",
+        "condition": "valid simultaneous envelope",
+        "evidence": [
+          "10.1093/aje/kwag282"
+        ]
+      },
+      {
+        "from": "calibration",
+        "to": "cost",
+        "sign": "+",
+        "class": "model_assumption",
+        "condition": "optional resource units",
+        "evidence": []
+      }
+    ]
+  },
+  "negative_null": [
+    "Null negative control can coexist with large bias if leakage cancels loading or loading vanishes.",
+    "More measurements do not solve unbounded leakage or omitted nuisance direction.",
+    "Clinical nulls are not equivalence; favorable cortisol meta-analysis is not selective control."
+  ],
+  "transfer": {
+    "BKM_to_ATARAXIA": "Add explicit exclusion-and-loading validation gate; bench negative control tests software only.",
+    "ATARAXIA_to_BKM": "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?"
+  },
+  "red_team": [
+    "Negative-control exclusion and positive loading lower bound require independent domain evidence; null proxy is not evidence of zero bias.",
+    "Scalar common bias is restrictive; multiple nuisance directions may lie in the null space; shared calibration lineage is not independent.",
+    "Confidence intervals must be simultaneous and validated in target context; numerical grid is not empirical coverage. Cost radii are deterministic planning assumptions.",
+    "Retention is a synthetic decay of a lower-bound benefit; no empirical estimate. No selective/bidirectional physiological control, feedback-free durability or clinical superiority demonstrated.",
+    "No raw human data; prior corpus cohort overlap not fully checked; Wagle is secondary analysis, Johnson review, not independent trial replications.",
+    "No risky self-experiment; mandatory safety surveillance never optimized away."
+  ],
+  "safety": "Literature/math/synthetic design only, low-intensity natural breathing, no risky manipulation; stop if distress, seek appropriate professional oversight; not clinical treatment.",
+  "next_frontier": "Ξ-ANCHOR-LEAKAGE-TRANSPORT",
+  "open_questions": [
+    "Can held-out contexts and orthogonal calibrated perturbations bound negative-control leakage and the transport of bias loading jointly, without changing the skill, and can a reuse/refresh policy amortize independent calibration?"
+  ]
+}
