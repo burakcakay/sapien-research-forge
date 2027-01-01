@@ -1,0 +1,397 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-228",
+  "scheduled_slot": "20270101T091100Z",
+  "parent": "BKM-227",
+  "parent_commit": "eb1070122a5906857bb2f8a1d00b89ef994e5215",
+  "status": "research_draft_not_peer_reviewed",
+  "delta": "Prespecified finite-grid bias-aware pooling with simultaneous conditional error certificate, independent positive mass gate and explicit cost break-even",
+  "sources": [
+    {
+      "citation": "Murad et al.",
+      "date": "2023-07-17",
+      "doi": "10.1503/cmaj.221802",
+      "pmid": "37460126",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37460126/",
+      "type": "meta_epidemiology",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": "6909 study tables; 552 meta-analyses, 92 reviews",
+      "control": "lowest prevalence quartile",
+      "effect": "OR true-positive 1.47 (95% CI 1.37–1.58); true-negative 0.47 (0.44–0.51), highest vs lowest quartile",
+      "measurement": "OR, 95% CI",
+      "uncertainty": "95% CIs reported in effect",
+      "confounder": "case mix, reference misclassification, observational ecological associations; potential overlap",
+      "access": "methods/results",
+      "role": "context shift",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Haine et al.",
+      "date": "2024-07-01",
+      "doi": "10.1093/biostatistics/kxad024",
+      "pmid": "37697901",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37697901/",
+      "type": "methods_simulation_and_human_secondary_application",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": null,
+      "control": "competing borrowing estimators",
+      "effect": "Improved efficiency in concordant simulated scenarios; reduced bias with discordance; influenza trial/external observational example",
+      "measurement": "simulation bias/precision; numerical effects not extracted",
+      "uncertainty": null,
+      "confounder": "model assumptions, unmeasured confounding, published correction PMID 39186534 not evaluated",
+      "access": "abstract",
+      "role": "conditional borrowing",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Control arm augmentation and hierarchical modeling in time-to-event trials",
+      "date": "2025-12-31",
+      "doi": "10.1093/biostatistics/kxaf021",
+      "pmid": "40795860",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40795860/",
+      "type": "methods_simulation_and_human_secondary_application",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": null,
+      "control": "power and commensurate priors; competing borrowing approaches",
+      "effect": "Nonexchangeable external data can inflate false positive rates; colorectal cancer example",
+      "measurement": "type I error; numerical estimates not extracted",
+      "uncertainty": null,
+      "confounder": "censoring, exchangeability, model dependence",
+      "access": "abstract",
+      "role": "counterevidence",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Urru et al.",
+      "date": "2025-01",
+      "doi": "10.1007/s43441-024-00723-5",
+      "pmid": "39572512",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39572512/",
+      "type": "comparative_simulation",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": null,
+      "control": "no borrowing, full pooling, static/dynamic borrowing",
+      "effect": "Dynamic borrowing had lower type I error inflation than pooling in evaluated scenarios",
+      "measurement": "type I error, power; numerical estimates not extracted",
+      "uncertainty": null,
+      "confounder": "simulation assumptions; no universal guarantee",
+      "access": "abstract",
+      "role": "method",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Leeflang et al.",
+      "date": "2013-08-06",
+      "doi": "10.1503/cmaj.121286",
+      "pmid": "23798453",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23798453/",
+      "type": "meta_epidemiology",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": "416 studies, 23 meta-analyses",
+      "control": "prevalence within reviews",
+      "effect": "0–40 percentage-point variation; significant sensitivity or specificity association in 8/23 reviews; no systematic pooled sensitivity direction",
+      "measurement": "percentage points; significance p<.05",
+      "uncertainty": null,
+      "confounder": "case mix, possible overlap with Murad corpus",
+      "access": "abstract",
+      "role": "counterevidence_to_universal_direction",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Goehring et al.",
+      "date": "2004-01-15",
+      "doi": "10.1002/sim.1591",
+      "pmid": "14695644",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14695644/",
+      "type": "methods_literature_examples",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": "15 examples; 3 detailed",
+      "control": "subgroup vs pooled likelihood ratios",
+      "effect": "Two examples spectrum bias; one exercise ECG example no spectrum bias",
+      "measurement": "likelihood ratio; values not extracted",
+      "uncertainty": null,
+      "confounder": "literature example selection, imperfect labels",
+      "access": "abstract",
+      "role": "counterevidence_to_inevitable_shift",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Biesheuvel et al.",
+      "date": "2007-10",
+      "doi": "10.1373/clinchem.2007.087403",
+      "pmid": "17885138",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17885138/",
+      "type": "methodological_review",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": null,
+      "control": "imperfect reference across subgroups",
+      "effect": "Differing prevalence and reference error can produce apparent subgroup accuracy variation",
+      "measurement": "sensitivity/specificity; numerical estimates not extracted",
+      "uncertainty": null,
+      "confounder": "reference misclassification; guidance not empirical effect",
+      "access": "abstract",
+      "role": "reference_validity",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Huang et al.",
+      "date": "2025-06",
+      "doi": "10.1002/sim.70129",
+      "pmid": "40468849",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40468849/",
+      "type": "statistical_methods",
+      "species": "human_relevant_or_simulation",
+      "n": null,
+      "study_count": null,
+      "control": "existing prior approaches",
+      "effect": "Elastic commensurate prior proposed for similarity-dependent borrowing",
+      "measurement": "numerical effect not extracted",
+      "uncertainty": null,
+      "confounder": "prior/model dependence; no physiological validation",
+      "access": "abstract",
+      "role": "method",
+      "historical_cohort_independence": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.1016/j.jclinepi.2022.01.022",
+      "pmid": "35124189",
+      "citation": "Kohn"
+    }
+  ],
+  "BKM": {
+    "type": "mathematical_derivation_known_Hoeffding_and_union_bound_application",
+    "state": "dx/dt=F(x,u,v,w;theta)+G(x)q(t); y=H(x)+epsilon",
+    "variables": {
+      "u": "voluntary behavior",
+      "v": "feedback",
+      "w": "disturbance",
+      "q": "measurement exposure",
+      "H": "pre-probe history",
+      "E": "prespecified invalid measurement/control event, not diagnosis",
+      "M": "binary miss including unclassified where appropriate",
+      "p": "P(E=1,H=h)",
+      "mu": "P(M=1|E=1,H=h)",
+      "b": "independent upper bound on absolute conditional target-source difference",
+      "lambda": "predeclared pooling weight",
+      "n": "independent representative target positives",
+      "m": "independent representative source positives"
+    },
+    "assumptions": [
+      "Bounded conditional discrepancy b must be independently certified, not estimated from same outcomes used to select weights. It cannot be inferred from proxy agreement or similarity of prevalence.",
+      "Conditional known-positive samples must be representative within pre-probe history/event; count independent participants not windows; selecting only readable sensor recordings invalidates target.",
+      "Positive mass p requires separate random representative cohort with reference validity and missingness bounds; enrichment does not estimate p or establish transport.",
+      "Hoeffding union bound is conservative and assumes independent bounded observations. Enumeration is synthetic Bernoulli, not physiological evidence."
+    ],
+    "derivation": [
+      "For fixed lambda, weighted mean Z=(1-lambda)*target_mean+lambda*source_mean; E[Z] differs from target mu by at most lambda*b.",
+      "Hoeffding: P(mu>Z+lambda*b+sqrt(log(K/alpha)/2*((1-lambda)^2/n+lambda^2/m)))<=alpha/K. Union bound over predeclared finite weight set permits selecting smallest upper bound on same validation data; b certificate must be separate and its failure probability added.",
+      "Apply separately to joint sentinel/reference miss M and false escalation among negatives; allocate alpha across histories, endpoints, discrepancy and positive mass certificates. No independence between endpoint events is needed for union bound.",
+      "For random representative first-probe sample of N, positive mass lower bound max(0,p_hat-sqrt(log(1/alpha_p)/(2N))) under iid valid complete labels. Missing truth may be coded nonpositive for conservative mass lower bound, but not for conditional miss. Require positive lower mass and separately bounded label error.",
+      "If no conditional exchangeability bound, b=1; borrowing cannot be certified merely by abundance. For cost planning solve (1-lambda)^2/n <= (R-lambda*b)^2/L-lambda^2/m for R>lambda*b and positive RHS."
+    ],
+    "falsification": "Independent held-out first-probe target positives violate prespecified discrepancy envelope or fail coverage/reproducibility; reject certificate, do not replace with pooled estimate.",
+    "negative": "Unrestricted pooling can severely under-cover even with large source set; positive-case sampling does not solve target positive mass or reference validity."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.83-RARE-HISTORY-POOLING",
+    "status": "design_candidate",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "Pre-probe history and missing/reference labels, separate positive mass",
+      "SELECTOR": "Finite grid robust pooling or abstain/direct reference; no cost override of safety",
+      "OPERATOR": "Randomized first-probe independent cohorts; natural breathing, low intensity",
+      "LEARNER": "Independent discrepancy calibration, held-out conditional validation",
+      "GUARD": "Independent adverse-event surveillance; stop on distress; unknown labels block certificate"
+    },
+    "design": "Preregister active-control matched duration/expectancy; compare ATARAXIA-12 vs SCAN deletion and active neutral task with separate randomized first-probe/no interim feedback cohorts at delayed assessment. Prespecify histories and weights; randomize verification regardless of sensor output, separate training, discrepancy and validation participants. Compare pooled vs unpooled bounds and costs; measure shared arousal, expectancy, missingness and reference dose; independently replicate. No safety surveillance withheld.",
+    "endpoints": {
+      "attention": "accuracy/reaction time",
+      "return_from_mindwandering": "latency and return rate",
+      "acceptance": "validated self-report separately",
+      "emotion_regulation": "task/self-report separately",
+      "interoceptive_accuracy": "validated task with confidence calibration, not HRV proxy",
+      "positive_affect": "scale",
+      "cognitive_cost": "time, subjective burden, task interference",
+      "safety": "adverse events and discontinuation",
+      "retention": "delayed first probe without training feedback",
+      "transfer": "independent daily-life context"
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "type": "signed_directed_typed_graph",
+    "nodes": [
+      "conditional_shift",
+      "pool_weight",
+      "sampling_variance",
+      "bias_bound",
+      "certificate_width",
+      "validation_cost",
+      "reference_error",
+      "apparent_subgroup_difference",
+      "positive_mass",
+      "screening_cost"
+    ],
+    "edges": [
+      {
+        "from": "conditional_shift",
+        "to": "bias_bound",
+        "sign": "+",
+        "evidence": "analytic assumption; Murad/Leeflang and borrowing methods indirect",
+        "condition": "fixed target history"
+      },
+      {
+        "from": "pool_weight",
+        "to": "bias_bound",
+        "sign": "+",
+        "evidence": "analytic",
+        "condition": "b>0"
+      },
+      {
+        "from": "pool_weight",
+        "to": "sampling_variance",
+        "sign": "context_dependent",
+        "evidence": "analytic",
+        "condition": "depends on n,m,lambda"
+      },
+      {
+        "from": "bias_bound",
+        "to": "certificate_width",
+        "sign": "+",
+        "evidence": "analytic",
+        "condition": "fixed weight"
+      },
+      {
+        "from": "reference_error",
+        "to": "apparent_subgroup_difference",
+        "sign": "context_dependent",
+        "evidence": "10.1373/clinchem.2007.087403",
+        "condition": "imperfect reference and different prevalence"
+      },
+      {
+        "from": "positive_mass",
+        "to": "screening_cost",
+        "sign": "-",
+        "evidence": "geometric expectation",
+        "condition": "iid random representative sampling and known valid label"
+      }
+    ]
+  },
+  "execution": {
+    "type": "executed_JavaScript_exact_binomial_probability_enumeration_and_grid_cost_planning",
+    "code": "function bin(n,p){let a=[1];for(let i=0;i<n;i++){let z=Array(a.length+1).fill(0);for(let k=0;k<a.length;k++){z[k]+=a[k]*(1-p);z[k+1]+=a[k]*p}a=z}return a}; for p,q in {0,.05,...,1}: n=10,m=20,b=abs(p-q); enumerate a=0..n,d=0..m, probability bin(n,p)[a]*bin(m,q)[d]; U=min(1,min_w ((1-w)*a/n+w*d/m+w*b+sqrt(log(11/.05)/2*((1-w)^2/n+w^2/m)))); accumulate probability U<p. naive U=(a+d)/(n+m)+sqrt(log(1/.05)/(2*(n+m))). Cost formula in derivation, n=ceil((1-w)^2/((R-w*b)^2/L-w^2/m)), clamp n>=1; choose least feasible n.",
+    "output": {
+      "checks": 101871,
+      "parameter_pairs": 441,
+      "violations": 0,
+      "max_exact_undercoverage": 0.0013169778315980925,
+      "naiveMax": 1.0000000000000002,
+      "naiveWitness": {
+        "p": 0.7,
+        "q": 0,
+        "naive": 1.0000000000000002
+      },
+      "alpha": 0.05,
+      "weights": [
+        0,
+        0.1,
+        0.2,
+        0.3,
+        0.4,
+        0.5,
+        0.6,
+        0.7,
+        0.8,
+        0.9,
+        1
+      ],
+      "R": 0.08,
+      "m": 1000,
+      "direct": 422,
+      "cert": 100,
+      "plans": [
+        {
+          "b": 0,
+          "n": 1,
+          "w": 1,
+          "radius": 0.051930855694627076,
+          "break_even_period": 1,
+          "one_period_cost": 101
+        },
+        {
+          "b": 0.02,
+          "n": 1,
+          "w": 1,
+          "radius": 0.07193085569462708,
+          "break_even_period": 1,
+          "one_period_cost": 101
+        },
+        {
+          "b": 0.04,
+          "n": 176,
+          "w": 0.7,
+          "radius": 0.07996625103375497,
+          "break_even_period": 1,
+          "one_period_cost": 276
+        },
+        {
+          "b": 0.08,
+          "n": 422,
+          "w": 0,
+          "radius": 0.07994094048028498,
+          "break_even_period": null,
+          "one_period_cost": 422
+        },
+        {
+          "b": 0.15,
+          "n": 422,
+          "w": 0,
+          "radius": 0.07994094048028498,
+          "break_even_period": null,
+          "one_period_cost": 422
+        }
+      ],
+      "rare": {
+        "p": 0.01,
+        "n_for_95pct_one_positive": 299,
+        "prob_zero_at_100": 0.3660323412732292
+      }
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Simultaneous bias-aware pooling with direct fallback; isolate rare history positive mass and negative-case false escalation.",
+    "ATARAXIA_to_BKM": "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?"
+  },
+  "red_team": [
+    "Bounded conditional discrepancy b must be independently certified, not estimated from same outcomes used to select weights. It cannot be inferred from proxy agreement or similarity of prevalence.",
+    "Conditional known-positive samples must be representative within pre-probe history/event; count independent participants not windows; selecting only readable sensor recordings invalidates target.",
+    "Positive mass p requires separate random representative cohort with reference validity and missingness bounds; enrichment does not estimate p or establish transport.",
+    "Hoeffding union bound is conservative and assumes independent bounded observations. Enumeration is synthetic Bernoulli, not physiological evidence.",
+    "Economic example treats source data as sunk and certification as one-time synthetic 100 units; screening, maintenance, independent safety, reference error and actual certification may erase savings. No superiority or biological access claim.",
+    "Sources are methods or secondary evidence; three new independent primary human studies not achieved; cohort overlap unknown, Murad cites Leeflang."
+  ],
+  "negative_null": "No new empirical physiology, selective control, bidirectionality, persistence or clinical efficacy. Three independent primary human studies target not met; reference residual and sampling validity unresolved.",
+  "next_frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
+  "open_questions": [
+    "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?"
+  ],
+  "safety": "Literature and simulation only; low-intensity natural breathing only in proposed supervised research; no risky interventions; stop with discomfort, clinical evaluation as appropriate."
+}
