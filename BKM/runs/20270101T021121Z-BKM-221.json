@@ -1,0 +1,352 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-221",
+  "scheduled_slot": "20270101T021121Z",
+  "parent": "BKM-220",
+  "parent_commit": "144af7ddb3607aa36b358e14455c9d57f489c4e0",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Bias-floor reference allocation: independent randomized proxy and paired-reference cohorts, crossover criterion, shared-bias impossibility",
+  "sources": [
+    {
+      "author": "Amorim et al.",
+      "date": "2021-04-15",
+      "doi": "10.1111/rssa.12689",
+      "pmid": "34975235",
+      "type": "mathematical_methods_with_human_cohort",
+      "species": "human",
+      "n": null,
+      "control": "simple random vs optimized validation",
+      "measurement": "estimator efficiency",
+      "unit": null,
+      "effect": "Optimized validation can improve efficiency; optimum depends on estimator.",
+      "uncertainty": null,
+      "confounders": [
+        "covariate error; HIV cohort illustration"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34975235/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Ross et al.",
+      "date": "2025-09-15",
+      "doi": "10.1097/ede.0000000000001917",
+      "pmid": "40952412",
+      "type": "mathematical_methods",
+      "species": "human",
+      "n": null,
+      "control": null,
+      "measurement": "transport of measurement error parameters",
+      "unit": null,
+      "effect": "Transport requires parameter-specific independence assumptions.",
+      "uncertainty": null,
+      "confounders": [
+        "conditional transport assumptions unverified"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40952412/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Lyles et al.",
+      "date": "2004-02",
+      "doi": "10.1081/bip-120028517",
+      "pmid": "15027511",
+      "type": "mathematical_methods_with_example",
+      "species": "human",
+      "n": null,
+      "control": "alternative internal validation allocations",
+      "measurement": "variance of repeated binary outcome effect",
+      "unit": null,
+      "effect": "Optimal allocation differs for ratio and difference estimands.",
+      "uncertainty": null,
+      "confounders": [
+        "single arm; gold standard assumed"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15027511/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Naaktgeboren et al.",
+      "date": "2013-08-06",
+      "doi": "10.7326/0003-4819-159-3-201308060-00009",
+      "pmid": "23922065",
+      "type": "methodological_evaluation",
+      "species": "human",
+      "n": null,
+      "control": "multiple vs common reference standards",
+      "measurement": "diagnostic accuracy bias",
+      "unit": null,
+      "effect": "Differential verification can substantially bias accuracy estimates.",
+      "uncertainty": null,
+      "confounders": [
+        "diagnostic setting; reference accuracy unknown"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23922065/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Miller",
+      "date": "1998-03",
+      "doi": "10.1016/s0895-4356(97)00264-3",
+      "pmid": "9495687",
+      "type": "mathematical_counterevidence",
+      "species": "human",
+      "n": null,
+      "control": "discrepant analysis vs true classification",
+      "measurement": "sensitivity and specificity",
+      "unit": null,
+      "effect": "Selective adjudication of disagreement can overestimate both even with perfect adjudicator.",
+      "uncertainty": null,
+      "confounders": [
+        "binary diagnostic assumptions"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/9495687/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Tao et al.",
+      "date": "2020-11-03",
+      "doi": "10.1002/sim.8799",
+      "pmid": null,
+      "type": "mathematical_methods",
+      "species": "human",
+      "n": null,
+      "control": "two-phase validation of outcomes and covariates",
+      "measurement": "semiparametric estimation under correlated errors",
+      "unit": null,
+      "effect": "Two-phase design addresses joint outcome and covariate error under model assumptions.",
+      "uncertainty": null,
+      "confounders": [
+        "overlapping authors with Amorim; independent cohort not established"
+      ],
+      "access": "abstract",
+      "url": "https://doi.org/10.1002/sim.8799",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.1186/s40359-026-04631-1",
+      "pmid": "42057149",
+      "finding": "121 students randomized against waitlist; subjective mindfulness and stress improved at 6 months; cortisol and interoception null; not equivalence."
+    },
+    {
+      "doi": "10.1097/psy.0000000000001381",
+      "pmid": "40052719",
+      "finding": "41 studies, n=2411, r=.13, prediction interval [-.36,.62]; weak and heterogeneous objective body-awareness association."
+    },
+    {
+      "doi": "10.1002/sim.4444",
+      "pmid": "22351623",
+      "finding": "Imperfect dependent reference errors can bias accuracy in either direction."
+    }
+  ],
+  "BKM": {
+    "model": {
+      "state": "x=(learned skill, physiological target, context, expectation, arousal, probe response)",
+      "observation": "y=H(x)+epsilon; P=proxy, R=terminal reference, T=latent target",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "u": "voluntary safe action",
+      "v": "external feedback and measurement visibility",
+      "w": "disturbances, context",
+      "estimand": "U=sum_i a_i E[T_i], signed discounted arm/time/context contrast with independent first-probe participants"
+    },
+    "derivation": {
+      "classification": "known difference estimator and weighted Hoeffding/Cauchy-Schwarz application; not novel general theorem",
+      "assumptions": "Within each fixed cell, independent participants randomized to proxy-only or paired proxy/reference terminal cohorts, no earlier feedback, identical target context; paired proxy acquired without anticipatory/order effects or independently bounded discrepancy; P,R,T in [0,1]; prespecified certified |R-P|<=d_i; target mismatch, reference reactivity and missingness bounded jointly by b_i (not assumed zero).",
+      "estimator": "Uhat=sum_i a_i (mean(P_i,n_i)+mean(R_i-P_i,m_i)). E[Uhat]=sum a_i E[R_i] under same proxy distribution; if proxy distribution differs, account for that bias in b_i.",
+      "certificate": "|Uhat-U|<=B+sqrt(K sum_i a_i^2(1/n_i+4d_i^2/m_i)); B=sum |a_i| b_i, K=log(2/alpha)/2. Jointly validate bounds or split alpha. If no pointwise bound, d=1 or derive variance-sensitive/tail-aware certificate.",
+      "optimum": "Let z_j be |a_i| or 2d_i|a_i| and c_j proxy-only or paired total cost. L=sum z_j sqrt(c_j). Continuous C_min=K L^2/(Rgoal-B)^2, n_j=K L z_j/((Rgoal-B)^2 sqrt(c_j)); integer ceiling sufficient, not integer optimum. Reference-only uses z=|a_i| and c=c_ref. Single-cell paired beats direct iff sqrt(c_proxy)+2d sqrt(c_pair)<sqrt(c_ref), assuming equal valid residual bias B. If d=0, still independently establish zero discrepancy; zero sample is not justified by pilot coincidence.",
+      "counterexample": "P=R=.6 in two worlds, T=.6 or .4; common +.2 reference/proxy bias in latter. Arbitrarily many paired observations do not distinguish worlds. Reference independence/validity required.",
+      "cost": "Acquisition and maintenance plus validation, mandatory safety and replication tracked separately; numerical example excludes independently unquantified costs."
+    },
+    "falsification": "Preregister randomized terminal reference visibility/order with independent samples and masked assessment; falsify matched proxy expectation or discrepancy/bias bounds; independent confirmatory cohorts; HOLD if invalid."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.76-REFBRIDGE",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "operator_semantics": [
+      "passive observation",
+      "attention",
+      "reduced thought engagement",
+      "unforced relaxation",
+      "openness to positive experience; no neurochemical claim",
+      "awareness without suppression",
+      "daily-life transfer"
+    ],
+    "architecture": {
+      "OBSERVER": "separate subjective proxy from validated endpoint; track context, expectancy and probe visibility",
+      "SELECTOR": "choose direct or paired reference by certified range and total cost; require endpoint noninferiority and harm gate for deletion",
+      "OPERATOR": "randomized order, dose and one-component ablation; matched active contact; natural breathing only",
+      "LEARNER": "independent pilot, freeze design, independent confirmation and replication; no same-participant selection reuse",
+      "GUARD": "independent safety veto; no claim from agreement alone; stop at distress, professional review as indicated"
+    },
+    "endpoints": [
+      "attention accuracy",
+      "return from distraction latency",
+      "acceptance",
+      "emotion regulation",
+      "interoceptive accuracy against validated reference",
+      "positive affect",
+      "cognitive cost/time",
+      "adverse events"
+    ],
+    "design": "Factorial research contrasts full vs active matched control, full vs deletion, separately order/dose and first terminal probe times (immediate, delayed, daily contexts). Randomize proxy-only vs paired reference and reference order in independent cohorts; blinded scorers, equal contact, prespecified expectancy/arousal assessment and sensitivity analysis, not post-treatment adjustment as causal control. Bound dropout and reference nonresponse; adverse event ascertainment independently standardized; prespecified multiplicity and separate harm noninferiority; independent replication before deployment.",
+    "apollo69": "Minimize acquisition, maintenance, verification and participant burden jointly; pilot and safety costs are not replaceable by cheap proxy; no deletion authorized."
+  },
+  "HOLODATA": {
+    "nodes": [
+      "proxy",
+      "terminal_reference",
+      "latent_target",
+      "paired_correction",
+      "reference_bias",
+      "context_shift",
+      "sampling_cost",
+      "subjective_mindfulness",
+      "objective_interoception",
+      "harm"
+    ],
+    "edges": [
+      {
+        "from": "paired_correction",
+        "to": "sampling_cost",
+        "sign": "conditional_minus",
+        "type": "mathematical",
+        "evidence": "BKM-221",
+        "conditions": "certified small discrepancy, same residual bias and independent target cohorts"
+      },
+      {
+        "from": "context_shift",
+        "to": "reference_bias",
+        "sign": "possible_plus",
+        "type": "methodological",
+        "evidence": "10.1097/ede.0000000000001917",
+        "conditions": "transport assumptions violated"
+      },
+      {
+        "from": "reference_bias",
+        "to": "latent_target",
+        "sign": "unidentified",
+        "type": "counterexample",
+        "evidence": "BKM-221",
+        "conditions": "shared proxy/reference bias"
+      },
+      {
+        "from": "terminal_reference",
+        "to": "reference_bias",
+        "sign": "mixed",
+        "type": "methodological",
+        "evidence": "10.7326/0003-4819-159-3-201308060-00009",
+        "conditions": "differential verification"
+      },
+      {
+        "from": "subjective_mindfulness",
+        "to": "objective_interoception",
+        "sign": "null_or_uncertain",
+        "type": "prior RCT co-outcome, not mediation",
+        "evidence": "10.1186/s40359-026-04631-1",
+        "conditions": "waitlist comparator, not equivalence"
+      },
+      {
+        "from": "harm",
+        "to": "paired_correction",
+        "sign": "veto",
+        "type": "design",
+        "evidence": "BKM-221",
+        "conditions": "independent safety constraints"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "source": "function trial(){\n const K=Math.log(40)/2, g=.95,H=12,S=Array.from({length:H},(_,t)=>g**t).reduce((a,b)=>a+b,0);\n const cells=[];for(let t=0;t<H;t++)for(let h=0;h<2;h++)for(let a=0;a<2;a++)cells.push({w:g**t*[.8,.2][h]/S,cp:1+.12*t+.8*h,cr:10+.12*t+.8*h,b:.006+.001*t+.009*h,d:.10+.015*h});\n const B=cells.reduce((s,x)=>s+x.w*x.b,0),R=.09;\n function plan(kind,goal=R,scale=1){\n  const terms=[];for(const x of cells){if(kind===\"paired\"){terms.push({z:x.w,c:x.cp},{z:x.w*2*x.d*scale,c:x.cp+x.cr})}else terms.push({z:x.w,c:x.cr})}\n  const L=terms.reduce((s,x)=>s+x.z*Math.sqrt(x.c),0);if(goal<=B)return null;\n  const n=terms.map(x=>Math.max(1,Math.ceil(K*L*x.z/((goal-B)**2*Math.sqrt(x.c)))));\n  return {cost:n.reduce((s,v,i)=>s+v*terms[i].c,0),n:n.reduce((a,b)=>a+b,0),radius:B+Math.sqrt(K*terms.reduce((s,x,i)=>s+x.z*x.z/n[i],0)),continuous:K*L*L/(goal-B)**2}\n }\n const pair=plan(\"paired\"),direct=plan(\"direct\"),wide=plan(\"paired\",R,5);\n const threshold=(Math.sqrt(10)-1)/(2*Math.sqrt(11));\n let checks=0,viol=0;\n for(let k=1;k<=10000;k++){let C=0,V=0,L=0;for(let j=0;j<cells.length;j++){const x=cells[j];for(const [z,c,s] of [[x.w,x.cp,1],[x.w*2*x.d,x.cp+x.cr,2]]){const n=1+((k*37+j*53+k*j*7+s*31)%911);C+=c*n;V+=z*z/n;L+=z*Math.sqrt(c)}}checks++;if(C*V<L*L-1e-8)viol++}\n // Exact probability calculation under independent samples, P in {.25,.75}, D in {-.1,.1}.\n function pmf(n,p){let q=Array(n+1).fill(0);q[0]=1;for(let j=0;j<n;j++)for(let k=j+1;k>=0;k--)q[k]=(q[k]||0)*(1-p)+(k?q[k-1]*p:0);return q}\n let probCases=0,maxFail=0,probViol=0;\n for(const n of [5,10,20,40])for(const m of [5,10,20,40])for(const p of [.05,.2,.5,.8,.95])for(const q of [.05,.2,.5,.8,.95]){\n  const A=pmf(n,p),D=pmf(m,q),rad=Math.sqrt(K*(.5**2/n+.2**2/m)),mu=.25+.5*p-.1+.2*q;let fail=0;\n  for(let i=0;i<=n;i++)for(let j=0;j<=m;j++)if(Math.abs(.25+.5*i/n-.1+.2*j/m-mu)>rad+1e-12)fail+=A[i]*D[j];\n  probCases++;maxFail=Math.max(maxFail,fail);if(fail>.05+1e-10)probViol++\n }\n const economic={horizon:H,discount:g,assumedPerUseNet:.04,acquisition:.20,validationCostScale:.00002,netPair:S*.04-.20-pair.cost*.00002,netDirect:S*.04-.20-direct.cost*.00002,netWide:S*.04-.20-wide.cost*.00002};\n return {H,S,K,R,B,threshold,pair,direct,wide,saving:1-pair.cost/direct.cost,checks,viol,probCases,maxFail,probViol,economic,sharedBiasWitness:{observedP:.6,observedR:.6,worldA_latent:.6,worldB_latent:.4,worldB_commonBias:.2},impossible:plan(\"paired\",.02)===null}\n}",
+    "output": {
+      "H": 12,
+      "S": 9.192798246747259,
+      "K": 1.8444397270569681,
+      "R": 0.09,
+      "B": 0.025385213259755696,
+      "threshold": 0.32597562233391436,
+      "pair": {
+        "cost": 7662.560000000001,
+        "n": 3070,
+        "radius": 0.08872171032565776,
+        "continuous": 7323.726104547177
+      },
+      "direct": {
+        "cost": 19287.04,
+        "n": 1796,
+        "radius": 0.08949158120774589,
+        "continuous": 18980.174400088075
+      },
+      "wide": {
+        "cost": 43660.480000000025,
+        "n": 9442,
+        "radius": 0.08973654830503436,
+        "continuous": 43301.66116558203
+      },
+      "saving": 0.6027093841252986,
+      "checks": 10000,
+      "viol": 0,
+      "probCases": 400,
+      "maxFail": 0.00738525390625,
+      "probViol": 0,
+      "economic": {
+        "horizon": 12,
+        "discount": 0.95,
+        "assumedPerUseNet": 0.04,
+        "acquisition": 0.2,
+        "validationCostScale": 0.00002,
+        "netPair": 0.014460729869890332,
+        "netDirect": -0.2180288701301097,
+        "netWide": -0.7054976701301102
+      },
+      "sharedBiasWitness": {
+        "observedP": 0.6,
+        "observedR": 0.6,
+        "worldA_latent": 0.6,
+        "worldB_latent": 0.4,
+        "worldB_commonBias": 0.2
+      },
+      "impossible": true
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Reference bridge permits endpoint-specific measurement cost comparison, not control expansion.",
+    "ATARAXIA_to_BKM": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?"
+  },
+  "red_team": [
+    "d bound is a strong pointwise condition, cannot be inferred from finite agreement alone",
+    "Randomization does not validate latent reference or eliminate terminal reactivity; common errors and transport mismatch can invalidate both routes",
+    "Paired costs include proxy and reference; direct cost assumes reference-only measurement possible",
+    "Exact enumeration is synthetic two-point coverage, not empirical performance or floating point proof",
+    "No physiological or clinical efficacy inference; independent cohort status unknown; Tao and Amorim share authors",
+    "Safety costs and verification of discrepancy bounds may erase nominal savings"
+  ],
+  "negative_null": [
+    "Wide discrepancy can make paired design more expensive than direct reference.",
+    "Common bias is unidentifiable even with exact proxy/reference agreement.",
+    "No new human trial, no safe operator deletion or evidence for full, selective, bidirectional or feedback-free biological control."
+  ],
+  "next_frontier": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
+  "open_questions": [
+    "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
+    "Can one bound discrepancy tails and unobserved dropout without pointwise d?",
+    "How to account for calibration pilot and independent replication cost, endpoint multiplicity, and individual harm?"
+  ],
+  "safety": "Literature, mathematics and safe research design only; no physiological manipulation. Natural breathing, low intensity, stop for discomfort; clinical care not replaced."
+}
