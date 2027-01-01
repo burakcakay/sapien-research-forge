@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-226",
-  "last_path": "BKM/runs/20270101T071100Z-BKM-226.json",
-  "last_commit": "dbd1a5c6e831a28a230b1febae32a925d40a2562",
+  "last_run": "BKM-227",
+  "last_path": "BKM/runs/20270101T081100Z-BKM-227.json",
+  "last_commit": "eb1070122a5906857bb2f8a1d00b89ef994e5215",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1054,9 +1054,13 @@
     "10.1088/1361-6579/aae7f8",
     "10.3390/s21165357",
     "10.1088/2057-1976/ace9e0",
-    "10.1109/EMBC48229.2022.9871834"
+    "10.1109/EMBC48229.2022.9871834",
+    "10.1016/j.hroo.2025.03.019",
+    "10.1177/20552076251314105",
+    "10.1016/j.cvdhj.2022.10.004",
+    "10.3390/jcm13247768"
   ],
-  "next_frontier": "Ξ-CONDITIONAL-MISS-TRANSPORT",
+  "next_frontier": "Ξ-RARE-HISTORY-POOLING",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1387,7 +1391,8 @@
     "Can independently randomized reminder cues at delayed feedback-free evaluation distinguish spontaneously deployed skill from cue-retrievable capacity, and can heterogeneous retention/maintenance costs predict route-specific amortization without overclaiming transfer?",
     "BKM-195: 156816 exact identities, 15750 schedule evaluations, zero violations. Context-dependent interference and marginal cost; no human control result. 12 unique DOI/PMID; known reused sample flagged. Can sparse independently randomized operator-order probes identify bounded, context-specific cross-interference and distinguish persistent skill competition from common arousal and transient switching cost; when is a two-route policy worth acquiring after robust cost and harm gates?",
     "BKM-225: Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?",
-    "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?"
+    "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
+    "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2398,10 +2403,14 @@
     "30475748",
     "34450799",
     "37487486",
-    "36086531"
+    "36086531",
+    "40717865",
+    "39866888",
+    "36589758",
+    "39768691"
   ],
-  "next_question": "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
-  "last_delta": "Sentinel conditional versus marginal sensitivity; independent randomized imperfect reference audit; calibration cost amortization and common-mode counterexample",
+  "next_question": "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
+  "last_delta": "Sharp total-variation transport bound on history-specific miss and false escalation; rare-history amplification and cost-gated fallback",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2415,17 +2424,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.79-DRIFT-AUDIT",
+    "candidate": "v0.82-CONDITIONAL-MISS-TRANSPORT",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20270101T051100Z-BKM-224.json",
-    "next_question": "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?",
-    "last_run": "BKM-224",
+    "last_path": "BKM/runs/20270101T081100Z-BKM-227.json",
+    "next_question": "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
+    "last_run": "BKM-227",
     "superiority_established": false,
-    "change": "Finite-horizon drift-aware anchor audit scheduling with direct-reference fallback, sharp indistinguishability witness and conditional discounted economics",
-    "last_commit": "707485b2502068ef23231a90003d3e01c532df81",
-    "next_frontier": "Ξ-DRIFT-CERTIFICATE",
-    "version_candidate": "v0.79-DRIFT-AUDIT",
-    "latest_candidate": "v0.79-DRIFT-AUDIT"
+    "change": "Sharp total-variation transport bound on history-specific miss and false escalation; rare-history amplification and cost-gated fallback",
+    "last_commit": "eb1070122a5906857bb2f8a1d00b89ef994e5215",
+    "next_frontier": "Ξ-RARE-HISTORY-POOLING",
+    "version_candidate": "v0.82-CONDITIONAL-MISS-TRANSPORT",
+    "latest_candidate": "v0.82-CONDITIONAL-MISS-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2487,7 +2496,8 @@
     "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?",
     "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?",
     "Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?",
-    "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?"
+    "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
+    "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -6970,8 +6980,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T071100Z",
-  "ataraxia_candidate": "v0.81-SENTINEL-SENSITIVITY",
+  "last_slot": "20270101T081100Z",
+  "ataraxia_candidate": "v0.82-CONDITIONAL-MISS-TRANSPORT",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7034,8 +7044,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-SENTINEL-SENSITIVITY",
-  "frontier": "Ξ-CONDITIONAL-MISS-TRANSPORT",
+  "previous_frontier": "Ξ-CONDITIONAL-MISS-TRANSPORT",
+  "frontier": "Ξ-RARE-HISTORY-POOLING",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -8132,6 +8142,74 @@
       "Weights fixed beforehand, nonnegative, each <=.04; threshold >.2 implies >=6 invalid cells, not severity or future safety. Missing/inconclusive reference = reject certification, not valid. Alpha budget .01+.04 excludes uncertified reference and transport.",
       "Costs arbitrary; calibration costs counted, reference calibration, false alarms, verification and independent safety surveillance excluded from cost comparison and may remove gain. No human raw data or clinical control evidence.",
       "Sources include secondary datasets and two papers with common author; historical independent cohorts not verified; abstracts except Vila methods. Positive label semantics differ. No medical safety use."
+    ]
+  },
+  "bkm227_open_question": {
+    "question": "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
+    "output": {
+      "N": 12,
+      "states": 91,
+      "checks": 8100,
+      "viol": 0,
+      "sharp": 1170,
+      "sharpViol": 0,
+      "scenarios": [
+        {
+          "delta": 0,
+          "miss": 0.06899999999999995,
+          "esc": 0.31,
+          "falseEsc": 0.15,
+          "cost": 19.400000000000002,
+          "eligible": true,
+          "first": 3,
+          "net3": 19.799999999999997
+        },
+        {
+          "delta": 0.005,
+          "miss": 0.09349999999999992,
+          "esc": 0.315,
+          "falseEsc": 0.15625,
+          "cost": 19.6,
+          "eligible": true,
+          "first": 3,
+          "net3": 19.199999999999996
+        },
+        {
+          "delta": 0.01,
+          "miss": 0.1180000000000001,
+          "esc": 0.32,
+          "falseEsc": 0.1625,
+          "cost": 19.8,
+          "eligible": false,
+          "first": null,
+          "net3": null
+        },
+        {
+          "delta": 0.02,
+          "miss": 0.16700000000000004,
+          "esc": 0.33,
+          "falseEsc": 0.175,
+          "cost": 20.200000000000003,
+          "eligible": false,
+          "first": null,
+          "net3": null
+        }
+      ],
+      "rare": {
+        "p": 0.01,
+        "h": 0.05,
+        "delta": 0.005,
+        "upper": 0.55
+      },
+      "max_delta": 0.006326530612244899,
+      "sample_uncertainty_delta": 0.00389387755102041
+    },
+    "limits": [
+      "TV is not identified by proxy-only data; rare conditional groups amplify uncertainty",
+      "Reference label may be changed by first probe; no zero-probe truth without independent assumptions",
+      "Separate extrema not simultaneous joint worst-case; separate upper bounds safe but conservative; shared fault can invalidate r",
+      "Adaptive history and selective verification may undermine transport; stratified first-probe design only proposal",
+      "Cohorts differ by publication; historical participant overlap not verified; no physiological selectivity or clinical efficacy"
     ]
   }
 }
