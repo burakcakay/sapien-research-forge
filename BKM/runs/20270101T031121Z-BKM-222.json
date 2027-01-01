@@ -1,0 +1,652 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-222",
+  "scheduled_slot": "20270101T031121Z",
+  "parent": "BKM-221",
+  "parent_commit": "87a2e8a4637a1b10c9027389610cf41785b45f36",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Reference reactivity: finite-difference extrapolation to unprobed state, cost and nonidentifiability",
+  "sources": [
+    {
+      "author": "Todd et al.",
+      "date": "2026-05-27",
+      "doi": "10.1038/s41371-026-01162-5",
+      "pmid": "42203953",
+      "type": "randomized_human_order",
+      "species": "human",
+      "n": 85,
+      "control": "randomized attended/unattended order, same device",
+      "measurement": "SBP",
+      "unit": "mmHg",
+      "effect": "Unattended lower by 4.12 (SD 7.91); attended-first difference 6.30 (SD 7.29), unattended-first 1.88 (SD 7.98).",
+      "uncertainty": "overall p<.001; subgroup significance is not interaction test",
+      "confounders": [
+        "single visit",
+        "carryover",
+        "no unmeasured-state anchor"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42203953/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Seidlerova et al.",
+      "date": "2022-07-28",
+      "doi": "10.1080/08037051.2022.2104694",
+      "pmid": "35903890",
+      "type": "controlled_human_random_order",
+      "species": "human",
+      "n": 32,
+      "control": "attended/unattended random order; physician distance swapped next year",
+      "measurement": "SBP/DBP",
+      "unit": "mmHg",
+      "effect": "Close contact +4.6/+1.9 versus unattended; loose contact not different.",
+      "uncertainty": "SD 6.9/3.4; p<.0007/.0039",
+      "confounders": [
+        "year-separated distance comparison",
+        "device disagreement"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35903890/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Vinyoles et al.",
+      "date": "2014-08",
+      "doi": "10.1097/mbp.0000000000000050",
+      "pmid": "24847723",
+      "type": "controlled_human_counterevidence",
+      "species": "human",
+      "n": 150,
+      "control": "immediate vs one-minute spaced readings, randomized order",
+      "measurement": "SBP/DBP",
+      "unit": "mmHg",
+      "effect": "Mean differences -0.60/-0.27.",
+      "uncertainty": "95% CI [-1.79,0.5]/[-1.33,0.77]",
+      "confounders": [
+        "both protocols measure",
+        "not zero-dose comparison"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24847723/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Vandoni et al.",
+      "date": "2016-02-15",
+      "doi": "10.1177/1359105316628758",
+      "pmid": "26880758",
+      "type": "randomized_human_crossover",
+      "species": "human",
+      "n": 38,
+      "control": "accelerometer worn vs not, two self-paced sessions",
+      "measurement": "distance and perceived exertion",
+      "unit": null,
+      "effect": "Higher performance and perceived exertion with device.",
+      "uncertainty": null,
+      "confounders": [
+        "awareness",
+        "exercise context",
+        "expectancy"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26880758/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "author": "Ottenstein et al.",
+      "date": "2024-01-30",
+      "doi": "10.3758/s13428-024-02346-y",
+      "pmid": "38291223",
+      "type": "controlled_human_counterevidence",
+      "species": "human",
+      "n": 313,
+      "control": "3 vs 9 prompts/day for one week",
+      "measurement": "emotional clarity and mood",
+      "unit": null,
+      "effect": "Clarity rose in both groups; no frequency moderation or systematic mood trend.",
+      "uncertainty": null,
+      "confounders": [
+        "students",
+        "no zero-prompt arm",
+        "self-report"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38291223/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Deragon et al.",
+      "date": "2025-12-11",
+      "doi": "10.1161/jaha.125.042797",
+      "pmid": "41378509",
+      "type": "systematic_review_counterevidence",
+      "species": "human",
+      "n": 1747,
+      "control": "15 same-device within-participant randomized or alternating sequence studies",
+      "measurement": "unattended minus attended SBP/DBP",
+      "unit": "mmHg",
+      "effect": "Pooled -2.7/-0.9; after outlier exclusion SBP -2.0.",
+      "uncertainty": "95% CI [-4.7,-0.6]/[-1.8,-0.1]; sensitivity SBP [-4.1,0.0]",
+      "confounders": [
+        "outlier sensitivity",
+        "possible cohort overlap",
+        "not latent-state measure"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41378509/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Arslan et al.",
+      "date": "2020-06-25",
+      "doi": "10.1037/met0000294",
+      "pmid": "32584065",
+      "type": "controlled_human_counterevidence",
+      "species": "human",
+      "n": null,
+      "control": "randomized planned missingness/item order, >1300 individuals",
+      "measurement": "self-report initial elevation",
+      "unit": null,
+      "effect": "Negligible item-level presentation effects.",
+      "uncertainty": null,
+      "confounders": [
+        "survey-level effects not excluded"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32584065/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Eisele et al.",
+      "date": "2022-09-29",
+      "doi": "10.1037/pas0001177",
+      "pmid": "36174163",
+      "type": "randomized_human",
+      "species": "human",
+      "n": 151,
+      "control": "3/6/9 prompts, 30/60 items",
+      "measurement": "affect, awareness, completion time",
+      "unit": null,
+      "effect": "Habituation and changes in reported affect, inconsistent protocol effects.",
+      "uncertainty": null,
+      "confounders": [
+        "self-report versus interview divergence",
+        "students"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36174163/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "BKM": {
+    "model": {
+      "state": "x=(skill,physiological target,context,arousal,expectancy,probe response)",
+      "observation": "y=H(x)+epsilon; mean at randomized probe dose d: m_d=mu+b+r(d), r(0)=0",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x)q_d(t); q_d is measurement exposure, not voluntary control",
+      "u": "safe voluntary input",
+      "v": "feedback withheld during retention, masked terminal display",
+      "w": "context, disturbance, dropout",
+      "estimand": "mu=counterfactual mean before any terminal probe within fixed arm/time/context; contrast obtained by applying cellwise bounds with signed weights"
+    },
+    "derivation": {
+      "classification": "known finite difference/Newton extrapolation plus Hoeffding and Cauchy-Schwarz; new project application, not new general theorem",
+      "assumptions": "Independent randomized first-probe cohorts; fixed positive dose levels 1,2,3 (abstract intensity, not practical physiological manipulation); outcomes in [0,1]; common additive bias |b|<=.01; independent external bounds |Delta r(0)|<=.12, |Delta² r(0)|<=.03, |Delta³ r(0)|<=.008 for specified cell. No dose-history interference, identical time/context, no missingness in toy.",
+      "identities": "m1=mu+b+Delta r0; 2m1-m2=mu+b-Delta²r0; 3m1-3m2+m3=mu+b+Delta³r0. For contrast sum a_i mu_i apply sum |a_i| B_i; not automatically common-bias cancellation.",
+      "cost": "For frozen plan weights h_j, independent bounded samples, P(|estimate-mu|>B+sqrt(K sum h_j²/n_j))<=alpha; K=log(2/alpha)/2. For R>B continuous minimum C=K(sum |h_j|sqrt(c_j))²/(R-B)²; ceil n_j preserves guarantee. A priori plan or independent pilot, otherwise adjust multiplicity.",
+      "falsification": "Independent low-reactivity anchor or negative-control endpoint fails bound on first contact, residual dose response or context-specific reactivity; observed positive-dose third differences cannot certify unobserved boundary difference."
+    },
+    "economics": {
+      "assumptions": "Toy single-cell cost c=[1,1.3,1.6], alpha=.05, acquisition=.2, per-use net=.04, 12 uses discount=.95, cost scale=.00002; validation calibration, safety and follow-up costs omitted.",
+      "criterion": "Require conservative net positive separately for all endpoints and GUARD veto; no positive result implies actual clinical benefit."
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.77-REACTIVITY",
+    "base": "v0.1 seven operators; ATARAXIA-12 retained; v0.76-REFBRIDGE extended",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "Separate passive observation, report and probe-exposure histories; SCAN may itself act as intervention.",
+      "SELECTOR": "Freeze candidate probe plan using independent pilot, choose by total cost and bias floor; if uncertified use no latent claim.",
+      "OPERATOR": "Randomized parallel first-contact terminal reference groups; low intensity natural respiration; no feedback before retention measurement; separate randomized intervention order/ablation.",
+      "LEARNER": "Track context and treatment-specific finite differences, no reuse of pilot as confirmation.",
+      "GUARD": "Independent harm surveillance and stop; never remove mandatory safety observations for cost; independent replication."
+    },
+    "design": {
+      "arms": "Full ATARAXIA-12 vs matched active control and predeclared SCAN deletion; independently randomize terminal report visibility/intensity and first-probe time; independent cohorts at retention/transfer; fixed contact duration and expectation assessments.",
+      "endpoints": {
+        "attention": "objective attention task errors/reaction time",
+        "return": "mind-wandering return latency, probes themselves exposures",
+        "acceptance": "validated acceptance scale",
+        "emotion": "affect regulation task plus self-report",
+        "interoception": "validated discrimination accuracy, separate confidence",
+        "positive_affect": "validated rating",
+        "cognitive_cost": "time/effort and errors",
+        "safety": "adverse-event counts/severity and withdrawals"
+      },
+      "controls": "Match expectancy/contact, common arousal measured independently where feasible, blinded assessors, missingness sensitivity, participant cluster inference, endpoint multiplicity; harm always monitored.",
+      "decision": "No operator deletion certified; no participant experiment executed."
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "probe",
+        "type": "measurement_exposure"
+      },
+      {
+        "id": "target",
+        "type": "latent_state"
+      },
+      {
+        "id": "report",
+        "type": "observed_outcome"
+      },
+      {
+        "id": "bias",
+        "type": "measurement_error"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      },
+      {
+        "id": "scan",
+        "type": "operator"
+      }
+    ],
+    "edges": [
+      {
+        "from": "probe",
+        "to": "target",
+        "sign": "context_dependent",
+        "evidence": [
+          "42203953",
+          "35903890",
+          "26880758"
+        ],
+        "condition": "device, visibility, timing; pathway not isolated"
+      },
+      {
+        "from": "probe",
+        "to": "report",
+        "sign": "mixed",
+        "evidence": [
+          "38291223",
+          "32584065",
+          "36174163",
+          "24847723"
+        ],
+        "condition": "measurement dose effect not universal"
+      },
+      {
+        "from": "bias",
+        "to": "report",
+        "sign": "unknown",
+        "evidence": "analytic model",
+        "condition": "shared additive bias"
+      },
+      {
+        "from": "scan",
+        "to": "probe",
+        "sign": "+",
+        "evidence": "hypothesis",
+        "condition": "when self-report or attention checks embedded"
+      },
+      {
+        "from": "probe",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "synthetic assumption",
+        "condition": "positive sample cost"
+      }
+    ]
+  },
+  "execution": {
+    "type": "executed_javascript_synthetic_grid",
+    "code": "function test(){let checks=0,viol=0;for(const mu of [.25,.4,.55])for(const b of [-.01,0,.01])for(const a of [-.12,-.06,0,.06,.12])for(const q of [-.03,-.015,0,.015,.03])for(const t of [-.008,-.004,0,.004,.008]){let m=[0,1,2,3].map(d=>mu+b+a*d+q*d*(d-1)/2+t*d*(d-1)*(d-2)/6);if(m.some(x=>x<0||x>1))continue;const est=[m[1],2*m[1]-m[2],3*m[1]-3*m[2]+m[3]],bounds=[.13,.04,.018];for(let i=0;i<3;i++){checks++;if(Math.abs(est[i]-mu)>bounds[i]+1e-12)viol++;}}const plans=[{name:\"direct\",a:[1],B:.13},{name:\"linear\",a:[2,-1],B:.04},{name:\"quadratic\",a:[3,-3,1],B:.018}];const c=[1,1.3,1.6],K=Math.log(40)/2;const table=[.05,.06,.08,.12,.16,.25].map(R=>({R,plans:plans.map(p=>{if(R<=p.B)return {name:p.name,cost:null};let S=p.a.reduce((s,a,i)=>s+Math.abs(a)*Math.sqrt(c[i]),0),n=p.a.map((a,i)=>Math.ceil(K*S*Math.abs(a)/(Math.sqrt(c[i])*(R-p.B)**2))),cost=n.reduce((s,x,i)=>s+x*c[i],0),radius=p.B+Math.sqrt(K*p.a.reduce((s,a,i)=>s+a*a/n[i],0));return {name:p.name,n,cost,radius}})}));let allocChecks=0,allocViol=0;for(const row of table)for(const p of row.plans)if(p.cost!==null){allocChecks++;if(p.radius>row.R+1e-12)allocViol++;}const perUse=.04,discount=.95,acq=.2,scale=.00002,uses=12,benefit=perUse*Array.from({length:uses},(_,i)=>discount**i).reduce((a,b)=>a+b,0);const econ=table.map(row=>({R:row.R,net:row.plans.map(p=>({name:p.name,net:p.cost===null?null:benefit-acq-scale*p.cost}))}));return {checks,viol,allocChecks,allocViol,table,econ,stepWitness:{positiveDoseMeans:[.5,.5,.5],worldA:{mu:.5,r:[0,0,0,0]},worldB:{mu:.4,r:[0,.1,.1,.1]}}};}",
+    "output": {
+      "checks": 3009,
+      "viol": 0,
+      "allocChecks": 14,
+      "allocViol": 0,
+      "table": [
+        {
+          "R": 0.05,
+          "plans": [
+            {
+              "name": "direct",
+              "cost": null
+            },
+            {
+              "name": "linear",
+              "n": [
+                115838,
+                50799
+              ],
+              "cost": 181876.7,
+              "radius": 0.04999994500479325
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                41530,
+                36424,
+                10944
+              ],
+              "cost": 106391.6,
+              "radius": 0.04999979159238249
+            }
+          ]
+        },
+        {
+          "R": 0.06,
+          "plans": [
+            {
+              "name": "direct",
+              "cost": null
+            },
+            {
+              "name": "linear",
+              "n": [
+                28960,
+                12700
+              ],
+              "cost": 45470,
+              "radius": 0.059999708571612964
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                24108,
+                21144,
+                6353
+              ],
+              "cost": 61760,
+              "radius": 0.059999795548936974
+            }
+          ]
+        },
+        {
+          "R": 0.08,
+          "plans": [
+            {
+              "name": "direct",
+              "cost": null
+            },
+            {
+              "name": "linear",
+              "n": [
+                7240,
+                3175
+              ],
+              "cost": 11367.5,
+              "radius": 0.07999941714322592
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                11063,
+                9703,
+                2916
+              ],
+              "cost": 28342.5,
+              "radius": 0.07999858014990911
+            }
+          ]
+        },
+        {
+          "R": 0.12,
+          "plans": [
+            {
+              "name": "direct",
+              "cost": null
+            },
+            {
+              "name": "linear",
+              "n": [
+                1810,
+                794
+              ],
+              "cost": 2842.2,
+              "radius": 0.11999426130969032
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                4088,
+                3585,
+                1078
+              ],
+              "cost": 10473.3,
+              "radius": 0.11999034584627163
+            }
+          ]
+        },
+        {
+          "R": 0.16,
+          "plans": [
+            {
+              "name": "direct",
+              "n": [
+                2050
+              ],
+              "cost": 2050,
+              "radius": 0.15999544458955978
+            },
+            {
+              "name": "linear",
+              "n": [
+                805,
+                353
+              ],
+              "cost": 1263.9,
+              "radius": 0.15995815778065217
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                2110,
+                1850,
+                556
+              ],
+              "cost": 5404.6,
+              "radius": 0.15997734368114214
+            }
+          ]
+        },
+        {
+          "R": 0.25,
+          "plans": [
+            {
+              "name": "direct",
+              "n": [
+                129
+              ],
+              "cost": 129,
+              "radius": 0.24957417104160318
+            },
+            {
+              "name": "linear",
+              "n": [
+                263,
+                116
+              ],
+              "cost": 413.8,
+              "radius": 0.24964889151874667
+            },
+            {
+              "name": "quadratic",
+              "n": [
+                791,
+                693,
+                209
+              ],
+              "cost": 2026.3000000000002,
+              "radius": 0.24987253617334146
+            }
+          ]
+        }
+      ],
+      "econ": [
+        {
+          "R": 0.05,
+          "net": [
+            {
+              "name": "direct",
+              "net": null
+            },
+            {
+              "name": "linear",
+              "net": -3.4698220701301103
+            },
+            {
+              "name": "quadratic",
+              "net": -1.9601200701301098
+            }
+          ]
+        },
+        {
+          "R": 0.06,
+          "net": [
+            {
+              "name": "direct",
+              "net": null
+            },
+            {
+              "name": "linear",
+              "net": -0.7416880701301097
+            },
+            {
+              "name": "quadratic",
+              "net": -1.0674880701301097
+            }
+          ]
+        },
+        {
+          "R": 0.08,
+          "net": [
+            {
+              "name": "direct",
+              "net": null
+            },
+            {
+              "name": "linear",
+              "net": -0.05963807013010966
+            },
+            {
+              "name": "quadratic",
+              "net": -0.3991380701301097
+            }
+          ]
+        },
+        {
+          "R": 0.12,
+          "net": [
+            {
+              "name": "direct",
+              "net": null
+            },
+            {
+              "name": "linear",
+              "net": 0.11086792986989036
+            },
+            {
+              "name": "quadratic",
+              "net": -0.04175407013010965
+            }
+          ]
+        },
+        {
+          "R": 0.16,
+          "net": [
+            {
+              "name": "direct",
+              "net": 0.12671192986989036
+            },
+            {
+              "name": "linear",
+              "net": 0.14243392986989037
+            },
+            {
+              "name": "quadratic",
+              "net": 0.05961992986989034
+            }
+          ]
+        },
+        {
+          "R": 0.25,
+          "net": [
+            {
+              "name": "direct",
+              "net": 0.16513192986989036
+            },
+            {
+              "name": "linear",
+              "net": 0.15943592986989036
+            },
+            {
+              "name": "quadratic",
+              "net": 0.12718592986989036
+            }
+          ]
+        }
+      ],
+      "stepWitness": {
+        "positiveDoseMeans": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "worldA": {
+          "mu": 0.5,
+          "r": [
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "worldB": {
+          "mu": 0.4,
+          "r": [
+            0,
+            0.1,
+            0.1,
+            0.1
+          ]
+        }
+      }
+    },
+    "resource": "One finite enumeration, no human data, no external paid compute; CPU time not instrumented."
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Treat observation exposure as a causal input; freeze first-probe design and finite-difference bias certificate; select lowest certified cost only.",
+    "ATARAXIA_to_BKM": "Does SCAN create a discontinuous first-contact shift that positive-dose observations cannot detect, and can an independent anchor bound it?"
+  },
+  "red_team": [
+    "Step witness observationally identical at all positive doses, differing by .1 at zero; even smoothness on positive doses cannot exclude it.",
+    "Common bias survives extrapolation; high-order weights amplify noise; no bound inferred from observed linearity.",
+    "Source order contrasts may reflect carryover or reporting, not latent biological mechanisms; no evidence for arbitrary access.",
+    "Safety surveillance can itself react but cannot be withheld for this estimand; define policy-specific retention under required safety monitoring."
+  ],
+  "negative_null": [
+    "No universal probe reactivity or dose dependence established.",
+    "No selective bidirectional physiological control, feedback-free clinical benefit, or operator removal established."
+  ],
+  "next_frontier": "Ξ-ANCHOR-TRANSPORT",
+  "open_questions": [
+    "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?"
+  ],
+  "safety": "Literature, mathematical analysis, synthetic simulation, supervised low-intensity research design only; natural breathing, stop on distress, professional oversight as appropriate; no risky self-experiment or clinical treatment."
+}
