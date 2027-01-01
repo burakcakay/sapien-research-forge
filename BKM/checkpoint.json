@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-237",
-  "last_path": "BKM/runs/20270101T181100Z-BKM-237.json",
-  "last_commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
+  "last_run": "BKM-238",
+  "last_path": "BKM/runs/20270101T191100Z-BKM-238.json",
+  "last_commit": "695c406d59c028b6a889e8d1c938163f19d2c870",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1113,9 +1113,15 @@
     "10.3390/s22155831",
     "10.1049/htl.2017.0039",
     "10.3390/s23073429",
-    "10.3233/SHTI220370"
+    "10.3233/SHTI220370",
+    "10.3390/s25206319",
+    "10.3390/s26206549",
+    "10.1088/1361-6579/ae66c7",
+    "10.1111/anec.12897",
+    "10.1038/s41597-024-04303-y",
+    "10.3390/s26165192"
   ],
-  "next_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
+  "next_frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1456,7 +1462,13 @@
     "Randomization gives population marginal expectations, not exact finite-sample values; rates must have simultaneous confidence regions on independent participant blocks.",
     "R0<=R1 is an unverified individual monotonicity assumption, not established by aggregate response; negative differences can falsify but positive differences cannot establish it.",
     "E must refer to same fixed pre-invitation mismatch under both invitations; mode, delay, attention and reference reactivity can break this. eta is an independently justified unconditional joint error mass within assigned arm, not estimated from agreement.",
-    "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?"
+    "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?",
+    "Proof and finite-grid test condition on independently valid joint drift and reference bounds. No biological uniform drift rate inferred from test-retest data.",
+    "Audit population fixed and fresh independent participant blocks conditional on past; random schedule and ascertainment predeclared before labels; no optional stopping within audit. If membership missing, bound adverse or reject. Budget .04 for at most 24 audits across 2 strata and two one-sided tails, .01 reserved for independent structural/reference bounds; no certificate until these exist.",
+    "Future use only, not retrospective re-entry; after abrupt context change suspend. Repeated blocks from one participant not independent; audit invitation may change target. Population conditional error rate not individual harm.",
+    "Cost example conditional on observed proportions equal to synthetic assumed rates, one stratum only, fixed 24-period horizon, no expected pass probability or screening cost; direct method assumed valid, acquisition and common safety included as arbitrary units, real independent drift calibration cost not measured. No biological control, selectivity, bidirectionality, feedback-free retention or superiority.",
+    "Historical participant overlap unknown; abstracts/excerpts only; no raw human reanalysis.",
+    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2528,10 +2540,138 @@
     "35957395",
     "29750114",
     "37050488",
-    "35592983"
+    "35592983",
+    "41157371",
+    "42944412",
+    "42055071",
+    "34546637",
+    "39754019",
+    "42655500"
   ],
-  "next_question": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
-  "last_delta": "Quiet-stratum random audit; residual denominator and minimax audit economics",
+  "next_question": "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+  "last_delta": {
+    "id": "BKM-238",
+    "frontier": "Ξ-SENTINEL-RATIO-REENTRY",
+    "summary": "Prospective numerator/denominator drift certificate with conditional cost grid; no empirical drift guarantee.",
+    "new_sources": 6,
+    "output": {
+      "checks": 5152,
+      "viol": 0,
+      "sharp": 5152,
+      "unsafe": 0,
+      "plans": [
+        {
+          "b": 0.5,
+          "drift": 0.001,
+          "n": 9500,
+          "g": 12,
+          "audits": 2,
+          "cost": 24100,
+          "mode": "sentinel",
+          "r": 0.020239648447560647,
+          "U": 0.042239648447560646,
+          "L": 0.47776035155243934,
+          "baseline": 121200,
+          "saving": 97100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.003,
+          "n": 7000,
+          "g": 3,
+          "audits": 8,
+          "cost": 61100,
+          "mode": "sentinel",
+          "r": 0.02357847689303597,
+          "U": 0.04557847689303597,
+          "L": 0.474421523106964,
+          "baseline": 121200,
+          "saving": 60100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        }
+      ],
+      "witness": {
+        "a0": 0.01,
+        "b0": 0.2,
+        "a1": 0.01,
+        "b1": 0.02,
+        "p0": 0.05,
+        "p1": 0.5,
+        "deltaA": 0,
+        "deltaB": 0.18
+      },
+      "alphaSpent": 0.04
+    }
+  },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2545,11 +2685,11 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.92-QUIET-STRATUM-AUDIT",
+    "candidate": "v0.93-SENTINEL-RATIO-REENTRY",
     "status": "candidate only",
     "last_path": "BKM/runs/20270101T181100Z-BKM-237.json",
-    "next_question": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
-    "last_run": "BKM-237",
+    "next_question": "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+    "last_run": "BKM-238",
     "superiority_established": false,
     "change": "Independent quiet-stratum audit with residual denominator gate",
     "last_commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
@@ -2632,7 +2772,8 @@
     "Can shared calibration uncertainty be allocated once across multiple operator/context/history-specific target certificates, using independent residual transport tests and participant blocks, with drift-triggered renewal and a simultaneous familywise budget, while avoiding rare induced-stratum denominator collapse?",
     "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?",
     "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
-    "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?"
+    "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
+    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7115,8 +7256,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T181100Z",
-  "ataraxia_candidate": "v0.92-QUIET-STRATUM-AUDIT",
+  "last_slot": "20270101T191100Z",
+  "ataraxia_candidate": "v0.93-SENTINEL-RATIO-REENTRY",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7179,8 +7320,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
-  "frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
+  "previous_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
+  "frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -9715,6 +9856,133 @@
       "Guarantee concerns fraction of erroneous unresolved quiet blocks and probability of issuing an invalid certificate, not individual harm. No proxy sensitivity assumed. Rare subgroup separately defined before audit; if unknown membership or denominator, refuse certification. No data-driven repeated looks without spending.",
       "Expected cost lower bound for savings assumes no false positives and reusable perfect fallback on every rejected batch; acquisition=40 amortized over four batches, proxy cost=25 per batch, audit=1 per block, all triggers fully referenced. Mandatory safety and screening cost omitted, e and thresholds arbitrary, no clinical safety inference. Full audit may itself have biological reference bias.",
       "Finite small-grid probability arithmetic floating point; exact analytic hypergeometric formula, not formal machine proof. No human intervention, raw-data reanalysis, control selectivity, bidirectionality, retention or superiority. Historical cohort overlap unknown; Hainzl and Vinatzer share authors; distinct DOI does not prove independent cohorts."
+    ]
+  },
+  "bkm238_open_question": {
+    "question": "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+    "output": {
+      "checks": 5152,
+      "viol": 0,
+      "sharp": 5152,
+      "unsafe": 0,
+      "plans": [
+        {
+          "b": 0.5,
+          "drift": 0.001,
+          "n": 9500,
+          "g": 12,
+          "audits": 2,
+          "cost": 24100,
+          "mode": "sentinel",
+          "r": 0.020239648447560647,
+          "U": 0.042239648447560646,
+          "L": 0.47776035155243934,
+          "baseline": 121200,
+          "saving": 97100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.003,
+          "n": 7000,
+          "g": 3,
+          "audits": 8,
+          "cost": 61100,
+          "mode": "sentinel",
+          "r": 0.02357847689303597,
+          "U": 0.04557847689303597,
+          "L": 0.474421523106964,
+          "baseline": 121200,
+          "saving": 60100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        }
+      ],
+      "witness": {
+        "a0": 0.01,
+        "b0": 0.2,
+        "a1": 0.01,
+        "b1": 0.02,
+        "p0": 0.05,
+        "p1": 0.5,
+        "deltaA": 0,
+        "deltaB": 0.18
+      },
+      "alphaSpent": 0.04
+    },
+    "limits": [
+      "Proof and finite-grid test condition on independently valid joint drift and reference bounds. No biological uniform drift rate inferred from test-retest data.",
+      "Audit population fixed and fresh independent participant blocks conditional on past; random schedule and ascertainment predeclared before labels; no optional stopping within audit. If membership missing, bound adverse or reject. Budget .04 for at most 24 audits across 2 strata and two one-sided tails, .01 reserved for independent structural/reference bounds; no certificate until these exist.",
+      "Future use only, not retrospective re-entry; after abrupt context change suspend. Repeated blocks from one participant not independent; audit invitation may change target. Population conditional error rate not individual harm.",
+      "Cost example conditional on observed proportions equal to synthetic assumed rates, one stratum only, fixed 24-period horizon, no expected pass probability or screening cost; direct method assumed valid, acquisition and common safety included as arbitrary units, real independent drift calibration cost not measured. No biological control, selectivity, bidirectionality, feedback-free retention or superiority.",
+      "Historical participant overlap unknown; abstracts/excerpts only; no raw human reanalysis."
     ]
   }
 }
