@@ -1,0 +1,392 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-237",
+  "slot_utc": "20270101T181100Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "id": "BKM-236",
+    "path": "BKM/runs/20270101T171100Z-BKM-236.json",
+    "commit": "f37b589c7ad116ac9e9b6de0961263363ab24b09",
+    "frontier": "Ξ-PROXY-TRIGGER-VALIDITY"
+  },
+  "source_ledger": [
+    {
+      "author": "Pradhan et al.",
+      "date": "2019-07-02",
+      "doi": "10.1088/1361-6579/ab225a",
+      "pmid": "31100748",
+      "n": 26,
+      "kind": "observational_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31100748/",
+      "control": "Visual PPG quality labels; modified 13-fold validation",
+      "measurement": "Classification accuracy %",
+      "effect": "74.5%; night quality higher than day",
+      "uncertainty": null,
+      "confounder": "Visual labels are not absolute physiological error; 24h recordings",
+      "access": "abstract"
+    },
+    {
+      "author": "Hainzl et al.",
+      "date": "2026-05-07",
+      "doi": "10.3233/SHTI260087",
+      "pmid": "42119123",
+      "n": null,
+      "kind": "observational_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42119123/",
+      "control": "Three acquisition configurations, PPG versus IMU",
+      "measurement": "Median RR agreement error ms",
+      "effect": "38.33 dual-device versus 107 single-device",
+      "uncertainty": "H=15.98, p<.001",
+      "confounder": "No independent physiological truth; sample size not available in abstract",
+      "access": "abstract"
+    },
+    {
+      "author": "Moscato et al.",
+      "date": "2022-08-04",
+      "doi": "10.3390/s22155831",
+      "pmid": "35957395",
+      "n": 31,
+      "kind": "observational_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35957395/",
+      "control": "Three human pulse raters; 70/30 split",
+      "measurement": "Accuracy, proportion",
+      "effect": "0.96 basic and 0.97 high quality",
+      "uncertainty": "86% rater agreement on 12400 pulses",
+      "confounder": "Pulse-level classification and rater labels; subject-level independence not established; cascading errors",
+      "access": "abstract and methods/results excerpts"
+    },
+    {
+      "author": "Morelli et al.",
+      "date": "2018-02-12",
+      "doi": "10.1049/htl.2017.0039",
+      "pmid": "29750114",
+      "n": 5,
+      "kind": "controlled_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29750114/",
+      "control": "Polar H7 ECG, multiple activity conditions",
+      "measurement": "PPG HRV error and accelerometry",
+      "effect": "Motion explains much error; residual high-frequency noise affects HRV",
+      "uncertainty": null,
+      "confounder": "Five healthy men, one device, short sessions",
+      "access": "abstract and methods"
+    },
+    {
+      "author": "McLean et al.",
+      "date": "2023-03-24",
+      "doi": "10.3390/s23073429",
+      "pmid": "37050488",
+      "n": 11,
+      "kind": "controlled_human_plus_secondary",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37050488/",
+      "control": "Polar H10 ECG; original 19 sessions plus two reused datasets",
+      "measurement": "Correlation of signal quality and HR error",
+      "effect": "STD-width vs RMSE r=.77",
+      "uncertainty": "95% CI .57 to .92",
+      "confounder": "Repeated sessions, small original cohort, reused public datasets",
+      "access": "abstract and methods/results"
+    },
+    {
+      "author": "Vinatzer et al.",
+      "date": "2022-05-16",
+      "doi": "10.3233/SHTI220370",
+      "pmid": "35592983",
+      "n": null,
+      "kind": "human_device_comparison",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35592983/",
+      "control": "Reference sensor; seven wearables, 15 measurement runs",
+      "measurement": "Pearson correlation, RMSE, Bland Altman",
+      "effect": "Authors concluded accuracy inadequate for medical use",
+      "uncertainty": null,
+      "confounder": "Number of people unclear; 15 runs not independent participants; conference paper",
+      "access": "abstract"
+    }
+  ],
+  "source_summary": {
+    "new": 6,
+    "duplicates": 2,
+    "primary_independent_cohorts_verified": null,
+    "counterevidence": {
+      "doi": "10.3390/s21165357",
+      "pmid": "34450799",
+      "finding": "Even zero missing samples left median HF HRV error 27%, whereas HR error 0%; quality is endpoint-specific. Already registered."
+    },
+    "support": {
+      "doi": "10.1109/JBHI.2014.2338351",
+      "pmid": "25069129",
+      "finding": "SQI-triggered sensor duty reduction reported; already registered."
+    }
+  },
+  "BKM": {
+    "type": "analytic synthesis, finite-population hypergeometric randomization and partial identification",
+    "model": {
+      "x": "latent physiology, skill, context, sensor bias",
+      "u": "voluntary input",
+      "v": "feedback",
+      "w": "disturbance",
+      "y": "H(x;epoch)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "proxy": "Z=g(y,context), fixed before audit; 1=trigger",
+      "error": "E_i=1 if prespecified endpoint mismatch to independently validated precontact truth"
+    },
+    "theorem": "In frozen quiet stratum N, K unknown errors, sample k uniformly without replacement. J~Hypergeom(N,K,k); accept only all audited labels negative. Assume at most e true errors missed by audited reference. For residual error fraction > theta, K-J >= K0=floor(theta*(N-k))+1. Therefore P(false accept) <= P(J<=e | K=K0), by stochastic monotonicity in K. For e=0 bound sharp at K=K0 with valid reference. k=N full reference fallback, no unaudited residual. Use alpha spending across epochs and subgroup budgets, not independent per-window tests.",
+    "derivation": "False acceptance implies J<=e and K-J>=K0, so K>=K0. Hypergeometric lower-tail decreases with K. When e=0, K=K0 yields equality. For fixed K and zero tolerance, marginal decrease in quiet audit miss probability P0(k)-P0(k+1)=P0(k)*K/(N-k); if threshold depends on remaining denominator, recompute K0 at each k; feasible k may not be monotone. Conditional validation only, not future guarantee.",
+    "falsification": "Independent reference reveals >e audited misses, proxy reclassification after sampling, missing reference, subgroup denominator collapse, or forward drift exceeding bridge bound; invalidate and abstain.",
+    "control_access": null
+  },
+  "ATARAXIA": {
+    "candidate": "v0.92-QUIET-STRATUM-AUDIT",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "freeze endpoint, context, proxy and missingness before independent random audit",
+      "SELECTOR": "optimize over all feasible k; do not select by observed labels",
+      "OPERATOR": "retain seven operators; natural breathing only",
+      "LEARNER": "separate development, calibration and independent reference samples",
+      "GUARD": "all triggers referenced; quiet audit, expiry, rare denominator, missing data and independent adverse-event veto; no safety substitution"
+    },
+    "experiment": {
+      "design": "2x2 randomized SCAN inclusion versus matched neutral attention control, independent sparse versus standard research assessment with time and expectation matched; separate equal-duration package control. Randomized first terminal probes on independent participant blocks; no feedback during delayed assessment. Compare proxy-triggered audit with full independent blinded reference in validation subset; preregister operator, endpoint, subgroup, order, duration, confidence and noninferiority margins; repeat independently.",
+      "endpoints": {
+        "attention": "task accuracy",
+        "return_from_wandering": "probe return latency",
+        "acceptance": "validated scale",
+        "emotion_regulation": "separate scale",
+        "interoceptive_accuracy": "independent task, distinguish confidence",
+        "positive_affect": "separate scale",
+        "cognitive_cost": "time and perceived load",
+        "safety": "adverse events including dropout and worsening"
+      },
+      "confounders": [
+        "expectancy",
+        "common arousal",
+        "measurement reactivity",
+        "selection",
+        "participant dependence"
+      ],
+      "retention": "delayed first probe without feedback and daily transfer; no superiority or deletion conclusion",
+      "safety": "Natural breathing only; stop at discomfort; clinical oversight as appropriate."
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "motion",
+        "type": "context"
+      },
+      {
+        "id": "proxy",
+        "type": "observed quality"
+      },
+      {
+        "id": "error",
+        "type": "endpoint mismatch"
+      },
+      {
+        "id": "audit",
+        "type": "randomized reference"
+      },
+      {
+        "id": "uncertainty",
+        "type": "certificate bound"
+      },
+      {
+        "id": "guard",
+        "type": "decision"
+      }
+    ],
+    "edges": [
+      {
+        "from": "motion",
+        "to": "error",
+        "sign": "+",
+        "evidence": [
+          "10.1049/htl.2017.0039"
+        ],
+        "conditions": "specific wrist PPG study, not universal causal effect"
+      },
+      {
+        "from": "proxy",
+        "to": "error",
+        "sign": "-",
+        "evidence": [
+          "10.3390/s23073429"
+        ],
+        "conditions": "higher quality associated with lower HR error; endpoint specific, observational"
+      },
+      {
+        "from": "audit",
+        "to": "uncertainty",
+        "sign": "conditional",
+        "evidence": [
+          "analytic hypergeometric bound"
+        ],
+        "conditions": "fixed K0, valid reference and uniform audit; recompute residual denominator"
+      },
+      {
+        "from": "uncertainty",
+        "to": "guard",
+        "sign": "+",
+        "evidence": [
+          "design hypothesis"
+        ],
+        "conditions": "greater uncertainty leads to abstention, not physiological effect"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function run(){\nfunction lc(n,r){if(r<0||r>n)return -Infinity;let z=0;for(let i=1;i<=Math.min(r,n-r);i++)z+=Math.log((n-i+1)/i);return z}\nfunction cdf(N,K,k,e){let p=1;for(let i=0;i<k;i++){if(i>=N-K){p=0;break}p*=(N-K-i)/(N-i)}if(!p){let s=0;for(let j=Math.max(0,k-(N-K));j<=Math.min(e,k,K);j++)s+=Math.exp(lc(K,j)+lc(N-K,k-j)-lc(N,k));return Math.min(1,s)}let s=p;for(let j=0;j<Math.min(e,k,K);j++){p*=(K-j)*(k-j)/((j+1)*(N-K-k+j+1));s+=p}return Math.min(1,s)}\nlet checks=0,viol=0,sharp=0,sharpViol=0,monotoneChecks=0,monotoneViol=0;\nfor(let N=2;N<=18;N++)for(let k=0;k<N;k++)for(let e=0;e<=Math.min(2,k);e++)for(let K0=1;K0<=N-k;K0++){let b=cdf(N,K0,k,e),worst=0;for(let K=0;K<=N;K++){let p=0;for(let j=Math.max(0,k-(N-K));j<=Math.min(e,k,K);j++)if(K-j>=K0)p+=Math.exp(lc(K,j)+lc(N-K,k-j)-lc(N,k));checks++;worst=Math.max(worst,p);if(p>b+1e-10)viol++;if(K>=K0){monotoneChecks++;if(cdf(N,K,k,e)>b+1e-10)monotoneViol++}}if(e===0){sharp++;if(Math.abs(worst-b)>1e-10)sharpViol++}}\nlet scenarios=[];for(let N of [100,400,900])for(let e of [0,1,2]){let opts=[];for(let k=0;k<N;k++){let K0=Math.floor(.05*(N-k))+1,err=cdf(N,K0,k,e);if(err<=.02){let Kgood=Math.floor(.01*N),pass=cdf(N,Kgood,k,0);opts.push({k,K0,err,pass,worstSaving:(N-k)*pass-25-40/4,zeroSaving:N-k-35})}}let best=opts.sort((a,b)=>b.worstSaving-a.worstSaving)[0]??null;scenarios.push({N,e,feasible:opts.length,best})}\nreturn{checks,viol,sharp,sharpViol,monotoneChecks,monotoneViol,scenarios}}",
+    "output": {
+      "checks": 43792,
+      "viol": 0,
+      "sharp": 1139,
+      "sharpViol": 0,
+      "monotoneChecks": 29087,
+      "monotoneViol": 0,
+      "scenarios": [
+        {
+          "N": 100,
+          "e": 0,
+          "feasible": 2,
+          "best": {
+            "k": 98,
+            "K0": 1,
+            "err": 0.019999999999999966,
+            "pass": 0.019999999999999966,
+            "worstSaving": -34.96,
+            "zeroSaving": -33
+          }
+        },
+        {
+          "N": 100,
+          "e": 1,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 100,
+          "e": 2,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 400,
+          "e": 0,
+          "feasible": 302,
+          "best": {
+            "k": 86,
+            "K0": 16,
+            "err": 0.019104968073435986,
+            "pass": 0.3781660199636468,
+            "worstSaving": 83.7441302685851,
+            "zeroSaving": 279
+          }
+        },
+        {
+          "N": 400,
+          "e": 1,
+          "feasible": 188,
+          "best": {
+            "k": 139,
+            "K0": 14,
+            "err": 0.019803585626699628,
+            "pass": 0.17981539008845115,
+            "worstSaving": 11.931816813085753,
+            "zeroSaving": 226
+          }
+        },
+        {
+          "N": 400,
+          "e": 2,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 900,
+          "e": 0,
+          "feasible": 820,
+          "best": {
+            "k": 79,
+            "K0": 42,
+            "err": 0.019182790227505516,
+            "pass": 0.4357356881688357,
+            "worstSaving": 322.7389999866141,
+            "zeroSaving": 786
+          }
+        },
+        {
+          "N": 900,
+          "e": 1,
+          "feasible": 736,
+          "best": {
+            "k": 125,
+            "K0": 39,
+            "err": 0.01947353442982261,
+            "pass": 0.2586494900675741,
+            "worstSaving": 165.45335480236992,
+            "zeroSaving": 740
+          }
+        },
+        {
+          "N": 900,
+          "e": 2,
+          "feasible": 653,
+          "best": {
+            "k": 168,
+            "K0": 37,
+            "err": 0.019460646708710474,
+            "pass": 0.1543128073132765,
+            "worstSaving": 77.95697495331841,
+            "zeroSaving": 697
+          }
+        }
+      ]
+    },
+    "method": "Executed deterministic finite probability enumeration and exhaustive integer cost planning; no biological data"
+  },
+  "APOLLO_69": {
+    "baseline": "all blocks reference, including triggers",
+    "proxy_cost": 25,
+    "acquisition": 40,
+    "horizon": 4,
+    "audit_cost": 1,
+    "theta": 0.05,
+    "alpha": 0.02,
+    "good_set": "K<=floor(.01*N)",
+    "saving_lower_bound": "(N-k)*P(J=0|Kgood)-25-40/4; assumes no false positives; reject leads to full audit with reusable audited blocks",
+    "minimax": "maximize conservative worst-case expected saving over all feasible integer k, else choose full reference; separate statistical gate precedes cost; no claim of actual optimal biological policy"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Random silent-stratum audit of quiet proxy; do not treat no alarm as no error.",
+    "ATARAXIA_to_BKM": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?"
+  },
+  "negative_null": [
+    "All quiet proxy can occur in two worlds with K=0 and K=N; labels not identifiable without random reference or independently proved proxy bound.",
+    "Quality metrics for HR do not certify HRV; stable proxies cannot rule out unobserved jump.",
+    "No physiological control or clinical superiority demonstrated."
+  ],
+  "red_team": [
+    "Frozen finite cohort of participant blocks with proxy fixed before random audit, uniform without replacement; no independence of errors required. No future-use claim without independent temporal bridge. Reference must be independently validated against precontact truth; missing results reject. At most e missed audited errors is structural, not established empirically. Additional confidence budget if estimated.",
+    "Guarantee concerns fraction of erroneous unresolved quiet blocks and probability of issuing an invalid certificate, not individual harm. No proxy sensitivity assumed. Rare subgroup separately defined before audit; if unknown membership or denominator, refuse certification. No data-driven repeated looks without spending.",
+    "Expected cost lower bound for savings assumes no false positives and reusable perfect fallback on every rejected batch; acquisition=40 amortized over four batches, proxy cost=25 per batch, audit=1 per block, all triggers fully referenced. Mandatory safety and screening cost omitted, e and thresholds arbitrary, no clinical safety inference. Full audit may itself have biological reference bias.",
+    "Finite small-grid probability arithmetic floating point; exact analytic hypergeometric formula, not formal machine proof. No human intervention, raw-data reanalysis, control selectivity, bidirectionality, retention or superiority. Historical cohort overlap unknown; Hainzl and Vinatzer share authors; distinct DOI does not prove independent cohorts."
+  ],
+  "next_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
+  "open_questions": [
+    "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?"
+  ],
+  "safety": "Research only; no risky self-experiment. Independent safety gate cannot be traded for cost."
+}
