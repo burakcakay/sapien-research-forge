@@ -1,0 +1,459 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-235",
+  "slot_utc": "20270101T161100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "run": "BKM-234",
+    "path": "BKM/runs/20270101T151100Z-BKM-234.json",
+    "commit": "2368dc20ea2b9a53c5309f15a628f04597ba144c",
+    "frontier": "Ξ-MULTI-CONTEXT-ALPHA-AMORTIZATION"
+  },
+  "source_ledger": [
+    {
+      "author": "McClure et al.",
+      "date": "2026-12-17",
+      "doi": "10.2196/100120",
+      "pmid": "43203472",
+      "n": 29,
+      "control": "criterion ECG, 33 recruited",
+      "measure": "bias, MAPE; bpm,%",
+      "effect": "Garmin bias -1.32 cycling and -1.76 treadmill; Xiaomi -1.27 and -5.75; Amazfit steady treadmill MAPE 11.83%",
+      "confounder": "healthy young adults, four noncompleters",
+      "access": "abstract",
+      "unit": "bias, MAPE; bpm,%",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43203472/",
+      "canonical_new": false
+    },
+    {
+      "author": "Gielen et al.",
+      "date": "2026-02-17",
+      "doi": "10.2196/85186",
+      "pmid": "41701929",
+      "n": 45,
+      "control": "Zephyr ECG-derived HR",
+      "measure": "MAE, bpm",
+      "effect": "Charge 6 MAE 4.5 bpm; intermittent walking increased errors; climate effect not significant",
+      "confounder": "healthy adults; null not equivalence",
+      "access": "publisher abstract",
+      "unit": "MAE, bpm",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41701929/",
+      "canonical_new": false
+    },
+    {
+      "author": "Schweizer and Gilgen-Ammann",
+      "date": "2025-03-21",
+      "doi": "10.2196/67110",
+      "pmid": "40116771",
+      "n": 16,
+      "control": "Polar H10; nine activities twice",
+      "measure": "MAE bpm; WSCV %",
+      "effect": "upper arm Verity Sense MAE 1.43 bpm, WSCV 2.57%, session difference nonsignificant; wrist Vantage MAE 6.41 bpm; lying WSCV 23.03%",
+      "confounder": "small healthy cohort; artifact and outlier removal",
+      "access": "publisher abstract",
+      "unit": "MAE bpm; WSCV %",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40116771/",
+      "canonical_new": true
+    },
+    {
+      "author": "Mendt et al.",
+      "date": "2025-02-13",
+      "doi": "10.3389/fphys.2025.1491401",
+      "pmid": "40017799",
+      "n": 22,
+      "control": "research-grade devices, six activity phases",
+      "measure": "bias bpm; r",
+      "effect": "low activity |bias|<=3.1 bpm, r>=.82; higher speed |bias|<=11.7 bpm, r<=.33; figure n=21",
+      "confounder": "small sample; repeated phases; criterion not absolute truth",
+      "access": "abstract and figure captions",
+      "unit": "bias bpm; r",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40017799/",
+      "canonical_new": true
+    },
+    {
+      "author": "Dial et al.",
+      "date": "2025-08-20",
+      "doi": "10.14814/phy2.70527",
+      "pmid": "40834291",
+      "n": 13,
+      "control": "Polar H10, 536 nights",
+      "measure": "HRV MAPE %",
+      "effect": "Oura Gen4 5.96 +/- 5.12%, Polar 16.32 +/- 24.39%; Garmin excluded from RHR analysis",
+      "confounder": "nights not independent participants; differing proprietary time windows; inclusion >=10 nights",
+      "access": "abstract and methods excerpt",
+      "unit": "HRV MAPE %",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40834291/",
+      "canonical_new": true
+    },
+    {
+      "author": "Anatomical placement validation study",
+      "date": "2026-01",
+      "doi": "10.3390/s26010176",
+      "pmid": "41516615",
+      "n": 28,
+      "control": "Polar H10; six monitors, placement and activity",
+      "measure": "CCC, MAPE",
+      "effect": "rest CCC >.99 for all devices; accuracy fell with motion",
+      "confounder": "healthy young adults; repeated phases",
+      "access": "abstract",
+      "unit": "CCC, MAPE",
+      "uncertainty": null,
+      "type": "within-participant human device validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41516615/",
+      "canonical_new": false
+    },
+    {
+      "author": "Howard et al.",
+      "date": "2021",
+      "doi": "10.1214/20-AOS1991",
+      "pmid": null,
+      "n": null,
+      "control": null,
+      "measure": "time uniform confidence sequence",
+      "unit": "probability",
+      "effect": "established uniform coverage under stated conditions",
+      "uncertainty": null,
+      "confounder": "mathematical not biological",
+      "access": "abstract",
+      "type": "methodology",
+      "species": null,
+      "url": "https://arxiv.org/abs/1810.08240",
+      "canonical_new": false
+    }
+  ],
+  "source_summary": {
+    "new_unique": 3,
+    "new_primary_human": 3,
+    "cohort_overlap_verified": false,
+    "duplicates": 4
+  },
+  "BKM": {
+    "model": {
+      "state": "x latent physiological and cognitive state; theta biological dynamics",
+      "observation": "y_j=H_j(x)+epsilon_j",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary input, v external feedback, w disturbance",
+      "types": "e,d_j,q_j,m_j in [0,1]; alpha_i in (0,1); n_i positive independent participant counts",
+      "assumptions": "m_j <= q_j+e+d_j; e common calibrated absolute error, d_j local nonnegative residual transport error bound; each estimated by bounded participant-level scores; independent valid reference, representative cohorts and fixed sample plan",
+      "certificate": "U_j=min(1,qhat_j+r_qj+ehat+r_e+dhat_j+r_dj); alpha_e+sum_j(alpha_qj+alpha_dj)<=alpha. Hoeffding one-sided r_i=sqrt(log(1/alpha_i)/(2n_i)). Same event E_e reused once across all j; union bound. For conditional rate, divide numerator upper by independently certified strictly positive denominator lower; otherwise abstain.",
+      "renewal": "Preassign alpha_epoch=alpha*6/(pi^2 epoch^2); conditional fresh samples and frozen within-epoch certificate; if drift or scope change, retire certificate; no untested stability assumption."
+    },
+    "derivation": "For fixed r_i and per sample c_i, continuous cost sum w_i log(1/alpha_i), w_i=c_i/(2r_i^2). Lagrange multiplier or KL divergence yields alpha_i=alpha*w_i/sum(w); round n up; not exact integer optimum. Known Hoeffding and union bound; project-specific resource synthesis.",
+    "falsification": "Independent held-out first-contact reference cohort; test absolute error and local signed residual; reject if scope invalid or upper bound exceeds threshold; test randomization, positivity, missingness and reactivity; never infer equivalence from nonsignificance."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.90-SHARED-ALPHA",
+    "status": "candidate only",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "record context, missingness, device/firmware and calibration identity",
+      "SELECTOR": "choose only eligible route with budget and abstain",
+      "OPERATOR": "ATARAXIA-12 natural breathing; no operator removed",
+      "LEARNER": "frozen training/test split, local transport evidence per context",
+      "GUARD": "independent safety veto, stop discomfort; no physiological proxy substituted for clinical safety"
+    },
+    "experiment": {
+      "design": "preregister 2x2 parallel factorial SCAN present vs matched external-attention activity, shared calibration reuse vs local validation; equal time and contact, expectation recorded, blinded outcome assessors; independent participant blocks, independent reference with missingness bounds; held-out operator/context and delayed no-feedback transfer; independent site replication",
+      "endpoints": [
+        "attention accuracy",
+        "return from mind wandering latency",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive discrimination accuracy",
+        "positive affect",
+        "cognitive cost",
+        "adverse events and dropout"
+      ],
+      "controls": "matched active comparator, expectancy, common arousal measured separately, precontact measure reactivity, all randomized IDs, no responder-only exclusions",
+      "dose": "12 minutes total, natural unforced breathing only, order/dose fixed for first trial; no escalation",
+      "analysis": "Separate outcomes, prespecified simultaneous alpha for endpoint/context families; do not infer efficacy from calibration; abstain on denominator collapse."
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "context",
+      "motion",
+      "device error",
+      "shared calibration",
+      "local residual",
+      "joint certificate",
+      "GUARD",
+      "feedback-free outcome"
+    ],
+    "edges": [
+      {
+        "from": "motion",
+        "to": "device error",
+        "sign": "+",
+        "evidence": [
+          "43203472",
+          "41701929",
+          "40017799",
+          "41516615"
+        ],
+        "conditions": "device and activity dependent, human validation, no causal control claim"
+      },
+      {
+        "from": "shared calibration",
+        "to": "joint certificate",
+        "sign": "+",
+        "evidence": "analytic",
+        "conditions": "same event, frozen verified epoch"
+      },
+      {
+        "from": "local residual",
+        "to": "joint certificate",
+        "sign": "-",
+        "evidence": "analytic",
+        "conditions": "greater uncertainty widens upper bound"
+      },
+      {
+        "from": "GUARD",
+        "to": "feedback-free outcome",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "conditions": "clinical benefit untested"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function run(){\nconst alpha=.05;\nfunction plan(H,shared=true,optimal=true){\n const items=shared?[{c:10,r:.04},...Array.from({length:H},()=>[{c:3,r:.03},{c:1,r:.03}]).flat()]:Array.from({length:H},()=>({c:80,r:.10}));\n const w=items.map(o=>o.c/(2*o.r**2)),sum=w.reduce((a,b)=>a+b,0);\n const a=w.map(x=>optimal?alpha*x/sum:alpha/w.length);\n const n=items.map((o,i)=>Math.ceil(Math.log(1/a[i])/(2*o.r**2)));\n return {alpha:a,n,cost:n.reduce((s,x,i)=>s+x*items[i].c,0),continuous:w.reduce((s,x,i)=>s+x*Math.log(1/a[i]),0)}\n}\nconst plans=[1,2,4,8,16,32].map(h=>{let b=plan(h),d=plan(h,false),e=plan(h,true,false);return {H:h,shared:b.cost,equal_alpha:e.cost,direct:d.cost,net:d.cost-b.cost,shared_n:b.n[0],residual_n:b.n[1],target_n:b.n[2],direct_n:d.n[0],alpha_shared:b.alpha[0],alpha_residual:b.alpha[1],alpha_target:b.alpha[2]}});\nlet checks=0,viol=0,maxTail=0;\nfor(const n of [10,20,50,100])for(let j=0;j<=100;j++)for(const a of [.001,.005,.01,.025,.05]){\n const p=j/100,r=Math.sqrt(Math.log(1/a)/(2*n));let tail=0,comb=1;\n for(let k=0;k<=n;k++){if(k>0)comb*= (n-k+1)/k;const prob=comb*p**k*(1-p)**(n-k);if(p>k/n+r+1e-12)tail+=prob;}\n checks++;if(tail>a+1e-10)viol++;maxTail=Math.max(maxTail,tail/a);\n}\nlet allocations=0,allocationViol=0;\nfor(const H of [1,2,4,8,16,32]){\n const w=[10/(2*.04**2),...Array.from({length:H},()=>[3/(2*.03**2),1/(2*.03**2)]).flat()];const sum=w.reduce((a,b)=>a+b,0),base=w.reduce((s,x)=>s+x*Math.log(sum/(alpha*x)),0);\n for(let k=1;k<=1000;k++){const z=w.map((x,i)=>x*(.1+((k*37+(i+1)*71+k*i*19)%997)/100));const Z=z.reduce((a,b)=>a+b,0);const v=w.reduce((s,x,i)=>s+x*Math.log(Z/(alpha*z[i])),0);allocations++;if(v<base-1e-8)allocationViol++;}\n}\nreturn {checks,viol,maxTailToAlpha:maxTail,allocations,allocationViol,plans,independentLocalFamilyFailure16:1-.95**16,epochBudget10000:Array.from({length:10000},(_,i)=>alpha*6/(Math.PI**2*(i+1)**2)).reduce((a,b)=>a+b,0),rare:{numeratorUpper:.012,denominatorLower:0,certificate:null,ifDenominatorLower03:.4}};\n}\nrun();",
+    "output": {
+      "checks": 2020,
+      "viol": 0,
+      "maxTailToAlpha": 0.29147532262364984,
+      "allocations": 6000,
+      "allocationViol": 0,
+      "plans": [
+        {
+          "H": 1,
+          "shared": 20909,
+          "equal_alpha": 21900,
+          "direct": 12000,
+          "net": -8909,
+          "shared_n": 1105,
+          "residual_n": 2312,
+          "target_n": 2923,
+          "direct_n": 150,
+          "alpha_shared": 0.02922077922077922,
+          "alpha_residual": 0.015584415584415584,
+          "alpha_target": 0.005194805194805195
+        },
+        {
+          "H": 2,
+          "shared": 33398,
+          "equal_alpha": 34872,
+          "direct": 29600,
+          "net": -3798,
+          "shared_n": 1213,
+          "residual_n": 2506,
+          "target_n": 3116,
+          "direct_n": 185,
+          "alpha_shared": 0.020642201834862383,
+          "alpha_residual": 0.011009174311926606,
+          "alpha_target": 0.0036697247706422016
+        },
+        {
+          "H": 4,
+          "shared": 60202,
+          "equal_alpha": 62390,
+          "direct": 70400,
+          "net": 10198,
+          "shared_n": 1357,
+          "residual_n": 2762,
+          "target_n": 3372,
+          "direct_n": 220,
+          "alpha_shared": 0.013005780346820811,
+          "alpha_residual": 0.0069364161849711,
+          "alpha_target": 0.0023121387283237
+        },
+        {
+          "H": 8,
+          "shared": 118430,
+          "equal_alpha": 121868,
+          "direct": 162560,
+          "net": 44130,
+          "shared_n": 1531,
+          "residual_n": 3070,
+          "target_n": 3680,
+          "direct_n": 254,
+          "alpha_shared": 0.007475083056478407,
+          "alpha_residual": 0.003986710963455151,
+          "alpha_target": 0.0013289036544850501
+        },
+        {
+          "H": 16,
+          "shared": 245358,
+          "equal_alpha": 251138,
+          "direct": 369920,
+          "net": 124562,
+          "shared_n": 1723,
+          "residual_n": 3412,
+          "target_n": 4022,
+          "direct_n": 289,
+          "alpha_shared": 0.004039497307001796,
+          "alpha_residual": 0.0021543985637342915,
+          "alpha_target": 0.0007181328545780971
+        },
+        {
+          "H": 32,
+          "shared": 521862,
+          "equal_alpha": 532362,
+          "direct": 829440,
+          "net": 307578,
+          "shared_n": 1927,
+          "residual_n": 3774,
+          "target_n": 4384,
+          "direct_n": 324,
+          "alpha_shared": 0.002104770813844715,
+          "alpha_residual": 0.0011225444340505146,
+          "alpha_target": 0.0003741814780168382
+        }
+      ],
+      "independentLocalFamilyFailure16": 0.5598733313482347,
+      "epochBudget10000": 0.049996960516467466,
+      "rare": {
+        "numeratorUpper": 0.012,
+        "denominatorLower": 0,
+        "certificate": null,
+        "ifDenominatorLower03": 0.4
+      }
+    }
+  },
+  "APOLLO_69": {
+    "assumptions": "shared c=10,r=.04; local residual c=3,r=.03 and target c=1,r=.03; direct c=80,r=.10; arbitrary units, same statistical slack only; fixed horizon, alpha=.05; no renewal overhead",
+    "plans": [
+      {
+        "H": 1,
+        "shared": 20909,
+        "equal_alpha": 21900,
+        "direct": 12000,
+        "net": -8909,
+        "shared_n": 1105,
+        "residual_n": 2312,
+        "target_n": 2923,
+        "direct_n": 150,
+        "alpha_shared": 0.02922077922077922,
+        "alpha_residual": 0.015584415584415584,
+        "alpha_target": 0.005194805194805195
+      },
+      {
+        "H": 2,
+        "shared": 33398,
+        "equal_alpha": 34872,
+        "direct": 29600,
+        "net": -3798,
+        "shared_n": 1213,
+        "residual_n": 2506,
+        "target_n": 3116,
+        "direct_n": 185,
+        "alpha_shared": 0.020642201834862383,
+        "alpha_residual": 0.011009174311926606,
+        "alpha_target": 0.0036697247706422016
+      },
+      {
+        "H": 4,
+        "shared": 60202,
+        "equal_alpha": 62390,
+        "direct": 70400,
+        "net": 10198,
+        "shared_n": 1357,
+        "residual_n": 2762,
+        "target_n": 3372,
+        "direct_n": 220,
+        "alpha_shared": 0.013005780346820811,
+        "alpha_residual": 0.0069364161849711,
+        "alpha_target": 0.0023121387283237
+      },
+      {
+        "H": 8,
+        "shared": 118430,
+        "equal_alpha": 121868,
+        "direct": 162560,
+        "net": 44130,
+        "shared_n": 1531,
+        "residual_n": 3070,
+        "target_n": 3680,
+        "direct_n": 254,
+        "alpha_shared": 0.007475083056478407,
+        "alpha_residual": 0.003986710963455151,
+        "alpha_target": 0.0013289036544850501
+      },
+      {
+        "H": 16,
+        "shared": 245358,
+        "equal_alpha": 251138,
+        "direct": 369920,
+        "net": 124562,
+        "shared_n": 1723,
+        "residual_n": 3412,
+        "target_n": 4022,
+        "direct_n": 289,
+        "alpha_shared": 0.004039497307001796,
+        "alpha_residual": 0.0021543985637342915,
+        "alpha_target": 0.0007181328545780971
+      },
+      {
+        "H": 32,
+        "shared": 521862,
+        "equal_alpha": 532362,
+        "direct": 829440,
+        "net": 307578,
+        "shared_n": 1927,
+        "residual_n": 3774,
+        "target_n": 4384,
+        "direct_n": 324,
+        "alpha_shared": 0.002104770813844715,
+        "alpha_residual": 0.0011225444340505146,
+        "alpha_target": 0.0003741814780168382
+      }
+    ],
+    "minimum": "continuous optimal allocation, rounded up; reject if structural error or safety fails"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Reuse same validated calibration event once; local residual certificates and independent safety veto for each context.",
+    "ATARAXIA_to_BKM": "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?"
+  },
+  "negative_null": [
+    "Independent local tests at .05 over 16 contexts give family failure 1-.95^16; repeated reuse of one event differs.",
+    "Denominator lower zero means no conditional certificate, even if numerator upper .012.",
+    "Gielen climate null and Schweizer session null limit universal drift claim; no equivalence established."
+  ],
+  "red_team": [
+    "Bounded iid participant-level independent-within-stream observations; union bound does not require independence across streams. Adaptive allocation only from external pilot or before fresh samples; no post-hoc reuse. Fixed look per event; renewal spending not a change detector.",
+    "Common error e is the same parameter and event only within a verified epoch; each local residual d_j must be independently measured with absolute reference and transport assumptions. Shared latent bias, reactivity, missingness and drift may invalidate bridge. No empirical bound on e or d_j.",
+    "Sample-size economic example uses fixed statistical slack .10, assumed comparable one-sided scores and arbitrary cost units; structural slack, independent safety, denominator audits, acquisition overhead and drift costs not fully priced; equal statistical slack is not equivalent biological truth or clinical value.",
+    "Binomial calculations use floating point exact distribution sums, not a formal proof; continuous allocation optimum not integer optimum; deterministic alternatives are a check not proof. No raw data reanalysis, new selective control, bidirectionality, retention or efficacy. Historical cohort independence unknown."
+  ],
+  "next_frontier": "Ξ-CERTIFICATE-RENEWAL-UNDER-DRIFT",
+  "open_questions": [
+    "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?",
+    "Independent absolute biological reference and reactivity budget remain open.",
+    "Feedback-free retention, selectivity and clinical utility not established."
+  ],
+  "safety": "Research design only; no risk-inducing self-experiment or treatment substitution; natural breathing, stop distress, independent expert oversight."
+}
