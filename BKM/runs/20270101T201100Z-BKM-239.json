@@ -1,0 +1,515 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-239",
+  "slot_utc": "20270101T201100Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "id": "BKM-238",
+    "path": "BKM/runs/20270101T191100Z-BKM-238.json",
+    "commit": "695c406d59c028b6a889e8d1c938163f19d2c870",
+    "frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY"
+  },
+  "source_ledger": [
+    {
+      "author": "Hussein et al.",
+      "date": "2025-07",
+      "doi": "10.1109/EMBC58623.2025.11254768",
+      "pmid": "41335882",
+      "n": null,
+      "kind": "human_device_model_evaluation",
+      "control": "three cuff readings per calibration, varying intervals",
+      "measurement": "BP estimation and screening performance",
+      "effect": "authors reported two-week calibration as best accuracy/convenience trade-off; 2–3 weeks for screening",
+      "uncertainty": null,
+      "confounder": "sample and external temporal validation not extracted; not a universal calibration interval",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41335882"
+    },
+    {
+      "author": "Peña et al.",
+      "date": "2026-09-01",
+      "doi": "10.1002/smi.70215",
+      "pmid": "42676108",
+      "n": null,
+      "kind": "randomized_human_secondary_possible",
+      "control": "Headspace vs waitlist, 8 weeks",
+      "measurement": "EMA attention and acceptance",
+      "effect": "changes in app arm by week 2; baseline traits/stress moderated some outcomes",
+      "uncertainty": null,
+      "confounder": "inactive control, self-report, possible shared cohort with previous Headspace report; not counted as independent primary experiment",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42676108"
+    }
+  ],
+  "source_summary": {
+    "new": 2,
+    "duplicates": [
+      {
+        "doi": "10.1080/08037051.2026.2707794",
+        "pmid": "42775845"
+      },
+      {
+        "doi": "10.1007/s11121-026-01957-5",
+        "pmid": "42576136"
+      },
+      {
+        "doi": "10.1037/emo0001628",
+        "pmid": "41556895"
+      },
+      {
+        "doi": "10.1109/EMBC48229.2022.9871629",
+        "pmid": "36086137"
+      }
+    ],
+    "independent_cohort_overlap_verified": null,
+    "reviewed_candidates": [
+      {
+        "author": "Proença et al.",
+        "date": "2026-09-25",
+        "doi": "10.1080/08037051.2026.2707794",
+        "pmid": "42775845",
+        "n": 30,
+        "kind": "human_longitudinal_method_comparison",
+        "control": "validated oscillometric cuff; four visits over six weeks",
+        "measurement": "between-visit SBP/DBP difference, mmHg; concordance %",
+        "effect": "0.2 ± 12.8 and -0.1 ± 7.4 mmHg; concordance 83%/86%; no observed temporal drift",
+        "uncertainty": "reported dispersion; no extracted CI",
+        "confounder": "reference variability, sparse visit schedule, treatment context; null drift is not equivalence",
+        "role": "counterevidence to inevitable drift",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42775845"
+      },
+      {
+        "author": "Tran et al.",
+        "date": "2026-08-10",
+        "doi": "10.1007/s11121-026-01957-5",
+        "pmid": "42576136",
+        "n": 75,
+        "kind": "micro_randomized_human",
+        "control": "daily no intervention vs reminder vs guided app, 30 days",
+        "measurement": "EMA momentary stress and stressor interaction",
+        "effect": "no direct effect on momentary stress; smaller stressor-associated increase with guided app",
+        "uncertainty": null,
+        "confounder": "self-report, repeated observations, context and expectancy; no physiological reference",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42576136"
+      },
+      {
+        "author": "Perelman et al.",
+        "date": "2026-01-19",
+        "doi": "10.1037/emo0001628",
+        "pmid": "41556895",
+        "n": 200,
+        "kind": "preregistered_observational_human",
+        "control": "within-person observational ESM, 100 couples, 16 days",
+        "measurement": "mood and Fitbit HR",
+        "effect": "primary analyses no stress buffering; positive mood association; lower HR among women; secondary scale changed inference",
+        "uncertainty": null,
+        "confounder": "couple clustering, sensor validity, measurement scale, nonrandom mindfulness",
+        "role": "negative and measurement dependence",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41556895"
+      },
+      {
+        "author": "Hussein et al.",
+        "date": "2025-07",
+        "doi": "10.1109/EMBC58623.2025.11254768",
+        "pmid": "41335882",
+        "n": null,
+        "kind": "human_device_model_evaluation",
+        "control": "three cuff readings per calibration, varying intervals",
+        "measurement": "BP estimation and screening performance",
+        "effect": "authors reported two-week calibration as best accuracy/convenience trade-off; 2–3 weeks for screening",
+        "uncertainty": null,
+        "confounder": "sample and external temporal validation not extracted; not a universal calibration interval",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/41335882"
+      },
+      {
+        "author": "Peña et al.",
+        "date": "2026-09-01",
+        "doi": "10.1002/smi.70215",
+        "pmid": "42676108",
+        "n": null,
+        "kind": "randomized_human_secondary_possible",
+        "control": "Headspace vs waitlist, 8 weeks",
+        "measurement": "EMA attention and acceptance",
+        "effect": "changes in app arm by week 2; baseline traits/stress moderated some outcomes",
+        "uncertainty": null,
+        "confounder": "inactive control, self-report, possible shared cohort with previous Headspace report; not counted as independent primary experiment",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/42676108"
+      },
+      {
+        "author": "Vinatzer et al.",
+        "date": "2022-07",
+        "doi": "10.1109/EMBC48229.2022.9871629",
+        "pmid": "36086137",
+        "n": 5,
+        "kind": "human_device_validation",
+        "control": "reference sensor; six devices, three 14h measurements per device",
+        "measurement": "time offset and HR agreement",
+        "effect": "offsets of seconds to minutes and larger clock errors; residual agreement inadequate for intended telehealth use",
+        "uncertainty": null,
+        "confounder": "small repeated sample; device time alignment, possible overlapping authors/cohorts",
+        "species": "human",
+        "access": "abstract",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/36086137"
+      }
+    ],
+    "counterevidence": [
+      "10.1080/08037051.2026.2707794",
+      "10.1037/emo0001628"
+    ]
+  },
+  "BKM": {
+    "name": "Ξ-DRIFT-TAIL-CERTIFICATE",
+    "claim_type": "known_binomial_test_and_union_bound_new_application",
+    "dynamics": {
+      "x": "latent physiological and learned policy state; subgroup distribution",
+      "u": "voluntary action/task",
+      "v": "external feedback and audit invitation",
+      "w": "context switches, disturbances and measurement reactivity",
+      "equations": [
+        "dx/dt=F(x,u,v,w;theta)",
+        "y=H(x)+epsilon"
+      ],
+      "a": "P(E=1,G=1)",
+      "b": "P(G=1)",
+      "score": "S=max(0,(a_future-a_anchor)-L_a*h,(b_anchor-b_future)-L_d*h); all terms probability units; use independently justified conservative upper score Splus including reference uncertainty"
+    },
+    "assumptions": [
+      "Envelope and horizon locked on separate pilot; future blocks sampled from same declared distribution or independently bounded shift; independent validation units; randomized audit time and invitation, common reference with independently bounded reactivity; missing truth treated as violation.",
+      "BKM-238 ratio certificate must separately pass denominator and reference gates."
+    ],
+    "derivation": [
+      "I=1[Splus>0] is a conservative envelope violation indicator; for n iid validation blocks and k observed violations, accept tail risk <=delta only if P(Bin(n,delta)<=k)<=alpha_c. This is an exact one-sided binomial test, monotone in p.",
+      "For H fixed future uses, choose delta=beta/H; on successful calibration, unconditional P(any invalid future use AND acceptance) <= alpha_c+H*delta, plus separately allocated baseline certificate failure. Bound is not conditional on acceptance. No future-use independence needed if marginal transport holds.",
+      "For zero observed violations, n>=ceil(log(alpha_c)/log(1-delta)); n/H approaches log(1/alpha_c)/beta. Thus acquisition burden grows linearly with horizon under fixed family risk, unlike a fixed reusable certificate.",
+      "Alternative: treat entire locked H-use trajectory as one iid calibration unit with indicator max_j I_j; validate trajectory risk <=beta directly; n0(beta) trajectories, each H observations. Correlated violations may improve actual pass probability but total measurement count is not necessarily cheaper.",
+      "Unbounded post-validation shift: identical past all-zero scores, future risk 0 or 1. No distribution-free conditional guarantee."
+    ],
+    "falsification": [
+      "Independent predeclared validation exceeds binomial acceptance gate; reject.",
+      "Independent reference or invitation study invalidates conservative score; no certificate.",
+      "Held-out abrupt context or rare subgroup lacks transport/positivity; suspend."
+    ],
+    "control_status": {
+      "causal_control": "not tested",
+      "selectivity": "not tested",
+      "bidirectionality": "not tested",
+      "retention": "not tested",
+      "generalization": "conditional model only"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience; no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "daily-life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "log context, time lag, reference uncertainty and missingness",
+      "SELECTOR": "lock horizon and select lower-cost independently valid route; no cost override of safety",
+      "OPERATOR": "retain all seven",
+      "LEARNER": "separate pilot selection and held-out participant trajectories",
+      "GUARD": "suspend on unknown transport, denominator collapse, adverse events or expired certificate"
+    },
+    "experiment": {
+      "type": "proposed factorial human research, not performed",
+      "arms": "SCAN vs duration/expectancy-matched neutral attention control × randomized intermediate audit invitation vs no intermediate invitation; identical blinded terminal first probe",
+      "design": "randomize participant and time block before outcome; stratify abrupt natural context changes; locked horizon 1/7/28 days; no feedback at delayed probe; independent replication and locked analysis; stratify missing outcomes as violations; separate reference reactivity arm and passive validated reference where feasible",
+      "endpoints": [
+        "attention task accuracy",
+        "mind-wandering return latency",
+        "acceptance scale",
+        "emotion regulation separate from arousal",
+        "interoceptive objective accuracy separate from confidence",
+        "positive affect",
+        "cognitive time/effort",
+        "adverse events"
+      ],
+      "controls": [
+        "active comparator",
+        "expectancy rating",
+        "common arousal covariate, avoid post-treatment causal adjustment without model",
+        "measurement bias",
+        "independent replication",
+        "safety separate"
+      ],
+      "decision": "no deletion, efficacy or safety certificate until empirical replication; study natural breathing only"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "envelope",
+        "type": "mathematical_bound"
+      },
+      {
+        "id": "tail",
+        "type": "statistical_certificate"
+      },
+      {
+        "id": "transport",
+        "type": "unvalidated_assumption"
+      },
+      {
+        "id": "context",
+        "type": "disturbance"
+      },
+      {
+        "id": "cost",
+        "type": "synthetic_economics"
+      },
+      {
+        "id": "reference",
+        "type": "measurement_validity"
+      },
+      {
+        "id": "guard",
+        "type": "policy"
+      },
+      {
+        "id": "stress",
+        "type": "self_report_endpoint"
+      }
+    ],
+    "edges": [
+      {
+        "from": "envelope",
+        "to": "tail",
+        "sign": "+",
+        "condition": "locked threshold and conservative score",
+        "evidence": "analytic binomial test"
+      },
+      {
+        "from": "transport",
+        "to": "tail",
+        "sign": "+",
+        "condition": "matching target distribution",
+        "evidence": "assumption not measured"
+      },
+      {
+        "from": "context",
+        "to": "tail",
+        "sign": "-",
+        "condition": "unbounded shift invalidates transport",
+        "evidence": "analytic counterexample"
+      },
+      {
+        "from": "reference",
+        "to": "tail",
+        "sign": "+",
+        "condition": "independent reference and reactivity bound",
+        "evidence": "10.1080/08037051.2026.2707794"
+      },
+      {
+        "from": "tail",
+        "to": "cost",
+        "sign": "+",
+        "condition": "required sample scales with H at fixed family risk",
+        "evidence": "executed model"
+      },
+      {
+        "from": "tail",
+        "to": "guard",
+        "sign": "+",
+        "condition": "all gates pass",
+        "evidence": "design hypothesis"
+      },
+      {
+        "from": "context",
+        "to": "stress",
+        "sign": "conditional",
+        "condition": "stressor interaction, not general causal physiological control",
+        "evidence": "10.1007/s11121-026-01957-5"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n  const cdf=(n,k,p)=>{if(p===0)return 1;if(p===1)return k>=n?1:0;let t=(1-p)**n,s=t;for(let j=1;j<=k;j++){t*=((n-j+1)/j)*p/(1-p);s+=t}return s};\n  const alpha=.01,beta=.03;\n  const n0=d=>Math.ceil(Math.log(alpha)/Math.log1p(-d));\n  let checks=0,viol=0,maxRatio=0,designs=0;\n  for(const d of [.005,.01,.02,.03,.05,.1])for(const k of [0,1,2,3,4,5]){let n=k+1;while(cdf(n,k,d)>alpha)n++;designs++;for(let j=0;j<=100;j++){const p=d+(1-d)*j/100;let v=cdf(n,k,p);checks++;if(v>alpha+1e-12)viol++;maxRatio=Math.max(maxRatio,v/alpha)}}\n  const plans=[1,4,8,24,48].map(H=>{const n=n0(beta/H),m=n0(beta),direct=200*H,block=50+20*H+n,trajectory=50+20*H+m*H;return {H,n,trajectory_n:m,trajectory_block_observations:m*H,block,trajectory,direct,net:direct-Math.min(block,trajectory),passAtHalfBudget:(1-beta/(2*H))**n,naiveFamilyRisk:1-(1-beta)**H}});\n  return {checks,viol,designs,maxRatio,plans,witness:{past_n:100,observed_violations:0,worldA_future_risk:0,worldB_future_risk:1},alpha,beta,baselineBudget:.01};\n}",
+    "output": {
+      "checks": 3636,
+      "viol": 0,
+      "designs": 36,
+      "maxRatio": 0.9999347429941849,
+      "plans": [
+        {
+          "H": 1,
+          "n": 152,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 152,
+          "block": 222,
+          "trajectory": 222,
+          "direct": 200,
+          "net": -22,
+          "passAtHalfBudget": 0.10053262803306043,
+          "naiveFamilyRisk": 0.030000000000000027
+        },
+        {
+          "H": 4,
+          "n": 612,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 608,
+          "block": 742,
+          "trajectory": 738,
+          "direct": 800,
+          "net": 62,
+          "passAtHalfBudget": 0.10032765359815937,
+          "naiveFamilyRisk": 0.11470719000000007
+        },
+        {
+          "H": 8,
+          "n": 1226,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 1216,
+          "block": 1436,
+          "trajectory": 1426,
+          "direct": 1600,
+          "net": 174,
+          "passAtHalfBudget": 0.10016787247108869,
+          "naiveFamilyRisk": 0.2162566405623041
+        },
+        {
+          "H": 24,
+          "n": 3682,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 3648,
+          "block": 4212,
+          "trajectory": 4178,
+          "direct": 4800,
+          "net": 622,
+          "passAtHalfBudget": 0.10006158421395915,
+          "naiveFamilyRisk": 0.5185827780882766
+        },
+        {
+          "H": 48,
+          "n": 7366,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 7296,
+          "block": 8376,
+          "trajectory": 8306,
+          "direct": 9600,
+          "net": 1294,
+          "passAtHalfBudget": 0.10003504114562986,
+          "naiveFamilyRisk": 0.7682374584467985
+        }
+      ],
+      "witness": {
+        "past_n": 100,
+        "observed_violations": 0,
+        "worldA_future_risk": 0,
+        "worldB_future_risk": 1
+      },
+      "alpha": 0.01,
+      "beta": 0.03,
+      "baselineBudget": 0.01
+    },
+    "classification": "executed synthetic numerical enumeration; floating point binomial CDF"
+  },
+  "APOLLO_69": {
+    "cost_model": "Direct=200H; block=50+20H+n; trajectory=50+20H+mH. One cost unit per observation, equal common safety costs excluded; optimistic all gates pass.",
+    "results": [
+      {
+        "H": 1,
+        "n": 152,
+        "trajectory_n": 152,
+        "trajectory_block_observations": 152,
+        "block": 222,
+        "trajectory": 222,
+        "direct": 200,
+        "net": -22,
+        "passAtHalfBudget": 0.10053262803306043,
+        "naiveFamilyRisk": 0.030000000000000027
+      },
+      {
+        "H": 4,
+        "n": 612,
+        "trajectory_n": 152,
+        "trajectory_block_observations": 608,
+        "block": 742,
+        "trajectory": 738,
+        "direct": 800,
+        "net": 62,
+        "passAtHalfBudget": 0.10032765359815937,
+        "naiveFamilyRisk": 0.11470719000000007
+      },
+      {
+        "H": 8,
+        "n": 1226,
+        "trajectory_n": 152,
+        "trajectory_block_observations": 1216,
+        "block": 1436,
+        "trajectory": 1426,
+        "direct": 1600,
+        "net": 174,
+        "passAtHalfBudget": 0.10016787247108869,
+        "naiveFamilyRisk": 0.2162566405623041
+      },
+      {
+        "H": 24,
+        "n": 3682,
+        "trajectory_n": 152,
+        "trajectory_block_observations": 3648,
+        "block": 4212,
+        "trajectory": 4178,
+        "direct": 4800,
+        "net": 622,
+        "passAtHalfBudget": 0.10006158421395915,
+        "naiveFamilyRisk": 0.5185827780882766
+      },
+      {
+        "H": 48,
+        "n": 7366,
+        "trajectory_n": 152,
+        "trajectory_block_observations": 7296,
+        "block": 8376,
+        "trajectory": 8306,
+        "direct": 9600,
+        "net": 1294,
+        "passAtHalfBudget": 0.10003504114562986,
+        "naiveFamilyRisk": 0.7682374584467985
+      }
+    ],
+    "minimum_architecture": "independent reference, locked pilot, held-out independent block or trajectory, GUARD; no proxy-only shortcut"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Bound drift violations prospectively and reject stale calibration; evaluate whole operator policy trajectories rather than assuming universal stability.",
+    "ATARAXIA_to_BKM": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?"
+  },
+  "negative_null": [
+    "No finite distribution-free universal drift bound.",
+    "Shared certificate does not yield sublinear observation cost at fixed horizon-wide risk in zero-failure design.",
+    "No new selective physiological control or clinical efficacy established."
+  ],
+  "red_team": [
+    "Locked threshold chosen independently of validation blocks; validation indicators iid at independent participant/trajectory unit; future marginal risk bounded by same population or independently certified transport. Randomized timing alone does not establish this. Across future uses union bound needs no independence; adaptive choice of contexts/participants needs conditional validity or a locked trajectory policy.",
+    "Upper score must conservatively cover latent pre-contact drift and reference error; audit-induced reactivity, abrupt switches and unknown membership not bounded by this exercise. No universal deterministic drift cap; unseen context suspends certificate.",
+    "Confidence failure .01 and future violation budget .03 plus baseline .01 bound unconditional probability of any modeled failure by .05, not 95% safety conditional on issuing certificate. If validation fails, abstain or independently valid fallback. No clinical safety threshold.",
+    "Costs hypothetical; direct method presumed valid, common safety costs not measured; calibration samples may be expensive and trajectory length costly; no expected cost advantage asserted on failed calibration. No new human data; publication overlap historical unknown; abstracts only."
+  ],
+  "next_frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
+  "open_questions": [
+    "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
+    "Locked threshold chosen independently of validation blocks; validation indicators iid at independent participant/trajectory unit; future marginal risk bounded by same population or independently certified transport. Randomized timing alone does not establish this. Across future uses union bound needs no independence; adaptive choice of contexts/participants needs conditional validity or a locked trajectory policy.",
+    "Upper score must conservatively cover latent pre-contact drift and reference error; audit-induced reactivity, abrupt switches and unknown membership not bounded by this exercise. No universal deterministic drift cap; unseen context suspends certificate.",
+    "Confidence failure .01 and future violation budget .03 plus baseline .01 bound unconditional probability of any modeled failure by .05, not 95% safety conditional on issuing certificate. If validation fails, abstain or independently valid fallback. No clinical safety threshold.",
+    "Costs hypothetical; direct method presumed valid, common safety costs not measured; calibration samples may be expensive and trajectory length costly; no expected cost advantage asserted on failed calibration. No new human data; publication overlap historical unknown; abstracts only."
+  ],
+  "safety": "Literature, math, simulation and supervised low-intensity natural-breathing research design only; stop on distress, clinical care not replaced."
+}
