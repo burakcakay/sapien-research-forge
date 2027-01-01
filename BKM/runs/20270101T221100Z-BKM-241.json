@@ -1,0 +1,376 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-241",
+  "slot_utc": "20270101T221100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-240",
+    "path": "BKM/runs/20270101T211100Z-BKM-240.json",
+    "commit": "1012dbded58b853de17c9ec0a96dc1f5759501c4",
+    "frontier": "Ξ-REENTRY-SELECTION-REACTIVITY-IDENTIFICATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Walters et al.",
+      "date": "2009-08",
+      "doi": "10.1111/j.1360-0443.2009.02632.x",
+      "pmid": "19624323",
+      "n": 147,
+      "control": "randomized immediate vs delayed assessment",
+      "measurement": "peak BAC; AUDIT; drinking volume",
+      "effect": "peak BAC d=-0.373; AUDIT low score OR=2.55; no effect on overall volume",
+      "direction": "mixed",
+      "confounder": "reported drinking; not biological control; no CI extracted",
+      "species": "human",
+      "type": "randomized_human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19624323/",
+      "uncertainty": null,
+      "access": "abstract",
+      "new": true
+    },
+    {
+      "author": "Kypri et al.",
+      "date": "2007-01",
+      "doi": "10.1111/j.1360-0443.2006.01632.x",
+      "pmid": "17207124",
+      "n": 293,
+      "control": "randomized leaflet vs leaflet plus assessment",
+      "measurement": "12-month drinking frequency and amount",
+      "effect": "consumption ratio 0.82; heavy episodes ratio 0.66",
+      "direction": "support",
+      "confounder": "self-report and social desirability",
+      "species": "human",
+      "type": "randomized_human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17207124/",
+      "uncertainty": "consumption ratio 95% CI 0.68–0.98; heavy episodes 0.47–0.91",
+      "access": "abstract",
+      "new": true
+    },
+    {
+      "author": "Clemes & Parker",
+      "date": "2009-03",
+      "doi": "10.1249/mss.0b013e31818cae32",
+      "pmid": "19204581",
+      "n": 63,
+      "control": "within-person sealed, unsealed, diary; first covert period fixed",
+      "measurement": "steps/day",
+      "effect": "8362±2600 covert vs 9635±2709 diary; p<0.003",
+      "direction": "support",
+      "confounder": "order of first period; feedback and diary bundled",
+      "species": "human",
+      "type": "controlled_human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204581/",
+      "uncertainty": null,
+      "access": "abstract",
+      "new": false
+    },
+    {
+      "author": "Fazzino et al.",
+      "date": "2016-01",
+      "doi": "10.1016/j.addbeh.2015.08.011",
+      "pmid": "26363306",
+      "n": 856,
+      "control": "randomized web intervention with vs without assessments",
+      "measurement": "drinking and protective behaviors at month 1",
+      "effect": "no significant between-arm differences",
+      "direction": "counterevidence",
+      "confounder": "self-report; missing-data imputation; not equivalence",
+      "species": "human",
+      "type": "randomized_human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26363306/",
+      "uncertainty": null,
+      "access": "abstract",
+      "new": true
+    },
+    {
+      "author": "Emenyonu et al.",
+      "date": "2017-03",
+      "doi": "10.15288/jsad.2017.78.296",
+      "pmid": "28317511",
+      "n": 314,
+      "control": "randomized quarterly vs single terminal assessment; analyzed n=314",
+      "measurement": "AUDIT-C or PEth ≥50 ng/ml",
+      "effect": "53.7% vs 51.1% unhealthy drinking; p=.64",
+      "direction": "counterevidence",
+      "confounder": "analyzed subset; HIV care context; not equivalence",
+      "species": "human",
+      "type": "randomized_human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28317511/",
+      "uncertainty": null,
+      "access": "abstract",
+      "new": true
+    }
+  ],
+  "source_summary": {
+    "screened": 5,
+    "new_dois": 4,
+    "new_pmids": 4,
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "name": "Ξ-REACTIVITY-PARTIAL-TRANSPORT",
+    "state_model": {
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "x": "latent skill, physiology and eligibility trajectory",
+      "u": "safe voluntary operator",
+      "v": "randomized interim audit exposure, feedback hidden",
+      "w": "context, shared arousal, expectation and disturbances",
+      "theta": "unknown"
+    },
+    "types": {
+      "z": "randomized audit policy 0 or 1",
+      "C": "trajectory category: eligible failure, eligible success, ineligible",
+      "R": "terminal reference observed",
+      "o_z": "subprobability vector P(C=i,R=1|do(z))",
+      "m_z": "P(R=0|do(z))"
+    },
+    "assumptions": [
+      "random allocation, consistency, no interference, independent participant trajectories, same terminal probe in both arms; prior state only if probe nonreactive or separately bounded",
+      "missing categories unconstrained; reference accuracy must be independently validated",
+      "calibration policy fixed before independent validation; same target population"
+    ],
+    "derivation": "For every nonempty proper subset S of three categories, D(S)=o0(S)-o1(S). Sharp upper TV=max_S[D(S)+m0,0]; sharp lower TV=max_S[D(S)-m1,0]. Upper achieved by placing arm0 missing in maximizing S and arm1 outside. Lower achieved by maximizing common mass: start with componentwise minimum, allocate arm1 missing to positive arm0 excess and arm0 missing to arm1 excess; any residual missing can be allocated jointly. This is standard coupling/partial identification applied to joint trajectory categories. Randomization identifies arm-level distributions, not individual counterfactual couplings.",
+    "finite_sample": "Use simultaneous multinomial confidence regions for four observed categories (including missing), optimize endpoints over regions; not executed here. Terminal reference error adds independently certified TV budget. Eligibility positivity required; no finite-sample transport claim from plug-in bounds.",
+    "falsification": "Independent randomized replication; reject utility if upper TV plus reference uncertainty exceeds locked transport tolerance or denominator lower bound fails. Matching marginals do not identify joint category."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.96-REACTIVITY-PARTIAL-TRANSPORT",
+    "baseline": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "log four terminal categories including missing",
+      "SELECTOR": "compare fixed and preregistered two-stage validation at same risk/power",
+      "OPERATOR": "retain all seven; SCAN not presumed passive",
+      "LEARNER": "participant-level independent training and validation",
+      "GUARD": "veto on missingness, positivity, reference uncertainty, adverse events"
+    },
+    "experiment": {
+      "design": "2x2 randomization SCAN vs matched neutral attention active control, interim feedback-hidden audit vs no interim audit; common terminal first probe; blinded outcome adjudication; randomize first terminal probe day 1/7/28 between participants to avoid repeated probe reactivity; preregister duration and order, 12-min baseline candidate, no superiority claim",
+      "measures": {
+        "attention": "task accuracy and RT",
+        "return_from_wandering": "return latency",
+        "acceptance": "validated scale",
+        "emotion_regulation": "separate scale/behavior",
+        "interoception": "objective discrimination with bias separately",
+        "positive_affect": "validated affect scale",
+        "cognitive_cost": "time and perceived effort",
+        "safety": "adverse event and withdrawal"
+      },
+      "controls": "expectation, active control, common arousal and motion, differential missingness, measurement bias; independent external replication; no feedback during retention; all missing tracked; no clinical threshold inferred"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "audit_assignment",
+      "measurement_awareness",
+      "reported_state",
+      "latent_state",
+      "eligibility",
+      "missingness",
+      "joint_category_TV",
+      "transport_certificate",
+      "audit_cost"
+    ],
+    "edges": [
+      {
+        "from": "audit_assignment",
+        "to": "measurement_awareness",
+        "sign": "possible_positive",
+        "evidence": [
+          "19204581",
+          "19624323"
+        ],
+        "condition": "context-dependent"
+      },
+      {
+        "from": "measurement_awareness",
+        "to": "latent_state",
+        "sign": "unknown",
+        "evidence": [
+          "19204581",
+          "28317511"
+        ],
+        "condition": "behavioral proxy not selective physiology"
+      },
+      {
+        "from": "missingness",
+        "to": "joint_category_TV",
+        "sign": "increases_identification_width",
+        "evidence": "analytic bound",
+        "condition": "unrestricted completions"
+      },
+      {
+        "from": "joint_category_TV",
+        "to": "transport_certificate",
+        "sign": "negative",
+        "evidence": "analytic",
+        "condition": "positivity and reference validity"
+      },
+      {
+        "from": "audit_assignment",
+        "to": "audit_cost",
+        "sign": "positive",
+        "evidence": "hypothesis",
+        "condition": "per audit cost"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function run(){\nconst N=8; const arms=[];for(let a=0;a<=N;a++)for(let b=0;b<=N-a;b++)for(let c=0;c<=N-a-b;c++){let m=N-a-b-c,cs=[];for(let i=0;i<=m;i++)for(let j=0;j<=m-i;j++)cs.push([a+i,b+j,c+m-i-j]);arms.push({o:[a,b,c],m,cs})}\nlet pairs=0,viol=0,completions=0;\nfor(const A of arms)for(const B of arms){let lo=0,hi=0;for(let s=1;s<7;s++){let d=A.o.reduce((v,x,i)=>v+((s>>i)&1?x-B.o[i]:0),0);lo=Math.max(lo,d-B.m);hi=Math.max(hi,d+A.m)}let min=N,max=0;for(const a of A.cs)for(const b of B.cs){let tv=a.reduce((v,x,i)=>v+Math.max(0,x-b[i]),0);min=Math.min(min,tv);max=Math.max(max,tv);completions++}pairs++;if(lo!==min||hi!==max)viol++}\nfunction dist(n,p){let a=[Math.pow(1-p,n)];for(let k=1;k<=n;k++)a.push(a[k-1]*(n-k+1)/k*p/(1-p));return a}\nfunction cdf(a,k){if(k<0)return 0;return a.slice(0,k+1).reduce((s,x)=>s+x,0)}\nfunction crit(a,alpha){let s=0,k=-1;while(k+1<a.length&&s+a[k+1]<=alpha){s+=a[++k]}return k}\nconst p0=.05,p1=.015,alpha=.02, fallback=1000,acquire=40,c=2;let fixed=null,seq=null,fixedCount=0,seqCount=0,violRisk=0;let zeroN=Math.ceil(Math.log(alpha)/Math.log(1-p0));let zpow=Math.pow(1-p1,zeroN);const zero={n:zeroN,k:0,power:zpow,size:Math.pow(1-p0,zeroN),cost:acquire+c*zeroN+fallback*(1-zpow)};\nfor(let n=1;n<=800;n++){let a=dist(n,p0),b=dist(n,p1),k=crit(a,alpha),power=cdf(b,k),size=cdf(a,k),cost=acquire+c*n+fallback*(1-power);fixedCount++;if(size>alpha+1e-12)violRisk++;if(power>=.8&&(!fixed||cost<fixed.cost))fixed={n,k,power,size,cost};}\nfor(let n=100;n<=800;n+=10)for(let n1=40;n1<n;n1+=20){let a=dist(n,p0),k=crit(a,.015),a1=dist(n1,p0),k1=crit(a1,.005);if(k<0||k1<0||k1>=k)continue;function evalp(p){let d1=dist(n1,p),d2=dist(n-n1,p),pass=cdf(d1,k1),cont=0;for(let j=k1+1;j<=Math.min(k,n1);j++){cont+=d1[j];pass+=d1[j]*cdf(d2,k-j)}return {pass,en:n1+(n-n1)*cont}}let e0=evalp(p0),e1=evalp(p1),cost=acquire+c*e1.en+fallback*(1-e1.pass);seqCount++;if(e0.pass>alpha+1e-12)violRisk++;if(e1.pass>=.8&&(!seq||cost<seq.cost))seq={n,n1,k,k1,power:e1.pass,size:e0.pass,en:e1.en,cost};}\nreturn {pairs,completions,viol,fixedCount,seqCount,violRisk,zero,fixed,seq,p0,p1,alpha,c,fallback,acquire,missing_counterexample:{observed0:[.01,.49,.4],observed1:[.01,.49,.4],missing0:.1,missing1:.1,tv_interval:[0,.1],risk0_possible:[.02,.11/.6]}}\n}",
+    "output": {
+      "pairs": 27225,
+      "completions": 1656369,
+      "viol": 0,
+      "fixedCount": 800,
+      "seqCount": 1190,
+      "violRisk": 0,
+      "zero": {
+        "n": 77,
+        "k": 0,
+        "power": 0.312312774367902,
+        "size": 0.01926271979590445,
+        "cost": 881.687225632098
+      },
+      "fixed": {
+        "n": 237,
+        "k": 5,
+        "power": 0.8517428560850407,
+        "size": 0.019994581702192694,
+        "cost": 662.2571439149592
+      },
+      "seq": {
+        "n": 330,
+        "n1": 220,
+        "k": 8,
+        "k1": 3,
+        "power": 0.938339747645203,
+        "size": 0.016562312190697405,
+        "en": 265.5067021640392,
+        "cost": 632.6736566828754
+      },
+      "p0": 0.05,
+      "p1": 0.015,
+      "alpha": 0.02,
+      "c": 2,
+      "fallback": 1000,
+      "acquire": 40,
+      "missing_counterexample": {
+        "observed0": [
+          0.01,
+          0.49,
+          0.4
+        ],
+        "observed1": [
+          0.01,
+          0.49,
+          0.4
+        ],
+        "missing0": 0.1,
+        "missing1": 0.1,
+        "tv_interval": [
+          0,
+          0.1
+        ],
+        "risk0_possible": [
+          0.02,
+          0.18333333333333335
+        ]
+      }
+    },
+    "scope": "synthetic exhaustive integer grid and binomial recurrence numerical; not biological data; two-stage risk proof by union bound and monotone rejection for p>=p0"
+  },
+  "APOLLO_69": {
+    "cost_model": "40 acquisition + 2 per eligible independent trajectory (e.g. 1 recruitment unit at 50% eligibility) + 1000 fallback if fail; direct=1000; hypothetical; both stages use frozen cohort and eligibility before outcome; missing pessimistically counted as eligible failures, which cannot reduce conditional failure ratio; positivity, reference validity and cost of transport RCT additional",
+    "optimization": "grid search fixed n 1..800; two stage n 100..800 step10, n1 40..n-1 step20; early accept k1 with .005 budget, final threshold k with .015; early reject if k exceeded; no repeated unplanned testing; not global optimum",
+    "output": {
+      "pairs": 27225,
+      "completions": 1656369,
+      "viol": 0,
+      "fixedCount": 800,
+      "seqCount": 1190,
+      "violRisk": 0,
+      "zero": {
+        "n": 77,
+        "k": 0,
+        "power": 0.312312774367902,
+        "size": 0.01926271979590445,
+        "cost": 881.687225632098
+      },
+      "fixed": {
+        "n": 237,
+        "k": 5,
+        "power": 0.8517428560850407,
+        "size": 0.019994581702192694,
+        "cost": 662.2571439149592
+      },
+      "seq": {
+        "n": 330,
+        "n1": 220,
+        "k": 8,
+        "k1": 3,
+        "power": 0.938339747645203,
+        "size": 0.016562312190697405,
+        "en": 265.5067021640392,
+        "cost": 632.6736566828754
+      },
+      "p0": 0.05,
+      "p1": 0.015,
+      "alpha": 0.02,
+      "c": 2,
+      "fallback": 1000,
+      "acquire": 40,
+      "missing_counterexample": {
+        "observed0": [
+          0.01,
+          0.49,
+          0.4
+        ],
+        "observed1": [
+          0.01,
+          0.49,
+          0.4
+        ],
+        "missing0": 0.1,
+        "missing1": 0.1,
+        "tv_interval": [
+          0,
+          0.1
+        ],
+        "risk0_possible": [
+          0.02,
+          0.18333333333333335
+        ]
+      }
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "randomized measurement reactivity design and missingness-robust joint transport bound; nonzero event validation with fixed power target",
+    "ATARAXIA_to_BKM": "Can independent terminal recontact or planned missingness reduce joint uncertainty enough to pay its cost, without reactivity changing eligibility?"
+  },
+  "negative_null": [
+    "Identical observed distributions can hide TV up to missing mass; risk of eligible failure can rise from 2% to 18.33% in illustrative completion.",
+    "No individual causal response identified by randomizing audit alone.",
+    "Zero-event plan cannot meet power target in chosen scenario; clinical superiority, biological access, feedback-free retention untested."
+  ],
+  "red_team": [
+    "Reference may itself perturb prior state; no proof of nonreactivity.",
+    "Post-assignment eligibility conditioning is not causal subgroup effect; report ITT joint category and arm-specific descriptive conditional risks.",
+    "Missingness upper bound can render design infeasible; independent selection positivity gate essential.",
+    "Cost grid ignores fixed reference and safety costs and population drift; alpha only applies to validation, allocate separate transport budget."
+  ],
+  "next_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
+  "open_questions": [
+    "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?"
+  ],
+  "safety": "Literature, mathematics, simulation and supervised design only; low-intensity natural breathing only, stop for distress and seek appropriate professional care; no risky physiological manipulation or clinical replacement."
+}
