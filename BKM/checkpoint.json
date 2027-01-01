@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-236",
-  "last_path": "BKM/runs/20270101T171100Z-BKM-236.json",
-  "last_commit": "f37b589c7ad116ac9e9b6de0961263363ab24b09",
+  "last_run": "BKM-237",
+  "last_path": "BKM/runs/20270101T181100Z-BKM-237.json",
+  "last_commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1107,9 +1107,15 @@
     "10.1097/HJH.0000000000003667",
     "10.1093/ehjdh/ztaf027",
     "10.1007/s00421-026-06404-5",
-    "10.3390/diagnostics16223713"
+    "10.3390/diagnostics16223713",
+    "10.1088/1361-6579/ab225a",
+    "10.3233/SHTI260087",
+    "10.3390/s22155831",
+    "10.1049/htl.2017.0039",
+    "10.3390/s23073429",
+    "10.3233/SHTI220370"
   ],
-  "next_frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
+  "next_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2516,10 +2522,16 @@
     "38288945",
     "40703134",
     "42782336",
-    "43088795"
+    "43088795",
+    "31100748",
+    "42119123",
+    "35957395",
+    "29750114",
+    "37050488",
+    "35592983"
   ],
-  "next_question": "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
-  "last_delta": "Expiring two-look audit, alpha spending, forward drift and positivity veto; synthetic economics",
+  "next_question": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
+  "last_delta": "Quiet-stratum random audit; residual denominator and minimax audit economics",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2533,17 +2545,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.91-EXPIRING-CERTIFICATE",
+    "candidate": "v0.92-QUIET-STRATUM-AUDIT",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270101T171100Z-BKM-236.json",
-    "next_question": "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
-    "last_run": "BKM-236",
+    "last_path": "BKM/runs/20270101T181100Z-BKM-237.json",
+    "next_question": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
+    "last_run": "BKM-237",
     "superiority_established": false,
-    "change": "Expiring certificate, independent denominator veto",
-    "last_commit": "f37b589c7ad116ac9e9b6de0961263363ab24b09",
-    "next_frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
-    "version_candidate": "v0.91-EXPIRING-CERTIFICATE",
-    "latest_candidate": "v0.91-EXPIRING-CERTIFICATE"
+    "change": "Independent quiet-stratum audit with residual denominator gate",
+    "last_commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
+    "next_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
+    "version_candidate": "v0.92-QUIET-STRATUM-AUDIT",
+    "latest_candidate": "v0.92-QUIET-STRATUM-AUDIT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2619,7 +2631,8 @@
     "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?",
     "Can shared calibration uncertainty be allocated once across multiple operator/context/history-specific target certificates, using independent residual transport tests and participant blocks, with drift-triggered renewal and a simultaneous familywise budget, while avoiding rare induced-stratum denominator collapse?",
     "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?",
-    "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?"
+    "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
+    "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7102,8 +7115,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T171100Z",
-  "ataraxia_candidate": "v0.91-EXPIRING-CERTIFICATE",
+  "last_slot": "20270101T181100Z",
+  "ataraxia_candidate": "v0.92-QUIET-STRATUM-AUDIT",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7166,8 +7179,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-CERTIFICATE-RENEWAL-UNDER-DRIFT",
-  "frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
+  "previous_frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
+  "frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -9587,6 +9600,121 @@
       "Forward transport and reference bound .03 unvalidated; arbitrary post-audit jumps defeat guarantee. Independent positivity check via exact binomial lower bound with .01/[t(t+1)] budget specified, not numerically tested. Missing truth blocks certification.",
       "Synthetic costs and methodological thresholds, not clinical standards. Enriched representative sample assumed; direct fallback assumed valid. Acquisition, denominator audit, mandatory independent safety not priced. Screening cost in expectation, not worst case.",
       "Floating-point binomial enumeration, not formal proof. Historical cohort overlap unknown. No human experiment, selective or bidirectional control, retention or clinical superiority."
+    ]
+  },
+  "bkm237_open_question": {
+    "question": "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
+    "output": {
+      "checks": 43792,
+      "viol": 0,
+      "sharp": 1139,
+      "sharpViol": 0,
+      "monotoneChecks": 29087,
+      "monotoneViol": 0,
+      "scenarios": [
+        {
+          "N": 100,
+          "e": 0,
+          "feasible": 2,
+          "best": {
+            "k": 98,
+            "K0": 1,
+            "err": 0.019999999999999966,
+            "pass": 0.019999999999999966,
+            "worstSaving": -34.96,
+            "zeroSaving": -33
+          }
+        },
+        {
+          "N": 100,
+          "e": 1,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 100,
+          "e": 2,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 400,
+          "e": 0,
+          "feasible": 302,
+          "best": {
+            "k": 86,
+            "K0": 16,
+            "err": 0.019104968073435986,
+            "pass": 0.3781660199636468,
+            "worstSaving": 83.7441302685851,
+            "zeroSaving": 279
+          }
+        },
+        {
+          "N": 400,
+          "e": 1,
+          "feasible": 188,
+          "best": {
+            "k": 139,
+            "K0": 14,
+            "err": 0.019803585626699628,
+            "pass": 0.17981539008845115,
+            "worstSaving": 11.931816813085753,
+            "zeroSaving": 226
+          }
+        },
+        {
+          "N": 400,
+          "e": 2,
+          "feasible": 0,
+          "best": null
+        },
+        {
+          "N": 900,
+          "e": 0,
+          "feasible": 820,
+          "best": {
+            "k": 79,
+            "K0": 42,
+            "err": 0.019182790227505516,
+            "pass": 0.4357356881688357,
+            "worstSaving": 322.7389999866141,
+            "zeroSaving": 786
+          }
+        },
+        {
+          "N": 900,
+          "e": 1,
+          "feasible": 736,
+          "best": {
+            "k": 125,
+            "K0": 39,
+            "err": 0.01947353442982261,
+            "pass": 0.2586494900675741,
+            "worstSaving": 165.45335480236992,
+            "zeroSaving": 740
+          }
+        },
+        {
+          "N": 900,
+          "e": 2,
+          "feasible": 653,
+          "best": {
+            "k": 168,
+            "K0": 37,
+            "err": 0.019460646708710474,
+            "pass": 0.1543128073132765,
+            "worstSaving": 77.95697495331841,
+            "zeroSaving": 697
+          }
+        }
+      ]
+    },
+    "limits": [
+      "Frozen finite cohort of participant blocks with proxy fixed before random audit, uniform without replacement; no independence of errors required. No future-use claim without independent temporal bridge. Reference must be independently validated against precontact truth; missing results reject. At most e missed audited errors is structural, not established empirically. Additional confidence budget if estimated.",
+      "Guarantee concerns fraction of erroneous unresolved quiet blocks and probability of issuing an invalid certificate, not individual harm. No proxy sensitivity assumed. Rare subgroup separately defined before audit; if unknown membership or denominator, refuse certification. No data-driven repeated looks without spending.",
+      "Expected cost lower bound for savings assumes no false positives and reusable perfect fallback on every rejected batch; acquisition=40 amortized over four batches, proxy cost=25 per batch, audit=1 per block, all triggers fully referenced. Mandatory safety and screening cost omitted, e and thresholds arbitrary, no clinical safety inference. Full audit may itself have biological reference bias.",
+      "Finite small-grid probability arithmetic floating point; exact analytic hypergeometric formula, not formal machine proof. No human intervention, raw-data reanalysis, control selectivity, bidirectionality, retention or superiority. Historical cohort overlap unknown; Hainzl and Vinatzer share authors; distinct DOI does not prove independent cohorts."
     ]
   }
 }
