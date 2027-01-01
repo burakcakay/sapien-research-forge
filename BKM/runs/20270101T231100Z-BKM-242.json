@@ -1,0 +1,736 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-242",
+  "slot_utc": "20270101T231100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-241",
+    "path": "BKM/runs/20270101T221100Z-BKM-241.json",
+    "commit": "1851ae0b5c6bf328077668fc94fc9d833958db75",
+    "frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING"
+  },
+  "source_ledger": [
+    {
+      "author": "Terada et al.",
+      "date": "2026-11-04",
+      "doi": "10.1093/aje/kwag080",
+      "pmid": "42127309",
+      "n": 1500,
+      "control": "no reminder vs postcard vs resending questionnaire",
+      "measurement": "60-day response percent; JPY per response",
+      "effect": "0.8%,12.1%,35.5%; JPY 867 vs 503",
+      "uncertainty": "p<.001; final analyzed groups 492/486/487",
+      "confounder": "survey response, not latent physiological truth; timing 7 months",
+      "direction": "support",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42127309/",
+      "new": true
+    },
+    {
+      "author": "Pires et al.",
+      "date": "2026-11-07",
+      "doi": "10.1016/j.jclinepi.2026.112587",
+      "pmid": "42998741",
+      "n": 5756,
+      "control": "three randomized second-line invitation sequences; initial respondents observational reference",
+      "measurement": "participation percent and pain prevalence",
+      "effect": "3–6% second-line recruitment by two months; telephone-recruited pain prevalence 44.8% vs email 65.2%",
+      "uncertainty": "randomized subset n not stated in excerpt; CI null",
+      "confounder": "invited n, different respondent composition; cannot infer pre-contact pain reactivity",
+      "direction": "mixed",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42998741/",
+      "new": true
+    },
+    {
+      "author": "Salim Silva et al.",
+      "date": "2002-02",
+      "doi": "10.1136/jech.56.2.115",
+      "pmid": "11812810",
+      "n": 143,
+      "control": "randomized telephone reminder vs mail-only follow-up",
+      "measurement": "response RR and AUD marginal costs",
+      "effect": "RR 2.54; marginal cost per complete 15% lower",
+      "uncertainty": "95% CI 1.43–4.52",
+      "confounder": "two female samples, response not truth",
+      "direction": "support",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11812810/",
+      "new": true
+    },
+    {
+      "author": "Breen et al.",
+      "date": "2010-10",
+      "doi": "10.1111/j.1753-6405.2010.00598.x",
+      "pmid": "21040180",
+      "n": null,
+      "control": "phone call vs no call randomized nonresponders",
+      "measurement": "absolute response percent and follow-up costs",
+      "effect": "38.5% to 39.8%; authors judged phone follow-up not cost effective",
+      "uncertainty": null,
+      "confounder": "survey specific cost; no physiological measurement",
+      "direction": "counterevidence",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/21040180/",
+      "new": true
+    },
+    {
+      "author": "Ziegenfuss et al.",
+      "date": "2012-03-20",
+      "doi": "10.1186/1471-2288-12-32",
+      "pmid": "22433024",
+      "n": null,
+      "control": "phone interview vs reminder call",
+      "measurement": "completion percent and USD per completion",
+      "effect": "with signed form 29% vs 24%, p=.08; without form 43% vs 24%, p<.0001; costs depend on form",
+      "uncertainty": null,
+      "confounder": "consent requirements change completion definition; survey mode effects",
+      "direction": "mixed",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22433024/",
+      "new": true
+    },
+    {
+      "author": "Wensing and Schattenberg",
+      "date": "2005-09",
+      "doi": "10.1016/j.jclinepi.2005.03.002",
+      "pmid": "16085200",
+      "n": 955,
+      "control": "repeat questionnaire or reason request vs reminder card",
+      "measurement": "response RR",
+      "effect": "repeat mailing RR 1.60 among initial nonresponders; reason request no additional effect",
+      "uncertainty": "95% CI 1.11–2.31",
+      "confounder": "elderly survey sample; not independent validation of physiology",
+      "direction": "mixed",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/16085200/",
+      "new": true
+    },
+    {
+      "author": "Goodwin et al.",
+      "date": "2020-06-22",
+      "doi": "10.1186/s12874-020-01034-7",
+      "pmid": "32571269",
+      "n": 1824,
+      "control": "nested randomized reminder strategies in birth cohort",
+      "measurement": "response percent, deprivation score",
+      "effect": "resending yielded 25% response; phone appeared to address deprivation imbalance",
+      "uncertainty": "deprivation difference 2.65, 95% CI -15.50 to 10.20",
+      "confounder": "overall cohort n, randomized subset not extracted; selection and mode effects",
+      "direction": "mixed",
+      "type": "randomized_human",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32571269/",
+      "new": true
+    }
+  ],
+  "source_summary": {
+    "screened": 7,
+    "new_dois": 7,
+    "new_pmids": 7,
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "name": "Ξ-RECONTACT-GUARD",
+    "state_model": {
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "x": "precontact latent physiology, skill, eligibility and outcome category",
+      "u": "safe voluntary operator",
+      "v": "measurement invitation, external feedback",
+      "w": "expectancy, common arousal, context, measurement disturbance",
+      "theta": null
+    },
+    "types": {
+      "N": "frozen cohort size",
+      "M": "initially missing blocks",
+      "F": "initial known eligible failures",
+      "S": "initial known eligible successes",
+      "k": "uniform random sample from missing blocks without replacement",
+      "j": "sample reported failure or still unresolved",
+      "g": "sample reported eligible success",
+      "e": "independently valid deterministic upper cap on number of resolved labels differing from precontact truth in sampled blocks",
+      "U": "one-sided exact hypergeometric upper bound",
+      "L": "one-sided exact hypergeometric lower bound"
+    },
+    "assumptions": [
+      "Initial known F/S labels valid; otherwise independently bound their error too.",
+      "Frozen precontact categories; random sample before outcomes, no replacement, no unplanned looks. No independence of latent errors required.",
+      "Unresolved counted adverse for F and not success for S; e cap independently established, not inferred from recontact response; if probabilistic spend separate error budget.",
+      "Population transfer and causal subgroup effects not implied."
+    ],
+    "derivation": [
+      "True sampled eligible failures <= min(k,j+e); true sampled eligible successes >= max(0,g-e). Hypergeometric inversion monotone.",
+      "With probability at least 1-2alpha over sampling, missing true failure count <= U(min(k,j+e)) and missing true success count >= L(max(0,g-e)); union bound does not require independence.",
+      "Let A=F+U and B=S+L. Conditional cohort failure <= A/(A+B) if B>0; eligibility >= B/N. Gate both R<=theta and B/N>=bmin; denominator lower is sufficient not sharp. If gate fails, no certificate.",
+      "For each randomized arm separately the same method gives conservative joint-category bounds; additional alpha and joint TV or signed transport inference needed; no causal effect within postassignment selected group."
+    ],
+    "falsification": "Exhaustive finite-grid marginal coverage and monotonicity; independent prospective reference must reject e bound when precontact mismatches exceed it. No empirical e."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.97-RECONTACT-GUARD",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate initial, recontact, unresolved and eligibility records",
+      "SELECTOR": "minimize expected cost under locked error and positivity gates",
+      "OPERATOR": "keep all seven; no deletion certified",
+      "LEARNER": "train separate from held-out reference",
+      "GUARD": "abstain if e not validated, positivity fails, or adverse event unresolved"
+    },
+    "experiment": {
+      "design": "preregistered 2x2 SCAN vs matched external attention active control, interim invitation vs no interim invitation, hidden feedback; randomize independent recontact among missing; separately allocate first terminal probe at 1/7/28 days between participants, no repeated probe confounding; independently validate reference and recontact mismatch before inference",
+      "outcomes": [
+        "attention task accuracy",
+        "mind wandering return latency",
+        "acceptance scale",
+        "emotion regulation task",
+        "interoceptive accuracy independently referenced",
+        "positive affect scale",
+        "time/effort cognitive cost",
+        "adverse events and missing safety outcomes"
+      ],
+      "controls": [
+        "matched time and expectation, measure expectations separately",
+        "common arousal recorded as potential mediator/confounder, not automatic covariate adjustment",
+        "blinded outcome assessment where feasible, natural breathing",
+        "ITT joint outcomes, report arm-specific conditional risks descriptive",
+        "separate safety gate and independent replication; no benefit-cost override"
+      ],
+      "status": "design only; no clinical test or superiority"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "random_recontact",
+      "ascertainment",
+      "unresolved",
+      "reference_mismatch",
+      "conditional_risk_bound",
+      "positivity",
+      "cost",
+      "SCAN"
+    ],
+    "edges": [
+      {
+        "from": "random_recontact",
+        "to": "ascertainment",
+        "sign": "+",
+        "evidence": [
+          "10.1093/aje/kwag080",
+          "10.1016/j.jclinepi.2026.112587",
+          "10.1136/jech.56.2.115",
+          "10.1186/1471-2288-12-32",
+          "10.1016/j.jclinepi.2005.03.002",
+          "10.1186/s12874-020-01034-7"
+        ],
+        "condition": "mode/context dependent; no physiological truth inference"
+      },
+      {
+        "from": "reference_mismatch",
+        "to": "conditional_risk_bound",
+        "sign": "+",
+        "evidence": "analytic monotonicity",
+        "condition": "independent e cap"
+      },
+      {
+        "from": "unresolved",
+        "to": "conditional_risk_bound",
+        "sign": "+",
+        "evidence": "analytic worst case",
+        "condition": "unknown adverse"
+      },
+      {
+        "from": "positivity",
+        "to": "conditional_risk_bound",
+        "sign": "-",
+        "evidence": "analytic ratio",
+        "condition": "fixed upper failure count"
+      },
+      {
+        "from": "random_recontact",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "Breen et al.; synthetic model",
+        "condition": "unit cost positive"
+      },
+      {
+        "from": "SCAN",
+        "to": "reference_mismatch",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "randomized first-probe validation required"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n const C=Array.from({length:101},()=>Array(101).fill(0));for(let n=0;n<=100;n++){C[n][0]=C[n][n]=1;for(let k=1;k<n;k++)C[n][k]=C[n-1][k-1]+C[n-1][k]}\n const choose=(n,k)=>n<0||k<0||k>n?0:C[n][k];\n const pmf=(M,K,k,j)=>choose(K,j)*choose(M-K,k-j)/choose(M,k);\n function bounds(M,k,alpha){\n  let U=[],L=[];\n  for(let x=0;x<=k;x++){let u=0,l=M;for(let K=0;K<=M;K++){let left=0,right=0;for(let j=0;j<=k;j++){let p=pmf(M,K,k,j);if(j<=x)left+=p;if(j>=x)right+=p}if(left>alpha)u=Math.max(u,K);if(right>alpha)l=Math.min(l,K)}U.push(u);L.push(l)}return {U,L}\n }\n let cases=0,viol=0,maxTail=0,monotone=0,monoViol=0;\n for(let M=1;M<=25;M++)for(let k=0;k<=M;k++){const {U,L}=bounds(M,k,.01);for(let j=1;j<=k;j++){monotone+=2;if(U[j]<U[j-1])monoViol++;if(L[j]<L[j-1])monoViol++}for(let K=0;K<=M;K++){let fu=0,fl=0;for(let j=0;j<=k;j++){let p=pmf(M,K,k,j);if(U[j]<K)fu+=p;if(L[j]>K)fl+=p}cases+=2;maxTail=Math.max(maxTail,fu,fl);if(fu>.0100000001)viol++;if(fl>.0100000001)viol++}}\n const M=100,N=1000,F=10,S=490,theta=.05,bmin=.50,alpha=.01;\n let tabs=Array.from({length:M+1},(_,k)=>bounds(M,k,alpha));\n let plans=[],checks=0,massViol=0;\n for(let [label,B,G,I] of [[\"complete\",2,70,28],[\"10_unresolved\",12,62,26],[\"30_unresolved\",32,48,20]])for(let e of [0,1,3]){\n let best={mode:\"direct\",k:0,power:null,cost:1000,upperAtAll:null};\n let full=null;\n for(let k=1;k<=M;k++){\n  let pass=0,mass=0;const {U,L}=tabs[k];\n  for(let j=0;j<=Math.min(B,k);j++)for(let g=0;g<=Math.min(G,k-j);g++){\n   let prob=choose(B,j)*choose(G,g)*choose(I,k-j-g)/choose(M,k);if(prob===0)continue;mass+=prob;\n   const up=F+U[Math.min(k,j+e)],lo=S+L[Math.max(0,g-e)];\n   if(up/(up+lo)<=theta&&lo/N>=bmin)pass+=prob;\n  }\n  checks++;if(Math.abs(mass-1)>1e-9)massViol++;\n  const cost=40+3*k+1000*(1-pass);\n  const p={mode:\"recontact\",k,power:pass,cost,upperAtAll:k===M?(F+U[Math.min(k,B+e)])/(F+U[Math.min(k,B+e)]+S+L[Math.max(0,G-e)]):null};\n  if(k===M)full=p;if(cost<best.cost)best=p;\n }\n plans.push({label,B,G,I,e,best,full});\n }\n return {cases,viol,maxTail,monotone,monoViol,checks,massViol,plans,settings:{M,N,F,S,theta,bmin,alphaEach:alpha,acquisition:40,audit:3,fallback:1000},witness:{sameRecontact:{F:0,S:100},worldA:{F:0,S:100},worldB:{F:100,S:0},requiredSampleErrorCap:100}};\n}\nexperiment();",
+    "output": {
+      "cases": 12400,
+      "viol": 0,
+      "maxTail": 0.01,
+      "monotone": 5850,
+      "monoViol": 0,
+      "checks": 900,
+      "massViol": 0,
+      "plans": [
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 0,
+          "best": {
+            "mode": "recontact",
+            "k": 37,
+            "power": 0.9999999944522417,
+            "cost": 151.00000554775826,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.02097902097902098
+          }
+        },
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 1,
+          "best": {
+            "mode": "recontact",
+            "k": 42,
+            "power": 0.99434774288025,
+            "cost": 171.65225711975003,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.022727272727272728
+          }
+        },
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 3,
+          "best": {
+            "mode": "recontact",
+            "k": 53,
+            "power": 0.9990054732914877,
+            "cost": 199.9945267085123,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.026223776223776224
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 0,
+          "best": {
+            "mode": "recontact",
+            "k": 85,
+            "power": 0.9999999999999994,
+            "cost": 295.00000000000057,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.03832752613240418
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 1,
+          "best": {
+            "mode": "recontact",
+            "k": 88,
+            "power": 1,
+            "cost": 304,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.04006968641114982
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 3,
+          "best": {
+            "mode": "recontact",
+            "k": 95,
+            "power": 1,
+            "cost": 325,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.04355400696864112
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 0,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07241379310344828
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 1,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07413793103448275
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 3,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07758620689655173
+          }
+        }
+      ],
+      "settings": {
+        "M": 100,
+        "N": 1000,
+        "F": 10,
+        "S": 490,
+        "theta": 0.05,
+        "bmin": 0.5,
+        "alphaEach": 0.01,
+        "acquisition": 40,
+        "audit": 3,
+        "fallback": 1000
+      },
+      "witness": {
+        "sameRecontact": {
+          "F": 0,
+          "S": 100
+        },
+        "worldA": {
+          "F": 0,
+          "S": 100
+        },
+        "worldB": {
+          "F": 100,
+          "S": 0
+        },
+        "requiredSampleErrorCap": 100
+      }
+    },
+    "scope": "synthetic; finite-grid floating-point exact distribution sums, not machine proof or biological data"
+  },
+  "APOLLO_69": {
+    "objective": "40 + 3k + 1000(1-P(pass)); direct cost 1000; minimize over k=1..100 plus direct; scenario distribution for planning only",
+    "amortization": "Acquisition may be divided by uses only with independent validity bridge. Per-cohort recontact expense and failed-certification fallback remain recurrent; no amortization across unvalidated contexts.",
+    "missingness": "F+U and S label counts fixed before random sample for planning, assumes no interference; unknown recontact truth handled by e only in actual certificate",
+    "output": [
+      {
+        "label": "complete",
+        "B": 2,
+        "G": 70,
+        "I": 28,
+        "e": 0,
+        "best": {
+          "mode": "recontact",
+          "k": 37,
+          "power": 0.9999999944522417,
+          "cost": 151.00000554775826,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.02097902097902098
+        }
+      },
+      {
+        "label": "complete",
+        "B": 2,
+        "G": 70,
+        "I": 28,
+        "e": 1,
+        "best": {
+          "mode": "recontact",
+          "k": 42,
+          "power": 0.99434774288025,
+          "cost": 171.65225711975003,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.022727272727272728
+        }
+      },
+      {
+        "label": "complete",
+        "B": 2,
+        "G": 70,
+        "I": 28,
+        "e": 3,
+        "best": {
+          "mode": "recontact",
+          "k": 53,
+          "power": 0.9990054732914877,
+          "cost": 199.9945267085123,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.026223776223776224
+        }
+      },
+      {
+        "label": "10_unresolved",
+        "B": 12,
+        "G": 62,
+        "I": 26,
+        "e": 0,
+        "best": {
+          "mode": "recontact",
+          "k": 85,
+          "power": 0.9999999999999994,
+          "cost": 295.00000000000057,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.03832752613240418
+        }
+      },
+      {
+        "label": "10_unresolved",
+        "B": 12,
+        "G": 62,
+        "I": 26,
+        "e": 1,
+        "best": {
+          "mode": "recontact",
+          "k": 88,
+          "power": 1,
+          "cost": 304,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.04006968641114982
+        }
+      },
+      {
+        "label": "10_unresolved",
+        "B": 12,
+        "G": 62,
+        "I": 26,
+        "e": 3,
+        "best": {
+          "mode": "recontact",
+          "k": 95,
+          "power": 1,
+          "cost": 325,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 1,
+          "cost": 340,
+          "upperAtAll": 0.04355400696864112
+        }
+      },
+      {
+        "label": "30_unresolved",
+        "B": 32,
+        "G": 48,
+        "I": 20,
+        "e": 0,
+        "best": {
+          "mode": "direct",
+          "k": 0,
+          "power": null,
+          "cost": 1000,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 0,
+          "cost": 1340,
+          "upperAtAll": 0.07241379310344828
+        }
+      },
+      {
+        "label": "30_unresolved",
+        "B": 32,
+        "G": 48,
+        "I": 20,
+        "e": 1,
+        "best": {
+          "mode": "direct",
+          "k": 0,
+          "power": null,
+          "cost": 1000,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 0,
+          "cost": 1340,
+          "upperAtAll": 0.07413793103448275
+        }
+      },
+      {
+        "label": "30_unresolved",
+        "B": 32,
+        "G": 48,
+        "I": 20,
+        "e": 3,
+        "best": {
+          "mode": "direct",
+          "k": 0,
+          "power": null,
+          "cost": 1000,
+          "upperAtAll": null
+        },
+        "full": {
+          "mode": "recontact",
+          "k": 100,
+          "power": 0,
+          "cost": 1340,
+          "upperAtAll": 0.07758620689655173
+        }
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Randomly audit missing outcomes without MAR assumption; separate recontact label error and positivity from response count.",
+    "ATARAXIA_to_BKM": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?"
+  },
+  "negative_null": [
+    "Even 100% response can leave precontact truth unidentified if recontact transforms categories; witness in output.",
+    "Response increase need not justify costs; Breen trial.",
+    "No new selective, bidirectional control, feedback-free retention, efficacy or clinical superiority."
+  ],
+  "red_team": [
+    "e deterministic cap is a strong unvalidated assumption; arbitrary reactivity destroys certificate; independent reference needed.",
+    "Known initial labels may also be reactive; no unobserved counterfactual recovered.",
+    "Finite cohort only, no prospective drift validity; repeated or stratified tests require prespecified error budget.",
+    "Cost model excludes mandatory safety, reference calibration and recruitment; direct assumed valid; synthetic thresholds are methodological not clinical.",
+    "DOI/PMID uniqueness not participant independence; abstract-level extraction."
+  ],
+  "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+  "open_questions": [
+    "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?"
+  ],
+  "safety": "Literature/math/simulation/design only; natural breathing, low intensity, stop for distress and seek professional care; no hypoxia, breath holds, hyperventilation, temperature extremes, fasting, medication, cardiac or neurochemical manipulation."
+}
