@@ -1,0 +1,399 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-236",
+  "slot_utc": "20270101T171100Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "id": "BKM-235",
+    "path": "BKM/runs/20270101T161100Z-BKM-235.json",
+    "commit": "d51c6e733cfc29202ed5840a6da4c58504d9aed2",
+    "frontier": "Ξ-CERTIFICATE-RENEWAL-UNDER-DRIFT"
+  },
+  "source_ledger": [
+    {
+      "author": "Derendinger et al.",
+      "date": "2024-01-23",
+      "doi": "10.1097/HJH.0000000000003667",
+      "pmid": "38288945",
+      "n": 166,
+      "kind": "controlled_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38288945/",
+      "control": "simultaneous cuff ambulatory BP",
+      "measurement": "difference from calibration mmHg",
+      "effect": "SBP 7.4 cuff vs 1.8 cuffless; DBP 6.6 vs 1.6",
+      "uncertainty": "SD 13.2 vs 8.3; 6.8 vs 5.8; p<.0001",
+      "confounder": "device specific, shared calibration reference",
+      "access": "abstract"
+    },
+    {
+      "author": "van Vliet et al.",
+      "date": "2025-03-27",
+      "doi": "10.1093/ehjdh/ztaf027",
+      "pmid": "40703134",
+      "n": 150,
+      "kind": "controlled_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40703134/",
+      "control": "daily automated cuff; separate 40-patient 24h arm",
+      "measurement": "reported mean error mmHg",
+      "effect": "day 28 SBP 2.49 DBP 2.98",
+      "uncertainty": "SD 3.10,3.48",
+      "confounder": "industry relationships; average not rare tail",
+      "access": "abstract and figure captions"
+    },
+    {
+      "author": "Schoenmakers et al.",
+      "date": "2026-09-24",
+      "doi": "10.1007/s00421-026-06404-5",
+      "pmid": "42782336",
+      "n": 41,
+      "kind": "controlled_human",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42782336/",
+      "control": "cuff reference, held-out vs reused calibration samples",
+      "measurement": "ICC, MAE mmHg",
+      "effect": "ICC>0.7; held-out MAE 10.1–12.9; mental stress response not detected",
+      "uncertainty": "59.2–68.5% within 10 mmHg",
+      "confounder": "young healthy sample; condition-matched split not future-time split; 50 recruited",
+      "access": "publisher methods and abstract"
+    },
+    {
+      "author": "Lee et al.",
+      "date": "2026-11-10",
+      "doi": "10.3390/diagnostics16223713",
+      "pmid": "43088795",
+      "n": null,
+      "kind": "secondary_human_data",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43088795/",
+      "control": "1295 training, 229 disjoint test, 17 external cases; baseline models",
+      "measurement": "MAE mmHg, AUC, sensitivity",
+      "effect": "AUC .94, zero sensitivity at chosen threshold; event-triggered not better than periodic; 47KB model within .2 mmHg of 1.5MB",
+      "uncertainty": "external n=17; CI unavailable",
+      "confounder": "possible dataset overlap, secondary analysis",
+      "access": "abstract"
+    }
+  ],
+  "source_summary": {
+    "new": 4,
+    "duplicates": 6,
+    "primary": 3,
+    "prior_counterevidence": {
+      "doi": "10.1080/08037051.2026.2707794",
+      "pmid": "42775845",
+      "n": 30,
+      "effect": "no observed temporal drift in 6 weeks; large SD, not equivalence"
+    },
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "model": {
+      "x": "physiology, measurement bias, context and skill state",
+      "u": "voluntary input",
+      "v": "feedback",
+      "w": "disturbances",
+      "y": "H(x;epoch)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)"
+    },
+    "type": "analytic synthesis of established exact binomial tests and union bound",
+    "theorem": "If next-use conditional mismatch <= p_t+eta_t, use q_t=threshold-eta_t>0. At each of two predeclared looks n,k accept if BinomialCDF(k;n,q_t)<=alpha_t/2 and independent prevalence lower bound>0. For p_t>=q_t, probability of acceptance <=alpha_t=.04/[t(t+1)]; reserve .01/[t(t+1)] for prevalence. Sum <=.05. Requires valid forward/reference bound, not inferred from absence of alarm.",
+    "derivation": "Lower binomial tail nonincreasing in p; sum individual test errors over looks and epochs. Separate denominator lower bound. No independence across epochs required.",
+    "falsification": "Independent first-probe mismatch exceeds forward bound, or stratum membership/positivity assumptions fail; invalidate and abstain.",
+    "control_access": null
+  },
+  "ATARAXIA": {
+    "candidate": "v0.91-EXPIRING-CERTIFICATE",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "epoch/version, independently ascertained strata",
+      "SELECTOR": "two-look audit or valid fallback",
+      "OPERATOR": "retain seven operators, natural breathing",
+      "LEARNER": "fresh participant blocks, separate calibration/test",
+      "GUARD": "expiry, missing truth, denominator, forward drift and independent adverse-event veto"
+    },
+    "experiment": {
+      "design": "2x2 SCAN vs matched neutral attention crossed with audit frequency; equal time/contact, randomized blocks, blinded scoring, independent delayed first feedback-free probe and daily-life transfer, separate confirmatory replication; no deletion without noninferiority and safety",
+      "endpoints": [
+        "attention accuracy",
+        "return latency",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy against reference",
+        "positive affect",
+        "cognitive load and time",
+        "adverse events and dropout"
+      ],
+      "confounders": [
+        "expectancy",
+        "common arousal",
+        "measurement reactivity",
+        "individual differences",
+        "missingness"
+      ],
+      "safety": "low intensity natural breathing only, stop on distress, independent oversight; not treatment"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "calibration_age",
+      "transport_error",
+      "audit_bound",
+      "rare_denominator",
+      "GUARD",
+      "cost",
+      "actual_control"
+    ],
+    "edges": [
+      {
+        "from": "calibration_age",
+        "to": "transport_error",
+        "sign": "unknown",
+        "evidence": [
+          "10.1097/HJH.0000000000003667",
+          "10.1093/ehjdh/ztaf027",
+          "10.1007/s00421-026-06404-5",
+          "10.3390/diagnostics16223713"
+        ],
+        "condition": "device and context specific"
+      },
+      {
+        "from": "transport_error",
+        "to": "audit_bound",
+        "sign": "+",
+        "evidence": "analytic",
+        "condition": "independently bounded gap"
+      },
+      {
+        "from": "rare_denominator",
+        "to": "GUARD_veto",
+        "sign": "-",
+        "evidence": "analytic",
+        "condition": "zero lower bound veto"
+      },
+      {
+        "from": "GUARD",
+        "to": "cost",
+        "sign": "unknown",
+        "evidence": "synthetic",
+        "condition": "fallback and screening"
+      },
+      {
+        "from": "audit_bound",
+        "to": "actual_control",
+        "sign": "unknown",
+        "evidence": "null",
+        "condition": "measurement not causal access"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){const q=.07,A=.04;function pmf(n,p){if(p===0||p===1)return Array.from({length:n+1},(_,i)=>+(i===n*p));let a=[(1-p)**n];for(let i=1;i<=n;i++)a.push(a[i-1]*(n-i+1)/i*p/(1-p));return a}function cut(n,b){let k=-1,s=0;for(const [i,v] of pmf(n,q).entries()){s+=v;if(s<=b)k=i;else break}return k}function plan(t,p){const budget=A/(t*(t+1)),k1=cut(100,budget/2),k2=cut(250,budget/2),a=pmf(100,p),b=pmf(150,p);let early=0,late=0;for(let i=0;i<a.length;i++){if(i<=k1){early+=a[i];continue}for(let j=0;j<b.length&&i+j<=k2;j++)late+=a[i]*b[j]}let pass=early+late,expectedN=100+150*(1-early);return{t,p,budget,k1,k2,early,late,pass,expectedN,expectedCost:expectedN+400*(1-pass),screenedCostAt1Percent:expectedN*11+400*(1-pass)}}let checks=0,violations=0,maxRatio=0;for(let t=1;t<=40;t++)for(let j=7;j<=80;j++){let r=plan(t,j/100);checks++;if(r.pass>r.budget+1e-12)violations++;maxRatio=Math.max(maxRatio,r.pass/r.budget)}return{checks,violations,maxRatio,examples:[1,4,16].flatMap(t=>[.01,.04,.07,.12].map(p=>plan(t,p))),rare:{zeroPositive100:.99**100,nForAtLeastOne95:Math.ceil(Math.log(.05)/Math.log(.99))},alphaSum10000:.05*10000/10001,q,anchorAndGap:.03,totalThreshold:.10}}",
+    "output": {
+      "checks": 2960,
+      "violations": 0,
+      "maxRatio": 0.6317471674231017,
+      "examples": [
+        {
+          "t": 1,
+          "p": 0.01,
+          "budget": 0.02,
+          "k1": 1,
+          "k2": 8,
+          "early": 0.7357619789229557,
+          "late": 0.2632453450155645,
+          "pass": 0.9990073239385202,
+          "expectedN": 139.63570316155665,
+          "expectedCost": 140.03277358614855,
+          "screenedCostAt1Percent": 1536.389805201715
+        },
+        {
+          "t": 1,
+          "p": 0.04,
+          "budget": 0.02,
+          "k1": 1,
+          "k2": 8,
+          "early": 0.08716331668738954,
+          "late": 0.26134832147172044,
+          "pass": 0.34851163815910996,
+          "expectedN": 236.92550249689157,
+          "expectedCost": 497.52084723324754,
+          "screenedCostAt1Percent": 2866.775872202163
+        },
+        {
+          "t": 1,
+          "p": 0.07,
+          "budget": 0.02,
+          "k1": 1,
+          "k2": 8,
+          "early": 0.006012915409246498,
+          "late": 0.006622027939215533,
+          "pass": 0.012634943348462033,
+          "expectedN": 249.09806268861303,
+          "expectedCost": 644.0440853492282,
+          "screenedCostAt1Percent": 3135.0247122353585
+        },
+        {
+          "t": 1,
+          "p": 0.12,
+          "budget": 0.02,
+          "k1": 1,
+          "k2": 8,
+          "early": 0.00004108661910049134,
+          "late": 6.121114842101085e-7,
+          "pass": 0.000041698730584701446,
+          "expectedN": 249.9938370071349,
+          "expectedCost": 649.977157514901,
+          "screenedCostAt1Percent": 3149.9155275862504
+        },
+        {
+          "t": 4,
+          "p": 0.01,
+          "budget": 0.002,
+          "k1": 0,
+          "k2": 5,
+          "early": 0.3660323412732292,
+          "late": 0.5943259218460131,
+          "pass": 0.9603582631192422,
+          "expectedN": 195.09514880901563,
+          "expectedCost": 210.95184356131875,
+          "screenedCostAt1Percent": 2161.903331651475
+        },
+        {
+          "t": 4,
+          "p": 0.04,
+          "budget": 0.002,
+          "k1": 0,
+          "k2": 5,
+          "early": 0.016870319358849587,
+          "late": 0.055829962742377656,
+          "pass": 0.07270028210122724,
+          "expectedN": 247.46945209617255,
+          "expectedCost": 618.3893392556816,
+          "screenedCostAt1Percent": 3093.083860217407
+        },
+        {
+          "t": 4,
+          "p": 0.07,
+          "budget": 0.002,
+          "k1": 0,
+          "k2": 5,
+          "early": 0.000705171668423612,
+          "late": 0.00030223202614099355,
+          "pass": 0.0010074036945646055,
+          "expectedN": 249.89422424973645,
+          "expectedCost": 649.4912627719107,
+          "screenedCostAt1Percent": 3148.433505269275
+        },
+        {
+          "t": 4,
+          "p": 0.12,
+          "budget": 0.002,
+          "k1": 0,
+          "k2": 5,
+          "early": 0.000002807160311213694,
+          "late": 5.203658225276844e-9,
+          "pass": 0.0000028123639694389706,
+          "expectedN": 249.99957892595333,
+          "expectedCost": 649.9984539803655,
+          "screenedCostAt1Percent": 3149.994243239899
+        },
+        {
+          "t": 16,
+          "p": 0.01,
+          "budget": 0.00014705882352941178,
+          "k1": -1,
+          "k2": 3,
+          "early": 0,
+          "late": 0.7581166977648817,
+          "pass": 0.7581166977648817,
+          "expectedN": 250,
+          "expectedCost": 346.7533208940473,
+          "screenedCostAt1Percent": 2846.753320894047
+        },
+        {
+          "t": 16,
+          "p": 0.04,
+          "budget": 0.00014705882352941178,
+          "k1": -1,
+          "k2": 3,
+          "early": 0,
+          "late": 0.009299982576800786,
+          "pass": 0.009299982576800786,
+          "expectedN": 250,
+          "expectedCost": 646.2800069692797,
+          "screenedCostAt1Percent": 3146.28000696928
+        },
+        {
+          "t": 16,
+          "p": 0.07,
+          "budget": 0.00014705882352941178,
+          "k1": -1,
+          "k2": 3,
+          "early": 0,
+          "late": 0.000017078646872203418,
+          "pass": 0.000017078646872203418,
+          "expectedN": 250,
+          "expectedCost": 649.9931685412512,
+          "screenedCostAt1Percent": 3149.993168541251
+        },
+        {
+          "t": 16,
+          "p": 0.12,
+          "budget": 0.00014705882352941178,
+          "k1": -1,
+          "k2": 3,
+          "early": 0,
+          "late": 9.424446652559428e-11,
+          "pass": 9.424446652559428e-11,
+          "expectedN": 250,
+          "expectedCost": 649.9999999623021,
+          "screenedCostAt1Percent": 3149.9999999623024
+        }
+      ],
+      "rare": {
+        "zeroPositive100": 0.3660323412732292,
+        "nForAtLeastOne95": 299
+      },
+      "alphaSum10000": 0.04999500049995,
+      "q": 0.07,
+      "anchorAndGap": 0.03,
+      "totalThreshold": 0.1
+    }
+  },
+  "APOLLO_69": {
+    "cost": "enriched sample 1; direct valid fallback 400; .1 per screened person at .01 prevalence adds 10 per positive",
+    "acquisition": null,
+    "abstention": "unresolved outcome with separate cost, not success",
+    "decision": "use cheaper route only subject to same validation target and safety; otherwise fallback or abstain"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "expiring certificate and fresh audit",
+    "ATARAXIA_to_BKM": "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?"
+  },
+  "negative_null": "Two identical audit histories can have next-use mismatch 0 or 1 after arbitrary jump. No alarm does not prove stability. Reliability not validity.",
+  "red_team": [
+    "IID participant blocks within each audit conditional on independently ascertained stratum; no across-epoch independence necessary. Fixed two looks, union bound. .04 audit and .01 denominator budgets; estimated structural bounds need additional alpha.",
+    "Forward transport and reference bound .03 unvalidated; arbitrary post-audit jumps defeat guarantee. Independent positivity check via exact binomial lower bound with .01/[t(t+1)] budget specified, not numerically tested. Missing truth blocks certification.",
+    "Synthetic costs and methodological thresholds, not clinical standards. Enriched representative sample assumed; direct fallback assumed valid. Acquisition, denominator audit, mandatory independent safety not priced. Screening cost in expectation, not worst case.",
+    "Floating-point binomial enumeration, not formal proof. Historical cohort overlap unknown. No human experiment, selective or bidirectional control, retention or clinical superiority."
+  ],
+  "next_frontier": "Ξ-PROXY-TRIGGER-VALIDITY",
+  "open_questions": [
+    "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
+    "IID participant blocks within each audit conditional on independently ascertained stratum; no across-epoch independence necessary. Fixed two looks, union bound. .04 audit and .01 denominator budgets; estimated structural bounds need additional alpha.",
+    "Forward transport and reference bound .03 unvalidated; arbitrary post-audit jumps defeat guarantee. Independent positivity check via exact binomial lower bound with .01/[t(t+1)] budget specified, not numerically tested. Missing truth blocks certification.",
+    "Synthetic costs and methodological thresholds, not clinical standards. Enriched representative sample assumed; direct fallback assumed valid. Acquisition, denominator audit, mandatory independent safety not priced. Screening cost in expectation, not worst case.",
+    "Floating-point binomial enumeration, not formal proof. Historical cohort overlap unknown. No human experiment, selective or bidirectional control, retention or clinical superiority."
+  ],
+  "safety": "public research only; no risky self-experiment or clinical claims"
+}
