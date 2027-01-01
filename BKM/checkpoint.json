@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-239",
-  "last_path": "BKM/runs/20270101T201100Z-BKM-239.json",
-  "last_commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
+  "last_run": "BKM-240",
+  "last_path": "BKM/runs/20270101T211100Z-BKM-240.json",
+  "last_commit": "1012dbded58b853de17c9ec0a96dc1f5759501c4",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1121,9 +1121,14 @@
     "10.1038/s41597-024-04303-y",
     "10.3390/s26165192",
     "10.1109/EMBC58623.2025.11254768",
-    "10.1002/smi.70215"
+    "10.1002/smi.70215",
+    "10.3758/s13428-023-02252-9",
+    "10.1037/a0026733",
+    "10.1002/smi.3501",
+    "10.1016/j.jbiomech.2019.07.039",
+    "10.1037/bul0000481"
   ],
-  "next_frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
+  "next_frontier": "Ξ-REENTRY-SELECTION-REACTIVITY-IDENTIFICATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2550,91 +2555,22 @@
     "39754019",
     "42655500",
     "41335882",
-    "42676108"
+    "42676108",
+    "37932624",
+    "22250597",
+    "39530726",
+    "31439333",
+    "40455501"
   ],
-  "next_question": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
+  "next_question": "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
   "last_delta": {
-    "id": "BKM-239",
-    "frontier": "Ξ-DRIFT-TAIL-CERTIFICATE",
-    "summary": "Locked held-out drift-tail calibration; fixed horizon family risk and linear sample cost.",
-    "new_sources": 2,
-    "output": {
-      "checks": 3636,
-      "viol": 0,
-      "designs": 36,
-      "maxRatio": 0.9999347429941849,
-      "plans": [
-        {
-          "H": 1,
-          "n": 152,
-          "trajectory_n": 152,
-          "trajectory_block_observations": 152,
-          "block": 222,
-          "trajectory": 222,
-          "direct": 200,
-          "net": -22,
-          "passAtHalfBudget": 0.10053262803306043,
-          "naiveFamilyRisk": 0.030000000000000027
-        },
-        {
-          "H": 4,
-          "n": 612,
-          "trajectory_n": 152,
-          "trajectory_block_observations": 608,
-          "block": 742,
-          "trajectory": 738,
-          "direct": 800,
-          "net": 62,
-          "passAtHalfBudget": 0.10032765359815937,
-          "naiveFamilyRisk": 0.11470719000000007
-        },
-        {
-          "H": 8,
-          "n": 1226,
-          "trajectory_n": 152,
-          "trajectory_block_observations": 1216,
-          "block": 1436,
-          "trajectory": 1426,
-          "direct": 1600,
-          "net": 174,
-          "passAtHalfBudget": 0.10016787247108869,
-          "naiveFamilyRisk": 0.2162566405623041
-        },
-        {
-          "H": 24,
-          "n": 3682,
-          "trajectory_n": 152,
-          "trajectory_block_observations": 3648,
-          "block": 4212,
-          "trajectory": 4178,
-          "direct": 4800,
-          "net": 622,
-          "passAtHalfBudget": 0.10006158421395915,
-          "naiveFamilyRisk": 0.5185827780882766
-        },
-        {
-          "H": 48,
-          "n": 7366,
-          "trajectory_n": 152,
-          "trajectory_block_observations": 7296,
-          "block": 8376,
-          "trajectory": 8306,
-          "direct": 9600,
-          "net": 1294,
-          "passAtHalfBudget": 0.10003504114562986,
-          "naiveFamilyRisk": 0.7682374584467985
-        }
-      ],
-      "witness": {
-        "past_n": 100,
-        "observed_violations": 0,
-        "worldA_future_risk": 0,
-        "worldB_future_risk": 1
-      },
-      "alpha": 0.01,
-      "beta": 0.03,
-      "baselineBudget": 0.01
-    }
+    "id": "BKM-240",
+    "new_dois": 5,
+    "new_pmids": 5,
+    "tests": 13013,
+    "pair_checks": 2411780,
+    "violations": 0,
+    "summary": "sharp stratified joint TV selected trajectory bound; conditional vs marginal and cost contrast"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -2649,11 +2585,11 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
+    "candidate": "v0.95-STRATIFIED-REENTRY",
     "status": "candidate only",
     "last_path": "BKM/runs/20270101T201100Z-BKM-239.json",
-    "next_question": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
-    "last_run": "BKM-239",
+    "next_question": "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
+    "last_run": "BKM-240",
     "superiority_established": false,
     "change": "Locked drift tail and trajectory validation",
     "last_commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
@@ -2738,7 +2674,8 @@
     "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
     "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
     "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
-    "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?"
+    "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
+    "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7221,8 +7158,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T201100Z",
-  "ataraxia_candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
+  "last_slot": "20270101T211100Z",
+  "ataraxia_candidate": "v0.95-STRATIFIED-REENTRY",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7285,8 +7222,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
-  "frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
+  "previous_frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
+  "frontier": "Ξ-REENTRY-SELECTION-REACTIVITY-IDENTIFICATION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10034,6 +9971,283 @@
       "Upper score must conservatively cover latent pre-contact drift and reference error; audit-induced reactivity, abrupt switches and unknown membership not bounded by this exercise. No universal deterministic drift cap; unseen context suspends certificate.",
       "Confidence failure .01 and future violation budget .03 plus baseline .01 bound unconditional probability of any modeled failure by .05, not 95% safety conditional on issuing certificate. If validation fails, abstain or independently valid fallback. No clinical safety threshold.",
       "Costs hypothetical; direct method presumed valid, common safety costs not measured; calibration samples may be expensive and trajectory length costly; no expected cost advantage asserted on failed calibration. No new human data; publication overlap historical unknown; abstracts only."
+    ]
+  },
+  "bkm240_open_question": {
+    "question": "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
+    "output": {
+      "tests": 13013,
+      "sharp": 13013,
+      "denom": 1183,
+      "viol": 0,
+      "pairs": 2411780,
+      "pairViol": 0,
+      "witness": {
+        "source": [
+          0.002,
+          0.018,
+          0.98
+        ],
+        "jointTV": 0.01,
+        "target": [
+          0.012,
+          0.008,
+          0.98
+        ],
+        "marginalFailure": [
+          0.002,
+          0.012
+        ],
+        "conditionalFailure": [
+          0.1,
+          0.6
+        ]
+      },
+      "example": {
+        "pooledUpper": 0.017791411042944787,
+        "stratifiedUpper": 0.01778050275904353,
+        "stratumUpper": [
+          0.01111111111111111,
+          1
+        ],
+        "denomLower": 0.8091
+      },
+      "rows": [
+        {
+          "H": 1,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 1,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 1,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 4,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 2202.984812635312,
+          "expectedSavings": 14734.917853352143
+        },
+        {
+          "H": 4,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.33626878905041346,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 4329.156054747933,
+          "expectedSavings": 12608.746611239521
+        },
+        {
+          "H": 4,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.33439506288193394,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 4338.524685590331,
+          "expectedSavings": 12599.377980397125
+        },
+        {
+          "H": 8,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 2558.984812635312,
+          "expectedSavings": 56819.01518681672
+        },
+        {
+          "H": 8,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.11307669848943128,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 5801.116507552843,
+          "expectedSavings": 53576.88349189919
+        },
+        {
+          "H": 8,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.11013768090901617,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 5815.811595454919,
+          "expectedSavings": 53562.18840399712
+        },
+        {
+          "H": 24,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 3982.984812635312,
+          "expectedSavings": 582075.0151873647
+        },
+        {
+          "H": 24,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.0014458370837069892,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 7783.270814581465,
+          "expectedSavings": 578274.7291854186
+        },
+        {
+          "H": 24,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.0011032350842425345,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 7784.983824578788,
+          "expectedSavings": 578273.0161754212
+        }
+      ]
+    },
+    "limits": [
+      "TV radius must cover joint trajectory category law (selection and any failure), including sampling, transport, measurement error and audit reactivity; no observed biological bound or independent reference established. Marginal agreement cannot identify joint counterfactuals. Fixed strata and known target weights for pooled bound; uncertain weights need robust optimization. Rare stratum denominator collapse vetoes conditional certificates.",
+      "Independent participant trajectories, locked policy and horizon; dependent windows within trajectory allowed. Confidence concerns population risk on selected paths, not individual safety or post-hoc adaptive selection. Missing/unsafe cases count conservatively or abstain. No reduction in mandatory safety monitoring.",
+      "Exact finite-grid integer comparisons test algebra, not human validity. Economic illustration uses independently valid conditional shift bounds .01/.02 (distinct from joint TV); direct contemporary comparator assumed valid and per-window samples independent. Costs, selection prevalence, failure probability, penalty and dependence hypothetical; no actual resource or clinical estimate. No selective control, bidirectionality, retention or efficacy demonstrated.",
+      "Source access abstract/excerpts only; historical participant overlap unverified. Four distinct new primary reports, one meta-analysis; counterevidence already in registry."
     ]
   }
 }
