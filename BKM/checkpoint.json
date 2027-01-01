@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-228",
-  "last_path": "BKM/runs/20270101T091100Z-BKM-228.json",
-  "last_commit": "73202637cdbb2c60e19653c6a2f71b3c34162740",
+  "last_run": "BKM-229",
+  "last_path": "BKM/runs/20270101T101100Z-BKM-229.json",
+  "last_commit": "1a25b999cd95dafd7d77535255d9695147ec368a",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1066,9 +1066,16 @@
     "10.1503/cmaj.121286",
     "10.1002/sim.1591",
     "10.1373/clinchem.2007.087403",
-    "10.1002/sim.70129"
+    "10.1002/sim.70129",
+    "10.1177/1740774508096139",
+    "10.1002/ijc.29250",
+    "10.1016/j.jamda.2013.05.006",
+    "10.1177/0891988709335794",
+    "10.1016/j.jclinepi.2019.05.018",
+    "10.1080/10543406.2024.2358803",
+    "10.1373/clinchem.2005.048595"
   ],
-  "next_frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
+  "next_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1401,7 +1408,8 @@
     "BKM-225: Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?",
     "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
     "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
-    "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?"
+    "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
+    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2424,10 +2432,17 @@
     "23798453",
     "14695644",
     "17885138",
-    "40468849"
+    "40468849",
+    "18827042",
+    "25284599",
+    "23773305",
+    "19417217",
+    "31150837",
+    "38867658",
+    "15961549"
   ],
-  "next_question": "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
-  "last_delta": "Prespecified finite-grid bias-aware pooling with simultaneous conditional error certificate, independent positive mass gate and explicit cost break-even",
+  "next_question": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
+  "last_delta": "Finite-population randomized two-phase enrichment with exact stratum count bounds, adversarial missing labels and separate reference discrepancy budgets",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2441,17 +2456,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.83-RARE-HISTORY-POOLING",
+    "candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20270101T091100Z-BKM-228.json",
-    "next_question": "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
-    "last_run": "BKM-228",
+    "last_path": "BKM/runs/20270101T101100Z-BKM-229.json",
+    "next_question": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
+    "last_run": "BKM-229",
     "superiority_established": false,
-    "change": "Prespecified finite-grid bias-aware pooling with simultaneous conditional error certificate, independent positive mass gate and explicit cost break-even",
-    "last_commit": "73202637cdbb2c60e19653c6a2f71b3c34162740",
-    "next_frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
-    "version_candidate": "v0.83-RARE-HISTORY-POOLING",
-    "latest_candidate": "v0.83-RARE-HISTORY-POOLING"
+    "change": "Finite-population randomized two-phase enrichment with exact stratum count bounds, adversarial missing labels and separate reference discrepancy budgets",
+    "last_commit": "1a25b999cd95dafd7d77535255d9695147ec368a",
+    "next_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
+    "version_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
+    "latest_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2515,7 +2530,8 @@
     "Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?",
     "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
     "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
-    "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?"
+    "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
+    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -6998,8 +7014,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T091100Z",
-  "ataraxia_candidate": "v0.83-RARE-HISTORY-POOLING",
+  "last_slot": "20270101T101100Z",
+  "ataraxia_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7062,8 +7078,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-RARE-HISTORY-POOLING",
-  "frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
+  "previous_frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
+  "frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -8316,6 +8332,143 @@
       "Hoeffding union bound is conservative and assumes independent bounded observations. Enumeration is synthetic Bernoulli, not physiological evidence.",
       "Economic example treats source data as sunk and certification as one-time synthetic 100 units; screening, maintenance, independent safety, reference error and actual certification may erase savings. No superiority or biological access claim.",
       "Sources are methods or secondary evidence; three new independent primary human studies not achieved; cohort overlap unknown, Murad cites Leeflang."
+    ]
+  },
+  "bkm229_open_question": {
+    "question": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
+    "output": {
+      "checks": 14672,
+      "viol": 0,
+      "maxFail": 0.02499999999999998,
+      "missingChecks": 6171,
+      "missingViol": 0,
+      "scenarios": [
+        {
+          "n0": 200,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            14
+          ],
+          "B": [
+            45,
+            55
+          ],
+          "miss": 0.23728813559322035,
+          "p_lower": 0.045,
+          "cost": 660
+        },
+        {
+          "n0": 252,
+          "n1": 28,
+          "x0": 0,
+          "x1": 14,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            11
+          ],
+          "B": [
+            34,
+            66
+          ],
+          "miss": 0.24444444444444444,
+          "p_lower": 0.034,
+          "cost": 660
+        },
+        {
+          "n0": 400,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            6
+          ],
+          "B": [
+            45,
+            55
+          ],
+          "miss": 0.11764705882352941,
+          "p_lower": 0.045,
+          "cost": 1060
+        },
+        {
+          "n0": 400,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 2,
+          "e0": 1,
+          "e1": 1,
+          "A": [
+            0,
+            14
+          ],
+          "B": [
+            44,
+            56
+          ],
+          "miss": 0.2413793103448276,
+          "p_lower": 0.044,
+          "cost": 1060
+        },
+        {
+          "n0": 900,
+          "n1": 100,
+          "x0": 2,
+          "x1": 50,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            50,
+            50
+          ],
+          "miss": 0.038461538461538464,
+          "p_lower": 0.052,
+          "cost": 2100
+        }
+      ],
+      "example": {
+        "N0": 900,
+        "N1": 100,
+        "true_A": 20,
+        "true_B": 40,
+        "naive_if_no_negative_audit": 0,
+        "true_miss": 0.3333333333333333
+      },
+      "cost_model": {
+        "screen_all": 100,
+        "reference_each": 2,
+        "full": 2100,
+        "certificate": 250,
+        "hybrid_cost": 1060,
+        "per_period_saving": 1040,
+        "break_even": 1,
+        "excluded": "future transport/drift, reference validation, mandatory safety costs and clinical utility"
+      }
+    },
+    "limits": [
+      "Finite cohort certificate only; future transport and positivity mass need independent evidence; S observed before randomized reference, reference policy must preserve fixed potential labels, otherwise no latent certificate.",
+      "A and B are counts of reference-positive events among sentinel negatives and positives; missing labels bounded adversarially, e_s are independently certified cohort-wide mismatch counts, not inferred from agreement.",
+      "Exact hypergeometric inversion and union bound are established methods; enumeration uses floating point, not a formal proof. Example sample outcomes chosen illustratively, not power estimates or real data.",
+      "Full reference cost excludes common screening cost if alternative does not require it; model assumes all routes need sentinel screen; additional acquisition, maintenance, safety, reference validation and drift can erase savings.",
+      "DOI/PMID uniqueness not proof of independent cohorts; sources concern diagnostics, not meditation efficacy or voluntary biological access."
     ]
   }
 }
