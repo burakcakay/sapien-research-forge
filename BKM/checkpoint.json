@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-241",
-  "last_path": "BKM/runs/20270101T221100Z-BKM-241.json",
-  "last_commit": "1851ae0b5c6bf328077668fc94fc9d833958db75",
+  "last_run": "BKM-242",
+  "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
+  "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1130,9 +1130,16 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.1093/aje/kwag080",
+    "10.1016/j.jclinepi.2026.112587",
+    "10.1136/jech.56.2.115",
+    "10.1111/j.1753-6405.2010.00598.x",
+    "10.1186/1471-2288-12-32",
+    "10.1016/j.jclinepi.2005.03.002",
+    "10.1186/s12874-020-01034-7"
   ],
-  "next_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
+  "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2568,18 +2575,23 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "42127309",
+    "42998741",
+    "11812810",
+    "21040180",
+    "22433024",
+    "16085200",
+    "32571269"
   ],
-  "next_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
+  "next_question": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
   "last_delta": {
-    "id": "BKM-240",
-    "new_dois": 5,
-    "new_pmids": 5,
-    "tests": 13013,
-    "pair_checks": 2411780,
+    "id": "BKM-242",
+    "new_dois": 7,
+    "new_pmids": 7,
+    "checks": 12400,
     "violations": 0,
-    "summary": "sharp stratified joint TV selected trajectory bound; conditional vs marginal and cost contrast",
-    "BKM_241": "sharp missingness-aware joint transport bounds; power-aware validation; 4 new DOI/PMID"
+    "summary": "finite cohort random recontact and positivity guard"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -2594,17 +2606,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.95-STRATIFIED-REENTRY",
+    "candidate": "v0.97-RECONTACT-GUARD",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270101T201100Z-BKM-239.json",
-    "next_question": "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
-    "last_run": "BKM-240",
+    "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
+    "next_question": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
+    "last_run": "BKM-242",
     "superiority_established": false,
-    "change": "Locked drift tail and trajectory validation",
-    "last_commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
-    "next_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
-    "version_candidate": "v0.96-REACTIVITY-PARTIAL-TRANSPORT",
-    "latest_candidate": "v0.94-DRIFT-TAIL-CERTIFICATE"
+    "change": "finite cohort recontact guard",
+    "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95",
+    "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+    "version_candidate": "v0.97-RECONTACT-GUARD",
+    "latest_candidate": "v0.97-RECONTACT-GUARD"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2685,7 +2697,8 @@
     "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
     "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
     "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
-    "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?"
+    "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
+    "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7168,8 +7181,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T221100Z",
-  "ataraxia_candidate": "v0.96-REACTIVITY-PARTIAL-TRANSPORT",
+  "last_slot": "20270101T231100Z",
+  "ataraxia_candidate": "v0.97-RECONTACT-GUARD",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7232,8 +7245,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-REENTRY-SELECTION-REACTIVITY-IDENTIFICATION",
-  "frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
+  "previous_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
+  "frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10261,8 +10274,248 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.96-REACTIVITY-PARTIAL-TRANSPORT",
-    "next_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING"
+    "version_candidate": "v0.97-RECONTACT-GUARD",
+    "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+    "last_run": "BKM-242",
+    "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
+    "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95"
   },
-  "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?"
+  "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
+  "bkm242_open_question": {
+    "question": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
+    "output": {
+      "cases": 12400,
+      "viol": 0,
+      "maxTail": 0.01,
+      "monotone": 5850,
+      "monoViol": 0,
+      "checks": 900,
+      "massViol": 0,
+      "plans": [
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 0,
+          "best": {
+            "mode": "recontact",
+            "k": 37,
+            "power": 0.9999999944522417,
+            "cost": 151.00000554775826,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.02097902097902098
+          }
+        },
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 1,
+          "best": {
+            "mode": "recontact",
+            "k": 42,
+            "power": 0.99434774288025,
+            "cost": 171.65225711975003,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.022727272727272728
+          }
+        },
+        {
+          "label": "complete",
+          "B": 2,
+          "G": 70,
+          "I": 28,
+          "e": 3,
+          "best": {
+            "mode": "recontact",
+            "k": 53,
+            "power": 0.9990054732914877,
+            "cost": 199.9945267085123,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.026223776223776224
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 0,
+          "best": {
+            "mode": "recontact",
+            "k": 85,
+            "power": 0.9999999999999994,
+            "cost": 295.00000000000057,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.03832752613240418
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 1,
+          "best": {
+            "mode": "recontact",
+            "k": 88,
+            "power": 1,
+            "cost": 304,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.04006968641114982
+          }
+        },
+        {
+          "label": "10_unresolved",
+          "B": 12,
+          "G": 62,
+          "I": 26,
+          "e": 3,
+          "best": {
+            "mode": "recontact",
+            "k": 95,
+            "power": 1,
+            "cost": 325,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 1,
+            "cost": 340,
+            "upperAtAll": 0.04355400696864112
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 0,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07241379310344828
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 1,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07413793103448275
+          }
+        },
+        {
+          "label": "30_unresolved",
+          "B": 32,
+          "G": 48,
+          "I": 20,
+          "e": 3,
+          "best": {
+            "mode": "direct",
+            "k": 0,
+            "power": null,
+            "cost": 1000,
+            "upperAtAll": null
+          },
+          "full": {
+            "mode": "recontact",
+            "k": 100,
+            "power": 0,
+            "cost": 1340,
+            "upperAtAll": 0.07758620689655173
+          }
+        }
+      ],
+      "settings": {
+        "M": 100,
+        "N": 1000,
+        "F": 10,
+        "S": 490,
+        "theta": 0.05,
+        "bmin": 0.5,
+        "alphaEach": 0.01,
+        "acquisition": 40,
+        "audit": 3,
+        "fallback": 1000
+      },
+      "witness": {
+        "sameRecontact": {
+          "F": 0,
+          "S": 100
+        },
+        "worldA": {
+          "F": 0,
+          "S": 100
+        },
+        "worldB": {
+          "F": 100,
+          "S": 0
+        },
+        "requiredSampleErrorCap": 100
+      }
+    },
+    "limits": [
+      "e deterministic cap is a strong unvalidated assumption; arbitrary reactivity destroys certificate; independent reference needed.",
+      "Known initial labels may also be reactive; no unobserved counterfactual recovered.",
+      "Finite cohort only, no prospective drift validity; repeated or stratified tests require prespecified error budget.",
+      "Cost model excludes mandatory safety, reference calibration and recruitment; direct assumed valid; synthetic thresholds are methodological not clinical.",
+      "DOI/PMID uniqueness not participant independence; abstract-level extraction."
+    ]
+  }
 }
