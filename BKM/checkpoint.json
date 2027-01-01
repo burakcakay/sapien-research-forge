@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-223",
-  "last_path": "BKM/runs/20270101T041121Z-BKM-223.json",
-  "last_commit": "9ef831174f2aba9b7a2d1c00436065a614c3846d",
+  "last_run": "BKM-224",
+  "last_path": "BKM/runs/20270101T051100Z-BKM-224.json",
+  "last_commit": "707485b2502068ef23231a90003d3e01c532df81",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1041,9 +1041,10 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.5646/ch.2025.31.e21"
   ],
-  "next_frontier": "Ξ-DRIFT-AUDIT",
+  "next_frontier": "Ξ-DRIFT-CERTIFICATE",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2370,10 +2371,11 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "40486128"
   ],
-  "next_question": "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?",
-  "last_delta": "Anchor transport with shared calibration amortization and treatment-specific drift",
+  "next_question": "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?",
+  "last_delta": "Finite-horizon drift-aware anchor audit scheduling with direct-reference fallback, sharp indistinguishability witness and conditional discounted economics",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2387,17 +2389,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.75-STRATA",
+    "candidate": "v0.79-DRIFT-AUDIT",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20261231T081121Z-BKM-219.json",
-    "next_question": "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?",
-    "last_run": "BKM-220",
+    "last_path": "BKM/runs/20270101T051100Z-BKM-224.json",
+    "next_question": "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?",
+    "last_run": "BKM-224",
     "superiority_established": false,
-    "change": "Signed spectral decision-functional certificate with explicit total-variation budget; moment-null sign reversal; model-free randomized-time utility comparator and cost-aware abstention.",
-    "last_commit": "5b34b5f53e01e982746ac4e9304bbe701e5c23d1",
-    "next_frontier": "Ξ-DIRECT-UTILITY-PROBE-ALLOCATION",
-    "version_candidate": "v0.74-FUNCTIONAL",
-    "latest_candidate": "v0.78-ANCHOR-TRANSPORT"
+    "change": "Finite-horizon drift-aware anchor audit scheduling with direct-reference fallback, sharp indistinguishability witness and conditional discounted economics",
+    "last_commit": "707485b2502068ef23231a90003d3e01c532df81",
+    "next_frontier": "Ξ-DRIFT-CERTIFICATE",
+    "version_candidate": "v0.79-DRIFT-AUDIT",
+    "latest_candidate": "v0.79-DRIFT-AUDIT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2456,7 +2458,8 @@
     "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?",
     "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
-    "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?"
+    "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?",
+    "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -6939,8 +6942,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T041121Z",
-  "ataraxia_candidate": "v0.78-ANCHOR-TRANSPORT",
+  "last_slot": "20270101T051100Z",
+  "ataraxia_candidate": "v0.79-DRIFT-AUDIT",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7003,8 +7006,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-ANCHOR-TRANSPORT",
-  "frontier": "Ξ-DRIFT-AUDIT",
+  "previous_frontier": "Ξ-DRIFT-AUDIT",
+  "frontier": "Ξ-DRIFT-CERTIFICATE",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -7697,6 +7700,228 @@
       "K tasks must share a prespecified transferable correction; union bound handles shared calibration dependence, but cannot certify transfer.",
       "Incremental certification cost is illustrative, not measured; mandatory safety costs and baseline anchor certification costs omitted from numerical example, no safety data or efficacy claim.",
       "Sources are abstract level; historical cohort independence unknown; review can overlap primary cohorts; three papers share Clemes author. P values are not equivalence bounds."
+    ]
+  },
+  "bkm224_open_question": {
+    "question": "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?",
+    "output": {
+      "checks": {
+        "complete_plans": 213032,
+        "radius_checks": 170,
+        "radius_violations": 0,
+        "dp_mismatch": 0
+      },
+      "scenarios": [
+        {
+          "name": "stable",
+          "cost": 621.0353459011403,
+          "net": 883.6683385133663,
+          "plan": [
+            {
+              "t": 0,
+              "to": 6,
+              "kind": "audit",
+              "n": 630
+            },
+            {
+              "t": 6,
+              "to": 12,
+              "kind": "audit",
+              "n": 630
+            }
+          ]
+        },
+        {
+          "name": "context_shift",
+          "cost": 842.4826820048746,
+          "net": 662.221002409632,
+          "plan": [
+            {
+              "t": 0,
+              "to": 4,
+              "kind": "audit",
+              "n": 858
+            },
+            {
+              "t": 4,
+              "to": 8,
+              "kind": "audit",
+              "n": 858
+            },
+            {
+              "t": 8,
+              "to": 12,
+              "kind": "audit",
+              "n": 858
+            }
+          ]
+        },
+        {
+          "name": "fast",
+          "cost": 1253.8976808563261,
+          "net": 250.80600355818046,
+          "plan": [
+            {
+              "t": 0,
+              "to": 1,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 1,
+              "to": 2,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 2,
+              "to": 3,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 3,
+              "to": 4,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 4,
+              "to": 5,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 5,
+              "to": 6,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 6,
+              "to": 7,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 7,
+              "to": 8,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 8,
+              "to": 9,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 9,
+              "to": 10,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 10,
+              "to": 11,
+              "kind": "audit",
+              "n": 382
+            },
+            {
+              "t": 11,
+              "to": 12,
+              "kind": "audit",
+              "n": 382
+            }
+          ]
+        },
+        {
+          "name": "fast_expensive",
+          "cost": 2160.307587985606,
+          "net": -655.6039035710994,
+          "plan": [
+            {
+              "t": 0,
+              "to": 1,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 1,
+              "to": 2,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 2,
+              "to": 3,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 3,
+              "to": 4,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 4,
+              "to": 5,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 5,
+              "to": 6,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 6,
+              "to": 7,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 7,
+              "to": 8,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 8,
+              "to": 9,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 9,
+              "to": 10,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 10,
+              "to": 11,
+              "kind": "direct",
+              "n": null
+            },
+            {
+              "t": 11,
+              "to": 12,
+              "kind": "direct",
+              "n": null
+            }
+          ]
+        }
+      ]
+    },
+    "limits": [
+      "Unseen excursions between audits, context shifts, common anchor bias, selective dropout and measurement reactivity may invalidate drift envelope.",
+      "Predictable safety events may require unscheduled assessment; fixed calendar is not permission to ignore them.",
+      "Repeated measures in same participants are not independent scores; normalized width 1 may be unrealistic and materially changes sample count.",
+      "Cost example assumes perfect future drift budget, fixed benefit and direct reference accuracy; no observed economic advantage.",
+      "Langford and Jones may overlap; Pimpini lacks no-assessment arm; null significance is not equivalence."
     ]
   }
 }
