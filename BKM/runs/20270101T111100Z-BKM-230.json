@@ -1,0 +1,523 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-230",
+  "scheduled_slot": "20270101T111100Z",
+  "parent": "BKM/runs/20270101T101100Z-BKM-229.json",
+  "parent_commit": "1a25b999cd95dafd7d77535255d9695147ec368a",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Sharp partial identification of pre-probe event mass from randomized reference-policy marginals with independently bounded absolute error; robust prevalence-dependent audit/abstain cost gate.",
+  "sources": [
+    {
+      "author": "Berkhof et al.",
+      "date": "2019-09-23",
+      "doi": "10.1038/s41371-019-0256-1",
+      "pmid": "31548616",
+      "type": "randomized crossover",
+      "n": 172,
+      "control": "fully automated vs self-initiated; two cohorts 52 and 120",
+      "measurement": "SBP/DBP, mmHg; first cohort continuous finger PPG",
+      "effect": "first cohort SBP rises 7.3 vs 3.3 mmHg; second cohort SBP difference 2.1 mmHg",
+      "uncertainty": "first cohort SD 8.5 vs 6.3; p=.002; second SD 6.8, p=.001",
+      "confounder": "carryover, PPG anchor not zero-contact truth; shared authors with Gazzola",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31548616/"
+    },
+    {
+      "author": "Grossardt et al.",
+      "date": "2006-12",
+      "doi": "10.1097/01.mbp.0000218009.03699.46",
+      "pmid": "17106316",
+      "type": "post hoc controlled comparison",
+      "n": 313,
+      "control": "nurse vs automated measurements at different times",
+      "measurement": "alerting response frequency, percent",
+      "effect": "20.4% nurse vs 28.4% automated; response not consistently in same people",
+      "uncertainty": null,
+      "confounder": "fixed order and differing measurement context",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17106316/"
+    },
+    {
+      "author": "Harrison and Edwards",
+      "date": "1988-10",
+      "doi": null,
+      "pmid": "3185315",
+      "type": "controlled clinical study",
+      "n": 132,
+      "control": "concurrent traditional and automated readings, two trials",
+      "measurement": "BP, mmHg",
+      "effect": "age-by-trial and method-by-trial effects; numerical magnitude unavailable",
+      "uncertainty": null,
+      "confounder": "arm differences, repeated measurement, age composition",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3185315/"
+    },
+    {
+      "author": "Ash et al.",
+      "date": "2013-12",
+      "doi": "10.6061/clinics/2013(12)06",
+      "pmid": "24473508",
+      "type": "repeated within-person comparison",
+      "n": 145,
+      "control": "two ambulatory monitoring days one week apart",
+      "measurement": "change from initial SBP/DBP, mmHg",
+      "effect": "women 24h SBP/DBP change difference 3.1/2.4 mmHg; men no detected day difference",
+      "uncertainty": "SE 1.0/0.8 mmHg in women; overall r .37-.61",
+      "confounder": "day effects and baseline coupling; sex subgroup; no unmonitored anchor",
+      "access": "full text excerpt",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24473508/"
+    },
+    {
+      "author": "Thomsen et al.",
+      "date": "2023-10-11",
+      "doi": "10.1038/s41371-023-00868-0",
+      "pmid": "37821599",
+      "type": "randomized crossover; counterevidence to universal large mean reactivity",
+      "n": 131,
+      "n_randomized": 171,
+      "control": "hourly versus guideline-frequency ambulatory measurement",
+      "measurement": "24h mean SBP, mmHg",
+      "effect": "high minus low frequency -0.7 mmHg",
+      "uncertainty": "95% CI -2.0 to 0.6; limits of agreement -15.3 to +14.0",
+      "confounder": "40 randomized not analyzed; no zero-contact reference; mean effect not individual equivalence",
+      "access": "full text methods/results excerpt",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37821599/"
+    },
+    {
+      "author": "Antivalle et al.",
+      "date": "1990-12",
+      "doi": null,
+      "pmid": "2096204",
+      "type": "randomized crossover",
+      "n": 21,
+      "control": "placebo vs no therapy after baseline",
+      "measurement": "24h ambulatory SBP/DBP, mmHg",
+      "effect": "SBP changes -2.9 and -4.7 mmHg on second/third monitoring; no significant sequence/placebo effect",
+      "uncertainty": "SE 1.8 and 1.7 mmHg",
+      "confounder": "time and habituation inseparable, small sample",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2096204/"
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.1097/hjh.0000000000001775",
+      "pmid": "29927840",
+      "reason": "already in ledger"
+    }
+  ],
+  "BKM": {
+    "type": "analytical_partial_identification_and_exhaustive_synthetic_test",
+    "state": "x=(physiological state, learned skill, latent pre-probe binary event T); S pre-probe sentinel stratum; A,B binary first-contact potential reference labels",
+    "observation": "y=H(x)+epsilon; R_j=H_j(x_j)+epsilon_j; x_j may differ from x through reference policy j",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+G_j(x)q_j(t); u voluntary input, v feedback, w disturbance, q_j measurement intervention",
+    "assumptions": [
+      "randomize reference policy after S fixed; independent first-contact participant cohorts, comparable timing, no interference",
+      "p_j=P(R_j=1|S=s), p*=P(T=1|S=s), independently certified e_j>=P(R_j!=T|S=s), all same target distribution",
+      "fixed binary label definition, finite population enumeration; sampling uncertainty not included in numeric planning"
+    ],
+    "derivation": [
+      "Frechet coupling: |p_A-p_B|<=P(R_A!=R_B)<=min(p_A+p_B,2-p_A-p_B); first-contact parallel arms identify only marginals.",
+      "Triangle |p_j-p*|<=e_j. Sharp intersection L=max(0,p_A-e_A,p_B-e_B), U=min(1,p_A+e_A,p_B+e_B). Sharpness: couple each R_j to T by maximal agreement conditional on T; both pairwise mismatch rates equal absolute marginal gaps. Empty intersection falsifies assumptions if sampling uncertainty accounted for.",
+      "With simultaneous interval uncertainty p_j in [l_j,u_j], replace p_j by l_j in L and u_j in U. Missing binary labels widen arm intervals by worst-case missing mass. No independence across endpoints needed with union bound.",
+      "For q=P(S=0), FNR<=q_U U_0/(q_U U_0+(1-q_U)L_1) if denominator positive; otherwise abstain. Increasing q and U_0 increases ratio, increasing L_1 decreases it. Evaluate all feasible reference routes; safety gate external."
+    ],
+    "falsification": "An independent validated anchor or representative first-contact cohort violating prespecified absolute error or prevalence bound invalidates certificate; empty simultaneous intersection rejects joint model, not automatically specific device.",
+    "epistemic": "Frechet and coupling are known mathematics; project-specific application and synthetic audit optimization, no claim of new theorem."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
+    "status": "design_candidate",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "base": "ATARAXIA-12",
+    "architecture": {
+      "OBSERVER": "Record pre-probe stratum before assignment, measurement history and missingness; never infer latent truth from reference agreement.",
+      "SELECTOR": "Choose least cost certified route across strata; no feasible route means abstain.",
+      "OPERATOR": "Independent randomized first-contact reference modality after safe natural-breathing operator or active control; separate delayed no-feedback cohorts.",
+      "LEARNER": "Lock independent absolute error budgets, validation split and endpoint-specific thresholds.",
+      "GUARD": "Independent adverse-event surveillance, stop on discomfort; no budget override or clinical use."
+    },
+    "experiment": {
+      "design": "2x2 SCAN present/absent (time matched neutral activity) x first terminal assessment modality A/B; independent parallel participants within pre-treatment context; matched expectation and duration, separate masked active control full-package trial, preregistration and independent replication; randomization of modality after pre-probe stratum. Additional independent cohorts for delayed transfer, no interim feedback. Use validated low-burden noninvasive assessment only; no induced rare adverse events.",
+      "endpoints": {
+        "attention": "task accuracy",
+        "return": "reorientation latency",
+        "acceptance": "validated scale",
+        "emotion": "validated scale",
+        "interoceptive_accuracy": "validated objective task distinct from confidence",
+        "positive_affect": "validated scale",
+        "cognitive_cost": "time and workload",
+        "safety": "adverse events and dropout by arm; independent oversight"
+      },
+      "analysis": "Estimate assignment policy effect and interaction; adjust design for expectancy, common arousal, measurement bias, informative missingness and multiplicity; report separately; no proof of mechanism or operator deletion."
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "probe_policy",
+        "type": "intervention"
+      },
+      {
+        "id": "arousal",
+        "type": "latent_state"
+      },
+      {
+        "id": "observed_label",
+        "type": "measurement"
+      },
+      {
+        "id": "agreement",
+        "type": "statistic"
+      },
+      {
+        "id": "error_budget",
+        "type": "external_assumption"
+      },
+      {
+        "id": "certificate_width",
+        "type": "bound"
+      },
+      {
+        "id": "prevalence_negative",
+        "type": "context"
+      },
+      {
+        "id": "miss_upper",
+        "type": "bound"
+      }
+    ],
+    "edges": [
+      {
+        "from": "probe_policy",
+        "to": "arousal",
+        "sign": "context-dependent",
+        "evidence": [
+          "31548616",
+          "17106316",
+          "37821599"
+        ],
+        "conditions": "BP context only; no general meditation claim"
+      },
+      {
+        "from": "arousal",
+        "to": "observed_label",
+        "sign": "context-dependent",
+        "evidence": [
+          "31548616"
+        ],
+        "conditions": "measurement pathway, not selective control"
+      },
+      {
+        "from": "error_budget",
+        "to": "certificate_width",
+        "sign": "+",
+        "evidence": "analytical",
+        "conditions": "other intervals fixed"
+      },
+      {
+        "from": "prevalence_negative",
+        "to": "miss_upper",
+        "sign": "+",
+        "evidence": "analytical",
+        "conditions": "fixed conditional mass bounds"
+      },
+      {
+        "from": "agreement",
+        "to": "error_budget",
+        "sign": "unidentified",
+        "evidence": "counterexample",
+        "conditions": "shared bias"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function test(){\n const N=6, g=new Map(), dis=new Map();let tables=0, violations=0, disViol=0;\n function visit(a,i,left){\n  if(i===7){a[i]=left;tables++;let A=0,B=0,T=0,ea=0,eb=0,D=0;\n   for(let k=0;k<8;k++){const x=(k>>2)&1,y=(k>>1)&1,t=k&1;A+=a[k]*x;B+=a[k]*y;T+=a[k]*t;ea+=a[k]*(x!==t);eb+=a[k]*(y!==t);D+=a[k]*(x!==y)}\n   const key=A+\",\"+B, z=dis.get(key)||[N,-1];z[0]=Math.min(z[0],D);z[1]=Math.max(z[1],D);dis.set(key,z);\n   if(D<Math.abs(A-B)||D>Math.min(A+B,2*N-A-B))disViol++;\n   for(let e=ea;e<=N;e++)for(let h=eb;h<=N;h++){const k=[A,B,e,h].join(\",\"),v=g.get(k)||[N,-1];v[0]=Math.min(v[0],T);v[1]=Math.max(v[1],T);g.set(k,v);if(T<Math.max(0,A-e,B-h)||T>Math.min(N,A+e,B+h))violations++}return;\n  }\n  for(let j=0;j<=left;j++){a[i]=j;visit(a,i+1,left-j)}\n }\n visit(Array(8).fill(0),0,N);let sharp=0,feasibleMismatch=0,disSharp=0;\n for(let A=0;A<=N;A++)for(let B=0;B<=N;B++)for(let e=0;e<=N;e++)for(let h=0;h<=N;h++){const lo=Math.max(0,A-e,B-h),hi=Math.min(N,A+e,B+h),v=g.get([A,B,e,h].join(\",\"));if((lo<=hi)!==!!v)feasibleMismatch++;if(v&&(v[0]!==lo||v[1]!==hi))sharp++}\n for(const [k,v] of dis){const [A,B]=k.split(\",\").map(Number);if(v[0]!==Math.abs(A-B)||v[1]!==Math.min(A+B,2*N-A-B))disSharp++}\n const routes0=[{id:\"B\",u:.024,c:12},{id:\"A\",u:.008,c:40}],routes1=[{id:\"B\",l:.47,c:8},{id:\"A\",l:.50,c:20}];\n const scenarios=[.7,.8,.9,.912,.95,.98].map(q=>{const Q=q+.002;const options=routes0.flatMap(a=>routes1.map(b=>({policy:a.id+b.id,cost:a.c+b.c,upper:Q*a.u/(Q*a.u+(1-Q)*b.l)}))).sort((a,b)=>a.cost-b.cost);const best=options.find(o=>o.upper<=.15)||null;return {q,Q,best,direct:options.find(o=>o.policy===\"AA\"),options}});\n const valid=scenarios.filter(s=>s.best);const direct=valid.reduce((s,x)=>s+x.direct.cost,0),hybrid=valid.reduce((s,x)=>s+x.best.cost,0),acquisition=50;\n return {N,tables,intervalGroups:g.size,grid:((N+1)**4),violations,sharp,feasibleMismatch,disGroups:dis.size,disViol,disSharp,scenarios,economics:{validPeriods:valid.length,direct,hybrid,acquisition,net:direct-hybrid-acquisition},witness:{N:100,A:10,B:10,disagreement:[0,20],same_labels_world1:{truth:\"A\",error:0},same_labels_world2:{truth:\"1-A\",error:100}}}\n}\nconsole.log(test());",
+    "output": {
+      "N": 6,
+      "tables": 1716,
+      "intervalGroups": 2149,
+      "grid": 2401,
+      "violations": 0,
+      "sharp": 0,
+      "feasibleMismatch": 0,
+      "disGroups": 49,
+      "disViol": 0,
+      "disSharp": 0,
+      "scenarios": [
+        {
+          "q": 0.7,
+          "Q": 0.702,
+          "best": {
+            "policy": "BB",
+            "cost": 20,
+            "upper": 0.10737502230606467
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.036322243493558226
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.10737502230606467
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.10158699532101681
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.0385513056371674
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.036322243493558226
+            }
+          ]
+        },
+        {
+          "q": 0.8,
+          "Q": 0.802,
+          "best": {
+            "policy": "AB",
+            "cost": 48,
+            "upper": 0.0644979693594435
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.0608636260150262
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.1713858318196389
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.16277653744672219
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.0644979693594435
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.0608636260150262
+            }
+          ]
+        },
+        {
+          "q": 0.9,
+          "Q": 0.902,
+          "best": {
+            "policy": "AB",
+            "cost": 48,
+            "upper": 0.1354456040243262
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1283620321616622
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.3197258817274178
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.30642056392254563
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.1354456040243262
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.1283620321616622
+            }
+          ]
+        },
+        {
+          "q": 0.912,
+          "Q": 0.914,
+          "best": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1453331213229449
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1453331213229449
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.35178651613317097
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.3378095355426883
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.15318863655409376
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.1453331213229449
+            }
+          ]
+        },
+        {
+          "q": 0.95,
+          "Q": 0.952,
+          "best": null,
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.24089068825910914
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.5031712473572937
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.48770491803278665
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.25238600212089063
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.24089068825910914
+            }
+          ]
+        },
+        {
+          "q": 0.98,
+          "Q": 0.982,
+          "best": null,
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.4660654959658279
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.7358561258898462
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.7236551215917463
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.4814905614121106
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.4660654959658279
+            }
+          ]
+        }
+      ],
+      "economics": {
+        "validPeriods": 4,
+        "direct": 240,
+        "hybrid": 176,
+        "acquisition": 50,
+        "net": 14
+      },
+      "witness": {
+        "N": 100,
+        "A": 10,
+        "B": 10,
+        "disagreement": [
+          0,
+          20
+        ],
+        "same_labels_world1": {
+          "truth": "A",
+          "error": 0
+        },
+        "same_labels_world2": {
+          "truth": "1-A",
+          "error": 100
+        }
+      }
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Pre-probe stratum freeze, randomized first-contact assessment, explicit external mismatch budget, robust abstention; test SCAN deletion without confusing altered measurement with altered state.",
+    "ATARAXIA_to_BKM": "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?"
+  },
+  "red_team": [
+    "Randomization identifies policy-specific marginal distributions, not joint counterfactual disagreement or absolute pre-probe truth. Shared bias may yield perfect agreement.",
+    "Absolute mismatch budgets must come from independent evidence including probe reactivity and instrument error; not identified by comparison itself. Marginal confidence intervals and missingness must be added using simultaneous error budgets.",
+    "Synthetic grid enumerates finite population integer tables; no human raw data, physiological control, selectivity, retention, clinical efficacy or new experiments.",
+    "Cost scenarios use assumed already-certified intervals, prevalence bounds and arbitrary costs; omit additional independent anchor certification and safety cost, and exclude abstention periods from monetary comparison.",
+    "Historical cohort independence not verified; Berkhof shares authors with prior Gazzola; DOI/PMID uniqueness does not prove independent participants. No DOI for two records was verified.",
+    "No safety inference from a methodological false-negative threshold."
+  ],
+  "negative_null": [
+    "Equal marginal reference rates permit different joint counterfactual disagreement; perfect agreement permits total shared error.",
+    "No route meets methodological FNR target in sufficiently negative-dominated contexts, even with assumed stronger anchor.",
+    "Thomsen mean null contrasts with universal large reactivity; individual agreement limits wide."
+  ],
+  "next_frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
+  "open_questions": [
+    "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
+    "How to independently validate absolute error and transport budgets without circular reference?",
+    "What independent participant sample size and cost are needed with missingness and changing prevalence?"
+  ],
+  "safety": "Literature, mathematical test and safe research design only; no risky self-experiment or clinical replacement. GUARD independent, stop if distress, appropriate expert oversight."
+}
