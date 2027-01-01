@@ -1,0 +1,514 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-234",
+  "slot_utc": "20270101T151100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "run": "BKM-233",
+    "path": "BKM/runs/20270101T141100Z-BKM-233.json",
+    "commit": "0be41c2f2b9d7e577a3bea16ae117f03ac162f0f",
+    "frontier": "Ξ-INVITATION-REACTIVITY-BOUND",
+    "offline_candidate": "Signed bridge candidate previously not committed; this record integrates its analytic bridge and advances it with finite-sample robustness. No prior offline source counted as canonical."
+  },
+  "source_ledger": [
+    {
+      "author": "Allmeta, Sutton, König",
+      "date": "2026-02",
+      "doi": "10.1111/bjhp.70057",
+      "pmid": "41607133",
+      "type": "randomized online human mock-up experiment",
+      "n": 373,
+      "control": "eight mock-up assessment protocols randomized",
+      "measure": "perceived complexity, active information processing, perceived impact",
+      "unit": "rating scale; exact scale not extracted",
+      "effect": "greater perceived complexity and active processing; no significant perceived impact differences",
+      "uncertainty": null,
+      "confounder": "hypothetical protocols and subjective expectations, not actual physiological change",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41607133/",
+      "species": "human"
+    },
+    {
+      "author": "Toledo et al.",
+      "date": "2026-10-23",
+      "doi": "10.2196/99953",
+      "pmid": "42954100",
+      "type": "secondary observational human analysis",
+      "n": 315,
+      "control": "concurrent accelerometry vs self-report; 5-min versus 120-min recall",
+      "measure": "method-by-day regression coefficient",
+      "unit": "model coefficient; scale not verified",
+      "effect": "coverage-based sedentary linear divergence b=1.40; activity b=-1.91; no evidence of divergence in near-momentary protocol",
+      "uncertainty": "95% CI 0.20 to 2.61 and -2.93 to -0.90 respectively",
+      "confounder": "device not absolute truth; secondary analysis; reporting divergence not latent biological shift",
+      "access": "publisher abstract",
+      "url": "https://www.jmir.org/2026/1/e99953/",
+      "species": "human"
+    },
+    {
+      "author": "Engelskirchen, Asbrand, Tuschen-Caffier",
+      "date": "2025-09-09",
+      "doi": "10.1007/s10608-025-10643-9",
+      "pmid": null,
+      "type": "randomized human intervention",
+      "n": 66,
+      "control": "control group versus everyday acceptance/problem-solving intervention",
+      "measure": "acceptance, problem solving, negative affect, ER difficulties and symptoms",
+      "unit": "questionnaire/EMA; exact scale not extracted",
+      "effect": "no improvement reported in those endpoints",
+      "uncertainty": null,
+      "confounder": "small youth sample, self-report, not a formal equivalence test; cannot extrapolate to adults or physiology",
+      "access": "publisher abstract and methods excerpt",
+      "url": "https://link.springer.com/article/10.1007/s10608-025-10643-9",
+      "species": "human"
+    },
+    {
+      "author": "Blacutt, O'Brien, Jacobucci, Ammerman",
+      "date": "2026-06-12",
+      "doi": "10.1016/j.jpsychires.2026.06.019",
+      "pmid": "42330698",
+      "type": "comparative human EMA schedule study",
+      "n": 137,
+      "control": "fixed versus burst versus varying schedule",
+      "measure": "overall and momentary compliance, burden",
+      "unit": "response probability",
+      "effect": "no overall compliance difference, less decline over time for variable schedules",
+      "uncertainty": null,
+      "confounder": "allocation method not verified, clinical population not transferable; prior completion predictive not causal",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42330698/",
+      "species": "human"
+    }
+  ],
+  "source_summary": {
+    "new_dois": 4,
+    "new_pmids": 3,
+    "duplicates_excluded": 1,
+    "counterevidence": {
+      "doi": "10.1037/adb0001179",
+      "pmid": "42606857",
+      "date": "2026-08-17",
+      "n": 192,
+      "species": "human",
+      "type": "comparative human study",
+      "control": "six-month EMA vs minimal assessments",
+      "measure": "alcohol use and meeting attendance",
+      "unit": "days/proportions/drinks",
+      "effect": "no systematic differences in main behavioral outcomes",
+      "uncertainty": "exact CI not extracted",
+      "confounder": "assignment randomization not verified in abstract; not equivalence or bound on individual reactivity",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42606857/",
+      "status": "previously_seen"
+    },
+    "cohort_independence": "not established against historical corpus"
+  },
+  "BKM": {
+    "name": "Ξ-SIGNED-BRIDGE-ROBUST-CONFIDENCE",
+    "type": "analytic synthesis: total variation, Hoeffding, piecewise-linear optimization",
+    "model": {
+      "x": "latent pre-contact physiology, learned policy and context",
+      "u": "voluntary low-intensity operator",
+      "v": "feedback",
+      "w": "expectation, invitation, common arousal, instrument disturbance",
+      "theta": "person and context",
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "E": "binary operational pre-invitation mismatch; not clinical harm",
+      "A": "archived source proxy",
+      "B": "post-contact observation",
+      "R": "response",
+      "s": "source five cells [R0,R1B0A0,R1B0A1,R1B1A0,R1B1A1]",
+      "t": "target three cells [R0,R1B0,R1B1]",
+      "p": "target latent five cells with E instead of A"
+    },
+    "assumptions": [
+      "fixed common pre-contact estimand; source proxy mismatch mass <=e and source latent to target latent TV<=delta, independently validated",
+      "independent representative participant-level samples; source k=5,target k=3",
+      "D=e+delta; unresponded E unconstrained"
+    ],
+    "derivation": [
+      "For empirical distribution phat over k cells, simultaneous TV radius rho=sqrt(log((2^k-2)/alpha)/(2n)): TV=max over subsets of signed empirical-minus-true probability; union over nontrivial subsets with one-sided Hoeffding.",
+      "Union bound alpha_s+alpha_t gives TV(p,s_hat)<=D'=D+rho_s and TV(Gp,t_hat)<=rho_t. This is an outer region; does not certify D itself.",
+      "For a fixed target marginal m, sg=G(s_hat), d0=TV(m,sg). Each group g=1,2 has source cells a,b and possible target positive x. Half L1 contribution = |m_g-a-b|/2 + dist(x,[l,u]) with l=max(0,min(b,m_g-a)),u=min(m_g,max(b,m_g-a)). Residual h=D'-d0 buys shifts in positive mass. Population E interval [max(0,sum l-h), min(1,sum u+h+m_0)] because nonresponders' E free.",
+      "For 3 groups, TV equals max component difference; feasible m_g bounds max(0,t_hat_g-rho_t,sg_g-D') <= m_g <= min(1,t_hat_g+rho_t,sg_g+D'), sum m=1.",
+      "Min lower/max upper across this polygon. Partition at m_g=sg_g,a_g,b_g; piecewise affine inner objectives, outer max(0,.) or min(1,.) monotone. Extrema occur at vertices obtained by fixing any two coordinates at breakpoints or polygon boundaries; third determined by unit sum. Sharp for relaxed TV region. Empty region -> reject.",
+      "If D itself statistical, allocate alpha_D before use. For arms with common E intersect intervals with preallocated error budgets; induced-stratum quotient requires simultaneous Q and r bounds and strictly positive denominator, not asserted here."
+    ],
+    "falsification": [
+      "Independent paired calibration or future residual transport outside D invalidates certificate.",
+      "Incompatible marginal region rejects assumptions or rare sampling event; no forced fitting.",
+      "Check enumeration against independent brute-force completion; reproducible code included.",
+      "Randomized first-probe policy comparisons do not establish invariance of unobserved individual state."
+    ]
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.89-ROBUST-BRIDGE",
+    "status": "design_candidate",
+    "baseline": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "predefine context and store missing categories; distinguish measured state from observation policy",
+      "SELECTOR": "choose lower-cost route only with simultaneous uncertainty and feasible region",
+      "OPERATOR": "retain seven operators; low intensity natural breathing only",
+      "LEARNER": "independent calibration and confirmation; no learning from same holdout",
+      "GUARD": "reject incompatible or wide intervals; adverse events independent, missing safety unresolved; no monetary override"
+    },
+    "design": {
+      "type": "proposed randomized 2x2 SCAN inclusion x measurement schedule sparse versus matched standard, no trial run",
+      "controls": "duration/attention-matched active control, balanced expectancy, assessor masking, independently sampled first terminal probe, equal feedback withdrawal and delayed everyday transfer follow-up",
+      "endpoints": {
+        "attention": "independent attention task accuracy",
+        "return_from_wandering": "random probe recovery latency",
+        "acceptance": "validated acceptance scale",
+        "emotion_regulation": "separate validated scale and task",
+        "interoceptive_accuracy": "objective signal discrimination with validated reference and separate confidence",
+        "positive_affect": "separate scale",
+        "cognitive_cost": "completion time and perceived effort",
+        "safety": "adverse events and withdrawals, separate ascertainment"
+      },
+      "analysis": "predefine noninferiority and harm margins before any deletion, simultaneous alpha including missingness, model shared arousal and expectancy, independent replication; factor interaction policy effect only",
+      "ablation": "no deletion authorized; dose and ordering fixed initially, later independent factorial study"
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "invitation",
+        "type": "measurement_policy"
+      },
+      {
+        "id": "latent_E",
+        "type": "unobserved_state"
+      },
+      {
+        "id": "reported_B",
+        "type": "observation"
+      },
+      {
+        "id": "response",
+        "type": "selection"
+      },
+      {
+        "id": "rho",
+        "type": "sampling_bound"
+      },
+      {
+        "id": "D",
+        "type": "structural_bound"
+      },
+      {
+        "id": "width",
+        "type": "identification_interval"
+      },
+      {
+        "id": "burden",
+        "type": "resource"
+      },
+      {
+        "id": "acceptance",
+        "type": "operator_function"
+      }
+    ],
+    "edges": [
+      {
+        "from": "invitation",
+        "to": "reported_B",
+        "sign": "context_dependent",
+        "evidence": "Toledo 10.2196/99953; indirect",
+        "condition": "reporting protocol; not true state"
+      },
+      {
+        "from": "invitation",
+        "to": "response",
+        "sign": "context_dependent",
+        "evidence": "Blacutt 10.1016/j.jpsychires.2026.06.019",
+        "condition": "schedule and time; assignment not confirmed"
+      },
+      {
+        "from": "invitation",
+        "to": "burden",
+        "sign": "context_dependent",
+        "evidence": "Allmeta 10.1111/bjhp.70057",
+        "condition": "perceived mock-up complexity"
+      },
+      {
+        "from": "rho",
+        "to": "width",
+        "sign": "+",
+        "evidence": "set inclusion proof",
+        "condition": "other constraints fixed"
+      },
+      {
+        "from": "D",
+        "to": "width",
+        "sign": "+",
+        "evidence": "set inclusion proof",
+        "condition": "other constraints fixed"
+      },
+      {
+        "from": "acceptance",
+        "to": "latent_E",
+        "sign": "unknown",
+        "evidence": "Engelskirchen 10.1007/s10608-025-10643-9; null clinical/behavioral endpoints do not establish physiological effects",
+        "condition": "no verified direct biological access"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "type": "executed synthetic finite enumeration and conditional cost grid",
+    "code": "function comp(n,k){if(k===1)return [[n]];let a=[];for(let i=0;i<=n;i++)for(const t of comp(n-i,k-1))a.push([i,...t]);return a}\nfunction tv(a,b){return a.reduce((s,x,i)=>s+Math.abs(x-b[i]),0)/2}\nfunction groups(s){return [s[0],s[1]+s[2],s[3]+s[4]]}\nfunction robust(s,t,D,T,N=1){\n let sg=groups(s),lo=t.map((x,i)=>Math.max(0,x-T,sg[i]-D)),hi=t.map((x,i)=>Math.min(N,x+T,sg[i]+D));\n if(lo.some((x,i)=>x>hi[i]+1e-9)||lo.reduce((a,b)=>a+b,0)>N+1e-9||hi.reduce((a,b)=>a+b,0)<N-1e-9)return null;\n let cuts=lo.map((x,i)=>[x,hi[i],sg[i],...(i===0?[]:s.slice(2*i-1,2*i+1))].filter(v=>v>=x-1e-9&&v<=hi[i]+1e-9));\n let L=Infinity,U=-Infinity,vertices=0;\n for(let i=0;i<3;i++)for(let j=i+1;j<3;j++){let k=3-i-j;for(let x of cuts[i])for(let y of cuts[j]){let m=[];m[i]=x;m[j]=y;m[k]=N-x-y;if(m[k]<lo[k]-1e-9||m[k]>hi[k]+1e-9)continue;let d=tv(m,sg),l=0,u=0;for(let g=1;g<3;g++){let a=s[2*g-1],b=s[2*g],z=m[g];l+=Math.max(0,Math.min(b,z-a));u+=Math.min(z,Math.max(b,z-a))}\n L=Math.min(L,Math.max(0,l-D+d));U=Math.max(U,Math.min(N,u+D-d+m[0]));vertices++}}\n return {L,U,vertices}\n}\nfunction run(){\n const N=4,ss=comp(N,5),ts=comp(N,3);let cases=0,viol=0,feasible=0,empty=0;\n for(const s of ss)for(const t of ts)for(let D=0;D<=N;D++)for(let T=0;T<=N;T++){let l=Infinity,u=-Infinity;for(const p of ss)if(tv(s,p)<=D&&tv(t,groups(p))<=T){l=Math.min(l,p[2]+p[4]);u=Math.max(u,p[2]+p[4]+p[0])}let b=robust(s,t,D,T,N);cases++;if(l===Infinity){empty++;if(b!==null)viol++}else{feasible++;if(!b||b.L!==l||b.U!==u)viol++}}\n const s=[.2,.57,.03,.14,.06],t=[.1,.65,.25],D=.12;\n const rho=(k,n,a)=>Math.sqrt(Math.log((2**k-2)/a)/(2*n));\n const scenarios=[500,1000,2000,5000,10000,20000].map(n=>{let rs=rho(5,n,.025),rt=rho(3,n,.025),b=robust(s,t,D+rs,rt);return {n,rs,rt,b,width:b.U-b.L}});\n // Cost scenario conditional on these observed proportions remaining stable. Simultaneous per fixed H, conditional on certified D.\n let costs=[];for(const H of [1,2,4,8,16]){let best=null;for(let ns=1000;ns<=50000;ns+=500){for(let nt=1000;nt<=50000;nt+=500){let b=robust(s,t,D+rho(5,ns,.025),rho(3,nt,.025/H));if(!b||b.U-b.L>.32+1e-12)continue;let cost=5*ns+H*(nt+1000);if(!best||cost<best.cost)best={ns,nt,cost,width:b.U-b.L};}}\n let nd=Math.ceil(Math.log(2/(.05/H))/(2*.04**2));let direct=20*nd*H;costs.push({H,direct_n_per_period:nd,direct,best,net:best?direct-best.cost:null})}\n return {cases,feasible,empty,viol,scenarios,plug_in:robust(s,t,D,0),costs}\n}\nconsole.log(JSON.stringify(run()));",
+    "output": {
+      "cases": 26250,
+      "feasible": 22466,
+      "empty": 3784,
+      "viol": 0,
+      "scenarios": [
+        {
+          "n": 500,
+          "rs": 0.08420259399671777,
+          "rt": 0.07403133744126193,
+          "b": {
+            "L": 0,
+            "U": 0.46823393143797976,
+            "vertices": 10
+          },
+          "width": 0.46823393143797976
+        },
+        {
+          "n": 1000,
+          "rs": 0.05954022520857681,
+          "rt": 0.05234806072502587,
+          "b": {
+            "L": 0,
+            "U": 0.4218882859336028,
+            "vertices": 10
+          },
+          "width": 0.4218882859336028
+        },
+        {
+          "n": 2000,
+          "rs": 0.042101296998358885,
+          "rt": 0.037015668720630966,
+          "b": {
+            "L": 0,
+            "U": 0.3891169657189899,
+            "vertices": 6
+          },
+          "width": 0.3891169657189899
+        },
+        {
+          "n": 5000,
+          "rs": 0.026627198192404868,
+          "rt": 0.023410764454288954,
+          "b": {
+            "L": 0.01996203735330615,
+            "U": 0.36003796264669385,
+            "vertices": 6
+          },
+          "width": 0.3400759252933877
+        },
+        {
+          "n": 10000,
+          "rs": 0.018828272405847665,
+          "rt": 0.016553910298388704,
+          "b": {
+            "L": 0.034617817295763645,
+            "U": 0.3453821827042364,
+            "vertices": 6
+          },
+          "width": 0.31076436540847274
+        },
+        {
+          "n": 20000,
+          "rs": 0.013313599096202434,
+          "rt": 0.011705382227144477,
+          "b": {
+            "L": 0.04498101867665304,
+            "U": 0.33501898132334695,
+            "vertices": 6
+          },
+          "width": 0.2900379626466939
+        }
+      ],
+      "plug_in": {
+        "L": 0.07000000000000002,
+        "U": 0.31000000000000005,
+        "vertices": 12
+      },
+      "costs": [
+        {
+          "H": 1,
+          "direct_n_per_period": 1153,
+          "direct": 23060,
+          "best": {
+            "ns": 5000,
+            "nt": 15500,
+            "cost": 41500,
+            "width": 0.3198472378259777
+          },
+          "net": -18440
+        },
+        {
+          "H": 2,
+          "direct_n_per_period": 1370,
+          "direct": 54800,
+          "best": {
+            "ns": 6500,
+            "nt": 11500,
+            "cost": 57500,
+            "width": 0.3194745866898566
+          },
+          "net": -2700
+        },
+        {
+          "H": 4,
+          "direct_n_per_period": 1586,
+          "direct": 126880,
+          "best": {
+            "ns": 8500,
+            "nt": 9000,
+            "cost": 82500,
+            "width": 0.3199081177370252
+          },
+          "net": 44380
+        },
+        {
+          "H": 8,
+          "direct_n_per_period": 1803,
+          "direct": 288480,
+          "best": {
+            "ns": 10000,
+            "nt": 8500,
+            "cost": 126000,
+            "width": 0.31983287066350563
+          },
+          "net": 162480
+        },
+        {
+          "H": 16,
+          "direct_n_per_period": 2020,
+          "direct": 646400,
+          "best": {
+            "ns": 14500,
+            "nt": 7000,
+            "cost": 200500,
+            "width": 0.31983197021316645
+          },
+          "net": 445900
+        }
+      ]
+    }
+  },
+  "APOLLO_69": {
+    "method": "minimize acquisition plus per-period observation and maintenance under methodological interval width <=.32; no clinical threshold",
+    "cost_assumptions": {
+      "source_unit": 5,
+      "target_unit": 1,
+      "maintenance_per_period": 1000,
+      "direct_unit": 20,
+      "direct_absolute_error": 0.12,
+      "source_alpha": 0.025,
+      "target_alpha_per_period": ".025/H",
+      "direct_alpha_per_period": ".05/H",
+      "grid_step": 500
+    },
+    "direct_radius": "0.12+sqrt(log(2H/.05)/(2n)) <= .16",
+    "result": [
+      {
+        "H": 1,
+        "direct_n_per_period": 1153,
+        "direct": 23060,
+        "best": {
+          "ns": 5000,
+          "nt": 15500,
+          "cost": 41500,
+          "width": 0.3198472378259777
+        },
+        "net": -18440
+      },
+      {
+        "H": 2,
+        "direct_n_per_period": 1370,
+        "direct": 54800,
+        "best": {
+          "ns": 6500,
+          "nt": 11500,
+          "cost": 57500,
+          "width": 0.3194745866898566
+        },
+        "net": -2700
+      },
+      {
+        "H": 4,
+        "direct_n_per_period": 1586,
+        "direct": 126880,
+        "best": {
+          "ns": 8500,
+          "nt": 9000,
+          "cost": 82500,
+          "width": 0.3199081177370252
+        },
+        "net": 44380
+      },
+      {
+        "H": 8,
+        "direct_n_per_period": 1803,
+        "direct": 288480,
+        "best": {
+          "ns": 10000,
+          "nt": 8500,
+          "cost": 126000,
+          "width": 0.31983287066350563
+        },
+        "net": 162480
+      },
+      {
+        "H": 16,
+        "direct_n_per_period": 2020,
+        "direct": 646400,
+        "best": {
+          "ns": 14500,
+          "nt": 7000,
+          "cost": 200500,
+          "width": 0.31983197021316645
+        },
+        "net": 445900
+      }
+    ],
+    "limits": "Cost scenario conditions on identical observed proportions across periods, D stable, direct anchor error .12, arbitrary unit costs, assumed common safety costs omitted, no empirical equivalence or actual cost estimate. No physiological selectivity, bidirectionality, retention or generalization established."
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "finite sample robust pre-contact error interval; explicit uncertainty veto before deletion",
+    "ATARAXIA_to_BKM": "Can shared calibration uncertainty be allocated once across multiple operator/context/history-specific target certificates, using independent residual transport tests and participant blocks, with drift-triggered renewal and a simultaneous familywise budget, while avoiding rare induced-stratum denominator collapse?"
+  },
+  "negative_null": [
+    "Perfect-knowledge plug-in width .24 expands to .4682 at 500 independent source and target participants in illustrative data; no cheap certificate solely because bridge point estimate is narrow.",
+    "Counterevidence to universal reactivity: Hatwan et al. observed no systematic change in context studied; null mean not individual invariance.",
+    "No new human control evidence, feedback-free retention or clinical superiority."
+  ],
+  "red_team": [
+    "D=e+delta is independently certified, not inferred from matching marginals. Confidence is conditional on valid D; allocate additional alpha if D estimated. Collapsed nonresponse has unconstrained latent truth. If anchor reactivity unbounded, no latent control certificate.",
+    "IID participant units per sample, not repeated windows. Fixed n and alpha; multiple endpoints, contexts, arms or optional looks require extra error budget. 3-category TV identity is special to three groups. Grid integer enumeration is not biological evidence.",
+    "Exact sharpness is relative to relaxed TV balls and no further structural constraints. Empirical incompatible regions trigger refusal, not proof of absence. Full stratum response monotonicity not established; no induced subgroup ratio certificate when denominator may vanish.",
+    "Cost scenario conditions on identical observed proportions across periods, D stable, direct anchor error .12, arbitrary unit costs, assumed common safety costs omitted, no empirical equivalence or actual cost estimate. No physiological selectivity, bidirectionality, retention or generalization established.",
+    "Source access abstract or excerpts only. Historical participant overlap not verified; secondary Toledo analysis not a new independent randomized experiment; mock-ups not physiological outcomes. No human experiment or raw data reanalysis."
+  ],
+  "next_frontier": "Ξ-MULTI-CONTEXT-ALPHA-AMORTIZATION",
+  "open_questions": [
+    "Can shared calibration uncertainty be allocated once across multiple operator/context/history-specific target certificates, using independent residual transport tests and participant blocks, with drift-triggered renewal and a simultaneous familywise budget, while avoiding rare induced-stratum denominator collapse?",
+    "Can individual invitation reactivity and anchor error be separately bounded without circular truth?",
+    "Can independently validated D be renewed cheaply across contexts and rare histories?"
+  ],
+  "safety": "Only public evidence, mathematics and safe research design. No risk-inducing experiments, physiological manipulation or clinical substitution. Stop at distress; independent supervised safety review as needed."
+}
