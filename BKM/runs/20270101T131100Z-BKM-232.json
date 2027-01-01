@@ -1,0 +1,1474 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-232",
+  "slot_utc": "20270101T131100Z",
+  "previous": {
+    "run": "BKM-231",
+    "path": "BKM/runs/20270101T121100Z-BKM-231.json",
+    "commit": "ec3bb7ef7ea32f3a80b7e23855e60e82bb7de2f9",
+    "checkpoint_blob": "d8813405a35f15a72f2ac36b51f9d6b9147e38aa",
+    "frontier": "Ξ-MARGIN-TRANSPORT",
+    "question": "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?"
+  },
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "source_ledger": [
+    {
+      "author": "Parfenov & Duncan",
+      "date": "2023-10",
+      "doi": "10.1016/j.biopsycho.2023.108662",
+      "pmid": "37598881",
+      "n": 79,
+      "type": "within-subject human repeated task",
+      "control": "visual counting, seven blocks",
+      "measurement": "task score correlation",
+      "effect": {
+        "rho": 0.27,
+        "repetition_change": "not detected"
+      },
+      "uncertainty": null,
+      "confounders": [
+        "beliefs",
+        "general response tendency"
+      ],
+      "role": "counterevidence to inevitable repetition effect",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37598881/",
+      "access": "abstract only",
+      "unit": "task score correlation",
+      "novelty": "already_seen_or_version_alias"
+    },
+    {
+      "author": "Schulz et al.",
+      "date": "2021-09",
+      "doi": "10.1016/j.biopsycho.2021.108168",
+      "pmid": "34411619",
+      "n": 49,
+      "type": "within-subject human experiment",
+      "control": "orthostatic contexts and discrimination task",
+      "measurement": "regression of counting scores on discrimination, cardiovascular and timing indicators",
+      "effect": "discrimination strongest stable positive predictor; timing not predictive",
+      "uncertainty": null,
+      "confounders": [
+        "shared task constructs",
+        "sample and context specificity"
+      ],
+      "role": "counterevidence to universal invalidity of counting task",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34411619/",
+      "access": "abstract only",
+      "unit": "regression of counting scores on discrimination, cardiovascular and timing indicators",
+      "novelty": "new_publication"
+    },
+    {
+      "author": "Ferentzi et al.",
+      "date": "2018-02-01",
+      "doi": "10.1016/j.physbeh.2017.11.015",
+      "pmid": "29155249",
+      "n": 103,
+      "type": "human longitudinal",
+      "control": "within-person eight-week comparison, separate questionnaire",
+      "measurement": "correlation r",
+      "effect": {
+        "tracking_retest": 0.6,
+        "questionnaire_retest": 0.73,
+        "baseline_cross": 0.06,
+        "baseline_cross_p": 0.587
+      },
+      "uncertainty": null,
+      "confounders": [
+        "student sample",
+        "heartbeat counting validity",
+        "no randomized training"
+      ],
+      "role": "distinct measurement constructs",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29155249/",
+      "access": "abstract only",
+      "unit": "correlation r",
+      "novelty": "new_publication"
+    },
+    {
+      "author": "Wittkamp et al.",
+      "date": "2018-06",
+      "doi": "10.1111/psyp.13055",
+      "pmid": "29337347",
+      "n": 59,
+      "type": "human repeated measures latent state-trait",
+      "control": "rest versus poststress, three sessions",
+      "measurement": "variance decomposition, ICC",
+      "effect": {
+        "trait_fraction_approx": 0.4,
+        "occasion_fraction_approx": 0.27,
+        "reliability_median": 0.63,
+        "reliability_range": [
+          0.49,
+          0.83
+        ],
+        "icc_min": 0.38
+      },
+      "uncertainty": null,
+      "confounders": [
+        "latent model assumptions",
+        "task validity",
+        "shared authors with Schulz; participant overlap unknown"
+      ],
+      "role": "context-specific measurement",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29337347/",
+      "access": "abstract only",
+      "unit": "variance decomposition, ICC",
+      "novelty": "new_publication"
+    },
+    {
+      "author": "Legrand et al.",
+      "date": "2022-02",
+      "doi": "10.1016/j.biopsycho.2021.108239",
+      "pmid": "34902450",
+      "n": 223,
+      "type": "human psychophysical validation",
+      "control": "exteroceptive discrimination",
+      "measurement": "bias, precision, metacognitive insight",
+      "effect": "cardiac beliefs more biased and less precise, poorer metacognitive insight",
+      "uncertainty": null,
+      "confounders": [
+        "beliefs not identical to afferent detection"
+      ],
+      "role": "separate sensor and subjective belief",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34902450/",
+      "access": "abstract only",
+      "unit": "bias, precision, metacognitive insight",
+      "novelty": "already_seen_or_version_alias"
+    },
+    {
+      "author": "Murphy et al.",
+      "date": "2018-03",
+      "doi": "10.1016/j.biopsycho.2018.01.012",
+      "pmid": "29378285",
+      "n": [
+        94,
+        134
+      ],
+      "type": "two human observational studies",
+      "control": "resting-heart-rate knowledge mediation",
+      "measurement": "association and mediation of task score",
+      "effect": "knowledge mediates intelligence/counting relationship in study 2",
+      "uncertainty": null,
+      "confounders": [
+        "observational mediation not proof of causality",
+        "prior beliefs"
+      ],
+      "role": "proxy confounding",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/29378285/",
+      "access": "abstract only",
+      "unit": "association and mediation of task score",
+      "novelty": "new_publication"
+    },
+    {
+      "author": "Khalsa et al.",
+      "date": "2020-02",
+      "doi": "10.1111/psyp.13479",
+      "pmid": "31573689",
+      "n": 30,
+      "type": "matched human groups with randomized blinded placebo-controlled laboratory challenge plus meta-analysis",
+      "control": "15 experienced meditators versus 15 matched nonmeditators; placebo control for challenge",
+      "measurement": "cardiorespiratory detection and accuracy, localization",
+      "effect": "no evidence of superior detection or accuracy; location differences; meta-analysis n=724",
+      "uncertainty": null,
+      "confounders": [
+        "meditation not randomized",
+        "small sample",
+        "context-specific assay"
+      ],
+      "role": "negative evidence against general cardiac accuracy transfer; not a self-experiment",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31573689/",
+      "access": "abstract only",
+      "unit": "cardiorespiratory detection and accuracy, localization",
+      "novelty": "new_publication"
+    },
+    {
+      "author": "Schwartz et al.",
+      "date": "2025-05-01",
+      "doi": "10.1097/PSY.0000000000001381",
+      "pmid": "40052719",
+      "n": 2411,
+      "type": "human preregistered meta-analysis 41 studies",
+      "control": "mixed study designs",
+      "measurement": "objective body awareness association r",
+      "effect": {
+        "r": 0.13,
+        "p": 0.002
+      },
+      "uncertainty": {
+        "prediction_interval_95": [
+          -0.36,
+          0.62
+        ]
+      },
+      "confounders": [
+        "heterogeneity",
+        "publication bias",
+        "low task quality",
+        "indirect measurements"
+      ],
+      "role": "counterevidence to guaranteed objective transfer",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40052719/",
+      "access": "abstract only",
+      "unit": "objective body awareness association r",
+      "novelty": "already_seen_or_version_alias"
+    },
+    {
+      "author": "Treves et al.",
+      "date": "2025-11-06",
+      "doi": "10.1038/s41598-025-22661-4",
+      "pmid": "41198766",
+      "aliases_pmids": [
+        "40502790"
+      ],
+      "type": "human meta-analysis of 29 RCTs",
+      "n": 2191,
+      "control": "trial-specific comparators",
+      "measurement": "self-reported interoception Hedges g",
+      "effect": {
+        "g": 0.31
+      },
+      "uncertainty": {
+        "ci95": [
+          0.21,
+          0.42
+        ]
+      },
+      "confounders": [
+        "self-report not objective detection",
+        "interventions differ",
+        "preprint same study"
+      ],
+      "role": "positive evidence for separate subjective endpoint",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41198766/",
+      "access": "abstract only",
+      "unit": "self-reported interoception Hedges g",
+      "novelty": "new_publication"
+    }
+  ],
+  "source_summary": {
+    "new_publications": 6,
+    "existing_or_alias": 3,
+    "independence": "historical sample overlap unverified; Schulz and Wittkamp shared authors; Treves preprint and final single report"
+  },
+  "BKM": {
+    "name": "Ξ-MARGIN-TRANSPORT",
+    "model": {
+      "state": "x=(pre-contact biological state X, skill state, arousal, context)",
+      "observation": "y=H(x)+epsilon; signed score Y normalized relative to fixed threshold",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); u voluntary input, v feedback, w disturbance including probe reactivity",
+      "source_score": "S integer score of source context; target Y integer score [-6,6]; latent positive X>=0; X may be integer in witness",
+      "transport": "At most T of N paired cells have |Y-S|>d; at most B of N have |X-Y|>e. Arbitrary dependence of both exceptions.",
+      "decision": "negative Y<-a; positive Y>=a; otherwise abstain. a>=0; a=0 no abstention.",
+      "assumptions": [
+        "Known finite source multiset, independently certified coupling and bridge budgets, fixed threshold and score grid; no independence required between faults",
+        "On integer support positive truth compatible with bridge iff Y>=-e; negative iff Y<e. If incompatible consume one bridge exception. Transport exception iff |Y-S|>d.",
+        "All target cells included; otherwise model missing observations adversarially. Source labels not assumed true."
+      ]
+    },
+    "derivation": {
+      "type": "analytic and exact finite combinatorial algorithm; standard dynamic programming applied to project",
+      "state": "q=(transport exceptions,bridge exceptions,true positives,false negatives,abstentions,positive abstentions,false positives)",
+      "recurrence": "Q_0={0}; Q_i={q+o:q in Q_(i-1), o in O(S_i), q_t+o_t<=T,q_b+o_b<=B}; O enumerates all compatible score and truth signs with minimal required exceptions.",
+      "proof": "Every admissible assignment maps to a path by addition; every path realizes a score/truth assignment independently cell-by-cell under only cardinality constraints. Induction gives exact reachable count vectors on specified support. Taking maxima over vectors with positive true-event count gives sharp finite-grid ratios; minP=0 forces abstention from certification.",
+      "certificate": "max F/P, max (F+A_positive)/P, max A/N, max FP/N reported separately. Second ratio prevents abstaining from being counted as detection.",
+      "simultaneous_population_extension": "For J predeclared bins and K contexts with independent participant-level source samples n, Hoeffding union radius sqrt(log(2*J*K/alpha_source)/(2*n)) for each bin; intersect with simplex and maximize over feasible source count vectors; add separately certified alpha_transport and alpha_bridge using union bound. This is an analytic design, not executed; transport/bridge need valid independent confidence statements."
+    },
+    "falsification": "On independent locked first-probe sample, demonstrate transport or pre-contact bridge tail exceeding budget, or score support outside bins; reject certification, not discard observations. No assertion that paired probes alone identify pre-contact truth."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.87-MARGIN-TRANSPORT",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "log signed margin, operator/context/history, missing and unreadable separately",
+      "SELECTOR": "minimize conservative cost subject to independent miss and unresolved gates; choose fallback or no certification",
+      "OPERATOR": "predeclared low-intensity natural breathing only; randomize SCAN inclusion and first-probe policy, matched active control",
+      "LEARNER": "learn on training group; independent confirmation of transport/bridge; do not infer causal selectivity from score",
+      "GUARD": "hard independent safety stop; no certificate when prevalence lower bound zero or gate fails; abstention is not success"
+    },
+    "ablation": {
+      "design": "2x2 randomized SCAN inclusion vs time/attention-matched neutral task and low-reactivity vs usual first assessment; independent participants per first-probe arm, separate delayed first-probe cohorts without interim feedback. Mask scoring where possible; measure expectancy and common arousal, retain missing outcomes with bounds; adverse events tracked independently; repeat in independent site. Prespecify context/operator bins and multiplicity; no equivalence inferred from null.",
+      "endpoints": [
+        "attention task performance",
+        "return from mind wandering latency",
+        "acceptance",
+        "emotion regulation",
+        "objective interoceptive discrimination and subjective belief separately",
+        "positive affect",
+        "cognitive time/effort",
+        "adverse events and dropout",
+        "delayed feedback-free transfer"
+      ],
+      "dose_order": "hold duration constant, predeclare order; no operator removal without replicated noninferiority and safety"
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "source",
+        "type": "observed score distribution"
+      },
+      {
+        "id": "transport",
+        "type": "hypothesized coupling budget"
+      },
+      {
+        "id": "bridge",
+        "type": "hypothesized pre-contact error budget"
+      },
+      {
+        "id": "arousal",
+        "type": "context nuisance"
+      },
+      {
+        "id": "belief",
+        "type": "subjective construct"
+      },
+      {
+        "id": "score",
+        "type": "measured endpoint"
+      },
+      {
+        "id": "miss",
+        "type": "conditional error bound"
+      },
+      {
+        "id": "unresolved",
+        "type": "conditional miss or abstain bound"
+      },
+      {
+        "id": "threshold",
+        "type": "decision parameter"
+      },
+      {
+        "id": "guard",
+        "type": "certification veto"
+      }
+    ],
+    "edges": [
+      {
+        "from": "transport",
+        "to": "miss",
+        "sign": "nonnegative",
+        "condition": "larger feasible budget set; analytic"
+      },
+      {
+        "from": "bridge",
+        "to": "unresolved",
+        "sign": "nonnegative",
+        "condition": "larger feasible budget set; analytic"
+      },
+      {
+        "from": "source",
+        "to": "score",
+        "sign": "context_dependent",
+        "condition": "requires independently justified coupling; not biological causal edge"
+      },
+      {
+        "from": "threshold",
+        "to": "miss",
+        "sign": "nonpositive",
+        "condition": "fixed scores; analytic"
+      },
+      {
+        "from": "threshold",
+        "to": "unresolved",
+        "sign": "nonnegative",
+        "condition": "fixed scores; analytic"
+      },
+      {
+        "from": "arousal",
+        "to": "score",
+        "sign": "context_dependent",
+        "condition": "Wittkamp PMID 29337347; occasion effects, not pure causal mechanism"
+      },
+      {
+        "from": "belief",
+        "to": "score",
+        "sign": "context_dependent",
+        "condition": "Murphy PMID 29378285; observational"
+      },
+      {
+        "from": "unresolved",
+        "to": "guard",
+        "sign": "positive",
+        "condition": "design gate only"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\nfunction opts(s,d,e,a){let m=new Map;for(let y=-6;y<=6;y++)for(let x=0;x<=1;x++){let t=+(Math.abs(y-s)>d),b=+(x?y< -e:y>=e),k=y< -a?0:y>=a?2:1;let v=[t,b,x,+(k===0&&x===1),+(k===1),+(k===1&&x===1),+(k===2&&x===0)];m.set(v.join(\",\"),v)}return [...m.values()]}\nfunction solve(S,d,e,a,T,B){let states=new Map([[\"0,0,0,0,0,0,0\",[0,0,0,0,0,0,0]]]);for(let s of S){let n=new Map;for(let q of states.values())for(let o of opts(s,d,e,a)){let v=q.map((x,i)=>x+o[i]);if(v[0]<=T&&v[1]<=B)n.set(v.join(\",\"),v)}states=n}return summary(states.values())}\nfunction summary(it){let n=0,minP=Infinity,miss=0,unresolved=0,abstain=0,fp=0,witness=null;for(let v of it){n++;minP=Math.min(minP,v[2]);if(v[2]&&v[3]/v[2]>miss){miss=v[3]/v[2];witness=v}if(v[2])unresolved=Math.max(unresolved,(v[3]+v[5])/v[2]);abstain=Math.max(abstain,v[4]);fp=Math.max(fp,v[6])}return {n,minP,miss,unresolved,abstain,fp,witness}}\nlet checks=0,viol=0;for(let s=-3;s<=3;s++)for(let z=-3;z<=3;z++)for(let d=0;d<=1;d++)for(let e=0;e<=1;e++)for(let a=0;a<=2;a++)for(let T=0;T<=1;T++)for(let B=0;B<=1;B++){let S=[s,z],raw=new Map;for(let y=-6;y<=6;y++)for(let yy=-6;yy<=6;yy++)for(let x=0;x<=1;x++)for(let xx=0;xx<=1;xx++){let t=+(Math.abs(y-s)>d)+ +(Math.abs(yy-z)>d),b=+(x?y< -e:y>=e)+ +(xx?yy< -e:yy>=e);if(t>T||b>B)continue;let k=y< -a?0:y>=a?2:1,l=yy< -a?0:yy>=a?2:1;let v=[t,b,x+xx,+(k===0&&x===1)+ +(l===0&&xx===1),+(k===1)+ +(l===1),+(k===1&&x===1)+ +(l===1&&xx===1),+(k===2&&x===0)+ +(l===2&&xx===0)];raw.set(v.join(\",\"),v)}let q=solve(S,d,e,a,T,B),r=summary(raw.values());checks++;if([\"n\",\"minP\",\"miss\",\"unresolved\",\"abstain\",\"fp\"].some(k=>q[k]!==r[k]))viol++}\nlet scenarios=[];const S=[-3,-3,-3,-2,-2,-1,0,2,3,3,3,3];for(let d of [0,1])for(let e of [0,1])for(let T of [0,1])for(let B of [0,1])for(let a of [0,1,2]){let q=solve(S,d,e,a,T,B);scenarios.push({d,e,T,B,a,...q,cost:12+3*q.abstain+2*q.fp,eligible:q.minP>0&&q.miss<=.25&&q.unresolved<=.4})}\nconst economics=[];for(let d of [0,1]){const q=scenarios.filter(x=>x.d===d&&x.e===1&&x.T===0&&x.B===1&&x.eligible).sort((a,b)=>a.cost-b.cost)[0];const fallback=36,acquisition=30,safety=6;const per=q?Math.min(q.cost,fallback):fallback; economics.push({d,selected:q?.a??null,per_period:per+safety,baseline:fallback+safety,acquisition,break_even:per<fallback?Math.floor(acquisition/(fallback-per))+1:null,net_at_4:4*(fallback-per)-acquisition})}\nreturn {checks,viol,scenarios,economics,rareWitness:{N:1000,positives:10,misses:10,overallError:.01,conditionalMiss:1}};\n}",
+    "output": {
+      "checks": 2352,
+      "viol": 0,
+      "scenarios": [
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 0,
+          "n": 1,
+          "minP": 6,
+          "miss": 0,
+          "unresolved": 0,
+          "abstain": 0,
+          "fp": 0,
+          "witness": null,
+          "cost": 12,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 1,
+          "n": 1,
+          "minP": 6,
+          "miss": 0,
+          "unresolved": 0.16666666666666666,
+          "abstain": 2,
+          "fp": 0,
+          "witness": null,
+          "cost": 18,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 2,
+          "n": 1,
+          "minP": 6,
+          "miss": 0,
+          "unresolved": 0.16666666666666666,
+          "abstain": 4,
+          "fp": 0,
+          "witness": null,
+          "cost": 24,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 0,
+          "n": 3,
+          "minP": 5,
+          "miss": 0.14285714285714285,
+          "unresolved": 0.14285714285714285,
+          "abstain": 0,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            7,
+            1,
+            0,
+            0,
+            0
+          ],
+          "cost": 14,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 1,
+          "n": 5,
+          "minP": 5,
+          "miss": 0.14285714285714285,
+          "unresolved": 0.2857142857142857,
+          "abstain": 2,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            7,
+            1,
+            2,
+            1,
+            0
+          ],
+          "cost": 20,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 2,
+          "n": 5,
+          "minP": 5,
+          "miss": 0.14285714285714285,
+          "unresolved": 0.2857142857142857,
+          "abstain": 4,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            7,
+            1,
+            4,
+            1,
+            0
+          ],
+          "cost": 26,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 0,
+          "n": 4,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0,
+          "abstain": 0,
+          "fp": 0,
+          "witness": null,
+          "cost": 12,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 1,
+          "n": 14,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.3333333333333333,
+          "abstain": 3,
+          "fp": 0,
+          "witness": null,
+          "cost": 21,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 2,
+          "n": 14,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.3333333333333333,
+          "abstain": 5,
+          "fp": 0,
+          "witness": null,
+          "cost": 27,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 0,
+          "n": 12,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.16666666666666666,
+          "abstain": 0,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            6,
+            1,
+            0,
+            0,
+            0
+          ],
+          "cost": 14,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 1,
+          "n": 63,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.42857142857142855,
+          "abstain": 3,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            6,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cost": 23,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 2,
+          "n": 66,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.42857142857142855,
+          "abstain": 5,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            6,
+            1,
+            3,
+            0,
+            0
+          ],
+          "cost": 29,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 0,
+          "n": 4,
+          "minP": 5,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.16666666666666666,
+          "abstain": 0,
+          "fp": 1,
+          "witness": [
+            0,
+            0,
+            6,
+            1,
+            0,
+            0,
+            1
+          ],
+          "cost": 14,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 1,
+          "n": 3,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.2857142857142857,
+          "abstain": 2,
+          "fp": 0,
+          "witness": null,
+          "cost": 18,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 2,
+          "n": 3,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.2857142857142857,
+          "abstain": 4,
+          "fp": 0,
+          "witness": null,
+          "cost": 24,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 0,
+          "n": 11,
+          "minP": 4,
+          "miss": 0.2857142857142857,
+          "unresolved": 0.2857142857142857,
+          "abstain": 0,
+          "fp": 2,
+          "witness": [
+            0,
+            1,
+            7,
+            2,
+            0,
+            0,
+            1
+          ],
+          "cost": 16,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 1,
+          "n": 9,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.375,
+          "abstain": 2,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            2,
+            0,
+            0
+          ],
+          "cost": 20,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 2,
+          "n": 12,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.375,
+          "abstain": 4,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            4,
+            0,
+            0
+          ],
+          "cost": 26,
+          "eligible": true
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 0,
+          "n": 24,
+          "minP": 4,
+          "miss": 0.3333333333333333,
+          "unresolved": 0.3333333333333333,
+          "abstain": 0,
+          "fp": 2,
+          "witness": [
+            1,
+            0,
+            6,
+            2,
+            0,
+            0,
+            1
+          ],
+          "cost": 16,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 1,
+          "n": 24,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.42857142857142855,
+          "abstain": 3,
+          "fp": 0,
+          "witness": null,
+          "cost": 21,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 2,
+          "n": 27,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.42857142857142855,
+          "abstain": 5,
+          "fp": 0,
+          "witness": null,
+          "cost": 27,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 0,
+          "n": 63,
+          "minP": 3,
+          "miss": 0.42857142857142855,
+          "unresolved": 0.42857142857142855,
+          "abstain": 0,
+          "fp": 3,
+          "witness": [
+            1,
+            1,
+            7,
+            3,
+            0,
+            0,
+            1
+          ],
+          "cost": 18,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 1,
+          "n": 72,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.5,
+          "abstain": 3,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            2,
+            0,
+            0
+          ],
+          "cost": 23,
+          "eligible": false
+        },
+        {
+          "d": 0,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 2,
+          "n": 111,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.5,
+          "abstain": 5,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            4,
+            0,
+            0
+          ],
+          "cost": 29,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 0,
+          "n": 3,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0,
+          "abstain": 0,
+          "fp": 0,
+          "witness": null,
+          "cost": 12,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 1,
+          "n": 18,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.2857142857142857,
+          "abstain": 4,
+          "fp": 0,
+          "witness": null,
+          "cost": 24,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 0,
+          "a": 2,
+          "n": 36,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.42857142857142855,
+          "abstain": 8,
+          "fp": 0,
+          "witness": null,
+          "cost": 36,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 0,
+          "n": 9,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.16666666666666666,
+          "abstain": 0,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            0,
+            0,
+            0
+          ],
+          "cost": 14,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 1,
+          "n": 75,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.375,
+          "abstain": 4,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cost": 26,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 0,
+          "B": 1,
+          "a": 2,
+          "n": 154,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.5,
+          "abstain": 8,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            3,
+            1,
+            0
+          ],
+          "cost": 38,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 0,
+          "n": 8,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0,
+          "abstain": 0,
+          "fp": 0,
+          "witness": null,
+          "cost": 12,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 1,
+          "n": 72,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.42857142857142855,
+          "abstain": 5,
+          "fp": 0,
+          "witness": null,
+          "cost": 27,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 0,
+          "a": 2,
+          "n": 137,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.5714285714285714,
+          "abstain": 9,
+          "fp": 0,
+          "witness": null,
+          "cost": 39,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 0,
+          "n": 24,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.2,
+          "abstain": 0,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            0,
+            0,
+            0
+          ],
+          "cost": 14,
+          "eligible": true
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 1,
+          "n": 296,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.5,
+          "abstain": 5,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cost": 29,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 0,
+          "T": 1,
+          "B": 1,
+          "a": 2,
+          "n": 566,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.6666666666666666,
+          "abstain": 9,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            2,
+            0,
+            0
+          ],
+          "cost": 41,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 0,
+          "n": 22,
+          "minP": 5,
+          "miss": 0.4444444444444444,
+          "unresolved": 0.4444444444444444,
+          "abstain": 0,
+          "fp": 2,
+          "witness": [
+            0,
+            0,
+            9,
+            4,
+            0,
+            0,
+            0
+          ],
+          "cost": 16,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 1,
+          "n": 24,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.4444444444444444,
+          "abstain": 4,
+          "fp": 0,
+          "witness": null,
+          "cost": 24,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 0,
+          "a": 2,
+          "n": 54,
+          "minP": 5,
+          "miss": 0,
+          "unresolved": 0.5555555555555556,
+          "abstain": 8,
+          "fp": 0,
+          "witness": null,
+          "cost": 36,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 0,
+          "n": 59,
+          "minP": 4,
+          "miss": 0.5,
+          "unresolved": 0.5,
+          "abstain": 0,
+          "fp": 3,
+          "witness": [
+            0,
+            1,
+            8,
+            4,
+            0,
+            0,
+            1
+          ],
+          "cost": 18,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 1,
+          "n": 72,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.5,
+          "abstain": 4,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cost": 26,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 0,
+          "B": 1,
+          "a": 2,
+          "n": 218,
+          "minP": 4,
+          "miss": 0.16666666666666666,
+          "unresolved": 0.625,
+          "abstain": 8,
+          "fp": 1,
+          "witness": [
+            0,
+            1,
+            6,
+            1,
+            3,
+            1,
+            0
+          ],
+          "cost": 38,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 0,
+          "n": 80,
+          "minP": 4,
+          "miss": 0.5555555555555556,
+          "unresolved": 0.5555555555555556,
+          "abstain": 0,
+          "fp": 3,
+          "witness": [
+            1,
+            0,
+            9,
+            5,
+            0,
+            0,
+            0
+          ],
+          "cost": 18,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 1,
+          "n": 90,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.5555555555555556,
+          "abstain": 5,
+          "fp": 0,
+          "witness": null,
+          "cost": 27,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 0,
+          "a": 2,
+          "n": 185,
+          "minP": 4,
+          "miss": 0,
+          "unresolved": 0.6666666666666666,
+          "abstain": 9,
+          "fp": 0,
+          "witness": null,
+          "cost": 39,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 0,
+          "n": 205,
+          "minP": 3,
+          "miss": 0.625,
+          "unresolved": 0.625,
+          "abstain": 0,
+          "fp": 4,
+          "witness": [
+            1,
+            1,
+            8,
+            5,
+            0,
+            0,
+            1
+          ],
+          "cost": 20,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 1,
+          "n": 270,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.625,
+          "abstain": 5,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            1,
+            0,
+            0
+          ],
+          "cost": 29,
+          "eligible": false
+        },
+        {
+          "d": 1,
+          "e": 1,
+          "T": 1,
+          "B": 1,
+          "a": 2,
+          "n": 734,
+          "minP": 3,
+          "miss": 0.2,
+          "unresolved": 0.75,
+          "abstain": 9,
+          "fp": 1,
+          "witness": [
+            1,
+            1,
+            5,
+            1,
+            2,
+            0,
+            0
+          ],
+          "cost": 41,
+          "eligible": false
+        }
+      ],
+      "economics": [
+        {
+          "d": 0,
+          "selected": 1,
+          "per_period": 26,
+          "baseline": 42,
+          "acquisition": 30,
+          "break_even": 2,
+          "net_at_4": 34
+        },
+        {
+          "d": 1,
+          "selected": null,
+          "per_period": 42,
+          "baseline": 42,
+          "acquisition": 30,
+          "break_even": null,
+          "net_at_4": -30
+        }
+      ],
+      "rareWitness": {
+        "N": 1000,
+        "positives": 10,
+        "misses": 10,
+        "overallError": 0.01,
+        "conditionalMiss": 1
+      }
+    },
+    "resources": "2352 two-cell exact enumeration comparisons, 48 twelve-cell synthetic scenarios; actual runtime not measured; no human data or GPU"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "transport uncertainty budgets into separate conditional miss and unresolved certificates; reject widening abstention as fake improvement",
+    "ATARAXIA_to_BKM": "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?"
+  },
+  "APOLLO_69": {
+    "cost": "base 12 per period including score and maintenance, +3 per worst-case abstention +2 per worst-case false positive; direct assumed 36; independent safety illustrated as 6 each period, acquisition 30; sum of maxima conservative; actual costs unknown",
+    "decision": "minimize cost only after miss <=0.25 and unresolved <=0.4 and positive prevalence lower bound; fallback assumed valid; illustrative methodological gates not medical standards"
+  },
+  "negative_null": [
+    "100% rare-event miss with 1% total error is possible",
+    "In d=1,e=1,T=B=0, a=1 eliminates false negatives but unresolved fraction remains 4/9; abstention cannot be labeled success",
+    "No empirical transport, retention, selective or bidirectional physiological access, clinical efficacy or operator removal established"
+  ],
+  "red_team": [
+    "Discrete known source cohort and hypothetical one-to-one coupling, not a human estimate; exact only for enumerated score support and integer budgets. The coupling can be hypothetical; must be independently justified and not inferred from similar marginals alone.",
+    "For continuous/population use require bounded support or overflow bins, independently validated displacement and bridge tails, representative first probes, missingness adversarial bounds and simultaneous error allocation; no empirical tail certificate here.",
+    "If minP=0, conditional ratio may be undefined; reject certification. Abstention is unresolved, not successful detection. Separate maxima conservative for additive costs.",
+    "Costs and methodological thresholds arbitrary; fallback assumed valid, independent safety cost illustrated but not measured, source cohort acquisition/bridge proof costs not fully priced. No clinical safety threshold.",
+    "Schulz/Wittkamp share authors; historical cohort independence unknown. Meta-analysis overlap not new primary studies. Abstract evidence only. No causal biological controllability, bidirectionality, feedback-free retention or clinical superiority established."
+  ],
+  "next_frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+  "open_questions": [
+    "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
+    "Can source score confidence regions be optimized without enumerating all integer histograms, preserving simultaneous coverage?",
+    "How to price acquisition, maintenance and independent first-contact bridge validation and retain real-world transfer?"
+  ],
+  "safety": "Public literature, mathematical and synthetic research only. No drug or hazardous physiological manipulations. Any proposed meditation low intensity, natural breathing, stop if discomfort, expert oversight as indicated; not clinical treatment."
+}
