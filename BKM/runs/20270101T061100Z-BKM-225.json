@@ -1,0 +1,352 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-225",
+  "scheduled_slot": "20270101T061100Z",
+  "parent": "BKM-224",
+  "parent_commit": "707485b2502068ef23231a90003d3e01c532df81",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Randomized concealed stratified audit of transient calibration invalidity with exact finite-population miss probability and amortization",
+  "sources": [
+    {
+      "author": "Gielen et al.",
+      "date": "2026-02-17",
+      "doi": "10.2196/85186",
+      "pmid": "41701929",
+      "n": 45,
+      "control": "ECG chest strap; within-person standardized activities and climates",
+      "measurement": "HR MAE",
+      "unit": "bpm",
+      "effect": "Best devices MAE 4.5 and 4.9; irregular walking increased error; moderate climate effect nonsignificant",
+      "uncertainty": null,
+      "confounders": [
+        "device-specific",
+        "healthy adults",
+        "not intervention-specific"
+      ],
+      "access": "abstract",
+      "type": "controlled_human_measurement_validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41701929/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Cervantes-Mugüerza et al.",
+      "date": "2026-10-29",
+      "doi": "10.3390/s26216837",
+      "pmid": "43029634",
+      "n": 52,
+      "control": "Polar H10 simultaneous; three resting postures",
+      "measurement": "HRV agreement",
+      "unit": "ICC",
+      "effect": "Time-domain and nonlinear ICC >=0.985; frequency-domain errors larger; no proportional bias detected",
+      "uncertainty": null,
+      "confounders": [
+        "one-minute analyzed windows",
+        "rest only",
+        "reference itself imperfect"
+      ],
+      "access": "abstract",
+      "type": "controlled_human_measurement_validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43029634/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "O'Grady et al.",
+      "date": "2024-09-26",
+      "doi": "10.3390/s24196220",
+      "pmid": "39409260",
+      "n": 39,
+      "control": "Polar H10/Kubios; 316 serial measurements in 14 days",
+      "measurement": "HRV and resting HR",
+      "unit": "ms; bpm",
+      "effect": "HRV bias -8.31 ms; MAE 20.46 ms; failed ±10 ms equivalence; resting HR bias -0.08 bpm",
+      "uncertainty": "p=.025 for HRV bias",
+      "confounders": [
+        "repeated observations",
+        "healthy adults",
+        "device algorithm"
+      ],
+      "access": "abstract",
+      "type": "controlled_human_measurement_validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39409260/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "author": "Yun et al.",
+      "date": "2026-09-23",
+      "doi": "10.3390/bioengineering13101099",
+      "pmid": "42938956",
+      "n": 70,
+      "control": "ECG and indirect calorimetry, within-person device validation",
+      "measurement": "HR error and EE agreement",
+      "unit": "bpm; ICC",
+      "effect": "Immediate post-set Samsung/Fitbit underestimated HR by 25.60/19.59 bpm; EE ICC 0.021–0.033",
+      "uncertainty": null,
+      "confounders": [
+        "fixed order",
+        "male cohort",
+        "proprietary smoothing and display latency",
+        "placement allocation logs missing"
+      ],
+      "access": "full_text_methods_and_abstract",
+      "type": "controlled_human_measurement_validation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42938956/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Hwang et al.",
+      "date": "2022-07-27",
+      "doi": "10.1186/s12874-022-01687-6",
+      "pmid": "35896966",
+      "n": null,
+      "control": "simulated known effects across bias scenarios",
+      "measurement": "CI coverage and effect bias",
+      "unit": null,
+      "effect": "Coverage improved in most scenarios; bias correction inconsistent",
+      "uncertainty": null,
+      "confounders": [
+        "simulated binary treatment and outcome",
+        "negative-control suitability"
+      ],
+      "access": "abstract",
+      "type": "simulation_methodology",
+      "species": null,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35896966/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "BKM": {
+    "model": {
+      "state": "x latent physiological vector; d treatment-specific proxy/reference discrepancy; z context",
+      "observation": "y=H(x)+epsilon; proxy contrast p=Delta(x)+d+e; negative control s=L(z)+eta",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x)q; u voluntary, v feedback, w disturbance, q observation reactivity"
+    },
+    "claim_type": "conditional mathematical derivation, standard hypergeometric sampling application",
+    "assumptions": [
+      "48 fixed cells, two strata of 24; binary invalid flag I=1 if independently bounded discrepancy exceeds tolerance or audit inconclusive",
+      "uniform independent sampling without replacement per stratum, fixed count before selection, perfect classification conditional on reference certificate",
+      "no anticipation, interference, selective dropout or reference-induced change of estimand"
+    ],
+    "derivation": "For fixed K invalid cells, all-zero audit probability = product C(N_h-k_h,n_h)/C(N_h,n_h). Max over allocations sum k_h=K; monotone in K, so reject K>=K0 at alpha if worst miss <=alpha. Enumerate integer allocations to minimize n1+3*n2. This is a retrospective count certificate, not a pointwise or future guarantee.",
+    "falsification": "independent holdout reference finds invalid exposure above certified threshold more than alpha over repeated preregistered randomizations; test sentinel exclusion, sensitivity and audit reactivity separately"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.80-RANDOM-AUDIT",
+    "base": "ATARAXIA-12 / v0.79-DRIFT-AUDIT",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "record context, measurement history, missingness and separate outcomes",
+      "SELECTOR": "choose minimum-cost randomized audit allocation; abstain without valid certificate",
+      "OPERATOR": "randomized independent first-probe cohorts, natural breathing only; preserve seven operators",
+      "LEARNER": "held-out audit; freeze correction before assessment",
+      "GUARD": "mandatory safety surveillance independent of audit; any missing/inconclusive audit or harm triggers abstention and review"
+    },
+    "design": {
+      "arms": "full vs ablated sequence vs expectancy/time-matched active control; factorial randomized first probe time/context; no booster before retention endpoint",
+      "endpoints": [
+        "attention accuracy",
+        "return latency",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive discrimination accuracy",
+        "positive affect",
+        "cognitive cost",
+        "adverse events"
+      ],
+      "controls": [
+        "expectancy",
+        "common arousal",
+        "measurement reactivity",
+        "assignment-level missingness",
+        "blinded evaluator",
+        "independent replication"
+      ],
+      "decision": "no component deletion unless prespecified simultaneous outcome noninferiority, safety and cost criteria pass; no efficacy claim"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "voluntary input",
+      "physiological state",
+      "context",
+      "proxy",
+      "reference",
+      "drift",
+      "sentinel",
+      "audit",
+      "abstention"
+    ],
+    "edges": [
+      {
+        "from": "voluntary input",
+        "to": "physiological state",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "endpoint-specific causal trial required"
+      },
+      {
+        "from": "context",
+        "to": "proxy",
+        "sign": "variable",
+        "evidence": [
+          "41701929",
+          "42938956",
+          "43029634"
+        ],
+        "condition": "device/task-specific validation"
+      },
+      {
+        "from": "drift",
+        "to": "proxy",
+        "sign": "variable",
+        "evidence": "model",
+        "condition": "discrepancy may be treatment-specific"
+      },
+      {
+        "from": "sentinel",
+        "to": "drift",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "independent sensitivity calibration required"
+      },
+      {
+        "from": "audit",
+        "to": "abstention",
+        "sign": "+",
+        "evidence": "design",
+        "condition": "invalid or inconclusive audit"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function miss(N,k,n){if(n>N-k)return 0;let p=1;for(let i=0;i<n;i++)p*=(N-k-i)/(N-i);return p} function worst(a,b,K){let max=-1,split=-1;for(let k=0;k<=K;k++){if(k>24||K-k>24)continue;let p=miss(24,k,a)*miss(24,K-k,b);if(p>max){max=p;split=k}}return {p:max,split}} for(const K of [1,3,6,12]){let best=null;for(let a=0;a<=24;a++)for(let b=0;b<=24;b++){let z=worst(a,b,K);if(z.p<=.05&&(!best||a+3*b<best.cost))best={a,b,cost:a+3*b,...z}}console.log(K,best)}",
+    "output": {
+      "table": [
+        {
+          "K": 1,
+          "best": {
+            "a": 23,
+            "b": 23,
+            "cost": 92,
+            "worst_miss": 0.041666666666666664,
+            "worst_split": 0
+          },
+          "uniform": {
+            "a": 23,
+            "b": 23,
+            "cost": 92,
+            "worst_miss": 0.041666666666666664
+          }
+        },
+        {
+          "K": 3,
+          "best": {
+            "a": 15,
+            "b": 15,
+            "cost": 60,
+            "worst_miss": 0.04891304347826088,
+            "worst_split": 1
+          },
+          "uniform": {
+            "a": 15,
+            "b": 15,
+            "cost": 60,
+            "worst_miss": 0.04891304347826088
+          }
+        },
+        {
+          "K": 6,
+          "best": {
+            "a": 10,
+            "b": 9,
+            "cost": 37,
+            "worst_miss": 0.042354070000572834,
+            "worst_split": 2
+          },
+          "uniform": {
+            "a": 10,
+            "b": 10,
+            "cost": 40,
+            "worst_miss": 0.03234310800043744
+          }
+        },
+        {
+          "K": 12,
+          "best": {
+            "a": 7,
+            "b": 4,
+            "cost": 19,
+            "worst_miss": 0.04766218081435472,
+            "worst_split": 1
+          },
+          "uniform": {
+            "a": 5,
+            "b": 5,
+            "cost": 20,
+            "worst_miss": 0.04063491071568061
+          }
+        }
+      ],
+      "checks": 2500,
+      "enumChecks": 40424,
+      "violations": 0,
+      "economics": {
+        "H": 48,
+        "disc": 0.99,
+        "benefit": 2.5,
+        "acquisition": 20,
+        "maintenance": 0.3,
+        "full": 96,
+        "utility": 84.1961689926966,
+        "net": 27.1961689926966,
+        "fullNet": -31.8038310073034,
+        "extra_certification_break_even": 27.1961689926966
+      },
+      "witness": {
+        "N": 48,
+        "K": 1,
+        "known_schedule": "one invalid cell outside known audit set implies miss=1",
+        "concealed": "for uniform sample of n cells miss=(48-n)/48",
+        "zero_control": "target-specific discrepancy can change with all sentinel measurements fixed"
+      }
+    },
+    "resource": "625 allocations per K, finite combinatorial enumeration; no human data or GPU",
+    "classification": "executed synthetic arithmetic"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "randomized hidden audit and retrospective invalid-cell count bound; never replace safety monitoring",
+    "ATARAXIA_to_BKM": "Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?"
+  },
+  "red_team": [
+    "Audit sampling must be independent of fixed latent invalid-cell set; online audit reactivity or adaptive adversary breaks guarantee.",
+    "Zero detected violations bounds count only, not maximum amplitude or future drift; false negatives require independently certified sensitivity; missing audit treated as failure.",
+    "Retrospective concealed selection is feasible only if valid reference data can be captured without changing estimand; otherwise random first-probe independent cohorts and pre-audit target definition required.",
+    "Synthetic costs and benefits, no empirical economic advantage, safety cost not included; no human experiments or raw data reanalysis.",
+    "Source uniqueness by DOI/PMID is not historical participant independence; none establishes voluntary physiological control."
+  ],
+  "negative_null": [
+    "known audit schedule cannot rule out adversarial transient violations",
+    "zero sentinel response does not establish target calibration",
+    "one-cell guarantee near census; no pointwise safety inference",
+    "no operator superiority or physiological admin access"
+  ],
+  "next_frontier": "Ξ-SENTINEL-SENSITIVITY",
+  "open_questions": [
+    "Can independently calibrated sentinel sensitivity and randomized first-contact reference sampling jointly bound weighted invalid exposure under adaptive drift, missingness and measurement reactivity, without using the same sentinel for correction and validation?"
+  ],
+  "safety": "research design only; low-intensity natural breathing, stop for distress, clinical review when necessary; no high-risk manipulation"
+}
