@@ -1,0 +1,1421 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-223",
+  "scheduled_slot": "20270101T041121Z",
+  "parent": "BKM-222",
+  "parent_commit": "4e68ad7e2cafa7ac293ae55dd3b97b1a63c23df5",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Anchor transport with shared calibration amortization and treatment-specific drift",
+  "sources": [
+    {
+      "author": "König et al.",
+      "date": "2022-03-21",
+      "doi": "10.1080/17437199.2022.2047096",
+      "pmid": "35264084",
+      "type": "systematic_review_meta_analysis",
+      "species": "human",
+      "n": null,
+      "control": "31 studies qualitative, 7 quantitative",
+      "measurement": "physical activity reactivity",
+      "unit": "Cohen d",
+      "effect": "Pooled physical activity d=0.27–0.30; other behaviors mixed.",
+      "uncertainty": null,
+      "confounders": [
+        "81% physical activity studies",
+        "heterogeneous methods",
+        "overlap with primary ledger possible"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35264084/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Clemes and Parker",
+      "date": "2009-03",
+      "doi": "10.1249/mss.0b013e31818cae32",
+      "pmid": "19204581",
+      "type": "controlled_human_balanced_order",
+      "species": "human",
+      "n": 63,
+      "control": "covert first; subsequent sealed/unsealed/diary order balanced",
+      "measurement": "daily steps",
+      "unit": "steps/day",
+      "effect": "8362 covert, 8832 sealed, 9176 unsealed, 9635 diary; diary vs covert and sealed significant.",
+      "uncertainty": "SD 2600/2845/3299/2709; post hoc p<.003",
+      "confounders": [
+        "covert always first",
+        "awareness and logging co-vary",
+        "device presence even in covert condition"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204581/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Baumann et al.",
+      "date": "2017-10-12",
+      "doi": "10.1111/sms.12977",
+      "pmid": "28921747",
+      "type": "observational_human",
+      "species": "human",
+      "n": 171,
+      "control": "within-person seven days, no unmonitored comparison",
+      "measurement": "sedentary and light activity time",
+      "unit": "min/day change per day",
+      "effect": "ST +2.4, LPA -2.4; MVPA not significant.",
+      "uncertainty": "p=.018/.015; d=.39/.38; MVPA p=.537",
+      "confounders": [
+        "wear time trend",
+        "calendar day",
+        "no causal randomization"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28921747/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Dössegger et al.",
+      "date": "2014-06",
+      "doi": "10.1249/mss.0000000000000215",
+      "pmid": "24219978",
+      "type": "pooled_observational_human",
+      "species": "human",
+      "n": 2081,
+      "control": "eight Swiss studies; first versus later days",
+      "measurement": "accelerometer counts",
+      "unit": "counts/min",
+      "effect": "First vs later days 23–45 counts/min (3.6–7.1%); preschool near 10%.",
+      "uncertainty": null,
+      "confounders": [
+        "start weekday",
+        "age",
+        "pooled cohorts",
+        "no zero-dose reference"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24219978/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Prewitt et al.",
+      "date": "2013-07-15",
+      "doi": "10.70252/auig2070",
+      "pmid": "27293500",
+      "type": "controlled_human_counterevidence",
+      "species": "human",
+      "n": 109,
+      "control": "two-week sealed/unsealed counterbalanced crossover",
+      "measurement": "daily steps",
+      "unit": "steps/day",
+      "effect": "No significant difference by display condition or prior pedometer knowledge.",
+      "uncertainty": null,
+      "confounders": [
+        "schoolchildren",
+        "out-of-school measurement",
+        "not an equivalence test"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27293500/",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Clemes et al.",
+      "date": "2008-01",
+      "doi": "10.1136/bjsm.2007.038521",
+      "pmid": "18178685",
+      "type": "controlled_human_fixed_order",
+      "species": "human",
+      "n": 50,
+      "control": "sealed covert week then visible display and diary",
+      "measurement": "daily steps",
+      "unit": "steps/day",
+      "effect": "9541 vs 11385.",
+      "uncertainty": "SD 3186/3763; p<.001",
+      "confounders": [
+        "fixed order",
+        "same lab and possible overlap",
+        "compound intervention"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18178685/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.1249/mss.0b013e318242a377",
+      "pmid": "22595985"
+    },
+    {
+      "doi": "10.1111/aphw.12630",
+      "pmid": "39703095"
+    },
+    {
+      "doi": "10.1111/bjhp.70047",
+      "pmid": "41467487"
+    }
+  ],
+  "BKM": {
+    "model": {
+      "state": "x=(skill,target,arousal,expectancy,context,measurement history)",
+      "observation": "y=H(x)+epsilon; normalized endpoint [0,1]; P_j=Delta_j+r_j, A_j=Delta_j+b_j",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x)q_m(t)",
+      "u": "voluntary operator",
+      "v": "feedback",
+      "w": "disturbance",
+      "q_m": "measurement exposure",
+      "estimand": "Delta_j = randomized treatment-control mean contrast just before optional endpoint probe under mandatory safety monitoring; endpoint/time/context specific"
+    },
+    "assumptions": [
+      "Independent treatment and active-control participants for each modality, pair differences D in [-1,1]; pairs formed across separate participants, not repeated probes on same person.",
+      "Independent source proxy and source anchor samples, independent target proxy samples; K target contexts share source calibration; within each estimate samples independent.",
+      "Source anchor bias plus all source/target proxy missingness and measurement error <= B_T; direct anchor error plus its own missingness <= B_D; illustrative B_T=B_D=B=.02. Missingness for a [0,1] endpoint with unknown missing outcome bounded by missing fraction per arm, summed over terms.",
+      "Uniform differential proxy reactivity drift |r_j-r_s|<=delta independently justified, not inferred from source fit."
+    ],
+    "derivation": {
+      "label": "analytic consequence of Hoeffding, union bound and Cauchy-Schwarz; not a novel general theorem",
+      "estimator": "DeltaHat_j = Pbar_j - Pbar_s + Abar_s; expectation error r_j-r_s+b_s, plus missingness/measurement errors",
+      "certificate": "R_j = B_T+delta+sqrt(2 log(2K/alpha)*(1/n_j+1/n_sP+1/n_sA)); union bound valid for shared calibration",
+      "cost": "For equal target n_j, per-target c=(cP,cPs/K,cAs/K); Cmin=2 log(2K/alpha)*(sum sqrt(c_i))^2/(R-B_T-delta)^2. n_i=ceil(2 log(2K/alpha)*sum sqrt(c_i)/((R-B_T-delta)^2*sqrt(c_i))). Direct cost 2 log(2K/alpha)*cA/(R-B_D)^2.",
+      "threshold": "When B_D=B_T=B and ignoring incremental certification, transport cheaper iff delta < (R-B)*(1-(sqrt(cP)+(sqrt(cPs)+sqrt(cAs))/sqrt(K))/sqrt(cA)). If RHS <=0 no nonnegative drift permits savings. Include incremental fixed cost F/K before economic decision.",
+      "amortization": "Compare discounted per-use net benefit minus acquisition and validation cost per target; transport acceptance requires positive conservative net and all safety/endpoint gates.",
+      "falsification": "Independent randomized target first-contact proxy and anchor cohorts: prespecified simultaneous interval for proxy-minus-anchor contrast relative to source, widened by independently bounded anchor biases and missingness. If exceeds delta, invalidate reuse; null difference not equivalence."
+    },
+    "negative": "Source and target proxy alone cannot distinguish witness with opposite latent treatment effects; additional source data does not identify target drift."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.78-ANCHOR-TRANSPORT",
+    "base": "ATARAXIA-12; retain SCAN LOCK DECOUPLE RELEASE EUPHORIA SILENT TRANSFER",
+    "operators": "No deletion; SCAN potentially reactive; EUPHORIA openness only",
+    "architecture": {
+      "OBSERVER": "record modality, first contact, context, safety observations, missingness and whether pre-probe endpoint is identifiable",
+      "SELECTOR": "compare direct anchor with transported correction only after drift certificate",
+      "OPERATOR": "prespecified low intensity natural-breathing operator or time-matched active control; randomized endpoint modality and first-contact time",
+      "LEARNER": "freeze source correction, audit independent target cohorts, no feedback during retention except mandatory safety",
+      "GUARD": "veto reuse if drift or harm uncertain; independent safety surveillance and stop for discomfort"
+    },
+    "design": {
+      "factorial": "treatment vs matched active control x optional first-contact modality (anchor vs proxy), parallel cohorts; source then independently replicated target; randomized terminal measurement time and context, assessor blinded where feasible; expectations and shared arousal measured separately with measurement schedule controlled",
+      "endpoints": [
+        "attention",
+        "return from mind wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy",
+        "positive affect",
+        "cognitive cost",
+        "adverse events"
+      ],
+      "ablation": "After independent drift validation only, compare full vs one operator removed in randomized parallel arms with matched time/expectancy; multiplicity-adjusted endpoint-specific noninferiority, safety and retention/transfer gates; no clinical or deletion approval.",
+      "dose_order": "Prespecify sequence and duration of low-intensity natural breathing, compare order or dose in separate randomized cohorts; no unsafe challenges",
+      "replication": "Independent investigators preregister drift/effect bounds and analysis; independent site and held-out context; no pooling incompatible endpoints"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "operator",
+      "proxy awareness",
+      "probe feedback",
+      "reactivity",
+      "latent contrast",
+      "reported/measured contrast",
+      "context",
+      "anchor",
+      "missingness",
+      "calibration drift",
+      "validation cost",
+      "safety"
+    ],
+    "edges": [
+      {
+        "from": "proxy awareness",
+        "to": "reactivity",
+        "sign": "context-dependent",
+        "evidence": [
+          "19204581",
+          "22595985",
+          "28921747",
+          "35264084"
+        ],
+        "condition": "activity measurement, not established for all physiology"
+      },
+      {
+        "from": "context",
+        "to": "calibration drift",
+        "sign": "unknown",
+        "evidence": [
+          "24219978",
+          "27293500",
+          "39703095",
+          "41467487"
+        ],
+        "condition": "age, experience and modality; no numeric transport bound"
+      },
+      {
+        "from": "reactivity",
+        "to": "reported/measured contrast",
+        "sign": "±",
+        "evidence": "model",
+        "condition": "arm-specific"
+      },
+      {
+        "from": "missingness",
+        "to": "reported/measured contrast",
+        "sign": "±",
+        "evidence": "bounded outcome algebra",
+        "condition": "nonresponse"
+      },
+      {
+        "from": "anchor",
+        "to": "validation cost",
+        "sign": "±",
+        "evidence": "synthetic model",
+        "condition": "shared calibration and verified drift"
+      },
+      {
+        "from": "safety",
+        "to": "operator",
+        "sign": "veto",
+        "evidence": "research policy",
+        "condition": "independent of cost"
+      }
+    ]
+  },
+  "execution": {
+    "kind": "executed deterministic JavaScript synthetic arithmetic",
+    "code": "function experiment(){\n const alpha=.05,R=.12,B=.02,cP=1,cA=16,extra=10000;\n function plan(K,delta,kind){let b=B+(kind===\"transport\"?delta:0);if(b>=R)return null;let c=kind===\"transport\"?[cP,cP/K,cA/K]:[cA],A=2*Math.log(2*K/alpha),S=c.reduce((s,x)=>s+Math.sqrt(x),0),n=c.map(x=>Math.ceil(A*S/((R-b)**2*Math.sqrt(x)))),cost=c.reduce((s,x,i)=>s+x*n[i],0),rad=b+Math.sqrt(A*n.reduce((s,x)=>s+1/x,0));return {n,per_target_cost:cost,continuous:A*S*S/(R-b)**2,radius:rad,with_incremental_certification:cost+(kind===\"transport\"?extra/K:0)}}\n let table=[],checks=0,viol=0,csChecks=0,csViol=0,seed=223;\n function rng(){seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296}\n for(let K of [1,2,4,8,16,32]){const direct=plan(K,0,\"direct\"),threshold=(R-B)*(1-(Math.sqrt(cP)+(Math.sqrt(cP)+Math.sqrt(cA))/Math.sqrt(K))/Math.sqrt(cA));\n for(let d of [0,.01,.02,.03,.04,.06,.10]){const t=plan(K,d,\"transport\");if(t){checks++;if(t.radius>R+1e-12||t.per_target_cost+1e-8<t.continuous)viol++;checks++;if((t.continuous<direct.continuous)!==(d<threshold)&&Math.abs(d-threshold)>1e-12)viol++}const gain=.04*(1-.95**12)/(1-.95)-.2;table.push({K,delta:d,threshold,direct,transport:t,net_direct:gain-.00002*direct.per_target_cost,net_transport:t?gain-.00002*t.with_incremental_certification:null})}}\n for(let i=0;i<10000;i++){const c=Array.from({length:3},()=>.1+20*rng()),n=Array.from({length:3},()=>1+Math.floor(10000*rng()));let lhs=c.reduce((s,x,k)=>s+x*n[k],0)*n.reduce((s,x)=>s+1/x,0),rhs=c.reduce((s,x)=>s+Math.sqrt(x),0)**2;csChecks++;if(lhs+1e-9<rhs)csViol++}\n return {parameters:{alpha,R,B,cP,cA,extra,discount:.95,horizon:12,net_per_use:.04,acquisition:.2,validation_cost_scale:.00002},table,checks,viol,csChecks,csViol,witness:{source:{latent_contrast:.1,anchor_contrast:.1,proxy_contrast:.2},target_proxy_contrast:.2,worldA:{latent_contrast:.1,proxy_reactivity:.1},worldB:{latent_contrast:-.1,proxy_reactivity:.3}}}\n}",
+    "output": {
+      "parameters": {
+        "alpha": 0.05,
+        "R": 0.12,
+        "B": 0.02,
+        "cP": 1,
+        "cA": 16,
+        "extra": 10000,
+        "discount": 0.95,
+        "horizon": 12,
+        "net_per_use": 0.04,
+        "acquisition": 0.2,
+        "validation_cost_scale": 0.00002
+      },
+      "table": [
+        {
+          "K": 1,
+          "delta": 0,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              4427,
+              4427,
+              1107
+            ],
+            "per_target_cost": 26566,
+            "continuous": 26559.93206962035,
+            "radius": 0.1199885794327569,
+            "with_incremental_certification": 36566
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -0.5636080701301097
+        },
+        {
+          "K": 1,
+          "delta": 0.01,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              5466,
+              5466,
+              1367
+            ],
+            "per_target_cost": 32804,
+            "continuous": 32790.03959212388,
+            "radius": 0.1199808486369552,
+            "with_incremental_certification": 42804
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -0.6883680701301097
+        },
+        {
+          "K": 1,
+          "delta": 0.02,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              6917,
+              6917,
+              1730
+            ],
+            "per_target_cost": 41514,
+            "continuous": 41499.893858781805,
+            "radius": 0.11998640882073422,
+            "with_incremental_certification": 51514
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -0.8625680701301097
+        },
+        {
+          "K": 1,
+          "delta": 0.03,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              9034,
+              9034,
+              2259
+            ],
+            "per_target_cost": 54212,
+            "continuous": 54203.942999225204,
+            "radius": 0.11999479847919615,
+            "with_incremental_certification": 64212
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -1.1165280701301097
+        },
+        {
+          "K": 1,
+          "delta": 0.04,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              12297,
+              12297,
+              3075
+            ],
+            "per_target_cost": 73794,
+            "continuous": 73777.58908227873,
+            "radius": 0.11999332837850166,
+            "with_incremental_certification": 83794
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -1.5081680701301097
+        },
+        {
+          "K": 1,
+          "delta": 0.06,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": {
+            "n": [
+              27667,
+              27667,
+              6917
+            ],
+            "per_target_cost": 166006,
+            "continuous": 165999.57543512722,
+            "radius": 0.1199992259823329,
+            "with_incremental_certification": 176006
+          },
+          "net_direct": -0.06844807013010965,
+          "net_transport": -3.35240807013011
+        },
+        {
+          "K": 1,
+          "delta": 0.1,
+          "threshold": -0.049999999999999996,
+          "direct": {
+            "n": [
+              738
+            ],
+            "per_target_cost": 11808,
+            "continuous": 11804.414253164598,
+            "radius": 0.11998481529853255,
+            "with_incremental_certification": 11808
+          },
+          "transport": null,
+          "net_direct": -0.06844807013010965,
+          "net_transport": null
+        },
+        {
+          "K": 2,
+          "delta": 0,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              3975,
+              5622,
+              1406
+            ],
+            "per_target_cost": 18034,
+            "continuous": 18028.59341105542,
+            "radius": 0.11998501087672778,
+            "with_incremental_certification": 23034
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -0.29296807013010967
+        },
+        {
+          "K": 2,
+          "delta": 0.01,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              4908,
+              6941,
+              1736
+            ],
+            "per_target_cost": 22266.5,
+            "continuous": 22257.522729698045,
+            "radius": 0.11998185735100275,
+            "with_incremental_certification": 27266.5
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -0.37761807013010973
+        },
+        {
+          "K": 2,
+          "delta": 0.02,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              6211,
+              8784,
+              2196
+            ],
+            "per_target_cost": 28171,
+            "continuous": 28169.6772047741,
+            "radius": 0.11999812175024482,
+            "with_incremental_certification": 33171
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -0.49570807013010965
+        },
+        {
+          "K": 2,
+          "delta": 0.03,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              8113,
+              11473,
+              2869
+            ],
+            "per_target_cost": 36801.5,
+            "continuous": 36793.04777766412,
+            "radius": 0.11999196152836773,
+            "with_incremental_certification": 41801.5
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -0.6683180701301097
+        },
+        {
+          "K": 2,
+          "delta": 0.04,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              11042,
+              15616,
+              3904
+            ],
+            "per_target_cost": 50082,
+            "continuous": 50079.4261418206,
+            "radius": 0.11999845819517471,
+            "with_incremental_certification": 55082
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -0.9339280701301098
+        },
+        {
+          "K": 2,
+          "delta": 0.06,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": {
+            "n": [
+              24844,
+              35135,
+              8784
+            ],
+            "per_target_cost": 112683.5,
+            "continuous": 112678.7088190964,
+            "radius": 0.11999914961778606,
+            "with_incremental_certification": 117683.5
+          },
+          "net_direct": -0.11292807013010964,
+          "net_transport": -2.18595807013011
+        },
+        {
+          "K": 2,
+          "delta": 0.1,
+          "threshold": -0.013388347648318442,
+          "direct": {
+            "n": [
+              877
+            ],
+            "per_target_cost": 14032,
+            "continuous": 14022.485230956421,
+            "radius": 0.11996609042714541,
+            "with_incremental_certification": 14032
+          },
+          "transport": null,
+          "net_direct": -0.11292807013010964,
+          "net_transport": null
+        },
+        {
+          "K": 4,
+          "delta": 0,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              3553,
+              7106,
+              1777
+            ],
+            "per_target_cost": 12437.5,
+            "continuous": 12434.175847322878,
+            "radius": 0.11998663664870879,
+            "with_incremental_certification": 14937.5
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.13103807013010965
+        },
+        {
+          "K": 4,
+          "delta": 0.01,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              4386,
+              8772,
+              2193
+            ],
+            "per_target_cost": 15351,
+            "continuous": 15350.834379410959,
+            "radius": 0.11999951449764776,
+            "with_incremental_certification": 17851
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.18930807013010964
+        },
+        {
+          "K": 4,
+          "delta": 0.02,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              5551,
+              11102,
+              2776
+            ],
+            "per_target_cost": 19430.5,
+            "continuous": 19428.399761442,
+            "radius": 0.11999567660961358,
+            "with_incremental_certification": 21930.5
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.2708980701301097
+        },
+        {
+          "K": 4,
+          "delta": 0.03,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              7251,
+              14501,
+              3626
+            ],
+            "per_target_cost": 25380.25,
+            "continuous": 25375.86907616914,
+            "radius": 0.11999395857336234,
+            "with_incremental_certification": 27880.25
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.38989307013010965
+        },
+        {
+          "K": 4,
+          "delta": 0.04,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              9869,
+              19737,
+              4935
+            ],
+            "per_target_cost": 34543.25,
+            "continuous": 34539.37735367466,
+            "radius": 0.11999663671349176,
+            "with_incremental_certification": 37043.25
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.5731530701301097
+        },
+        {
+          "K": 4,
+          "delta": 0.06,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              22204,
+              44408,
+              11102
+            ],
+            "per_target_cost": 77714,
+            "continuous": 77713.599045768,
+            "radius": 0.11999989681273665,
+            "with_incremental_certification": 80214
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -1.4365680701301098
+        },
+        {
+          "K": 4,
+          "delta": 0.1,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": null,
+          "net_direct": -0.15740807013010966,
+          "net_transport": null
+        },
+        {
+          "K": 8,
+          "delta": 0,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              3194,
+              9032,
+              2258
+            ],
+            "per_target_cost": 8839,
+            "continuous": 8837.683713716378,
+            "radius": 0.11999255438577133,
+            "with_incremental_certification": 10089
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.03406807013010965
+        },
+        {
+          "K": 8,
+          "delta": 0.01,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              3943,
+              11150,
+              2788
+            ],
+            "per_target_cost": 10912.75,
+            "continuous": 10910.72063421775,
+            "radius": 0.11999163149771826,
+            "with_incremental_certification": 12162.75
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.07554307013010966
+        },
+        {
+          "K": 8,
+          "delta": 0.02,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              4990,
+              14112,
+              3528
+            ],
+            "per_target_cost": 13810,
+            "continuous": 13808.880802681844,
+            "radius": 0.11999675839201696,
+            "with_incremental_certification": 15060
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.13348807013010966
+        },
+        {
+          "K": 8,
+          "delta": 0.03,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              6517,
+              18432,
+              4608
+            ],
+            "per_target_cost": 18037,
+            "continuous": 18036.08921166608,
+            "radius": 0.11999823265081136,
+            "with_incremental_certification": 19287
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.21802807013010966
+        },
+        {
+          "K": 8,
+          "delta": 0.04,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              8870,
+              25088,
+              6272
+            ],
+            "per_target_cost": 24550,
+            "continuous": 24549.12142698994,
+            "radius": 0.11999892637799772,
+            "with_incremental_certification": 25800
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.34828807013010965
+        },
+        {
+          "K": 8,
+          "delta": 0.06,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              19957,
+              56447,
+              14112
+            ],
+            "per_target_cost": 55236.875,
+            "continuous": 55235.52321072738,
+            "radius": 0.11999951054701243,
+            "with_incremental_certification": 56486.875
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.9620255701301097
+        },
+        {
+          "K": 8,
+          "delta": 0.1,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": null,
+          "net_direct": -0.2015680701301097,
+          "net_transport": null
+        },
+        {
+          "K": 16,
+          "delta": 0,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              2908,
+              11631,
+              2908
+            ],
+            "per_target_cost": 6542.9375,
+            "continuous": 6542.23652855814,
+            "radius": 0.11999464319014863,
+            "with_incremental_certification": 7167.9375
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": 0.024353179869890357
+        },
+        {
+          "K": 16,
+          "delta": 0.01,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              3590,
+              14359,
+              3590
+            ],
+            "per_target_cost": 8077.4375,
+            "continuous": 8076.835220442148,
+            "radius": 0.11999664461517195,
+            "with_incremental_certification": 8702.4375
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.006336820130109638
+        },
+        {
+          "K": 16,
+          "delta": 0.02,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              4544,
+              18173,
+              4544
+            ],
+            "per_target_cost": 10223.8125,
+            "continuous": 10222.244575872097,
+            "radius": 0.11999386547147256,
+            "with_incremental_certification": 10848.8125
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.049264320130109646
+        },
+        {
+          "K": 16,
+          "delta": 0.03,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              5935,
+              23737,
+              5935
+            ],
+            "per_target_cost": 13353.5625,
+            "continuous": 13351.50311950641,
+            "radius": 0.11999460216258521,
+            "with_incremental_certification": 13978.5625
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.11185932013010969
+        },
+        {
+          "K": 16,
+          "delta": 0.04,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              8077,
+              32308,
+              8077
+            ],
+            "per_target_cost": 18173.25,
+            "continuous": 18172.87924599483,
+            "radius": 0.11999938796434959,
+            "with_incremental_certification": 18798.25
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.20825307013010969
+        },
+        {
+          "K": 16,
+          "delta": 0.06,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              18173,
+              72692,
+              18173
+            ],
+            "per_target_cost": 40889.25,
+            "continuous": 40888.97830348839,
+            "radius": 0.11999986710592003,
+            "with_incremental_certification": 41514.25
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.6625730701301097
+        },
+        {
+          "K": 16,
+          "delta": 0.1,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": null,
+          "net_direct": -0.24604807013010965,
+          "net_transport": null
+        },
+        {
+          "K": 32,
+          "delta": 0,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              2696,
+              15250,
+              3813
+            ],
+            "per_target_cost": 5079.0625,
+            "continuous": 5078.370238728025,
+            "radius": 0.11999318500728183,
+            "with_incremental_certification": 5391.5625
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": 0.05988067986989036
+        },
+        {
+          "K": 32,
+          "delta": 0.01,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              3329,
+              18827,
+              4707
+            ],
+            "per_target_cost": 6270.84375,
+            "continuous": 6269.592887318548,
+            "radius": 0.11999102375924588,
+            "with_incremental_certification": 6583.34375
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": 0.03604505486989035
+        },
+        {
+          "K": 32,
+          "delta": 0.02,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              4213,
+              23827,
+              5957
+            ],
+            "per_target_cost": 7936.09375,
+            "continuous": 7934.95349801254,
+            "radius": 0.11999425298837182,
+            "with_incremental_certification": 8248.59375
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": 0.002740054869890346
+        },
+        {
+          "K": 32,
+          "delta": 0.03,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              5502,
+              31121,
+              7781
+            ],
+            "per_target_cost": 10365.03125,
+            "continuous": 10364.020895363316,
+            "radius": 0.11999658824124532,
+            "with_incremental_certification": 10677.53125
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": -0.04583869513010966
+        },
+        {
+          "K": 32,
+          "delta": 0.04,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              7489,
+              42359,
+              10590
+            ],
+            "per_target_cost": 14107.71875,
+            "continuous": 14106.583996466732,
+            "radius": 0.11999758698440713,
+            "with_incremental_certification": 14420.21875
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": -0.12069244513010968
+        },
+        {
+          "K": 32,
+          "delta": 0.06,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": {
+            "n": [
+              16849,
+              95308,
+              23827
+            ],
+            "per_target_cost": 31740.875,
+            "continuous": 31739.81399205016,
+            "radius": 0.11999933146112285,
+            "with_incremental_certification": 32053.375
+          },
+          "net_direct": -0.2902080701301097,
+          "net_transport": -0.47335557013010965
+        },
+        {
+          "K": 32,
+          "delta": 0.1,
+          "threshold": 0.05290291308792038,
+          "direct": {
+            "n": [
+              1431
+            ],
+            "per_target_cost": 22896,
+            "continuous": 22894.769142123725,
+            "radius": 0.11999731203175437,
+            "with_incremental_certification": 22896
+          },
+          "transport": null,
+          "net_direct": -0.2902080701301097,
+          "net_transport": null
+        }
+      ],
+      "checks": 72,
+      "viol": 0,
+      "csChecks": 10000,
+      "csViol": 0,
+      "witness": {
+        "source": {
+          "latent_contrast": 0.1,
+          "anchor_contrast": 0.1,
+          "proxy_contrast": 0.2
+        },
+        "target_proxy_contrast": 0.2,
+        "worldA": {
+          "latent_contrast": 0.1,
+          "proxy_reactivity": 0.1
+        },
+        "worldB": {
+          "latent_contrast": -0.1,
+          "proxy_reactivity": 0.3
+        }
+      }
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Reuse calibrated endpoint correction only after target-context drift equivalence; compare acquisition, maintenance and validation costs.",
+    "ATARAXIA_to_BKM": "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?"
+  },
+  "red_team": [
+    "Synthetic costs, outcome ranges, transfer bounds and effects; no human outcomes were estimated.",
+    "A source contrast is not a zero-dose truth; source anchor bias and missingness must be independently bounded. Direct comparator requires its own valid target anchor bound.",
+    "Randomization of modality identifies relative probe effects only under matched timing, no interference and valid missingness bounds; not absolute bias.",
+    "K tasks must share a prespecified transferable correction; union bound handles shared calibration dependence, but cannot certify transfer.",
+    "Incremental certification cost is illustrative, not measured; mandatory safety costs and baseline anchor certification costs omitted from numerical example, no safety data or efficacy claim.",
+    "Sources are abstract level; historical cohort independence unknown; review can overlap primary cohorts; three papers share Clemes author. P values are not equivalence bounds."
+  ],
+  "negative_null": [
+    "No empirical anchor with certified zero reactivity found in retrieved studies; negative findings cannot establish equivalence.",
+    "No selective or bidirectional physiological access or operator removal established.",
+    "Economic gains disappear with sufficient drift or certification cost."
+  ],
+  "next_frontier": "Ξ-DRIFT-AUDIT",
+  "open_questions": [
+    "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?"
+  ],
+  "safety": "Literature, synthetic math and supervised research design only. No risky self-experiments; natural respiration and low intensity only, discontinue discomfort, mandatory monitoring and independent safety veto; not clinical treatment."
+}
