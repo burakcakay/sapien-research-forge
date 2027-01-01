@@ -1,0 +1,305 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-220",
+  "scheduled_slot": "20270101T011121Z",
+  "parent": "BKM-219",
+  "parent_commit": "5b34b5f53e01e982746ac4e9304bbe701e5c23d1",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Fixed-cell model-free first-probe allocation, identification bias floor, independent safety constraints",
+  "sources": [
+    {
+      "author": "Kudo",
+      "date": "1994-06",
+      "doi": "10.4992/jjpsy.65.103",
+      "pmid": "7933724",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7933724/",
+      "n": 80,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "eight intertrial practice conditions",
+      "measurement": "speed reproduction at immediate and 24h tests",
+      "unit": null,
+      "effect": "Retention advantage of variable practice attributed to contextual interference.",
+      "uncertainty": null,
+      "confounders": [
+        "male students",
+        "repeated probes",
+        "motor not autonomic"
+      ],
+      "access": "abstract",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Goodwin & Meeuwsen",
+      "date": "1995-06",
+      "doi": "10.1080/02701367.1995.10762217",
+      "pmid": "7644839",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7644839/",
+      "n": 120,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "four feedback bandwidth schedules crossed with retention feedback availability",
+      "measurement": "retention at 10 min and 48h",
+      "unit": null,
+      "effect": "High late acquisition feedback was detrimental to no-feedback 48h test.",
+      "uncertainty": null,
+      "confounders": [
+        "task specific",
+        "repeated probes"
+      ],
+      "access": "abstract",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Anderson et al.",
+      "date": "2001-03",
+      "doi": "10.1080/00222890109601903",
+      "pmid": "11265058",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/11265058/",
+      "n": 40,
+      "type": "randomized_human",
+      "species": "human",
+      "control": "immediate vs two-trial delayed feedback, spring vs no spring aiming",
+      "measurement": "aiming accuracy and 24h retention",
+      "unit": null,
+      "effect": "Immediate feedback improved acquisition but worsened retention; intrinsic feedback interacted with schedule.",
+      "uncertainty": null,
+      "confounders": [
+        "task familiarity",
+        "motor endpoint"
+      ],
+      "access": "abstract",
+      "independent_historical_cohort": null
+    },
+    {
+      "author": "Nam & Fears",
+      "date": "1990-12",
+      "doi": "10.1002/sim.4780091211",
+      "pmid": "2281235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/2281235/",
+      "n": null,
+      "type": "mathematical_methods",
+      "species": "human",
+      "control": "equal vs cost-optimal allocation",
+      "measurement": "asymptotic variance",
+      "unit": null,
+      "effect": "Unequal costs can render equal allocation inefficient.",
+      "uncertainty": null,
+      "confounders": [
+        "case-control odds ratio setting"
+      ],
+      "access": "abstract",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.2466/22.23/pms.115.5.360-369",
+      "pmid": "23265002"
+    },
+    {
+      "doi": "10.1589/jpts.31.687",
+      "pmid": "31528010"
+    },
+    {
+      "doi": "10.1186/s40359-026-05331-6",
+      "pmid": "43087076"
+    },
+    {
+      "doi": "10.1016/j.actpsy.2023.104006",
+      "pmid": "37591155"
+    }
+  ],
+  "BKM": {
+    "model": {
+      "state": "x=(skill, context, arousal, expectancy, transient probe response)",
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "u": "voluntary action",
+      "v": "external feedback and audit visibility",
+      "w": "context and disturbance",
+      "estimand": "U=sum_(t,h) gamma^t/S*pi_h*(mu_full,t,h-mu_deleted,t,h); independent first probe, no interim external feedback; no decay spectrum assumed"
+    },
+    "derivation": {
+      "classification": "known weighted Hoeffding and Cauchy-Schwarz applied to project; not novel general theorem",
+      "assumptions": "Independent participant clusters within fixed arm/time/context cells, prespecified signed target weights a_i, bounded [0,1] outcomes, costs c_i>0. Missing values coded 0.5, bias b_i includes q_i/2 plus independently validated reference and context discrepancy bounds.",
+      "certificate": "|U-Uhat|<=B+sqrt(K sum a_i^2/n_i), B=sum |a_i|b_i, K=log(2/alpha)/2; conditional on simultaneously valid bias bounds. If estimated, split confidence budget.",
+      "optimal": "C=sum c_i*n_i; C sum a_i^2/n_i >= L^2, L=sum |a_i|sqrt(c_i). For radius R>B, n_i=K L |a_i|/((R-B)^2 sqrt(c_i)); C_min=K L^2/(R-B)^2. Round up; no integer optimality claim. At R<=B no finite n yields this certificate.",
+      "safety": "Separate harm and endpoint noninferiority; example zero-event binomial upper bound 1-alpha^(1/n) only for fixed iid cohort, not evidence of safety; joint multiplicity requires correction."
+    },
+    "falsification": "Independent preregistered first-probe groups; verify reference reactivity, dropout and context support; compare prespecified intervals and actual costs in independent replication; HOLD if invalid."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.75-STRATA",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "operator_semantics": [
+      "passive observation",
+      "attention",
+      "reduce thought engagement",
+      "unforced relaxation",
+      "openness to positive experience, not neurochemical control",
+      "awareness without suppression",
+      "daily transfer"
+    ],
+    "architecture": {
+      "OBSERVER": "record context, time, expectancy, common arousal, reference visibility",
+      "SELECTOR": "require endpoint-specific noninferiority and lower total costs before deletion; HOLD otherwise",
+      "OPERATOR": "matched contact, low intensity natural breathing only; randomize order, dose and ablation",
+      "LEARNER": "freeze pilot weights/costs before confirmation, optimize allocation, no participant reuse",
+      "GUARD": "independent harm veto, stop for discomfort, professional review as indicated"
+    },
+    "endpoints": [
+      "attention accuracy",
+      "return latency",
+      "acceptance",
+      "emotional regulation",
+      "interoceptive accuracy against reference",
+      "positive affect",
+      "cognitive effort/time",
+      "adverse events"
+    ],
+    "design": "Randomize full package vs matched active control and separately one-operator deletion; randomize order and dose contrasts separately. Assign one first probe per participant at baseline within predefined times and contexts. Match contact, assess expectancy and arousal, record missingness and adverse events; avoid conditioning on post-treatment mediators as if baseline confounders. Safety surveillance can react and must be standardized or independently studied. Prespecify margins, confidence multiplicity, independent replication.",
+    "apollo69": "Acquisition, maintenance, cognitive burden, delayed probes, recruitment, reference validation, safety monitoring and replication costs tracked separately. Synthetic optimum covers probe cost only."
+  },
+  "HOLODATA": {
+    "nodes": [
+      "feedback_schedule",
+      "intrinsic_feedback",
+      "acquisition",
+      "retention",
+      "context",
+      "state_mindfulness",
+      "cognition",
+      "bias_floor",
+      "probe_cost",
+      "harm"
+    ],
+    "edges": [
+      {
+        "from": "feedback_schedule",
+        "to": "retention",
+        "sign": "mixed",
+        "type": "motor analogy",
+        "evidence": "10.1080/00222890109601903",
+        "conditions": "task intrinsic feedback and timing"
+      },
+      {
+        "from": "feedback_schedule",
+        "to": "retention",
+        "sign": "mixed",
+        "type": "counterevidence",
+        "evidence": "10.2466/22.23/pms.115.5.360-369",
+        "conditions": "intermediate/high frequency and changed target"
+      },
+      {
+        "from": "state_mindfulness",
+        "to": "cognition",
+        "sign": "null",
+        "type": "RCT co-outcomes, not causal mediation",
+        "evidence": "10.1186/s40359-026-05331-6",
+        "conditions": "10-min induction vs audiobook, not equivalence"
+      },
+      {
+        "from": "bias_floor",
+        "to": "probe_cost",
+        "sign": "+",
+        "type": "conditional mathematical",
+        "evidence": "BKM-220",
+        "conditions": "fixed R>B"
+      },
+      {
+        "from": "harm",
+        "to": "acquisition",
+        "sign": "veto",
+        "type": "design",
+        "evidence": "BKM-220",
+        "conditions": "independent safety constraint"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "source": "function trial(){\n const alpha=.05,g=.95,H=12,S=Array.from({length:H},(_,t)=>g**t).reduce((a,b)=>a+b,0),K=Math.log(2/alpha)/2;\n const cells=[];for(let t=0;t<H;t++)for(let h=0;h<2;h++)for(let a=0;a<2;a++)cells.push({t,h,a,w:g**t*[.8,.2][h]/S,c:1+.12*t+.8*h,b:.006+.001*t+.009*h});\n const B=cells.reduce((s,x)=>s+x.w*x.b,0),L=cells.reduce((s,x)=>s+x.w*Math.sqrt(x.c),0),Csum=cells.reduce((s,x)=>s+x.c,0),W2=cells.reduce((s,x)=>s+x.w*x.w,0);\n const goal=.09,r=goal-B,Cmin=K*L*L/r**2,Cunif=K*W2*Csum/r**2;\n const alloc=(safetyN=0)=>{const n=cells.map(x=>Math.max(safetyN,Math.ceil(K*L*x.w/(r*r*Math.sqrt(x.c)))));return {cost:n.reduce((s,v,i)=>s+v*cells[i].c,0),n:n.reduce((a,b)=>a+b,0),min:Math.min(...n),max:Math.max(...n),radius:B+Math.sqrt(K*cells.reduce((s,x,i)=>s+x.w*x.w/n[i],0))}};\n const plain=alloc(),uniN=Math.ceil(K*W2/r**2),uniform={cost:uniN*Csum,n:uniN*cells.length,radius:B+Math.sqrt(K*W2/uniN)};\n const safeN=Math.ceil(Math.log(.05)/Math.log(.99)),safety=alloc(safeN);\n let checks=0,viol=0;for(let i=0;i<10000;i++){let V=0,C=0;for(let j=0;j<cells.length;j++){let n=1+((i*37+j*53+i*j*7)%911);V+=cells[j].w**2/n;C+=cells[j].c*n;}checks++;if(V*C<L*L-1e-9)viol++}\n const economic=[{name:\"full\",acquire:.7,maint:.035,utility:.14},{name:\"deletion\",acquire:.35,maint:.018,utility:.10}].map(x=>({name:x.name,net:S*(x.utility-x.maint)-x.acquire,lo:S*(x.utility-.09-x.maint)-x.acquire,hi:S*(x.utility+.09-x.maint)-x.acquire}));\n return {H,g,S,alpha,B,L,goal,Cmin,Cunif,plain,uniform,saving:1-plain.cost/uniform.cost,safeN,safety,checks,viol,economic,irreducibleGoal:.02,irreducibleImpossible:.02<=B};\n}",
+    "output": {
+      "H": 12,
+      "g": 0.95,
+      "S": 9.192798246747259,
+      "alpha": 0.05,
+      "B": 0.025385213259755696,
+      "L": 2.6144117508540727,
+      "goal": 0.09,
+      "Cmin": 3019.5943979632975,
+      "Cunif": 5104.908006958574,
+      "plain": {
+        "cost": 3066.4,
+        "n": 1830,
+        "min": 9,
+        "max": 101,
+        "radius": 0.0895178286679563
+      },
+      "uniform": {
+        "cost": 5141.76,
+        "n": 2496,
+        "radius": 0.08976803024339332
+      },
+      "saving": 0.40362832959920336,
+      "safeN": 299,
+      "safety": {
+        "cost": 29565.120000000003,
+        "n": 14352,
+        "min": 299,
+        "max": 299,
+        "radius": 0.05223470397712986
+      },
+      "checks": 10000,
+      "viol": 0,
+      "economic": [
+        {
+          "name": "full",
+          "net": 0.26524381590846235,
+          "lo": -0.562108026298791,
+          "hi": 1.0925956581157157
+        },
+        {
+          "name": "deletion",
+          "net": 0.40380945623327524,
+          "lo": -0.423542385973978,
+          "hi": 1.2311612984405285
+        }
+      ],
+      "irreducibleGoal": 0.02,
+      "irreducibleImpossible": true
+    },
+    "kind": "executed synthetic arithmetic"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Allocate independent first-probe cohorts by |a_i|/sqrt(c_i) and separate harm surveillance; do not infer deletion from subjective state.",
+    "ATARAXIA_to_BKM": "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?"
+  },
+  "red_team": [
+    "Bias bounds not provided by randomization alone; reference may react.",
+    "Fixed-cell Hoeffding needs independent participants, prespecified weights, valid bounded outcomes and joint bias/error accounting.",
+    "Continuous optimum only; safety example per cell not simultaneous. Economic illustration uses arbitrary costs and assumed separate utility intervals, not directly estimated clinical contrast.",
+    "Historical cohort independence unknown; no raw human data reanalysis.",
+    "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
+  ],
+  "negative_null": [
+    "Reduced feedback not universally advantageous; state mindfulness not sufficient evidence of cognitive improvement.",
+    "More participants cannot overcome identification bias floor in this certificate.",
+    "No biological control or clinical advantage verified."
+  ],
+  "next_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION",
+  "open_questions": [
+    "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?"
+  ],
+  "safety": "Literature, math and synthetic research only; no risky experiments, drug or respiratory manipulation. Low intensity natural breathing only, stop on distress and obtain expert review if needed."
+}
