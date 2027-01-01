@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-229",
-  "last_path": "BKM/runs/20270101T101100Z-BKM-229.json",
-  "last_commit": "1a25b999cd95dafd7d77535255d9695147ec368a",
+  "last_run": "BKM-230",
+  "last_path": "BKM/runs/20270101T111100Z-BKM-230.json",
+  "last_commit": "904205df88712d42d89bf003e3860cd99d613aa2",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1073,9 +1073,13 @@
     "10.1177/0891988709335794",
     "10.1016/j.jclinepi.2019.05.018",
     "10.1080/10543406.2024.2358803",
-    "10.1373/clinchem.2005.048595"
+    "10.1373/clinchem.2005.048595",
+    "10.1038/s41371-019-0256-1",
+    "10.1097/01.mbp.0000218009.03699.46",
+    "10.6061/clinics/2013(12)06",
+    "10.1038/s41371-023-00868-0"
   ],
-  "next_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
+  "next_frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1409,7 +1413,8 @@
     "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
     "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
     "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
-    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
+    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
+    "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2439,10 +2444,16 @@
     "19417217",
     "31150837",
     "38867658",
-    "15961549"
+    "15961549",
+    "31548616",
+    "17106316",
+    "3185315",
+    "24473508",
+    "37821599",
+    "2096204"
   ],
-  "next_question": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
-  "last_delta": "Finite-population randomized two-phase enrichment with exact stratum count bounds, adversarial missing labels and separate reference discrepancy budgets",
+  "next_question": "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
+  "last_delta": "Sharp partial identification of pre-probe event mass from randomized reference-policy marginals with independently bounded absolute error; robust prevalence-dependent audit/abstain cost gate.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2456,17 +2467,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
+    "candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20270101T101100Z-BKM-229.json",
-    "next_question": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
-    "last_run": "BKM-229",
+    "last_path": "BKM/runs/20270101T111100Z-BKM-230.json",
+    "next_question": "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
+    "last_run": "BKM-230",
     "superiority_established": false,
-    "change": "Finite-population randomized two-phase enrichment with exact stratum count bounds, adversarial missing labels and separate reference discrepancy budgets",
-    "last_commit": "1a25b999cd95dafd7d77535255d9695147ec368a",
-    "next_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
-    "version_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
-    "latest_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY"
+    "change": "Sharp partial identification of pre-probe event mass from randomized reference-policy marginals with independently bounded absolute error; robust prevalence-dependent audit/abstain cost gate.",
+    "last_commit": "904205df88712d42d89bf003e3860cd99d613aa2",
+    "next_frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
+    "version_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
+    "latest_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2531,7 +2542,8 @@
     "Can independently randomized, context-stratified positive and negative reference probes jointly certify the sentinel's conditional missed-event hazard and false-alarm/abstention burden under shared latent faults, without conditioning on selected valid windows or compromising first-probe retention?",
     "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?",
     "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
-    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
+    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
+    "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7014,8 +7026,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T101100Z",
-  "ataraxia_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
+  "last_slot": "20270101T111100Z",
+  "ataraxia_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7078,8 +7090,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-POSITIVE-ENRICHMENT-VALIDITY",
-  "frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
+  "previous_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
+  "frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -8469,6 +8481,263 @@
       "Exact hypergeometric inversion and union bound are established methods; enumeration uses floating point, not a formal proof. Example sample outcomes chosen illustratively, not power estimates or real data.",
       "Full reference cost excludes common screening cost if alternative does not require it; model assumes all routes need sentinel screen; additional acquisition, maintenance, safety, reference validation and drift can erase savings.",
       "DOI/PMID uniqueness not proof of independent cohorts; sources concern diagnostics, not meditation efficacy or voluntary biological access."
+    ]
+  },
+  "bkm230_open_question": {
+    "question": "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
+    "output": {
+      "N": 6,
+      "tables": 1716,
+      "intervalGroups": 2149,
+      "grid": 2401,
+      "violations": 0,
+      "sharp": 0,
+      "feasibleMismatch": 0,
+      "disGroups": 49,
+      "disViol": 0,
+      "disSharp": 0,
+      "scenarios": [
+        {
+          "q": 0.7,
+          "Q": 0.702,
+          "best": {
+            "policy": "BB",
+            "cost": 20,
+            "upper": 0.10737502230606467
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.036322243493558226
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.10737502230606467
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.10158699532101681
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.0385513056371674
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.036322243493558226
+            }
+          ]
+        },
+        {
+          "q": 0.8,
+          "Q": 0.802,
+          "best": {
+            "policy": "AB",
+            "cost": 48,
+            "upper": 0.0644979693594435
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.0608636260150262
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.1713858318196389
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.16277653744672219
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.0644979693594435
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.0608636260150262
+            }
+          ]
+        },
+        {
+          "q": 0.9,
+          "Q": 0.902,
+          "best": {
+            "policy": "AB",
+            "cost": 48,
+            "upper": 0.1354456040243262
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1283620321616622
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.3197258817274178
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.30642056392254563
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.1354456040243262
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.1283620321616622
+            }
+          ]
+        },
+        {
+          "q": 0.912,
+          "Q": 0.914,
+          "best": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1453331213229449
+          },
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.1453331213229449
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.35178651613317097
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.3378095355426883
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.15318863655409376
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.1453331213229449
+            }
+          ]
+        },
+        {
+          "q": 0.95,
+          "Q": 0.952,
+          "best": null,
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.24089068825910914
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.5031712473572937
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.48770491803278665
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.25238600212089063
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.24089068825910914
+            }
+          ]
+        },
+        {
+          "q": 0.98,
+          "Q": 0.982,
+          "best": null,
+          "direct": {
+            "policy": "AA",
+            "cost": 60,
+            "upper": 0.4660654959658279
+          },
+          "options": [
+            {
+              "policy": "BB",
+              "cost": 20,
+              "upper": 0.7358561258898462
+            },
+            {
+              "policy": "BA",
+              "cost": 32,
+              "upper": 0.7236551215917463
+            },
+            {
+              "policy": "AB",
+              "cost": 48,
+              "upper": 0.4814905614121106
+            },
+            {
+              "policy": "AA",
+              "cost": 60,
+              "upper": 0.4660654959658279
+            }
+          ]
+        }
+      ],
+      "economics": {
+        "validPeriods": 4,
+        "direct": 240,
+        "hybrid": 176,
+        "acquisition": 50,
+        "net": 14
+      },
+      "witness": {
+        "N": 100,
+        "A": 10,
+        "B": 10,
+        "disagreement": [
+          0,
+          20
+        ],
+        "same_labels_world1": {
+          "truth": "A",
+          "error": 0
+        },
+        "same_labels_world2": {
+          "truth": "1-A",
+          "error": 100
+        }
+      }
+    },
+    "limits": [
+      "Randomization identifies policy-specific marginal distributions, not joint counterfactual disagreement or absolute pre-probe truth. Shared bias may yield perfect agreement.",
+      "Absolute mismatch budgets must come from independent evidence including probe reactivity and instrument error; not identified by comparison itself. Marginal confidence intervals and missingness must be added using simultaneous error budgets.",
+      "Synthetic grid enumerates finite population integer tables; no human raw data, physiological control, selectivity, retention, clinical efficacy or new experiments.",
+      "Cost scenarios use assumed already-certified intervals, prevalence bounds and arbitrary costs; omit additional independent anchor certification and safety cost, and exclude abstention periods from monetary comparison.",
+      "Historical cohort independence not verified; Berkhof shares authors with prior Gazzola; DOI/PMID uniqueness does not prove independent participants. No DOI for two records was verified.",
+      "No safety inference from a methodological false-negative threshold."
     ]
   }
 }
