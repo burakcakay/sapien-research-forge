@@ -1,0 +1,798 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-240",
+  "slot_utc": "20270101T211100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-239",
+    "path": "BKM/runs/20270101T201100Z-BKM-239.json",
+    "commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
+    "frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT"
+  },
+  "source_ledger": [
+    {
+      "author": "Reiter & Schoedel",
+      "date": "2023-11-06",
+      "doi": "10.3758/s13428-023-02252-9",
+      "pmid": "37932624",
+      "n": 592,
+      "type": "observational_human",
+      "control": "response vs nonresponse",
+      "measurement": "response prediction; >25000 observations",
+      "effect": "Past response history and physical context predicted compliance",
+      "direction": "support",
+      "confounder": "observational; missing outcomes not recovered",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37932624/",
+      "uncertainty": null,
+      "access": "abstract_or_abstract_excerpt",
+      "new": true
+    },
+    {
+      "author": "Courvoisier et al.",
+      "date": "2012-01-16",
+      "doi": "10.1037/a0026733",
+      "pmid": "22250597",
+      "n": 305,
+      "type": "observational_human",
+      "control": "within-day/week comparison",
+      "measurement": "response fraction (%)",
+      "effect": "74.9% average compliance, variation by time",
+      "direction": "support",
+      "confounder": "observational, self-report",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22250597/",
+      "uncertainty": null,
+      "access": "abstract_or_abstract_excerpt",
+      "new": true
+    },
+    {
+      "author": "Toledo et al.",
+      "date": "2024-11-12",
+      "doi": "10.1002/smi.3501",
+      "pmid": "39530726",
+      "n": 123,
+      "type": "observational_human",
+      "control": "nested moments/days/persons",
+      "measurement": "variance fraction (%)",
+      "effect": "Within-day variance 76–80% for reactivity and 87–89% for recovery",
+      "direction": "support",
+      "confounder": "self-report; derived stress scores",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39530726/",
+      "uncertainty": null,
+      "access": "abstract_or_abstract_excerpt",
+      "new": true
+    },
+    {
+      "author": "Mulloy et al.",
+      "date": "2019-08-07",
+      "doi": "10.1016/j.jbiomech.2019.07.039",
+      "pmid": "31439333",
+      "n": 32,
+      "type": "controlled_human",
+      "control": "reducing visual biofeedback vs control (16 each)",
+      "measurement": "joint angular velocity coordination",
+      "effect": "Technique changes after two sessions reported retained; coordination variability increased",
+      "direction": "support",
+      "confounder": "motor task; effect magnitude not extracted",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31439333/",
+      "uncertainty": null,
+      "access": "abstract_or_abstract_excerpt",
+      "new": true
+    },
+    {
+      "author": "Tatel & Ackerman",
+      "date": "2025-06-02",
+      "doi": "10.1037/bul0000481",
+      "pmid": "40455501",
+      "n": null,
+      "type": "meta_analysis",
+      "control": "457 reports; retention intervals",
+      "measurement": "SD/month",
+      "effect": "Accuracy decline 0.08 SD/month, speed/mixed 0.06 SD/month",
+      "direction": "support",
+      "confounder": "heterogeneous motor skills; not autonomic control",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40455501/",
+      "uncertainty": null,
+      "access": "abstract_or_abstract_excerpt",
+      "new": true
+    }
+  ],
+  "source_summary": {
+    "screened": 10,
+    "new_dois": 5,
+    "new_pmids": 5,
+    "duplicate": [
+      {
+        "doi": "10.1177/10731911261503855",
+        "pmid": "43075819",
+        "author": "Jones et al.",
+        "direction": "counterevidence",
+        "effect": "No substantive health behavior effect; affect pattern not consistent with hypothesized measurement reactivity"
+      },
+      {
+        "doi": "10.1016/j.jad.2026.121661",
+        "pmid": "41881110",
+        "author": "Fiss et al.",
+        "direction": "mixed_counterevidence",
+        "effect": "Acceptance, gratitude and savoring improved PA; reappraisal did not improve either affect endpoint"
+      },
+      {
+        "doi": "10.1037/pas0001177",
+        "pmid": "36174163",
+        "author": "Eisele et al.",
+        "direction": "support",
+        "effect": "Changes in variability and response time; interview and EMA awareness differed"
+      },
+      {
+        "doi": "10.1177/10731911261444953",
+        "pmid": "42145270",
+        "author": "Langford et al.",
+        "direction": "support",
+        "effect": "Fixed schedule 0.18–0.36 SD lower variability in 8/16 models"
+      },
+      {
+        "doi": "10.1123/mcj.16.1.106",
+        "pmid": "22402216",
+        "author": "Ballard et al.",
+        "direction": "support",
+        "effect": "Group-time interaction consistent with continuous feedback interfering with retention"
+      }
+    ],
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "name": "Ξ-STRATIFIED-REENTRY-RATIO",
+    "status": "analytic conditional theorem and executed synthetic test",
+    "state_model": {
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "x": "latent physiological and skill state; trajectory history and context",
+      "u": "voluntary safe operator",
+      "v": "feedback and audit exposure",
+      "w": "disturbance and context shifts",
+      "theta": "unknown dynamics"
+    },
+    "types": {
+      "A": "boolean predeclared reentry eligibility event on whole trajectory",
+      "E": "boolean any modeled violation over locked horizon",
+      "S": "fixed baseline stratum",
+      "p": "three-category distribution [P(E and A),P(not E and A),P(not A)]",
+      "d": "total variation budget over entire joint category distribution"
+    },
+    "derivation": [
+      "For risk threshold r in [0,1], maximize q_bad-r*(q_bad+q_good) over TV ball. Coefficients (1-r,-r,0) are ordered bad>=unselected>=good. Move mass first from selected good to selected bad, then from unselected to selected bad. Let m=min(d,b-a), l=min((d-m),1-b). Then a*=a+m+l, b*=b+l. This single extremizer maximizes excess for every r. For fixed stratum weights w, sharp pooled upper bound is sum(w*a*)/sum(w*b*) if positive; require independent lower bound sum(w*max(0,b-d))>0 for robust positivity. Per-stratum veto separately.",
+      "Empirical p may use simultaneous multinomial TV radii rho=sqrt(log(6/alpha_s)/(2*n_s)) for 3 categories (iid participant trajectories); add independently certified joint shift and reactivity budgets by triangle inequality, cap at 1. Union bound across strata; no within-trajectory independence required.",
+      "Conditional single-stratum upper bound min(1,(a+d)/b) when b>0; if d>=b, abstain because positivity not robust. P(E) or P(E and A) cannot be substituted for conditional risk."
+    ],
+    "assumptions": [
+      "locked eligibility and full trajectory policy",
+      "fixed stratum assignment and known target weights; independent participants within calibration strata",
+      "reference and reactivity joint TV bounds independent; no inferred bounds from marginals",
+      "fixed sample and confidence allocation; direct fallback independently valid"
+    ],
+    "falsification": "Hold out randomized audit/no-interim-audit cohorts with same terminal outcome and locked eligibility; if lower confidence bound for joint TV exceeds proposed bridge or positivity fails, revoke bridge. Individual counterfactual reactivity not identified from marginal cohort data."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.95-STRATIFIED-REENTRY",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "separate predeclared eligibility and whole-path outcomes",
+      "SELECTOR": "stratum-specific certified conditional risk with cost comparison",
+      "OPERATOR": "preserve ATARAXIA-12 and seven operators; natural breathing only",
+      "LEARNER": "participant-disjoint trajectory holdout",
+      "GUARD": "positivity, independent reference, adverse events and unvalidated shift veto; no safety audit removal"
+    },
+    "design": {
+      "factorial": "2x2 SCAN vs time/expectancy-matched neutral attention x hidden research audit vs no interim research audit; usual safety contact identical; randomized participant-level; common first terminal assessment; preregister order, dose and 1/7/28-day feedback-free transfer cohorts; independent replication",
+      "endpoints": [
+        "attention task accuracy",
+        "return latency after mind wandering",
+        "acceptance scale",
+        "affect regulation",
+        "interoceptive accuracy vs reference",
+        "positive affect",
+        "time/effort and cognitive burden",
+        "adverse events and withdrawals"
+      ],
+      "controls": [
+        "active matched control",
+        "expectancy measured",
+        "common arousal measured separately",
+        "reference masking",
+        "missingness sensitivity",
+        "independent replication"
+      ],
+      "operator_removal": false
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "predeclared_eligibility",
+      "selected_failure",
+      "unselected",
+      "context",
+      "audit_exposure",
+      "measurement_error",
+      "joint_TV",
+      "conditional_risk_bound",
+      "trajectory_cost",
+      "feedback_free_transfer"
+    ],
+    "edges": [
+      {
+        "from": "context",
+        "to": "predeclared_eligibility",
+        "sign": "unknown",
+        "evidence": "Reiter & Schoedel; Courvoisier (association only)",
+        "condition": "EMA; not proof of causal relation"
+      },
+      {
+        "from": "audit_exposure",
+        "to": "measurement_error",
+        "sign": "unknown",
+        "evidence": "Eisele; Jones counterevidence",
+        "condition": "measurement policy may alter scores; joint TV unverified"
+      },
+      {
+        "from": "joint_TV",
+        "to": "conditional_risk_bound",
+        "sign": "+",
+        "evidence": "analytic mass transfer",
+        "condition": "locked joint categories, positivity"
+      },
+      {
+        "from": "predeclared_eligibility",
+        "to": "conditional_risk_bound",
+        "sign": "context_dependent",
+        "evidence": "synthetic ratio counterexample",
+        "condition": "changing selection may amplify conditional risk"
+      },
+      {
+        "from": "feedback_free_transfer",
+        "to": "trajectory_cost",
+        "sign": "unknown",
+        "evidence": "Mulloy; Tatel & Ackerman",
+        "condition": "motor evidence only; transfer hypothesis"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function run(){\n const triples=N=>{const a=[];for(let x=0;x<=N;x++)for(let g=0;g<=N-x;g++)a.push([x,g,N-x-g]);return a};\n const extreme=(p,d)=>{const g=Math.min(d,p[1]),o=Math.min(d-g,p[2]);return [p[0]+g+o,p[1]-g,p[2]-o]};\n const tv=(p,q)=>p.reduce((s,v,i)=>s+Math.abs(v-q[i]),0)/2;\n let tests=0,viol=0,sharp=0,denom=0;\n const N=12,T=triples(N);\n for(const p of T)for(let d=0;d<=N;d++){\n  const qstar=extreme(p,d);const feasible=T.filter(q=>tv(p,q)<=d);\n  for(let k=0;k<=10;k++){const value=q=>10*q[0]-k*(q[0]+q[1]);const optimum=Math.max(...feasible.map(value));tests++;if(value(qstar)!==optimum)viol++;else sharp++}\n  const mn=Math.min(...feasible.map(q=>q[0]+q[1]));denom++;if(mn!==Math.max(0,p[0]+p[1]-d))viol++;\n }\n let pairs=0,pairViol=0;const V=triples(5);const cases=V.flatMap(p=>Array.from({length:6},(_,d)=>({p,d,q:extreme(p,d),feas:V.filter(q=>tv(p,q)<=d)})));\n for(const s of cases)for(const t of cases){const A=s.q[0]+t.q[0],B=A+s.q[1]+t.q[1];if(!B)continue;let v=0;for(const x of s.feas)for(const y of t.feas){const a=x[0]+y[0],b=a+x[1]+y[1];if(b){pairs++;if(a*B>A*b){v++;pairViol++}}} }\n const witness={source:[.002,.018,.98],jointTV:.01,target:[.012,.008,.98],marginalFailure:[.002,.012],conditionalFailure:[.1,.6]};\n const stratum=[{w:.9,a:.009,b:.9,d:.001},{w:.1,a:.005,b:.05,d:.05}];const pooled={a:stratum.reduce((z,s)=>z+s.w*s.a,0),b:stratum.reduce((z,s)=>z+s.w*s.b,0),d:stratum.reduce((z,s)=>z+s.w*s.d,0)};\n const sharpEx=stratum.map(s=>{const e=extreme([s.a,s.b-s.a,1-s.b],s.d);return {a:e[0],b:e[0]+e[1],w:s.w}});\n const example={pooledUpper:Math.min(1,(pooled.a+pooled.d)/pooled.b),stratifiedUpper:sharpEx.reduce((z,s)=>z+s.w*s.a,0)/sharpEx.reduce((z,s)=>z+s.w*s.b,0),stratumUpper:stratum.map(s=>Math.min(1,(s.a+s.d)/s.b)),denomLower:stratum.reduce((z,s)=>z+s.w*Math.max(0,s.b-s.d),0)};\n const rows=[];const alpha=.04,beta=.1,failPenalty=5000,profiles=[{b:.8,q:.002,d:.01},{b:.2,q:.004,d:.02}];\n const n=(p,a)=>Math.ceil(Math.log(a)/Math.log1p(-p));\n for(const H of [1,4,8,24]){const nt=profiles.map(s=>n(beta-s.d,alpha/2)),nd=profiles.map(s=>n(beta/H,alpha/(2*H)));\n const directCost=profiles.reduce((z,s,i)=>z+H*nd[i]*(1/s.b+3+1),0);\n const trajCost=100+profiles.reduce((z,s,i)=>z+nt[i]*(1/s.b+3+H),0);\n const passD=profiles.reduce((z,s,i)=>z*Math.pow(1-s.q,H*nd[i]),1);\n for(const dep of [\"clustered\",\"independent\",\"disjoint\"]){const pt=s=>dep===\"clustered\"?s.q:dep===\"independent\"?1-Math.pow(1-s.q,H):Math.min(1,H*s.q);const passT=profiles.reduce((z,s,i)=>z*Math.pow(1-pt(s),nt[i]),1);\n rows.push({H,dependence:dep,nTrajectory:nt,nPerWindow:nd,directCost,trajectoryCost:trajCost,passDirect:passD,passTrajectory:passT,expectedDirect:directCost+(1-passD)*failPenalty,expectedTrajectory:trajCost+(1-passT)*failPenalty,expectedSavings:directCost-trajCost+(passT-passD)*failPenalty});}}\n return {tests,sharp,denom,viol,pairs,pairViol,witness,example,rows};\n}",
+    "output": {
+      "tests": 13013,
+      "sharp": 13013,
+      "denom": 1183,
+      "viol": 0,
+      "pairs": 2411780,
+      "pairViol": 0,
+      "witness": {
+        "source": [
+          0.002,
+          0.018,
+          0.98
+        ],
+        "jointTV": 0.01,
+        "target": [
+          0.012,
+          0.008,
+          0.98
+        ],
+        "marginalFailure": [
+          0.002,
+          0.012
+        ],
+        "conditionalFailure": [
+          0.1,
+          0.6
+        ]
+      },
+      "example": {
+        "pooledUpper": 0.017791411042944787,
+        "stratifiedUpper": 0.01778050275904353,
+        "stratumUpper": [
+          0.01111111111111111,
+          1
+        ],
+        "denomLower": 0.8091
+      },
+      "rows": [
+        {
+          "H": 1,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 1,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 1,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            38,
+            38
+          ],
+          "directCost": 541.5,
+          "trajectoryCost": 743.5,
+          "passDirect": 0.7958210622376563,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 1562.3946888117189,
+          "expectedTrajectory": 1935.9848126353122,
+          "expectedSavings": -373.5901238235934
+        },
+        {
+          "H": 4,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 2202.984812635312,
+          "expectedSavings": 14734.917853352143
+        },
+        {
+          "H": 4,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.33626878905041346,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 4329.156054747933,
+          "expectedSavings": 12608.746611239521
+        },
+        {
+          "H": 4,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            210,
+            210
+          ],
+          "directCost": 11970,
+          "trajectoryCost": 1010.5,
+          "passDirect": 0.006419466802509112,
+          "passTrajectory": 0.33439506288193394,
+          "expectedDirect": 16937.902665987454,
+          "expectedTrajectory": 4338.524685590331,
+          "expectedSavings": 12599.377980397125
+        },
+        {
+          "H": 8,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 2558.984812635312,
+          "expectedSavings": 56819.01518681672
+        },
+        {
+          "H": 8,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.11307669848943128,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 5801.116507552843,
+          "expectedSavings": 53576.88349189919
+        },
+        {
+          "H": 8,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            477,
+            477
+          ],
+          "directCost": 54378,
+          "trajectoryCost": 1366.5,
+          "passDirect": 1.0959253617829162e-10,
+          "passTrajectory": 0.11013768090901617,
+          "expectedDirect": 59377.99999945204,
+          "expectedTrajectory": 5815.811595454919,
+          "expectedSavings": 53562.18840399712
+        },
+        {
+          "H": 24,
+          "dependence": "clustered",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.7615030374729376,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 3982.984812635312,
+          "expectedSavings": 582075.0151873647
+        },
+        {
+          "H": 24,
+          "dependence": "independent",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.0014458370837069892,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 7783.270814581465,
+          "expectedSavings": 578274.7291854186
+        },
+        {
+          "H": 24,
+          "dependence": "disjoint",
+          "nTrajectory": [
+            42,
+            47
+          ],
+          "nPerWindow": [
+            1699,
+            1699
+          ],
+          "directCost": 581058,
+          "trajectoryCost": 2790.5,
+          "passDirect": 3.713086772930832e-107,
+          "passTrajectory": 0.0011032350842425345,
+          "expectedDirect": 586058,
+          "expectedTrajectory": 7784.983824578788,
+          "expectedSavings": 578273.0161754212
+        }
+      ]
+    },
+    "scope": "synthetic exact integer checks; economic arithmetic floating point"
+  },
+  "APOLLO_69": {
+    "design": "zero-event binomial gate for selected independent trajectories; compare same family risk .10 and alpha .04 with per-window union and contemporaneous direct reference; .01 reserve for separately certified structural bounds",
+    "costs": "unit screening per prospective candidate, 3 enrollment, 1 per window, 100 trajectory acquisition, 5000 failure penalty for valid fallback/abstention; no safety tradeoff",
+    "output": [
+      {
+        "H": 1,
+        "dependence": "clustered",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          38,
+          38
+        ],
+        "directCost": 541.5,
+        "trajectoryCost": 743.5,
+        "passDirect": 0.7958210622376563,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 1562.3946888117189,
+        "expectedTrajectory": 1935.9848126353122,
+        "expectedSavings": -373.5901238235934
+      },
+      {
+        "H": 1,
+        "dependence": "independent",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          38,
+          38
+        ],
+        "directCost": 541.5,
+        "trajectoryCost": 743.5,
+        "passDirect": 0.7958210622376563,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 1562.3946888117189,
+        "expectedTrajectory": 1935.9848126353122,
+        "expectedSavings": -373.5901238235934
+      },
+      {
+        "H": 1,
+        "dependence": "disjoint",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          38,
+          38
+        ],
+        "directCost": 541.5,
+        "trajectoryCost": 743.5,
+        "passDirect": 0.7958210622376563,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 1562.3946888117189,
+        "expectedTrajectory": 1935.9848126353122,
+        "expectedSavings": -373.5901238235934
+      },
+      {
+        "H": 4,
+        "dependence": "clustered",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          210,
+          210
+        ],
+        "directCost": 11970,
+        "trajectoryCost": 1010.5,
+        "passDirect": 0.006419466802509112,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 16937.902665987454,
+        "expectedTrajectory": 2202.984812635312,
+        "expectedSavings": 14734.917853352143
+      },
+      {
+        "H": 4,
+        "dependence": "independent",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          210,
+          210
+        ],
+        "directCost": 11970,
+        "trajectoryCost": 1010.5,
+        "passDirect": 0.006419466802509112,
+        "passTrajectory": 0.33626878905041346,
+        "expectedDirect": 16937.902665987454,
+        "expectedTrajectory": 4329.156054747933,
+        "expectedSavings": 12608.746611239521
+      },
+      {
+        "H": 4,
+        "dependence": "disjoint",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          210,
+          210
+        ],
+        "directCost": 11970,
+        "trajectoryCost": 1010.5,
+        "passDirect": 0.006419466802509112,
+        "passTrajectory": 0.33439506288193394,
+        "expectedDirect": 16937.902665987454,
+        "expectedTrajectory": 4338.524685590331,
+        "expectedSavings": 12599.377980397125
+      },
+      {
+        "H": 8,
+        "dependence": "clustered",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          477,
+          477
+        ],
+        "directCost": 54378,
+        "trajectoryCost": 1366.5,
+        "passDirect": 1.0959253617829162e-10,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 59377.99999945204,
+        "expectedTrajectory": 2558.984812635312,
+        "expectedSavings": 56819.01518681672
+      },
+      {
+        "H": 8,
+        "dependence": "independent",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          477,
+          477
+        ],
+        "directCost": 54378,
+        "trajectoryCost": 1366.5,
+        "passDirect": 1.0959253617829162e-10,
+        "passTrajectory": 0.11307669848943128,
+        "expectedDirect": 59377.99999945204,
+        "expectedTrajectory": 5801.116507552843,
+        "expectedSavings": 53576.88349189919
+      },
+      {
+        "H": 8,
+        "dependence": "disjoint",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          477,
+          477
+        ],
+        "directCost": 54378,
+        "trajectoryCost": 1366.5,
+        "passDirect": 1.0959253617829162e-10,
+        "passTrajectory": 0.11013768090901617,
+        "expectedDirect": 59377.99999945204,
+        "expectedTrajectory": 5815.811595454919,
+        "expectedSavings": 53562.18840399712
+      },
+      {
+        "H": 24,
+        "dependence": "clustered",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          1699,
+          1699
+        ],
+        "directCost": 581058,
+        "trajectoryCost": 2790.5,
+        "passDirect": 3.713086772930832e-107,
+        "passTrajectory": 0.7615030374729376,
+        "expectedDirect": 586058,
+        "expectedTrajectory": 3982.984812635312,
+        "expectedSavings": 582075.0151873647
+      },
+      {
+        "H": 24,
+        "dependence": "independent",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          1699,
+          1699
+        ],
+        "directCost": 581058,
+        "trajectoryCost": 2790.5,
+        "passDirect": 3.713086772930832e-107,
+        "passTrajectory": 0.0014458370837069892,
+        "expectedDirect": 586058,
+        "expectedTrajectory": 7783.270814581465,
+        "expectedSavings": 578274.7291854186
+      },
+      {
+        "H": 24,
+        "dependence": "disjoint",
+        "nTrajectory": [
+          42,
+          47
+        ],
+        "nPerWindow": [
+          1699,
+          1699
+        ],
+        "directCost": 581058,
+        "trajectoryCost": 2790.5,
+        "passDirect": 3.713086772930832e-107,
+        "passTrajectory": 0.0011032350842425345,
+        "expectedDirect": 586058,
+        "expectedTrajectory": 7784.983824578788,
+        "expectedSavings": 578273.0161754212
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "separate eligibility from event union; stratified conditional guard; verify whole trajectory with feedback-free evaluation",
+    "ATARAXIA_to_BKM": "randomized research audit exposure may change joint eligibility/failure; learn a joint transport budget and higher-power economic design"
+  },
+  "negative_null": [
+    "Marginal failure and conditional failure differ, even for identical eligibility; small joint TV can have large conditional effect in rare stratum.",
+    "Pooled certificate can conceal failed stratum; mandatory per-stratum gate.",
+    "No new biological capability or empirical efficacy claim."
+  ],
+  "red_team": [
+    "TV radius must cover joint trajectory category law (selection and any failure), including sampling, transport, measurement error and audit reactivity; no observed biological bound or independent reference established. Marginal agreement cannot identify joint counterfactuals. Fixed strata and known target weights for pooled bound; uncertain weights need robust optimization. Rare stratum denominator collapse vetoes conditional certificates.",
+    "Independent participant trajectories, locked policy and horizon; dependent windows within trajectory allowed. Confidence concerns population risk on selected paths, not individual safety or post-hoc adaptive selection. Missing/unsafe cases count conservatively or abstain. No reduction in mandatory safety monitoring.",
+    "Exact finite-grid integer comparisons test algebra, not human validity. Economic illustration uses independently valid conditional shift bounds .01/.02 (distinct from joint TV); direct contemporary comparator assumed valid and per-window samples independent. Costs, selection prevalence, failure probability, penalty and dependence hypothetical; no actual resource or clinical estimate. No selective control, bidirectionality, retention or efficacy demonstrated.",
+    "Source access abstract/excerpts only; historical participant overlap unverified. Four distinct new primary reports, one meta-analysis; counterevidence already in registry."
+  ],
+  "next_frontier": "Ξ-REENTRY-SELECTION-REACTIVITY-IDENTIFICATION",
+  "open_questions": [
+    "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?"
+  ],
+  "safety": "Research only; no risky self-experiment, natural breathing only, stop if distress; clinical supervision when needed; mandatory safety unaffected."
+}
