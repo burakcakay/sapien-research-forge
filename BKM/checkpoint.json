@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-231",
-  "last_path": "BKM/runs/20270101T121100Z-BKM-231.json",
-  "last_commit": "ec3bb7ef7ea32f3a80b7e23855e60e82bb7de2f9",
+  "last_run": "BKM-232",
+  "last_path": "BKM/runs/20270101T131100Z-BKM-232.json",
+  "last_commit": "d36089701791b221e68d146a39ac827650173254",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1085,9 +1085,15 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.1016/j.biopsycho.2021.108168",
+    "10.1016/j.physbeh.2017.11.015",
+    "10.1111/psyp.13055",
+    "10.1016/j.biopsycho.2018.01.012",
+    "10.1111/psyp.13479",
+    "10.1038/s41598-025-22661-4"
   ],
-  "next_frontier": "Ξ-MARGIN-TRANSPORT",
+  "next_frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2467,10 +2473,16 @@
     "43186216",
     "43188354",
     "43203243",
-    "43203472"
+    "43203472",
+    "34411619",
+    "29155249",
+    "29337347",
+    "29378285",
+    "31573689",
+    "41198766"
   ],
-  "next_question": "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?",
-  "last_delta": "Traceable calibration plus independently bounded biological bridge and threshold margin; no circular agreement as truth.",
+  "next_question": "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
+  "last_delta": "Joint finite coupling/bridge exception DP; separate true-positive miss from unresolved abstention; 2352 exact comparisons zero mismatch; transfer feasibility not proven.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2484,17 +2496,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
+    "candidate": "v0.87-MARGIN-TRANSPORT",
     "status": "design_candidate",
-    "last_path": "BKM/runs/20270101T111100Z-BKM-230.json",
-    "next_question": "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
-    "last_run": "BKM-230",
+    "last_path": "BKM/runs/20270101T131100Z-BKM-232.json",
+    "next_question": "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
+    "last_run": "BKM-232",
     "superiority_established": false,
-    "change": "Sharp partial identification of pre-probe event mass from randomized reference-policy marginals with independently bounded absolute error; robust prevalence-dependent audit/abstain cost gate.",
-    "last_commit": "904205df88712d42d89bf003e3860cd99d613aa2",
-    "next_frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
-    "version_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE",
-    "latest_candidate": "v0.85-NEGATIVE-STRATUM-REFERENCE"
+    "change": "Joint finite coupling/bridge exception DP; separate true-positive miss from unresolved abstention; 2352 exact comparisons zero mismatch; transfer feasibility not proven.",
+    "last_commit": "d36089701791b221e68d146a39ac827650173254",
+    "next_frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+    "version_candidate": "v0.87-MARGIN-TRANSPORT",
+    "latest_candidate": "v0.87-MARGIN-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2565,7 +2577,8 @@
       "id": "BKM-231",
       "question": "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?",
       "status": "open"
-    }
+    },
+    "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7048,8 +7061,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T121100Z",
-  "ataraxia_candidate": "v0.86-TRACEABLE-MARGIN",
+  "last_slot": "20270101T131100Z",
+  "ataraxia_candidate": "v0.87-MARGIN-TRANSPORT",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7112,8 +7125,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-ANCHOR-ERROR-IDENTIFIABILITY",
-  "frontier": "Ξ-MARGIN-TRANSPORT",
+  "previous_frontier": "Ξ-MARGIN-TRANSPORT",
+  "frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -8939,6 +8952,47 @@
       "Lipschitz and tau are unverified structural assumptions; measurement and context history may be discontinuous.",
       "Margin distribution can shift with treatment and missingness; independent conditional samples and explicit familywise error budgets needed.",
       "Economics arbitrary units and assumes feasible direct route, safety/common costs excluded; no clinical inference. Independent historical cohort overlap unverified."
+    ]
+  },
+  "bkm232_open_question": {
+    "question": "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
+    "output": {
+      "checks": 2352,
+      "viol": 0,
+      "economics": [
+        {
+          "d": 0,
+          "selected": 1,
+          "per_period": 26,
+          "baseline": 42,
+          "acquisition": 30,
+          "break_even": 2,
+          "net_at_4": 34
+        },
+        {
+          "d": 1,
+          "selected": null,
+          "per_period": 42,
+          "baseline": 42,
+          "acquisition": 30,
+          "break_even": null,
+          "net_at_4": -30
+        }
+      ],
+      "rareWitness": {
+        "N": 1000,
+        "positives": 10,
+        "misses": 10,
+        "overallError": 0.01,
+        "conditionalMiss": 1
+      }
+    },
+    "limits": [
+      "Discrete known source cohort and hypothetical one-to-one coupling, not a human estimate; exact only for enumerated score support and integer budgets. The coupling can be hypothetical; must be independently justified and not inferred from similar marginals alone.",
+      "For continuous/population use require bounded support or overflow bins, independently validated displacement and bridge tails, representative first probes, missingness adversarial bounds and simultaneous error allocation; no empirical tail certificate here.",
+      "If minP=0, conditional ratio may be undefined; reject certification. Abstention is unresolved, not successful detection. Separate maxima conservative for additive costs.",
+      "Costs and methodological thresholds arbitrary; fallback assumed valid, independent safety cost illustrated but not measured, source cohort acquisition/bridge proof costs not fully priced. No clinical safety threshold.",
+      "Schulz/Wittkamp share authors; historical cohort independence unknown. Meta-analysis overlap not new primary studies. Abstract evidence only. No causal biological controllability, bidirectionality, feedback-free retention or clinical superiority established."
     ]
   }
 }
