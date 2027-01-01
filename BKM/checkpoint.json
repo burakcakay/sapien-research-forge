@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-222",
-  "last_path": "BKM/runs/20270101T031121Z-BKM-222.json",
-  "last_commit": "4e68ad7e2cafa7ac293ae55dd3b97b1a63c23df5",
+  "last_run": "BKM-223",
+  "last_path": "BKM/runs/20270101T041121Z-BKM-223.json",
+  "last_commit": "9ef831174f2aba9b7a2d1c00436065a614c3846d",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -465,6 +465,7 @@
     "10.1080/09658211.2014.921713",
     "10.1080/10503307.2021.1933646",
     "10.1080/10615806.2026.2655786",
+    "10.1080/17437199.2022.2047096",
     "10.1080/17439760.2024.2378700",
     "10.1080/17470218.2016.1188321",
     "10.1080/2326263x.2015.1080961",
@@ -613,6 +614,7 @@
     "10.1111/psyp.70346",
     "10.1111/psyp.70415",
     "10.1111/rssa.12689",
+    "10.1111/sms.12977",
     "10.1113/ep094031",
     "10.1113/eph8802548",
     "10.1113/expphysiol.2009.048512",
@@ -652,6 +654,7 @@
     "10.1126/sciadv.ado6894",
     "10.1126/science.aaa9375",
     "10.1136/bjo.2006.110791",
+    "10.1136/bjsm.2007.038521",
     "10.1137/s0895479802405744",
     "10.1137/s089547989222758x",
     "10.1137/s0895479896313978",
@@ -768,6 +771,8 @@
     "10.1212/wnl.0000000000011989",
     "10.1214/20-aos1991",
     "10.1214/aoms/1177731788",
+    "10.1249/mss.0000000000000215",
+    "10.1249/mss.0b013e31818cae32",
     "10.1249/mss.0b013e318242a377",
     "10.1257/aer.20240636",
     "10.13026/c28g6p",
@@ -1016,6 +1021,7 @@
     "10.64898/2026.03.13.26348353",
     "10.64898/2026.07.14.738598",
     "10.64898/2026.10.29.762918",
+    "10.70252/auig2070",
     "10.7326/0003-4819-144-4-200602210-00007",
     "10.7326/0003-4819-159-3-201308060-00009",
     "10.7554/elife.29086",
@@ -1037,7 +1043,7 @@
     "10.7554/elife.90912",
     "10.7554/elife.97085.3"
   ],
-  "next_frontier": "Ξ-ANCHOR-TRANSPORT",
+  "next_frontier": "Ξ-DRIFT-AUDIT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1431,6 +1437,7 @@
     "17945904",
     "18155593",
     "1816595",
+    "18178685",
     "18234517",
     "18236456",
     "18274218",
@@ -1446,6 +1453,7 @@
     "19015506",
     "19036863",
     "19121977",
+    "19204581",
     "19208498",
     "19365799",
     "19420246",
@@ -1546,6 +1554,7 @@
     "24133436",
     "24166222",
     "24205144",
+    "24219978",
     "24285432",
     "24324554",
     "24401829",
@@ -1627,6 +1636,7 @@
     "27174655",
     "27199706",
     "27272616",
+    "27293500",
     "27306671",
     "27469297",
     "27511005",
@@ -1668,6 +1678,7 @@
     "28835530",
     "28848465",
     "28900010",
+    "28921747",
     "28971333",
     "28985157",
     "29040891",
@@ -1891,6 +1902,7 @@
     "35233079",
     "35235466",
     "35240678",
+    "35264084",
     "35283737",
     "35310086",
     "35311675",
@@ -2360,8 +2372,8 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?",
-  "last_delta": "Fixed-cell model-free first-probe allocation, identification bias floor, independent safety constraints",
+  "next_question": "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?",
+  "last_delta": "Anchor transport with shared calibration amortization and treatment-specific drift",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2384,7 +2396,8 @@
     "change": "Signed spectral decision-functional certificate with explicit total-variation budget; moment-null sign reversal; model-free randomized-time utility comparator and cost-aware abstention.",
     "last_commit": "5b34b5f53e01e982746ac4e9304bbe701e5c23d1",
     "next_frontier": "Ξ-DIRECT-UTILITY-PROBE-ALLOCATION",
-    "version_candidate": "v0.74-FUNCTIONAL"
+    "version_candidate": "v0.74-FUNCTIONAL",
+    "latest_candidate": "v0.78-ANCHOR-TRANSPORT"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2442,7 +2455,8 @@
     "Can independently randomized first-probe times and contexts, with bounded missingness and reference reactivity, minimize total cost of certifying an endpoint-specific discounted utility contrast and safe operator deletion, without assuming a decay spectrum or ignoring participant-level harm?",
     "Can an independently validated two-phase randomized reference sample reduce the identification bias floor more economically than extra first-probe recruitment, preserving target context, dropout and simultaneous endpoint/harm constraints?",
     "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
-    "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?"
+    "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
+    "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -6925,8 +6939,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T031121Z",
-  "ataraxia_candidate": "v0.77-REACTIVITY",
+  "last_slot": "20270101T041121Z",
+  "ataraxia_candidate": "v0.78-ANCHOR-TRANSPORT",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -6989,8 +7003,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
-  "frontier": "Ξ-ANCHOR-TRANSPORT",
+  "previous_frontier": "Ξ-ANCHOR-TRANSPORT",
+  "frontier": "Ξ-DRIFT-AUDIT",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -7311,6 +7325,378 @@
       "Common bias survives extrapolation; high-order weights amplify noise; no bound inferred from observed linearity.",
       "Source order contrasts may reflect carryover or reporting, not latent biological mechanisms; no evidence for arbitrary access.",
       "Safety surveillance can itself react but cannot be withheld for this estimand; define policy-specific retention under required safety monitoring."
+    ]
+  },
+  "bkm223_open_question": {
+    "question": "Can a small randomized target-context anchor audit certify a bound on treatment-specific calibration drift, under missingness and mandatory safety surveillance, cheaply enough that the audit and recalibration frequency preserve discounted net benefit across future contexts?",
+    "output": {
+      "parameters": {
+        "alpha": 0.05,
+        "R": 0.12,
+        "B": 0.02,
+        "cP": 1,
+        "cA": 16,
+        "extra": 10000,
+        "discount": 0.95,
+        "horizon": 12,
+        "net_per_use": 0.04,
+        "acquisition": 0.2,
+        "validation_cost_scale": 0.00002
+      },
+      "checks": 72,
+      "viol": 0,
+      "csChecks": 10000,
+      "csViol": 0,
+      "table": [
+        {
+          "K": 4,
+          "delta": 0,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              3553,
+              7106,
+              1777
+            ],
+            "per_target_cost": 12437.5,
+            "continuous": 12434.175847322878,
+            "radius": 0.11998663664870879,
+            "with_incremental_certification": 14937.5
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.13103807013010965
+        },
+        {
+          "K": 4,
+          "delta": 0.01,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              4386,
+              8772,
+              2193
+            ],
+            "per_target_cost": 15351,
+            "continuous": 15350.834379410959,
+            "radius": 0.11999951449764776,
+            "with_incremental_certification": 17851
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.18930807013010964
+        },
+        {
+          "K": 4,
+          "delta": 0.03,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              7251,
+              14501,
+              3626
+            ],
+            "per_target_cost": 25380.25,
+            "continuous": 25375.86907616914,
+            "radius": 0.11999395857336234,
+            "with_incremental_certification": 27880.25
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.38989307013010965
+        },
+        {
+          "K": 4,
+          "delta": 0.04,
+          "threshold": 0.012499999999999999,
+          "direct": {
+            "n": [
+              1016
+            ],
+            "per_target_cost": 16256,
+            "continuous": 16240.556208748247,
+            "radius": 0.11995248689395907,
+            "with_incremental_certification": 16256
+          },
+          "transport": {
+            "n": [
+              9869,
+              19737,
+              4935
+            ],
+            "per_target_cost": 34543.25,
+            "continuous": 34539.37735367466,
+            "radius": 0.11999663671349176,
+            "with_incremental_certification": 37043.25
+          },
+          "net_direct": -0.15740807013010966,
+          "net_transport": -0.5731530701301097
+        },
+        {
+          "K": 8,
+          "delta": 0,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              3194,
+              9032,
+              2258
+            ],
+            "per_target_cost": 8839,
+            "continuous": 8837.683713716378,
+            "radius": 0.11999255438577133,
+            "with_incremental_certification": 10089
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.03406807013010965
+        },
+        {
+          "K": 8,
+          "delta": 0.01,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              3943,
+              11150,
+              2788
+            ],
+            "per_target_cost": 10912.75,
+            "continuous": 10910.72063421775,
+            "radius": 0.11999163149771826,
+            "with_incremental_certification": 12162.75
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.07554307013010966
+        },
+        {
+          "K": 8,
+          "delta": 0.03,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              6517,
+              18432,
+              4608
+            ],
+            "per_target_cost": 18037,
+            "continuous": 18036.08921166608,
+            "radius": 0.11999823265081136,
+            "with_incremental_certification": 19287
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.21802807013010966
+        },
+        {
+          "K": 8,
+          "delta": 0.04,
+          "threshold": 0.030805826175840774,
+          "direct": {
+            "n": [
+              1154
+            ],
+            "per_target_cost": 18464,
+            "continuous": 18458.627186540074,
+            "radius": 0.11998544951155311,
+            "with_incremental_certification": 18464
+          },
+          "transport": {
+            "n": [
+              8870,
+              25088,
+              6272
+            ],
+            "per_target_cost": 24550,
+            "continuous": 24549.12142698994,
+            "radius": 0.11999892637799772,
+            "with_incremental_certification": 25800
+          },
+          "net_direct": -0.2015680701301097,
+          "net_transport": -0.34828807013010965
+        },
+        {
+          "K": 16,
+          "delta": 0,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              2908,
+              11631,
+              2908
+            ],
+            "per_target_cost": 6542.9375,
+            "continuous": 6542.23652855814,
+            "radius": 0.11999464319014863,
+            "with_incremental_certification": 7167.9375
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": 0.024353179869890357
+        },
+        {
+          "K": 16,
+          "delta": 0.01,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              3590,
+              14359,
+              3590
+            ],
+            "per_target_cost": 8077.4375,
+            "continuous": 8076.835220442148,
+            "radius": 0.11999664461517195,
+            "with_incremental_certification": 8702.4375
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.006336820130109638
+        },
+        {
+          "K": 16,
+          "delta": 0.03,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              5935,
+              23737,
+              5935
+            ],
+            "per_target_cost": 13353.5625,
+            "continuous": 13351.50311950641,
+            "radius": 0.11999460216258521,
+            "with_incremental_certification": 13978.5625
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.11185932013010969
+        },
+        {
+          "K": 16,
+          "delta": 0.04,
+          "threshold": 0.04375,
+          "direct": {
+            "n": [
+              1293
+            ],
+            "per_target_cost": 20688,
+            "continuous": 20676.698164331898,
+            "radius": 0.11997268131371927,
+            "with_incremental_certification": 20688
+          },
+          "transport": {
+            "n": [
+              8077,
+              32308,
+              8077
+            ],
+            "per_target_cost": 18173.25,
+            "continuous": 18172.87924599483,
+            "radius": 0.11999938796434959,
+            "with_incremental_certification": 18798.25
+          },
+          "net_direct": -0.24604807013010965,
+          "net_transport": -0.20825307013010969
+        }
+      ],
+      "witness": {
+        "source": {
+          "latent_contrast": 0.1,
+          "anchor_contrast": 0.1,
+          "proxy_contrast": 0.2
+        },
+        "target_proxy_contrast": 0.2,
+        "worldA": {
+          "latent_contrast": 0.1,
+          "proxy_reactivity": 0.1
+        },
+        "worldB": {
+          "latent_contrast": -0.1,
+          "proxy_reactivity": 0.3
+        }
+      }
+    },
+    "limits": [
+      "Synthetic costs, outcome ranges, transfer bounds and effects; no human outcomes were estimated.",
+      "A source contrast is not a zero-dose truth; source anchor bias and missingness must be independently bounded. Direct comparator requires its own valid target anchor bound.",
+      "Randomization of modality identifies relative probe effects only under matched timing, no interference and valid missingness bounds; not absolute bias.",
+      "K tasks must share a prespecified transferable correction; union bound handles shared calibration dependence, but cannot certify transfer.",
+      "Incremental certification cost is illustrative, not measured; mandatory safety costs and baseline anchor certification costs omitted from numerical example, no safety data or efficacy claim.",
+      "Sources are abstract level; historical cohort independence unknown; review can overlap primary cohorts; three papers share Clemes author. P values are not equivalence bounds."
     ]
   }
 }
