@@ -1,0 +1,477 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-231",
+  "scheduled_slot": "20270101T121100Z",
+  "parent": "BKM-230",
+  "parent_commit": "904205df88712d42d89bf003e3860cd99d613aa2",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Traceable calibration plus independently bounded biological bridge and threshold margin; no circular agreement as truth.",
+  "sources": [
+    {
+      "author": "Mieke and Murray",
+      "date": "2023-09-12",
+      "doi": "10.1088/2057-1976/acf5f4",
+      "pmid": 37657422,
+      "type": "technical_validation",
+      "species": "human-derived waveforms and bench",
+      "n": null,
+      "control": "recorded cuff waveforms",
+      "measurement": "pulse reproduction error mmHg",
+      "effect": "mean -0.014 ± 0.042 mmHg; expanded uncertainty 0.3 mmHg, 64% from clinical reference",
+      "uncertainty": "reported SD and expanded uncertainty; coverage factor not extracted",
+      "confounder": "reference waveform uncertainty; no latent arterial truth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37657422/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Rodrigues Filho et al.",
+      "date": "2019-12",
+      "doi": "10.1097/mbp.0000000000000395",
+      "pmid": 31425156,
+      "type": "bench_comparative_counterevidence",
+      "species": "bench",
+      "n": null,
+      "units_n": "6 devices",
+      "control": "standardized simulator and static calibration",
+      "measurement": "mmHg",
+      "effect": "static calibration within ±2 mmHg, dynamic inter-device differences >20 mmHg; upper arm diastolic differences up to 12.8 mmHg",
+      "uncertainty": null,
+      "confounder": "brachial waveform for wrist devices; simulator is not human truth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31425156/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Doh et al.",
+      "date": "2016-06",
+      "doi": "10.1097/mbp.0000000000000174",
+      "pmid": 26745850,
+      "type": "human_derived_bench_validation",
+      "species": "human-derived waveforms and bench",
+      "n": null,
+      "units_n": "94 waveforms, 2 devices",
+      "control": "auscultatory reference",
+      "measurement": "SBP/DBP difference mmHg",
+      "effect": "device 1 2.82±7.27/-4.74±6.73; device 2 3.26±5.69/-3.53±6.61",
+      "uncertainty": "reported SD; clinical sample criterion unmet",
+      "confounder": "reference error, waveform selection",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26745850/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Brüllmann et al.",
+      "date": "2010",
+      "doi": "10.1159/000212117",
+      "pmid": 19365103,
+      "type": "comparative_human",
+      "species": "human",
+      "n": 17,
+      "control": "face-mask pneumotachography with position-dependent calibration",
+      "measurement": "tidal volume L",
+      "effect": "mean difference 0.02 L; 2917 breath comparisons; agreement ±19%, 10-breath average ±14%",
+      "uncertainty": "limits of agreement ±2 SD, not hard bounds",
+      "confounder": "repeated breaths within people, reference reactivity, small mixed cohort",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19365103/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Barbosa et al.",
+      "date": "2012-03/04",
+      "doi": "10.1590/s1806-37132012000200008",
+      "pmid": 22576427,
+      "type": "comparative_human_counterevidence",
+      "species": "human",
+      "n": 28,
+      "control": "ISOCAL versus QDC, three postures",
+      "measurement": "proportionality constant K",
+      "effect": "supine 1.6±0.5 vs 2.0±1.2; sitting 2.5±0.8 vs 0.6±0.3; standing 2.0±0.8 vs 0.6±0.3; p<0.05",
+      "uncertainty": "reported dispersion; exact CI null",
+      "confounder": "both calibration methods imperfect; posture",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22576427/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Millman et al.",
+      "date": "1986-06",
+      "doi": "10.1378/chest.89.6.840",
+      "pmid": 3709249,
+      "type": "comparative_human",
+      "species": "human",
+      "n": 8,
+      "control": "spirometry across volume ranges",
+      "measurement": "tidal volume agreement",
+      "effect": "closest agreement when calibration and validation breath volumes matched",
+      "uncertainty": null,
+      "confounder": "small male sample, imposed calibration context",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3709249/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Western and Patrick",
+      "date": "1988-04",
+      "doi": "10.1016/0034-5687(88)90084-9",
+      "pmid": 3363231,
+      "type": "controlled_human_counterevidence",
+      "species": "human",
+      "n": 18,
+      "control": "recorded story distraction; mask rim comparison",
+      "measurement": "inspiratory/expiratory time and tidal volume",
+      "effect": "attention lengthened inspiration and expiration, tidal volume increased; minute ventilation and mask rim showed no significant change",
+      "uncertainty": null,
+      "confounder": "counting task, RIP indirect measurement; no isolated modern meditation operator",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/3363231/",
+      "access": "abstract_only"
+    },
+    {
+      "author": "Lo and Huang",
+      "date": "2017-08",
+      "doi": "10.1007/s10877-016-9894-9",
+      "pmid": 27289525,
+      "type": "comparative_human",
+      "species": "human",
+      "n": 11,
+      "control": "simultaneous pneumotachograph",
+      "measurement": "group mean tidal volume correlation",
+      "effect": "r=0.8 at rest and exercise",
+      "uncertainty": null,
+      "confounder": "correlation not agreement; small sample; reference reactivity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/27289525/",
+      "access": "abstract_only"
+    }
+  ],
+  "duplicate_candidates": [],
+  "BKM": {
+    "type": "conditional_analytic_and_exhaustive_synthetic",
+    "state": "x=(pre-contact physiology, learned policy, context z); T=1[x0>=t]",
+    "observation": "y=H(x)+epsilon; instrument output Y=x0+b_b(z)+g(z)+eta on common physical scale",
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+G(x)q(t); u voluntary input, v feedback, w disturbance, q measurement perturbation",
+    "assumptions": [
+      "External bench standards give simultaneous intervals [l_i,u_i] for signed bench bias b_b(a_i); metric d and Lipschitz L independently justified on declared domain",
+      "Independent bound |g(z)|<=tau covers human/bench transport and measurement reactivity relative to pre-contact x0; |eta|<=sigma except with conditional probability beta; never infer tau from agreement",
+      "All components refer to same measurand, units, timing and prespecified stratum; no independence between errors required; uncertainty on shared calibration and margin estimates separately budgeted"
+    ],
+    "derivation": [
+      "L(z)=max_i(l_i-L*d(z,a_i)); U(z)=min_i(u_i+L*d(z,a_i)); then L<=b_b<=U by triangle inequality. If data consistent, envelopes themselves are L-Lipschitz and feasible, hence sharp without extra constraints (McShane-type extension).",
+      "e(z)=max(|L(z)|,|U(z)|)+tau+sigma; P(|Y-x0|>e(z)|S=s)<=beta_s on valid calibration event. For binary threshold T and R=1[Y>=t], mismatch implies |Y-t|<=e(z) or bound failure. Thus e_label,s<=min(1,P(|Y-t|<=e(z)|S=s)+beta_s). Independent representative first-contact cohort gives upper confidence bound on margin mass; do not use only readable measurements.",
+      "For each measurement, if [Y-e,Y+e] entirely lies on one side of threshold, label is certified conditional on bound; otherwise abstain or independently measure. Near-threshold observations and missingness count as uncertain; no clinical safety claim.",
+      "Cost: optimize anchor set A with cost sum acquisition + K*(maintenance+eligible cheap routes+fallback). Full anchor coverage is not automatically required; compare against direct route with identical safety requirements and target error. No unconditional savings."
+    ],
+    "falsification": "Held-out external standard outside interval, independent human bridge outside tau, or prospective margin/label disagreement above simultaneous bound rejects certificate assumptions.",
+    "epistemic": "Known Lipschitz extension, union bound, and robust thresholding applied to BKM; synthetic test not formal universal proof."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.86-TRACEABLE-MARGIN",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "Record pre-contact context, calibration provenance and margin, including missingness.",
+      "SELECTOR": "Minimize full cost only over eligible routes; uncertain or out-of-domain results abstain.",
+      "OPERATOR": "Safe natural breathing only; random independent first-contact outcome assessment after assigned operator or active comparator.",
+      "LEARNER": "Separate bench calibration, human bridge, margin estimation and held-out testing; freeze thresholds and context distance.",
+      "GUARD": "Independent adverse event surveillance and stop on discomfort; no clinical reliance, no optimization override."
+    },
+    "experiment": {
+      "design": "Preregister SCAN present/absent x low-burden outcome assessment modality A/B, randomized independent cohorts, equal duration and expectation, natural breathing, neutral matched active control; separately randomize assessment timing for delayed feedback-free transfer; no induced rare events. Calibrate instrument with external physical reference off-body, test human transport separately; masked assessors, independent replication.",
+      "endpoints": {
+        "attention": "task accuracy",
+        "return": "reorientation latency",
+        "acceptance": "validated scale",
+        "emotion": "validated scale",
+        "interoceptive_accuracy": "validated objective task separate from confidence",
+        "positive_affect": "validated scale",
+        "cognitive_cost": "time and workload",
+        "safety": "adverse events/dropout independently assessed"
+      },
+      "analysis": "Assignment effect, measurement interaction, arousal and expectation recorded, missingness and multiplicity bounded, individual heterogeneity, dose/order exploratory only; no operator deletion until replicated equivalence and safety."
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "bench",
+        "type": "external_standard"
+      },
+      {
+        "id": "bias",
+        "type": "instrument_error_bound"
+      },
+      {
+        "id": "bridge",
+        "type": "hypothesized_independent_transport_bound"
+      },
+      {
+        "id": "reactivity",
+        "type": "human_context_disturbance"
+      },
+      {
+        "id": "margin",
+        "type": "observable_uncertainty_mass"
+      },
+      {
+        "id": "miss",
+        "type": "conditional_label_error_bound"
+      },
+      {
+        "id": "guard",
+        "type": "abstention_policy"
+      },
+      {
+        "id": "attention",
+        "type": "voluntary_operator"
+      },
+      {
+        "id": "resp",
+        "type": "physiology"
+      }
+    ],
+    "edges": [
+      {
+        "from": "bench",
+        "to": "bias",
+        "sign": "negative",
+        "evidence": "technical validation Mieke; conditional on traceability"
+      },
+      {
+        "from": "bridge",
+        "to": "miss",
+        "sign": "positive",
+        "evidence": "analytic upper bound; larger tau widens e"
+      },
+      {
+        "from": "reactivity",
+        "to": "bridge",
+        "sign": "positive",
+        "evidence": "Western and Patrick; attention changes respiratory pattern; no quantified bridge"
+      },
+      {
+        "from": "attention",
+        "to": "resp",
+        "sign": "context_dependent",
+        "evidence": "Western and Patrick, controlled counting versus distraction"
+      },
+      {
+        "from": "margin",
+        "to": "miss",
+        "sign": "positive",
+        "evidence": "threshold inclusion proof"
+      },
+      {
+        "from": "miss",
+        "to": "guard",
+        "sign": "positive",
+        "evidence": "design policy only"
+      },
+      {
+        "from": "bias",
+        "to": "miss",
+        "sign": "positive",
+        "evidence": "analytic, same units and independently bounded transport"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n const grid=[0,1,2,3,4], anchors=[{z:0,l:-1,u:1},{z:4,l:0,u:2}], lip=1;\n const L=grid.map(z=>Math.max(...anchors.map(a=>a.l-lip*Math.abs(z-a.z))));\n const U=grid.map(z=>Math.min(...anchors.map(a=>a.u+lip*Math.abs(z-a.z))));\n let count=0,checks=0,viol=0,mins=Array(5).fill(Infinity),maxs=Array(5).fill(-Infinity);\n function rec(a){if(a.length===5){if(a[0]<-1||a[0]>1||a[4]<0||a[4]>2)return;count++;a.forEach((v,i)=>{checks++;if(v<L[i]||v>U[i])viol++;mins[i]=Math.min(mins[i],v);maxs[i]=Math.max(maxs[i],v)});return}for(let v=-5;v<=6;v++)if(!a.length||Math.abs(v-a[a.length-1])<=1)rec([...a,v])}rec([]);\n let mc=0,mv=0,sharp=0,robust=0;\n for(let e=0;e<=5;e++)for(let y=-10;y<=10;y++)for(let x=-15;x<=15;x++){if(Math.abs(y-x)>e)continue;mc++;const mismatch=(y>=0)!==(x>=0);if(mismatch&&Math.abs(y)>e)mv++;if(Math.abs(y)>e)robust++}\n const ys=[-9,-8,-7,-6,-5,-4,-3,-2,-1,0,1,2,3,4,5,6,7,8,9,10];const margin=[1,2,3,4,5].map(e=>({e,conservative:ys.filter(y=>Math.abs(y)<=e).length/ys.length,exactPotential:ys.filter(y=>y>=0?y-e<0:y+e>=0).length/ys.length}));\n let plans=0;const economics=[];\n for(let K=1;K<=8;K++){let best=null;for(let mask=0;mask<512;mask++){const chosen=Array.from({length:9},(_,z)=>z).filter(z=>mask&(1<<z));const covered=Array.from({length:9},(_,z)=>z).filter(z=>chosen.some(a=>3+Math.abs(z-a)<=4)).length;const cost=12*chosen.length+K*(2*covered+10*(9-covered)+chosen.length);plans++;if(!best||cost<best.cost)best={K,chosen,covered,cost,baseline:90*K,saving:90*K-cost}}economics.push(best)}\n return {count,checks,viol,mins,maxs,L,U,sharp:JSON.stringify(mins)===JSON.stringify(L)&&JSON.stringify(maxs)===JSON.stringify(U),marginChecks:mc,marginViolations:mv,robust,margin,plans,economics,commonGapWitness:{benchError:0,observedHuman:5,truthWorldA:5,truthWorldB:0,commonGap:5}};\n}",
+    "output": {
+      "count": 126,
+      "checks": 630,
+      "viol": 0,
+      "mins": [
+        -1,
+        -2,
+        -2,
+        -1,
+        0
+      ],
+      "maxs": [
+        1,
+        2,
+        3,
+        3,
+        2
+      ],
+      "L": [
+        -1,
+        -2,
+        -2,
+        -1,
+        0
+      ],
+      "U": [
+        1,
+        2,
+        3,
+        3,
+        2
+      ],
+      "sharp": true,
+      "marginChecks": 756,
+      "marginViolations": 0,
+      "robust": 470,
+      "margin": [
+        {
+          "e": 1,
+          "conservative": 0.15,
+          "exactPotential": 0.1
+        },
+        {
+          "e": 2,
+          "conservative": 0.25,
+          "exactPotential": 0.2
+        },
+        {
+          "e": 3,
+          "conservative": 0.35,
+          "exactPotential": 0.3
+        },
+        {
+          "e": 4,
+          "conservative": 0.45,
+          "exactPotential": 0.4
+        },
+        {
+          "e": 5,
+          "conservative": 0.55,
+          "exactPotential": 0.5
+        }
+      ],
+      "plans": 4096,
+      "economics": [
+        {
+          "K": 1,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 57,
+          "baseline": 90,
+          "saving": 33
+        },
+        {
+          "K": 2,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 78,
+          "baseline": 180,
+          "saving": 102
+        },
+        {
+          "K": 3,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 99,
+          "baseline": 270,
+          "saving": 171
+        },
+        {
+          "K": 4,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 120,
+          "baseline": 360,
+          "saving": 240
+        },
+        {
+          "K": 5,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 141,
+          "baseline": 450,
+          "saving": 309
+        },
+        {
+          "K": 6,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 162,
+          "baseline": 540,
+          "saving": 378
+        },
+        {
+          "K": 7,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 183,
+          "baseline": 630,
+          "saving": 447
+        },
+        {
+          "K": 8,
+          "chosen": [
+            1,
+            4,
+            7
+          ],
+          "covered": 9,
+          "cost": 204,
+          "baseline": 720,
+          "saving": 516
+        }
+      ],
+      "commonGapWitness": {
+        "benchError": 0,
+        "observedHuman": 5,
+        "truthWorldA": 5,
+        "truthWorldB": 0,
+        "commonGap": 5
+      }
+    },
+    "resources": "finite grid exhaustive enumeration; 4096 candidate plan evaluations; actual runtime not measured; no GPU or human data reanalysis"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Separate traceable instrument calibration from physiological reactivity and measure threshold ambiguity before adaptively choosing an operator or certifying response.",
+    "ATARAXIA_to_BKM": "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?"
+  },
+  "negative_null": [
+    "A perfect bench calibration and perfect correlated human agreement do not bound pre-contact truth without independent bridge; Y=5 in both worlds, latent x0=5 vs 0.",
+    "Non-significant mean difference and correlation do not imply absolute error bound; a near-threshold population can make label error bound vacuous.",
+    "No physiological admin access, selective control, feedback-free retention or clinical efficacy established."
+  ],
+  "red_team": [
+    "Bench standards establish only instrument transfer function for tested signals, not physiological ground truth.",
+    "Lipschitz and tau are unverified structural assumptions; measurement and context history may be discontinuous.",
+    "Margin distribution can shift with treatment and missingness; independent conditional samples and explicit familywise error budgets needed.",
+    "Economics arbitrary units and assumes feasible direct route, safety/common costs excluded; no clinical inference. Independent historical cohort overlap unverified."
+  ],
+  "next_frontier": "Ξ-MARGIN-TRANSPORT",
+  "open_questions": [
+    "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?",
+    "How to independently calibrate human bridge tau without circular reference, including cognitive measurement awareness?",
+    "What is minimum total cost with margin uncertainty, dropout and safety costs?"
+  ],
+  "safety": "Public literature, analytical and synthetic only. No risky self experiments. Natural breathing, low intensity only in proposed supervised research; stop on discomfort; clinical care not replaced."
+}
