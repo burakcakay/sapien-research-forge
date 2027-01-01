@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-238",
-  "last_path": "BKM/runs/20270101T191100Z-BKM-238.json",
-  "last_commit": "695c406d59c028b6a889e8d1c938163f19d2c870",
+  "last_run": "BKM-239",
+  "last_path": "BKM/runs/20270101T201100Z-BKM-239.json",
+  "last_commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1119,9 +1119,11 @@
     "10.1088/1361-6579/ae66c7",
     "10.1111/anec.12897",
     "10.1038/s41597-024-04303-y",
-    "10.3390/s26165192"
+    "10.3390/s26165192",
+    "10.1109/EMBC58623.2025.11254768",
+    "10.1002/smi.70215"
   ],
-  "next_frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
+  "next_frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2546,130 +2548,92 @@
     "42055071",
     "34546637",
     "39754019",
-    "42655500"
+    "42655500",
+    "41335882",
+    "42676108"
   ],
-  "next_question": "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+  "next_question": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
   "last_delta": {
-    "id": "BKM-238",
-    "frontier": "Ξ-SENTINEL-RATIO-REENTRY",
-    "summary": "Prospective numerator/denominator drift certificate with conditional cost grid; no empirical drift guarantee.",
-    "new_sources": 6,
+    "id": "BKM-239",
+    "frontier": "Ξ-DRIFT-TAIL-CERTIFICATE",
+    "summary": "Locked held-out drift-tail calibration; fixed horizon family risk and linear sample cost.",
+    "new_sources": 2,
     "output": {
-      "checks": 5152,
+      "checks": 3636,
       "viol": 0,
-      "sharp": 5152,
-      "unsafe": 0,
+      "designs": 36,
+      "maxRatio": 0.9999347429941849,
       "plans": [
         {
-          "b": 0.5,
-          "drift": 0.001,
-          "n": 9500,
-          "g": 12,
-          "audits": 2,
-          "cost": 24100,
-          "mode": "sentinel",
-          "r": 0.020239648447560647,
-          "U": 0.042239648447560646,
-          "L": 0.47776035155243934,
-          "baseline": 121200,
-          "saving": 97100
+          "H": 1,
+          "n": 152,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 152,
+          "block": 222,
+          "trajectory": 222,
+          "direct": 200,
+          "net": -22,
+          "passAtHalfBudget": 0.10053262803306043,
+          "naiveFamilyRisk": 0.030000000000000027
         },
         {
-          "b": 0.5,
-          "drift": 0.003,
-          "n": 7000,
-          "g": 3,
-          "audits": 8,
-          "cost": 61100,
-          "mode": "sentinel",
-          "r": 0.02357847689303597,
-          "U": 0.04557847689303597,
-          "L": 0.474421523106964,
-          "baseline": 121200,
-          "saving": 60100
+          "H": 4,
+          "n": 612,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 608,
+          "block": 742,
+          "trajectory": 738,
+          "direct": 800,
+          "net": 62,
+          "passAtHalfBudget": 0.10032765359815937,
+          "naiveFamilyRisk": 0.11470719000000007
         },
         {
-          "b": 0.5,
-          "drift": 0.008,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
+          "H": 8,
+          "n": 1226,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 1216,
+          "block": 1436,
+          "trajectory": 1426,
+          "direct": 1600,
+          "net": 174,
+          "passAtHalfBudget": 0.10016787247108869,
+          "naiveFamilyRisk": 0.2162566405623041
         },
         {
-          "b": 0.2,
-          "drift": 0.001,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
+          "H": 24,
+          "n": 3682,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 3648,
+          "block": 4212,
+          "trajectory": 4178,
+          "direct": 4800,
+          "net": 622,
+          "passAtHalfBudget": 0.10006158421395915,
+          "naiveFamilyRisk": 0.5185827780882766
         },
         {
-          "b": 0.2,
-          "drift": 0.003,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
-        },
-        {
-          "b": 0.2,
-          "drift": 0.008,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
-        },
-        {
-          "b": 0.05,
-          "drift": 0.001,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
-        },
-        {
-          "b": 0.05,
-          "drift": 0.003,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
-        },
-        {
-          "b": 0.05,
-          "drift": 0.008,
-          "n": 0,
-          "g": 0,
-          "cost": 121200,
-          "mode": "direct",
-          "baseline": 121200,
-          "saving": 0
+          "H": 48,
+          "n": 7366,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 7296,
+          "block": 8376,
+          "trajectory": 8306,
+          "direct": 9600,
+          "net": 1294,
+          "passAtHalfBudget": 0.10003504114562986,
+          "naiveFamilyRisk": 0.7682374584467985
         }
       ],
       "witness": {
-        "a0": 0.01,
-        "b0": 0.2,
-        "a1": 0.01,
-        "b1": 0.02,
-        "p0": 0.05,
-        "p1": 0.5,
-        "deltaA": 0,
-        "deltaB": 0.18
+        "past_n": 100,
+        "observed_violations": 0,
+        "worldA_future_risk": 0,
+        "worldB_future_risk": 1
       },
-      "alphaSpent": 0.04
+      "alpha": 0.01,
+      "beta": 0.03,
+      "baselineBudget": 0.01
     }
   },
   "seen_other_ids": [
@@ -2685,17 +2649,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.93-SENTINEL-RATIO-REENTRY",
+    "candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270101T181100Z-BKM-237.json",
-    "next_question": "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
-    "last_run": "BKM-238",
+    "last_path": "BKM/runs/20270101T201100Z-BKM-239.json",
+    "next_question": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
+    "last_run": "BKM-239",
     "superiority_established": false,
-    "change": "Independent quiet-stratum audit with residual denominator gate",
-    "last_commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
-    "next_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
-    "version_candidate": "v0.92-QUIET-STRATUM-AUDIT",
-    "latest_candidate": "v0.92-QUIET-STRATUM-AUDIT"
+    "change": "Locked drift tail and trajectory validation",
+    "last_commit": "a302ae4b1af31954f0183e5d119e9e95231c8a0c",
+    "next_frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
+    "version_candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
+    "latest_candidate": "v0.94-DRIFT-TAIL-CERTIFICATE"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2773,7 +2737,8 @@
     "How can a predeclared independent low-cost drift audit bound residual transport before the next use, with time-uniform error spending, rare-stratum denominator guarantees and an abstention cost model, without using failure to detect drift as proof of stability?",
     "Can an independently validated cheap proxy trigger reduce expensive reference audits without hiding undetected jumps or rare-stratum collapse, and what is the minimax value of another audit?",
     "Can a prospective independently randomized sentinel schedule certify future-use error under bounded temporal drift, with subgroup-specific reference and denominator guarantees, while controlling the probability of returning to a stale certificate after a quiet interval?",
-    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?"
+    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+    "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7256,8 +7221,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T191100Z",
-  "ataraxia_candidate": "v0.93-SENTINEL-RATIO-REENTRY",
+  "last_slot": "20270101T201100Z",
+  "ataraxia_candidate": "v0.94-DRIFT-TAIL-CERTIFICATE",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7320,8 +7285,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE",
-  "frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
+  "previous_frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
+  "frontier": "Ξ-STRATIFIED-TRAJECTORY-TRANSPORT",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -9983,6 +9948,92 @@
       "Future use only, not retrospective re-entry; after abrupt context change suspend. Repeated blocks from one participant not independent; audit invitation may change target. Population conditional error rate not individual harm.",
       "Cost example conditional on observed proportions equal to synthetic assumed rates, one stratum only, fixed 24-period horizon, no expected pass probability or screening cost; direct method assumed valid, acquisition and common safety included as arbitrary units, real independent drift calibration cost not measured. No biological control, selectivity, bidirectionality, feedback-free retention or superiority.",
       "Historical participant overlap unknown; abstracts/excerpts only; no raw human reanalysis."
+    ]
+  },
+  "bkm239_open_question": {
+    "question": "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
+    "output": {
+      "checks": 3636,
+      "viol": 0,
+      "designs": 36,
+      "maxRatio": 0.9999347429941849,
+      "plans": [
+        {
+          "H": 1,
+          "n": 152,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 152,
+          "block": 222,
+          "trajectory": 222,
+          "direct": 200,
+          "net": -22,
+          "passAtHalfBudget": 0.10053262803306043,
+          "naiveFamilyRisk": 0.030000000000000027
+        },
+        {
+          "H": 4,
+          "n": 612,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 608,
+          "block": 742,
+          "trajectory": 738,
+          "direct": 800,
+          "net": 62,
+          "passAtHalfBudget": 0.10032765359815937,
+          "naiveFamilyRisk": 0.11470719000000007
+        },
+        {
+          "H": 8,
+          "n": 1226,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 1216,
+          "block": 1436,
+          "trajectory": 1426,
+          "direct": 1600,
+          "net": 174,
+          "passAtHalfBudget": 0.10016787247108869,
+          "naiveFamilyRisk": 0.2162566405623041
+        },
+        {
+          "H": 24,
+          "n": 3682,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 3648,
+          "block": 4212,
+          "trajectory": 4178,
+          "direct": 4800,
+          "net": 622,
+          "passAtHalfBudget": 0.10006158421395915,
+          "naiveFamilyRisk": 0.5185827780882766
+        },
+        {
+          "H": 48,
+          "n": 7366,
+          "trajectory_n": 152,
+          "trajectory_block_observations": 7296,
+          "block": 8376,
+          "trajectory": 8306,
+          "direct": 9600,
+          "net": 1294,
+          "passAtHalfBudget": 0.10003504114562986,
+          "naiveFamilyRisk": 0.7682374584467985
+        }
+      ],
+      "witness": {
+        "past_n": 100,
+        "observed_violations": 0,
+        "worldA_future_risk": 0,
+        "worldB_future_risk": 1
+      },
+      "alpha": 0.01,
+      "beta": 0.03,
+      "baselineBudget": 0.01
+    },
+    "limits": [
+      "Locked threshold chosen independently of validation blocks; validation indicators iid at independent participant/trajectory unit; future marginal risk bounded by same population or independently certified transport. Randomized timing alone does not establish this. Across future uses union bound needs no independence; adaptive choice of contexts/participants needs conditional validity or a locked trajectory policy.",
+      "Upper score must conservatively cover latent pre-contact drift and reference error; audit-induced reactivity, abrupt switches and unknown membership not bounded by this exercise. No universal deterministic drift cap; unseen context suspends certificate.",
+      "Confidence failure .01 and future violation budget .03 plus baseline .01 bound unconditional probability of any modeled failure by .05, not 95% safety conditional on issuing certificate. If validation fails, abstain or independently valid fallback. No clinical safety threshold.",
+      "Costs hypothetical; direct method presumed valid, common safety costs not measured; calibration samples may be expensive and trajectory length costly; no expected cost advantage asserted on failed calibration. No new human data; publication overlap historical unknown; abstracts only."
     ]
   }
 }
