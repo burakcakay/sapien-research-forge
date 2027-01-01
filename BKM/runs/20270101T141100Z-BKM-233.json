@@ -1,0 +1,468 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-233",
+  "slot_utc": "20270101T141100Z",
+  "previous": {
+    "run": "BKM-232",
+    "path": "BKM/runs/20270101T131100Z-BKM-232.json",
+    "commit": "d36089701791b221e68d146a39ac827650173254",
+    "frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+    "offline_candidate": "Prior double-probe candidate not committed; do not count as canonical. This run advances canonical BKM-232 via verification-selection identification."
+  },
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "source_ledger": [
+    {
+      "author": "Gundgaard et al.",
+      "date": "2008-04",
+      "doi": "10.1093/eurpub/ckm103",
+      "pmid": "17984128",
+      "type": "observational register linkage",
+      "species": "human",
+      "n": 27484,
+      "n_detail": "22484 and 5000 invited in two surveys; overlap not verified",
+      "control": "respondents vs nonrespondents, linked registry",
+      "measure": "health care utilisation, relative percent",
+      "effect": "respondents 3–6% lower aggregate use; opposite in some subtypes; illness nonresponse main contributor",
+      "uncertainty": null,
+      "confounder": "survey mode, illness, registry outcome not latent physiology",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17984128/"
+    },
+    {
+      "author": "Chi and Chen",
+      "date": "2015-02-23",
+      "doi": "10.1111/jphd.12090",
+      "pmid": "25706185",
+      "type": "observational mixed-mode follow-up",
+      "species": "human",
+      "n": 361,
+      "n_detail": "209 initial mail, 78 follow-up mail, 74 follow-up telephone",
+      "control": "initial vs follow-up mode groups",
+      "measure": "response and reported fluoride refusal, percent",
+      "effect": "response 22–38%; telephone follow-up refusal 30.8% vs mail 10.3–10.4%",
+      "uncertainty": "P<0.0001 for refusal difference",
+      "confounder": "mode and response propensity confounded; cannot infer causal mode effect",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25706185/"
+    },
+    {
+      "author": "Santin et al.",
+      "date": "2014-06",
+      "doi": "10.1016/j.jclinepi.2013.10.017",
+      "pmid": "24491792",
+      "type": "observational administrative linkage",
+      "species": "human",
+      "n": 10000,
+      "n_detail": "approximate number sampled",
+      "control": "responders vs nonresponders; alternative weighting assumptions",
+      "measure": "prevalence and health service use",
+      "effect": "reweighting changed some prevalence estimates substantially and others little",
+      "uncertainty": null,
+      "confounder": "missing-at-random assumptions, administrative measures are proxies",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24491792/"
+    },
+    {
+      "author": "McFarlane et al.",
+      "date": "2007-06",
+      "doi": "10.1177/0163278707300632",
+      "pmid": "17476029",
+      "type": "comparative survey",
+      "species": "human",
+      "n": 3400,
+      "control": "early and late responders and nonresponders",
+      "measure": "response bias across demographic/practice variables",
+      "effect": "higher response rates not generally associated with reduced bias; follow-up reduced gender bias",
+      "uncertainty": null,
+      "confounder": "survey length and specialty, not physiology",
+      "access": "abstract",
+      "counterevidence": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17476029/"
+    },
+    {
+      "author": "Martikainen et al.",
+      "date": "2007",
+      "doi": "10.1080/14034940600996563",
+      "pmid": "17454926",
+      "type": "observational personnel-register linkage",
+      "species": "human",
+      "n": null,
+      "control": "responders vs nonresponders vs entire employee cohort",
+      "measure": "long sickness absence, relative percent",
+      "effect": "nonresponders had 20–30% higher absence; social-class gradient similar across groups",
+      "uncertainty": null,
+      "confounder": "employed population; association not equivalence; residual confounding",
+      "access": "abstract",
+      "counterevidence": true,
+      "url": "https://pubmed.ncbi.nlm.nih.gov/17454926/"
+    },
+    {
+      "author": "Aram et al.",
+      "date": "2021-03",
+      "doi": null,
+      "pmid": "33663652",
+      "type": "observational survey linkage eligibility",
+      "species": "human",
+      "n": null,
+      "control": "full NHIS vs linkage-eligible subset, 2000–2013",
+      "measure": "health and demographic estimate differences",
+      "effect": "linkage eligibility itself may bias estimates; weighting considered",
+      "uncertainty": null,
+      "confounder": "eligibility and weighting assumptions",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33663652/"
+    }
+  ],
+  "source_summary": {
+    "new_unique": 6,
+    "duplicates": [],
+    "new_dois": 5,
+    "new_pmids": 6,
+    "historical_independence": "unverified",
+    "counterevidence": [
+      "17476029",
+      "17454926"
+    ]
+  },
+  "BKM": {
+    "name": "Ξ-VERIFICATION-INVITATION",
+    "type": "partial identification / principal stratification synthesis, not novel general theorem",
+    "model": {
+      "x": "latent pre-invitation physiological state and learned policy",
+      "u": "voluntary low intensity operator",
+      "v": "external feedback",
+      "w": "disturbance, context, expectancy, measurement reactivity",
+      "theta": "person and context parameters",
+      "observation": "y=H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "E": "binary error between frozen proxy and pre-invitation target",
+      "Z": "random verification invitation, 0 ordinary or 1 additional low-burden option",
+      "Rz": "potential resolved verification status",
+      "rz": "P(Rz=1)",
+      "qz": "P(Rz=1,E=1)",
+      "eta_z": "independent bound on unconditional reference mislabel mass within assigned arm"
+    },
+    "assumptions": [
+      "random independent assignment Z before invitation",
+      "E fixed across Z, no interference or reactivity for identification; reference perfect or separately bounded",
+      "all assignments retained, unresolved not discarded",
+      "monotonic R1>=R0 only for principal stratum contrast"
+    ],
+    "derivation": [
+      "For each z, p=qz+P(E=1,Rz=0) lies in [qz,qz+1-rz]. Intersection sharp: conditional on E, couple R0 and R1 with arbitrary dependence and specified marginals.",
+      "With monotonic response, q1-q0=P(E=1,R0=0,R1=1), r1-r0=P(R0=0,R1=1); induced error ratio identified if denominator positive. Never response error free in [0,1].",
+      "If observed joint error mass qtilde differs by at most eta_z, p in [max(0,max_z(qtilde_z-eta_z)),min(1,min_z(qtilde_z+eta_z+1-rz))]. Induced numerator bounded by observed difference +/- eta0+eta1 intersect [0,r1-r0].",
+      "Finite sample: independent group bounded indicators R and R*E; preallocate simultaneous Hoeffding alpha/4 to four two-sided intervals (radius sqrt(log(8/alpha)/(2*n_z))); combine outer extrema, reject ratio if denominator lower bound<=0, expand eta separately."
+    ],
+    "falsification": [
+      "q1-q0 outside [0,r1-r0] beyond sampling/reference uncertainty rejects monotone invariant model",
+      "randomize invitation before/after frozen archived target where valid, compare independently recorded target shift; no retrospective measurement treated as truth",
+      "held-out calibration and independent replication; no valid anchor -> abstain"
+    ],
+    "negative": "Higher resolution does not guarantee unbiased verification. Even perfect known responder accuracy cannot identify never-responders; randomized invitation cannot repair a target changed by the invitation."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.88-VERIFICATION-INVITATION",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "log all invitations, unresolved and adverse events separately; freeze target before optional prompt where possible",
+      "SELECTOR": "choose lowest cost method meeting prespecified width and safety constraints, abstain otherwise",
+      "OPERATOR": "natural breathing, non-intensifying matched-duration options only",
+      "LEARNER": "held-out invitation strata and independent error/transport certification, no responder-only training validation",
+      "GUARD": "unresolved not success, no mandatory escalation of effort; adverse event stop and independent oversight"
+    },
+    "experiment": {
+      "design": "2x2 randomized parallel factorial SCAN inclusion vs duration-matched neutral attention control, ordinary vs optional low-burden verification invitation; independent blinded assessment using same predeclared target/time; keep all assigned IDs",
+      "primary": "attention return task, separately measured from self-report",
+      "secondary": [
+        "attention accuracy",
+        "return from mind wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive discrimination with calibrated external reference",
+        "positive affect",
+        "cognitive load/time",
+        "adverse events",
+        "daily transfer",
+        "delayed no-feedback retention"
+      ],
+      "controls": [
+        "matched expectancy and time",
+        "measure common arousal and baseline context, no postassignment adjustment of total effect",
+        "measurement mode bias and missingness sensitivity",
+        "independent replication with frozen analysis"
+      ],
+      "operator_removal": "not approved",
+      "n": null
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "invitation",
+        "type": "randomized_policy"
+      },
+      {
+        "id": "resolved",
+        "type": "observation_status"
+      },
+      {
+        "id": "preerror",
+        "type": "latent_binary"
+      },
+      {
+        "id": "reported_error",
+        "type": "observed_joint_mass"
+      },
+      {
+        "id": "reactivity",
+        "type": "nuisance"
+      },
+      {
+        "id": "unresolved",
+        "type": "observation_status"
+      },
+      {
+        "id": "certificate_width",
+        "type": "statistical_bound"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      }
+    ],
+    "edges": [
+      {
+        "from": "invitation",
+        "to": "resolved",
+        "sign": "+",
+        "status": "hypothesis",
+        "condition": "monotone optional access; test, not assumed true",
+        "evidence": [
+          "25706185"
+        ]
+      },
+      {
+        "from": "preerror",
+        "to": "resolved",
+        "sign": "unknown",
+        "status": "plausible selection",
+        "condition": "health/survey transfer unverified",
+        "evidence": [
+          "17984128",
+          "24491792"
+        ]
+      },
+      {
+        "from": "invitation",
+        "to": "reactivity",
+        "sign": "unknown",
+        "status": "hypothesis",
+        "condition": "mode and delay",
+        "evidence": [
+          "25706185"
+        ]
+      },
+      {
+        "from": "reactivity",
+        "to": "reported_error",
+        "sign": "unknown",
+        "status": "hypothesis",
+        "condition": "state shift or reference error",
+        "evidence": []
+      },
+      {
+        "from": "unresolved",
+        "to": "certificate_width",
+        "sign": "+",
+        "status": "analytic",
+        "condition": "single arm fixed E, eta=0",
+        "evidence": []
+      },
+      {
+        "from": "resolved",
+        "to": "cost",
+        "sign": "unknown",
+        "status": "hypothesis",
+        "condition": "measure actual time and burden",
+        "evidence": []
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "kind": "exhaustive synthetic integer table enumeration",
+    "code": "function runTest(){\n const N=8,groups=new Map(),mg=new Map();let tables=0,mono=0,viol=0,monoViol=0,sharp=0,monoSharp=0;\n const types=[];for(let e=0;e<2;e++)for(let a=0;a<2;a++)for(let b=0;b<2;b++)types.push([e,a,b]);\n function rec(i,left,c){if(i<7){for(let k=0;k<=left;k++)rec(i+1,left-k,[...c,k]);return}c=[...c,left];let p=0,r0=0,r1=0,q0=0,q1=0,def=0,ind=0;for(let j=0;j<8;j++){const [e,a,b]=types[j],k=c[j];p+=e*k;r0+=a*k;r1+=b*k;q0+=e*a*k;q1+=e*b*k;if(a>b)def+=k;if(b>a)ind+=e*k}\n tables++;const L=Math.max(q0,q1),U=Math.min(q0+N-r0,q1+N-r1);if(p<L||p>U)viol++;const key=[r0,r1,q0,q1].join(\",\");const g=groups.get(key)||[N,0];g[0]=Math.min(g[0],p);g[1]=Math.max(g[1],p);groups.set(key,g);\n if(def===0){mono++;if(ind!==q1-q0||r1<r0||q1-q0<0||q1-q0>r1-r0)monoViol++;const g=mg.get(key)||[N,0];g[0]=Math.min(g[0],p);g[1]=Math.max(g[1],p);mg.set(key,g)}}\n rec(0,N,[]);for(const [k,g] of groups){const [a,b,c,d]=k.split(\",\").map(Number);if(g[0]!==Math.max(c,d)||g[1]!==Math.min(c+N-a,d+N-b))sharp++}for(const [k,g] of mg){const [a,b,c,d]=k.split(\",\").map(Number);if(g[0]!==d||g[1]!==d+N-b)monoSharp++}\n function interval(r,q,eta){return [Math.max(0,q-eta),Math.min(1,q+eta+1-r)]}\n const scenarios=[{r:.5,q:.025,eta:0},{r:.8,q:.085,eta:0},{r:.8,q:.085,eta:.01},{r:.9,q:.10,eta:.01},{r:1,q:.11,eta:.01}].map(a=>({...a,bound:interval(a.r,a.q,a.eta),width:interval(a.r,a.q,a.eta)[1]-interval(a.r,a.q,a.eta)[0]}));\n const economics=[1,2,3,4,8].map(H=>({H,direct:30*H,hybrid:24+18*H,net:30*H-(24+18*H)}));\n return {N,tables,groups:groups.size,viol,sharp,mono,monoGroups:mg.size,monoViol,monoSharp,scenarios,always_error:.025/.5,induced_error:(.085-.025)/(.8-.5),induced_error_eta01:[(.06-.02)/.3,(.06+.02)/.3],economics};\n}",
+    "output": {
+      "N": 8,
+      "tables": 6435,
+      "groups": 1365,
+      "viol": 0,
+      "sharp": 0,
+      "mono": 1287,
+      "monoGroups": 495,
+      "monoViol": 0,
+      "monoSharp": 0,
+      "scenarios": [
+        {
+          "r": 0.5,
+          "q": 0.025,
+          "eta": 0,
+          "bound": [
+            0.025,
+            0.5249999999999999
+          ],
+          "width": 0.4999999999999999
+        },
+        {
+          "r": 0.8,
+          "q": 0.085,
+          "eta": 0,
+          "bound": [
+            0.085,
+            0.2849999999999999
+          ],
+          "width": 0.1999999999999999
+        },
+        {
+          "r": 0.8,
+          "q": 0.085,
+          "eta": 0.01,
+          "bound": [
+            0.07500000000000001,
+            0.29499999999999993
+          ],
+          "width": 0.21999999999999992
+        },
+        {
+          "r": 0.9,
+          "q": 0.1,
+          "eta": 0.01,
+          "bound": [
+            0.09000000000000001,
+            0.21000000000000008
+          ],
+          "width": 0.12000000000000006
+        },
+        {
+          "r": 1,
+          "q": 0.11,
+          "eta": 0.01,
+          "bound": [
+            0.1,
+            0.1200000000000001
+          ],
+          "width": 0.0200000000000001
+        }
+      ],
+      "always_error": 0.05,
+      "induced_error": 0.19999999999999998,
+      "induced_error_eta01": [
+        0.13333333333333333,
+        0.26666666666666666
+      ],
+      "economics": [
+        {
+          "H": 1,
+          "direct": 30,
+          "hybrid": 42,
+          "net": -12
+        },
+        {
+          "H": 2,
+          "direct": 60,
+          "hybrid": 60,
+          "net": 0
+        },
+        {
+          "H": 3,
+          "direct": 90,
+          "hybrid": 78,
+          "net": 12
+        },
+        {
+          "H": 4,
+          "direct": 120,
+          "hybrid": 96,
+          "net": 24
+        },
+        {
+          "H": 8,
+          "direct": 240,
+          "hybrid": 168,
+          "net": 72
+        }
+      ]
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Random invitation audit separates error in always vs induced responders under assumptions and keeps never responders unresolved; measure all assigned outcomes",
+    "ATARAXIA_to_BKM": "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?"
+  },
+  "APOLLO_69": {
+    "objective": "minimize acquisition + maintenance + audit + reference + safety costs among eligible policies; no tradeoff against safety",
+    "example": "width<=0.20 methodological threshold, r=.8 fails with eta=.01, r=.9 passes; direct cost 30/period, enhanced 18 including assumed 2 maintenance, acquisition 24; equal H=2, strict saving H>=3. Independent safety and certification not fully priced.",
+    "output": [
+      {
+        "H": 1,
+        "direct": 30,
+        "hybrid": 42,
+        "net": -12
+      },
+      {
+        "H": 2,
+        "direct": 60,
+        "hybrid": 60,
+        "net": 0
+      },
+      {
+        "H": 3,
+        "direct": 90,
+        "hybrid": 78,
+        "net": 12
+      },
+      {
+        "H": 4,
+        "direct": 120,
+        "hybrid": 96,
+        "net": 24
+      },
+      {
+        "H": 8,
+        "direct": 240,
+        "hybrid": 168,
+        "net": 72
+      }
+    ],
+    "minimum": "two randomized invitation arms only if induced stratum question needed; one representative valid audit sufficient for population bound; do not add arms solely to increase response"
+  },
+  "negative_null": [
+    "No verified new biological controllability, selectivity, bidirectionality, feedback-free retention or clinical benefit",
+    "Never responder error not identified",
+    "Reference reactivity unresolved"
+  ],
+  "red_team": [
+    "Randomization gives population marginal expectations, not exact finite-sample values; rates must have simultaneous confidence regions on independent participant blocks.",
+    "R0<=R1 is an unverified individual monotonicity assumption, not established by aggregate response; negative differences can falsify but positive differences cannot establish it.",
+    "E must refer to same fixed pre-invitation mismatch under both invitations; mode, delay, attention and reference reactivity can break this. eta is an independently justified unconditional joint error mass within assigned arm, not estimated from agreement.",
+    "Never-responders remain unidentifiable even under monotonicity; absence of harm or dropout is not successful regulation.",
+    "All numerical examples synthetic; direct/alternative costs hypothetical, independent biological validation, mandatory safety and future transport costs not fully priced; no physiological control or clinical efficacy established.",
+    "Source abstracts only; participant overlap with historical evidence not verified; separate publications not proof of independent cohorts."
+  ],
+  "next_frontier": "Ξ-INVITATION-REACTIVITY-BOUND",
+  "open_questions": [
+    "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?",
+    "How to independently bound eta and transport to target missing stratum without conditioning on successful verification?",
+    "How to optimize invitation cost under individual nonmonotonicity and sparse strata?"
+  ],
+  "safety": "Literature/math/synthetic simulation only; no human experimentation. Low intensity natural breathing only in proposed supervised design; stop with discomfort/adverse events, seek specialist as needed; not clinical care."
+}
