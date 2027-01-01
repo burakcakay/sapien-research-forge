@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-232",
-  "last_path": "BKM/runs/20270101T131100Z-BKM-232.json",
-  "last_commit": "d36089701791b221e68d146a39ac827650173254",
+  "last_run": "BKM-233",
+  "last_path": "BKM/runs/20270101T141100Z-BKM-233.json",
+  "last_commit": "0be41c2f2b9d7e577a3bea16ae117f03ac162f0f",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1091,9 +1091,14 @@
     "10.1111/psyp.13055",
     "10.1016/j.biopsycho.2018.01.012",
     "10.1111/psyp.13479",
-    "10.1038/s41598-025-22661-4"
+    "10.1038/s41598-025-22661-4",
+    "10.1093/eurpub/ckm103",
+    "10.1111/jphd.12090",
+    "10.1016/j.jclinepi.2013.10.017",
+    "10.1177/0163278707300632",
+    "10.1080/14034940600996563"
   ],
-  "next_frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+  "next_frontier": "Ξ-INVITATION-REACTIVITY-BOUND",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1429,7 +1434,11 @@
     "Can independent first-contact representative positive-case enrichment and known sampling fractions reduce screening costs while preserving history-specific conditional miss certificates, with separate reference-reactivity and missingness bounds, and can the residual transport bound itself be economically certified?",
     "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?",
     "Can an independently justified upper bound on absolute first-contact anchor error be obtained from physically distinct low-reactivity measurements and external calibration, without treating correlated agreement or randomization as truth, and can its cost be amortized across strata and operators?",
-    "BKM-231: independently certify human bridge, context metric and margin transport; no bench-only physiological guarantee."
+    "BKM-231: independently certify human bridge, context metric and margin transport; no bench-only physiological guarantee.",
+    "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?",
+    "Randomization gives population marginal expectations, not exact finite-sample values; rates must have simultaneous confidence regions on independent participant blocks.",
+    "R0<=R1 is an unverified individual monotonicity assumption, not established by aggregate response; negative differences can falsify but positive differences cannot establish it.",
+    "E must refer to same fixed pre-invitation mismatch under both invitations; mode, delay, attention and reference reactivity can break this. eta is an independently justified unconditional joint error mass within assigned arm, not estimated from agreement."
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2479,10 +2488,22 @@
     "29337347",
     "29378285",
     "31573689",
-    "41198766"
+    "41198766",
+    "17984128",
+    "25706185",
+    "24491792",
+    "17476029",
+    "17454926",
+    "33663652"
   ],
-  "next_question": "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
-  "last_delta": "Joint finite coupling/bridge exception DP; separate true-positive miss from unresolved abstention; 2352 exact comparisons zero mismatch; transfer feasibility not proven.",
+  "next_question": "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?",
+  "last_delta": {
+    "run": "BKM-233",
+    "new_dois": 5,
+    "new_pmids": 6,
+    "math": "partial identification under randomized invitation",
+    "next_frontier": "Ξ-INVITATION-REACTIVITY-BOUND"
+  },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2578,7 +2599,8 @@
       "question": "Can a low-cost independently calibrated pre-contact margin distribution be transported across operators and contexts with simultaneous uncertainty, while separating abstention cost from hidden rare-state miss rates and bounding measurement-induced state changes?",
       "status": "open"
     },
-    "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?"
+    "Can paired but independently randomized first-probe cohorts identify simultaneous transport and bridge tail budgets across operator/context/history, including informative dropout, at a cost that preserves net amortization, without confusing abstention with detection?",
+    "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7061,8 +7083,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T131100Z",
-  "ataraxia_candidate": "v0.87-MARGIN-TRANSPORT",
+  "last_slot": "20270101T141100Z",
+  "ataraxia_candidate": "v0.88-VERIFICATION-INVITATION",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7125,8 +7147,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-MARGIN-TRANSPORT",
-  "frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+  "previous_frontier": "Ξ-JOINT-TRANSPORT-CERTIFICATION",
+  "frontier": "Ξ-INVITATION-REACTIVITY-BOUND",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -8993,6 +9015,118 @@
       "If minP=0, conditional ratio may be undefined; reject certification. Abstention is unresolved, not successful detection. Separate maxima conservative for additive costs.",
       "Costs and methodological thresholds arbitrary; fallback assumed valid, independent safety cost illustrated but not measured, source cohort acquisition/bridge proof costs not fully priced. No clinical safety threshold.",
       "Schulz/Wittkamp share authors; historical cohort independence unknown. Meta-analysis overlap not new primary studies. Abstract evidence only. No causal biological controllability, bidirectionality, feedback-free retention or clinical superiority established."
+    ]
+  },
+  "bkm233_open_question": {
+    "question": "Can a randomized verification invitation be shown not to alter the pre-contact target error, or can an independently bounded invitation-specific state shift preserve partial identification of induced and never-responding groups at acceptable total cost?",
+    "output": {
+      "N": 8,
+      "tables": 6435,
+      "groups": 1365,
+      "viol": 0,
+      "sharp": 0,
+      "mono": 1287,
+      "monoGroups": 495,
+      "monoViol": 0,
+      "monoSharp": 0,
+      "scenarios": [
+        {
+          "r": 0.5,
+          "q": 0.025,
+          "eta": 0,
+          "bound": [
+            0.025,
+            0.5249999999999999
+          ],
+          "width": 0.4999999999999999
+        },
+        {
+          "r": 0.8,
+          "q": 0.085,
+          "eta": 0,
+          "bound": [
+            0.085,
+            0.2849999999999999
+          ],
+          "width": 0.1999999999999999
+        },
+        {
+          "r": 0.8,
+          "q": 0.085,
+          "eta": 0.01,
+          "bound": [
+            0.07500000000000001,
+            0.29499999999999993
+          ],
+          "width": 0.21999999999999992
+        },
+        {
+          "r": 0.9,
+          "q": 0.1,
+          "eta": 0.01,
+          "bound": [
+            0.09000000000000001,
+            0.21000000000000008
+          ],
+          "width": 0.12000000000000006
+        },
+        {
+          "r": 1,
+          "q": 0.11,
+          "eta": 0.01,
+          "bound": [
+            0.1,
+            0.1200000000000001
+          ],
+          "width": 0.0200000000000001
+        }
+      ],
+      "always_error": 0.05,
+      "induced_error": 0.19999999999999998,
+      "induced_error_eta01": [
+        0.13333333333333333,
+        0.26666666666666666
+      ],
+      "economics": [
+        {
+          "H": 1,
+          "direct": 30,
+          "hybrid": 42,
+          "net": -12
+        },
+        {
+          "H": 2,
+          "direct": 60,
+          "hybrid": 60,
+          "net": 0
+        },
+        {
+          "H": 3,
+          "direct": 90,
+          "hybrid": 78,
+          "net": 12
+        },
+        {
+          "H": 4,
+          "direct": 120,
+          "hybrid": 96,
+          "net": 24
+        },
+        {
+          "H": 8,
+          "direct": 240,
+          "hybrid": 168,
+          "net": 72
+        }
+      ]
+    },
+    "limits": [
+      "Randomization gives population marginal expectations, not exact finite-sample values; rates must have simultaneous confidence regions on independent participant blocks.",
+      "R0<=R1 is an unverified individual monotonicity assumption, not established by aggregate response; negative differences can falsify but positive differences cannot establish it.",
+      "E must refer to same fixed pre-invitation mismatch under both invitations; mode, delay, attention and reference reactivity can break this. eta is an independently justified unconditional joint error mass within assigned arm, not estimated from agreement.",
+      "Never-responders remain unidentifiable even under monotonicity; absence of harm or dropout is not successful regulation.",
+      "All numerical examples synthetic; direct/alternative costs hypothetical, independent biological validation, mandatory safety and future transport costs not fully priced; no physiological control or clinical efficacy established.",
+      "Source abstracts only; participant overlap with historical evidence not verified; separate publications not proof of independent cohorts."
     ]
   }
 }
