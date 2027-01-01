@@ -1,0 +1,611 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-238",
+  "slot_utc": "20270101T191100Z",
+  "status": "research_draft_not_peer_reviewed",
+  "previous": {
+    "id": "BKM-237",
+    "path": "BKM/runs/20270101T181100Z-BKM-237.json",
+    "commit": "8678536689472a6bb97af5c67d640d72b3ee2a57",
+    "frontier": "Ξ-SENTINEL-REENTRY-CERTIFICATE"
+  },
+  "source_ledger": [
+    {
+      "author": "Van Oost et al.",
+      "date": "2025-10-13",
+      "doi": "10.3390/s25206319",
+      "pmid": "41157371",
+      "n": 24,
+      "kind": "controlled_human_device_validation",
+      "control": "12-lead ECG, 20 min laboratory protocol; 23 participants had usable ECG",
+      "measurement": "HR median MAPE %, repeated-measures CCC",
+      "effect": "Chest device MAPE <3.9%, CCC >.95; wrist devices worsened during transitions",
+      "uncertainty": "Participant-level medians and IQR reported; exact transition estimates not extracted",
+      "confounder": "Young students; pairwise deletion, unequal sampling rates, simultaneous devices; participant table and text denominators differ (25 vs 24)",
+      "access": "methods/results excerpts",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41157371/"
+    },
+    {
+      "author": "Casanova-Lizón et al.",
+      "date": "2026-10-15",
+      "doi": "10.3390/s26206549",
+      "pmid": "42944412",
+      "n": 23,
+      "kind": "controlled_human_device_validation",
+      "control": "Simultaneous Biopac ECG, supine and seated",
+      "measurement": "HR association and RMSSD relative agreement",
+      "effect": "HR r>=.94; PRV within-session reliability good to excellent but individual relative agreement ranges -43% to +52% supine and -41% to +118% seated",
+      "uncertainty": "Back-transformed limits of agreement reported in abstract",
+      "confounder": "Short controlled recordings; repeatability not absolute validity",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42944412/"
+    },
+    {
+      "author": "Han et al.",
+      "date": "2026-05-12",
+      "doi": "10.1088/1361-6579/ae66c7",
+      "pmid": "42055071",
+      "n": 914,
+      "kind": "observational_human_secondary_analysis",
+      "control": "Four resting sessions across two days; no independent ECG truth stated in abstract",
+      "measurement": "ICC for 86 PRV metrics",
+      "effect": "62/86 metrics ICC>=.75; within-day more stable; multiple metrics ICC>=.90",
+      "uncertainty": null,
+      "confounder": "Relative reliability, not absolute accuracy; 914 young adults, additional lifespan cohorts not counted",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42055071/"
+    },
+    {
+      "author": "Hayano and Yuda",
+      "date": "2021-09-21",
+      "doi": "10.1111/anec.12897",
+      "pmid": "34546637",
+      "n": 107,
+      "kind": "observational_human_longitudinal",
+      "control": "Seven days of continuous ECG, seven 24-hour segments",
+      "measurement": "Within-week CV %, relative sensitivity",
+      "effect": "CV 2.9-26%; seven-day monitoring 2.3-6.5 fold sensitivity for persistent plus transient abnormalities versus 24 h",
+      "uncertainty": null,
+      "confounder": "Clinical outpatients; within-person correlated days; not sensor drift alone; industry funding",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34546637/"
+    },
+    {
+      "author": "Schumann et al.",
+      "date": "2025-01-03",
+      "doi": "10.1038/s41597-024-04303-y",
+      "pmid": "39754019",
+      "n": 50,
+      "kind": "human_test_retest_dataset",
+      "control": "ECG and respiration at rest twice one week apart",
+      "measurement": "HR and RMSSD CV %, ICC, agreement limits",
+      "effect": "HR CV 5.8%, ICC .81; RMSSD CV 29.6%, ICC .75; RMSSD limits -42.6 to 37.2 ms",
+      "uncertainty": "ICC HR .71-.88; RMSSD .63-.84",
+      "confounder": "Two time points only, one premature-beat outlier; not a uniform future drift limit",
+      "access": "methods/results excerpts",
+      "dataset": "https://doi.org/10.6084/m9.figshare.26359453.v1",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39754019/"
+    },
+    {
+      "author": "Xu et al.",
+      "date": "2026-08-17",
+      "doi": "10.3390/s26165192",
+      "pmid": "42655500",
+      "n": null,
+      "kind": "systematic_review_meta_analysis",
+      "control": "PPG PRV vs ECG HRV; 43 qualitative, 10 unique quantitative studies",
+      "measurement": "Absolute standardized error",
+      "effect": "RMSSD .188; SDNN .134",
+      "uncertainty": "95% CI .066-.309 and .014-.255 respectively",
+      "confounder": "Mainly resting conditions; no interchangeability claim; review overlap",
+      "access": "abstract and methods excerpts",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42655500/"
+    }
+  ],
+  "source_summary": {
+    "new": 6,
+    "duplicates": [
+      {
+        "doi": "10.3758/s13428-026-03097-8",
+        "pmid": "42463554"
+      }
+    ],
+    "primary_independent_cohorts_verified": null,
+    "counterevidence": [
+      {
+        "doi": "10.3758/s13428-026-03097-8",
+        "pmid": "42463554",
+        "effect": "BVP CCC near 1; phasic EDA CCC .85-.99; accelerometer Y-axis CCC .19; tonic EDA and temperature amplitude biases"
+      },
+      {
+        "doi": "10.3390/s26206549",
+        "pmid": "42944412",
+        "effect": "HR r>=.94; PRV within-session reliability good to excellent but individual relative agreement ranges -43% to +52% supine and -41% to +118% seated"
+      },
+      {
+        "doi": "10.1088/1361-6579/ae66c7",
+        "pmid": "42055071",
+        "effect": "62/86 metrics ICC>=.75; within-day more stable; multiple metrics ICC>=.90"
+      }
+    ],
+    "dataset_access": "Schumann Figshare DOI reported in publisher; raw files not acquired"
+  },
+  "BKM": {
+    "name": "Ξ-SENTINEL-RATIO-REENTRY",
+    "claim_type": "mathematical_derivation_known_inequalities_new_application",
+    "dynamics": {
+      "x": "latent physiological and learned policy state, contextual population distribution",
+      "u": "voluntary task assignment/effort",
+      "v": "external feedback and reference audit",
+      "w": "disturbance, context and measurement reactivity",
+      "equations": [
+        "dx/dt=F(x,u,v,w;theta)",
+        "y=H(x)+epsilon"
+      ],
+      "a": "P(E=1,G=1)",
+      "b": "P(G=1)",
+      "p": "a/b if b>0"
+    },
+    "assumptions": [
+      "0<=a<=b<=1",
+      "At sentinel time s, valid simultaneous U_a and L_b including independently bounded reference error",
+      "For future lag h, a(s+h)<=a(s)+L_a*h, b(s+h)>=b(s)-L_bdrift*h, independently validated, no context reset",
+      "Predeclared subgroup and participant-level sampling; prospective audit schedule"
+    ],
+    "derivation": [
+      "One-sided Hoeffding radius sqrt(log(1/alpha_i)/(2*n)) with reference allowance; joint failure bounded by union bound over all audits, endpoints and strata.",
+      "A=min(1,U_a+L_a*h); B=max(0,L_b-L_bdrift*h). If B>0 then p<=min(1,A/B). If B=0 no ratio certificate.",
+      "For theta<1 and floor b_min>0, valid reentry only if U_a+(L_a+theta*L_bdrift)*h<=theta*L_b and L_b-L_bdrift*h>=b_min. Earliest expiration set by either margin. Zero drift handled directly. Multiple simultaneously valid prior bounds intersect: min upper numerator, max lower denominator; never use future audits for prior decisions.",
+      "Sharp conditional bound on rectangular relaxed endpoint set when U_a<=L_b and B>0: choose endpoint a=min(A,B), b=B, reachable by interpolation under symmetric Lipschitz bounds where appropriate; grid test checks."
+    ],
+    "falsification": [
+      "A held-out audit violates claimed upper numerator or lower denominator envelope more than allocated probability; reject.",
+      "Unobserved subgroup membership or unbounded audit reactivity: reject rather than call stable."
+    ],
+    "control_status": {
+      "causal_control": "not tested",
+      "selectivity": "not tested",
+      "bidirectionality": "not tested",
+      "retention": "not tested",
+      "generalization": "conditional only"
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.93-SENTINEL-RATIO-REENTRY",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduce engagement with thoughts",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical claim",
+      "SILENT": "awareness without suppression",
+      "TRANSFER": "everyday transfer"
+    },
+    "architecture": {
+      "OBSERVER": "records audit age, subgroup and reference status",
+      "SELECTOR": "select route only before certificate expiration",
+      "OPERATOR": "unchanged seven operators",
+      "LEARNER": "fresh randomized audits, separate denominators",
+      "GUARD": "suspend when denominator lower bound collapses, drift certificate absent, context shifts or adverse events occur"
+    },
+    "experiment": {
+      "design": "Preregistered active control factorial SCAN vs neutral attention and sentinel audit schedule (dense vs sparse, same reference adjudication held out), random participant blocks, matched time and expectancy. Independently randomize audit invitations before labels; blinded adjudication; reference in all arms at delayed no-feedback test. Compare allocation and schedule with full audit; validate prospectively in separate cohort/site.",
+      "outcomes": [
+        "attention task accuracy",
+        "return latency after mind wandering",
+        "acceptance scale",
+        "emotion regulation",
+        "independent interoceptive discrimination",
+        "positive affect",
+        "cognitive load/time",
+        "adverse events",
+        "delayed feedback-free daily-life transfer"
+      ],
+      "controls": [
+        "expectancy",
+        "common arousal and natural respiration",
+        "measurement reactivity",
+        "missingness ITT",
+        "operator order and duration held fixed",
+        "independent replication"
+      ],
+      "ablation": "No removal approved. Test interaction of SCAN and audit schedule before dose/order change.",
+      "stop": "Stop discomfort or adverse event; clinical supervision when appropriate. Not treatment."
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "audit",
+        "type": "measurement"
+      },
+      {
+        "id": "a",
+        "type": "joint_error_mass"
+      },
+      {
+        "id": "b",
+        "type": "membership_mass"
+      },
+      {
+        "id": "p",
+        "type": "conditional_error"
+      },
+      {
+        "id": "drift",
+        "type": "unverified_structural_bound"
+      },
+      {
+        "id": "reuse",
+        "type": "conditional_decision"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      }
+    ],
+    "edges": [
+      {
+        "from": "a",
+        "to": "p",
+        "sign": "+",
+        "evidence": "algebra",
+        "conditions": "b>0 fixed"
+      },
+      {
+        "from": "b",
+        "to": "p",
+        "sign": "-",
+        "evidence": "algebra",
+        "conditions": "a fixed, b>0"
+      },
+      {
+        "from": "drift",
+        "to": "reuse",
+        "sign": "-",
+        "evidence": "derived envelope",
+        "conditions": "certified bounds, fixed threshold"
+      },
+      {
+        "from": "audit",
+        "to": "reuse",
+        "sign": "+",
+        "evidence": "conditional inference",
+        "conditions": "valid reference and fresh random sample"
+      },
+      {
+        "from": "audit",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "cost model",
+        "conditions": "positive per-audit cost"
+      },
+      {
+        "from": "reuse",
+        "to": "cost",
+        "sign": "-",
+        "evidence": "hypothesis",
+        "conditions": "avoided direct cost exceeds audit/maintenance"
+      }
+    ],
+    "empirical_links": [
+      {
+        "doi": "10.3758/s13428-026-03097-8",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "Concurrent E4 and EmbracePlus up to 48 h; not independent physiological gold standard",
+        "evidence": "BVP CCC near 1; phasic EDA CCC .85-.99; accelerometer Y-axis CCC .19; tonic EDA and temperature amplitude biases"
+      },
+      {
+        "doi": "10.3390/s25206319",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "12-lead ECG, 20 min laboratory protocol; 23 participants had usable ECG",
+        "evidence": "Chest device MAPE <3.9%, CCC >.95; wrist devices worsened during transitions"
+      },
+      {
+        "doi": "10.3390/s26206549",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "Simultaneous Biopac ECG, supine and seated",
+        "evidence": "HR r>=.94; PRV within-session reliability good to excellent but individual relative agreement ranges -43% to +52% supine and -41% to +118% seated"
+      },
+      {
+        "doi": "10.1088/1361-6579/ae66c7",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "Four resting sessions across two days; no independent ECG truth stated in abstract",
+        "evidence": "62/86 metrics ICC>=.75; within-day more stable; multiple metrics ICC>=.90"
+      },
+      {
+        "doi": "10.1111/anec.12897",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "Seven days of continuous ECG, seven 24-hour segments",
+        "evidence": "CV 2.9-26%; seven-day monitoring 2.3-6.5 fold sensitivity for persistent plus transient abnormalities versus 24 h"
+      },
+      {
+        "doi": "10.1038/s41597-024-04303-y",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "ECG and respiration at rest twice one week apart",
+        "evidence": "HR CV 5.8%, ICC .81; RMSSD CV 29.6%, ICC .75; RMSSD limits -42.6 to 37.2 ms"
+      },
+      {
+        "doi": "10.3390/s26165192",
+        "from": "context/time/device",
+        "to": "measurement_reliability",
+        "sign": "mixed",
+        "conditions": "PPG PRV vs ECG HRV; 43 qualitative, 10 unique quantitative studies",
+        "evidence": "RMSSD .188; SDNN .134"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "status": "executed",
+    "code": "function execute(){\n  let checks=0,viol=0,sharp=0,unsafe=0; const N=12;\n  // Integer units: a=error-and-membership mass, b=membership mass.\n  for(let U=0;U<=N;U++)for(let L=Math.max(1,U);L<=N;L++)for(let da=0;da<=3;da++)for(let db=0;db<=3;db++)for(let h=0;h<=3;h++){\n    if(L-db*h<=0)continue;\n    const A=Math.min(N,U+da*h),B=L-db*h;\n    const un=Math.min(A,B),ud=B;\n    let mn=0,md=1;\n    for(let a0=0;a0<=U;a0++)for(let b0=L;b0<=N;b0++)for(let a=Math.max(0,a0-da*h);a<=Math.min(N,a0+da*h);a++)for(let b=Math.max(1,b0-db*h,a);b<=Math.min(N,b0+db*h);b++){\n      if(a*md>mn*b){mn=a;md=b}\n    }\n    checks++;if(mn*ud>un*md)viol++;if(mn*ud===un*md)sharp++;\n    // threshold 1/4, positive denominator.\n    if(4*A<=B&&4*mn>md)unsafe++;\n  }\n  const plans=[];\n  const H=24,theta=.12,J=24,alpha=.04/(2*J*2),eta=.002,acq=1500,direct=5000,proxy=100,mandatory=50;\n  for(const b of [.5,.2,.05])for(const drift of [.001,.003,.008]){\n    let best={n:0,g:0,cost:H*(direct+mandatory),mode:\"direct\"};\n    for(let n=500;n<=30000;n+=500){\n      const r=Math.sqrt(Math.log(1/alpha)/(2*n)),U=.04*b+r+eta,L=b-r-eta,da=drift,db=drift*2;\n      let g=0;\n      for(let h=1;h<=H;h++)if(L-db*h>=.01&&U+da*h<=theta*(L-db*h))g=h;\n      if(g===0)continue;\n      const audits=Math.ceil(H/g),cost=acq+audits*n+H*(proxy+mandatory);\n      if(cost<best.cost)best={n,g,audits,cost,mode:\"sentinel\",r,U,L};\n    }\n    plans.push({b,drift,...best,baseline:H*(direct+mandatory),saving:H*(direct+mandatory)-best.cost});\n  }\n  return {checks,viol,sharp,unsafe,plans,witness:{a0:.01,b0:.2,a1:.01,b1:.02,p0:.05,p1:.5,deltaA:0,deltaB:.18},alphaSpent:.04};\n}",
+    "output": {
+      "checks": 5152,
+      "viol": 0,
+      "sharp": 5152,
+      "unsafe": 0,
+      "plans": [
+        {
+          "b": 0.5,
+          "drift": 0.001,
+          "n": 9500,
+          "g": 12,
+          "audits": 2,
+          "cost": 24100,
+          "mode": "sentinel",
+          "r": 0.020239648447560647,
+          "U": 0.042239648447560646,
+          "L": 0.47776035155243934,
+          "baseline": 121200,
+          "saving": 97100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.003,
+          "n": 7000,
+          "g": 3,
+          "audits": 8,
+          "cost": 61100,
+          "mode": "sentinel",
+          "r": 0.02357847689303597,
+          "U": 0.04557847689303597,
+          "L": 0.474421523106964,
+          "baseline": 121200,
+          "saving": 60100
+        },
+        {
+          "b": 0.5,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.2,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.001,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.003,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        },
+        {
+          "b": 0.05,
+          "drift": 0.008,
+          "n": 0,
+          "g": 0,
+          "cost": 121200,
+          "mode": "direct",
+          "baseline": 121200,
+          "saving": 0
+        }
+      ],
+      "witness": {
+        "a0": 0.01,
+        "b0": 0.2,
+        "a1": 0.01,
+        "b1": 0.02,
+        "p0": 0.05,
+        "p1": 0.5,
+        "deltaA": 0,
+        "deltaB": 0.18
+      },
+      "alphaSpent": 0.04
+    }
+  },
+  "APOLLO_69": {
+    "objective": "Minimum conditional total cost subject to explicit eligibility and error constraints",
+    "cost": "acquisition + number of audits*n + H*(proxy+mandatory safety) versus H*(direct+mandatory safety)",
+    "cost_units": "synthetic",
+    "output": [
+      {
+        "b": 0.5,
+        "drift": 0.001,
+        "n": 9500,
+        "g": 12,
+        "audits": 2,
+        "cost": 24100,
+        "mode": "sentinel",
+        "r": 0.020239648447560647,
+        "U": 0.042239648447560646,
+        "L": 0.47776035155243934,
+        "baseline": 121200,
+        "saving": 97100
+      },
+      {
+        "b": 0.5,
+        "drift": 0.003,
+        "n": 7000,
+        "g": 3,
+        "audits": 8,
+        "cost": 61100,
+        "mode": "sentinel",
+        "r": 0.02357847689303597,
+        "U": 0.04557847689303597,
+        "L": 0.474421523106964,
+        "baseline": 121200,
+        "saving": 60100
+      },
+      {
+        "b": 0.5,
+        "drift": 0.008,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.2,
+        "drift": 0.001,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.2,
+        "drift": 0.003,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.2,
+        "drift": 0.008,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.05,
+        "drift": 0.001,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.05,
+        "drift": 0.003,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      },
+      {
+        "b": 0.05,
+        "drift": 0.008,
+        "n": 0,
+        "g": 0,
+        "cost": 121200,
+        "mode": "direct",
+        "baseline": 121200,
+        "saving": 0
+      }
+    ],
+    "minimum": "Discrete n grid 500..30000, one stratum; direct fallback retained"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Prospective expiration based on subgroup numerator AND denominator; low alarms cannot renew without reference.",
+    "ATARAXIA_to_BKM": "Audit invitation and changing operator context may alter subgroup membership; estimate separate forward drift budgets in randomized held-out blocks."
+  },
+  "negative_null": [
+    {
+      "type": "analytic_counterexample",
+      "finding": "Constant unconditional error mass .01, membership falls .20 to .02, conditional error .05 to .50; numerator-only sentinel misses tenfold deterioration."
+    },
+    {
+      "type": "empirical_negative",
+      "finding": "Casanova-Lizón PRV repeatability coexists with broad absolute ECG disagreement; Han high relative ICC does not certify future absolute error."
+    }
+  ],
+  "red_team": [
+    "Proof and finite-grid test condition on independently valid joint drift and reference bounds. No biological uniform drift rate inferred from test-retest data.",
+    "Audit population fixed and fresh independent participant blocks conditional on past; random schedule and ascertainment predeclared before labels; no optional stopping within audit. If membership missing, bound adverse or reject. Budget .04 for at most 24 audits across 2 strata and two one-sided tails, .01 reserved for independent structural/reference bounds; no certificate until these exist.",
+    "Future use only, not retrospective re-entry; after abrupt context change suspend. Repeated blocks from one participant not independent; audit invitation may change target. Population conditional error rate not individual harm.",
+    "Cost example conditional on observed proportions equal to synthetic assumed rates, one stratum only, fixed 24-period horizon, no expected pass probability or screening cost; direct method assumed valid, acquisition and common safety included as arbitrary units, real independent drift calibration cost not measured. No biological control, selectivity, bidirectionality, feedback-free retention or superiority.",
+    "Historical participant overlap unknown; abstracts/excerpts only; no raw human reanalysis."
+  ],
+  "next_frontier": "Ξ-DRIFT-BUDGET-IDENTIFIABILITY",
+  "open_questions": [
+    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?"
+  ],
+  "safety": "Literature, math, synthetic tests and supervised research design only; no risky self-experiment; natural breathing low intensity; stop distress; not treatment."
+}
