@@ -1,0 +1,460 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-229",
+  "scheduled_slot": "20270101T101100Z",
+  "parent": "BKM-228",
+  "parent_commit": "73202637cdbb2c60e19653c6a2f71b3c34162740",
+  "status": "research_draft_not_peer_reviewed",
+  "delta": "Finite-population randomized two-phase enrichment with exact stratum count bounds, adversarial missing labels and separate reference discrepancy budgets",
+  "sources": [
+    {
+      "citation": "Gaffikin et al.",
+      "date": "2008",
+      "doi": "10.1177/1740774508096139",
+      "pmid": "18827042",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/18827042/",
+      "type": "human_empirical_and_bootstrap",
+      "species": "human_relevant",
+      "n": null,
+      "control": "Phase II near-complete verification",
+      "effect": "VIA sensitivity: 0.66 unadjusted (CI .61-.70), .20 weighted (.17-.23), .77 phase II; negative sampling randomization compromised",
+      "measurement": "sensitivity fraction; CIs in effect",
+      "uncertainty": "CI in effect",
+      "confounder": "capacity constraints, nonrandom verification, different phases",
+      "access": "abstract",
+      "role": "counterevidence",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Tebeu et al.",
+      "date": "2015-03-15",
+      "doi": "10.1002/ijc.29250",
+      "pmid": "25284599",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25284599/",
+      "type": "human_primary",
+      "species": "human_relevant",
+      "n": 540,
+      "control": "HPV vs VIA and sequential policy, biopsy on positive and sampled negative",
+      "effect": "HPV sensitivity 100% (95% CI 79.6-100); sequential 33.3% (15.2-58.3); CIN2+ prevalence 5%",
+      "measurement": "percent and 95% CI",
+      "uncertainty": "CI in effect",
+      "confounder": "partial verification correction; test policy differs from audit enrichment",
+      "access": "abstract",
+      "role": "counterevidence",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Ventura et al.",
+      "date": "2013-08",
+      "doi": "10.1016/j.jamda.2013.05.006",
+      "pmid": "23773305",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/23773305/",
+      "type": "human_primary",
+      "species": "human_relevant",
+      "n": 3613,
+      "control": "DSM-IV diagnosis in two-phase population cohort",
+      "effect": "both questions incorrect: sensitivity 61.2%, specificity 97.8%, NPV 98.9%",
+      "measurement": "percent; CI not extracted",
+      "uncertainty": null,
+      "confounder": "reference selection, age and spectrum",
+      "access": "abstract",
+      "role": "empirical",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Bermejo-Pareja et al.",
+      "date": "2009-12",
+      "doi": "10.1177/0891988709335794",
+      "pmid": "19417217",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19417217/",
+      "type": "human_primary",
+      "species": "human_relevant",
+      "n": 5278,
+      "control": "three-year follow-up; screen-positive and selected screen-negative examinations",
+      "effect": "295 diagnoses among 713 positives; 13 among 843 examined negatives; 14 baseline diagnostic errors; corrected prevalence 5.8% (95% CI 5.2-6.5)",
+      "measurement": "counts and percent",
+      "uncertainty": "CI in effect",
+      "confounder": "negative selection also based on other neurological screens; follow-up progression",
+      "access": "abstract",
+      "role": "empirical",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Holtman et al.",
+      "date": "2019-10",
+      "doi": "10.1016/j.jclinepi.2019.05.018",
+      "pmid": "31150837",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31150837/",
+      "type": "review_and_expert_consensus",
+      "species": "human_relevant",
+      "n": null,
+      "control": "six low-prevalence study designs",
+      "effect": "design choice depends on index/reference burden and bias",
+      "measurement": "qualitative",
+      "uncertainty": null,
+      "confounder": "no universal optimal design",
+      "access": "abstract",
+      "role": "method",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Wu",
+      "date": "2025",
+      "doi": "10.1080/10543406.2024.2358803",
+      "pmid": "38867658",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38867658/",
+      "type": "methods_simulation",
+      "species": "human_relevant",
+      "n": null,
+      "control": "optimal vs proportional vs one-phase sampling",
+      "effect": "variance reductions for AUC differences in evaluated simulations",
+      "measurement": "numerical effects not extracted",
+      "uncertainty": null,
+      "confounder": "AUC objective differs from conditional miss; assumptions",
+      "access": "abstract",
+      "role": "method",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Rutjes et al.",
+      "date": "2005-08",
+      "doi": "10.1373/clinchem.2005.048595",
+      "pmid": "15961549",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/15961549/",
+      "type": "review",
+      "species": "human_relevant",
+      "n": null,
+      "control": "single-gate vs two-gate design",
+      "effect": "restricted cases and controls can distort accuracy via spectrum effects",
+      "measurement": "qualitative",
+      "uncertainty": null,
+      "confounder": "case mix and spectrum",
+      "access": "abstract",
+      "role": "counterevidence",
+      "historical_cohort_independence": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "citation": "Kohn",
+      "date": "2022-05",
+      "doi": "10.1016/j.jclinepi.2022.01.022",
+      "pmid": "35124189",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35124189/",
+      "type": "methods",
+      "species": "human_relevant",
+      "n": null,
+      "control": "test-result-based sampling vs unadjusted verification",
+      "effect": "random negative sampling and reweighting required",
+      "measurement": "qualitative",
+      "uncertainty": null,
+      "confounder": "known inclusion probability and valid reference required",
+      "access": "abstract",
+      "role": "method",
+      "historical_cohort_independence": null
+    }
+  ],
+  "BKM": {
+    "model": {
+      "x": "latent physiological state",
+      "u": "voluntary operator",
+      "v": "feedback",
+      "w": "disturbance",
+      "y": "H(x)+epsilon",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "S": "pre-reference binary sentinel outcome",
+      "D": "binary target event under specified first-contact policy",
+      "R": "potential reference label",
+      "N_s": "cohort stratum size",
+      "A": "count D=1,S=0",
+      "B": "count D=1,S=1",
+      "e_s": "independently bounded number of R!=D in entire stratum"
+    },
+    "derivation": {
+      "type": "analytic application of hypergeometric inversion and union bound",
+      "assumptions": "fixed finite cohort and first-contact potential reference labels; independent uniform without replacement within each pre-probe S stratum; sample sizes predetermined; no interference; sampled missing labels arbitrary; e_s valid separately",
+      "formula": "L_s=max(0,L_HG(N_s,n_s,x_s;alpha_s)-e_s); U_s=min(N_s,U_HG(N_s,n_s,x_s+m_s;alpha_s)+e_s); conditional miss <= U_0/(U_0+L_1) if positive denominator known; otherwise abstain. alpha0+alpha1=.05 for upper bound; simultaneous four endpoints require four-way alpha split or joint calculation.",
+      "proof": "true sample R count lies in [x,x+m]; monotonic one-sided HG inversion encloses its lower/upper endpoints. Expand by e_s for D. On joint event A<=U0 and B>=L1, ratio increases in A and decreases in B. No independence of sentinel error required.",
+      "transport": "If source interval [l_s,u_s] and target [l_t,u_t] are simultaneous valid conditional miss intervals, discrepancy bounded by max(u_s-l_t,u_t-l_s,0); use independent samples; near-zero positive mass forces abstention."
+    },
+    "economic": {
+      "screen_all": 100,
+      "reference_each": 2,
+      "full": 2100,
+      "certificate": 250,
+      "hybrid_cost": 1060,
+      "per_period_saving": 1040,
+      "break_even": 1,
+      "excluded": "future transport/drift, reference validation, mandatory safety costs and clinical utility"
+    },
+    "falsification": "compare independent complete first-contact reference cohorts with randomized enrichment; reject if observed stratum sampling deviates, missingness/reference discordance exceeds independently established budget, or held-out error exceeds certificate; never infer latent accuracy from agreement alone."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.84-POSITIVE-ENRICHMENT-VALIDITY",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "pre-probe strata including sentinel negative and unreadable",
+      "SELECTOR": "prespecified stratified verification budget, abstain if denominator weak",
+      "OPERATOR": "randomize full vs enriched ascertainment independently of meditation assignment",
+      "LEARNER": "independent training and validation cohorts; record known inclusion fractions and missingness",
+      "GUARD": "independent safety surveillance for all; no safety withholding or clinical decisions"
+    },
+    "design": {
+      "arms": "factorial SCAN-present vs SCAN-omitted package, and expectancy/time-matched active control as third arm; independent full vs stratified first-contact delayed research outcome assessment; all arms mandatory safety",
+      "metrics": [
+        "attention performance",
+        "return latency from mind wandering",
+        "acceptance",
+        "emotion regulation",
+        "interoceptive accuracy against independently valid task",
+        "positive affect",
+        "cognitive cost",
+        "adverse events"
+      ],
+      "controls": "randomize between participants, blind assessors, measure expectancy/common arousal, equal session time, preregister endpoints/multiplicity and noninferiority margins, independent replication; evaluate feedback-free first terminal probe and daily transfer; no claim of removal or superiority"
+    },
+    "status": "design_candidate"
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "S",
+        "type": "observation"
+      },
+      {
+        "id": "V",
+        "type": "verification_selection"
+      },
+      {
+        "id": "D",
+        "type": "latent_event"
+      },
+      {
+        "id": "R",
+        "type": "reference_label"
+      },
+      {
+        "id": "M",
+        "type": "missingness"
+      },
+      {
+        "id": "C",
+        "type": "context"
+      },
+      {
+        "id": "U",
+        "type": "conditional_bound"
+      }
+    ],
+    "edges": [
+      {
+        "from": "S",
+        "to": "V",
+        "sign": "+",
+        "condition": "intentional stratified oversampling",
+        "evidence": [
+          "10.1016/j.jclinepi.2019.05.018",
+          "10.1080/10543406.2024.2358803"
+        ]
+      },
+      {
+        "from": "V",
+        "to": "U",
+        "sign": "unknown",
+        "condition": "sampling positivity and exact inversion; negative sample size matters",
+        "evidence": [
+          "analytic derivation"
+        ]
+      },
+      {
+        "from": "M",
+        "to": "U",
+        "sign": "+",
+        "condition": "adversarial missing label count, ceteris paribus",
+        "evidence": [
+          "analytic derivation"
+        ]
+      },
+      {
+        "from": "C",
+        "to": "D",
+        "sign": "unknown",
+        "condition": "case-mix shifts",
+        "evidence": [
+          "10.1177/1740774508096139",
+          "10.1002/ijc.29250",
+          "10.1373/clinchem.2005.048595"
+        ]
+      },
+      {
+        "from": "R",
+        "to": "D",
+        "sign": "unknown",
+        "condition": "measurement is not proof of latent state; e_s externally certified",
+        "evidence": [
+          "hypothesis"
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "label": "actual JS synthetic enumeration",
+    "code": "function compute(){\nconst alpha=.025;\nconst lf=[0];for(let i=1;i<=1000;i++)lf[i]=lf[i-1]+Math.log(i);\nconst C=(N,k)=>k<0||k>N?-Infinity:lf[N]-lf[k]-lf[N-k];\nfunction pmf(N,K,n,x){return Math.exp(C(K,x)+C(N-K,n-x)-C(N,n))}\nfunction tail(N,K,n,x,upper){let p=0;for(let z=Math.max(0,n-(N-K));z<=Math.min(n,K);z++)if(upper?z>=x:z<=x)p+=pmf(N,K,n,z);return p}\nfunction interval(N,n,x,missing=0,e=0){let L=0,U=N;for(let K=0;K<=N;K++){if(tail(N,K,n,x,true)>alpha){L=K;break}}for(let K=N;K>=0;K--){if(tail(N,K,n,x+missing,false)>alpha){U=K;break}}return [Math.max(0,L-e),Math.min(N,U+e)]}\nlet checks=0,viol=0,maxFail=0,missingChecks=0,missingViol=0;\nfor(let N=2;N<=22;N++)for(let n=1;n<=N;n++){\nlet intervals=Array.from({length:n+1},(_,x)=>interval(N,n,x));\nfor(let K=0;K<=N;K++){let lo=0,hi=0;for(let x=Math.max(0,n-N+K);x<=Math.min(n,K);x++){let [L,U]=intervals[x],p=pmf(N,K,n,x);if(K<L)lo+=p;if(K>U)hi+=p;checks++;}maxFail=Math.max(maxFail,lo,hi);if(Math.max(lo,hi)>alpha+1e-9)viol++}\nif(N<=12)for(let x=0;x<=n;x++)for(let m=0;m<=n-x;m++){let [L,U]=interval(N,n,x,m,1);for(let z=x;z<=x+m;z++){let [l,u]=intervals[z];missingChecks++;if(L>Math.max(0,l-1)||U<Math.min(N,u+1))missingViol++}}\n}\nfunction scenario(n0,n1,x0,x1,m0=0,e0=0,e1=0){let a=interval(900,n0,x0,m0,e0),b=interval(100,n1,x1,0,e1);let U=a[1],L=b[0];return {n0,n1,x0,x1,m0,e0,e1,A:a,B:b,miss:U+L?U/(U+L):1,p_lower:(a[0]+b[0])/1000,cost:100+2*(n0+n1)}}\nlet scenarios=[scenario(200,80,0,40),scenario(252,28,0,14),scenario(400,80,0,40),scenario(400,80,0,40,2,1,1),scenario(900,100,2,50)];\nreturn {checks,viol,maxFail,missingChecks,missingViol,scenarios,example:{N0:900,N1:100,true_A:20,true_B:40,naive_if_no_negative_audit:0,true_miss:1/3},cost_model:{screen_all:100,reference_each:2,full:2100,certificate:250,hybrid_cost:1060,per_period_saving:1040,break_even:1,excluded:\"future transport/drift, reference validation, mandatory safety costs and clinical utility\"}}\n}",
+    "output": {
+      "checks": 14672,
+      "viol": 0,
+      "maxFail": 0.02499999999999998,
+      "missingChecks": 6171,
+      "missingViol": 0,
+      "scenarios": [
+        {
+          "n0": 200,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            14
+          ],
+          "B": [
+            45,
+            55
+          ],
+          "miss": 0.23728813559322035,
+          "p_lower": 0.045,
+          "cost": 660
+        },
+        {
+          "n0": 252,
+          "n1": 28,
+          "x0": 0,
+          "x1": 14,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            11
+          ],
+          "B": [
+            34,
+            66
+          ],
+          "miss": 0.24444444444444444,
+          "p_lower": 0.034,
+          "cost": 660
+        },
+        {
+          "n0": 400,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            0,
+            6
+          ],
+          "B": [
+            45,
+            55
+          ],
+          "miss": 0.11764705882352941,
+          "p_lower": 0.045,
+          "cost": 1060
+        },
+        {
+          "n0": 400,
+          "n1": 80,
+          "x0": 0,
+          "x1": 40,
+          "m0": 2,
+          "e0": 1,
+          "e1": 1,
+          "A": [
+            0,
+            14
+          ],
+          "B": [
+            44,
+            56
+          ],
+          "miss": 0.2413793103448276,
+          "p_lower": 0.044,
+          "cost": 1060
+        },
+        {
+          "n0": 900,
+          "n1": 100,
+          "x0": 2,
+          "x1": 50,
+          "m0": 0,
+          "e0": 0,
+          "e1": 0,
+          "A": [
+            2,
+            2
+          ],
+          "B": [
+            50,
+            50
+          ],
+          "miss": 0.038461538461538464,
+          "p_lower": 0.052,
+          "cost": 2100
+        }
+      ],
+      "example": {
+        "N0": 900,
+        "N1": 100,
+        "true_A": 20,
+        "true_B": 40,
+        "naive_if_no_negative_audit": 0,
+        "true_miss": 0.3333333333333333
+      },
+      "cost_model": {
+        "screen_all": 100,
+        "reference_each": 2,
+        "full": 2100,
+        "certificate": 250,
+        "hybrid_cost": 1060,
+        "per_period_saving": 1040,
+        "break_even": 1,
+        "excluded": "future transport/drift, reference validation, mandatory safety costs and clinical utility"
+      }
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Randomize negative-stratum research verification and report finite-cohort upper miss, not accuracy among selected positives.",
+    "ATARAXIA_to_BKM": "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
+  },
+  "red_team": [
+    "Finite cohort certificate only; future transport and positivity mass need independent evidence; S observed before randomized reference, reference policy must preserve fixed potential labels, otherwise no latent certificate.",
+    "A and B are counts of reference-positive events among sentinel negatives and positives; missing labels bounded adversarially, e_s are independently certified cohort-wide mismatch counts, not inferred from agreement.",
+    "Exact hypergeometric inversion and union bound are established methods; enumeration uses floating point, not a formal proof. Example sample outcomes chosen illustratively, not power estimates or real data.",
+    "Full reference cost excludes common screening cost if alternative does not require it; model assumes all routes need sentinel screen; additional acquisition, maintenance, safety, reference validation and drift can erase savings.",
+    "DOI/PMID uniqueness not proof of independent cohorts; sources concern diagnostics, not meditation efficacy or voluntary biological access."
+  ],
+  "negative_null": [
+    "Zero verified sentinel-negative events does not imply zero false negatives; no negative-stratum verification leaves A unconstrained.",
+    "No biological evidence of selective, bidirectional, feedback-free or generalizable control generated; no clinical superiority."
+  ],
+  "next_frontier": "Ξ-NEGATIVE-STRATUM-REFERENCE",
+  "open_questions": [
+    "Can independently randomized first-contact paired reference-policy cohorts estimate stratum-specific reference reactivity and label disagreement without assuming that agreement establishes latent truth, and can an audit/abstain policy amortize the required negative-stratum verification under shifting prevalence?"
+  ],
+  "safety": "Literature, synthetic math, supervised research design only; natural breathing, low intensity; no risky self-experiment; stop for distress; mandatory independent safety surveillance; not clinical care."
+}
