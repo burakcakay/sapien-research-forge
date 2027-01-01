@@ -1,0 +1,860 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-224",
+  "scheduled_slot": "20270101T051100Z",
+  "parent": "BKM-223",
+  "parent_commit": "9ef831174f2aba9b7a2d1c00436065a614c3846d",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "delta": "Finite-horizon drift-aware anchor audit scheduling with direct-reference fallback, sharp indistinguishability witness and conditional discounted economics",
+  "sources": [
+    {
+      "author": "Lee et al.",
+      "date": "2025-06-01",
+      "doi": "10.5646/ch.2025.31.e21",
+      "pmid": "40486128",
+      "type": "observational_human",
+      "species": "human",
+      "n": 896,
+      "control": "Two weeks; before vs after week-one recalibration, no independent continuous reference",
+      "measurement": "BP difference",
+      "unit": "mmHg",
+      "effect": "Pre/post SBP 4.64, DBP 3.66",
+      "uncertainty": "SD 4.73,3.62",
+      "confounders": [
+        "Real physiology and calibration change confounded",
+        "Samsung device-specific",
+        "Overlap with Han group not excluded"
+      ],
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40486128/",
+      "independent_historical_cohort": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.1016/j.eatbeh.2026.102115",
+      "pmid": "42470812",
+      "author": "Pimpini et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1037/adb0001179",
+      "pmid": "42606857",
+      "author": "Hatwan et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1177/10731911261444953",
+      "pmid": "42145270",
+      "author": "Langford et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1177/10731911261503855",
+      "pmid": "43075819",
+      "author": "Jones et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1016/j.concog.2026.104058",
+      "pmid": "41997084",
+      "author": "Ch et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1080/08037051.2026.2707794",
+      "pmid": "42775845",
+      "author": "Proença et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1037/pas0001177",
+      "pmid": "36174163",
+      "author": "Eisele et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1177/20552076261415923",
+      "pmid": "41602947",
+      "author": "Walzel et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1038/s41440-023-01215-z",
+      "pmid": "36781979",
+      "author": "Han et al.",
+      "reason": "canonical DOI or PMID match"
+    },
+    {
+      "doi": "10.1007/s40519-023-01556-1",
+      "pmid": "36849665",
+      "author": "Cajita et al.",
+      "reason": "canonical DOI or PMID match"
+    }
+  ],
+  "BKM": {
+    "state_model": {
+      "x": "latent endpoint and skill state, biological and contextual variables",
+      "u": "voluntary input",
+      "v": "external feedback",
+      "w": "disturbances and context",
+      "q": "measurement exposure",
+      "equations": [
+        "dx/dt=F(x,u,v,w;theta)+G(x)q(t)",
+        "y_P=H_P(x)+r_P(q,history,context)+epsilon_P",
+        "y_A=H_A(x)+r_A(q,history,context)+epsilon_A",
+        "m_P(t)=Delta(t)+b(t)+eta(t)"
+      ],
+      "target": "normalized arm contrast under matched required safety surveillance, not unmonitored state or physiological pathway"
+    },
+    "types": {
+      "t": "integer period index",
+      "Delta": "normalized latent contrast",
+      "b": "treatment-specific proxy discrepancy",
+      "rho": "independently certified nonnegative drift increments",
+      "D": "independent bounded normalized paired-arm discrepancy score of range width 1; scale must be certified",
+      "n": "number of independent score units, not individual sensor readings",
+      "R": "maximum absolute error",
+      "B": "absolute anchor bias and missingness bound",
+      "P": "proxy estimate error bound",
+      "alpha": "audit family error budget",
+      "g": "discount factor"
+    },
+    "assumptions": [
+      "Predesign H periods and independently bounded discrepancy increments |b(t)-b(t-1)|<=rho[t]; context changes included. Not inferred from sparse observations.",
+      "Each audit uses fresh independent participant clusters and prespecified normalized score D of range width 1 estimating current proxy-anchor contrast; missing data, anchor absolute bias and history mismatch covered by deterministic B.",
+      "P separately certified simultaneously; audit family error alpha conditional on B/P/drift; direct alternative independently meets R.",
+      "Audit does not reset physiology or drift; it resets correction origin; calibration cohorts distinct from retention cohorts; mandatory safety fixed.",
+      "Fixed known deterministic costs and future rho bounds; precommitted schedule; no capacity constraints or sample reuse."
+    ],
+    "derivation": [
+      "For anchor audit at a, estimate Delta(t)=m_P(t)-mean(D_a). Triangle inequality yields R_a(t)<=B+P+sqrt(log(2H/alpha)/(2n_a))+sum_{i=a+1}^t rho[i]. Hoeffding plus union bound across at most H preplanned audit times.",
+      "For block [a,b), let r=R-B-P-sum_{i=a+1}^{b-1}rho[i]. If r<=0, block infeasible; else n=ceil(log(2H/alpha)/(2r^2)) suffices. This is minimum under this conservative certificate, not minimax lower bound.",
+      "Discounted cost C(a,b)=g^a(over+c*n)+sum_{t=a}^{b-1}g^t(p+s). Direct action cost g^a(d+s) for one period. Bellman V(a)=min(C(a,b)+V(b),g^a(d+s)+V(a+1)), V(H)=0. Optimal by finite acyclic graph decomposition; known Hoeffding and dynamic programming, novel project application only.",
+      "Net conditional utility=sum g^t(benefit-maint)-acq-V(0); benefits must independently be certified and comparable. Audit cost c covers a normalized paired score and reference collection by assumption, not a measured recruitment price."
+    ],
+    "counterexample": {
+      "type": "observational_equivalence",
+      "description": "With exact audits at t=0 and t=2 but not t=1, worlds share b0=b2=0, proxy mP=[.1,.1,.1]. World A b1=0, Delta1=.1; world B b1=.2, Delta1=-.1. Identical observed audit/proxy series, opposite interim target signs. An externally valid drift bound or intervening independent anchor is indispensable. Zero observed drift between audits is not a maximum-drift certificate.",
+      "worldA": {
+        "b": [
+          0,
+          0,
+          0
+        ],
+        "Delta": [
+          0.1,
+          0.1,
+          0.1
+        ]
+      },
+      "worldB": {
+        "b": [
+          0,
+          0.2,
+          0
+        ],
+        "Delta": [
+          0.1,
+          -0.1,
+          0.1
+        ]
+      }
+    },
+    "falsification": [
+      "Pre-register randomized first-probe cohorts at independent dates/contexts; validate difference-of-differences proxy-anchor drift in held-out contexts; reject bound if a simultaneous lower confidence bound exceeds rho.",
+      "Repeat on independent sites; evaluate interval coverage and net benefit with recruitment, missingness and adverse-event costs included."
+    ]
+  },
+  "ATARAXIA": {
+    "candidate": "v0.79-DRIFT-AUDIT",
+    "status": "design_candidate",
+    "base": "ATARAXIA-12 / v0.78-ANCHOR-TRANSPORT",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "Track probe age, context and measurement history separately from latent outcome.",
+      "SELECTOR": "Choose prevalidated audit block, direct anchor or abstain on invalid bounds; no clinical device decision.",
+      "OPERATOR": "Randomized low-intensity natural-breathing full vs candidate ablation vs time/expectancy-matched active control; fixed safety surveillance; independently randomized first retention probe and measurement schedule.",
+      "LEARNER": "Fit bounds only in independent calibration cohorts, freeze before validation; stratify dropout and context, audit held-out transfer.",
+      "GUARD": "Independent adverse event veto, stop on distress, no unsafe physiological manipulation, no reduction of safety surveillance; abstain if safety/measurement certificates unavailable."
+    },
+    "endpoints": {
+      "attention": "behavioral task accuracy/RT",
+      "return_from_mind_wandering": "randomized sparse probe plus task recovery latency",
+      "acceptance": "prespecified validated self-report",
+      "emotional_regulation": "task recovery and self-report separately",
+      "interoceptive_accuracy": "validated discrimination task against independent reference, not counting alone",
+      "positive_affect": "prespecified affect rating",
+      "cognitive_cost": "time, task interference and burden",
+      "safety": "independently monitored adverse events and worsening"
+    },
+    "design": "Factorial schedule (fixed interval vs context-triggered preplanned audit) x full/ablation/active control; matched expectancy, duration, common arousal and required safety; independent blinded assessment and follow-up first-probe cohorts; record all assigned participants and missingness bounds; predeclare endpoint-specific tolerances and multiplicity budgets. No human sample size chosen without pilot.",
+    "decision": "No operator deletion or superiority certified; ablation must pass endpoint noninferiority and harm gates independently of cost.",
+    "APOLLO69": "Account for acquisition, ongoing maintenance, paired score acquisition, audit overhead, proxy and safety per period, direct reference fallback; independent external drift certification cost and replication not included in numeric illustration."
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "x",
+        "type": "latent_biology"
+      },
+      {
+        "id": "u",
+        "type": "voluntary_input"
+      },
+      {
+        "id": "q",
+        "type": "measurement_exposure"
+      },
+      {
+        "id": "b",
+        "type": "measurement_discrepancy"
+      },
+      {
+        "id": "context",
+        "type": "disturbance"
+      },
+      {
+        "id": "age",
+        "type": "audit_age"
+      },
+      {
+        "id": "radius",
+        "type": "certificate_bound"
+      },
+      {
+        "id": "cost",
+        "type": "resource"
+      },
+      {
+        "id": "y",
+        "type": "measurement"
+      },
+      {
+        "id": "guard",
+        "type": "safety_gate"
+      }
+    ],
+    "edges": [
+      {
+        "from": "u",
+        "to": "x",
+        "sign": "unknown",
+        "evidence": "hypothesis; endpoint specific"
+      },
+      {
+        "from": "x",
+        "to": "y",
+        "sign": "unknown",
+        "evidence": "measurement model; calibration needed"
+      },
+      {
+        "from": "q",
+        "to": "y",
+        "sign": "context-dependent",
+        "evidence": "Langford 42145270, Jones 43075819, Eisele 36174163; sampling and actual reactivity not distinguished"
+      },
+      {
+        "from": "context",
+        "to": "b",
+        "sign": "unknown",
+        "evidence": "Lee 40486128, Walzel 41602947; method comparison not causal drift bound"
+      },
+      {
+        "from": "age",
+        "to": "radius",
+        "sign": "+",
+        "evidence": "analytic conditional cumulative bound"
+      },
+      {
+        "from": "radius",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "analytic n requirement as drift consumes room"
+      },
+      {
+        "from": "guard",
+        "to": "u",
+        "sign": "constraint",
+        "evidence": "design requirement"
+      }
+    ]
+  },
+  "execution": {
+    "type": "executed_javascript_synthetic",
+    "code": "function solve(jumps,P){const {H,g,alpha,R,B,P:proxy,over,c,p,s,d,acq,maint,benefit}=P;const W=(a,b)=>Array.from({length:b-a},(_,i)=>g**(a+i)).reduce((x,y)=>x+y,0);const options=t=>{const z=[{to:t+1,kind:\"direct\",cost:g**t*(d+s)}];let drift=0;for(let k=t;k<jumps.length;k++){if(k>t)drift+=jumps[k];let room=R-B-proxy-drift;if(room<=0)break;let n=Math.ceil(Math.log(2*H/alpha)/(2*room**2));z.push({to:k+1,kind:\"audit\",n,drift,cost:g**t*(over+c*n)+W(t,k+1)*(p+s),radius:B+proxy+drift+Math.sqrt(Math.log(2*H/alpha)/(2*n))})}return z};let f=Array(jumps.length+1).fill(0),ch=[],radiusChecks=0,radiusViol=0;for(let t=jumps.length-1;t>=0;t--){const opts=options(t);for(const z of opts.filter(x=>x.kind===\"audit\")){radiusChecks++;if(z.radius>R+1e-12)radiusViol++}const z=opts.sort((a,b)=>a.cost+f[a.to]-b.cost-f[b.to])[0];f[t]=z.cost+f[z.to];ch[t]=z}let plan=[];for(let t=0;t<jumps.length;){plan.push({t,...ch[t]});t=ch[t].to}let count=0,best=Infinity;function rec(t,v){if(t===jumps.length){count++;best=Math.min(best,v);return}for(const x of options(t))rec(x.to,v+x.cost)}rec(0,0);return {cost:f[0],plan,count,best,dp_gap:Math.abs(best-f[0]),radiusChecks,radiusViol,net:W(0,jumps.length)*(benefit-maint)-acq-f[0],direct:W(0,jumps.length)*(d+s),directNet:W(0,jumps.length)*(benefit-maint-d-s)-acq}}",
+    "configs": [
+      {
+        "name": "stable",
+        "jumps": [
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        }
+      },
+      {
+        "name": "context_shift",
+        "jumps": [
+          0,
+          0.01,
+          0.01,
+          0.01,
+          0.07,
+          0.01,
+          0.01,
+          0.01,
+          0.06,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        }
+      },
+      {
+        "name": "fast",
+        "jumps": [
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        }
+      },
+      {
+        "name": "fast_expensive",
+        "jumps": [
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.65,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        }
+      }
+    ],
+    "output": [
+      {
+        "name": "stable",
+        "jumps": [
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004,
+          0.004
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        },
+        "cost": 621.0353459011403,
+        "plan": [
+          {
+            "t": 0,
+            "to": 6,
+            "kind": "audit",
+            "n": 630,
+            "drift": 0.02,
+            "cost": 357.92648749999995,
+            "radius": 0.13999878742658345
+          },
+          {
+            "t": 6,
+            "to": 12,
+            "kind": "audit",
+            "n": 630,
+            "drift": 0.02,
+            "cost": 263.10885840114037,
+            "radius": 0.13999878742658345
+          }
+        ],
+        "count": 75025,
+        "best": 621.0353459011403,
+        "dp_gap": 0,
+        "radiusChecks": 78,
+        "radiusViol": 0,
+        "net": 883.6683385133663,
+        "direct": 2160.307587985606,
+        "directNet": -655.6039035710992
+      },
+      {
+        "name": "context_shift",
+        "jumps": [
+          0,
+          0.01,
+          0.01,
+          0.01,
+          0.07,
+          0.01,
+          0.01,
+          0.01,
+          0.06,
+          0.01,
+          0.01,
+          0.01
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        },
+        "cost": 842.4826820048746,
+        "plan": [
+          {
+            "t": 0,
+            "to": 4,
+            "kind": "audit",
+            "n": 858,
+            "drift": 0.03,
+            "cost": 339.995,
+            "radius": 0.13998147588903015
+          },
+          {
+            "t": 4,
+            "to": 8,
+            "kind": "audit",
+            "n": 858,
+            "drift": 0.03,
+            "cost": 276.9280524687499,
+            "radius": 0.13998147588903015
+          },
+          {
+            "t": 8,
+            "to": 12,
+            "kind": "audit",
+            "n": 858,
+            "drift": 0.03,
+            "cost": 225.55962953612473,
+            "radius": 0.13998147588903015
+          }
+        ],
+        "count": 71085,
+        "best": 842.4826820048746,
+        "dp_gap": 0,
+        "radiusChecks": 46,
+        "radiusViol": 0,
+        "net": 662.221002409632,
+        "direct": 2160.307587985606,
+        "directNet": -655.6039035710992
+      },
+      {
+        "name": "fast",
+        "jumps": [
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.2,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        },
+        "cost": 1253.8976808563261,
+        "plan": [
+          {
+            "t": 0,
+            "to": 1,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 136.4,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 1,
+            "to": 2,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 129.57999999999998,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 2,
+            "to": 3,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 123.101,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 3,
+            "to": 4,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 116.94594999999998,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 4,
+            "to": 5,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 111.09865249999999,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 5,
+            "to": 6,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 105.54371987499998,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 6,
+            "to": 7,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 100.26653388124997,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 7,
+            "to": 8,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 95.25320718718747,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 8,
+            "to": 9,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 90.4905468278281,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 9,
+            "to": 10,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 85.96601948643668,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 10,
+            "to": 11,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 81.66771851211485,
+            "radius": 0.1398936697645946
+          },
+          {
+            "t": 11,
+            "to": 12,
+            "kind": "audit",
+            "n": 382,
+            "drift": 0,
+            "cost": 77.5843325865091,
+            "radius": 0.1398936697645946
+          }
+        ],
+        "count": 33461,
+        "best": 1253.8976808563261,
+        "dp_gap": 0,
+        "radiusChecks": 23,
+        "radiusViol": 0,
+        "net": 250.80600355818046,
+        "direct": 2160.307587985606,
+        "directNet": -655.6039035710992
+      },
+      {
+        "name": "fast_expensive",
+        "jumps": [
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08,
+          0.08
+        ],
+        "params": {
+          "H": 12,
+          "g": 0.95,
+          "alpha": 0.05,
+          "R": 0.14,
+          "B": 0.025,
+          "P": 0.025,
+          "over": 20,
+          "c": 0.65,
+          "p": 25,
+          "s": 15,
+          "d": 220,
+          "acq": 150,
+          "maint": 10,
+          "benefit": 190
+        },
+        "cost": 2160.307587985606,
+        "plan": [
+          {
+            "t": 0,
+            "to": 1,
+            "kind": "direct",
+            "cost": 235
+          },
+          {
+            "t": 1,
+            "to": 2,
+            "kind": "direct",
+            "cost": 223.25
+          },
+          {
+            "t": 2,
+            "to": 3,
+            "kind": "direct",
+            "cost": 212.0875
+          },
+          {
+            "t": 3,
+            "to": 4,
+            "kind": "direct",
+            "cost": 201.48312499999997
+          },
+          {
+            "t": 4,
+            "to": 5,
+            "kind": "direct",
+            "cost": 191.40896874999996
+          },
+          {
+            "t": 5,
+            "to": 6,
+            "kind": "direct",
+            "cost": 181.83852031249995
+          },
+          {
+            "t": 6,
+            "to": 7,
+            "kind": "direct",
+            "cost": 172.74659429687495
+          },
+          {
+            "t": 7,
+            "to": 8,
+            "kind": "direct",
+            "cost": 164.1092645820312
+          },
+          {
+            "t": 8,
+            "to": 9,
+            "kind": "direct",
+            "cost": 155.90380135292963
+          },
+          {
+            "t": 9,
+            "to": 10,
+            "kind": "direct",
+            "cost": 148.10861128528313
+          },
+          {
+            "t": 10,
+            "to": 11,
+            "kind": "direct",
+            "cost": 140.70318072101898
+          },
+          {
+            "t": 11,
+            "to": 12,
+            "kind": "direct",
+            "cost": 133.668021684968
+          }
+        ],
+        "count": 33461,
+        "best": 2160.3075879856056,
+        "dp_gap": 4.547473508864641e-13,
+        "radiusChecks": 23,
+        "radiusViol": 0,
+        "net": -655.6039035710994,
+        "direct": 2160.307587985606,
+        "directNet": -655.6039035710992
+      }
+    ],
+    "checks": {
+      "complete_plans": 213032,
+      "radius_checks": 170,
+      "radius_violations": 0,
+      "dp_mismatch": 0
+    },
+    "human_data": false
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use independently certified drift envelope to select audit interval and direct fallback; test equal coverage with lower cost, not greater meditation efficacy.",
+    "ATARAXIA_to_BKM": "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?"
+  },
+  "red_team": [
+    "Unseen excursions between audits, context shifts, common anchor bias, selective dropout and measurement reactivity may invalidate drift envelope.",
+    "Predictable safety events may require unscheduled assessment; fixed calendar is not permission to ignore them.",
+    "Repeated measures in same participants are not independent scores; normalized width 1 may be unrealistic and materially changes sample count.",
+    "Cost example assumes perfect future drift budget, fixed benefit and direct reference accuracy; no observed economic advantage.",
+    "Langford and Jones may overlap; Pimpini lacks no-assessment arm; null significance is not equivalence."
+  ],
+  "negative_null": [
+    "No audit can certify an arbitrary unobserved drift excursion without structural assumptions.",
+    "Fast expensive audit case selects direct fallback and negative net value; acquisition not always amortized.",
+    "No new selective bidirectional physiological control or feedback-free retention evidence."
+  ],
+  "next_frontier": "Ξ-DRIFT-CERTIFICATE",
+  "open_questions": [
+    "Can independent first-probe cohorts and negative-control contexts certify a joint bound on cumulative treatment-specific discrepancy increments (including abrupt context shifts and informative dropout), or should an adversarial drift detector force abstention before the next scheduled audit?"
+  ],
+  "safety": "Literature, simulation and supervised low-intensity research design only; natural respiration, stop on discomfort and seek expert care when appropriate; no clinical or unsafe self-experiment guidance."
+}
