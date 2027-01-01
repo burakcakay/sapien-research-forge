@@ -1,0 +1,319 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-227",
+  "scheduled_slot": "20270101T081100Z",
+  "parent": "BKM-226",
+  "parent_commit": "dbd1a5c6e831a28a230b1febae32a925d40a2562",
+  "status": "research_draft_not_peer_reviewed",
+  "delta": "Sharp total-variation transport bound on history-specific miss and false escalation; rare-history amplification and cost-gated fallback",
+  "sources": [
+    {
+      "citation": "Briosa E Gala et al.",
+      "date": "2025-03-26",
+      "doi": "10.1016/j.hroo.2025.03.019",
+      "pmid": "40717865",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40717865/",
+      "type": "paired_human_multicenter",
+      "species": "human",
+      "n": 483,
+      "control": "Simultaneous 12-lead ECG; two adjudicators",
+      "measurement": "sensitivity/specificity %; unclassified rate %",
+      "effect": "Apple Watch worst-case 69.1/72.6 vs classified-only 86.4/91.7; 20.1% unclassified; ring 1.9% unclassified",
+      "uncertainty": "CI not extracted",
+      "confounder": "Clinical case mix, repeated ECGs, reference not zero-probe truth",
+      "role": "selection",
+      "access": "abstract",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Pan et al.",
+      "date": "2025-01-23",
+      "doi": "10.1177/20552076251314105",
+      "pmid": "39866888",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39866888/",
+      "type": "prospective_human_validation",
+      "species": "human",
+      "n": 72,
+      "control": "7-day Holter",
+      "measurement": "sensitivity/specificity %; ICC",
+      "effect": "PPG 100/83.7, ECG 89.7/67.4 for >5 min AF per individual; time/duration dependent; ICC .976/.927 for burden",
+      "uncertainty": "CI not extracted",
+      "confounder": "AF cohort; repeated episodes; industry author",
+      "role": "context",
+      "access": "abstract",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Pepplinkhuizen et al.",
+      "date": "2022-12-15",
+      "doi": "10.1016/j.cvdhj.2022.10.004",
+      "pmid": "36589758",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36589758/",
+      "type": "paired_human_validation",
+      "species": "human",
+      "n": 74,
+      "control": "12-lead ECG pre/post cardioversion",
+      "measurement": "sensitivity/specificity %; unclassified %",
+      "effect": "First 93.5/100; third 93/96.5; adjudication reduced unclassified 27.9 to 1.6 with reduced accuracy",
+      "uncertainty": "CI not extracted",
+      "confounder": "Retesting, selected cardioversion sample, repeated recordings",
+      "role": "repeat_probe",
+      "access": "abstract",
+      "historical_cohort_independence": null
+    },
+    {
+      "citation": "Dang et al.",
+      "date": "2024-12-19",
+      "doi": "10.3390/jcm13247768",
+      "pmid": "39768691",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39768691/",
+      "type": "retrospective_human",
+      "species": "human",
+      "n": 134,
+      "control": "Adjudication of recorded alarm episodes; no randomized comparator",
+      "measurement": "false alarm count; patient proportion",
+      "effect": "3019 false alarms in 78/134 patients; 38.7 +/-169.5 among affected patients",
+      "uncertainty": "SD reported; no CI extracted",
+      "confounder": "Clinical defibrillator population; heterogeneous wear time; no transfer to meditation",
+      "role": "alarm_burden",
+      "access": "abstract",
+      "historical_cohort_independence": null
+    }
+  ],
+  "duplicate_candidates": [
+    {
+      "doi": "10.2196/81123",
+      "pmid": "41915671",
+      "citation": "Mobley et al."
+    },
+    {
+      "doi": "10.3390/s24051526",
+      "pmid": "38475061",
+      "citation": "Braem et al."
+    },
+    {
+      "doi": "10.1016/j.hroo.2026.01.006",
+      "pmid": "42038677",
+      "citation": "Lambert et al."
+    }
+  ],
+  "BKM": {
+    "type": "mathematical_derivation",
+    "state": "dx/dt=F(x,u,v,w;theta)+G(x)q(t); y=H(x)+epsilon; S=sentinel(y,context,history)",
+    "variables": {
+      "u": "voluntary behavior",
+      "v": "feedback",
+      "w": "disturbance",
+      "q": "measurement exposure",
+      "E": "binary prespecified invalid-control/measurement event, not diagnosis",
+      "H": "pre-probe history stratum",
+      "S": "clear, alarm, abstain",
+      "A": "E=1,H=h,S=clear",
+      "B": "E=1,H=h,S!=clear",
+      "p": "P(A union B)",
+      "a": "P(A)",
+      "delta": "TV(P,Q) on joint law of history,event,sentinel before reference exposure"
+    },
+    "assumptions": [
+      "p>0 and target conditioning mass positive",
+      "fixed history and labels before probe; reference validity/reactivity independently bounded",
+      "TV bound independently justified for each target policy/context; not inferred from agreement",
+      "r lower bound on reference detection conditional on event/history and escalation, including shared faults and missingness"
+    ],
+    "derivation": [
+      "For h=a/p and t in [0,1], f=1_A-t*1_(A union B) has oscillation 1; E_Q f<=a-t*p+delta. Setting t=(a+delta)/p proves upper; reverse sign yields lower. Clip to [0,1].",
+      "Sharpness: move min(delta,P(B)) mass from B to A for upper, reverse for lower. p fixed in extremizer. If p=0 no source conditional estimate; target may have no mass.",
+      "After escalation reference detects with conditional probability >=r: residual miss <= h_U+(1-h_U)*(1-r). For conditional false escalation use event E=0 and same TV bound. Unconditional escalation <= min(1,e+delta). No independence multiplication needed.",
+      "With independently simultaneous source confidence bounds h<=hU and p>=pL>0, upper <= min(1,hU+delta/pL). Missing truth: label all unresolved cases adversarially in joint contingency cells; use worst completion and independent participant-level joint confidence bounds, never discard unresolved. Reference missing counts as detection failure or abstention; no clinical safety certification."
+    ],
+    "falsification": "Holdout target random first probes violate proposed joint TV budget or conditional miss/false-escalation intervals; invalidate transport and fallback. No finite agreement can prove arbitrary universal TV bound.",
+    "economics": {
+      "units": "synthetic",
+      "direct_per_period": 40,
+      "acquisition": 42,
+      "windows": 20,
+      "sentinel_per_window": 0.2,
+      "reference_per_escalation": 2,
+      "other_per_period": 3,
+      "reference_detection_lower": 0.98,
+      "miss_limit": 0.1,
+      "discount": 1,
+      "assumptions": "per-period cost upper 20(.2+2(e+delta))+3, no safety veto override; initial 42 illustrative, includes hypothetical calibration setup not measured. Independent clinical safety surveillance common and excluded; reference validity certification not priced separately."
+    }
+  },
+  "ATARAXIA": {
+    "candidate": "v0.82-CONDITIONAL-MISS-TRANSPORT",
+    "status": "design_candidate",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "retain clear/alarm/abstain and missingness; log context and prior probes",
+      "SELECTOR": "use sentinel only when independent bound and cost gates pass",
+      "OPERATOR": "ATARAXIA-12 unchanged; randomize first terminal reference and matched active control",
+      "LEARNER": "freeze calibration before validation; keep per-history event masses and outcome-specific error budgets",
+      "GUARD": "independent safety surveillance, no sentinel clearance of clinical risks, abstain/fallback on unvalidated strata"
+    },
+    "design": {
+      "arms": [
+        "existing full package",
+        "matched active control",
+        "prespecified single-operator ablation e.g. SCAN removal"
+      ],
+      "randomization": "participant-level training assignment; independent first terminal measurement modality/visibility and followup time cohorts, independently randomized target reference verification with nonzero probability for every sentinel state; no repeated terminal probes in retention endpoint",
+      "endpoints": [
+        "attention task accuracy",
+        "mind-wandering return latency",
+        "acceptance scale",
+        "emotion regulation",
+        "interoceptive discrimination accuracy",
+        "positive affect",
+        "cognitive effort and time",
+        "adverse events"
+      ],
+      "controls": "match time, expectancy, shared arousal; masked endpoint scoring, log expectancy/arousal and reference reactivity, independent replication; GUARD not removed",
+      "analysis": "joint event/sentinel/history cell intervals with unknown labels worst completion; preregister noninferiority margins separately per endpoint, no deletion without separate harm and transfer criteria; daily-life follow-up under mandatory monitoring",
+      "n": null,
+      "superiority_established": false
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "context/history",
+      "latent invalid event",
+      "sentinel abstention",
+      "reference escalation",
+      "miss risk",
+      "false escalation",
+      "cost",
+      "selection on valid windows",
+      "observed accuracy"
+    ],
+    "edges": [
+      {
+        "from": "context/history",
+        "to": "miss risk",
+        "sign": "conditional/unknown",
+        "evidence": "Pan; hypothesis for ATARAXIA",
+        "condition": "duration/time-specific device performance"
+      },
+      {
+        "from": "selection on valid windows",
+        "to": "observed accuracy",
+        "sign": "+",
+        "evidence": "Briosa E Gala",
+        "condition": "reported classified-only contrast, not causal"
+      },
+      {
+        "from": "reference escalation",
+        "to": "miss risk",
+        "sign": "-",
+        "evidence": "analytic conditional r",
+        "condition": "validated r including shared faults"
+      },
+      {
+        "from": "false escalation",
+        "to": "cost",
+        "sign": "+",
+        "evidence": "Dang; model",
+        "condition": "positive per-escalation cost"
+      },
+      {
+        "from": "context/history",
+        "to": "sentinel abstention",
+        "sign": "unknown",
+        "evidence": "Mobley/Braem missingness; indirect",
+        "condition": "missingness not equivalent to abstention"
+      }
+    ]
+  },
+  "execution": {
+    "label": "executed deterministic JavaScript finite-grid enumeration, not human data",
+    "code": "function test(){\n const N=12,states=[];for(let a=0;a<=N;a++)for(let b=0;b<=N-a;b++)states.push([a,b,N-a-b]);\n let checks=0,viol=0,sharp=0,sharpViol=0;\n for(const s of states){let [a,b,c]=s,p=a+b;if(!p)continue;let lo=Array(N+1).fill(Infinity),hi=Array(N+1).fill(-Infinity);\n for(const t of states){let q=t[0]+t[1];if(!q)continue;let d=(Math.abs(a-t[0])+Math.abs(b-t[1])+Math.abs(c-t[2]))/2;let h=t[0]/q;let L=Math.max(0,(a-d)/p),U=Math.min(1,(a+d)/p);checks++;if(h<L-1e-12||h>U+1e-12)viol++;lo[d]=Math.min(lo[d],h);hi[d]=Math.max(hi[d],h)}\n for(let d=0;d<=N;d++){if(d){lo[d]=Math.min(lo[d],lo[d-1]);hi[d]=Math.max(hi[d],hi[d-1])}sharp++;if(Math.abs(lo[d]-Math.max(0,(a-d)/p))>1e-12||Math.abs(hi[d]-Math.min(1,(a+d)/p))>1e-12)sharpViol++}}\n const scenarios=[];for(const delta of [0,.005,.01,.02]){const p=.2,h=.05,r=.98,miss=r*Math.min(1,h+delta/p)+1-r,esc=Math.min(1,.31+delta),falseEsc=Math.min(1,.15+delta/.8),cost=20*(.2+2*esc)+3,eligible=miss<=.1,first=eligible?Math.floor(42/(40-cost))+1:null;scenarios.push({delta,miss,esc,falseEsc,cost,eligible,first,net3:eligible?3*(40-cost)-42:null})}\n return {N,states:states.length,checks,viol,sharp,sharpViol,scenarios,rare:{p:.01,h:.05,delta:.005,upper:.55},max_delta:.2*((.1-.02)/.98-.05),sample_uncertainty_delta:.18*((.1-.02)/.98-.06)};\n}\nreturn test();",
+    "output": {
+      "N": 12,
+      "states": 91,
+      "checks": 8100,
+      "viol": 0,
+      "sharp": 1170,
+      "sharpViol": 0,
+      "scenarios": [
+        {
+          "delta": 0,
+          "miss": 0.06899999999999995,
+          "esc": 0.31,
+          "falseEsc": 0.15,
+          "cost": 19.400000000000002,
+          "eligible": true,
+          "first": 3,
+          "net3": 19.799999999999997
+        },
+        {
+          "delta": 0.005,
+          "miss": 0.09349999999999992,
+          "esc": 0.315,
+          "falseEsc": 0.15625,
+          "cost": 19.6,
+          "eligible": true,
+          "first": 3,
+          "net3": 19.199999999999996
+        },
+        {
+          "delta": 0.01,
+          "miss": 0.1180000000000001,
+          "esc": 0.32,
+          "falseEsc": 0.1625,
+          "cost": 19.8,
+          "eligible": false,
+          "first": null,
+          "net3": null
+        },
+        {
+          "delta": 0.02,
+          "miss": 0.16700000000000004,
+          "esc": 0.33,
+          "falseEsc": 0.175,
+          "cost": 20.200000000000003,
+          "eligible": false,
+          "first": null,
+          "net3": null
+        }
+      ],
+      "rare": {
+        "p": 0.01,
+        "h": 0.05,
+        "delta": 0.005,
+        "upper": 0.55
+      },
+      "max_delta": 0.006326530612244899,
+      "sample_uncertainty_delta": 0.00389387755102041
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "rare-history-aware conditional miss gate, separately track false escalation and missing data, compare costs only after guard",
+    "ATARAXIA_to_BKM": "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?"
+  },
+  "red_team": [
+    "TV is not identified by proxy-only data; rare conditional groups amplify uncertainty",
+    "Reference label may be changed by first probe; no zero-probe truth without independent assumptions",
+    "Separate extrema not simultaneous joint worst-case; separate upper bounds safe but conservative; shared fault can invalidate r",
+    "Adaptive history and selective verification may undermine transport; stratified first-probe design only proposal",
+    "Cohorts differ by publication; historical participant overlap not verified; no physiological selectivity or clinical efficacy"
+  ],
+  "negative_null": [
+    "P=0 gives no transport certificate; p=.01, delta=.005 magnifies .05 miss to .55",
+    "Cheap sentinel may fail safety-independent methodological miss gate even if cheaper",
+    "No new biological control, retention or generalization verified"
+  ],
+  "next_frontier": "Ξ-RARE-HISTORY-POOLING",
+  "open_questions": [
+    "Can an independent randomized first-probe design estimate a lower bound on history-specific positive mass and a transport discrepancy for the sentinel and reference jointly, using adaptive pooling only with a prespecified residual bound, so rare histories do not force expensive universal fallback?"
+  ],
+  "safety": "Literature/math/synthetic only; no risky self-experiment, no medical monitoring advice; natural breathing low-intensity only under appropriate research oversight, stop discomfort; independent safety vetos."
+}
