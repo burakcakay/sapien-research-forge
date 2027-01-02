@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-250",
-  "last_path": "BKM/runs/20270102T071100Z-BKM-250.json",
-  "last_commit": "322b212d99e1f0d1f03af813fe815e52eb528621",
+  "last_run": "BKM-251",
+  "last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
+  "last_commit": "f2af7289a48a8183e425eecf170f528a3d91dab4",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1172,9 +1172,13 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3"
+    "10.7554/elife.97085.3",
+    "10.1109/tnsre.2025.3594341",
+    "10.1109/embc53108.2024.10782616",
+    "10.1109/bmeicon70815.2026.11773030",
+    "10.1002/hbm.70279"
   ],
-  "next_frontier": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION",
+  "next_frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2656,30 +2660,13 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990"
+    "999990",
+    "40742862",
+    "40039945",
+    "40626604"
   ],
-  "next_question": "Can an already-existing, independently validated low-reactivity signature be transported across contexts and feedback-free days with simultaneous stratum-specific error budgets, and can randomized acquisition bound the missing counterfactual calibration without conflating observed marginal equality with individual invariance?",
-  "last_delta": {
-    "id": "BKM-249",
-    "model": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
-    "source_summary": {
-      "screened": 4,
-      "new_unique_reports": 4,
-      "new_dois": 4,
-      "new_pmids": 2,
-      "independent_historical_cohorts": null,
-      "known_recent_reactivity_reports_excluded": [
-        "42470812",
-        "42606857",
-        "41997084",
-        "43075819",
-        "41881110",
-        "42145270"
-      ]
-    },
-    "tests": 117649,
-    "violations": 0
-  },
+  "next_question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
+  "last_delta": "Joint latent skill/proxy drift interval, frozen replay, failure-aware renewal option; synthetic only.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2693,17 +2680,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.104-COMMON-TARGET-PATH-CALIBRATION",
+    "candidate": "v0.106-ANCHOR-REPLAY-OPTION",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270102T061100Z-BKM-249.json",
-    "next_question": "Can an already-existing, independently validated low-reactivity signature be transported across contexts and feedback-free days with simultaneous stratum-specific error budgets, and can randomized acquisition bound the missing counterfactual calibration without conflating observed marginal equality with individual invariance?",
-    "last_run": "BKM-249",
+    "last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
+    "next_question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
+    "last_run": "BKM-251",
     "superiority_established": false,
     "change": "shared frozen signature, marginal transport budget",
-    "last_commit": "805e7c008b632eeb8977a67e973ad6ed7c1757af",
-    "next_frontier": "Ξ-SIGNATURE-TRANSPORT-CALIBRATION",
-    "version_candidate": "v0.104-COMMON-TARGET-PATH-CALIBRATION",
-    "latest_candidate": "v0.104-COMMON-TARGET-PATH-CALIBRATION"
+    "last_commit": "f2af7289a48a8183e425eecf170f528a3d91dab4",
+    "next_frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
+    "version_candidate": "v0.106-ANCHOR-REPLAY-OPTION",
+    "latest_candidate": "v0.106-ANCHOR-REPLAY-OPTION"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2796,7 +2783,8 @@
     {
       "id": "BKM-250",
       "question": "Can frozen chronological holdouts distinguish sensor/label drift from learned skill decay, and determine minimum safe revalidation cadence under uncertain drift rates and mandatory costs?"
-    }
+    },
+    "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7279,8 +7267,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270102T061100Z",
-  "ataraxia_candidate": "v0.105-SUPPORT-INTERVAL-TRANSPORT",
+  "last_slot": "20270102T081100Z",
+  "ataraxia_candidate": "v0.106-ANCHOR-REPLAY-OPTION",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7343,8 +7331,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
-  "frontier": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION",
+  "previous_frontier": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION",
+  "frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10372,15 +10360,15 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.103-SPILLOVER-PATH-BOUND",
-    "next_frontier": "Ξ-SIGNATURE-TRANSPORT-CALIBRATION",
-    "last_run": "BKM-249",
-    "last_path": "BKM/runs/20270102T061100Z-BKM-249.json",
-    "last_commit": "805e7c008b632eeb8977a67e973ad6ed7c1757af",
-    "candidate": "v0.104-COMMON-TARGET-PATH-CALIBRATION",
-    "latest_candidate": "v0.103-SPILLOVER-PATH-BOUND",
+    "version_candidate": "v0.106-ANCHOR-REPLAY-OPTION",
+    "next_frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
+    "last_run": "BKM-251",
+    "last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
+    "last_commit": "f2af7289a48a8183e425eecf170f528a3d91dab4",
+    "candidate": "v0.106-ANCHOR-REPLAY-OPTION",
+    "latest_candidate": "v0.106-ANCHOR-REPLAY-OPTION",
     "status": "candidate only",
-    "next_question": "Can an already-existing, independently validated low-reactivity signature be transported across contexts and feedback-free days with simultaneous stratum-specific error budgets, and can randomized acquisition bound the missing counterfactual calibration without conflating observed marginal equality with individual invariance?",
+    "next_question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
     "superiority_established": false,
     "change": "three-policy path degradation bound"
   },
@@ -11308,5 +11296,159 @@
       "Costs, threshold and drift are arbitrary; audit must never override safety."
     ]
   },
-  "ataraxia_last_path": "BKM/runs/20270102T071100Z-BKM-250.json"
+  "ataraxia_last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
+  "bkm251_open_question": {
+    "question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
+    "output": {
+      "lattice": {
+        "tests": 131769,
+        "points": 1002001,
+        "viol": 0,
+        "strict": 43560
+      },
+      "economics": [
+        {
+          "H": 28,
+          "p": 1,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -101,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 1,
+          "life": 2,
+          "conditionalNet": 11,
+          "optionNet": 11,
+          "fixedRetryNet": 11,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 1,
+          "life": 3,
+          "conditionalNet": 46,
+          "optionNet": 46,
+          "fixedRetryNet": 43,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -114.5,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 2,
+          "conditionalNet": -1.5749000501683383,
+          "optionNet": 0,
+          "fixedRetryNet": -3.2979853837878537,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 3,
+          "conditionalNet": 37.6707058971361,
+          "optionNet": 37.6707058971361,
+          "fixedRetryNet": 35.961463142197225,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -128,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -17.215505967668804,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 3,
+          "conditionalNet": 26.922699495652353,
+          "optionNet": 26.922699495652353,
+          "fixedRetryNet": 25.38294010915734,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -155,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -49.843746001990745,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 3,
+          "conditionalNet": 0.8263943418217821,
+          "optionNet": 0.8263943418217821,
+          "fixedRetryNet": -2.3509969019860293,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -182,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -91.53061224479688,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 3,
+          "conditionalNet": -10,
+          "optionNet": 0,
+          "fixedRetryNet": -41.851894305044055,
+          "firstExpiredAction": "off"
+        }
+      ]
+    },
+    "limits": [
+      "Anchor can drift together with proxy; randomization does not supply ground truth.",
+      "Chronological cohorts can differ in case mix; bound transport or abstain.",
+      "Audit may retrain and fails may correlate; DP cannot use unconditional average success as a history-wise lower bound.",
+      "Normalized endpoint and cost units are synthetic; no clinical safety certification."
+    ]
+  }
 }
