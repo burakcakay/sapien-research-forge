@@ -1,0 +1,532 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-254",
+  "slot_utc": "2027-01-02T11:11:00Z",
+  "execution_context_utc": "2027-01-02T11:06:49Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-253",
+    "path": "BKM/runs/20270102T101100Z-BKM-253.json",
+    "commit": "d2287d6e800fcb21c6fb27ac1fded92895421dae",
+    "checkpoint_blob": "60fd565582e8582b1b5fc2a05cbf12d999d1eaa6",
+    "frontier": {
+      "id": "Ξ-RENEWAL-HISTORY-POSITIVITY",
+      "question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?"
+    }
+  },
+  "source_ledger": [
+    {
+      "citation": "Chen",
+      "date": "1995-04",
+      "doi": "10.2466/pms.1995.80.2.395",
+      "pmid": "7675568",
+      "type": "randomized human",
+      "n": 21,
+      "control": "control group (details unavailable)",
+      "measurement": "EMG muscle tension, locus of control",
+      "effect": "lower tension after training and at one month; no significant EMG-locus correlation",
+      "uncertainty": null,
+      "confounder": "small student cohort, feedback-free assessment conditions unspecified",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/7675568/",
+      "new_unique": true
+    },
+    {
+      "citation": "Oba et al.",
+      "date": "2025-07-24",
+      "doi": "10.2196/69556",
+      "pmid": "40705402",
+      "type": "randomized multiple-baseline human",
+      "n": 8,
+      "control": "randomized baseline duration, no matched active control",
+      "measurement": "self-reported stress 0–100",
+      "effect": "pre/post exercise 47.98 to 42.13, dz=.58; baseline randomization test p=.005",
+      "uncertainty": "acute contrast p=.03; CI not extracted",
+      "confounder": "exercise completion selection, expectancy, bundled techniques; acute contrast not randomized",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40705402/",
+      "new_unique": true
+    },
+    {
+      "citation": "Nomeikaite et al.",
+      "date": "2025-01-28",
+      "doi": "10.2196/62782",
+      "pmid": "39874572",
+      "type": "randomized human, negative",
+      "n": 87,
+      "control": "standard therapist-supported ICBT versus tailored timing/frequency prompts",
+      "measurement": "platform use and self-reported recovery/stress",
+      "effect": "no incremental improvement; logins t85=-.91 p=.36",
+      "uncertainty": "CI not extracted",
+      "confounder": "99% female, therapist support common, tailoring not history-conditioned randomization",
+      "access": "abstract and PMC methods/results excerpts",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/39874572/",
+      "new_unique": true
+    },
+    {
+      "citation": "Susman et al.",
+      "date": "2024-02-21",
+      "doi": "10.1016/j.brat.2024.104498",
+      "pmid": "38412573",
+      "type": "randomized human, negative",
+      "n": 135,
+      "control": "finger-tapping active control",
+      "measurement": "self-compassion, stress, psychopathology",
+      "effect": "confirmatory ITT null; per-protocol n=45 stress beta=-.62 p=.047",
+      "uncertainty": "CI not extracted",
+      "confounder": "postassignment adherence selection; per-protocol contrast not randomized",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38412573/",
+      "new_unique": true
+    },
+    {
+      "citation": "Tran et al.",
+      "date": "2026-08-10",
+      "doi": "10.1007/s11121-026-01957-5",
+      "pmid": "42576136",
+      "type": "micro-randomized human",
+      "n": 75,
+      "control": "no intervention, brief reminder, guided mindfulness",
+      "measurement": "EMA momentary stress",
+      "effect": "no direct effect; guided practice attenuated stressor-associated increase",
+      "uncertainty": null,
+      "confounder": "self-report, proximal outcome, stressor timing and compliance",
+      "access": "abstract",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42576136/",
+      "new_unique": false
+    }
+  ],
+  "source_summary": {
+    "new_dois": 4,
+    "new_pmids": 4,
+    "cohort_independence": null
+  },
+  "BKM": {
+    "model": {
+      "state": "x=(latent skill, arousal, measurement drift, fatigue)",
+      "observation": "y=H(x)+epsilon; measured pass Z in {0,1}, missing counted as no verified pass",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "u": "voluntary low-intensity operator",
+      "v": "external measurement feedback",
+      "w": "context and perturbation",
+      "history": "S frozen before current randomization; A randomized eligible audit; q_s=E[Z(1)|S=s]; p_s>=q_s-e_s independently validated",
+      "assumptions": [
+        "Independent trajectories and fixed preassignment strata; sampling within strata representative of the target eligible histories. Randomized audit assignment must have positive propensity in histories where candidate acts; no extrapolation to unsupported histories. Target weights known, not inferred from selected renewals.",
+        "Hoeffding simultaneous lower bounds are for operational verified passes and expected certificate utility, not biological benefit or individual safety. e=.02 assumed joint false-positive/transport budget, not estimated. Negative q-e values are conservative algebraic lower bounds, not probabilities."
+      ]
+    },
+    "derivation": "For fixed policy d_s∈{0,1}, target weights w_s, gain G=sum w_s d_s(R p_s-c). Independent stratum sample means and Hoeffding give simultaneously for K locked policies, with probability >=1-alpha, G>=R[sum w_s d_s(qhat_s-e_s)-sqrt(log(K/alpha)/2 * sum (w_s d_s)^2/n_s)]-c sum w_s d_s. Union bound across K; terms with d=0 excluded; no support requires abstention or worst-case completion. Known sampling propensities justify conditional means, not pooled selected mean. This is standard weighted Hoeffding + union bound application, not a new theorem.",
+    "falsification": "Reject transport budget if independent target adjudication exceeds it, or holdout locked policy fails positive gain/safety. If history itself changes under earlier policy, target weights cannot be reused.",
+    "control_limits": "No new physiological reachability, selectivity, bidirectionality, retention or generalization."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "freeze eligibility/history before decision; log propensity, missing adjudication and context",
+      "SELECTOR": "compare locked coarse and fine policies with simultaneous lower bounds, abstain where unsupported",
+      "OPERATOR": "unchanged natural respiration, no manipulation",
+      "LEARNER": "development/validation split by participant; independently randomized eligible optional SCAN renewal",
+      "GUARD": "hard safety, adverse event and reference validity veto; no economic override"
+    },
+    "design": {
+      "arms": "participant-randomized ATARAXIA-12 vs duration/expectancy-matched active neutral attention; optional SCAN vs no optional SCAN at eligible predeclared decision points, positive randomization probability in both; same mandatory safety and blinded endpoint; separate no-interim first-contact cohorts",
+      "timing": "1,7,28 day first probes without visible feedback; daily context transfer; randomize SCAN order or duration only in separate exploratory development cohort, lock one candidate before validation",
+      "endpoints": [
+        "attention task accuracy",
+        "mind-wandering return latency",
+        "acceptance",
+        "emotion regulation",
+        "objective interoceptive discrimination separate from confidence",
+        "positive affect",
+        "time and perceived effort",
+        "adverse events and withdrawals"
+      ],
+      "controls": "expectancy, contact, respiration at natural pace, common arousal measured separately (not post-treatment adjustment in primary ITT), measurement reactivity, missingness, participant-level cluster inference, external replication",
+      "ablation": "remove optional SCAN renewal when held-out noninferiority and independent safety criteria met; no deletion yet",
+      "sample_size": null,
+      "superiority": false
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "history",
+      "audit_assignment",
+      "observed_pass",
+      "true_valid_pass",
+      "policy_cost",
+      "stress",
+      "adherence",
+      "EMG",
+      "locus_of_control",
+      "prompt_tailoring"
+    ],
+    "edges": [
+      {
+        "from": "history",
+        "to": "audit_assignment",
+        "sign": "conditional",
+        "evidence": "design hypothesis",
+        "conditions": "positive randomized assignment in eligible strata"
+      },
+      {
+        "from": "audit_assignment",
+        "to": "observed_pass",
+        "sign": "unknown",
+        "evidence": "model",
+        "conditions": "target adjudication required"
+      },
+      {
+        "from": "adherence",
+        "to": "stress",
+        "sign": "negative association",
+        "evidence": "38412573",
+        "conditions": "postassignment adherent subset, not causal"
+      },
+      {
+        "from": "prompt_tailoring",
+        "to": "stress",
+        "sign": "null incremental",
+        "evidence": "39874572",
+        "conditions": "ICBT active comparator"
+      },
+      {
+        "from": "EMG training",
+        "to": "EMG tension",
+        "sign": "negative",
+        "evidence": "7675568",
+        "conditions": "small randomized sample; no generalized control"
+      },
+      {
+        "from": "observed_pass",
+        "to": "true_valid_pass",
+        "sign": "uncertain",
+        "evidence": "hypothesis",
+        "conditions": "independent error budget"
+      }
+    ]
+  },
+  "execution": {
+    "type": "executed JavaScript, exact binomial probability enumeration up to floating point",
+    "code": "function run(){\nconst alpha=.05,e=.02,R=15,c=8,w=[.5,.5],unit=.15,setup=25;\nconst bin=(n,p)=>{let a=[1];for(let i=0;i<n;i++){let b=Array(i+2).fill(0);for(let k=0;k<a.length;k++){b[k]+=a[k]*(1-p);b[k+1]+=a[k]*p}a=b}return a};\nconst radius=(ns,d,K)=>Math.sqrt(Math.log(K/alpha)/2*d.reduce((z,v,i)=>z+(v?w[i]**2/ns[i]:0),0));\nconst score=(k,ns,d,K)=>R*(d.reduce((z,v,i)=>z+(v?w[i]*(k[i]/ns[i]-e):0),0)-radius(ns,d,K))-c*d.reduce((z,v,i)=>z+v*w[i],0);\nlet checks=0,maxFalse=0,viol=0;\nfor(let n0 of [4,8,16])for(let n1 of [4,8,16])for(let i=0;i<=10;i++)for(let j=0;j<=10;j++){let ns=[n0,n1],q=[i/10,j/10],ds=[[1,0],[1,1]],a=bin(n0,q[0]),b=bin(n1,q[1]),bad=0;\nfor(let k=0;k<=n0;k++)for(let l=0;l<=n1;l++){checks++; if(ds.some(d=>score([k,l],ns,d,2)>d.reduce((z,v,h)=>z+w[h]*v*(R*(q[h]-e)-c),0)+1e-12))bad+=a[k]*b[l]}\nmaxFalse=Math.max(maxFalse,bad);if(bad>alpha+1e-12)viol++}\nlet designs=0,states=0,economics=[];\nfor(let q of [[.8,.2],[.9,.65],[.65,.65]])for(let H of [20,80,200]){let row={q,H};for(let mode of [\"coarse\",\"fine\"]){let ds=mode===\"coarse\"?[[1,1]]:[[1,0],[1,1]],best={net:0,mode:\"no investment\"};\nfor(let n0 of [20,40,80,120,200])for(let n1 of [20,40,80,120,200]){designs++;let ns=[n0,n1],a=bin(n0,q[0]),b=bin(n1,q[1]),prob=[0,0,0],gross=0;let actual=ds.map(d=>d.reduce((z,v,i)=>z+w[i]*v*(R*(q[i]-e)-c),0));\nfor(let k=0;k<=n0;k++)for(let l=0;l<=n1;l++){states++;let p=a[k]*b[l],bestS=0,choice=-1;for(let d=0;d<ds.length;d++){let s=score([k,l],ns,ds[d],ds.length);if(s>bestS){bestS=s;choice=d}}prob[choice+1]+=p;if(choice>=0)gross+=p*actual[choice]}\nlet net=H*gross-setup-unit*(n0+n1);if(net>best.net)best={net,ns,prob,gross}}\nrow[mode]=best}economics.push(row)}\nreturn{alpha,e,R,c,w,unit,setup,checks,maxFalse,viol,designs,states,economics,witness:{target:.5,logged:.74,propensities:[.9,.1],p:[.8,.2],unsupportedHistoryBounds:[.4,.9]}}\n}\nconsole.log(run())",
+    "output": {
+      "alpha": 0.05,
+      "e": 0.02,
+      "R": 15,
+      "c": 8,
+      "w": [
+        0.5,
+        0.5
+      ],
+      "unit": 0.15,
+      "setup": 25,
+      "checks": 116281,
+      "maxFalse": 0.010579680000000004,
+      "viol": 0,
+      "designs": 450,
+      "states": 3892050,
+      "economics": [
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 0,
+            "mode": "no investment"
+          }
+        },
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 104.79316031597551,
+            "ns": [
+              80,
+              20
+            ],
+            "prob": [
+              0.021667580217665704,
+              0.9783322414247391,
+              1.7835759556475242e-7
+            ],
+            "gross": 1.809914503949694
+          }
+        },
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 323.68100003881864,
+            "ns": [
+              120,
+              20
+            ],
+            "prob": [
+              0.0008621422850387558,
+              0.9991378439117216,
+              1.3803240671324151e-8
+            ],
+            "gross": 1.8484050001940933
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 27.033334830239227,
+            "ns": [
+              40,
+              40
+            ],
+            "prob": [
+              0.037092709319709705,
+              0.96290729068029,
+              0
+            ],
+            "gross": 3.2016667415119615
+          },
+          "fine": {
+            "net": 23.122624342313472,
+            "ns": [
+              40,
+              40
+            ],
+            "prob": [
+              0.003067399721425478,
+              0.4257512811180463,
+              0.5711813191605286
+            ],
+            "gross": 3.0061312171156738
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 222.17118867431225,
+            "ns": [
+              40,
+              80
+            ],
+            "prob": [
+              0.003115832051457343,
+              0.9968841679485424,
+              0
+            ],
+            "gross": 3.3146398584289027
+          },
+          "fine": {
+            "net": 212.2760424367155,
+            "ns": [
+              40,
+              120
+            ],
+            "prob": [
+              0.0010929476439978081,
+              0.07643506017209407,
+              0.9224719921839077
+            ],
+            "gross": 3.2659505304589436
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 619.9279716857806,
+            "ns": [
+              40,
+              80
+            ],
+            "prob": [
+              0.003115832051457343,
+              0.9968841679485424,
+              0
+            ],
+            "gross": 3.3146398584289027
+          },
+          "fine": {
+            "net": 604.1901060917887,
+            "ns": [
+              40,
+              120
+            ],
+            "prob": [
+              0.0010929476439978081,
+              0.07643506017209407,
+              0.9224719921839077
+            ],
+            "gross": 3.2659505304589436
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 0,
+            "mode": "no investment"
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 23.692285900143276,
+            "ns": [
+              120,
+              120
+            ],
+            "prob": [
+              0.26989408706772555,
+              0.7301059129322721,
+              0
+            ],
+            "gross": 1.058653573751791
+          },
+          "fine": {
+            "net": 17.287955166546553,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.10615474967047261,
+              0.024105066753065816,
+              0.86974018357646
+            ],
+            "gross": 1.2785994395818319
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 186.13642045563734,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.06504682601503639,
+              0.9349531739849622,
+              0
+            ],
+            "gross": 1.3556821022781866
+          },
+          "fine": {
+            "net": 170.71988791636636,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.10615474967047261,
+              0.024105066753065816,
+              0.86974018357646
+            ],
+            "gross": 1.2785994395818319
+          }
+        }
+      ],
+      "witness": {
+        "target": 0.5,
+        "logged": 0.74,
+        "propensities": [
+          0.9,
+          0.1
+        ],
+        "p": [
+          0.8,
+          0.2
+        ],
+        "unsupportedHistoryBounds": [
+          0.4,
+          0.9
+        ]
+      }
+    }
+  },
+  "APOLLO_69": {
+    "objective": "maximize expected net certificate value over horizon subject to positive simultaneous lower bound and independent safety; compare no investment",
+    "costs": "25 setup + .15 per independent adjudicated sample, 8 per attempted renewal; reward 15 per true valid pass; synthetic units",
+    "minimum": "coarse if fine does not repay extra validation; no investment allowed; zero optional audits in unsupported histories"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "log randomized optional SCAN renewal in frozen history strata, evaluate coarse vs fine locked policy with independent endpoint",
+    "ATARAXIA_to_BKM": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?"
+  },
+  "negative_null": "Target histories equally weighted p=.8,.2 but audit propensities .9,.1 yield pooled observed .74 vs target .5. With zero support in second history target p only in [.4,.9]. ITT null vs adherent benefit cannot establish causal advantage.",
+  "red_team": [
+    "Independent trajectories and fixed preassignment strata; sampling within strata representative of the target eligible histories. Randomized audit assignment must have positive propensity in histories where candidate acts; no extrapolation to unsupported histories. Target weights known, not inferred from selected renewals.",
+    "Hoeffding simultaneous lower bounds are for operational verified passes and expected certificate utility, not biological benefit or individual safety. e=.02 assumed joint false-positive/transport budget, not estimated. Negative q-e values are conservative algebraic lower bounds, not probabilities.",
+    "Finite binomial grid is numerical check, not proof or empirical power. Independent binomial samples, fixed counts and locked policies; sample cost includes adjudication hypothetically but not actual recruitment, non-audit control or safety cost. Repeated per-period application assumes stable target mix; history distribution may be policy-induced.",
+    "Sources distinct by DOI/PMID, not verified historical cohort independence. Abstract/excerpt only. No raw data, human trials, new selective bidirectional physiological control, feedback-free retention or clinical superiority."
+  ],
+  "next_frontier": {
+    "id": "Ξ-RENEWAL-POLICY-TRAJECTORY-TRANSPORT",
+    "question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?"
+  },
+  "open_questions": [
+    "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?",
+    "Independent trajectories and fixed preassignment strata; sampling within strata representative of the target eligible histories. Randomized audit assignment must have positive propensity in histories where candidate acts; no extrapolation to unsupported histories. Target weights known, not inferred from selected renewals.",
+    "Hoeffding simultaneous lower bounds are for operational verified passes and expected certificate utility, not biological benefit or individual safety. e=.02 assumed joint false-positive/transport budget, not estimated. Negative q-e values are conservative algebraic lower bounds, not probabilities.",
+    "Finite binomial grid is numerical check, not proof or empirical power. Independent binomial samples, fixed counts and locked policies; sample cost includes adjudication hypothetically but not actual recruitment, non-audit control or safety cost. Repeated per-period application assumes stable target mix; history distribution may be policy-induced."
+  ],
+  "safety": "Literature/math/simulation only; low-intensity natural respiration if supervised study, stop discomfort, specialist as indicated; no clinical or self-experiment guidance."
+}
