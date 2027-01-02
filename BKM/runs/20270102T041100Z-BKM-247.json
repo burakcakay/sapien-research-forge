@@ -1,0 +1,1563 @@
+{
+  "schema": "bkm.research.run.v1",
+  "id": "BKM-247",
+  "slot_utc": "20270102T041100Z",
+  "status": "synthetic research candidate; not peer reviewed",
+  "previous": {
+    "path": "BKM/runs/20270102T031100Z-BKM-246.json",
+    "commit": "0f12b7aac5b642f25bad72ad27db54eebb26b711",
+    "frontier": "Ξ-STRATIFIED-ADAPTIVE-POLICY-VALIDATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Harrison et al.",
+      "date": "2023-09-14",
+      "doi": "10.2196/47179",
+      "pmid": "37707947",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/37707947/",
+      "type": "pilot human cohort",
+      "species": "human",
+      "n": 40,
+      "control": "full 11-item PROM",
+      "measurement": "median items and seconds",
+      "effect": "2 vs 11 items; 8.8 vs 74 s; mean logit error <0.01",
+      "uncertainty": null,
+      "confounder": "same instrument item bank, concurrent comparison not latent truth; small selected sample",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Lee et al.",
+      "date": "2021-06-23",
+      "doi": "10.1177/03635465211021000",
+      "pmid": "34161155",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34161155/",
+      "type": "human external cohort validation",
+      "species": "human",
+      "n": 1229,
+      "control": "full IKDC form",
+      "measurement": "items, score 0–100",
+      "effect": "2173 responses; 45.1% fewer questions; mean score difference 0.48; r=.99",
+      "uncertainty": null,
+      "confounder": "repeated responses and retrospective emulation; correlation not individual agreement",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Hung et al.",
+      "date": "2014-08",
+      "doi": "10.1097/BOT.0000000000000059",
+      "pmid": "24378399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24378399/",
+      "type": "human comparative study",
+      "species": "human",
+      "n": 153,
+      "control": "sMFA questionnaire",
+      "measurement": "seconds, ceiling effects",
+      "effect": "44 vs 599 seconds; ceiling 0 appreciable vs 14.4%",
+      "uncertainty": "time p<.05",
+      "confounder": "different constructs/instruments, order effects possible",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Spangenberg et al.",
+      "date": "2025-05-29",
+      "doi": "10.1177/20552076251339265",
+      "pmid": "40453049",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40453049/",
+      "type": "human mixed-method cohort",
+      "species": "human",
+      "n": 68,
+      "control": "no randomized no-measurement control",
+      "measurement": "self-reported reactivity percent",
+      "effect": "62% reported behavior or mood change at first debrief; 66% at second (n=51); positive and adverse reports",
+      "uncertainty": null,
+      "confounder": "self-report, attrition, clinical cohort; no causal estimate",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Bastiaansen et al.",
+      "date": "2022",
+      "doi": "10.1017/S0033291720004845",
+      "pmid": "33315003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33315003/",
+      "type": "pragmatic randomized human trial",
+      "species": "human",
+      "n": 161,
+      "control": "usual care alone vs two EMA+feedback modules",
+      "measurement": "depressive symptoms, functioning, empowerment",
+      "effect": "no significantly greater or faster improvement with either add-on",
+      "uncertainty": null,
+      "confounder": "bundled feedback and self-monitoring; null not equivalence",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Schneider et al.",
+      "date": "2023-02-25",
+      "doi": "10.3758/s13428-023-02083-8",
+      "pmid": "36840916",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36840916/",
+      "type": "methodological simulation",
+      "species": null,
+      "n": null,
+      "control": "fixed EMA items",
+      "measurement": "classification and number of items",
+      "effect": "two simulations found more accurate fatigue classification with fewer items",
+      "uncertainty": null,
+      "confounder": "model-based simulation, not prospective biological validity",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Evans et al.",
+      "date": "2022-07",
+      "doi": "10.1136/bmjopen-2021-059415",
+      "pmid": "35858721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35858721/",
+      "type": "human retrospective data with CAT simulation",
+      "species": "human",
+      "n": null,
+      "control": "full 12-item Oxford hip and knee scores",
+      "measurement": "items and model SE",
+      "effect": "40432 hip and 44714 knee observations in fit; median 2 items at SE=.45; potential 82% reduction",
+      "uncertainty": null,
+      "confounder": "observations not necessarily unique persons; simulation and model fit, no causal burden result",
+      "access": "abstract",
+      "new_unique": true
+    }
+  ],
+  "source_summary": {
+    "screened": 7,
+    "new_unique_reports": 7,
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "model": "Ξ-STRATIFIED-POLICY-GATE",
+    "types": {
+      "x": "latent physiological and cognitive state vector",
+      "u": "voluntary safe operator",
+      "v": "feedback",
+      "w": "disturbance",
+      "S": "frozen preassignment eligibility; A missing",
+      "Z": "locked policy assignment",
+      "Y": "ordered B<U<G decision quality relative to common target"
+    },
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+R(x,a;theta), a measurement acquisition; y=H_a(x)+epsilon",
+    "assumptions": [
+      "S frozen before assignment, prevalence q known independently or separately bounded",
+      "baseline U on S=1; policies identical outside S in potential outcomes, not merely in marginal distributions",
+      "common target valid independently; conditional reference label mismatch <=e; joint potential outcome/eligibility transport TV <=d",
+      "independent participant trajectories, fixed samples and locked rules; no interference"
+    ],
+    "derivation": "Inside S=1, U→G is the only good coverage gain, U→B is the only degradation. Outside S=0 both zero by structural exclusion. Thus gain=q*g and degradation=q*b exactly, not marginal Frechet bounds. With conditional mismatch e and transport TV d: gain>=q*(g_obs-e)-d, degradation<=q*(b_obs+e)+d. Clip to [0,1]. Independent binomial one-sided exact tests at conditional thresholds (G+d)/q+e and (W-d)/q-e; Bonferroni 2*alpha; no claim of clinical harm. Full cohort marginal comparator directly estimates q*g_obs and q*b_obs, still assumes structural exclusion.",
+    "falsification": "Randomized acquisition availability outside eligible stratum with independent reference, and first-probe anchor reactivity experiment; any reproducible spillover invalidates zero assumption. Unequal marginal distributions can reject equality, equal marginals cannot prove individual equality. If q unknown, independent CI and error allocation needed.",
+    "status": "known mixture identity and exact binomial tests, new application; no physiological control demonstrated"
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.102-STRATIFIED-POLICY-GATE",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation intent, reactivity tested",
+      "LOCK": "attention",
+      "DECOUPLE": "reduced thought engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical claim",
+      "SILENT": "awareness without thought suppression",
+      "TRANSFER": "everyday transfer"
+    },
+    "architecture": {
+      "OBSERVER": "freeze eligibility before assignment; separate anchor and observation",
+      "SELECTOR": "locked stage-two policy only when eligible; compare screening-inclusive expected cost",
+      "OPERATOR": "retain seven; no deletion certified",
+      "LEARNER": "separate development and independent validation participants",
+      "GUARD": "veto missing/invalid anchors, unknown spillover, unsafe state or transport; no trade-off for safety"
+    },
+    "experiment": {
+      "design": "2x2 randomized SCAN vs matched external neutral attention and second-channel availability vs no second channel, stratify on preassignment missingness; additional randomized first-terminal-probe timing/visibility arm; random independent 1/7/28-day first probes without feedback; independent replication site; analyze intention-to-treat and predeclared strata",
+      "outcomes": [
+        "attention accuracy",
+        "return latency from mind wandering",
+        "acceptance separate validated self-report",
+        "emotion regulation separate behavioral and subjective measures",
+        "interoceptive accuracy against independent valid reference",
+        "positive affect",
+        "cognitive cost time and burden",
+        "adverse events independently tracked"
+      ],
+      "confounders": [
+        "expectancy",
+        "arousal",
+        "measurement order",
+        "sensor and report bias",
+        "missingness",
+        "operator dose/order and individual differences"
+      ],
+      "safety": "low intensity natural breathing only, stop distress, expert oversight; no clinical claim"
+    },
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "edges": [
+      {
+        "from": "adaptive item selection",
+        "to": "measurement burden",
+        "sign": "-",
+        "evidence": [
+          "37707947",
+          "34161155",
+          "24378399",
+          "35858721"
+        ],
+        "conditions": "instrument-specific; some retrospective"
+      },
+      {
+        "from": "repeated self-monitoring",
+        "to": "state change",
+        "sign": "mixed",
+        "evidence": [
+          "40453049"
+        ],
+        "conditions": "self-report noncausal"
+      },
+      {
+        "from": "EMA plus feedback",
+        "to": "clinical improvement",
+        "sign": "null",
+        "evidence": [
+          "33315003"
+        ],
+        "conditions": "specific RCT, not equivalence"
+      },
+      {
+        "from": "frozen eligibility and exclusion",
+        "to": "identifiability of decision degradation",
+        "sign": "+",
+        "evidence": [
+          "analytic mixture identity"
+        ],
+        "conditions": "individual exclusion not empirical"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function run(){\n const q=.25,e=.01,d=.01,g0=.72,b0=.05,G=.12,W=.05,alpha=.025;\n const logf=[0];for(let i=1;i<=2500;i++)logf[i]=logf[i-1]+Math.log(i);\n function pmf(n,p){if(p<=0)return Array.from({length:n+1},(_,i)=>i===0?1:0);if(p>=1)return Array.from({length:n+1},(_,i)=>i===n?1:0);return Array.from({length:n+1},(_,k)=>Math.exp(logf[n]-logf[k]-logf[n-k]+k*Math.log(p)+(n-k)*Math.log1p(-p)))}\n function gate(n,tg,tb,g,b){\n  const gg=pmf(n,tg),bb=pmf(n,tb);let kG=n+1,kB=-1,s=0;\n  for(let k=n;k>=0;k--){s+=gg[k];if(s<=alpha+1e-12)kG=k;else break}\n  s=0;for(let k=0;k<=n;k++){s+=bb[k];if(s<=alpha+1e-12)kB=k;else break}\n  if(kG>n||kB<0)return {kG,kB,power:0,riskG:0,riskB:0};\n  const rg=gg.slice(kG).reduce((a,b)=>a+b,0),rb=bb.slice(0,kB+1).reduce((a,b)=>a+b,0);\n  const pg=pmf(n,g);let power=0;for(let k=kG;k<=n;k++){if(pg[k]<1e-16)continue;const pb=pmf(n-k,b/(1-g));power+=pg[k]*pb.slice(0,kB+1).reduce((a,b)=>a+b,0)}\n  return {kG,kB,power:Math.min(1,power),riskG:rg,riskB:rb}\n }\n let checked=0,viol=0,maxRisk=0,identities=0,identityViol=0;\n // Exhaustive integer contingency tables: outside stratum frozen; baseline inside always U.\n for(let N=1;N<=18;N++)for(let m=0;m<=N;m++)for(let b=0;b<=m;b++)for(let g=0;g<=m-b;g++){identities++;let baselineGood=N-m,afterGood=N-m+g,degraded=b;if(afterGood-baselineGood!==g||degraded!==b)identityViol++}\n const rows=[];for(const mode of [\"targeted\",\"unstratified_marginal\"]){\n  const tG=mode===\"targeted\"?(G+d)/q+e:G+d+q*e,tB=mode===\"targeted\"?(W-d)/q-e:W-d-q*e;\n  const g=mode===\"targeted\"?g0:q*g0,b=mode===\"targeted\"?b0:q*b0;\n  for(let n=20;n<=(mode===\"targeted\"?400:1600);n+=10){const r=gate(n,tG,tB,g,b);checked++;maxRisk=Math.max(maxRisk,r.riskG,r.riskB);if(r.riskG>alpha+1e-10||r.riskB>alpha+1e-10)viol++;rows.push({mode,n,...r,referenceExpected:mode===\"targeted\"?n:q*n,screenExpected:mode===\"targeted\"?n/q:n,cost:mode===\"targeted\"?1.2*n:.3*n})}\n }\n const minimumPower={};for(const mode of [\"targeted\",\"unstratified_marginal\"]){minimumPower[mode]=rows.filter(r=>r.mode===mode&&r.power>=.9).sort((a,b)=>a.cost-b.cost)[0]??null}\n const economics=[];for(const H of [12,24,96]){const base=48*H;const best=rows.map(r=>({...r,total:40+r.cost+H*(48-10*r.power)})).sort((a,b)=>a.total-b.total)[0];economics.push({H,base,best:best.total<base?best:{mode:\"baseline\",total:base},saving:Math.max(0,base-best.total)})}\n return {parameters:{q,e,d,g0,b0,G,W,alpha,screen_cost:.05,reference_cost:1,setup:40,baseline_period:48,certified_saving:10},checked,viol,maxRisk,identities,identityViol,minimumPower,economics,negative:{outsideSpillover:.08,idealDegradation:q*b0,worstDegradation:q*b0+.08,threshold:W},grid:rows.map(({mode,n,power,cost})=>({mode,n,power,cost}))}\n}",
+    "output": {
+      "parameters": {
+        "q": 0.25,
+        "e": 0.01,
+        "d": 0.01,
+        "g0": 0.72,
+        "b0": 0.05,
+        "G": 0.12,
+        "W": 0.05,
+        "alpha": 0.025,
+        "screen_cost": 0.05,
+        "reference_cost": 1,
+        "setup": 40,
+        "baseline_period": 48,
+        "certified_saving": 10
+      },
+      "checked": 198,
+      "viol": 0,
+      "maxRisk": 0.024978591817064924,
+      "identities": 7314,
+      "identityViol": 0,
+      "minimumPower": {
+        "targeted": {
+          "mode": "targeted",
+          "n": 110,
+          "kG": 70,
+          "kB": 9,
+          "power": 0.9337265851512928,
+          "riskG": 0.015676236973956162,
+          "riskB": 0.024425277072958062,
+          "referenceExpected": 110,
+          "screenExpected": 440,
+          "cost": 132
+        },
+        "unstratified_marginal": {
+          "mode": "unstratified_marginal",
+          "n": 650,
+          "kG": 104,
+          "kB": 14,
+          "power": 0.9007574157004236,
+          "riskG": 0.02435840477600644,
+          "riskB": 0.015174713854525424,
+          "referenceExpected": 162.5,
+          "screenExpected": 650,
+          "cost": 195
+        }
+      },
+      "economics": [
+        {
+          "H": 12,
+          "base": 576,
+          "best": {
+            "mode": "baseline",
+            "total": 576
+          },
+          "saving": 0
+        },
+        {
+          "H": 24,
+          "base": 1152,
+          "best": {
+            "mode": "targeted",
+            "n": 110,
+            "kG": 70,
+            "kB": 9,
+            "power": 0.9337265851512928,
+            "riskG": 0.015676236973956162,
+            "riskB": 0.024425277072958062,
+            "referenceExpected": 110,
+            "screenExpected": 440,
+            "cost": 132,
+            "total": 1099.90561956369
+          },
+          "saving": 52.094380436310075
+        },
+        {
+          "H": 96,
+          "base": 4608,
+          "best": {
+            "mode": "targeted",
+            "n": 120,
+            "kG": 75,
+            "kB": 10,
+            "power": 0.9543721219192629,
+            "riskG": 0.022566450603299964,
+            "riskB": 0.02168356582423061,
+            "referenceExpected": 120,
+            "screenExpected": 480,
+            "cost": 144,
+            "total": 3875.802762957507
+          },
+          "saving": 732.1972370424928
+        }
+      ],
+      "negative": {
+        "outsideSpillover": 0.08,
+        "idealDegradation": 0.0125,
+        "worstDegradation": 0.0925,
+        "threshold": 0.05
+      },
+      "grid": [
+        {
+          "mode": "targeted",
+          "n": 20,
+          "power": 0,
+          "cost": 24
+        },
+        {
+          "mode": "targeted",
+          "n": 30,
+          "power": 0.15236194777147044,
+          "cost": 36
+        },
+        {
+          "mode": "targeted",
+          "n": 40,
+          "power": 0.32114802085415384,
+          "cost": 48
+        },
+        {
+          "mode": "targeted",
+          "n": 50,
+          "power": 0.4682512019135969,
+          "cost": 60
+        },
+        {
+          "mode": "targeted",
+          "n": 60,
+          "power": 0.587320236711879,
+          "cost": 72
+        },
+        {
+          "mode": "targeted",
+          "n": 70,
+          "power": 0.6808733143909236,
+          "cost": 84
+        },
+        {
+          "mode": "targeted",
+          "n": 80,
+          "power": 0.7534144607639207,
+          "cost": 96
+        },
+        {
+          "mode": "targeted",
+          "n": 90,
+          "power": 0.8093387822340548,
+          "cost": 108
+        },
+        {
+          "mode": "targeted",
+          "n": 100,
+          "power": 0.8523641600981647,
+          "cost": 120
+        },
+        {
+          "mode": "targeted",
+          "n": 110,
+          "power": 0.9337265851512928,
+          "cost": 132
+        },
+        {
+          "mode": "targeted",
+          "n": 120,
+          "power": 0.9543721219192629,
+          "cost": 144
+        },
+        {
+          "mode": "targeted",
+          "n": 130,
+          "power": 0.9647569425900546,
+          "cost": 156
+        },
+        {
+          "mode": "targeted",
+          "n": 140,
+          "power": 0.9726857313201422,
+          "cost": 168
+        },
+        {
+          "mode": "targeted",
+          "n": 150,
+          "power": 0.9798468980956515,
+          "cost": 180
+        },
+        {
+          "mode": "targeted",
+          "n": 160,
+          "power": 0.9921771260663731,
+          "cost": 192
+        },
+        {
+          "mode": "targeted",
+          "n": 170,
+          "power": 0.9939005476011323,
+          "cost": 204
+        },
+        {
+          "mode": "targeted",
+          "n": 180,
+          "power": 0.9954698646142319,
+          "cost": 216
+        },
+        {
+          "mode": "targeted",
+          "n": 190,
+          "power": 0.9964289289867201,
+          "cost": 228
+        },
+        {
+          "mode": "targeted",
+          "n": 200,
+          "power": 0.9971796586608709,
+          "cost": 240
+        },
+        {
+          "mode": "targeted",
+          "n": 210,
+          "power": 0.9990097837367415,
+          "cost": 252
+        },
+        {
+          "mode": "targeted",
+          "n": 220,
+          "power": 0.999214363085301,
+          "cost": 264
+        },
+        {
+          "mode": "targeted",
+          "n": 230,
+          "power": 0.9993757940941136,
+          "cost": 276
+        },
+        {
+          "mode": "targeted",
+          "n": 240,
+          "power": 0.9997867581279181,
+          "cost": 288
+        },
+        {
+          "mode": "targeted",
+          "n": 250,
+          "power": 0.9998297808103328,
+          "cost": 300
+        },
+        {
+          "mode": "targeted",
+          "n": 260,
+          "power": 0.9998639844327701,
+          "cost": 312
+        },
+        {
+          "mode": "targeted",
+          "n": 270,
+          "power": 0.9998932203456536,
+          "cost": 324
+        },
+        {
+          "mode": "targeted",
+          "n": 280,
+          "power": 0.9999634492257045,
+          "cost": 336
+        },
+        {
+          "mode": "targeted",
+          "n": 290,
+          "power": 0.999971207484083,
+          "cost": 348
+        },
+        {
+          "mode": "targeted",
+          "n": 300,
+          "power": 0.9999768044288746,
+          "cost": 360
+        },
+        {
+          "mode": "targeted",
+          "n": 310,
+          "power": 0.9999923518277579,
+          "cost": 372
+        },
+        {
+          "mode": "targeted",
+          "n": 320,
+          "power": 0.9999938131741285,
+          "cost": 384
+        },
+        {
+          "mode": "targeted",
+          "n": 330,
+          "power": 0.9999949947638815,
+          "cost": 396
+        },
+        {
+          "mode": "targeted",
+          "n": 340,
+          "power": 0.9999959811932528,
+          "cost": 408
+        },
+        {
+          "mode": "targeted",
+          "n": 350,
+          "power": 0.9999986759908771,
+          "cost": 420
+        },
+        {
+          "mode": "targeted",
+          "n": 360,
+          "power": 0.9999989333614345,
+          "cost": 432
+        },
+        {
+          "mode": "targeted",
+          "n": 370,
+          "power": 0.9999991330191081,
+          "cost": 444
+        },
+        {
+          "mode": "targeted",
+          "n": 380,
+          "power": 0.999999719772924,
+          "cost": 456
+        },
+        {
+          "mode": "targeted",
+          "n": 390,
+          "power": 0.999999771437731,
+          "cost": 468
+        },
+        {
+          "mode": "targeted",
+          "n": 400,
+          "power": 0.9999998136352661,
+          "cost": 480
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 20,
+          "power": 0,
+          "cost": 6
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 30,
+          "power": 0,
+          "cost": 9
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 40,
+          "power": 0,
+          "cost": 12
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 50,
+          "power": 0,
+          "cost": 15
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 60,
+          "power": 0,
+          "cost": 18
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 70,
+          "power": 0,
+          "cost": 21
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 80,
+          "power": 0,
+          "cost": 24
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 90,
+          "power": 0,
+          "cost": 27
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 100,
+          "power": 0.07736635927889998,
+          "cost": 30
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 110,
+          "power": 0.06697435804845754,
+          "cost": 33
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 120,
+          "power": 0.07569767263427454,
+          "cost": 36
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 130,
+          "power": 0.06505020021330686,
+          "cost": 39
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 140,
+          "power": 0.055949047112505215,
+          "cost": 42
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 150,
+          "power": 0.16929474062040353,
+          "cost": 45
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 160,
+          "power": 0.15160720919787782,
+          "cost": 48
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 170,
+          "power": 0.1356557396950317,
+          "cost": 51
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 180,
+          "power": 0.14629403698311608,
+          "cost": 54
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 190,
+          "power": 0.1304680865134212,
+          "cost": 57
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 200,
+          "power": 0.2559197859460034,
+          "cost": 60
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 210,
+          "power": 0.23468036469603806,
+          "cost": 63
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 220,
+          "power": 0.24836071417343214,
+          "cost": 66
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 230,
+          "power": 0.22718697855732187,
+          "cost": 69
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 240,
+          "power": 0.35746453539879774,
+          "cost": 72
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 250,
+          "power": 0.3338172457260963,
+          "cost": 75
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 260,
+          "power": 0.3490448576818515,
+          "cost": 78
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 270,
+          "power": 0.42879317956688595,
+          "cost": 81
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 280,
+          "power": 0.4061017571708086,
+          "cost": 84
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 290,
+          "power": 0.4262905041316906,
+          "cost": 87
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 300,
+          "power": 0.40302370848545094,
+          "cost": 90
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 310,
+          "power": 0.5115226240551624,
+          "cost": 93
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 320,
+          "power": 0.48943680919634525,
+          "cost": 96
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 330,
+          "power": 0.509262261348107,
+          "cost": 99
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 340,
+          "power": 0.48660882302642433,
+          "cost": 102
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 350,
+          "power": 0.5837894569571881,
+          "cost": 105
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 360,
+          "power": 0.5630963131060508,
+          "cost": 108
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 370,
+          "power": 0.5820151479717484,
+          "cost": 111
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 380,
+          "power": 0.560780926923497,
+          "cost": 114
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 390,
+          "power": 0.6461007279209596,
+          "cost": 117
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 400,
+          "power": 0.627196582629874,
+          "cost": 120
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 410,
+          "power": 0.6449024951886307,
+          "cost": 123
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 420,
+          "power": 0.6794810305294474,
+          "cost": 126
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 430,
+          "power": 0.6993977836100056,
+          "cost": 129
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 440,
+          "power": 0.6824257500077459,
+          "cost": 132
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 450,
+          "power": 0.6987688951584293,
+          "cost": 135
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 460,
+          "power": 0.7267562980999414,
+          "cost": 138
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 470,
+          "power": 0.7447581261050209,
+          "cost": 141
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 480,
+          "power": 0.7597543855267715,
+          "cost": 144
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 490,
+          "power": 0.7800526275974383,
+          "cost": 147
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 500,
+          "power": 0.7961493730111042,
+          "cost": 150
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 510,
+          "power": 0.783247294501931,
+          "cost": 153
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 520,
+          "power": 0.7967547407019372,
+          "cost": 156
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 530,
+          "power": 0.8127722456172047,
+          "cost": 159
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 540,
+          "power": 0.8270721398621863,
+          "cost": 162
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 550,
+          "power": 0.8158501923362238,
+          "cost": 165
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 560,
+          "power": 0.8501094564953003,
+          "cost": 168
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 570,
+          "power": 0.840503703279954,
+          "cost": 171
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 580,
+          "power": 0.8531665891133674,
+          "cost": 174
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 590,
+          "power": 0.8595537603114609,
+          "cost": 177
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 600,
+          "power": 0.8723338635701704,
+          "cost": 180
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 610,
+          "power": 0.8640088973012068,
+          "cost": 183
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 620,
+          "power": 0.875193884634211,
+          "cost": 186
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 630,
+          "power": 0.898075282199069,
+          "cost": 189
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 640,
+          "power": 0.8911416208187285,
+          "cost": 192
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 650,
+          "power": 0.9007574157004236,
+          "cost": 195
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 660,
+          "power": 0.9035160683905532,
+          "cost": 198
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 670,
+          "power": 0.9130514156293335,
+          "cost": 201
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 680,
+          "power": 0.9070742716545591,
+          "cost": 204
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 690,
+          "power": 0.922629910010971,
+          "cost": 207
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 700,
+          "power": 0.9174143773746828,
+          "cost": 210
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 710,
+          "power": 0.9257363953753927,
+          "cost": 213
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 720,
+          "power": 0.9205865474077078,
+          "cost": 216
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 730,
+          "power": 0.9337423558234665,
+          "cost": 219
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 740,
+          "power": 0.9407384163285396,
+          "cost": 222
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 750,
+          "power": 0.9364957962636506,
+          "cost": 225
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 760,
+          "power": 0.9469249097862796,
+          "cost": 228
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 770,
+          "power": 0.9431966399301558,
+          "cost": 231
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 780,
+          "power": 0.9492841400832664,
+          "cost": 234
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 790,
+          "power": 0.9486198941103756,
+          "cost": 237
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 800,
+          "power": 0.9544679542411285,
+          "cost": 240
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 810,
+          "power": 0.9512511698948736,
+          "cost": 243
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 820,
+          "power": 0.9586968982769646,
+          "cost": 246
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 830,
+          "power": 0.9635477124544978,
+          "cost": 249
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 840,
+          "power": 0.9608984937105498,
+          "cost": 252
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 850,
+          "power": 0.965304220277704,
+          "cost": 255
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 860,
+          "power": 0.9644673016804525,
+          "cost": 258
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 870,
+          "power": 0.9686728921182567,
+          "cost": 261
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 880,
+          "power": 0.9663880120749517,
+          "cost": 264
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 890,
+          "power": 0.9714593360208279,
+          "cost": 267
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 900,
+          "power": 0.9694044054916517,
+          "cost": 270
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 910,
+          "power": 0.9730518708799915,
+          "cost": 273
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 920,
+          "power": 0.9771034271172596,
+          "cost": 276
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 930,
+          "power": 0.9754108252603502,
+          "cost": 279
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 940,
+          "power": 0.9784160003530745,
+          "cost": 282
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 950,
+          "power": 0.9774259730954257,
+          "cost": 285
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 960,
+          "power": 0.9802612954056544,
+          "cost": 288
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 970,
+          "power": 0.978798100641515,
+          "cost": 291
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 980,
+          "power": 0.9818493345727372,
+          "cost": 294
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 990,
+          "power": 0.9841721884104816,
+          "cost": 297
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1000,
+          "power": 0.9829704211199064,
+          "cost": 300
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1010,
+          "power": 0.9854237528727832,
+          "cost": 303
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1020,
+          "power": 0.9843249239714031,
+          "cost": 306
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1030,
+          "power": 0.9863361653460083,
+          "cost": 309
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1040,
+          "power": 0.9852970283386054,
+          "cost": 312
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1050,
+          "power": 0.9874052398937155,
+          "cost": 315
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1060,
+          "power": 0.9890475745628684,
+          "cost": 318
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1070,
+          "power": 0.988196103824189,
+          "cost": 321
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1080,
+          "power": 0.9898914683622141,
+          "cost": 324
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1090,
+          "power": 0.9891103991846566,
+          "cost": 327
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1100,
+          "power": 0.9905327817443826,
+          "cost": 330
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1110,
+          "power": 0.9899236324150718,
+          "cost": 333
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1120,
+          "power": 0.9912555024345588,
+          "cost": 336
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1130,
+          "power": 0.9924138710696927,
+          "cost": 339
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1140,
+          "power": 0.991901422568412,
+          "cost": 342
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1150,
+          "power": 0.992985212038113,
+          "cost": 345
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1160,
+          "power": 0.9924311578927715,
+          "cost": 348
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1170,
+          "power": 0.9934980922336777,
+          "cost": 351
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1180,
+          "power": 0.9929863546195894,
+          "cost": 354
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1190,
+          "power": 0.9939252448919453,
+          "cost": 357
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1200,
+          "power": 0.9947852997540999,
+          "cost": 360
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1210,
+          "power": 0.9943665586874613,
+          "cost": 363
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1220,
+          "power": 0.9951290104832193,
+          "cost": 366
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1230,
+          "power": 0.9947678779409536,
+          "cost": 369
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1240,
+          "power": 0.9954796905558472,
+          "cost": 372
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1250,
+          "power": 0.9960977279609374,
+          "cost": 375
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1260,
+          "power": 0.9957775442793761,
+          "cost": 378
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1270,
+          "power": 0.9963762979861703,
+          "cost": 381
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1280,
+          "power": 0.9960798436499274,
+          "cost": 384
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1290,
+          "power": 0.9966155870040108,
+          "cost": 387
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1300,
+          "power": 0.9963559183030506,
+          "cost": 390
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1310,
+          "power": 0.9968559573824217,
+          "cost": 393
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1320,
+          "power": 0.9972895675317609,
+          "cost": 396
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1330,
+          "power": 0.9970760012900206,
+          "cost": 399
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1340,
+          "power": 0.9974806283237969,
+          "cost": 402
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1350,
+          "power": 0.9972710286508475,
+          "cost": 405
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1360,
+          "power": 0.9976559121696915,
+          "cost": 408
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1370,
+          "power": 0.997982860361067,
+          "cost": 411
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1380,
+          "power": 0.997812249296389,
+          "cost": 414
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1390,
+          "power": 0.9981224107270312,
+          "cost": 417
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1400,
+          "power": 0.9979639039990708,
+          "cost": 420
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1410,
+          "power": 0.9982475698501198,
+          "cost": 423
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1420,
+          "power": 0.9981038496415988,
+          "cost": 426
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1430,
+          "power": 0.998368399566807,
+          "cost": 429
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1440,
+          "power": 0.9985973587937385,
+          "cost": 432
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1450,
+          "power": 0.9984800492906905,
+          "cost": 435
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1460,
+          "power": 0.998693575584736,
+          "cost": 438
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1470,
+          "power": 0.9985817052340639,
+          "cost": 441
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1480,
+          "power": 0.9987825905767796,
+          "cost": 444
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1490,
+          "power": 0.998954730234879,
+          "cost": 447
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1500,
+          "power": 0.9988638897678731,
+          "cost": 450
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1510,
+          "power": 0.9990256535126119,
+          "cost": 453
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1520,
+          "power": 0.9989411032870205,
+          "cost": 456
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1530,
+          "power": 0.9990906075145042,
+          "cost": 459
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1540,
+          "power": 0.9992207483618095,
+          "cost": 462
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1550,
+          "power": 0.9991521669038818,
+          "cost": 465
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1560,
+          "power": 0.9992725954144386,
+          "cost": 468
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1570,
+          "power": 0.9992093324422093,
+          "cost": 471
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1580,
+          "power": 0.9993216440061644,
+          "cost": 474
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1590,
+          "power": 0.9992620635231177,
+          "cost": 477
+        },
+        {
+          "mode": "unstratified_marginal",
+          "n": 1600,
+          "power": 0.9993672243778746,
+          "cost": 480
+        }
+      ]
+    },
+    "classification": "executed synthetic numerical exact binomial power (floating point) and integer identity enumeration; not human data"
+  },
+  "APOLLO_69": {
+    "purpose": "screening, reference and failed certificate costs explicitly priced; compare fixed sample designs",
+    "cost": "40 + validation + H*(48-10*pass_probability); baseline 48H",
+    "limits": "registry selection and calibration/safety costs not measured; comparator marginal only, conditional unstratified design may close gap; no price-based safety override"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "freeze SCAN eligibility before randomized additional observation; separately gate true gain and degradation",
+    "ATARAXIA_to_BKM": "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?"
+  },
+  "negative_null": "Outside-stratum spillover 0.08 can increase overall degradation from .0125 to .0925 while eligible outcomes unchanged; no proof of physiology or generalization.",
+  "red_team": [
+    "conditional eligibility selected after randomization invalidates identity",
+    "measurement reactivity may alter common target; e and d unverified",
+    "outside identical policy implementation is not proof of no anticipatory or systemic effects",
+    "sample grid not global optimum; floating point power approximate",
+    "screening assumes 1/q expected attempts, no selection bias; source overlap unverified"
+  ],
+  "next_frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
+  "open_questions": [
+    "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?"
+  ],
+  "safety": "Only public science, mathematics, simulation, safe design; no risky experiments or medication changes."
+}
