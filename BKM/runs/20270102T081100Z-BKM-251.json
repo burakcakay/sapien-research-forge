@@ -1,0 +1,573 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-251",
+  "slot_utc": "20270102T081100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-250",
+    "path": "BKM/runs/20270102T071100Z-BKM-250.json",
+    "commit": "322b212d99e1f0d1f03af813fe815e52eb528621",
+    "checkpoint_blob": "b46c6c95526dd3e0243ea96a5c06f62889b4bba2",
+    "frontier": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION"
+  },
+  "source_ledger": [
+    {
+      "author": "Heo and Kim",
+      "date": "2025",
+      "doi": "10.1109/tnsre.2025.3594341",
+      "pmid": "40742862",
+      "type": "human repeated-day BCI comparison",
+      "n": null,
+      "control": "same-day versus day-one trained decoder; five days",
+      "measurement": "P300 appliance control decoder performance",
+      "unit": null,
+      "effect": "frozen decoder degraded on later days; common ERP extraction improved later performance",
+      "uncertainty": null,
+      "confounder": "task-specific BCI, adaptation and decoder differences; no direct skill retention criterion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40742862/",
+      "species": "human",
+      "access": "abstract or indexed excerpt",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Kanda et al.",
+      "date": "2024-07",
+      "doi": "10.1109/embc53108.2024.10782616",
+      "pmid": "40039945",
+      "type": "human conference study",
+      "n": null,
+      "control": "simulated calibration vs operation motor imagery",
+      "measurement": "EEG classification accuracy",
+      "unit": null,
+      "effect": "significant decrease during operation condition",
+      "uncertainty": null,
+      "confounder": "context, psychological state and decoder effects confounded",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/40039945/",
+      "species": "human",
+      "access": "abstract or indexed excerpt",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": null,
+      "date": "2026-11-12",
+      "doi": "10.1109/bmeicon70815.2026.11773030",
+      "pmid": null,
+      "type": "human conference study and single-person cross-session case",
+      "n": 31,
+      "control": "blocked within-subject CV, leave-one-subject-out, separate session case",
+      "measurement": "four-class SSVEP classification accuracy",
+      "unit": "percent",
+      "effect": {
+        "within": 74,
+        "LOSO": 32.8,
+        "same_session_single_case": 77.8,
+        "cross_session": "chance"
+      },
+      "uncertainty": null,
+      "confounder": "one cross-session test user; conference abstract; no causal skill measure",
+      "url": "https://ieeexplore.ieee.org/abstract/document/11773030",
+      "species": "human",
+      "access": "abstract or indexed excerpt",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Pamplona et al.",
+      "date": "2025",
+      "doi": "10.1002/hbm.70279",
+      "pmid": "40626604",
+      "type": "human preregistered mega-analysis",
+      "n": null,
+      "control": "eight fMRI neurofeedback datasets; feedback vs regulation epochs",
+      "measurement": "network activation and connectivity",
+      "unit": null,
+      "effect": "feedback associated with reward and attention networks; no positive regulation-block result",
+      "uncertainty": null,
+      "confounder": "pooled heterogeneous studies; possible cohort overlap; timing of recalibration",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12235576/",
+      "species": "human",
+      "access": "abstract or indexed excerpt",
+      "historical_cohort_independence": null
+    }
+  ],
+  "source_summary": {
+    "screened": 7,
+    "new_unique_reports": 4,
+    "new_dois": 4,
+    "new_pmids": 3,
+    "duplicates": [
+      "10.1016/j.neuroimage.2026.122269",
+      "10.1038/s42003-024-06784-4",
+      "10.1038/s41551-025-01536-z"
+    ],
+    "independent_historical_cohorts": null
+  },
+  "BKM": {
+    "model": "Ξ-ANCHOR-REPLAY-OPTION",
+    "types": {
+      "x": "bounded latent endpoint-specific skill mean [0,1]",
+      "y": "frozen primary proxy",
+      "a": "independent common-target reference mean",
+      "e": "externally validated absolute anchor bias bound",
+      "b": "primary proxy error y-x",
+      "t": "chronological first-contact cohort",
+      "d": "difference between times"
+    },
+    "state": "dx/dt=F(x,u,v,w;theta); y=H_t(x)+epsilon; a=J_t(x)+eta; u voluntary input, v external feedback, w biological/context disturbances. x here is a normalized skill endpoint, not whole physiology.",
+    "derivation": "For t=0,1 assume |a_t-x_t|<=e_t on common-target scale. Define l_t=max(0,a_t-e_t), h_t=min(1,a_t+e_t). Then Δx in [l1-h0,h1-l0]; Δb=Δy-Δx in [Δy-h1+l0,Δy-l1+h0]. The joint identified set is a line segment, not a rectangle; endpoints attainable absent extra constraints. Sampling intervals and transport/reactivity budgets must be simultaneous and incorporated into l,h. Replay frozen and refreshed decoder on identical archived raw record isolates algorithmic output difference only, not truth or device drift. Known interval arithmetic, application not general new theorem.",
+    "negative_witness": {
+      "y": [
+        0.8,
+        0.6
+      ],
+      "world_skill_decay": {
+        "x": [
+          0.8,
+          0.6
+        ],
+        "b": [
+          0,
+          0
+        ]
+      },
+      "world_proxy_drift": {
+        "x": [
+          0.8,
+          0.8
+        ],
+        "b": [
+          0,
+          -0.2
+        ]
+      },
+      "anchor": [
+        0.8,
+        0.8
+      ],
+      "e": [
+        0.02,
+        0.02
+      ],
+      "skill_change": [
+        -0.04,
+        0.04
+      ],
+      "bias_change": [
+        -0.24,
+        -0.16
+      ]
+    },
+    "assumptions": "reference validity not inferred from agreement; independent participant cohorts or matched population, no hidden attrition, same endpoint scale, no interim optional feedback; no physiological selectivity or clinical harm claim",
+    "falsification": "independent chronological anchors outside preregistered error bands, lost target support, or reactivity incompatible with common target veto separation; compare future audit success lower bound on held-out histories",
+    "claim_type": "analytic and synthetic"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.106-ANCHOR-REPLAY-OPTION",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "freeze raw data and scoring versions; distinguish skill, device/label drift and reactivity",
+      "SELECTOR": "renew only when valid and positive conservative value; otherwise baseline",
+      "OPERATOR": "retain seven; SCAN omission randomized candidate",
+      "LEARNER": "disjoint calibration, chronological first-probe and independent replication",
+      "GUARD": "separate adverse events and stop; abstain on unsupported anchor or expired validation; no risk tradeoff"
+    },
+    "design": "Time/expectation-matched active attention control crossed with SCAN inclusion; randomize optional interim audit exposure separately, including zero interim audit. Independent first terminal cohorts days 1,7,28, feedback hidden; blind scoring frozen versus refreshed decoder on identical raw record, independent low-reactivity reference only if previously validated, randomize reference order in separate calibration cohort. Measure expectations and common arousal, dropout and adverse events; no generalization from same-session calibration. Independent replication; order and duration optimization only after held-out confirmation. Natural breathing, low intensity, stop if discomfort.",
+    "outcomes": [
+      "attention task accuracy",
+      "return from mind wandering latency",
+      "acceptance self-report",
+      "emotion regulation task and report",
+      "interoceptive accuracy independent task",
+      "positive affect rating",
+      "cognitive time and burden",
+      "safety adverse events and stopping"
+    ],
+    "hypothesis": "SCAN and calibration frequency can be reduced without loss of independently measured retained skill, conditional on validation; no deletion certified"
+  },
+  "HOLODATA": {
+    "nodes": [
+      "skill",
+      "primary proxy",
+      "anchor",
+      "decoder version",
+      "context",
+      "audit",
+      "feedback",
+      "cost",
+      "GUARD"
+    ],
+    "edges": [
+      {
+        "from": "skill",
+        "to": "primary proxy",
+        "sign": "?",
+        "type": "hypothesis",
+        "condition": "target-specific H_t"
+      },
+      {
+        "from": "decoder version",
+        "to": "primary proxy",
+        "sign": "?",
+        "type": "analytic",
+        "condition": "identical archived record replay"
+      },
+      {
+        "from": "anchor error",
+        "to": "skill interval width",
+        "sign": "+",
+        "type": "analytic",
+        "condition": "set inclusion"
+      },
+      {
+        "from": "audit",
+        "to": "skill",
+        "sign": "?",
+        "type": "hypothesis",
+        "condition": "possible retraining; randomized exposure"
+      },
+      {
+        "from": "audit",
+        "to": "cost",
+        "sign": "+",
+        "type": "analytic",
+        "condition": "positive attempt cost"
+      },
+      {
+        "from": "expired certificate",
+        "to": "GUARD abstention",
+        "sign": "+",
+        "type": "design",
+        "condition": "mandatory"
+      }
+    ],
+    "source_ids": [
+      "10.1109/tnsre.2025.3594341",
+      "10.1109/embc53108.2024.10782616",
+      "10.1109/bmeicon70815.2026.11773030",
+      "10.1002/hbm.70279"
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function lattice(){let tests=0,points=0,viol=0,strict=0;for(let a0=0;a0<=10;a0++)for(let a1=0;a1<=10;a1++)for(let e0=0;e0<=2;e0++)for(let e1=0;e1<=2;e1++)for(let y0=0;y0<=10;y0++)for(let y1=0;y1<=10;y1++){let l0=Math.max(0,a0-e0),h0=Math.min(10,a0+e0),l1=Math.max(0,a1-e1),h1=Math.min(10,a1+e1),L=l1-h0,U=h1-l0,d=y1-y0,min=99,max=-99,bmin=99,bmax=-99;for(let x0=l0;x0<=h0;x0++)for(let x1=l1;x1<=h1;x1++){let z=x1-x0,b=d-z;points++;min=Math.min(min,z);max=Math.max(max,z);bmin=Math.min(bmin,b);bmax=Math.max(bmax,b)}tests++;if(min!==L||max!==U||bmin!==d-U||bmax!==d-L)viol++;if(U-L<2*(e0+e1))strict++}return {tests,points,viol,strict}}\nfunction econ(H,p,life=3,c=8,g=5,setup=25){const V=Array.from({length:H+1},()=>Array(life+1).fill(0)),P=Array.from({length:H+1},()=>Array(life+1).fill(\"off\"));for(let t=1;t<=H;t++)for(let a=0;a<=life;a++){let next=Math.min(life,a+1),opts=[[\"off\",V[t-1][next]],[\"audit\",-c+p*(g+V[t-1][1])+(1-p)*V[t-1][life]]];if(a<life)opts.push([\"use\",g+V[t-1][next]]);opts.sort((x,y)=>y[1]-x[1]);[P[t][a],V[t][a]]=opts[0]}let fixed=Array(life+1).fill(0);for(let t=1;t<=H;t++){let z=fixed;fixed=z.map((_,a)=>a<life?g+z[Math.min(life,a+1)]:-c+p*(g+z[1])+(1-p)*z[life])}return {H,p,life,conditionalNet:V[H][0]-setup,optionNet:Math.max(0,V[H][0]-setup),fixedRetryNet:fixed[0]-setup,firstExpiredAction:P[Math.max(0,H-life)][life]}}\nconsole.log(JSON.stringify({lattice:lattice(),economics:[1,.9,.8,.6,.4].flatMap(p=>[1,2,3].map(l=>econ(28,p,l)))}))",
+    "output": {
+      "lattice": {
+        "tests": 131769,
+        "points": 1002001,
+        "viol": 0,
+        "strict": 43560
+      },
+      "economics": [
+        {
+          "H": 28,
+          "p": 1,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -101,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 1,
+          "life": 2,
+          "conditionalNet": 11,
+          "optionNet": 11,
+          "fixedRetryNet": 11,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 1,
+          "life": 3,
+          "conditionalNet": 46,
+          "optionNet": 46,
+          "fixedRetryNet": 43,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -114.5,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 2,
+          "conditionalNet": -1.5749000501683383,
+          "optionNet": 0,
+          "fixedRetryNet": -3.2979853837878537,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.9,
+          "life": 3,
+          "conditionalNet": 37.6707058971361,
+          "optionNet": 37.6707058971361,
+          "fixedRetryNet": 35.961463142197225,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -128,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -17.215505967668804,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.8,
+          "life": 3,
+          "conditionalNet": 26.922699495652353,
+          "optionNet": 26.922699495652353,
+          "fixedRetryNet": 25.38294010915734,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -155,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -49.843746001990745,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.6,
+          "life": 3,
+          "conditionalNet": 0.8263943418217821,
+          "optionNet": 0.8263943418217821,
+          "fixedRetryNet": -2.3509969019860293,
+          "firstExpiredAction": "audit"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 1,
+          "conditionalNet": -20,
+          "optionNet": 0,
+          "fixedRetryNet": -182,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 2,
+          "conditionalNet": -15,
+          "optionNet": 0,
+          "fixedRetryNet": -91.53061224479688,
+          "firstExpiredAction": "off"
+        },
+        {
+          "H": 28,
+          "p": 0.4,
+          "life": 3,
+          "conditionalNet": -10,
+          "optionNet": 0,
+          "fixedRetryNet": -41.851894305044055,
+          "firstExpiredAction": "off"
+        }
+      ]
+    },
+    "scope": "integer grid verification, exact finite horizon DP, no biological data"
+  },
+  "APOLLO_69": {
+    "model": "State age 0..L, L expired. Use only age<L, net g=5; off baseline incremental zero; audit costs 8, success yields use in same period and next age 1, failure yields no use and age L (conservative invalidation). Setup 25 includes successful initial calibration. DP finite horizon, compare mandatory retry after expiry. p is a hypothetical conditional lower success bound; using it conservatively requires success continuation value >= failure value, no hidden history effects. V=max(off,use if valid,-c+p(g+Vnext(1))+(1-p)Vnext(L)).",
+    "assumptions": "conditional lower p and minimum validity life L are hypothetical, not established. Fixed retry can incur negative value; acquisition optional. Mandatory clinical safety surveillance excluded from incremental comparison because assumed identical, must be priced if differential. Audit and acquisition never relax safety gate.",
+    "results": [
+      {
+        "H": 28,
+        "p": 1,
+        "life": 1,
+        "conditionalNet": -20,
+        "optionNet": 0,
+        "fixedRetryNet": -101,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 1,
+        "life": 2,
+        "conditionalNet": 11,
+        "optionNet": 11,
+        "fixedRetryNet": 11,
+        "firstExpiredAction": "audit"
+      },
+      {
+        "H": 28,
+        "p": 1,
+        "life": 3,
+        "conditionalNet": 46,
+        "optionNet": 46,
+        "fixedRetryNet": 43,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.9,
+        "life": 1,
+        "conditionalNet": -20,
+        "optionNet": 0,
+        "fixedRetryNet": -114.5,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.9,
+        "life": 2,
+        "conditionalNet": -1.5749000501683383,
+        "optionNet": 0,
+        "fixedRetryNet": -3.2979853837878537,
+        "firstExpiredAction": "audit"
+      },
+      {
+        "H": 28,
+        "p": 0.9,
+        "life": 3,
+        "conditionalNet": 37.6707058971361,
+        "optionNet": 37.6707058971361,
+        "fixedRetryNet": 35.961463142197225,
+        "firstExpiredAction": "audit"
+      },
+      {
+        "H": 28,
+        "p": 0.8,
+        "life": 1,
+        "conditionalNet": -20,
+        "optionNet": 0,
+        "fixedRetryNet": -128,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.8,
+        "life": 2,
+        "conditionalNet": -15,
+        "optionNet": 0,
+        "fixedRetryNet": -17.215505967668804,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.8,
+        "life": 3,
+        "conditionalNet": 26.922699495652353,
+        "optionNet": 26.922699495652353,
+        "fixedRetryNet": 25.38294010915734,
+        "firstExpiredAction": "audit"
+      },
+      {
+        "H": 28,
+        "p": 0.6,
+        "life": 1,
+        "conditionalNet": -20,
+        "optionNet": 0,
+        "fixedRetryNet": -155,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.6,
+        "life": 2,
+        "conditionalNet": -15,
+        "optionNet": 0,
+        "fixedRetryNet": -49.843746001990745,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.6,
+        "life": 3,
+        "conditionalNet": 0.8263943418217821,
+        "optionNet": 0.8263943418217821,
+        "fixedRetryNet": -2.3509969019860293,
+        "firstExpiredAction": "audit"
+      },
+      {
+        "H": 28,
+        "p": 0.4,
+        "life": 1,
+        "conditionalNet": -20,
+        "optionNet": 0,
+        "fixedRetryNet": -182,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.4,
+        "life": 2,
+        "conditionalNet": -15,
+        "optionNet": 0,
+        "fixedRetryNet": -91.53061224479688,
+        "firstExpiredAction": "off"
+      },
+      {
+        "H": 28,
+        "p": 0.4,
+        "life": 3,
+        "conditionalNet": -10,
+        "optionNet": 0,
+        "fixedRetryNet": -41.851894305044055,
+        "firstExpiredAction": "off"
+      }
+    ]
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use joint skill/bias change interval and frozen replay; don't adapt operator on proxy decline alone.",
+    "ATARAXIA_to_BKM": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?"
+  },
+  "negative_null": [
+    "Same primary time series is consistent with skill loss or measurement drift.",
+    "Recalibration recovery does not establish stored skill or feedback-free retention.",
+    "No clinical superiority, new biological control, bidirectionality, or selective reachability established."
+  ],
+  "red_team": [
+    "Anchor can drift together with proxy; randomization does not supply ground truth.",
+    "Chronological cohorts can differ in case mix; bound transport or abstain.",
+    "Audit may retrain and fails may correlate; DP cannot use unconditional average success as a history-wise lower bound.",
+    "Normalized endpoint and cost units are synthetic; no clinical safety certification."
+  ],
+  "next_frontier": {
+    "id": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
+    "question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?"
+  },
+  "open_questions": [
+    "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
+    "Actual acquisition/maintenance costs, independent anchor truth, reactivity, selectivity, feedback-free retention and context transfer remain unknown."
+  ],
+  "safety": "Research only. Low-intensity natural breathing only; no drug, cardiac, breath or extreme interventions. Stop for adverse effects and seek qualified oversight when needed; not treatment."
+}
