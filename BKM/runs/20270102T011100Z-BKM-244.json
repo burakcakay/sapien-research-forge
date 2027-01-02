@@ -1,0 +1,506 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-244",
+  "slot_utc": "20270102T011100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-243",
+    "path": "BKM/runs/20270102T001100Z-BKM-243.json",
+    "commit": "ea3b78d0f003bd2e1dfc258f95be6259ea30f9b0",
+    "frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT"
+  },
+  "source_ledger": [
+    {
+      "author": "Mobley et al.",
+      "date": "2026-03-31",
+      "doi": "10.2196/81123",
+      "pmid": "41915671",
+      "n": 299,
+      "type": "observational_human",
+      "species": "human",
+      "control": "five nights, Little test, RF/logistic",
+      "measurement": "missing nights (%)",
+      "effect": "455/1495 missing; 37/299 all nights missing; models consistent with MAR",
+      "uncertainty": "Little p<.001; RF AUC .7",
+      "confounder": "MNAR not excluded by observed data; device/behavior",
+      "direction": "counterevidence_to_universal_MNAR",
+      "access": "full text selected methods/results",
+      "url": "https://mhealth.jmir.org/2026/1/e81123",
+      "new": false
+    },
+    {
+      "author": "Cho et al.",
+      "date": "2025-10-30",
+      "doi": "10.2196/65350",
+      "pmid": "41167252",
+      "n": 218,
+      "type": "observational_secondary_and_simulation",
+      "species": "human",
+      "control": "alternative missingness models; 218/246 retained",
+      "measurement": "daily standardized PA, energy, missingness probit coefficient",
+      "effect": "lower PA associated with more missing PA; energy to PA detected only under joint model",
+      "uncertainty": "95% CrI PA missingness [-1.528,-1.441]; energy->PA [.012,.049]",
+      "confounder": "model-dependent MNAR; exclusion of >80% missing; observational",
+      "direction": "support",
+      "access": "full text selected methods/results",
+      "url": "https://mhealth.jmir.org/2025/1/e65350",
+      "new": false
+    },
+    {
+      "author": "Murray et al.",
+      "date": "2022-11-10",
+      "doi": "10.1016/j.jad.2022.11.014",
+      "pmid": "36372127",
+      "n": 260,
+      "type": "observational_human",
+      "species": "human",
+      "control": "within-person lagged EMA models",
+      "measurement": "next-prompt nonresponse",
+      "effect": "stress and negative affect predict missed next prompt; several predictors null",
+      "uncertainty": null,
+      "confounder": "no concurrent data at missed prompts",
+      "direction": "mixed",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36372127/",
+      "new": true
+    },
+    {
+      "author": "Yang et al.",
+      "date": "2024-01-04",
+      "doi": "10.1177/10731911231216948",
+      "pmid": "38174693",
+      "n": 145,
+      "type": "observational_human",
+      "species": "human",
+      "control": "scheduled vs later-retrieved surveys",
+      "measurement": "completion percent",
+      "effect": "51.4% to 72.6% after later responses",
+      "uncertainty": null,
+      "confounder": "later reports not verified past truth; selected sample",
+      "direction": "support",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38174693/",
+      "new": true
+    },
+    {
+      "author": "Van Der Donckt et al.",
+      "date": "2024-07-30",
+      "doi": "10.1038/s41598-024-67767-3",
+      "pmid": "39079945",
+      "n": null,
+      "type": "observational_methods",
+      "species": "human",
+      "control": "two existing datasets",
+      "measurement": "wearable missing segments/feature variability",
+      "effect": "technical and activity-dependent missingness; open pipeline",
+      "uncertainty": null,
+      "confounder": "no universal latent truth; dataset overlap possible",
+      "direction": "support",
+      "access": "abstract and full text missingness section",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11289092/",
+      "new": true
+    }
+  ],
+  "source_summary": {
+    "screened": 5,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "name": "Ξ-COVERAGE-STRATIFIED-BRIDGE",
+    "state_model": {
+      "observation": "y=H(x)+epsilon; C=1 if timestamped archive available; A=H_A(x(t-))+epsilon_A only for C=1; R=H_R(x(t+))+epsilon_R",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "x": "latent precontact binary target X and skill",
+      "u": "safe voluntary input",
+      "v": "probe, invitation, feedback",
+      "w": "context, expectancy, arousal, artifacts",
+      "theta": null
+    },
+    "types": {
+      "C": "archive coverage bit",
+      "A": "binary archive proxy",
+      "R": "binary recontact label",
+      "X": "binary precontact truth",
+      "D": "covered disagreements A!=R",
+      "B0": "archive errors among A=R",
+      "B1": "archive errors among A!=R",
+      "U": "uncovered errors",
+      "E": "whole cohort R!=X count"
+    },
+    "derivation": "Binary XOR E=D+B0-B1+U. For covered size Nc, D and B=B0+B1, sharp covered interval [abs(D-B), min(D+B,2*Nc-D-B)] via feasible overlap B1. Without uncovered reference U in [0,Nu]. Sample E directly within C=1,A=R; C=1,A!=R; C=0 if valid precontact references exist. Test null sum e_s>=T via max over sum e_s=T of P(sum J_s<=h), J_s hypergeom(N_s,e_s,k_s). Monotone coupling gives boundary sufficiency; certificate E<=T-1 on acceptance at false-certification probability <=alpha. Known binary contingency algebra and exact sampling, new application not claimed theorem.",
+    "classification": "analytic + executed synthetic grid; not biological validation",
+    "falsification": "Reject if timestamp/reference validity, membership, sampling or transfer conditions fail; independent reference and preregistered cost/coverage test."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
+    "prototype": "ATARAXIA-12 unchanged",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "components": {
+      "OBSERVER": "coverage, agreement, reference provenance; no substitute for missing affect",
+      "SELECTOR": "frozen sample allocation on independent pilot or valid fallback",
+      "OPERATOR": "seven operators retained",
+      "LEARNER": "independent participant-level reference calibration",
+      "GUARD": "uncovered truth veto, adverse unresolved outcomes, separate hard safety gate"
+    },
+    "experiment": {
+      "design": "2x2 randomized SCAN vs duration/expectancy-matched neutral attention × feedback-hidden archive vs minimal measurement; independent randomized reference feasibility pilot; first terminal probes at 1/7/28 days assigned between participants",
+      "outcomes": [
+        "attention accuracy",
+        "mind-wandering return latency",
+        "acceptance scale",
+        "emotion regulation",
+        "interoceptive accuracy against valid task reference",
+        "positive affect",
+        "cognitive time/effort",
+        "adverse events and dropout"
+      ],
+      "controls": "active comparator, expectancy measured, common arousal tracked without causal mediator assumption, measurement bias, independent replication, locked thresholds; no operator deletion from null alone",
+      "safety": "low intensity natural breathing, stop on distress; no clinical substitution; expert oversight as needed"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "context",
+      "latent X",
+      "archive C",
+      "archive A",
+      "recontact R",
+      "reference audit",
+      "missingness",
+      "certification",
+      "cost",
+      "negative affect",
+      "completion",
+      "worst-case error upper bound",
+      "uncertainty"
+    ],
+    "edges": [
+      {
+        "from": "context",
+        "to": "archive C",
+        "sign": "mixed",
+        "evidence": [
+          "10.2196/65350",
+          "10.2196/81123"
+        ],
+        "conditions": "observational"
+      },
+      {
+        "from": "negative affect",
+        "to": "missingness",
+        "sign": "+",
+        "evidence": [
+          "10.1016/j.jad.2022.11.014"
+        ],
+        "conditions": "lagged association"
+      },
+      {
+        "from": "recontact R",
+        "to": "completion",
+        "sign": "+",
+        "evidence": [
+          "10.1177/10731911231216948"
+        ],
+        "conditions": "recovery not truth"
+      },
+      {
+        "from": "archive C",
+        "to": "worst-case error upper bound",
+        "sign": "-",
+        "evidence": [
+          "analytic XOR"
+        ],
+        "conditions": "increased coverage with fixed verified covered error"
+      },
+      {
+        "from": "reference audit",
+        "to": "uncertainty",
+        "sign": "-",
+        "evidence": [
+          "hypergeometric test"
+        ],
+        "conditions": "independent valid sampling and labels"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n const N=[72,8,20], T=11, alpha=.02, cost=[2,2,8], fallback=800, setup=120, maintenance=25;\n const choose=(n,k)=>{if(k<0||k>n)return 0;let p=1;for(let i=1;i<=Math.min(k,n-k);i++)p=p*(n-i+1)/i;return p};\n const pmf=(n,e,k,j)=>choose(e,j)*choose(n-e,k-j)/choose(n,k);\n const dist=N.map(n=>Array.from({length:n+1},(_,k)=>Array.from({length:n+1},(_,e)=>[0,1,2].map(j=>pmf(n,e,k,j)))));\n const prob=(ks,es,h)=>{let a=0;for(let i=0;i<=h;i++)for(let j=0;j<=h-i;j++)for(let l=0;l<=h-i-j;l++)a+=dist[0][ks[0]][es[0]][i]*dist[1][ks[1]][es[1]][j]*dist[2][ks[2]][es[2]][l];return Math.min(1,a)};\n const boundary=[];for(let a=0;a<=T;a++)for(let b=0;b<=N[1];b++){let d=T-a-b;if(d>=0&&d<=N[2])boundary.push([a,b,d])}\n const alternatives=[[1,1,0],[1,1,4],[1,1,10]], horizons=[1,4,12], best=alternatives.map(()=>horizons.map(H=>({mode:\"direct\",H,expected:fallback})));\n let designs=0,feasible=0,tailChecks=0;\n for(let a=0;a<=72;a+=4)for(let b=0;b<=8;b++)for(let d=0;d<=20;d+=2)for(let h=0;h<=2;h++){\n const ks=[a,b,d];let risk=0;for(const e of boundary){risk=Math.max(risk,prob(ks,e,h));tailChecks++}designs++;if(risk>alpha+1e-12)continue;feasible++;\n for(let z=0;z<alternatives.length;z++){const power=prob(ks,alternatives[z],h);for(let q=0;q<horizons.length;q++){let H=horizons[q];let expected=setup/H+maintenance+ks.reduce((s,k,i)=>s+k*cost[i],0)+(1-power)*fallback;if(expected<best[z][q].expected)best[z][q]={mode:\"bridge\",H,ks,h,risk,power,expected};}}\n }\n let checks=0,viol=0,maxRisk=0;const winners=[...new Map(best.flat().filter(x=>x.mode===\"bridge\").map(x=>[JSON.stringify([x.ks,x.h]),x])).values()];\n for(const x of winners)for(let a=0;a<=72;a++)for(let b=0;b<=8;b++)for(let d=0;d<=20;d++){if(a+b+d<T)continue;let p=prob(x.ks,[a,b,d],x.h);checks++;maxRisk=Math.max(maxRisk,p);if(p>alpha+1e-10)viol++;}\n let tables=0,identityViol=0,sharpViol=0;for(let n=0;n<=12;n++)for(let D=0;D<=n;D++)for(let B=0;B<=n;B++){let min=Infinity,max=-Infinity;for(let b1=Math.max(0,B-(n-D));b1<=Math.min(B,D);b1++){const b0=B-b1,E=b0+D-b1;tables++;if(E<0||E>n)identityViol++;min=Math.min(min,E);max=Math.max(max,E)}if(min!==Math.abs(D-B)||max!==Math.min(D+B,2*n-D-B))sharpViol++;}\n return {N,T,alpha,cost,fallback,setup,maintenance,alternatives,horizons,best,designs,feasible,tailChecks,checks,viol,maxRisk,tables,identityViol,sharpViol,coverageFloor:20,witness:{coveredErrors:0,uncoveredErrors:[0,20],sameCoveredObservations:true}};\n}",
+    "output": {
+      "N": [
+        72,
+        8,
+        20
+      ],
+      "T": 11,
+      "alpha": 0.02,
+      "cost": [
+        2,
+        2,
+        8
+      ],
+      "fallback": 800,
+      "setup": 120,
+      "maintenance": 25,
+      "alternatives": [
+        [
+          1,
+          1,
+          0
+        ],
+        [
+          1,
+          1,
+          4
+        ],
+        [
+          1,
+          1,
+          10
+        ]
+      ],
+      "horizons": [
+        1,
+        4,
+        12
+      ],
+      "best": [
+        [
+          {
+            "mode": "bridge",
+            "H": 1,
+            "ks": [
+              40,
+              4,
+              10
+            ],
+            "h": 2,
+            "risk": 0.016266811190478916,
+            "power": 1,
+            "expected": 313
+          },
+          {
+            "mode": "bridge",
+            "H": 4,
+            "ks": [
+              40,
+              4,
+              10
+            ],
+            "h": 2,
+            "risk": 0.016266811190478916,
+            "power": 1,
+            "expected": 223
+          },
+          {
+            "mode": "bridge",
+            "H": 12,
+            "ks": [
+              40,
+              4,
+              10
+            ],
+            "h": 2,
+            "risk": 0.016266811190478916,
+            "power": 1,
+            "expected": 203
+          }
+        ],
+        [
+          {
+            "mode": "direct",
+            "H": 1,
+            "expected": 800
+          },
+          {
+            "mode": "bridge",
+            "H": 4,
+            "ks": [
+              40,
+              4,
+              10
+            ],
+            "h": 2,
+            "risk": 0.016266811190478916,
+            "power": 0.31510147918816656,
+            "expected": 770.9188166494667
+          },
+          {
+            "mode": "bridge",
+            "H": 12,
+            "ks": [
+              40,
+              4,
+              10
+            ],
+            "h": 2,
+            "risk": 0.016266811190478916,
+            "power": 0.31510147918816656,
+            "expected": 750.9188166494667
+          }
+        ],
+        [
+          {
+            "mode": "direct",
+            "H": 1,
+            "expected": 800
+          },
+          {
+            "mode": "direct",
+            "H": 4,
+            "expected": 800
+          },
+          {
+            "mode": "direct",
+            "H": 12,
+            "expected": 800
+          }
+        ]
+      ],
+      "designs": 5643,
+      "feasible": 1764,
+      "tailChecks": 406296,
+      "checks": 13515,
+      "viol": 0,
+      "maxRisk": 0.016266811190478916,
+      "tables": 1820,
+      "identityViol": 0,
+      "sharpViol": 0,
+      "coverageFloor": 20,
+      "witness": {
+        "coveredErrors": 0,
+        "uncoveredErrors": [
+          0,
+          20
+        ],
+        "sameCoveredObservations": true
+      }
+    }
+  },
+  "APOLLO_69": {
+    "objective": "min setup/H + maintenance + audit cost + P(reject)*fallback subject to worst null <=.02 and hard safety; valid direct comparator",
+    "output": [
+      [
+        {
+          "mode": "bridge",
+          "H": 1,
+          "ks": [
+            40,
+            4,
+            10
+          ],
+          "h": 2,
+          "risk": 0.016266811190478916,
+          "power": 1,
+          "expected": 313
+        },
+        {
+          "mode": "bridge",
+          "H": 4,
+          "ks": [
+            40,
+            4,
+            10
+          ],
+          "h": 2,
+          "risk": 0.016266811190478916,
+          "power": 1,
+          "expected": 223
+        },
+        {
+          "mode": "bridge",
+          "H": 12,
+          "ks": [
+            40,
+            4,
+            10
+          ],
+          "h": 2,
+          "risk": 0.016266811190478916,
+          "power": 1,
+          "expected": 203
+        }
+      ],
+      [
+        {
+          "mode": "direct",
+          "H": 1,
+          "expected": 800
+        },
+        {
+          "mode": "bridge",
+          "H": 4,
+          "ks": [
+            40,
+            4,
+            10
+          ],
+          "h": 2,
+          "risk": 0.016266811190478916,
+          "power": 0.31510147918816656,
+          "expected": 770.9188166494667
+        },
+        {
+          "mode": "bridge",
+          "H": 12,
+          "ks": [
+            40,
+            4,
+            10
+          ],
+          "h": 2,
+          "risk": 0.016266811190478916,
+          "power": 0.31510147918816656,
+          "expected": 750.9188166494667
+        }
+      ],
+      [
+        {
+          "mode": "direct",
+          "H": 1,
+          "expected": 800
+        },
+        {
+          "mode": "direct",
+          "H": 4,
+          "expected": 800
+        },
+        {
+          "mode": "direct",
+          "H": 12,
+          "expected": 800
+        }
+      ]
+    ],
+    "mandatory_safety_cost": null
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Explicit endpoint coverage and matched reference strata; no extrapolation from observed SCAN windows.",
+    "ATARAXIA_to_BKM": "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?"
+  },
+  "negative_null": "20% unarchived permits 0–20% whole-cohort error even with zero covered error. Full response after recontact cannot reconstruct past truth. No new physiological control evidence.",
+  "red_team": [
+    "Fixed finite binary-label cohort; nominal slot selected from previous hourly sequence; membership and R frozen before random audit; independent SRS across strata, no biological label independence assumption.",
+    "Genuinely valid precontact reference required for all audited strata. Uncovered cannot be inferred from covered. No reference means worst case or abstain; no no-device counterfactual.",
+    "Reference missingness/error must count adversely or receive separately valid error budget. Fixed acceptance rule, no optional stopping. .02 is methodological false-certification risk not clinical harm.",
+    "Grid optimization only; costs and alternatives synthetic; setup amortized over comparable cohorts, no future transport guarantee. Setup, maintenance, audit and failed fallback included; mandatory safety/recruitment not measured. Fallback assumed independently valid, else abstain.",
+    "Historical cohort independence unknown; MAR evidence does not establish MAR; model-dependent MNAR not causal. No raw human data, selective control, bidirectionality, feedback-free retention or clinical superiority."
+  ],
+  "next_frontier": "Ξ-REFERENCE-OPTION-VALUE",
+  "open_questions": [
+    "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
+    "Can acquisition itself change state? Can subjective states have valid precontact archives?",
+    "What are real acquisition, maintenance, reactivity and safety costs?"
+  ],
+  "safety": "natural breathing, low intensity only; stop on discomfort; supervised research when needed; no clinical substitution"
+}
