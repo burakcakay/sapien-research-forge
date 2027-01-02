@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-244",
-  "last_path": "BKM/runs/20270102T011100Z-BKM-244.json",
-  "last_commit": "abf935fdd74849727e7892ada420cc349400e664",
+  "last_run": "BKM-245",
+  "last_path": "BKM/runs/20270102T021100Z-BKM-245.json",
+  "last_commit": "8750d03abaadf9e032fd91a23fd533d1e43a7eee",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1143,9 +1143,12 @@
     "10.1891/1061-3749.23.2.271",
     "10.1016/j.jad.2022.11.014",
     "10.1177/10731911231216948",
-    "10.1038/s41598-024-67767-3"
+    "10.1038/s41598-024-67767-3",
+    "10.1016/j.biopsycho.2026.109206",
+    "10.1016/j.biopsycho.2026.109228",
+    "10.1016/j.biopsycho.2026.109431"
   ],
-  "next_frontier": "Ξ-REFERENCE-OPTION-VALUE",
+  "next_frontier": "Ξ-REFERENCE-REACTIVITY-COVERAGE-INTERACTION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -2597,16 +2600,25 @@
     "26284840",
     "36372127",
     "38174693",
-    "39079945"
+    "39079945",
+    "41617097",
+    "41724348",
+    "43072565"
   ],
-  "next_question": "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
+  "next_question": "Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?",
   "last_delta": {
-    "id": "BKM-244",
-    "new_dois": 3,
-    "new_pmids": 3,
-    "checks": 13515,
-    "violations": 0,
-    "summary": "binary coverage decomposition and stratified exact audit economics"
+    "id": "BKM-245",
+    "model": "Ξ-REFERENCE-PORTFOLIO-OPTION",
+    "source_summary": {
+      "screened": 7,
+      "new_unique_reports": 3,
+      "new_primary_reports": 3,
+      "new_dois": 3,
+      "new_pmids": 3,
+      "historical_cohort_independence": null
+    },
+    "tests": 11664,
+    "violations": 0
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -2621,17 +2633,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
+    "candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270102T011100Z-BKM-244.json",
-    "next_question": "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
-    "last_run": "BKM-244",
+    "last_path": "BKM/runs/20270102T021100Z-BKM-245.json",
+    "next_question": "Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?",
+    "last_run": "BKM-245",
     "superiority_established": false,
-    "change": "coverage-stratified bridge",
-    "last_commit": "abf935fdd74849727e7892ada420cc349400e664",
-    "next_frontier": "Ξ-REFERENCE-OPTION-VALUE",
-    "version_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
-    "latest_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE"
+    "change": "target-valid reference portfolio",
+    "last_commit": "8750d03abaadf9e032fd91a23fd533d1e43a7eee",
+    "next_frontier": "Ξ-REFERENCE-REACTIVITY-COVERAGE-INTERACTION",
+    "version_candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
+    "latest_candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2715,7 +2727,8 @@
     "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
     "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
     "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
-    "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?"
+    "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
+    "Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7198,8 +7211,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270102T011100Z",
-  "ataraxia_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
+  "last_slot": "20270102T021100Z",
+  "ataraxia_candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7262,8 +7275,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
-  "frontier": "Ξ-REFERENCE-OPTION-VALUE",
+  "previous_frontier": "Ξ-REFERENCE-OPTION-VALUE",
+  "frontier": "Ξ-REFERENCE-REACTIVITY-COVERAGE-INTERACTION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10291,17 +10304,17 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
-    "next_frontier": "Ξ-REFERENCE-OPTION-VALUE",
-    "last_run": "BKM-244",
-    "last_path": "BKM/runs/20270102T011100Z-BKM-244.json",
-    "last_commit": "abf935fdd74849727e7892ada420cc349400e664",
-    "candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
-    "latest_candidate": "v0.99-COVERAGE-STRATIFIED-BRIDGE",
+    "version_candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
+    "next_frontier": "Ξ-REFERENCE-REACTIVITY-COVERAGE-INTERACTION",
+    "last_run": "BKM-245",
+    "last_path": "BKM/runs/20270102T021100Z-BKM-245.json",
+    "last_commit": "8750d03abaadf9e032fd91a23fd533d1e43a7eee",
+    "candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
+    "latest_candidate": "v0.100-REFERENCE-PORTFOLIO-OPTION",
     "status": "candidate only",
-    "next_question": "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
+    "next_question": "Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?",
     "superiority_established": false,
-    "change": "coverage-stratified bridge"
+    "change": "target-valid reference portfolio"
   },
   "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
   "bkm242_open_question": {
@@ -10802,5 +10815,6 @@
       "Grid optimization only; costs and alternatives synthetic; setup amortized over comparable cohorts, no future transport guarantee. Setup, maintenance, audit and failed fallback included; mandatory safety/recruitment not measured. Fallback assumed independently valid, else abstain.",
       "Historical cohort independence unknown; MAR evidence does not establish MAR; model-dependent MNAR not causal. No raw human data, selective control, bidirectionality, feedback-free retention or clinical superiority."
     ]
-  }
+  },
+  "bkm245_open_question": "{\"question\":\"Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?\",\"output\":{\"tests\":11664,\"completions\":93312,\"violations\":0,\"contradictions\":594,\"scenarios\":[{\"name\":\"highA\",\"groups\":[[0,0,15],[0,-1,80],[-1,-1,5]],\"A\":[0,7],\"B\":[0,86],\"AB\":[0,7]},{\"name\":\"complement\",\"groups\":[[0,-1,80],[-1,0,15],[-1,-1,5]],\"A\":[0,22],\"B\":[0,86],\"AB\":[0,8]},{\"name\":\"overlap\",\"groups\":[[0,0,15],[0,-1,65],[-1,-1,20]],\"A\":[0,22],\"B\":[0,86],\"AB\":[0,22]}],\"plans\":[{\"H\":1,\"p\":0.2,\"values\":{\"direct\":250.00000000000003,\"A\":277.5,\"B\":370,\"both\":366,\"adaptive\":358.5},\"best\":\"direct\"},{\"H\":1,\"p\":0.5,\"values\":{\"direct\":250,\"A\":277.5,\"B\":370,\"both\":318.75,\"adaptive\":311.25},\"best\":\"direct\"},{\"H\":1,\"p\":0.8,\"values\":{\"direct\":250.00000000000003,\"A\":277.5,\"B\":370,\"both\":271.5,\"adaptive\":264},\"best\":\"direct\"},{\"H\":4,\"p\":0.2,\"values\":{\"direct\":250.00000000000003,\"A\":232.50000000000003,\"B\":302.5,\"both\":253.50000000000003,\"adaptive\":246.00000000000003},\"best\":\"A\"},{\"H\":4,\"p\":0.5,\"values\":{\"direct\":250,\"A\":232.5,\"B\":302.5,\"both\":206.25,\"adaptive\":198.75},\"best\":\"adaptive\"},{\"H\":4,\"p\":0.8,\"values\":{\"direct\":250.00000000000003,\"A\":232.50000000000003,\"B\":302.5,\"both\":159,\"adaptive\":151.5},\"best\":\"adaptive\"},{\"H\":12,\"p\":0.2,\"values\":{\"direct\":250.00000000000003,\"A\":222.50000000000003,\"B\":287.5,\"both\":228.50000000000003,\"adaptive\":221.00000000000003},\"best\":\"adaptive\"},{\"H\":12,\"p\":0.5,\"values\":{\"direct\":250,\"A\":222.5,\"B\":287.5,\"both\":181.25,\"adaptive\":173.75},\"best\":\"adaptive\"},{\"H\":12,\"p\":0.8,\"values\":{\"direct\":250.00000000000003,\"A\":222.50000000000003,\"B\":287.5,\"both\":134,\"adaptive\":126.5},\"best\":\"adaptive\"}],\"reactivityWitness\":{\"complementBudgets\":[2,1],\"valid\":[0,8],\"reactiveB\":[0,22]},\"costAssumptions\":{\"N\":100,\"gate\":10,\"setupA\":60,\"setupB\":90,\"perUseA\":20,\"perUseB\":30,\"certifiedRoute\":40,\"validFallback\":250,\"highAProbability\":0.25}},\"limits\":[\"Finite cohort only; no independent human data reanalysis.\",\"Joint observed labels may not exist under incompatible acquisition policies; cannot combine unpaired marginal cohorts as joint table.\",\"Incompatible error caps yield empty feasible set: do not certify.\",\"Randomization does not identify individual counterfactual mismatch; external validity and reactivity bounds unresolved.\",\"No cost optimization of clinical safety; probabilities and costs chosen arbitrarily; historical cohort independence unknown.\"]}"
 }
