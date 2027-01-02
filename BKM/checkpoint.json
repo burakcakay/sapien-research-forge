@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-242",
-  "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
-  "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95",
+  "last_run": "BKM-243",
+  "last_path": "BKM/runs/20270102T001100Z-BKM-243.json",
+  "last_commit": "ea3b78d0f003bd2e1dfc258f95be6259ea30f9b0",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1137,9 +1137,12 @@
     "10.1111/j.1753-6405.2010.00598.x",
     "10.1186/1471-2288-12-32",
     "10.1016/j.jclinepi.2005.03.002",
-    "10.1186/s12874-020-01034-7"
+    "10.1186/s12874-020-01034-7",
+    "10.1080/02640414.2013.815361",
+    "10.1123/jmpb.2023-0035",
+    "10.1891/1061-3749.23.2.271"
   ],
-  "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+  "next_frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1486,7 +1489,10 @@
     "Future use only, not retrospective re-entry; after abrupt context change suspend. Repeated blocks from one participant not independent; audit invitation may change target. Population conditional error rate not individual harm.",
     "Cost example conditional on observed proportions equal to synthetic assumed rates, one stratum only, fixed 24-period horizon, no expected pass probability or screening cost; direct method assumed valid, acquisition and common safety included as arbitrary units, real independent drift calibration cost not measured. No biological control, selectivity, bidirectionality, feedback-free retention or superiority.",
     "Historical participant overlap unknown; abstracts/excerpts only; no raw human reanalysis.",
-    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?"
+    "Can a one-sided future drift budget for the numerator and subgroup denominator be independently estimated from randomized held-out time blocks, including abrupt context switches and audit-induced reactivity, rather than assumed, and can an empirical violation probability be amortized without invalidating re-entry?",
+    "Fixed finite cohort of missing participant blocks, precontact binary label X; archive A fixed before invitation and reference R defined under a fixed recontact policy for every unit (unresolved counted adversely or separate conservative bounds). Paired sample uniformly without replacement within each frozen stratum, independent between strata; no independence of biological labels. No claim about unobserved no-device state or future cohort.",
+    "Archive error cap 2 for the whole cohort is assumed, not learned. If statistically estimated, add its confidence budget. Archive coverage and timestamp integrity must be independently verified. Marginal randomized probe contrasts alone cannot bound individual disagreement; equal prevalence can conceal complete label reversal.",
+    "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2582,16 +2588,19 @@
     "21040180",
     "22433024",
     "16085200",
-    "32571269"
+    "32571269",
+    "24015965",
+    "41726043",
+    "26284840"
   ],
-  "next_question": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
+  "next_question": "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
   "last_delta": {
-    "id": "BKM-242",
-    "new_dois": 7,
-    "new_pmids": 7,
-    "checks": 12400,
+    "id": "BKM-243",
+    "new_dois": 3,
+    "new_pmids": 3,
+    "checks": 144000,
     "violations": 0,
-    "summary": "finite cohort random recontact and positivity guard"
+    "summary": "paired archival Hamming bridge and exact stratified cost test"
   },
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
@@ -2606,17 +2615,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.97-RECONTACT-GUARD",
+    "candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
-    "next_question": "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
-    "last_run": "BKM-242",
+    "last_path": "BKM/runs/20270102T001100Z-BKM-243.json",
+    "next_question": "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
+    "last_run": "BKM-243",
     "superiority_established": false,
-    "change": "finite cohort recontact guard",
-    "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95",
-    "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
-    "version_candidate": "v0.97-RECONTACT-GUARD",
-    "latest_candidate": "v0.97-RECONTACT-GUARD"
+    "change": "paired archival bridge",
+    "last_commit": "ea3b78d0f003bd2e1dfc258f95be6259ea30f9b0",
+    "next_frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
+    "version_candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE",
+    "latest_candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2698,7 +2707,8 @@
     "Can independent held-out trajectories be sampled with a stratified distribution-shift budget and jointly certified audit reactivity, without confusing marginal future risk with conditional risk after re-entry selection; when does trajectory sampling reduce total cost relative to per-use validation?",
     "Can a randomized no-interim-audit versus feedback-hidden audit design identify a joint trajectory-category transport budget (not merely matching marginals), with first terminal probe, separately certified missingness and selection positivity; can a higher-power nonzero-event sequential plan beat zero-event designs after failed-certification and recruitment cost?",
     "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
-    "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?"
+    "Can an independently randomized first-terminal-probe or nonreactive archival reference bound pre-contact label errors e under recontact, and can stratified unequal-cost sampling improve finite-cohort certification without mistaking response for truth?",
+    "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7181,8 +7191,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270101T231100Z",
-  "ataraxia_candidate": "v0.97-RECONTACT-GUARD",
+  "last_slot": "20270102T001100Z",
+  "ataraxia_candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7245,8 +7255,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-MISSINGNESS-POWER-COST-COUPLING",
-  "frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+  "previous_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
+  "frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10274,11 +10284,11 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.97-RECONTACT-GUARD",
-    "next_frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION",
-    "last_run": "BKM-242",
-    "last_path": "BKM/runs/20270101T231100Z-BKM-242.json",
-    "last_commit": "8e1e106ead44181d494ae1d5b8023155caf10a95"
+    "version_candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE",
+    "next_frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
+    "last_run": "BKM-243",
+    "last_path": "BKM/runs/20270102T001100Z-BKM-243.json",
+    "last_commit": "ea3b78d0f003bd2e1dfc258f95be6259ea30f9b0"
   },
   "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
   "bkm242_open_question": {
@@ -10516,6 +10526,108 @@
       "Finite cohort only, no prospective drift validity; repeated or stratified tests require prespecified error budget.",
       "Cost model excludes mandatory safety, reference calibration and recruitment; direct assumed valid; synthetic thresholds are methodological not clinical.",
       "DOI/PMID uniqueness not participant independence; abstract-level extraction."
+    ]
+  },
+  "bkm243_open_question": {
+    "question": "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
+    "output": {
+      "M": [
+        40,
+        60
+      ],
+      "D0": 9,
+      "alpha": 0.02,
+      "cost": [
+        2,
+        6
+      ],
+      "acq": 30,
+      "fallback": 600,
+      "archiveErrorCap": 2,
+      "totalMismatchCap": 10,
+      "checks": 144000,
+      "feasible": 2718,
+      "sharp": 7368,
+      "viol": 0,
+      "triangle": 32768,
+      "triangleViol": 0,
+      "scenarios": [
+        {
+          "d": [
+            1,
+            1
+          ],
+          "best": {
+            "k": 25,
+            "l": 36,
+            "c": 2,
+            "risk": 0.01795045316839282,
+            "power": 1.0000000000000004,
+            "expected": 295.9999999999997
+          },
+          "equal": {
+            "k": 26,
+            "l": 39,
+            "c": 2,
+            "risk": 0.00850279091112399,
+            "power": 1.0000000000000002,
+            "expected": 315.9999999999999
+          },
+          "direct": 600
+        },
+        {
+          "d": [
+            0,
+            4
+          ],
+          "best": {
+            "k": 32,
+            "l": 47,
+            "c": 4,
+            "risk": 0.019487310066841887,
+            "power": 1,
+            "expected": 376
+          },
+          "equal": {
+            "k": 32,
+            "l": 48,
+            "c": 4,
+            "risk": 0.01520033192007431,
+            "power": 1,
+            "expected": 382
+          },
+          "direct": 600
+        },
+        {
+          "d": [
+            4,
+            0
+          ],
+          "best": {
+            "k": 32,
+            "l": 47,
+            "c": 4,
+            "risk": 0.019487310066841887,
+            "power": 1,
+            "expected": 376
+          },
+          "equal": {
+            "k": 32,
+            "l": 48,
+            "c": 4,
+            "risk": 0.01520033192007431,
+            "power": 1,
+            "expected": 382
+          },
+          "direct": 600
+        }
+      ]
+    },
+    "limits": [
+      "Fixed finite cohort of missing participant blocks, precontact binary label X; archive A fixed before invitation and reference R defined under a fixed recontact policy for every unit (unresolved counted adversely or separate conservative bounds). Paired sample uniformly without replacement within each frozen stratum, independent between strata; no independence of biological labels. No claim about unobserved no-device state or future cohort.",
+      "Archive error cap 2 for the whole cohort is assumed, not learned. If statistically estimated, add its confidence budget. Archive coverage and timestamp integrity must be independently verified. Marginal randomized probe contrasts alone cannot bound individual disagreement; equal prevalence can conceal complete label reversal.",
+      "The composite hypergeometric test uses lower-tail observed total mismatches; monotonicity in each stratum makes worst null on D=9 boundary. Predeclare allocation and threshold before labels; optimizing on actual data invalidates alpha. Fixed alternative scenarios and arbitrary costs, no global optimum beyond grid. Fallback assumed independently valid; cost excludes archive acquisition/validation, recruitment, mandatory safety. If those exceed savings do not deploy.",
+      "No raw human reanalysis, new selective or bidirectional control, delayed retention, generalization or clinical superiority; historical cohort independence unverified. Abstract extraction only."
     ]
   }
 }
