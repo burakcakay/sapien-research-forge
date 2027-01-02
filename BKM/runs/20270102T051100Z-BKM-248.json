@@ -1,0 +1,479 @@
+{
+  "schema": "bkm.research.run.v1",
+  "id": "BKM-248",
+  "slot_utc": "20270102T051100Z",
+  "status": "synthetic research candidate; not peer reviewed",
+  "previous": {
+    "path": "BKM/runs/20270102T041100Z-BKM-247.json",
+    "commit": "b4d03c7ac85b62f411680095642448cb8e76145c",
+    "frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Widdershoven et al.",
+      "date": "2018-10-06",
+      "doi": "10.1016/j.jad.2018.10.092",
+      "pmid": "30321767",
+      "type": "secondary human randomized trial analysis",
+      "n": 79,
+      "control": "55 ESM vs non-ESM comparison",
+      "measurement": "positive and negative emotion differentiation",
+      "effect": "negative differentiation improved significantly; positive differentiation and dose-response not significant",
+      "uncertainty": null,
+      "confounder": "clinical cohort; contacts with researchers; possible prior cohort reuse",
+      "role": "measurement as potential intervention",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/30321767/",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Wenzel et al.",
+      "date": "2020-10-04",
+      "doi": "10.1002/smi.2989",
+      "pmid": "32979027",
+      "type": "human secondary analysis of RCT and ambulatory study",
+      "n": 300,
+      "control": "6-week randomized training study n=125; separate ambulatory study n=175",
+      "measurement": "negative affect reactivity and recovery",
+      "effect": "training reduced reactivity, not recovery significantly; acceptance moderated awareness association",
+      "uncertainty": null,
+      "confounder": "reanalysis; observational associations not causal moderation; prior cohort reuse possible",
+      "role": "endpoint-specific transfer",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/32979027/",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Smart and Segalowitz",
+      "date": "2017-10-02",
+      "doi": "10.3758/s13415-017-0539-3",
+      "pmid": "28971360",
+      "type": "randomized human trial",
+      "n": 36,
+      "control": "active control",
+      "measurement": "error-related EEG negativity ERN and positivity Pe, self-report anxiety",
+      "effect": "ERN increased relative to active control, Pe did not; anxiety decreased in both",
+      "uncertainty": null,
+      "confounder": "small older adult sample; EEG marker not direct control",
+      "role": "active-control dissociation",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28971360/",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Blades et al.",
+      "date": "2026-01-12",
+      "doi": "10.1016/j.bbi.2026.106284",
+      "pmid": "41534731",
+      "type": "human randomized trial secondary mechanistic report",
+      "n": 49,
+      "control": "waitlist 23 vs mindfulness 26",
+      "measurement": "BOLD threat response and inferred leukocyte NF-kappaB activity",
+      "effect": "both reduced relative to waitlist; NF-kappaB contrast no longer significant after adjustment for neural change",
+      "uncertainty": null,
+      "confounder": "waitlist expectancy, mediation not randomized, inferred transcription factor activity; trial NCT05304052 may be represented by other reports",
+      "role": "possible indirect physiological path, not direct control",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41534731/",
+      "access": "abstract",
+      "new_unique": true
+    },
+    {
+      "author": "Cosme and Wiens",
+      "date": "2015-03-06",
+      "doi": "10.1371/journal.pone.0119466",
+      "pmid": "25749431",
+      "type": "human observational laboratory study",
+      "n": 51,
+      "control": "pleasant, neutral and unpleasant stimuli within participant; no training randomization",
+      "measurement": "EEG, skin conductance, EMG, valence/arousal ratings",
+      "effect": "trait mindfulness generally did not moderate emotional responses; most effects small",
+      "uncertainty": "numerical intervals not extracted",
+      "confounder": "trait self-report, observational, acute stimulus context",
+      "role": "counterevidence",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/25749431/",
+      "access": "abstract",
+      "new_unique": true
+    }
+  ],
+  "source_summary": {
+    "screened": 5,
+    "new_unique_reports": 5,
+    "independent_historical_cohorts": null,
+    "counterevidence": "Cosme; Yu/Potts PMID 41342774 already in ledger: acceptance improved but neural/behavioral error reactivity did not"
+  },
+  "BKM": {
+    "model": "Ξ-SPILLOVER-PATH-BOUND",
+    "types": {
+      "x": "latent physiological/cognitive state vector",
+      "u": "voluntary safe operator",
+      "v": "feedback",
+      "w": "disturbance",
+      "a": "optional acquisition indicator",
+      "S": "preassignment eligibility from independent registry",
+      "Z": "policy 0 no optional first probe; 1 first only; 2 first plus locked selective second",
+      "Y": "binary acceptable decision vs unacceptable/abstention for common target",
+      "p": "P(Y_z=1|S=0)"
+    },
+    "dynamics": "dx/dt=F(x,u,v,w;theta)+R(x,a;theta); y=H_a(x)+epsilon",
+    "assumptions": [
+      "Binary acceptable/unacceptable decision quality is a methodological proxy; abstention coded not acceptable, not clinical harm. Three potential policy outcomes at common terminal time, not chronological observed transitions. No individual coupling observed.",
+      "Randomization within frozen S (defined independently before any probe), no interference between participants; common independently valid reference. If eligibility is determined after first probe, design invalid. Arm 0 means no optional acquisition, not no mandatory safety or terminal assessment.",
+      "Arm-specific label error and transport budgets are assumed, not identified by marginal contrasts. Common terminal probe may be reactive. Stratification requires independent target weights, valid preassignment signature, positivity and simultaneous intervals. More strata can increase costs."
+    ],
+    "derivation": "D=1[Y0>Y1 or Y1>Y2]; adjacent downward events disjoint (Y1=0 vs 1). Each has sharp Frechet bounds max(0,p_i-p_j), min(p_i,1-p_j). Both pairwise extremizers glue by conditional independence given Y1 (handle zero-probability middle categories separately). Hence L=sum positive adjacent differences, U=min(p0,1-p1)+min(p1,1-p2), both sharp. D=1[Y0>Y2]+1[(Y0,Y1,Y2) in {010,101}] pointwise. Conditional bounds average by frozen strata; convexity of L and concavity of U make finer valid strata weakly tighter. For eligible path budget b and outside U, overall D<=q*b+(1-q)*U+delta for common-target joint-law TV delta, clip at 1. Outside U<=failure1+failure2; each true failure<=observed failure+e. This is an application of Frechet bounds and coupling gluing, not a new general theorem.",
+    "falsification": "Finite enumeration checks sharp bounds; human test randomizes three locked regimes in each frozen stratum, common blinded first terminal reference, predeclared simultaneous margins. Reject claimed budget if upper exceeds gate, reference invalid, or independent replication fails; marginal null not no individual effect."
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.103-SPILLOVER-PATH-BOUND",
+    "base": "ATARAXIA-12",
+    "operators": {
+      "SCAN": "passive observation",
+      "LOCK": "attention",
+      "DECOUPLE": "reduced engagement",
+      "RELEASE": "unforced relaxation",
+      "EUPHORIA": "openness to positive experience, no neurochemical claim",
+      "SILENT": "awareness without thought suppression",
+      "TRANSFER": "daily-life transfer"
+    },
+    "architecture": {
+      "OBSERVER": "record frozen eligibility and optional-probe assignment separate from common terminal endpoint",
+      "SELECTOR": "locked second-channel eligibility, no use when unvalidated",
+      "OPERATOR": "retain seven operators, test optional SCAN first and second probe ablations with matched attention control",
+      "LEARNER": "separate development/validation, estimate arm marginal and subgroup path envelope",
+      "GUARD": "independent safety, reference validity, positivity, transport and path-budget veto; no optional acquisition if failed"
+    },
+    "experiment": "Three locked acquisition regimes crossed with low-intensity natural-breath ATARAXIA-12 vs time/expectancy-matched neutral attention control; randomize within preassignment S, independent participant cohorts for first terminal evaluation at 1,7,28 days without feedback; no mandatory safety withheld. Separate later preregistered SCAN order/omission and duration contrast (time matched), no multiple testing without budget. Blind endpoint assessors, expectation/common arousal separately recorded, independent replication with frozen policy, monitor adverse events and stop for distress. Daily-life transfer measured separately; no direct neurochemical claim.",
+    "endpoints": [
+      "attention task accuracy",
+      "return from mind wandering latency",
+      "acceptance questionnaire",
+      "emotion regulation self-report and task",
+      "interoceptive accuracy with independent reference",
+      "positive affect",
+      "cognitive effort/time",
+      "adverse events and safety"
+    ],
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "edges": [
+      {
+        "from": "optional self-monitoring",
+        "to": "negative emotion differentiation",
+        "sign": "+",
+        "evidence": "30321767",
+        "condition": "clinical ESM group; bundled contacts; secondary analysis"
+      },
+      {
+        "from": "mindfulness training",
+        "to": "negative affect reactivity",
+        "sign": "-",
+        "evidence": "32979027",
+        "condition": "RCT reanalysis; recovery null"
+      },
+      {
+        "from": "mindfulness training",
+        "to": "ERN",
+        "sign": "+",
+        "evidence": "28971360",
+        "condition": "small older adult active-control RCT"
+      },
+      {
+        "from": "mindfulness training",
+        "to": "neural threat response",
+        "sign": "-",
+        "evidence": "41534731",
+        "condition": "waitlist randomized comparison"
+      },
+      {
+        "from": "neural threat response",
+        "to": "inferred NF-kappaB activity",
+        "sign": "+",
+        "evidence": "41534731",
+        "condition": "mediation hypothesis, not independently randomized"
+      },
+      {
+        "from": "trait mindfulness",
+        "to": "spontaneous affective reactivity",
+        "sign": "null",
+        "evidence": "25749431",
+        "condition": "observational, not equivalence"
+      },
+      {
+        "from": "optional acquisition",
+        "to": "latent physiology",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "requires common-target independent calibration"
+      },
+      {
+        "from": "frozen stratification",
+        "to": "path bound width",
+        "sign": "nonpositive",
+        "evidence": "analytic",
+        "condition": "population margins known, sampling uncertainty separate"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n const N=12,groups=new Map();let tables=0,violations=0,sharpFailures=0,cancelViol=0;\n const v=Array(8).fill(0);\n function visit(i,left){if(i===7){v[i]=left;let a=0,b=0,c=0,d=0,end=0,can=0;for(let j=0;j<8;j++){let x=j>>2,y=(j>>1)&1,z=j&1,n=v[j];a+=n*x;b+=n*y;c+=n*z;d+=n*((x>y||y>z)?1:0);end+=n*(x>z?1:0);can+=n*((j===2||j===5)?1:0)}tables++;if(d!==end+can)cancelViol++;let lo=Math.max(0,a-b)+Math.max(0,b-c),hi=Math.min(a,N-b)+Math.min(b,N-c);if(d<lo||d>hi)violations++;const key=[a,b,c].join(\",\");let g=groups.get(key);if(!g)groups.set(key,[d,d,lo,hi]);else{g[0]=Math.min(g[0],d);g[1]=Math.max(g[1],d)}return}for(let k=0;k<=left;k++){v[i]=k;visit(i+1,left-k)}}\n visit(0,N);for(const g of groups.values())if(g[0]!==g[2]||g[1]!==g[3])sharpFailures++;\n function cdf(n,p,k){if(k<0)return 0;if(k>=n)return 1;let t=Math.pow(1-p,n),s=t;for(let j=1;j<=k;j++){t*=((n-j+1)/j)*(p/(1-p));s+=t}return Math.min(1,s)}\n const q=.25,inside=.015,delta=.005,W=.05,e=.002,alpha=.01,outsideCap=(W-inside-delta)/(1-q),nullRate=outsideCap/2-e;\n const designs=[];for(let n=100;n<=3000;n+=50){let k=-1;while(k+1<=n&&cdf(n,nullRate,k+1)<=alpha)k++;if(k<0)continue;let risk=cdf(n,nullRate,k);let cost=40+132+3*n*(.1+.01/(1-q));designs.push({n,k,risk,cost,powerGood:cdf(n,.005,k)**2,powerWeak:cdf(n,.015,k)**2})}\n const econ=[];for(const H of [12,24,96,192])for(const scenario of [\"powerGood\",\"powerWeak\"]){let base=48*H,best={mode:\"baseline\",total:base};for(const d of designs){let total=d.cost+H*(48-10*d[scenario]);if(total<best.total)best={mode:\"audit\",total,...d}}econ.push({H,scenario,base,best})}\n return {N,tables,margins:groups.size,violations,sharpFailures,cancelViol,designs:designs.length,settings:{q,inside,delta,W,e,alpha,outsideCap,nullRate,referenceCost:.1,screenCost:.01,setup:40,insideValidation:132,periodBaseline:48,periodSaving:10},min90:designs.find(d=>d.powerGood>=.9)??null,econ,witness:{sameMargins:[.5,.5,.5],stable:{\"000\":.5,\"111\":.5,path:0,endpoint:0},cancel:{\"010\":.5,\"101\":.5,path:1,endpoint:0}},conditionalWitness:{pooledUpper:1,withinStrataUpper:0,assumption:\"two equally weighted frozen strata with all three p=0 or all three p=1\"}}\n}\nconsole.log(experiment());",
+    "output": {
+      "N": 12,
+      "tables": 50388,
+      "margins": 2197,
+      "violations": 0,
+      "sharpFailures": 0,
+      "cancelViol": 0,
+      "designs": 55,
+      "settings": {
+        "q": 0.25,
+        "inside": 0.015,
+        "delta": 0.005,
+        "W": 0.05,
+        "e": 0.002,
+        "alpha": 0.01,
+        "outsideCap": 0.04,
+        "nullRate": 0.018000000000000002,
+        "referenceCost": 0.1,
+        "screenCost": 0.01,
+        "setup": 40,
+        "insideValidation": 132,
+        "periodBaseline": 48,
+        "periodSaving": 10
+      },
+      "min90": {
+        "n": 1050,
+        "k": 9,
+        "risk": 0.008904356081505853,
+        "cost": 529,
+        "powerGood": 0.9188851288159514,
+        "powerWeak": 0.0022776241313778485
+      },
+      "econ": [
+        {
+          "H": 12,
+          "scenario": "powerGood",
+          "base": 576,
+          "best": {
+            "mode": "baseline",
+            "total": 576
+          }
+        },
+        {
+          "H": 12,
+          "scenario": "powerWeak",
+          "base": 576,
+          "best": {
+            "mode": "baseline",
+            "total": 576
+          }
+        },
+        {
+          "H": 24,
+          "scenario": "powerGood",
+          "base": 1152,
+          "best": {
+            "mode": "baseline",
+            "total": 1152
+          }
+        },
+        {
+          "H": 24,
+          "scenario": "powerWeak",
+          "base": 1152,
+          "best": {
+            "mode": "baseline",
+            "total": 1152
+          }
+        },
+        {
+          "H": 96,
+          "scenario": "powerGood",
+          "base": 4608,
+          "best": {
+            "mode": "audit",
+            "total": 4254.870276336687,
+            "n": 1050,
+            "k": 9,
+            "risk": 0.008904356081505853,
+            "cost": 529,
+            "powerGood": 0.9188851288159514,
+            "powerWeak": 0.0022776241313778485
+          }
+        },
+        {
+          "H": 96,
+          "scenario": "powerWeak",
+          "base": 4608,
+          "best": {
+            "mode": "baseline",
+            "total": 4608
+          }
+        },
+        {
+          "H": 192,
+          "scenario": "powerGood",
+          "base": 9216,
+          "best": {
+            "mode": "audit",
+            "total": 7951.319114364495,
+            "n": 1200,
+            "k": 11,
+            "risk": 0.008967140510425249,
+            "cost": 580,
+            "powerGood": 0.9607712946018256,
+            "powerWeak": 0.0028729253433099726
+          }
+        },
+        {
+          "H": 192,
+          "scenario": "powerWeak",
+          "base": 9216,
+          "best": {
+            "mode": "baseline",
+            "total": 9216
+          }
+        }
+      ],
+      "witness": {
+        "sameMargins": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "stable": {
+          "111": 0.5,
+          "000": 0.5,
+          "path": 0,
+          "endpoint": 0
+        },
+        "cancel": {
+          "101": 0.5,
+          "010": 0.5,
+          "path": 1,
+          "endpoint": 0
+        }
+      },
+      "conditionalWitness": {
+        "pooledUpper": 1,
+        "withinStrataUpper": 0,
+        "assumption": "two equally weighted frozen strata with all three p=0 or all three p=1"
+      }
+    },
+    "kind": "actual deterministic enumeration and binomial planning; no biological data"
+  },
+  "APOLLO_69": {
+    "cost_formula": "K=40+132+3*n*(0.1+0.01/(1-q)); expected cost K+H*(48-10*Ppass), compare 48H. Arm0 sampled equally for mechanism comparison, not needed for simplified upper gate. Optimize only over grid, conditional on other gates independently passed.",
+    "result": [
+      {
+        "H": 12,
+        "scenario": "powerGood",
+        "base": 576,
+        "best": {
+          "mode": "baseline",
+          "total": 576
+        }
+      },
+      {
+        "H": 12,
+        "scenario": "powerWeak",
+        "base": 576,
+        "best": {
+          "mode": "baseline",
+          "total": 576
+        }
+      },
+      {
+        "H": 24,
+        "scenario": "powerGood",
+        "base": 1152,
+        "best": {
+          "mode": "baseline",
+          "total": 1152
+        }
+      },
+      {
+        "H": 24,
+        "scenario": "powerWeak",
+        "base": 1152,
+        "best": {
+          "mode": "baseline",
+          "total": 1152
+        }
+      },
+      {
+        "H": 96,
+        "scenario": "powerGood",
+        "base": 4608,
+        "best": {
+          "mode": "audit",
+          "total": 4254.870276336687,
+          "n": 1050,
+          "k": 9,
+          "risk": 0.008904356081505853,
+          "cost": 529,
+          "powerGood": 0.9188851288159514,
+          "powerWeak": 0.0022776241313778485
+        }
+      },
+      {
+        "H": 96,
+        "scenario": "powerWeak",
+        "base": 4608,
+        "best": {
+          "mode": "baseline",
+          "total": 4608
+        }
+      },
+      {
+        "H": 192,
+        "scenario": "powerGood",
+        "base": 9216,
+        "best": {
+          "mode": "audit",
+          "total": 7951.319114364495,
+          "n": 1200,
+          "k": 11,
+          "risk": 0.008967140510425249,
+          "cost": 580,
+          "powerGood": 0.9607712946018256,
+          "powerWeak": 0.0028729253433099726
+        }
+      },
+      {
+        "H": 192,
+        "scenario": "powerWeak",
+        "base": 9216,
+        "best": {
+          "mode": "baseline",
+          "total": 9216
+        }
+      }
+    ],
+    "excludes": "independent clinical safety, anchor calibration, gain/transport validation and their uncertainty; not optional to omit in real deployment"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use two-edge path budget to flag masked acquisition reversals; compare optional SCAN/extra measurement against common-terminal active control.",
+    "ATARAXIA_to_BKM": "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?"
+  },
+  "negative_null": "Equal three policy marginals can hide 100% counterfactual path degradation with zero endpoint degradation; no actual temporal or clinical harm rate identified. No new biological control evidence.",
+  "red_team": [
+    "Binary acceptable/unacceptable decision quality is a methodological proxy; abstention coded not acceptable, not clinical harm. Three potential policy outcomes at common terminal time, not chronological observed transitions. No individual coupling observed.",
+    "Randomization within frozen S (defined independently before any probe), no interference between participants; common independently valid reference. If eligibility is determined after first probe, design invalid. Arm 0 means no optional acquisition, not no mandatory safety or terminal assessment.",
+    "Arm-specific label error and transport budgets are assumed, not identified by marginal contrasts. Common terminal probe may be reactive. Stratification requires independent target weights, valid preassignment signature, positivity and simultaneous intervals. More strata can increase costs.",
+    "Synthetic one-sided fixed binomial tests: each alpha=.01, union <=.02 for two outside upper bounds; power product assumes independent randomized arm samples. Inside and transport budgets treated as externally valid; gain, safety, calibration and transport tests need separate alpha/cost; screening assumes expected 1/(1-q) attempts per arm. Costs and probabilities arbitrary, no actual clinical cost or superiority.",
+    "Abstract-only source extraction; DOI/PMID novelty not cohort independence, some secondary analyses and prior trial overlap possible; no human raw data, no new selective, bidirectional, feedback-free or generalized physiological control."
+  ],
+  "next_frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
+  "open_questions": [
+    "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
+    "Can preassignment signature measurement itself be nonreactive? Is a valid common-target reference possible for subjective state?"
+  ],
+  "safety": "Only public evidence, analytic and synthetic work; natural breathing low intensity, stop for distress and seek qualified care when needed; no clinical substitution."
+}
