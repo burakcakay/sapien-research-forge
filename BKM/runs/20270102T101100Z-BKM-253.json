@@ -1,0 +1,466 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-253",
+  "slot_utc": "2027-01-02T10:11:00Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-252",
+    "path": "BKM/runs/20270102T091100Z-BKM-252.json",
+    "commit": "8f65575d7336697f824cec9c041ab7363ab4ed05",
+    "checkpoint_blob": "10f2b33a77e26add79773fdb50d427ba0ec1cff0",
+    "frontier": {
+      "id": "Ξ-ANCHOR-BRIDGE-FAILURE-HISTORY",
+      "question": "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?"
+    }
+  },
+  "source_ledger": [
+    {
+      "citation": "Van Slambrouck et al.",
+      "date": "2026-04-26",
+      "doi": "10.1111/aas.70242",
+      "pmid": "42036397",
+      "type": "paired clinical validation, negative",
+      "n": 32,
+      "control": "simultaneous ICU bedside monitor",
+      "measurement": "HR bpm, RR breaths/min, relative threshold exceedance",
+      "effect": "HR mean bias 0.16, RR 3.77; 18.8% and 61.4% outside 10% threshold",
+      "uncertainty": "HR LoA -17.06 to 17.38; RR -6.78 to 14.31",
+      "confounder": "ICU population; repeated windows not independent; comparator not ground truth",
+      "access": "abstract and publisher results excerpt",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42036397/",
+      "new_unique": true
+    },
+    {
+      "citation": "Mannino et al.",
+      "date": "2026-05-29",
+      "doi": "10.1162/imag.a.1259",
+      "pmid": "42232076",
+      "type": "longitudinal EEG prediction",
+      "n": 20,
+      "control": "motor imagery vs rest; non-longitudinal classifier",
+      "measurement": "next-session BCI classification accuracy %",
+      "effect": "reported 91% vs 59%; earlier-session-only parameter selection sensitivity 88% vs 59% with ROI selection",
+      "uncertainty": null,
+      "confounder": "small cohort, feature/ROI selection and overfitting; no independent external validation; no physiological control transfer established",
+      "access": "abstract and publisher results excerpt",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42232076/",
+      "new_unique": true
+    },
+    {
+      "citation": "Bleuze et al.",
+      "date": "2025-07",
+      "doi": "10.1109/embc58623.2025.11253801",
+      "pmid": "41337189",
+      "type": "longitudinal human BCI conference report",
+      "n": null,
+      "control": null,
+      "measurement": "spatial synchronization/desynchronization patterns; decoder performance correlation",
+      "effect": "authors model physiological drift and residual variability; quantitative outcome not extracted",
+      "uncertainty": null,
+      "confounder": "learning vs recording changes; sample and effect not extracted",
+      "access": "abstract only",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41337189/",
+      "new_unique": true
+    },
+    {
+      "citation": "Lee",
+      "date": "2026-12-04",
+      "doi": "10.1088/1741-2552/aec66d",
+      "pmid": "43077836",
+      "type": "secondary cross-cohort prediction",
+      "n": 181,
+      "control": "nested leave-one-dataset-out; cue-labelled and confidence comparisons",
+      "measurement": "session failure AUROC; 190 held-out sessions",
+      "effect": "AUROC 0.883; systematic label substitution undetected by information measure",
+      "uncertainty": "95% CI 0.826–0.930",
+      "confounder": "offline; dataset reuse; failure discrimination not probability calibration or truth",
+      "access": "abstract only",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43077836/",
+      "new_unique": false
+    },
+    {
+      "citation": "Acan et al.",
+      "date": "2026-07-16",
+      "doi": "10.3758/s13428-026-03097-8",
+      "pmid": "42463554",
+      "type": "paired device methodological comparison",
+      "n": 31,
+      "control": "concurrent E4 and EmbracePlus up to 48h",
+      "measurement": "concordance correlation coefficient",
+      "effect": "BVP CCC approximately 1; phasic EDA 0.85–0.99; accelerometry Y 0.19",
+      "uncertainty": null,
+      "confounder": "preprocessing alignment; device agreement not accuracy",
+      "access": "abstract only",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42463554/",
+      "new_unique": false
+    },
+    {
+      "citation": "Kuznetsova et al.",
+      "date": "2026-02-27",
+      "doi": "10.1007/s10484-026-09774-w",
+      "pmid": "41758299",
+      "type": "secondary analysis of randomized trial, negative",
+      "n": 100,
+      "control": "parent ADHD RCT; comparator details not extracted",
+      "measurement": "theta/beta ratio learning and symptom change",
+      "effect": "individual learning did not reliably predict symptom improvement",
+      "uncertainty": null,
+      "confounder": "engagement/context, pediatric population, secondary analysis",
+      "access": "abstract only",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41758299/",
+      "new_unique": false
+    },
+    {
+      "citation": "Wilson et al.",
+      "date": "2025-12-08",
+      "doi": "10.1038/s41551-025-01536-z",
+      "pmid": "41361599",
+      "type": "invasive BCI simulation and human case",
+      "n": null,
+      "control": "distribution alignment methods",
+      "measurement": "cursor decoder recalibration performance",
+      "effect": "target-inference approach outperformed distribution alignment in simulation and one human closed loop over one month",
+      "uncertainty": null,
+      "confounder": "single live user; offline datasets and target inference; not independent physiological anchor",
+      "access": "abstract only",
+      "species": "human",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41361599/",
+      "new_unique": false
+    }
+  ],
+  "source_summary": {
+    "reviewed": 7,
+    "new_unique": 3,
+    "duplicates": 4,
+    "independent_historical_cohorts_verified": false
+  },
+  "BKM": {
+    "type": "application of partial identification, Hoeffding and robust two-stage decision theory",
+    "state_model": {
+      "x": "(k,b,c,h) latent capability, primary bias, anchor bias, observed audit history",
+      "observation": "y=H(x)+epsilon=(k+b,k+c)+epsilon; audit returns pass Z, nonpass, missing; independent target-relevant criterion adjudicates true valid pass V",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); h changes at discrete audit events; k evolves with voluntary operator and feedback; biases depend on context and measurement",
+      "u": "voluntary low-intensity operators",
+      "v": "external feedback; zero in retention arm",
+      "w": "context, arousal, acquisition, expectancy, measurement drift"
+    },
+    "derivation": "Among n eligible assigned attempts, s observed positives, m missing, <=e mislabels among observed, latent successes lie sharply in [max(0,s-e),min(n,s+m+e)]. Observed operational pass Z treats missing as 0; q_h=P(Z=1|h). Independent reference bounds joint false pass P(Z=1,V=0|h)<=epsilon_h, giving P(Z=1,V=1|h)>=max(0,q_h-epsilon_h). For two locked histories, Hoeffding two-sided simultaneous intervals use radius sqrt(log(4/.05)/(2n_h)); expand by validated absolute transport delta_h. If unseen, use [0,1]. Two-attempt episode stops on observed pass, retry only on observed nonpass. R reward for true valid pass, c each attempt, retry conservative W=max(0,R max(0,L_F-epsilon_F)-c). Guaranteed first-attempt value min over p in [L0,U0] of -c+R max(0,p-epsilon0)+(1-p)W, achieved at interval endpoints or clipped epsilon0 kink for rectangular uncertainty. Optional do not acquire. Separate hard safety gate.",
+    "assumptions": [
+      "Synthetic finite lattice and economic assumptions; not human data.",
+      "Independent criterion may share bias or induce reactivity; error and transport bounds are assumed and need separate validation.",
+      "Binomial/Hoeffding coverage requires independently sampled participant trajectories per locked history, randomized eligible audit or known sampling, same target policy; repeated observations not independent. No guarantee for unobserved histories or conditional shifts within strata.",
+      "Missing outcomes are not successful certificates; finite bound on latent outcome allows arbitrary missingness. Operational observed pass and truly valid pass differ; false-pass joint probability cap not sensitivity or conditional false-discovery rate.",
+      "Economic reward only for true valid certificate, not clinical benefit; no safety tradeoff. Validation cost, setup, horizon, reward arbitrary; first/second attempt model not full renewal dynamics."
+    ],
+    "falsification": "Prospectively lock history, randomize eligible audit invitations/assignment, report all assigned and missing, independent reference with externally established target-interface and reactivity budget; compare observed holdout bounds with independently replicated later cohort; if truth lies outside finite model bounds reject budgets, if shift exceeds delta refuse transport. Repeat within context and first-probe days 1/7/28. No valid independent witness implies abstention.",
+    "control_status": {
+      "causal_voluntary": null,
+      "selectivity": null,
+      "bidirectionality": null,
+      "retention": null,
+      "generalization": null
+    }
+  },
+  "ATARAXIA": {
+    "base": "ATARAXIA-12",
+    "version_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "track eligible denominator and missing separately from valid pass",
+      "SELECTOR": "locked history-stratified renewal lower value; abstain or use independently valid fallback",
+      "OPERATOR": "unchanged seven; SCAN optional research ablation only",
+      "LEARNER": "separate training from chronological held-out participant trajectories",
+      "GUARD": "veto invalid common-target anchor, missing support, excessive reactivity or adverse events; no economic override"
+    },
+    "design": {
+      "type": "prospective factorial study proposal",
+      "arms": "SCAN present/absent x matched active control vs operator sequence, independently randomized optional audit invitation at eligible histories; first-terminal cohorts at days 1,7,28 without feedback; no routine clinical safety monitoring withheld",
+      "measures": [
+        "attention task accuracy/reaction time",
+        "mind wandering return latency",
+        "acceptance scale",
+        "emotion regulation task",
+        "objective interoceptive discrimination separate from confidence",
+        "positive affect rating",
+        "cognitive burden time and effort",
+        "adverse events and withdrawal separately"
+      ],
+      "controls": "matched time, expectation ratings, natural breathing, arousal proxies, blinded independent assessment, prespecified missingness, frozen policies, independent replication",
+      "dose": "low intensity natural breathing only, no clinical claim",
+      "status": "unvalidated candidate"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      {
+        "id": "history",
+        "type": "observed pre-audit stratum"
+      },
+      {
+        "id": "q",
+        "type": "operational conditional probability"
+      },
+      {
+        "id": "valid",
+        "type": "joint verified validity probability"
+      },
+      {
+        "id": "missing",
+        "type": "unobserved outcome"
+      },
+      {
+        "id": "drift",
+        "type": "measurement nuisance"
+      },
+      {
+        "id": "skill",
+        "type": "latent capacity"
+      },
+      {
+        "id": "cost",
+        "type": "resource utility"
+      },
+      {
+        "id": "clinical",
+        "type": "clinical endpoint"
+      }
+    ],
+    "edges": [
+      {
+        "from": "history",
+        "to": "q",
+        "sign": "+/-",
+        "kind": "hypothesis/prediction",
+        "evidence": [
+          "10.1162/imag.a.1259"
+        ],
+        "conditions": "locked chronological validation; no causal claim"
+      },
+      {
+        "from": "missing",
+        "to": "valid",
+        "sign": "-",
+        "kind": "mathematical lower bound",
+        "evidence": [
+          "BKM-253 derivation"
+        ],
+        "conditions": "missing treated as no operational pass"
+      },
+      {
+        "from": "drift",
+        "to": "valid",
+        "sign": "-",
+        "kind": "hypothesis, device evidence",
+        "evidence": [
+          "10.1111/aas.70242",
+          "10.3758/s13428-026-03097-8",
+          "10.1109/embc58623.2025.11253801"
+        ],
+        "conditions": "target-relevant anchor not established; drift may also reflect skill"
+      },
+      {
+        "from": "valid",
+        "to": "cost",
+        "sign": "+",
+        "kind": "synthetic reward assumption",
+        "evidence": [
+          "BKM-253 model"
+        ],
+        "conditions": "no clinical reward inference"
+      },
+      {
+        "from": "skill",
+        "to": "clinical",
+        "sign": "unknown",
+        "kind": "negative evidence",
+        "evidence": [
+          "10.1007/s10484-026-09774-w"
+        ],
+        "conditions": "ADHD secondary analysis, no generalization"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\n let tables=0,completions=0,viol=0,naiveOver=0;\n for(let n=1;n<=30;n++)for(let s=0;s<=n;s++)for(let m=0;m<=n-s;m++)for(let e=0;e<=Math.min(3,n-m);e++){\n  let l=Math.max(0,s-e),h=Math.min(n,s+m+e),lo=Infinity,hi=-Infinity;\n  for(let fp=0;fp<=Math.min(s,e);fp++)for(let fn=0;fn<=Math.min(n-s-m,e-fp);fn++)for(let z=0;z<=m;z++){\n   let truth=s-fp+fn+z;completions++;lo=Math.min(lo,truth);hi=Math.max(hi,truth);if(truth<l||truth>h)viol++;\n  }\n  tables++;if(lo!==l||hi!==h)viol++;if(n>m&&s/(n-m)>l/n+1e-10)naiveOver++;\n }\n const radius=n=>Math.sqrt(Math.log(4/.05)/(2*n)); // two histories, two tails\n function interval(n,s,delta){let r=radius(n);return [Math.max(0,s/n-r-delta),Math.min(1,s/n+r+delta)]}\n function calc(a,b,e0,e1,R,c){\n  let retry=Math.max(0,R*Math.max(0,b[0]-e1)-c);\n  let candidates=[a[0],a[1],Math.max(a[0],Math.min(a[1],e0))];\n  let v=Math.min(...candidates.map(p=>-c+R*Math.max(0,p-e0)+(1-p)*retry));\n  return {retry,value:v,optional:Math.max(0,v)};\n }\n let checks=0,robustViol=0;\n for(let l=0;l<=10;l++)for(let u=l;u<=10;u++)for(let f=0;f<=10;f++)for(let g=f;g<=10;g++)for(let e=0;e<=3;e++){\n  let a=[l/10,u/10],b=[f/10,g/10],eps=e/10,z=calc(a,b,eps,eps,15,8);\n  for(let p=l;p<=u;p++)for(let q=f;q<=g;q++){\n   let x=p/10,y=q/10;let v=-8+15*Math.max(0,x-eps)+(1-x)*(z.retry>0?(-8+15*Math.max(0,y-eps)):0);\n   checks++;if(v+1e-9<z.value)robustViol++;\n  }\n }\n let examples=[];\n for(let s1 of [20,80])for(let delta of [0,.04,.15]){\n  let a=interval(400,320,delta),b=interval(100,s1,delta),z=calc(a,b,.03,.03,15,8);\n  let K=25,validation=40,M=80;examples.push({s1,delta,a,b,...z,net80:M*z.optional-K-validation,firstBreakEven:z.value>0?Math.floor((K+validation)/z.value)+1:null});\n }\n return {tables,completions,viol,naiveOver,checks,robustViol,examples,witness:{n:100,pass:30,missing:50,error:0,completeCase:0.6,trueBounds:[.3,.8]},pooled:{twoHistoriesEqualWeights:[.8,.2],pooled:.5,retryNetPooledAtR20:2,retryNetAfterFailureAtR20:-4}};\n}\nexperiment();",
+    "output": {
+      "tables": 21523,
+      "completions": 763085,
+      "viol": 0,
+      "naiveOver": 19257,
+      "checks": 327184,
+      "robustViol": 0,
+      "examples": [
+        {
+          "s1": 20,
+          "delta": 0,
+          "a": [
+            0.7259896406349602,
+            0.8740103593650399
+          ],
+          "b": [
+            0.051979281269920186,
+            0.34802071873007984
+          ],
+          "retry": 0,
+          "value": 2.4398446095244033,
+          "optional": 2.4398446095244033,
+          "net80": 130.18756876195226,
+          "firstBreakEven": 27
+        },
+        {
+          "s1": 20,
+          "delta": 0.04,
+          "a": [
+            0.6859896406349602,
+            0.9140103593650399
+          ],
+          "b": [
+            0.011979281269920185,
+            0.3880207187300798
+          ],
+          "retry": 0,
+          "value": 1.8398446095244019,
+          "optional": 1.8398446095244019,
+          "net80": 82.18756876195215,
+          "firstBreakEven": 36
+        },
+        {
+          "s1": 20,
+          "delta": 0.15,
+          "a": [
+            0.5759896406349602,
+            1
+          ],
+          "b": [
+            0,
+            0.4980207187300798
+          ],
+          "retry": 0,
+          "value": 0.18984460952440152,
+          "optional": 0.18984460952440152,
+          "net80": -49.81243123804788,
+          "firstBreakEven": 343
+        },
+        {
+          "s1": 80,
+          "delta": 0,
+          "a": [
+            0.7259896406349602,
+            0.8740103593650399
+          ],
+          "b": [
+            0.6519792812699202,
+            0.9480207187300799
+          ],
+          "retry": 1.3296892190488023,
+          "value": 2.8041932302797847,
+          "optional": 2.8041932302797847,
+          "net80": 159.33545842238277,
+          "firstBreakEven": 24
+        },
+        {
+          "s1": 80,
+          "delta": 0.04,
+          "a": [
+            0.6859896406349602,
+            0.9140103593650399
+          ],
+          "b": [
+            0.6119792812699202,
+            0.9880207187300799
+          ],
+          "retry": 0.7296892190488027,
+          "value": 2.068974583422712,
+          "optional": 2.068974583422712,
+          "net80": 100.51796667381694,
+          "firstBreakEven": 32
+        },
+        {
+          "s1": 80,
+          "delta": 0.15,
+          "a": [
+            0.5759896406349602,
+            1
+          ],
+          "b": [
+            0.5019792812699202,
+            1
+          ],
+          "retry": 0,
+          "value": 0.18984460952440152,
+          "optional": 0.18984460952440152,
+          "net80": -49.81243123804788,
+          "firstBreakEven": 343
+        }
+      ],
+      "witness": {
+        "n": 100,
+        "pass": 30,
+        "missing": 50,
+        "error": 0,
+        "completeCase": 0.6,
+        "trueBounds": [
+          0.3,
+          0.8
+        ]
+      },
+      "pooled": {
+        "twoHistoriesEqualWeights": [
+          0.8,
+          0.2
+        ],
+        "pooled": 0.5,
+        "retryNetPooledAtR20": 2,
+        "retryNetAfterFailureAtR20": -4
+      }
+    },
+    "classification": "actually executed synthetic enumeration; no human raw data"
+  },
+  "APOLLO_69": {
+    "costs": "per attempt 8, reward 15, setup 25, independent validation 40, horizon 80 episodes; arbitrary resource units",
+    "minimum": "one locked first history and one observed nonpass history; add strata only after held-out value and safety validation; no retry if conservative W=0",
+    "reason": "denominator accounting prevents selection optimism; joint false-pass bound prevents reference agreement masquerading as validity"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use eligible denominator and conditional conservative renewal value to avoid unnecessary SCAN reacquisition; test via randomized audit invitation and active control.",
+    "ATARAXIA_to_BKM": "Does re-observation modify the latent skill or only the observation map, and does past nonpass predict independent validity after controlling assignment and reactivity?"
+  },
+  "negative_null": [
+    "Complete-case rate 60% may coexist with latent success as low as 30%; missing is not pass.",
+    "Common target anchor still unvalidated; agreement and predictive AUROC do not establish absolute or conditional validity.",
+    "No evidence of improved physiological control or clinical outcomes in this run."
+  ],
+  "red_team": [
+    "Synthetic finite lattice and economic assumptions; not human data.",
+    "Independent criterion may share bias or induce reactivity; error and transport bounds are assumed and need separate validation.",
+    "Binomial/Hoeffding coverage requires independently sampled participant trajectories per locked history, randomized eligible audit or known sampling, same target policy; repeated observations not independent. No guarantee for unobserved histories or conditional shifts within strata.",
+    "Missing outcomes are not successful certificates; finite bound on latent outcome allows arbitrary missingness. Operational observed pass and truly valid pass differ; false-pass joint probability cap not sensitivity or conditional false-discovery rate.",
+    "Economic reward only for true valid certificate, not clinical benefit; no safety tradeoff. Validation cost, setup, horizon, reward arbitrary; first/second attempt model not full renewal dynamics.",
+    "Distinct DOI/PMID not proof of cohort independence. No new physiological control, selectivity, bidirectionality, feedback-free retention or clinical superiority."
+  ],
+  "next_frontier": {
+    "id": "Ξ-RENEWAL-HISTORY-POSITIVITY",
+    "question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?"
+  },
+  "open_questions": [
+    "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
+    "Can independent low-reactivity adjudication bound false passes in subjective and physiological endpoints separately?",
+    "How to learn history coarsening without spending hidden validation error or losing support?"
+  ],
+  "safety": "Literature, mathematics, synthetic computation and safe design only. Natural breathing; stop on discomfort, seek appropriate clinical supervision; no risky self-experiment, no therapy substitution."
+}
