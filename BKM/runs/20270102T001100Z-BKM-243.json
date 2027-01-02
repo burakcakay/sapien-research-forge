@@ -1,0 +1,405 @@
+{
+  "schema": "bkm.research.v1",
+  "id": "BKM-243",
+  "slot_utc": "20270102T001100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-242",
+    "path": "BKM/runs/20270101T231100Z-BKM-242.json",
+    "commit": "8e1e106ead44181d494ae1d5b8023155caf10a95",
+    "frontier": "Ξ-RECONTACT-BRIDGE-VALIDATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Clemes & Deans",
+      "date": "2012-06",
+      "doi": "10.1249/MSS.0b013e318242a377",
+      "pmid": "22595985",
+      "n": 90,
+      "type": "controlled_human",
+      "control": "sealed then displayed plus diary, fixed sequence",
+      "measurement": "steps/day",
+      "effect": "8331±3010 vs 9898±3002 then 8226±3170",
+      "uncertainty": "p<.001; SDs",
+      "confounder": "time/order and diary cointervention; not counterfactual physiology",
+      "direction": "support",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22595985/",
+      "new": false
+    },
+    {
+      "author": "Scott et al.",
+      "date": "2014",
+      "doi": "10.1080/02640414.2013.815361",
+      "pmid": "24015965",
+      "n": 123,
+      "type": "cluster_randomized_human",
+      "control": "3 schools, daily sealed vs visible vs weekly sealed; concurrent accelerometer",
+      "measurement": "step agreement r; reactivity p",
+      "effect": "weekly sealed r=.82 vs visible .63 vs daily sealed .16; weekly sealed p=.891",
+      "uncertainty": "reactivity daily p<=.001, visible p=.003",
+      "confounder": "3 clusters; correlation not agreement; no no-device arm",
+      "direction": "mixed",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/24015965/",
+      "new": true
+    },
+    {
+      "author": "Eisele et al.",
+      "date": "2023-01",
+      "doi": "10.1037/pas0001177",
+      "pmid": "36174163",
+      "n": 151,
+      "type": "randomized_human",
+      "control": "3/6/9 prompts per day × 30/60 items, 14 days",
+      "measurement": "affect, variance, completion time",
+      "effect": "positive affect and rating variance fell; interview and ESM awareness diverged",
+      "uncertainty": "effect magnitude not extracted",
+      "confounder": "no zero-prompt arm, time trend, self-report",
+      "direction": "mixed",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36174163/",
+      "new": false
+    },
+    {
+      "author": "Maher et al.",
+      "date": "2024-04-15",
+      "doi": "10.1123/jmpb.2023-0035",
+      "pmid": "41726043",
+      "n": 270,
+      "type": "observational_secondary",
+      "control": "earlier vs later prompts/days in two cohorts",
+      "measurement": "sedentary, light activity, motivation",
+      "effect": "older adults less sedentary early; some associations changed",
+      "uncertainty": null,
+      "confounder": "time trend not randomized; two cohorts",
+      "direction": "mixed",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41726043/",
+      "new": true
+    },
+    {
+      "author": "Ling & King",
+      "date": "2015",
+      "doi": "10.1891/1061-3749.23.2.271",
+      "pmid": "26284840",
+      "n": 133,
+      "type": "observational_human",
+      "control": "days of unsealed pedometer, 50 questionnaire subsample",
+      "measurement": "steps; ICC; compliance",
+      "effect": "no significant change in steps; ICC .70–.87",
+      "uncertainty": "no interval extracted; 62% wore >=4 days",
+      "confounder": "attrition; no unmonitored control",
+      "direction": "counterevidence",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/26284840/",
+      "new": true
+    },
+    {
+      "author": "Baumann et al.",
+      "date": "2018-03",
+      "doi": "10.1111/sms.12977",
+      "pmid": "28921747",
+      "n": 171,
+      "type": "observational_human",
+      "control": "7 days accelerometer, within-person trend",
+      "measurement": "minutes/day per monitoring day",
+      "effect": "sedentary +2.4, light activity -2.4, MVPA null",
+      "uncertainty": "p=.018,.015,.537 respectively; d=.39,.38",
+      "confounder": "wear time decline; secular trend",
+      "direction": "mixed",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28921747/",
+      "new": false
+    },
+    {
+      "author": "Deragon et al.",
+      "date": "2025-12-16",
+      "doi": "10.1161/JAHA.125.042797",
+      "pmid": "41378509",
+      "n": 1747,
+      "type": "systematic_review",
+      "control": "15 studies, same device attended vs unattended, order randomized or alternated",
+      "measurement": "mmHg",
+      "effect": "SBP -2.7, DBP -0.9; excluding outlier SBP -2.0",
+      "uncertainty": "95% CI SBP [-4.7,-.6], DBP [-1.8,-.1], outlier-excluded [-4.1,0]",
+      "confounder": "sequence and outlier; not latent precontact state",
+      "direction": "mixed",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/41378509/",
+      "new": false
+    },
+    {
+      "author": "Clemes & Parker",
+      "date": "2009-03",
+      "doi": "10.1249/MSS.0b013e31818cae32",
+      "pmid": "19204581",
+      "n": 63,
+      "type": "controlled_human",
+      "control": "covert first; balanced order sealed/display/diary",
+      "measurement": "steps/day",
+      "effect": "8362,8832,9176,9635",
+      "uncertainty": "overall p<.001",
+      "confounder": "first period fixed; possible author/cohort overlap",
+      "direction": "support",
+      "species": "human",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/19204581/",
+      "new": false
+    }
+  ],
+  "source_summary": {
+    "screened": 8,
+    "new_dois": 3,
+    "new_pmids": 3,
+    "historical_cohort_independence": null
+  },
+  "BKM": {
+    "name": "Ξ-PAIRED-ARCHIVE-BRIDGE",
+    "state_model": {
+      "observation": "y=H(x)+epsilon; A=H_A(x(t-))+epsilon_A; R=H_R(x(t+))+epsilon_R",
+      "dynamics": "dx/dt=F(x,u,v,w;theta)",
+      "x": "latent precontact physiology/skill and binary target label X",
+      "u": "safe voluntary input",
+      "v": "invitation/probe/feedback",
+      "w": "context, arousal, expectancy and measurement disturbance",
+      "theta": null
+    },
+    "types": {
+      "A": "archived precontact binary proxy",
+      "R": "fixed postcontact binary proxy",
+      "X": "true precontact binary label",
+      "D": "sum 1[A!=R]",
+      "B": "sum 1[A!=X]",
+      "E": "sum 1[R!=X]",
+      "J": "sampled archive/recontact disagreements"
+    },
+    "derivation": "By pointwise Hamming triangle inequality max(0,D-B)<=E<=min(M,D+B). If B<=2 independently, testing H0:D>=9 via independently stratified hypergeometric lower tail max_{d1+d2=9} P(J1+J2<=c) <= .02 certifies E<=10 except false certification probability .02. Monotone coupling reduces composite null to boundary. For BKM-242 downstream sample of k, conservative e=min(k,10); tighter independent sample hypergeometric upper quantile needs extra error budget. Lower bound sharp with nested mismatches; upper sharp when disjoint until saturation. Known triangle and exact testing, new application not novel theorem.",
+    "falsification": "Held-out paired archival calibration fails cap or timestamp, coverage, sample protocol, reference label or transport assumptions: reject bridge. Test whether independently verified archive predicts precontact label under identical conditions.",
+    "classification": "analytic + executed synthetic finite grid, not biological evidence"
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.98-PAIRED-ARCHIVE-BRIDGE",
+    "prototype": "ATARAXIA-12 unchanged",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "components": {
+      "OBSERVER": "separate precontact archived score and postcontact probe, time stamps and completeness",
+      "SELECTOR": "locked stratified sample, cost vs valid fallback",
+      "OPERATOR": "no removal or dose claim",
+      "LEARNER": "independent paired calibration and held-out participant replication",
+      "GUARD": "veto unknown archive error, uncovered strata, adverse/unresolved outcomes"
+    },
+    "experiment": "Randomized 2×2 SCAN vs duration/expectancy-matched neutral attention control × sparse vs no interim prompt, feedback hidden. Consented passive archival measurement equally in all arms, independently validated and fixed before randomized first terminal invitation. Independent groups first assessed at days 1/7/28; no booster. Predefine strata, blinded scoring, all assigned participants, common arousal and expectations measured separately, independent replication. Separate archival-valid endpoints from self-report-only endpoints; do not assert archive truth for affect.",
+    "measures": [
+      "attention task accuracy",
+      "return from mind wandering latency",
+      "acceptance score",
+      "emotion regulation score",
+      "interoceptive discrimination accuracy",
+      "positive affect score",
+      "cognitive burden minutes and rating",
+      "adverse events"
+    ],
+    "safety": "natural breathing, low intensity only; stop on discomfort; supervised if needed; no reduction of safety monitoring",
+    "status": "candidate only"
+  },
+  "HOLODATA": {
+    "nodes": [
+      "archive",
+      "precontact_label",
+      "recontact",
+      "measurement_reactivity",
+      "disagreement",
+      "archive_error",
+      "bridge_certificate",
+      "resource_cost",
+      "SCAN",
+      "attention",
+      "affect"
+    ],
+    "edges": [
+      {
+        "from": "recontact",
+        "to": "measurement_reactivity",
+        "sign": "context-dependent",
+        "evidence": [
+          "22595985",
+          "24015965",
+          "36174163",
+          "41726043",
+          "26284840",
+          "28921747",
+          "41378509",
+          "19204581"
+        ],
+        "condition": "not individual label error; mixed human studies"
+      },
+      {
+        "from": "archive_error",
+        "to": "bridge_certificate",
+        "sign": "negative",
+        "evidence": "triangle inequality",
+        "condition": "independent upper cap"
+      },
+      {
+        "from": "disagreement",
+        "to": "bridge_certificate",
+        "sign": "negative",
+        "evidence": "exact stratified test",
+        "condition": "frozen labels, random sampling"
+      },
+      {
+        "from": "SCAN",
+        "to": "attention",
+        "sign": "unknown",
+        "evidence": "hypothesis",
+        "condition": "randomized active control"
+      },
+      {
+        "from": "recontact",
+        "to": "affect",
+        "sign": "unknown/context dependent",
+        "evidence": [
+          "36174163"
+        ],
+        "condition": "self-report; no zero prompt arm"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function experiment(){\nconst M=[40,60],D0=9,alpha=.02,cost=[2,6],acq=30,fallback=600;\nconst C=(n,k)=>{if(k<0||k>n)return 0;let a=1;for(let j=1;j<=Math.min(k,n-k);j++)a=a*(n-j+1)/j;return a};\nconst pm=(N,D,k,j)=>C(D,j)*C(N-D,k-j)/C(N,k);\nconst cdf=(k,l,d,f,c)=>{let s=0;for(let i=0;i<=c;i++)for(let j=0;j<=c-i;j++)s+=pm(M[0],d,k,i)*pm(M[1],f,l,j);return s};\nlet checks=0,feasible=0,viol=0,sharp=0;\nconst scenarios=[[1,1],[0,4],[4,0]],best=scenarios.map(()=>null),equal=scenarios.map(()=>null);\nfor(let k=1;k<=M[0];k++)for(let l=1;l<=M[1];l++)for(let c=0;c<=5;c++){\nlet risk=0;for(let d=0;d<=D0;d++){risk=Math.max(risk,cdf(k,l,d,D0-d,c));checks++}\nif(risk>alpha+1e-12)continue;feasible++;\nfor(let a=0;a<scenarios.length;a++){const [d,f]=scenarios[a],power=cdf(k,l,d,f,c),expected=acq+cost[0]*k+cost[1]*l+fallback*(1-power),o={k,l,c,risk,power,expected};\nif(!best[a]||expected<best[a].expected)best[a]=o;\nif(3*k===2*l&&(!equal[a]||expected<equal[a].expected))equal[a]=o;\n}\n}\nfor(let a=0;a<scenarios.length;a++){const b=best[a];for(let d=0;d<=M[0];d++)for(let f=0;f<=M[1];f++)if(d+f>=D0){sharp++;if(cdf(b.k,b.l,d,f,b.c)>b.risk+1e-10)viol++}}\nlet triangle=0,triangleViol=0;for(let mask=0;mask<8**5;mask++){let m=mask,d=0,b=0,e=0;for(let j=0;j<5;j++){const v=m%8;m=Math.floor(m/8);const A=v&1,R=(v>>1)&1,X=(v>>2)&1;d+=A!==R;b+=A!==X;e+=R!==X}triangle++;if(e>Math.min(5,d+b)||e<Math.max(0,d-b))triangleViol++}\nreturn {M,D0,alpha,cost,acq,fallback,archiveErrorCap:2,totalMismatchCap:10,checks,feasible,sharp,viol,triangle,triangleViol,scenarios:scenarios.map((d,i)=>({d,best:best[i],equal:equal[i],direct:fallback}))}\n}",
+    "output": {
+      "M": [
+        40,
+        60
+      ],
+      "D0": 9,
+      "alpha": 0.02,
+      "cost": [
+        2,
+        6
+      ],
+      "acq": 30,
+      "fallback": 600,
+      "archiveErrorCap": 2,
+      "totalMismatchCap": 10,
+      "checks": 144000,
+      "feasible": 2718,
+      "sharp": 7368,
+      "viol": 0,
+      "triangle": 32768,
+      "triangleViol": 0,
+      "scenarios": [
+        {
+          "d": [
+            1,
+            1
+          ],
+          "best": {
+            "k": 25,
+            "l": 36,
+            "c": 2,
+            "risk": 0.01795045316839282,
+            "power": 1.0000000000000004,
+            "expected": 295.9999999999997
+          },
+          "equal": {
+            "k": 26,
+            "l": 39,
+            "c": 2,
+            "risk": 0.00850279091112399,
+            "power": 1.0000000000000002,
+            "expected": 315.9999999999999
+          },
+          "direct": 600
+        },
+        {
+          "d": [
+            0,
+            4
+          ],
+          "best": {
+            "k": 32,
+            "l": 47,
+            "c": 4,
+            "risk": 0.019487310066841887,
+            "power": 1,
+            "expected": 376
+          },
+          "equal": {
+            "k": 32,
+            "l": 48,
+            "c": 4,
+            "risk": 0.01520033192007431,
+            "power": 1,
+            "expected": 382
+          },
+          "direct": 600
+        },
+        {
+          "d": [
+            4,
+            0
+          ],
+          "best": {
+            "k": 32,
+            "l": 47,
+            "c": 4,
+            "risk": 0.019487310066841887,
+            "power": 1,
+            "expected": 376
+          },
+          "equal": {
+            "k": 32,
+            "l": 48,
+            "c": 4,
+            "risk": 0.01520033192007431,
+            "power": 1,
+            "expected": 382
+          },
+          "direct": 600
+        }
+      ]
+    }
+  },
+  "APOLLO_69": {
+    "objective": "acq+2*k1+6*k2+600*(1-power)",
+    "comparator": "equal sampling fraction and direct fallback 600; choose min",
+    "assumptions": "see limits; fixed alternatives are planning inputs, not estimates"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "paired archived vs first terminal probe bounds measurement-induced label mismatch only if archive independently validated",
+    "ATARAXIA_to_BKM": "jointly bound coverage and archival reference accuracy; self-report-only states may lack such a bridge"
+  },
+  "negative_null": [
+    "Equal marginal binary prevalence in both arms (50%) can arise with R=X for all or R=1-X for all; randomized marginal comparison cannot distinguish.",
+    "No universal nonreactive archive or biological selective control established."
+  ],
+  "red_team": [
+    "Fixed finite cohort of missing participant blocks, precontact binary label X; archive A fixed before invitation and reference R defined under a fixed recontact policy for every unit (unresolved counted adversely or separate conservative bounds). Paired sample uniformly without replacement within each frozen stratum, independent between strata; no independence of biological labels. No claim about unobserved no-device state or future cohort.",
+    "Archive error cap 2 for the whole cohort is assumed, not learned. If statistically estimated, add its confidence budget. Archive coverage and timestamp integrity must be independently verified. Marginal randomized probe contrasts alone cannot bound individual disagreement; equal prevalence can conceal complete label reversal.",
+    "The composite hypergeometric test uses lower-tail observed total mismatches; monotonicity in each stratum makes worst null on D=9 boundary. Predeclare allocation and threshold before labels; optimizing on actual data invalidates alpha. Fixed alternative scenarios and arbitrary costs, no global optimum beyond grid. Fallback assumed independently valid; cost excludes archive acquisition/validation, recruitment, mandatory safety. If those exceed savings do not deploy.",
+    "No raw human reanalysis, new selective or bidirectional control, delayed retention, generalization or clinical superiority; historical cohort independence unverified. Abstract extraction only."
+  ],
+  "next_frontier": "Ξ-ARCHIVE-COVERAGE-TRANSPORT",
+  "open_questions": [
+    "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?"
+  ],
+  "safety": "natural breathing, low intensity only; stop on discomfort; supervised if needed; no reduction of safety monitoring"
+}
