@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-251",
-  "last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
-  "last_commit": "f2af7289a48a8183e425eecf170f528a3d91dab4",
+  "last_run": "BKM-252",
+  "last_path": "BKM/runs/20270102T091100Z-BKM-252.json",
+  "last_commit": "8f65575d7336697f824cec9c041ab7363ab4ed05",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -20,6 +20,7 @@
     "10.1002/hbm.26447",
     "10.1002/hbm.26550",
     "10.1002/hbm.70127",
+    "10.1002/hbm.70279",
     "10.1002/hbm.70611",
     "10.1002/ijc.29250",
     "10.1002/ima.20139",
@@ -601,6 +602,7 @@
     "10.1097/mbp.0000000000000050",
     "10.1097/mbp.0000000000000174",
     "10.1097/mbp.0000000000000395",
+    "10.1097/mbp.0000000000000531",
     "10.1097/mbp.0b013e3282c9ac9a",
     "10.1097/psy.0000000000000912",
     "10.1097/psy.0000000000001381",
@@ -612,16 +614,20 @@
     "10.1101/lm.046359.117",
     "10.1109/7333.948456",
     "10.1109/access.2025.3552625",
+    "10.1109/bmeicon70815.2026.11773030",
     "10.1109/embc.2012.6347174",
     "10.1109/embc.2014.6943975",
     "10.1109/embc.2015.7319296",
+    "10.1109/embc.2016.7590861",
     "10.1109/embc.2019.8857093",
     "10.1109/embc.2019.8857713",
+    "10.1109/embc.2019.8857740",
     "10.1109/embc40787.2023.10340187",
     "10.1109/embc48229.2022.9871629",
     "10.1109/embc48229.2022.9871834",
     "10.1109/embc53108.2024.10782132",
     "10.1109/embc53108.2024.10782520",
+    "10.1109/embc53108.2024.10782616",
     "10.1109/embc58623.2025.11252853",
     "10.1109/embc58623.2025.11254768",
     "10.1109/iembs.2006.260338",
@@ -647,6 +653,7 @@
     "10.1109/tnsre.2020.3000971",
     "10.1109/tnsre.2023.3275572",
     "10.1109/tnsre.2023.3281356",
+    "10.1109/tnsre.2025.3594341",
     "10.1109/tnsre.2025.3600755",
     "10.1111/1469-8986.3840685",
     "10.1111/add.12996",
@@ -1172,13 +1179,12 @@
     "10.7554/elife.84045",
     "10.7554/elife.84822",
     "10.7554/elife.90912",
-    "10.7554/elife.97085.3",
-    "10.1109/tnsre.2025.3594341",
-    "10.1109/embc53108.2024.10782616",
-    "10.1109/bmeicon70815.2026.11773030",
-    "10.1002/hbm.70279"
+    "10.7554/elife.97085.3"
   ],
-  "next_frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
+  "next_frontier": {
+    "id": "Ξ-ANCHOR-BRIDGE-FAILURE-HISTORY",
+    "question": "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?"
+  },
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1853,6 +1859,7 @@
     "28110740",
     "28113529",
     "28163140",
+    "28268483",
     "28317511",
     "28334851",
     "28335000",
@@ -1991,6 +1998,7 @@
     "31919131",
     "31945999",
     "31946881",
+    "31947115",
     "31987998",
     "31988311",
     "32047863",
@@ -2056,6 +2064,7 @@
     "33643014",
     "33663652",
     "33667372",
+    "33675592",
     "33709298",
     "33715433",
     "33716852",
@@ -2342,6 +2351,7 @@
     "40031339",
     "40039138",
     "40039925",
+    "40039945",
     "40046718",
     "40052719",
     "40096591",
@@ -2382,6 +2392,7 @@
     "40549812",
     "40605941",
     "40626105",
+    "40626604",
     "40640486",
     "40643841",
     "40653282",
@@ -2391,6 +2402,7 @@
     "40730242",
     "40735859",
     "40742761",
+    "40742862",
     "40756106",
     "40773285",
     "40774985",
@@ -2660,10 +2672,7 @@
     "9705454",
     "9773758",
     "9870976",
-    "999990",
-    "40742862",
-    "40039945",
-    "40626604"
+    "999990"
   ],
   "next_question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
   "last_delta": "Joint latent skill/proxy drift interval, frozen replay, failure-aware renewal option; synthetic only.",
@@ -2784,7 +2793,8 @@
       "id": "BKM-250",
       "question": "Can frozen chronological holdouts distinguish sensor/label drift from learned skill decay, and determine minimum safe revalidation cadence under uncertain drift rates and mandatory costs?"
     },
-    "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?"
+    "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
+    "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7332,7 +7342,7 @@
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
   "previous_frontier": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION",
-  "frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION",
+  "frontier": "Ξ-ANCHOR-BRIDGE-FAILURE-HISTORY",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -11296,7 +11306,7 @@
       "Costs, threshold and drift are arbitrary; audit must never override safety."
     ]
   },
-  "ataraxia_last_path": "BKM/runs/20270102T081100Z-BKM-251.json",
+  "ataraxia_last_path": "BKM/runs/20270102T091100Z-BKM-252.json",
   "bkm251_open_question": {
     "question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
     "output": {
@@ -11450,5 +11460,87 @@
       "Audit may retrain and fails may correlate; DP cannot use unconditional average success as a history-wise lower bound.",
       "Normalized endpoint and cost units are synthetic; no clinical safety certification."
     ]
-  }
+  },
+  "bkm252_open_question": {
+    "question": "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?",
+    "output": {
+      "lattice": {
+        "checks": 10659,
+        "feasible": 3203,
+        "viol": 0,
+        "strict": 2325,
+        "signNew": 740
+      },
+      "economics": {
+        "H": 28,
+        "g": 5,
+        "cost": 8,
+        "life": 3,
+        "setup": 25,
+        "p": 0.6,
+        "iidGross": 12.189876481172506,
+        "iidNet": -12.810123518827494,
+        "frozenIidPolicyUnderPersistent": -70.4,
+        "persistentAwareNet": 9.600000000000001,
+        "robustIfHistoryLowerBoundZero": -25,
+        "optionalRobust": 0,
+        "policy": [
+          "stop",
+          "wait",
+          "wait",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit"
+        ]
+      },
+      "witness": {
+        "y": 0,
+        "a": 0,
+        "worlds": [
+          {
+            "x": 3,
+            "b": -3,
+            "c": -3
+          },
+          {
+            "x": -3,
+            "b": 3,
+            "c": 3
+          }
+        ],
+        "samePair": true
+      }
+    },
+    "limits": [
+      "A bench calibration does not capture skin/contact/context or subjective measurement shifts.",
+      "Common target and additive drift assumptions may fail; interval is sharp only within specified model.",
+      "Persistent two-type mixture illustrative, not population estimate; conditional rates require adequate independent longitudinal samples and missingness handling.",
+      "Publication novelty is not participant independence; abstracts only, no raw reanalysis.",
+      "Safety not inferred from economic or measurement bounds."
+    ]
+  },
+  "ataraxia_version_candidate": "v0.107-ANCHOR-BRIDGE-FAILURE-HISTORY"
 }
