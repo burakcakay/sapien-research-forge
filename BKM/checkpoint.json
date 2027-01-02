@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-253",
-  "last_path": "BKM/runs/20270102T101100Z-BKM-253.json",
-  "last_commit": "d2287d6e800fcb21c6fb27ac1fded92895421dae",
+  "last_run": "BKM-254",
+  "last_path": "BKM/runs/20270102T111100Z-BKM-254.json",
+  "last_commit": "56da217e98d8624dd9325ba521ffb9b681fc7059",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -145,6 +145,7 @@
     "10.1016/j.bodyim.2012.08.006",
     "10.1016/j.brat.2021.103863",
     "10.1016/j.brat.2021.103941",
+    "10.1016/j.brat.2024.104498",
     "10.1016/j.brs.2025.02.020",
     "10.1016/j.brs.2025.03.020",
     "10.1016/j.cct.2026.108351",
@@ -992,9 +993,11 @@
     "10.2196/47179",
     "10.2196/47371",
     "10.2196/60284",
+    "10.2196/62782",
     "10.2196/65139",
     "10.2196/65350",
     "10.2196/67110",
+    "10.2196/69556",
     "10.2196/69582",
     "10.2196/78244",
     "10.2196/81123",
@@ -1013,6 +1016,7 @@
     "10.2466/pms.109.3.881-886",
     "10.2466/pms.1981.53.2.387",
     "10.2466/pms.1986.63.2.631",
+    "10.2466/pms.1995.80.2.395",
     "10.2466/pms.2003.96.3c.1255",
     "10.2466/pr0.1991.69.3.1024",
     "10.2478/hukin-2021-0001",
@@ -1185,8 +1189,8 @@
     "10.7554/elife.97085.3"
   ],
   "next_frontier": {
-    "id": "Ξ-RENEWAL-HISTORY-POSITIVITY",
-    "question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?"
+    "id": "Ξ-RENEWAL-POLICY-TRAJECTORY-TRANSPORT",
+    "question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?"
   },
   "pending": [
     "multi-output identifiability and physiological noise",
@@ -1540,7 +1544,8 @@
     "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
     "Can a prospectively randomized stage-two reference policy, restricted to pre-randomization A-missing strata and independently validated as a locked dynamic regime, certify incremental good coverage and bound individual decision degradation with fewer participant trajectories, while separately estimating anchor reactivity and transport budgets?",
     "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
-    "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?"
+    "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
+    "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2279,6 +2284,7 @@
     "38297978",
     "38308178",
     "38410258",
+    "38412573",
     "38445988",
     "38456546",
     "38475061",
@@ -2344,6 +2350,7 @@
     "39854840",
     "39866888",
     "39873645",
+    "39874572",
     "39898028",
     "39913007",
     "39915775",
@@ -2401,6 +2408,7 @@
     "40653282",
     "40668710",
     "40703134",
+    "40705402",
     "40717865",
     "40730242",
     "40735859",
@@ -2665,6 +2673,7 @@
     "7312525",
     "755867",
     "7644839",
+    "7675568",
     "7813688",
     "7900293",
     "7933724",
@@ -2680,8 +2689,8 @@
     "9870976",
     "999990"
   ],
-  "next_question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
-  "last_delta": "BKM-253: sharp missing-label completion bounds; history-conditioned verified-pass robust two-attempt option; synthetic only.",
+  "next_question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?",
+  "last_delta": "BKM-254: positivity, locked weighted Hoeffding policy validation and exact synthetic cost comparison; no clinical claim.",
   "seen_other_ids": [
     "pmlr-v120-devonport20a",
     "pmlr-v204-tebjou23a",
@@ -2695,17 +2704,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.108-VERIFIED-RENEWAL-GATE",
+    "candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270102T101100Z-BKM-253.json",
-    "next_question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
-    "last_run": "BKM-253",
+    "last_path": "BKM/runs/20270102T111100Z-BKM-254.json",
+    "next_question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?",
+    "last_run": "BKM-254",
     "superiority_established": false,
-    "change": "BKM-253: sharp missing-label completion bounds; history-conditioned verified-pass robust two-attempt option; synthetic only.",
-    "last_commit": "d2287d6e800fcb21c6fb27ac1fded92895421dae",
-    "next_frontier": "Ξ-RENEWAL-HISTORY-POSITIVITY",
-    "version_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
-    "latest_candidate": "v0.108-VERIFIED-RENEWAL-GATE"
+    "change": "BKM-254: positivity, locked weighted Hoeffding policy validation and exact synthetic cost comparison; no clinical claim.",
+    "last_commit": "56da217e98d8624dd9325ba521ffb9b681fc7059",
+    "next_frontier": "Ξ-RENEWAL-POLICY-TRAJECTORY-TRANSPORT",
+    "version_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
+    "latest_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2801,7 +2810,8 @@
     },
     "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
     "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?",
-    "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?"
+    "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
+    "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7284,8 +7294,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270102T101100Z",
-  "ataraxia_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
+  "last_slot": "20270102T111100Z",
+  "ataraxia_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7348,8 +7358,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-ANCHOR-BRIDGE-FAILURE-HISTORY",
-  "frontier": "Ξ-RENEWAL-HISTORY-POSITIVITY",
+  "previous_frontier": "Ξ-RENEWAL-HISTORY-POSITIVITY",
+  "frontier": "Ξ-RENEWAL-POLICY-TRAJECTORY-TRANSPORT",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10377,17 +10387,17 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
-    "next_frontier": "Ξ-RENEWAL-HISTORY-POSITIVITY",
-    "last_run": "BKM-253",
-    "last_path": "BKM/runs/20270102T101100Z-BKM-253.json",
-    "last_commit": "d2287d6e800fcb21c6fb27ac1fded92895421dae",
-    "candidate": "v0.108-VERIFIED-RENEWAL-GATE",
-    "latest_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
+    "version_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
+    "next_frontier": "Ξ-RENEWAL-POLICY-TRAJECTORY-TRANSPORT",
+    "last_run": "BKM-254",
+    "last_path": "BKM/runs/20270102T111100Z-BKM-254.json",
+    "last_commit": "56da217e98d8624dd9325ba521ffb9b681fc7059",
+    "candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
+    "latest_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
     "status": "candidate only",
-    "next_question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
+    "next_question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?",
     "superiority_established": false,
-    "change": "BKM-253: sharp missing-label completion bounds; history-conditioned verified-pass robust two-attempt option; synthetic only."
+    "change": "BKM-254: positivity, locked weighted Hoeffding policy validation and exact synthetic cost comparison; no clinical claim."
   },
   "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
   "bkm242_open_question": {
@@ -11313,7 +11323,7 @@
       "Costs, threshold and drift are arbitrary; audit must never override safety."
     ]
   },
-  "ataraxia_last_path": "BKM/runs/20270102T101100Z-BKM-253.json",
+  "ataraxia_last_path": "BKM/runs/20270102T111100Z-BKM-254.json",
   "bkm251_open_question": {
     "question": "Can independently randomized first-contact cohorts, frozen raw replay and a calibrated low-reactivity anchor bound context-specific skill change versus measurement-map drift, including anchor drift and audit failure, and validate the probability of future audit success without assuming stationary renewal?",
     "output": {
@@ -11549,7 +11559,7 @@
       "Safety not inferred from economic or measurement bounds."
     ]
   },
-  "ataraxia_version_candidate": "v0.108-VERIFIED-RENEWAL-GATE",
+  "ataraxia_version_candidate": "v0.109-POSITIVITY-LOCKED-RENEWAL",
   "bkm253_open_question": {
     "question": "Can prospectively randomized eligible renewal attempts, independent target-relevant adjudication, and locked history strata estimate conditional usable renewal without selection bias, and can a coarser history policy be validated against the cost of sparse strata and transport?",
     "output": {
@@ -11691,6 +11701,293 @@
       "Missing outcomes are not successful certificates; finite bound on latent outcome allows arbitrary missingness. Operational observed pass and truly valid pass differ; false-pass joint probability cap not sensitivity or conditional false-discovery rate.",
       "Economic reward only for true valid certificate, not clinical benefit; no safety tradeoff. Validation cost, setup, horizon, reward arbitrary; first/second attempt model not full renewal dynamics.",
       "Distinct DOI/PMID not proof of cohort independence. No new physiological control, selectivity, bidirectionality, feedback-free retention or clinical superiority."
+    ]
+  },
+  "bkm254_open_question": {
+    "question": "Can locked history-specific policies be validated over entire independent trajectories when earlier renewal assignments change later eligibility, history prevalence and measurement reactivity, and when does sequential randomized logging amortize its cost versus direct policy randomization?",
+    "output": {
+      "alpha": 0.05,
+      "e": 0.02,
+      "R": 15,
+      "c": 8,
+      "w": [
+        0.5,
+        0.5
+      ],
+      "unit": 0.15,
+      "setup": 25,
+      "checks": 116281,
+      "maxFalse": 0.010579680000000004,
+      "viol": 0,
+      "designs": 450,
+      "states": 3892050,
+      "economics": [
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 0,
+            "mode": "no investment"
+          }
+        },
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 104.79316031597551,
+            "ns": [
+              80,
+              20
+            ],
+            "prob": [
+              0.021667580217665704,
+              0.9783322414247391,
+              1.7835759556475242e-7
+            ],
+            "gross": 1.809914503949694
+          }
+        },
+        {
+          "q": [
+            0.8,
+            0.2
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 323.68100003881864,
+            "ns": [
+              120,
+              20
+            ],
+            "prob": [
+              0.0008621422850387558,
+              0.9991378439117216,
+              1.3803240671324151e-8
+            ],
+            "gross": 1.8484050001940933
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 27.033334830239227,
+            "ns": [
+              40,
+              40
+            ],
+            "prob": [
+              0.037092709319709705,
+              0.96290729068029,
+              0
+            ],
+            "gross": 3.2016667415119615
+          },
+          "fine": {
+            "net": 23.122624342313472,
+            "ns": [
+              40,
+              40
+            ],
+            "prob": [
+              0.003067399721425478,
+              0.4257512811180463,
+              0.5711813191605286
+            ],
+            "gross": 3.0061312171156738
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 222.17118867431225,
+            "ns": [
+              40,
+              80
+            ],
+            "prob": [
+              0.003115832051457343,
+              0.9968841679485424,
+              0
+            ],
+            "gross": 3.3146398584289027
+          },
+          "fine": {
+            "net": 212.2760424367155,
+            "ns": [
+              40,
+              120
+            ],
+            "prob": [
+              0.0010929476439978081,
+              0.07643506017209407,
+              0.9224719921839077
+            ],
+            "gross": 3.2659505304589436
+          }
+        },
+        {
+          "q": [
+            0.9,
+            0.65
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 619.9279716857806,
+            "ns": [
+              40,
+              80
+            ],
+            "prob": [
+              0.003115832051457343,
+              0.9968841679485424,
+              0
+            ],
+            "gross": 3.3146398584289027
+          },
+          "fine": {
+            "net": 604.1901060917887,
+            "ns": [
+              40,
+              120
+            ],
+            "prob": [
+              0.0010929476439978081,
+              0.07643506017209407,
+              0.9224719921839077
+            ],
+            "gross": 3.2659505304589436
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 20,
+          "coarse": {
+            "net": 0,
+            "mode": "no investment"
+          },
+          "fine": {
+            "net": 0,
+            "mode": "no investment"
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 80,
+          "coarse": {
+            "net": 23.692285900143276,
+            "ns": [
+              120,
+              120
+            ],
+            "prob": [
+              0.26989408706772555,
+              0.7301059129322721,
+              0
+            ],
+            "gross": 1.058653573751791
+          },
+          "fine": {
+            "net": 17.287955166546553,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.10615474967047261,
+              0.024105066753065816,
+              0.86974018357646
+            ],
+            "gross": 1.2785994395818319
+          }
+        },
+        {
+          "q": [
+            0.65,
+            0.65
+          ],
+          "H": 200,
+          "coarse": {
+            "net": 186.13642045563734,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.06504682601503639,
+              0.9349531739849622,
+              0
+            ],
+            "gross": 1.3556821022781866
+          },
+          "fine": {
+            "net": 170.71988791636636,
+            "ns": [
+              200,
+              200
+            ],
+            "prob": [
+              0.10615474967047261,
+              0.024105066753065816,
+              0.86974018357646
+            ],
+            "gross": 1.2785994395818319
+          }
+        }
+      ],
+      "witness": {
+        "target": 0.5,
+        "logged": 0.74,
+        "propensities": [
+          0.9,
+          0.1
+        ],
+        "p": [
+          0.8,
+          0.2
+        ],
+        "unsupportedHistoryBounds": [
+          0.4,
+          0.9
+        ]
+      }
+    },
+    "limits": [
+      "Independent trajectories and fixed preassignment strata; sampling within strata representative of the target eligible histories. Randomized audit assignment must have positive propensity in histories where candidate acts; no extrapolation to unsupported histories. Target weights known, not inferred from selected renewals.",
+      "Hoeffding simultaneous lower bounds are for operational verified passes and expected certificate utility, not biological benefit or individual safety. e=.02 assumed joint false-positive/transport budget, not estimated. Negative q-e values are conservative algebraic lower bounds, not probabilities.",
+      "Finite binomial grid is numerical check, not proof or empirical power. Independent binomial samples, fixed counts and locked policies; sample cost includes adjudication hypothetically but not actual recruitment, non-audit control or safety cost. Repeated per-period application assumes stable target mix; history distribution may be policy-induced.",
+      "Sources distinct by DOI/PMID, not verified historical cohort independence. Abstract/excerpt only. No raw data, human trials, new selective bidirectional physiological control, feedback-free retention or clinical superiority."
     ]
   }
 }
