@@ -1,0 +1,379 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-249",
+  "slot_utc": "20270102T061100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-248",
+    "path": "BKM/runs/20270102T051100Z-BKM-248.json",
+    "commit": "40bdedab50156d08426df3b7c27fd36d4eee9344",
+    "checkpoint_blob": "35bd0529edeb68dfbd7e591dd5d735c239a58917",
+    "frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Plans et al.",
+      "date": "2021-08-17",
+      "doi": "10.1016/j.biopsycho.2021.108171",
+      "pmid": "34411620",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/34411620/",
+      "type": "human measurement validation",
+      "n": 124,
+      "control": "second study week retest; n unknown",
+      "measurement": "phase adjustment performance",
+      "unit": null,
+      "effect": "Moderate one-week stability; no significant anxiety/depression/stress associations",
+      "uncertainty": null,
+      "confounder": "nonclinical sample; task not direct physiological control",
+      "access": "abstract",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Desmedt et al.",
+      "date": "2022-02-09",
+      "doi": "10.1016/j.biopsycho.2022.108289",
+      "pmid": "35150768",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/35150768/",
+      "type": "systematic review and human psychometrics",
+      "n": 1003,
+      "control": "cross-instrument comparison",
+      "measurement": "self-report interoception factor and network structure",
+      "unit": null,
+      "effect": "Low convergence across questionnaires",
+      "uncertainty": null,
+      "confounder": "construct heterogeneity, self-report",
+      "access": "abstract",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Halonen et al.",
+      "date": "2024-12-05",
+      "doi": "10.1002/capr.12864",
+      "pmid": null,
+      "url": "https://doi.org/10.1002/capr.12864",
+      "type": "human observational comparison; counterevidence",
+      "n": 145,
+      "groups": {
+        "therapists": 40,
+        "clients": 67,
+        "reference": 38
+      },
+      "control": "working adult reference for accuracy; clients for awareness",
+      "measurement": "heartbeat discrimination and MAIA",
+      "unit": "Cohen d",
+      "effect": {
+        "awareness": 1.54,
+        "accuracy": 0.06
+      },
+      "uncertainty": {
+        "awareness_CI95": [
+          1.1,
+          1.99
+        ],
+        "accuracy_CI95": [
+          -0.4,
+          0.53
+        ]
+      },
+      "confounder": "nonrandom training and distinct comparison groups; null not equivalence",
+      "access": "publisher abstract and methods excerpt",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "McLeod et al.",
+      "date": "2026-05-11",
+      "doi": "10.1002/snz2.70050",
+      "pmid": null,
+      "url": "https://doi.org/10.1002/snz2.70050",
+      "type": "human secondary measurement analysis",
+      "n": 60,
+      "recruited": 77,
+      "control": "within-sample comparison of adjusted and conventional threshold",
+      "measurement": "physiology-adjusted interoceptive threshold",
+      "unit": "model threshold alpha",
+      "effect": {
+        "median": 1.94,
+        "positive_association": "anxiety and depression symptoms"
+      },
+      "uncertainty": {
+        "IQR": [
+          1.02,
+          4.53
+        ]
+      },
+      "confounder": "17 exclusions, 14 for low performance; underpowered, fixed slope; two source cohorts may overlap earlier registry; task not proposed for practice",
+      "access": "publisher methods/results",
+      "species": "human",
+      "historical_cohort_independence": null
+    }
+  ],
+  "source_summary": {
+    "screened": 4,
+    "new_unique_reports": 4,
+    "new_dois": 4,
+    "new_pmids": 2,
+    "independent_historical_cohorts": null,
+    "known_recent_reactivity_reports_excluded": [
+      "42470812",
+      "42606857",
+      "41997084",
+      "43075819",
+      "41881110",
+      "42145270"
+    ]
+  },
+  "BKM": {
+    "model": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
+    "types": {
+      "S": "finite frozen common archival stratum",
+      "A": "randomized acquisition regime 0/1",
+      "P": "one of three randomized optional measurement policies",
+      "T": "operator versus active control",
+      "Y": "binary methodological decision acceptability at common terminal time, not harm",
+      "p": "conditional probability of Y=1",
+      "e": "weighted marginal error budget, not measured yet"
+    },
+    "state": "x=(physiology, attention, appraisal, skill); dx/dt=F(x,u,v,w;theta)+G(x,a;theta), a=optional acquisition; y=H_a(x)+epsilon; u voluntary operator, v external feedback, w disturbance",
+    "derivation": "U(p)=min(p0,1-p1)+min(p1,1-p2); L(p)=(p0-p1)_++(p1-p2)_+. With shared stratum weights pi, stratified U=sum pi_s U(p_s) <= U(sum pi_s p_s) by concavity. Holding p0,p2 fixed, first term nonincreasing and 1-Lipschitz in p1, second nondecreasing and 1-Lipschitz; their sum is 1-Lipschitz in p1. Same reasoning for L; edge coordinates 1-Lipschitz. Telescoping gives |U0-U1|<=sum_j sum_s pi_s |p0_js-p1_js|<=sum_j e_j. Clamp upper to 1. This is a new application of known Frechet, Jensen and Lipschitz inequalities, not a novel general theorem. Bounds need exact probabilities or joint confidence sets.",
+    "assumptions": "frozen shared strata, same target/terminal timing, common independent label, exogenous randomized policies, positivity, no interference, externally validated error budgets; equality of observed margins not individual invariance",
+    "falsification": "Held-out calibration violating any predeclared budget, noninvariance of archive membership or common terminal label, or inadequate simultaneous intervals -> no transport certificate.",
+    "result": {
+      "checks": 117649,
+      "viol": 0,
+      "jensenViol": 0,
+      "strict": 67424,
+      "pooled": 0.9000000000000001,
+      "strat": 0.15000000000000002,
+      "scenarios": [
+        {
+          "e": 0.03,
+          "upper": 0.18000000000000002,
+          "passes": true
+        },
+        {
+          "e": 0.09,
+          "upper": 0.24000000000000002,
+          "passes": false
+        }
+      ],
+      "econ": [
+        {
+          "lambda": 0.97,
+          "first": 25,
+          "best": {
+            "H": 59,
+            "net": 27.84398576874696
+          }
+        },
+        {
+          "lambda": 0.9,
+          "first": null,
+          "best": {
+            "H": 18,
+            "net": -47.00567811781994
+          }
+        }
+      ],
+      "negative": {
+        "sameMarginals": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "noAcquisition": "000/111 equiprobable",
+        "acquisition": "010/101 equiprobable",
+        "pathRates": [
+          0,
+          1
+        ]
+      }
+    },
+    "claim_type": "analytic and synthetic, no human causal control finding"
+  },
+  "ATARAXIA": {
+    "candidate": "v0.104-COMMON-TARGET-PATH-CALIBRATION",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "frozen archival S, distinct objective accuracy, subjective awareness and confidence",
+      "SELECTOR": "compare pooled bound, stratified bound + transport errors and costs; choose minimal valid policy",
+      "OPERATOR": "retain seven; no deletion certified",
+      "LEARNER": "lock signature before held-out cohort, estimate arm margins and calibration separately",
+      "GUARD": "reject unvalidated signature, reference or safety, missingness counted adversely; no risk-cost tradeoff"
+    },
+    "design": "Randomize optional signature acquisition/disclosure vs matched neutral contact, three optional observation policies, and ATARAXIA vs time/expectation-matched active attention control; separate independent first-terminal cohorts at days 1,7,28 with no interim feedback; natural breathing only. S must be available independently in both arms; if not, estimate only marginal policy contrast and do not transport conditional bounds. Common terminal probe identically administered, assessor masked where feasible. Randomize order/dose in exploratory development only; confirm locked policy on independent sample. Match expectations and measure common arousal, assess missing data and adverse events independently. Preregister endpoint-specific margins and multiplicity. Independently reproduce.",
+    "endpoints": [
+      "attention accuracy",
+      "mind wandering return latency",
+      "acceptance validated rating",
+      "emotion regulation task and rating",
+      "interoceptive accuracy objective validated low-risk task",
+      "positive affect",
+      "cognitive time and burden",
+      "adverse events and safety"
+    ],
+    "superiority_established": false
+  },
+  "HOLODATA": {
+    "nodes": [
+      "signature_acquisition",
+      "target_state",
+      "signal_intensity",
+      "perceptual_threshold",
+      "subjective_awareness",
+      "objective_accuracy",
+      "confidence",
+      "conditional_bound_width",
+      "resource_cost"
+    ],
+    "edges": [
+      {
+        "from": "signature_acquisition",
+        "to": "target_state",
+        "sign": "unknown",
+        "class": "hypothesis",
+        "condition": "randomized common terminal comparison",
+        "evidence": null
+      },
+      {
+        "from": "signal_intensity",
+        "to": "perceptual_threshold",
+        "sign": "measurement_dependency",
+        "class": "human measurement",
+        "condition": "physiology-adjusted model",
+        "evidence": "10.1002/snz2.70050"
+      },
+      {
+        "from": "subjective_awareness",
+        "to": "objective_accuracy",
+        "sign": "null_not_equivalence",
+        "class": "observational",
+        "condition": "therapist comparison",
+        "evidence": "10.1002/capr.12864"
+      },
+      {
+        "from": "frozen_valid_stratification",
+        "to": "conditional_bound_width",
+        "sign": "nonpositive",
+        "class": "analytic",
+        "condition": "same target, weights and exact margins",
+        "evidence": "BKM-249"
+      },
+      {
+        "from": "signature_acquisition",
+        "to": "resource_cost",
+        "sign": "nonnegative",
+        "class": "hypothesis",
+        "condition": "setup and recurring costs",
+        "evidence": null
+      }
+    ]
+  },
+  "execution": {
+    "kind": "actual deterministic JS enumeration",
+    "code": "(a,b)=>Math.min(a,1-b)\n// next function\np=>s(p[0],p[1])+s(p[1],p[2])\n// next function\np=>Math.max(0,p[0]-p[1])+Math.max(0,p[1]-p[2])\n// next function\nfunction test(){\n const V=[];for(let a=0;a<=6;a++)for(let b=0;b<=6;b++)for(let d=0;d<=6;d++)V.push([a/6,b/6,d/6]);\n let checks=0,viol=0,jensenViol=0,strict=0;\n for(const a of V)for(const b of V){checks++;let dist=a.reduce((z,x,i)=>z+Math.abs(x-b[i]),0);if(Math.abs(U(a)-U(b))>dist+1e-10||Math.abs(L(a)-L(b))>dist+1e-10)viol++;let pooled=U(a.map((x,i)=>(x+b[i])/2)),strat=(U(a)+U(b))/2;if(strat>pooled+1e-10)jensenViol++;if(strat<pooled-1e-10)strict++}\n const a=[.05,.1,.15],b=[.85,.9,.95],pooled=U(a.map((x,i)=>(x+b[i])/2)),strat=(U(a)+U(b))/2;\n const scenarios=[.03,.09].map(e=>({e,upper:Math.min(1,strat+e),passes:strat+e<=.2}));\n const econ=[.97,.9].map(lambda=>{let best={H:0,net:-80},first=null;for(let H=1;H<=200;H++){let net=6*(1-lambda**H)/(1-lambda)-H-80;if(net>=0&&first===null)first=H;if(net>best.net)best={H,net}}return{lambda,first,best}});\n return{checks,viol,jensenViol,strict,pooled,strat,scenarios,econ,negative:{sameMarginals:[.5,.5,.5],noAcquisition:\"000/111 equiprobable\",acquisition:\"010/101 equiprobable\",pathRates:[0,1]}}\n}",
+    "output": {
+      "checks": 117649,
+      "viol": 0,
+      "jensenViol": 0,
+      "strict": 67424,
+      "pooled": 0.9000000000000001,
+      "strat": 0.15000000000000002,
+      "scenarios": [
+        {
+          "e": 0.03,
+          "upper": 0.18000000000000002,
+          "passes": true
+        },
+        {
+          "e": 0.09,
+          "upper": 0.24000000000000002,
+          "passes": false
+        }
+      ],
+      "econ": [
+        {
+          "lambda": 0.97,
+          "first": 25,
+          "best": {
+            "H": 59,
+            "net": 27.84398576874696
+          }
+        },
+        {
+          "lambda": 0.9,
+          "first": null,
+          "best": {
+            "H": 18,
+            "net": -47.00567811781994
+          }
+        }
+      ],
+      "negative": {
+        "sameMarginals": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "noAcquisition": "000/111 equiprobable",
+        "acquisition": "010/101 equiprobable",
+        "pathRates": [
+          0,
+          1
+        ]
+      }
+    }
+  },
+  "APOLLO_69": {
+    "formula": "net(H)=6*(1-lambda^H)/(1-lambda)-H-80; no acquisition unless U_strat+sum e<=.20 and separate safety/benefit gates pass; acquisition=80, maintenance=1/period, initial saving=6/period, retention lambda synthetic",
+    "output": [
+      {
+        "lambda": 0.97,
+        "first": 25,
+        "best": {
+          "H": 59,
+          "net": 27.84398576874696
+        }
+      },
+      {
+        "lambda": 0.9,
+        "first": null,
+        "best": {
+          "H": 18,
+          "net": -47.00567811781994
+        }
+      }
+    ],
+    "scope": "grid H 1..200, baseline no acquisition net=0; other validation costs not yet priced"
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Stratify only with pre-existing validated signature; add arm-wise weighted marginal transport budget once per arm, including middle arm only once; compare cost against pooled policy. Test in held-out sample.",
+    "ATARAXIA_to_BKM": "Can an already-existing, independently validated low-reactivity signature be transported across contexts and feedback-free days with simultaneous stratum-specific error budgets, and can randomized acquisition bound the missing counterfactual calibration without conflating observed marginal equality with individual invariance?"
+  },
+  "negative_null": "Acquisition can alter cross-policy individual coupling without any marginal effect: all three marginals .5, path degradation 0 or 1. Randomized equality does not establish individual invariance; no demonstrated new physiological control.",
+  "red_team": [
+    "S must be frozen and common across both acquisition regimes, e.g. independent archival strata; a signature defined by the new probe itself does not qualify. Conditional error and transport bounds unvalidated; missing truth worst-case or abstain.",
+    "U and L are sharp conditional on exact common-target binary marginals, not actual clinical harm; estimates need simultaneous sampling intervals and frozen strata. Marginal contrasts can identify signed mean effects under randomization but cannot identify individual flips.",
+    "Terminal probe may alter target; no no-measurement counterfactual recovered, no physiological selective control, bidirectionality, feedback-free retention or clinical superiority.",
+    "Costs, threshold and retention factors synthetic; mandatory clinical safety, recruitment and reference validation costs not empirically priced; no deployment based on economic score.",
+    "Distinct publications are not proven distinct historical participants. PMID unknown for two publisher records. No raw human data reanalysis; McLeod secondary cohorts and exclusion can bias transport."
+  ],
+  "next_frontier": "Ξ-SIGNATURE-TRANSPORT-CALIBRATION",
+  "open_questions": [
+    "Can an already-existing, independently validated low-reactivity signature be transported across contexts and feedback-free days with simultaneous stratum-specific error budgets, and can randomized acquisition bound the missing counterfactual calibration without conflating observed marginal equality with individual invariance?",
+    "Can actual independent paired calibration be obtained without reactivity for subjective targets?",
+    "Can a cheaper passive archival signature survive context drift and feedback withdrawal?"
+  ],
+  "safety": "Research design only; no risky self experiments, stop if distress, qualified supervision if indicated, no clinical substitution."
+}
