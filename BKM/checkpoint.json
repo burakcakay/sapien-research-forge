@@ -1,8 +1,8 @@
 {
   "schema": "bkm.checkpoint.v1",
-  "last_run": "BKM-247",
-  "last_path": "BKM/runs/20270102T041100Z-BKM-247.json",
-  "last_commit": "b4d03c7ac85b62f411680095642448cb8e76145c",
+  "last_run": "BKM-248",
+  "last_path": "BKM/runs/20270102T051100Z-BKM-248.json",
+  "last_commit": "40bdedab50156d08426df3b7c27fd36d4eee9344",
   "seen_dois": [
     "10.1001/archneurol.2012.18107",
     "10.1001/jamaneurol.2018.2017",
@@ -1159,9 +1159,14 @@
     "10.1177/20552076251339265",
     "10.1017/S0033291720004845",
     "10.3758/s13428-023-02083-8",
-    "10.1136/bmjopen-2021-059415"
+    "10.1136/bmjopen-2021-059415",
+    "10.1016/j.jad.2018.10.092",
+    "10.1002/smi.2989",
+    "10.3758/s13415-017-0539-3",
+    "10.1016/j.bbi.2026.106284",
+    "10.1371/journal.pone.0119466"
   ],
-  "next_frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
+  "next_frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
   "pending": [
     "multi-output identifiability and physiological noise",
     "delayed no-booster retention, intention-to-treat replication",
@@ -1513,7 +1518,8 @@
     "Archive error cap 2 for the whole cohort is assumed, not learned. If statistically estimated, add its confidence budget. Archive coverage and timestamp integrity must be independently verified. Marginal randomized probe contrasts alone cannot bound individual disagreement; equal prevalence can conceal complete label reversal.",
     "Can archival coverage and reference error be jointly bounded across missing strata, without extrapolating from archive-complete participants; can a predeclared multi-phase bridge design optimize the cost of calibration, audit and fallback?",
     "Can a prospectively randomized stage-two reference policy, restricted to pre-randomization A-missing strata and independently validated as a locked dynamic regime, certify incremental good coverage and bound individual decision degradation with fewer participant trajectories, while separately estimating anchor reactivity and transport budgets?",
-    "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?"
+    "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
+    "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?"
   ],
   "notes": "Append-only research records; no claims of peer review. F09a/BKM-170: four new unique human DOI/PMID pairs (TBME SSVEP transfer; alpha-EEG/EMG+binaural-beat crossover; HRV-BFB/social cognition RCT; individualized fNIRS DecNef with no Stop-Signal transfer). Analytic nuisance-residualized within-person control-matrix estimator proposed; no computation or raw-data reanalysis. New selective-control claim remains unsupported.",
   "seen_pmids": [
@@ -2631,18 +2637,24 @@
     "40453049",
     "33315003",
     "36840916",
-    "35858721"
+    "35858721",
+    "30321767",
+    "32979027",
+    "28971360",
+    "41534731",
+    "25749431"
   ],
-  "next_question": "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
+  "next_question": "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
   "last_delta": {
-    "id": "BKM-247",
-    "model": "Ξ-STRATIFIED-POLICY-GATE",
+    "id": "BKM-248",
+    "model": "Ξ-SPILLOVER-PATH-BOUND",
     "source_summary": {
-      "screened": 7,
-      "new_unique_reports": 7,
-      "historical_cohort_independence": null
+      "screened": 5,
+      "new_unique_reports": 5,
+      "independent_historical_cohorts": null,
+      "counterevidence": "Cosme; Yu/Potts PMID 41342774 already in ledger: acceptance improved but neural/behavioral error reactivity did not"
     },
-    "tests": 198,
+    "tests": 50388,
     "violations": 0
   },
   "seen_other_ids": [
@@ -2658,17 +2670,17 @@
     "arXiv:2610.12937"
   ],
   "ATARAXIA": {
-    "candidate": "v0.102-STRATIFIED-POLICY-GATE",
+    "candidate": "v0.103-SPILLOVER-PATH-BOUND",
     "status": "candidate only",
-    "last_path": "BKM/runs/20270102T041100Z-BKM-247.json",
-    "next_question": "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
-    "last_run": "BKM-247",
+    "last_path": "BKM/runs/20270102T051100Z-BKM-248.json",
+    "next_question": "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
+    "last_run": "BKM-248",
     "superiority_established": false,
-    "change": "locked eligibility policy gate",
-    "last_commit": "b4d03c7ac85b62f411680095642448cb8e76145c",
-    "next_frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
-    "version_candidate": "v0.102-STRATIFIED-POLICY-GATE",
-    "latest_candidate": "v0.102-STRATIFIED-POLICY-GATE"
+    "change": "three-policy path degradation bound",
+    "last_commit": "40bdedab50156d08426df3b7c27fd36d4eee9344",
+    "next_frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
+    "version_candidate": "v0.103-SPILLOVER-PATH-BOUND",
+    "latest_candidate": "v0.103-SPILLOVER-PATH-BOUND"
   },
   "bkm185_open_question": "BKM-185 VIGILIA: sharp metric Lipschitz anchor envelope; feasibility iff l_i<=u_j+d_ij; 343 observation sets, 478485 latent completions, 0 discrepancies, 314 narrower than best single interval; 5000/8575 artificial holdouts rejected (not coverage). Single-anchor offline planning 16 slots, DP and 1144150 exhaustive policies agree: net +9 vs greedy -1, explicit abstention. Independent transport bounds and physiological anchor unvalidated; finite holdout cannot prove universal bounds. 6 new DOI/PMID, 5 primary reports; Lee no significant session effect and Zhang small pooled rest bias are counterevidence to inevitable drift, not equivalence; no raw human data or new control/retention. Preserve all earlier gaps. Next Ξ-ANCHOR-MEMORY.",
   "bkm186_open_question": "BKM-186: {\"count\":83349,\"viol\":0,\"naiveFalse\":6678,\"boundary\":686,\"policyScenarios\":8192,\"totals\":{\"single\":-1387520,\"multi\":-489849,\"singleRefresh\":61952,\"multiRefresh\":45704,\"singleWrong\":2816,\"multiWrong\":5269,\"singleReject\":576,\"multiReject\":3632,\"better\":7011,\"equal\":0,\"worse\":1181},\"stableWrong\":0,\"reference\":{\"single\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multi\":{\"net\":-21,\"refresh\":5,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":381},\"singleJump\":{\"net\":-480,\"refresh\":12,\"reject\":0,\"wrong\":0,\"cert\":12,\"cost\":840},\"multiJump\":{\"net\":-157,\"refresh\":7,\"reject\":1,\"wrong\":0,\"cert\":12,\"cost\":517}}}; operator-specific drift residual bound unvalidated; fixed audit delays and false certificates under jumps; preserve earlier gaps.",
@@ -2755,7 +2767,8 @@
     "Can a prospectively randomized reference-acquisition policy identify precontact truth or bound its error in archive-ineligible strata, pricing irrecoverable endpoints, measurement reactivity and context-specific coverage without substituting postcontact reports?",
     "Can prospective randomized reference availability and first-probe arms estimate a common-target joint coverage/error budget, including acquisition-induced changes and correlated blind spots, with a valid calibration-transport bound and adaptive acquisition that does not spend unaccounted error probability?",
     "Can a prospectively randomized stage-two reference policy, restricted to pre-randomization A-missing strata and independently validated as a locked dynamic regime, certify incremental good coverage and bound individual decision degradation with fewer participant trajectories, while separately estimating anchor reactivity and transport budgets?",
-    "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?"
+    "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
+    "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?"
   ],
   "bkm187_open_question": "BKM-187 VIGIL-LEX: 8177 fixed-budget schedules; 270105 exact comparisons T<=12, zero lower-bound or balanced construction violations. T=12,L=5,s=.75: K=5 minimum for miss<=.1; miss .05859375 vs uniform fixed-budget .11369185; common blackout floor .25. Conditional sensitivity, exogenous onset, anchor invariance and false alarms not established. Seven unique DOI/PMID records; no new human experiment or selective control. Next Ξ-AUDIT-DEPENDENCE.",
   "bkm188_open_question": "BKM-188 DUPLEX: sharp finite-table corner bounds on joint miss with unrestricted missing truth; {\"tables\":20160,\"completions\":315000,\"violations\":0,\"sharpFailures\":0,\"example\":{\"known_event\":[15,25,60],\"unknown_truth\":[12,8,10],\"primary_only\":[0.36363636363636365,0.5],\"full_reference\":[0.1271186440677966,0.24107142857142858],\"rstar\":0.74,\"bound\":[0.19545454545454546,0.29910714285714285],\"deltaL\":0.20491803278688525,\"margin\":0.628393442622951,\"amortization\":48}}; randomized backup activation, not failure independence; finite sample/population transport and truth validity unestablished; 5 new DOI, 4 PMID, 3 primary reports conservatively, no new human experiment or selective control. Next Ξ-STRATIFIED-AUDIT-CI",
@@ -7238,8 +7251,8 @@
       "Motor learning not proof of autonomic control; no selective/bidirectional physiological access, clinical superiority or permanence."
     ]
   },
-  "last_slot": "20270102T041100Z",
-  "ataraxia_candidate": "v0.102-STRATIFIED-POLICY-GATE",
+  "last_slot": "20270102T051100Z",
+  "ataraxia_candidate": "v0.103-SPILLOVER-PATH-BOUND",
   "bkm221_open_question": {
     "question": "Can a randomized, masked terminal-reference order experiment bound shared reference bias and reactivity, and choose direct versus paired validation using pilot-certified discrepancy tails without assuming pointwise agreement or contaminating feedback-free retention?",
     "output": {
@@ -7302,8 +7315,8 @@
     ],
     "previous_frontier": "Ξ-BIAS-FLOOR-REFERENCE-ALLOCATION"
   },
-  "previous_frontier": "Ξ-STRATIFIED-ADAPTIVE-POLICY-VALIDATION",
-  "frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
+  "previous_frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
+  "frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
   "bkm222_open_question": {
     "question": "Can a separately validated low-reactivity anchor and randomized first-contact cohorts bound the discontinuity at zero probe dose, including treatment-specific reactivity, transport and missingness, more cheaply than positive-dose extrapolation alone?",
     "output": {
@@ -10331,17 +10344,17 @@
     ]
   },
   "ataraxia": {
-    "version_candidate": "v0.102-STRATIFIED-POLICY-GATE",
-    "next_frontier": "Ξ-SPILLOVER-BUDGET-IDENTIFICATION",
-    "last_run": "BKM-247",
-    "last_path": "BKM/runs/20270102T041100Z-BKM-247.json",
-    "last_commit": "b4d03c7ac85b62f411680095642448cb8e76145c",
-    "candidate": "v0.102-STRATIFIED-POLICY-GATE",
-    "latest_candidate": "v0.102-STRATIFIED-POLICY-GATE",
+    "version_candidate": "v0.103-SPILLOVER-PATH-BOUND",
+    "next_frontier": "Ξ-COMMON-TARGET-PATH-CALIBRATION",
+    "last_run": "BKM-248",
+    "last_path": "BKM/runs/20270102T051100Z-BKM-248.json",
+    "last_commit": "40bdedab50156d08426df3b7c27fd36d4eee9344",
+    "candidate": "v0.103-SPILLOVER-PATH-BOUND",
+    "latest_candidate": "v0.103-SPILLOVER-PATH-BOUND",
     "status": "candidate only",
-    "next_question": "Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?",
+    "next_question": "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
     "superiority_established": false,
-    "change": "locked eligibility policy gate"
+    "change": "three-policy path degradation bound"
   },
   "bkm241_open_question": "Can randomized independent recontact tighten the joint missingness bound under selection and terminal probe reactivity, and can joint power/cost optimization price missingness and positivity together?",
   "bkm242_open_question": {
@@ -11029,5 +11042,158 @@
       "Sources are abstracts/excerpts; distinct DOI/PMID not proof of participant independence; no raw data reanalysis."
     ]
   },
-  "bkm247_open_question": "{\"question\":\"Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?\",\"output\":{\"parameters\":{\"q\":0.25,\"e\":0.01,\"d\":0.01,\"g0\":0.72,\"b0\":0.05,\"G\":0.12,\"W\":0.05,\"alpha\":0.025,\"screen_cost\":0.05,\"reference_cost\":1,\"setup\":40,\"baseline_period\":48,\"certified_saving\":10},\"checked\":198,\"viol\":0,\"maxRisk\":0.024978591817064924,\"identities\":7314,\"identityViol\":0,\"minimumPower\":{\"targeted\":{\"mode\":\"targeted\",\"n\":110,\"kG\":70,\"kB\":9,\"power\":0.9337265851512928,\"riskG\":0.015676236973956162,\"riskB\":0.024425277072958062,\"referenceExpected\":110,\"screenExpected\":440,\"cost\":132},\"unstratified_marginal\":{\"mode\":\"unstratified_marginal\",\"n\":650,\"kG\":104,\"kB\":14,\"power\":0.9007574157004236,\"riskG\":0.02435840477600644,\"riskB\":0.015174713854525424,\"referenceExpected\":162.5,\"screenExpected\":650,\"cost\":195}},\"economics\":[{\"H\":12,\"base\":576,\"best\":{\"mode\":\"baseline\",\"total\":576},\"saving\":0},{\"H\":24,\"base\":1152,\"best\":{\"mode\":\"targeted\",\"n\":110,\"kG\":70,\"kB\":9,\"power\":0.9337265851512928,\"riskG\":0.015676236973956162,\"riskB\":0.024425277072958062,\"referenceExpected\":110,\"screenExpected\":440,\"cost\":132,\"total\":1099.90561956369},\"saving\":52.094380436310075},{\"H\":96,\"base\":4608,\"best\":{\"mode\":\"targeted\",\"n\":120,\"kG\":75,\"kB\":10,\"power\":0.9543721219192629,\"riskG\":0.022566450603299964,\"riskB\":0.02168356582423061,\"referenceExpected\":120,\"screenExpected\":480,\"cost\":144,\"total\":3875.802762957507},\"saving\":732.1972370424928}],\"negative\":{\"outsideSpillover\":0.08,\"idealDegradation\":0.0125,\"worstDegradation\":0.0925,\"threshold\":0.05}},\"limits\":[\"conditional eligibility selected after randomization invalidates identity\",\"measurement reactivity may alter common target; e and d unverified\",\"outside identical policy implementation is not proof of no anticipatory or systemic effects\",\"sample grid not global optimum; floating point power approximate\",\"screening assumes 1/q expected attempts, no selection bias; source overlap unverified\"]}"
+  "bkm247_open_question": "{\"question\":\"Can independently randomized first-probe and no-second-channel arms, including A-covered strata, bound spillover of acquisition and transport of a locked selective policy without assuming individual equality outside the eligibility stratum, while pricing registry screening and reference verification?\",\"output\":{\"parameters\":{\"q\":0.25,\"e\":0.01,\"d\":0.01,\"g0\":0.72,\"b0\":0.05,\"G\":0.12,\"W\":0.05,\"alpha\":0.025,\"screen_cost\":0.05,\"reference_cost\":1,\"setup\":40,\"baseline_period\":48,\"certified_saving\":10},\"checked\":198,\"viol\":0,\"maxRisk\":0.024978591817064924,\"identities\":7314,\"identityViol\":0,\"minimumPower\":{\"targeted\":{\"mode\":\"targeted\",\"n\":110,\"kG\":70,\"kB\":9,\"power\":0.9337265851512928,\"riskG\":0.015676236973956162,\"riskB\":0.024425277072958062,\"referenceExpected\":110,\"screenExpected\":440,\"cost\":132},\"unstratified_marginal\":{\"mode\":\"unstratified_marginal\",\"n\":650,\"kG\":104,\"kB\":14,\"power\":0.9007574157004236,\"riskG\":0.02435840477600644,\"riskB\":0.015174713854525424,\"referenceExpected\":162.5,\"screenExpected\":650,\"cost\":195}},\"economics\":[{\"H\":12,\"base\":576,\"best\":{\"mode\":\"baseline\",\"total\":576},\"saving\":0},{\"H\":24,\"base\":1152,\"best\":{\"mode\":\"targeted\",\"n\":110,\"kG\":70,\"kB\":9,\"power\":0.9337265851512928,\"riskG\":0.015676236973956162,\"riskB\":0.024425277072958062,\"referenceExpected\":110,\"screenExpected\":440,\"cost\":132,\"total\":1099.90561956369},\"saving\":52.094380436310075},{\"H\":96,\"base\":4608,\"best\":{\"mode\":\"targeted\",\"n\":120,\"kG\":75,\"kB\":10,\"power\":0.9543721219192629,\"riskG\":0.022566450603299964,\"riskB\":0.02168356582423061,\"referenceExpected\":120,\"screenExpected\":480,\"cost\":144,\"total\":3875.802762957507},\"saving\":732.1972370424928}],\"negative\":{\"outsideSpillover\":0.08,\"idealDegradation\":0.0125,\"worstDegradation\":0.0925,\"threshold\":0.05}},\"limits\":[\"conditional eligibility selected after randomization invalidates identity\",\"measurement reactivity may alter common target; e and d unverified\",\"outside identical policy implementation is not proof of no anticipatory or systemic effects\",\"sample grid not global optimum; floating point power approximate\",\"screening assumes 1/q expected attempts, no selection bias; source overlap unverified\"]}",
+  "bkm248_open_question": {
+    "question": "Can a preassignment independently calibrated risk signature tighten conditional three-policy path-degradation bounds in held-out participants without itself changing the target, and can a common first-terminal probe distinguish measurement effects from voluntary operator effects at 1,7,28 days?",
+    "output": {
+      "N": 12,
+      "tables": 50388,
+      "margins": 2197,
+      "violations": 0,
+      "sharpFailures": 0,
+      "cancelViol": 0,
+      "designs": 55,
+      "settings": {
+        "q": 0.25,
+        "inside": 0.015,
+        "delta": 0.005,
+        "W": 0.05,
+        "e": 0.002,
+        "alpha": 0.01,
+        "outsideCap": 0.04,
+        "nullRate": 0.018000000000000002,
+        "referenceCost": 0.1,
+        "screenCost": 0.01,
+        "setup": 40,
+        "insideValidation": 132,
+        "periodBaseline": 48,
+        "periodSaving": 10
+      },
+      "min90": {
+        "n": 1050,
+        "k": 9,
+        "risk": 0.008904356081505853,
+        "cost": 529,
+        "powerGood": 0.9188851288159514,
+        "powerWeak": 0.0022776241313778485
+      },
+      "econ": [
+        {
+          "H": 12,
+          "scenario": "powerGood",
+          "base": 576,
+          "best": {
+            "mode": "baseline",
+            "total": 576
+          }
+        },
+        {
+          "H": 12,
+          "scenario": "powerWeak",
+          "base": 576,
+          "best": {
+            "mode": "baseline",
+            "total": 576
+          }
+        },
+        {
+          "H": 24,
+          "scenario": "powerGood",
+          "base": 1152,
+          "best": {
+            "mode": "baseline",
+            "total": 1152
+          }
+        },
+        {
+          "H": 24,
+          "scenario": "powerWeak",
+          "base": 1152,
+          "best": {
+            "mode": "baseline",
+            "total": 1152
+          }
+        },
+        {
+          "H": 96,
+          "scenario": "powerGood",
+          "base": 4608,
+          "best": {
+            "mode": "audit",
+            "total": 4254.870276336687,
+            "n": 1050,
+            "k": 9,
+            "risk": 0.008904356081505853,
+            "cost": 529,
+            "powerGood": 0.9188851288159514,
+            "powerWeak": 0.0022776241313778485
+          }
+        },
+        {
+          "H": 96,
+          "scenario": "powerWeak",
+          "base": 4608,
+          "best": {
+            "mode": "baseline",
+            "total": 4608
+          }
+        },
+        {
+          "H": 192,
+          "scenario": "powerGood",
+          "base": 9216,
+          "best": {
+            "mode": "audit",
+            "total": 7951.319114364495,
+            "n": 1200,
+            "k": 11,
+            "risk": 0.008967140510425249,
+            "cost": 580,
+            "powerGood": 0.9607712946018256,
+            "powerWeak": 0.0028729253433099726
+          }
+        },
+        {
+          "H": 192,
+          "scenario": "powerWeak",
+          "base": 9216,
+          "best": {
+            "mode": "baseline",
+            "total": 9216
+          }
+        }
+      ],
+      "witness": {
+        "sameMargins": [
+          0.5,
+          0.5,
+          0.5
+        ],
+        "stable": {
+          "111": 0.5,
+          "000": 0.5,
+          "path": 0,
+          "endpoint": 0
+        },
+        "cancel": {
+          "101": 0.5,
+          "010": 0.5,
+          "path": 1,
+          "endpoint": 0
+        }
+      },
+      "conditionalWitness": {
+        "pooledUpper": 1,
+        "withinStrataUpper": 0,
+        "assumption": "two equally weighted frozen strata with all three p=0 or all three p=1"
+      }
+    },
+    "limits": [
+      "Binary acceptable/unacceptable decision quality is a methodological proxy; abstention coded not acceptable, not clinical harm. Three potential policy outcomes at common terminal time, not chronological observed transitions. No individual coupling observed.",
+      "Randomization within frozen S (defined independently before any probe), no interference between participants; common independently valid reference. If eligibility is determined after first probe, design invalid. Arm 0 means no optional acquisition, not no mandatory safety or terminal assessment.",
+      "Arm-specific label error and transport budgets are assumed, not identified by marginal contrasts. Common terminal probe may be reactive. Stratification requires independent target weights, valid preassignment signature, positivity and simultaneous intervals. More strata can increase costs.",
+      "Synthetic one-sided fixed binomial tests: each alpha=.01, union <=.02 for two outside upper bounds; power product assumes independent randomized arm samples. Inside and transport budgets treated as externally valid; gain, safety, calibration and transport tests need separate alpha/cost; screening assumes expected 1/(1-q) attempts per arm. Costs and probabilities arbitrary, no actual clinical cost or superiority.",
+      "Abstract-only source extraction; DOI/PMID novelty not cohort independence, some secondary analyses and prior trial overlap possible; no human raw data, no new selective, bidirectional, feedback-free or generalized physiological control."
+    ]
+  }
 }
