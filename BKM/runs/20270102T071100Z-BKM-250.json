@@ -1,0 +1,540 @@
+{
+  "schema": "bkm.joint.research.v1",
+  "id": "BKM-250",
+  "slot_utc": "20270102T071100Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-249",
+    "path": "BKM/runs/20270102T061100Z-BKM-249.json",
+    "commit": "805e7c008b632eeb8977a67e973ad6ed7c1757af",
+    "checkpoint_blob": "ec45e569c9140c9877be14c07cbbaa9b8e591386",
+    "frontier": "Ξ-SIGNATURE-TRANSPORT-CALIBRATION"
+  },
+  "source_ledger": [
+    {
+      "author": "Adams et al.",
+      "date": "2026-12-09",
+      "doi": "10.1098/rsos.261757",
+      "pmid": "43157820",
+      "type": "human psychometric validation and counterevidence",
+      "n": 1176,
+      "groups": [
+        763,
+        413
+      ],
+      "control": "convergent/divergent questionnaires; EFA/CFA",
+      "measurement": "negative interoceptive evaluation",
+      "unit": null,
+      "effect": "good retest/internal consistency; three-factor EFA structure not supported by CFA",
+      "uncertainty": null,
+      "confounder": "self-report; factor instability; no direct physiological criterion",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157820",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Fernandes et al.",
+      "date": "2026-06-26",
+      "doi": "10.1002/ejp.70320",
+      "pmid": "42362487",
+      "type": "human psychometric validation and exploratory comparison",
+      "n": 467,
+      "groups": [
+        381,
+        86
+      ],
+      "control": "trait/state channel comparisons; healthy and neuropathic pain samples",
+      "measurement": "Intero-10 30-day absolute-agreement ICC",
+      "unit": "ICC",
+      "effect": {
+        "ICC": 0.78,
+        "retest_n": 44,
+        "trait_state": "unpleasantness association but not intensity"
+      },
+      "uncertainty": {
+        "CI95": [
+          0.66,
+          0.87
+        ]
+      },
+      "confounder": "convenience sampling; self-report; retest subset; no objective control",
+      "access": "publisher results and abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42362487",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "Mulder et al.",
+      "date": "2026-05-13",
+      "doi": "10.1177/13591053261449068",
+      "pmid": "42126131",
+      "type": "human cross-sectional questionnaire validation",
+      "n": 779,
+      "control": "cross-questionnaire associations",
+      "measurement": "IAS-D and IATS-D internal consistency",
+      "unit": "Cronbach alpha",
+      "effect": {
+        "IAS": 0.895,
+        "IATS": 0.94
+      },
+      "uncertainty": null,
+      "confounder": "online panel; internal consistency is not temporal invariance or objective accuracy",
+      "access": "abstract and methods excerpt",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42126131",
+      "species": "human",
+      "historical_cohort_independence": null
+    },
+    {
+      "author": "unknown",
+      "date": null,
+      "doi": "10.3389/fdgth.2026.1827279",
+      "pmid": "42682689",
+      "type": "human secondary dataset analysis; leakage counterevidence",
+      "n": 52,
+      "control": "subject-independent test-inclusive vs test-exclusive normalization",
+      "measurement": "classification accuracy",
+      "unit": "percent",
+      "effect": {
+        "inclusive": [
+          89,
+          93
+        ],
+        "exclusive": [
+          77,
+          85
+        ],
+        "difference_pp": [
+          3,
+          13
+        ]
+      },
+      "uncertainty": null,
+      "confounder": "single spider fear dataset; temporal overlap; classification not causal physiological control",
+      "access": "abstract",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42682689",
+      "species": "human",
+      "historical_cohort_independence": null
+    }
+  ],
+  "source_summary": {
+    "screened": 6,
+    "new_unique_reports": 4,
+    "new_dois": 4,
+    "new_pmids": 4,
+    "duplicates": [
+      "10.1186/s12911-026-03842-1",
+      "10.1016/j.physbeh.2017.11.015"
+    ],
+    "independent_historical_cohorts": null
+  },
+  "BKM": {
+    "model": "Ξ-SUPPORT-INTERVAL-TRANSPORT",
+    "types": {
+      "S": "frozen preassignment categorical signature",
+      "j": "three optional observation policies",
+      "Y": "binary common-target decision acceptability, not clinical harm",
+      "t": "chronological target context",
+      "p": "conditional Bernoulli success probability",
+      "I": "simultaneous conditional probability interval",
+      "pi": "target stratum mass",
+      "b": "unsupported target mass"
+    },
+    "state": "x=(physiology, attention, appraisal, skill); dx/dt=F(x,u,v,w;theta)+G(x,a;theta); y=H_a(x)+epsilon; a=acquisition, u=voluntary input, v=external feedback, w=disturbance",
+    "derivation": "U=min(p0,1-p1)+min(p1,1-p2). Maximize over rectangular intervals: monotone increasing in p0 and decreasing in p2, so set p0=h0,p2=l2. As function of p1 it increases to min(1-h0,1-l2), is flat until max(1-h0,1-l2), then decreases. Thus q=clamp(min(1-h0,1-l2),l1,h1) yields exact U*. L=(p0-p1)_++(p1-p2)_+; minimize at p0=l0,p2=h2,p1=clamp(min(l0,h2),l1,h1). Weighted upper = b+sum supported pi_s U*_s, exact under rectangular feasibility and free unsupported coupling; analogous lower with zero unsupported. This applies known Frechet/partial identification inequalities; not a new general theorem.",
+    "assumptions": "common target label, independently validated intervals simultaneous across arms and times, frozen preassignment strata, known target weights or conservative intervals, positivity on supported strata, no interparticipant interference. Rectangular outer region may be conservative if constraints couple arms.",
+    "falsification": "A held-out chronological conditional probability outside its predeclared simultaneous interval, changed signature membership, missing label validity or unidentified weights veto transport; no inference from marginal invariance.",
+    "claim_type": "analytic and synthetic only",
+    "negative": "A sensor with stable reports can hide complete latent deterioration if measurement map shifts; no independent reference implies skill decay and sensor drift cannot be separated. No evidence of selective bidirectional physiological control."
+  },
+  "ATARAXIA": {
+    "candidate": "v0.105-SUPPORT-INTERVAL-TRANSPORT",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "frozen archival strata, separate physiological accuracy, appraisal, confidence and missingness",
+      "SELECTOR": "choose valid minimal channel; exact rectangular bound and unsupported mass veto",
+      "OPERATOR": "retain seven; SCAN ablation candidate only",
+      "LEARNER": "lock models and strata before participant/time holdouts; no temporal overlap in calibration",
+      "GUARD": "separate safety veto, expire evidence if target support or calibration fails; natural breathing only"
+    },
+    "design": "Prospective 2x2 randomized SCAN present/omitted by active time/expectation-matched attention control vs remaining ATARAXIA operators; optional archive disclosure randomized independently if feasible, matched neutral contact; compare operator order and duration in subsequent locked factorial arm, no deletion certified. Independent first-terminal groups at days 1,7,28 with no interim optional feedback; preregister simultaneous stratum intervals and target weights, disjoint people and chronological windows, blinded scoring, independent replication. Record expectations, common arousal and context; attrition/missingness adverse or abstain; safety independent of economic threshold. No new human experiment conducted.",
+    "outcomes": [
+      "attention: task accuracy",
+      "return from mind wandering: task probe latency (reactivity audit)",
+      "acceptance: validated self-report",
+      "emotion regulation: independent task and self-report",
+      "interoceptive accuracy: independent task",
+      "positive affect: separate rating",
+      "cognitive cost: time and burden",
+      "safety: adverse events and stopping"
+    ],
+    "hypothesis": "Prospective support-aware gate reduces optional observation without exceeding predetermined methodological error limits; superiority unknown."
+  },
+  "HOLODATA": {
+    "nodes": [
+      "frozen signature",
+      "target support",
+      "chronological calibration",
+      "conditional interval",
+      "decision risk bound",
+      "optional acquisition",
+      "measurement reactivity",
+      "skill",
+      "sensor drift",
+      "cost",
+      "GUARD"
+    ],
+    "edges": [
+      {
+        "from": "target support",
+        "to": "decision risk bound",
+        "sign": "-",
+        "type": "analytic",
+        "condition": "other intervals fixed; support replaces worst-case mass"
+      },
+      {
+        "from": "conditional interval",
+        "to": "decision risk bound",
+        "sign": "+",
+        "type": "analytic",
+        "condition": "set inclusion"
+      },
+      {
+        "from": "optional acquisition",
+        "to": "measurement reactivity",
+        "sign": "?",
+        "type": "hypothesis",
+        "condition": "randomized independently, no assumption of invariance"
+      },
+      {
+        "from": "sensor drift",
+        "to": "observed skill proxy",
+        "sign": "?",
+        "type": "hypothesis",
+        "condition": "not identified without independent anchor"
+      },
+      {
+        "from": "chronological calibration",
+        "to": "GUARD",
+        "sign": "+",
+        "type": "design",
+        "evidence": [
+          "10.3389/fdgth.2026.1827279"
+        ],
+        "condition": "disjoint time windows; label validity required"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "const U=(a,b,c)=>Math.min(a,1-b)+Math.min(b,1-c), L=(a,b,c)=>Math.max(0,a-b)+Math.max(0,b-c);\nconst clamp=(x,l,h)=>Math.max(l,Math.min(h,x));\nconst upper=(a,b,c)=>U(a[1],clamp(Math.min(1-a[1],1-c[0]),b[0],b[1]),c[0]);\nconst lower=(a,b,c)=>L(a[0],clamp(Math.min(a[0],c[1]),b[0],b[1]),c[1]);\nlet grid=[],checks=0,points=0,viol=0;for(let i=0;i<=6;i++)for(let j=i;j<=6;j++)grid.push([i/6,j/6]);\nfor(const a of grid)for(const b of grid)for(const c of grid){let mn=Infinity,mx=-Infinity;for(let i=Math.round(a[0]*6);i<=Math.round(a[1]*6);i++)for(let j=Math.round(b[0]*6);j<=Math.round(b[1]*6);j++)for(let k=Math.round(c[0]*6);k<=Math.round(c[1]*6);k++){mn=Math.min(mn,L(i/6,j/6,k/6));mx=Math.max(mx,U(i/6,j/6,k/6));points++}checks++;if(Math.abs(mx-upper(a,b,c))>1e-10||Math.abs(mn-lower(a,b,c))>1e-10)viol++}\nconst example=[{weight:.6,p:[.1,.9,.9],intervals:[[.1,.1],[.8,1],[.9,.9]]},{weight:.35,p:[.1,.1,.9],intervals:[[.1,.1],[0,.2],[.9,.9]]}];\nlet unknown=.05,exact=unknown,coarse=unknown;for(const s of example){exact+=s.weight*upper(...s.intervals);coarse+=s.weight*Math.min(1,U(...s.p)+.1)}\nconst horizon=28,setup=25,audit=8,benefit=6,maintenance=1;const rows=[];for(let cycle=1;cycle<=28;cycle++){let net=-setup,certified=0,audits=0;for(let t=0;t<horizon;t++){let age=t%cycle;if(t>0&&age===0){net-=audit;audits++}let b=.05+.005*age;if(.2+.8*b<=.25+1e-12){net+=benefit-maintenance;certified++}}rows.push({cycle,net,certified,audits})}\nconst best=rows.reduce((a,b)=>b.net>a.net?b:a);\nreturn {checks,points,viol,example,unknown,exact,coarse,threshold:.25,horizon,setup,audit,benefit,maintenance,best,noRenewal:rows[27],daily:rows[0],rows};",
+    "output": {
+      "checks": 21952,
+      "points": 592704,
+      "viol": 0,
+      "example": [
+        {
+          "weight": 0.6,
+          "p": [
+            0.1,
+            0.9,
+            0.9
+          ],
+          "intervals": [
+            [
+              0.1,
+              0.1
+            ],
+            [
+              0.8,
+              1
+            ],
+            [
+              0.9,
+              0.9
+            ]
+          ]
+        },
+        {
+          "weight": 0.35,
+          "p": [
+            0.1,
+            0.1,
+            0.9
+          ],
+          "intervals": [
+            [
+              0.1,
+              0.1
+            ],
+            [
+              0,
+              0.2
+            ],
+            [
+              0.9,
+              0.9
+            ]
+          ]
+        }
+      ],
+      "unknown": 0.05,
+      "exact": 0.24,
+      "coarse": 0.33499999999999996,
+      "threshold": 0.25,
+      "horizon": 28,
+      "setup": 25,
+      "audit": 8,
+      "benefit": 6,
+      "maintenance": 1,
+      "best": {
+        "cycle": 3,
+        "net": 43,
+        "certified": 28,
+        "audits": 9
+      },
+      "noRenewal": {
+        "cycle": 28,
+        "net": -10,
+        "certified": 3,
+        "audits": 0
+      },
+      "daily": {
+        "cycle": 1,
+        "net": -101,
+        "certified": 28,
+        "audits": 27
+      },
+      "rows": [
+        {
+          "cycle": 1,
+          "net": -101,
+          "certified": 28,
+          "audits": 27
+        },
+        {
+          "cycle": 2,
+          "net": 11,
+          "certified": 28,
+          "audits": 13
+        },
+        {
+          "cycle": 3,
+          "net": 43,
+          "certified": 28,
+          "audits": 9
+        },
+        {
+          "cycle": 4,
+          "net": 32,
+          "certified": 21,
+          "audits": 6
+        },
+        {
+          "cycle": 5,
+          "net": 25,
+          "certified": 18,
+          "audits": 5
+        },
+        {
+          "cycle": 6,
+          "net": 18,
+          "certified": 15,
+          "audits": 4
+        },
+        {
+          "cycle": 7,
+          "net": 11,
+          "certified": 12,
+          "audits": 3
+        },
+        {
+          "cycle": 8,
+          "net": 11,
+          "certified": 12,
+          "audits": 3
+        },
+        {
+          "cycle": 9,
+          "net": 1,
+          "certified": 10,
+          "audits": 3
+        },
+        {
+          "cycle": 10,
+          "net": 4,
+          "certified": 9,
+          "audits": 2
+        },
+        {
+          "cycle": 11,
+          "net": 4,
+          "certified": 9,
+          "audits": 2
+        },
+        {
+          "cycle": 12,
+          "net": 4,
+          "certified": 9,
+          "audits": 2
+        },
+        {
+          "cycle": 13,
+          "net": -1,
+          "certified": 8,
+          "audits": 2
+        },
+        {
+          "cycle": 14,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 15,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 16,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 17,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 18,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 19,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 20,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 21,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 22,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 23,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 24,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 25,
+          "net": -3,
+          "certified": 6,
+          "audits": 1
+        },
+        {
+          "cycle": 26,
+          "net": -8,
+          "certified": 5,
+          "audits": 1
+        },
+        {
+          "cycle": 27,
+          "net": -13,
+          "certified": 4,
+          "audits": 1
+        },
+        {
+          "cycle": 28,
+          "net": -10,
+          "certified": 3,
+          "audits": 0
+        }
+      ]
+    },
+    "independent_grid": "exhaustive discretized interval check against direct enumeration, not a proof of biological assumptions"
+  },
+  "APOLLO_69": {
+    "model": "28-period synthetic planning, acquire once; initial validation included in setup; periodic revalidation resets unsupported mass to .05, grows .005 per period; stop optional channel outside gate; no maintenance while off; mandatory safety costs excluded",
+    "cost_units": "arbitrary",
+    "output": {
+      "best": {
+        "cycle": 3,
+        "net": 43,
+        "certified": 28,
+        "audits": 9
+      },
+      "noRenewal": {
+        "cycle": 28,
+        "net": -10,
+        "certified": 3,
+        "audits": 0
+      },
+      "daily": {
+        "cycle": 1,
+        "net": -101,
+        "certified": 28,
+        "audits": 27
+      }
+    },
+    "limits": "Perfect reset and known drift assumed; no probability or cost estimated from humans. Revalidation feasibility not demonstrated; no deployment."
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Use target-supported exact conditional interval bound and chronological expiration before optional SCAN or other adaptive feedback.",
+    "ATARAXIA_to_BKM": "Can a stable archived signature separate loss of learned control from changing measurement map without a reactive reference?"
+  },
+  "negative_null": [
+    "No biological calibration of interval bounds or unsupported mass.",
+    "No clinical superiority or new feedback-free control evidence.",
+    "Temporal reliability or questionnaire internal consistency does not identify actual physiological skill; chronological leakage can masquerade as retention."
+  ],
+  "red_team": [
+    "Unsupported strata may be precisely those at greatest risk; never infer safety from this decision-quality proxy.",
+    "Reference itself may change the target; no common-target validity assumed.",
+    "Rectangular bound exact only for independently feasible intervals; joint constraints can narrow it.",
+    "Adaptive revalidation can itself retrain; separate reacquisition from no-feedback retention.",
+    "Costs, threshold and drift are arbitrary; audit must never override safety."
+  ],
+  "next_frontier": {
+    "id": "Ξ-CHRONOLOGICAL-REVALIDATION-OPTION",
+    "question": "Can frozen chronological holdouts distinguish sensor/label drift from learned skill decay, and determine minimum safe revalidation cadence under uncertain drift rates and mandatory costs?"
+  },
+  "open_questions": [
+    "Can supported frozen strata retain common-target calibration at 1, 7, 28 days under independently randomized acquisition and prospectively chronological validation, with unsupported mass and conditional drift explicitly bounded?",
+    "Can frozen chronological holdouts distinguish sensor/label drift from learned skill decay, and determine minimum safe revalidation cadence under uncertain drift rates and mandatory costs?"
+  ],
+  "safety": "Research only; no risky self-experiment, no breath manipulation, medication or cardiac intervention; discomfort/adverse events stop, expert oversight when needed; not clinical treatment."
+}
