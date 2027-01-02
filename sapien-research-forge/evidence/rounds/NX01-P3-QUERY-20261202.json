@@ -1,0 +1,247 @@
+{
+  "date": "2026-12-02",
+  "runtime": "ECMAScript V8 isolate; Date.now millisecond timing, no process memory API",
+  "tests": [
+    {
+      "n": 4,
+      "forward": true,
+      "graphs": 64,
+      "certificates": 768,
+      "finite_radii": 384,
+      "infinite_radii": 384,
+      "edit_checks": 49152,
+      "rejected_mutations": 3456,
+      "guard_survivals": 34696,
+      "radius_survivals": 27811,
+      "extra_guard_survivals": 6885,
+      "guard_failure_but_answer_unchanged": 2874,
+      "radius_histogram": {
+        "negative:1": 161,
+        "negative:null": 384,
+        "positive:1": 190,
+        "positive:2": 31,
+        "positive:3": 2
+      }
+    },
+    {
+      "n": 3,
+      "forward": false,
+      "graphs": 64,
+      "certificates": 384,
+      "finite_radii": 384,
+      "infinite_radii": 0,
+      "edit_checks": 24576,
+      "rejected_mutations": 1920,
+      "guard_survivals": 9600,
+      "radius_survivals": 3240,
+      "extra_guard_survivals": 6360,
+      "guard_failure_but_answer_unchanged": 3456,
+      "radius_histogram": {
+        "negative:1": 144,
+        "positive:1": 192,
+        "positive:2": 48
+      }
+    }
+  ],
+  "explicit_examples": 2,
+  "workloads": [
+    {
+      "kind": "structured",
+      "n": 64,
+      "allowed_edges": 76,
+      "base_edges": 64,
+      "query_pairs": 16,
+      "variants": 128,
+      "events": 2048,
+      "rows": {
+        "fresh": {
+          "total_ms": 5,
+          "setup_ms": 0,
+          "query_ms": 5,
+          "producer_ms": 0,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 2048,
+          "reused": 0,
+          "certificate_bytes": 0,
+          "cache_bytes": 2,
+          "raw_total_ms": [
+            5,
+            4,
+            5,
+            6,
+            7,
+            6,
+            5
+          ]
+        },
+        "single": {
+          "total_ms": 2,
+          "setup_ms": 0,
+          "query_ms": 2,
+          "producer_ms": 0,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 229,
+          "reused": 1819,
+          "certificate_bytes": 0,
+          "cache_bytes": 482,
+          "raw_total_ms": [
+            2,
+            2,
+            2,
+            1,
+            3,
+            1,
+            2
+          ]
+        },
+        "robust_direct": {
+          "total_ms": 2,
+          "setup_ms": 1,
+          "query_ms": 1,
+          "producer_ms": 1,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 56,
+          "reused": 1992,
+          "certificate_bytes": 0,
+          "cache_bytes": 694,
+          "raw_total_ms": [
+            2,
+            2,
+            3,
+            2,
+            2,
+            3,
+            3
+          ]
+        },
+        "certified": {
+          "total_ms": 3,
+          "setup_ms": 2,
+          "query_ms": 1,
+          "producer_ms": 1,
+          "codec_ms": 0,
+          "verifier_ms": 1,
+          "fallbacks": 56,
+          "reused": 1992,
+          "certificate_bytes": 5687,
+          "cache_bytes": 694,
+          "raw_total_ms": [
+            3,
+            3,
+            3,
+            3,
+            4,
+            3,
+            4
+          ]
+        }
+      }
+    },
+    {
+      "kind": "random",
+      "n": 64,
+      "allowed_edges": 240,
+      "base_edges": 176,
+      "query_pairs": 16,
+      "variants": 128,
+      "events": 2048,
+      "rows": {
+        "fresh": {
+          "total_ms": 39,
+          "setup_ms": 0,
+          "query_ms": 39,
+          "producer_ms": 0,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 2048,
+          "reused": 0,
+          "certificate_bytes": 0,
+          "cache_bytes": 2,
+          "raw_total_ms": [
+            38,
+            53,
+            39,
+            53,
+            36,
+            47,
+            35
+          ]
+        },
+        "single": {
+          "total_ms": 9,
+          "setup_ms": 0,
+          "query_ms": 8,
+          "producer_ms": 0,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 230,
+          "reused": 1818,
+          "certificate_bytes": 0,
+          "cache_bytes": 653,
+          "raw_total_ms": [
+            5,
+            6,
+            6,
+            9,
+            9,
+            9,
+            18
+          ]
+        },
+        "robust_direct": {
+          "total_ms": 7,
+          "setup_ms": 4,
+          "query_ms": 3,
+          "producer_ms": 4,
+          "codec_ms": 0,
+          "verifier_ms": 0,
+          "fallbacks": 80,
+          "reused": 1968,
+          "certificate_bytes": 0,
+          "cache_bytes": 988,
+          "raw_total_ms": [
+            7,
+            7,
+            7,
+            6,
+            12,
+            14,
+            8
+          ]
+        },
+        "certified": {
+          "total_ms": 10,
+          "setup_ms": 6,
+          "query_ms": 4,
+          "producer_ms": 5,
+          "codec_ms": 0,
+          "verifier_ms": 1,
+          "fallbacks": 80,
+          "reused": 1968,
+          "certificate_bytes": 6947,
+          "cache_bytes": 988,
+          "raw_total_ms": [
+            20,
+            10,
+            11,
+            10,
+            11,
+            6,
+            7
+          ]
+        }
+      }
+    }
+  ],
+  "limits": [
+    "independent edge toggles in a fixed allowed directed universe; s!=t",
+    "trusted externally supplied snapshot, query and exact variant diffs; no persistence authentication",
+    "fallback BFS uses actual variant; fallback results are trusted baseline, not new independently certified answers",
+    "benchmarks include base cache construction, serialization/checking for certified mode, query and fallback; common universe/variants/oracle precomputed",
+    "7 measured replays after one warm-up per mode; coarse wall time, per-phase medians not additive",
+    "peak RSS, allocation, energy, disk, network, process startup, cryptographic dependency authentication NOT MEASURED"
+  ]
+}

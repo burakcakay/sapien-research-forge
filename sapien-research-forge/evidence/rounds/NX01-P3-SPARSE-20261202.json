@@ -1,0 +1,271 @@
+{
+  "benchmark": [
+    {
+      "c": 4,
+      "dense": {
+        "compile": {
+          "median_ns": 30556,
+          "peak_python_bytes": 2967
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 716140,
+          "peak_python_bytes": 22924
+        },
+        "wire_bytes": 897
+      },
+      "direct_classical": {
+        "median_ns": 15794,
+        "peak_python_bytes": 2160
+      },
+      "explicit_lift": {
+        "median_ns": 3646,
+        "peak_python_bytes": 792
+      },
+      "full_distance_bytes": 13,
+      "full_pairs": 6,
+      "n": 4,
+      "producer_and_oracle": {
+        "median_ns": 23205,
+        "peak_python_bytes": 1512
+      },
+      "quotient_bytes": 44,
+      "quotient_pairs": 6,
+      "sparse": {
+        "compile": {
+          "median_ns": 156836,
+          "peak_python_bytes": 2871
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 914159,
+          "peak_python_bytes": 23359
+        },
+        "wire_bytes": 906
+      },
+      "sparse_check": {
+        "median_ns": 19049,
+        "peak_python_bytes": 1416
+      }
+    },
+    {
+      "c": 8,
+      "dense": {
+        "compile": {
+          "median_ns": 70787,
+          "peak_python_bytes": 7030
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 3634121,
+          "peak_python_bytes": 46229
+        },
+        "wire_bytes": 1571
+      },
+      "direct_classical": {
+        "median_ns": 57176,
+        "peak_python_bytes": 4368
+      },
+      "explicit_lift": {
+        "median_ns": 9024,
+        "peak_python_bytes": 2208
+      },
+      "full_distance_bytes": 57,
+      "full_pairs": 28,
+      "n": 8,
+      "producer_and_oracle": {
+        "median_ns": 215575,
+        "peak_python_bytes": 2648
+      },
+      "quotient_bytes": 96,
+      "quotient_pairs": 28,
+      "sparse": {
+        "compile": {
+          "median_ns": 66109,
+          "peak_python_bytes": 6622
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 1297998,
+          "peak_python_bytes": 52341
+        },
+        "wire_bytes": 1728
+      },
+      "sparse_check": {
+        "median_ns": 56175,
+        "peak_python_bytes": 2840
+      }
+    },
+    {
+      "c": 8,
+      "dense": {
+        "compile": {
+          "median_ns": 104337,
+          "peak_python_bytes": 7553
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 3109499,
+          "peak_python_bytes": 46234
+        },
+        "wire_bytes": 1571
+      },
+      "direct_classical": {
+        "median_ns": 186872,
+        "peak_python_bytes": 5264
+      },
+      "explicit_lift": {
+        "median_ns": 531091,
+        "peak_python_bytes": 36136
+      },
+      "full_distance_bytes": 4705,
+      "full_pairs": 2016,
+      "n": 64,
+      "producer_and_oracle": {
+        "median_ns": 1175643,
+        "peak_python_bytes": 43252
+      },
+      "quotient_bytes": 208,
+      "quotient_pairs": 28,
+      "sparse": {
+        "compile": {
+          "median_ns": 120521,
+          "peak_python_bytes": 7145
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 923994,
+          "peak_python_bytes": 52399
+        },
+        "wire_bytes": 1728
+      },
+      "sparse_check": {
+        "median_ns": 88052,
+        "peak_python_bytes": 2840
+      }
+    },
+    {
+      "c": 16,
+      "dense": {
+        "compile": {
+          "median_ns": 282837,
+          "peak_python_bytes": 34744
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 39250786,
+          "peak_python_bytes": 152265
+        },
+        "wire_bytes": 4683
+      },
+      "direct_classical": {
+        "median_ns": 726015,
+        "peak_python_bytes": 18200
+      },
+      "explicit_lift": {
+        "median_ns": 1788397,
+        "peak_python_bytes": 489216
+      },
+      "full_distance_bytes": 18561,
+      "full_pairs": 8128,
+      "n": 128,
+      "producer_and_oracle": {
+        "median_ns": 6996011,
+        "peak_python_bytes": 494444
+      },
+      "quotient_bytes": 583,
+      "quotient_pairs": 120,
+      "sparse": {
+        "compile": {
+          "median_ns": 277289,
+          "peak_python_bytes": 32210
+        },
+        "status": "ACCEPT",
+        "total": {
+          "median_ns": 2712681,
+          "peak_python_bytes": 168110
+        },
+        "wire_bytes": 5457
+      },
+      "sparse_check": {
+        "median_ns": 181704,
+        "peak_python_bytes": 8760
+      }
+    },
+    {
+      "c": 32,
+      "direct_classical": {
+        "median_ns": 3017351,
+        "peak_python_bytes": 90280
+      },
+      "explicit_lift": {
+        "median_ns": 7617878,
+        "peak_python_bytes": 2316936
+      },
+      "full_distance_bytes": 82753,
+      "full_pairs": 32640,
+      "n": 256,
+      "producer_and_oracle": {
+        "median_ns": 58260610,
+        "peak_python_bytes": 2293604
+      },
+      "quotient_bytes": 1935,
+      "quotient_pairs": 496,
+      "sparse_check": {
+        "median_ns": 645383,
+        "peak_python_bytes": 45632
+      }
+    },
+    {
+      "c": 64,
+      "direct_classical": {
+        "median_ns": 6559533,
+        "peak_python_bytes": 416688
+      },
+      "explicit_lift": {
+        "median_ns": 7155882,
+        "peak_python_bytes": 2457352
+      },
+      "full_distance_bytes": 89329,
+      "full_pairs": 32640,
+      "n": 256,
+      "producer_and_oracle": {
+        "median_ns": 102600255,
+        "peak_python_bytes": 2295444
+      },
+      "quotient_bytes": 6215,
+      "quotient_pairs": 2016,
+      "sparse_check": {
+        "median_ns": 2419950,
+        "peak_python_bytes": 355568
+      }
+    }
+  ],
+  "counts": {
+    "CHRONON": 510,
+    "OOG": 5898,
+    "PNP": 183,
+    "lifted_pairs": 33533,
+    "quotient_pairs": 24562,
+    "vacuity_controls": 2
+  },
+  "python": "3.13.5",
+  "rejections": {
+    "changed_rank": 5080,
+    "false_merge": 5080,
+    "false_split": 2939,
+    "receipt_field": 14,
+    "typed_dense": 119,
+    "typed_sparse": 119,
+    "unresolved_dep": 2,
+    "wrong_wire": 2
+  },
+  "source_sha256": {
+    "TRUSTED_CORE/kernel.py": "affe2012b7483024fd1f1f31b0c89b74cf7845e8037dfce2ce10d019ed93f101",
+    "VERIFIERS/verify.py": "3656e5bd45eb96644cf4da8830182a1d56ab1f462f70f7ef357a6b695578489b"
+  },
+  "typed_counts": {
+    "dense": 155,
+    "sparse": 155
+  }
+}

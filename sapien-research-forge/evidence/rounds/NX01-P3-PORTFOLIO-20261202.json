@@ -1,0 +1,276 @@
+{
+  "seed": 20261202,
+  "local_states": 2560,
+  "anchor_mutations_rejected": 150,
+  "global_oracle_cases": 512,
+  "global_assignment_checks": 65536,
+  "scalar_extension_cases": 19456,
+  "strict_anchor_gain": 32,
+  "bench": [
+    {
+      "p": 5,
+      "mode": "locality",
+      "blocks": 24,
+      "clauses": 288,
+      "variables": 121,
+      "events": 6000,
+      "replays": 5,
+      "mask_ms": 4,
+      "anchor_produce_ms": 0,
+      "shared_masks_json_bytes": 6704,
+      "stats": {
+        "cache": {
+          "median_ms": 4,
+          "median_pre_ms": 0,
+          "exactcalls": 120,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 2377,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            4,
+            5,
+            5,
+            3,
+            3
+          ]
+        },
+        "scan": {
+          "median_ms": 41,
+          "median_pre_ms": 0,
+          "exactcalls": 12000,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 1297,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            41,
+            46,
+            46,
+            40,
+            39
+          ]
+        },
+        "indexed": {
+          "median_ms": 12,
+          "median_pre_ms": 1,
+          "exactcalls": 15,
+          "refresh": 15,
+          "verified": 15,
+          "post": 31568,
+          "serialized_state_bytes": 13397,
+          "refresh_verify_reindex_us_coarse_median": 1000,
+          "all_ms": [
+            15,
+            17,
+            11,
+            12,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "p": 5,
+      "mode": "diffuse",
+      "blocks": 24,
+      "clauses": 288,
+      "variables": 121,
+      "events": 6000,
+      "replays": 5,
+      "mask_ms": 3,
+      "anchor_produce_ms": 0,
+      "shared_masks_json_bytes": 6591,
+      "stats": {
+        "cache": {
+          "median_ms": 31,
+          "median_pre_ms": 0,
+          "exactcalls": 10606,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 93899,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            33,
+            32,
+            31,
+            30,
+            30
+          ]
+        },
+        "scan": {
+          "median_ms": 32,
+          "median_pre_ms": 0,
+          "exactcalls": 12000,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 1297,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            34,
+            32,
+            32,
+            32,
+            33
+          ]
+        },
+        "indexed": {
+          "median_ms": 32,
+          "median_pre_ms": 1,
+          "exactcalls": 1420,
+          "refresh": 1420,
+          "verified": 1420,
+          "post": 31771,
+          "serialized_state_bytes": 15389,
+          "refresh_verify_reindex_us_coarse_median": 13000,
+          "all_ms": [
+            32,
+            33,
+            29,
+            30,
+            33
+          ]
+        }
+      }
+    },
+    {
+      "p": 8,
+      "mode": "locality",
+      "blocks": 24,
+      "clauses": 288,
+      "variables": 193,
+      "events": 6000,
+      "replays": 5,
+      "mask_ms": 26,
+      "anchor_produce_ms": 2,
+      "shared_masks_json_bytes": 52122,
+      "stats": {
+        "cache": {
+          "median_ms": 6,
+          "median_pre_ms": 1,
+          "exactcalls": 120,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 2377,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            6,
+            6,
+            6,
+            6,
+            5
+          ]
+        },
+        "scan": {
+          "median_ms": 279,
+          "median_pre_ms": 1,
+          "exactcalls": 12000,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 1297,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            272,
+            279,
+            300,
+            274,
+            281
+          ]
+        },
+        "indexed": {
+          "median_ms": 12,
+          "median_pre_ms": 5,
+          "exactcalls": 7,
+          "refresh": 7,
+          "verified": 7,
+          "post": 21868,
+          "serialized_state_bytes": 13057,
+          "refresh_verify_reindex_us_coarse_median": 1000,
+          "all_ms": [
+            12,
+            10,
+            13,
+            15,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "p": 8,
+      "mode": "diffuse",
+      "blocks": 24,
+      "clauses": 288,
+      "variables": 193,
+      "events": 6000,
+      "replays": 5,
+      "mask_ms": 24,
+      "anchor_produce_ms": 3,
+      "shared_masks_json_bytes": 51037,
+      "stats": {
+        "cache": {
+          "median_ms": 193,
+          "median_pre_ms": 1,
+          "exactcalls": 10552,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 93557,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            213,
+            193,
+            193,
+            190,
+            188
+          ]
+        },
+        "scan": {
+          "median_ms": 213,
+          "median_pre_ms": 1,
+          "exactcalls": 12000,
+          "refresh": 0,
+          "verified": 0,
+          "post": 0,
+          "serialized_state_bytes": 1297,
+          "refresh_verify_reindex_us_coarse_median": 0,
+          "all_ms": [
+            234,
+            221,
+            213,
+            213,
+            213
+          ]
+        },
+        "indexed": {
+          "median_ms": 32,
+          "median_pre_ms": 4,
+          "exactcalls": 439,
+          "refresh": 439,
+          "verified": 439,
+          "post": 27434,
+          "serialized_state_bytes": 14253,
+          "refresh_verify_reindex_us_coarse_median": 15000,
+          "all_ms": [
+            41,
+            40,
+            32,
+            32,
+            32
+          ]
+        }
+      }
+    }
+  ],
+  "scalar_functions": 38,
+  "incompatible_local_minima": {
+    "naive": 0,
+    "conditioned": 1
+  }
+}

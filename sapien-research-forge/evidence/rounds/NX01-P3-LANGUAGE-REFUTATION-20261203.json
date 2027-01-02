@@ -1,0 +1,302 @@
+{
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "counts": {
+    "models": 74924,
+    "profile_checks": 224772,
+    "atom_exact_minima": 61194,
+    "affine_negative": 27188,
+    "boolean_negative": 24308,
+    "twin_implications": 24308,
+    "atom_false_boolean_true": 36886,
+    "affine_false_boolean_true": 2880,
+    "mutations_rejected": 288
+  },
+  "sharpAtom": [
+    {
+      "m": 2,
+      "n": 3,
+      "min_rows": 2
+    },
+    {
+      "m": 3,
+      "n": 4,
+      "min_rows": 3
+    },
+    {
+      "m": 4,
+      "n": 5,
+      "min_rows": 4
+    },
+    {
+      "m": 5,
+      "n": 6,
+      "min_rows": 5
+    },
+    {
+      "m": 6,
+      "n": 7,
+      "min_rows": 6
+    },
+    {
+      "m": 7,
+      "n": 8,
+      "min_rows": 7
+    },
+    {
+      "m": 8,
+      "n": 9,
+      "min_rows": 8
+    },
+    {
+      "m": 9,
+      "n": 10,
+      "min_rows": 9
+    },
+    {
+      "m": 10,
+      "n": 11,
+      "min_rows": 10
+    },
+    {
+      "m": 11,
+      "n": 12,
+      "min_rows": 11
+    },
+    {
+      "m": 12,
+      "n": 13,
+      "min_rows": 12
+    }
+  ],
+  "sharpAffine": [
+    {
+      "m": 2,
+      "n": 4,
+      "min_rows": 4,
+      "proper_subset_checks": 4
+    },
+    {
+      "m": 3,
+      "n": 4,
+      "min_rows": 4,
+      "proper_subset_checks": 4
+    },
+    {
+      "m": 4,
+      "n": 6,
+      "min_rows": 6,
+      "proper_subset_checks": 6
+    },
+    {
+      "m": 5,
+      "n": 6,
+      "min_rows": 6,
+      "proper_subset_checks": 6
+    },
+    {
+      "m": 6,
+      "n": 8,
+      "min_rows": 8,
+      "proper_subset_checks": 8
+    },
+    {
+      "m": 7,
+      "n": 8,
+      "min_rows": 8,
+      "proper_subset_checks": 8
+    },
+    {
+      "m": 8,
+      "n": 10,
+      "min_rows": 10,
+      "proper_subset_checks": 10
+    },
+    {
+      "m": 9,
+      "n": 10,
+      "min_rows": 10,
+      "proper_subset_checks": 10
+    },
+    {
+      "m": 10,
+      "n": 12,
+      "min_rows": 12,
+      "proper_subset_checks": 12
+    },
+    {
+      "m": 11,
+      "n": 12,
+      "min_rows": 12,
+      "proper_subset_checks": 12
+    },
+    {
+      "m": 12,
+      "n": 14,
+      "min_rows": 14,
+      "proper_subset_checks": 14
+    }
+  ],
+  "unguarded": {
+    "m": 1,
+    "s": [
+      1
+    ],
+    "r": [
+      1
+    ]
+  },
+  "benches": [
+    {
+      "m": 6,
+      "n": 48,
+      "models": 24,
+      "profile": "atom",
+      "negative": 24,
+      "producer_ms": 12,
+      "verify_ms": 0,
+      "producer_samples": [
+        12,
+        12,
+        13,
+        12,
+        12
+      ],
+      "verify_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "packet_ascii_bytes": 6807,
+      "scope_string_ascii_bytes": 6055
+    },
+    {
+      "m": 6,
+      "n": 48,
+      "models": 24,
+      "profile": "affine",
+      "negative": 24,
+      "producer_ms": 0,
+      "verify_ms": 0,
+      "producer_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_samples": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "packet_ascii_bytes": 6974,
+      "scope_string_ascii_bytes": 6103
+    },
+    {
+      "m": 6,
+      "n": 48,
+      "models": 24,
+      "profile": "boolean",
+      "negative": 24,
+      "producer_ms": 0,
+      "verify_ms": 0,
+      "producer_samples": [
+        0,
+        0,
+        1,
+        0,
+        0
+      ],
+      "verify_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "packet_ascii_bytes": 6920,
+      "scope_string_ascii_bytes": 6127
+    },
+    {
+      "m": 10,
+      "n": 48,
+      "models": 24,
+      "profile": "atom",
+      "negative": 24,
+      "producer_ms": 67,
+      "verify_ms": 0,
+      "producer_samples": [
+        68,
+        67,
+        66,
+        67,
+        65
+      ],
+      "verify_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "packet_ascii_bytes": 8103,
+      "scope_string_ascii_bytes": 7328
+    },
+    {
+      "m": 10,
+      "n": 48,
+      "models": 24,
+      "profile": "affine",
+      "negative": 24,
+      "producer_ms": 0,
+      "verify_ms": 0,
+      "producer_samples": [
+        0,
+        1,
+        0,
+        0,
+        1
+      ],
+      "verify_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "packet_ascii_bytes": 8399,
+      "scope_string_ascii_bytes": 7376
+    },
+    {
+      "m": 10,
+      "n": 48,
+      "models": 24,
+      "profile": "boolean",
+      "negative": 7,
+      "producer_ms": 0,
+      "verify_ms": 0,
+      "producer_samples": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "verify_samples": [
+        0,
+        1,
+        0,
+        1,
+        0
+      ],
+      "packet_ascii_bytes": 14444,
+      "scope_string_ascii_bytes": 7383
+    }
+  ],
+  "seed": 20261203,
+  "limitations": "V8 integer-ms timer; synthetic bounded profiles m<=12, benchmark m<=10. Atom producer exact DP exponential in m; affine certificate not necessarily minimum outside sharp family. No Corsa invocation by this script, no formal checking, no general speed comparison. Peak RAM, energy, network, dependency authentication and development time unmeasured."
+}

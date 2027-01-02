@@ -1,0 +1,452 @@
+{
+  "seed": 20261202,
+  "small_profiles": 48,
+  "all_activation_checks": 12288,
+  "indispensability_checks": 139,
+  "mutations_rejected": 427,
+  "table_mutations_rejected": 48,
+  "unit_pair_counts": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      4
+    ],
+    [
+      3,
+      8
+    ],
+    [
+      4,
+      16
+    ],
+    [
+      5,
+      32
+    ],
+    [
+      6,
+      64
+    ],
+    [
+      7,
+      128
+    ],
+    [
+      8,
+      256
+    ],
+    [
+      9,
+      512
+    ]
+  ],
+  "bench": [
+    {
+      "p": 5,
+      "mode": "locality",
+      "blocks": 24,
+      "events": 6000,
+      "replays": 3,
+      "mask_ms": 4,
+      "shared_masks_bytes": 6698,
+      "stats": {
+        "raw": {
+          "pre_ms": 0,
+          "stream_ms": 4,
+          "total_ms": 4,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 1560,
+          "total_samples_ms": [
+            4,
+            4,
+            4
+          ]
+        },
+        "antichain": {
+          "pre_ms": 6,
+          "stream_ms": 4,
+          "total_ms": 10,
+          "verify_ms": 5,
+          "profile_count": 213,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 645,
+          "buy_budget": 0,
+          "state_bytes": 5104,
+          "total_samples_ms": [
+            11,
+            10,
+            10
+          ]
+        },
+        "table": {
+          "pre_ms": 226,
+          "stream_ms": 3,
+          "total_ms": 229,
+          "verify_ms": 96,
+          "profile_count": 213,
+          "table_count": 48,
+          "cache_misses": 0,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 200632,
+          "total_samples_ms": [
+            229,
+            229,
+            229
+          ]
+        },
+        "dispatch": {
+          "pre_ms": 7,
+          "stream_ms": 4,
+          "total_ms": 11,
+          "verify_ms": 4,
+          "profile_count": 213,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 645,
+          "buy_budget": 0,
+          "state_bytes": 5104,
+          "total_samples_ms": [
+            11,
+            10,
+            13
+          ]
+        },
+        "portfolio": {
+          "pre_ms": 1,
+          "stream_ms": 15,
+          "total_ms": 16,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 0,
+          "repairs": 26,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 11487,
+          "total_samples_ms": [
+            16,
+            14,
+            16
+          ]
+        }
+      }
+    },
+    {
+      "p": 5,
+      "mode": "diffuse",
+      "blocks": 24,
+      "events": 6000,
+      "replays": 3,
+      "mask_ms": 5,
+      "shared_masks_bytes": 6574,
+      "stats": {
+        "raw": {
+          "pre_ms": 0,
+          "stream_ms": 18,
+          "total_ms": 18,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 10592,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 92984,
+          "total_samples_ms": [
+            19,
+            18,
+            17
+          ]
+        },
+        "antichain": {
+          "pre_ms": 7,
+          "stream_ms": 9,
+          "total_ms": 16,
+          "verify_ms": 6,
+          "profile_count": 164,
+          "table_count": 0,
+          "cache_misses": 10592,
+          "repairs": 0,
+          "scan_budget": 36304,
+          "buy_budget": 0,
+          "state_bytes": 95723,
+          "total_samples_ms": [
+            17,
+            16,
+            16
+          ]
+        },
+        "table": {
+          "pre_ms": 230,
+          "stream_ms": 3,
+          "total_ms": 233,
+          "verify_ms": 98,
+          "profile_count": 164,
+          "table_count": 48,
+          "cache_misses": 0,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 199827,
+          "total_samples_ms": [
+            239,
+            232,
+            233
+          ]
+        },
+        "dispatch": {
+          "pre_ms": 7,
+          "stream_ms": 9,
+          "total_ms": 16,
+          "verify_ms": 5,
+          "profile_count": 164,
+          "table_count": 0,
+          "cache_misses": 10592,
+          "repairs": 0,
+          "scan_budget": 36304,
+          "buy_budget": 0,
+          "state_bytes": 95723,
+          "total_samples_ms": [
+            18,
+            16,
+            15
+          ]
+        },
+        "portfolio": {
+          "pre_ms": 1,
+          "stream_ms": 32,
+          "total_ms": 33,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 0,
+          "repairs": 1147,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 12699,
+          "total_samples_ms": [
+            37,
+            31,
+            33
+          ]
+        }
+      }
+    },
+    {
+      "p": 8,
+      "mode": "locality",
+      "blocks": 24,
+      "events": 6000,
+      "replays": 3,
+      "mask_ms": 34,
+      "shared_masks_bytes": 52008,
+      "stats": {
+        "raw": {
+          "pre_ms": 0,
+          "stream_ms": 5,
+          "total_ms": 5,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 1560,
+          "total_samples_ms": [
+            5,
+            5,
+            5
+          ]
+        },
+        "antichain": {
+          "pre_ms": 42,
+          "stream_ms": 3,
+          "total_ms": 45,
+          "verify_ms": 36,
+          "profile_count": 101,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 225,
+          "buy_budget": 0,
+          "state_bytes": 3280,
+          "total_samples_ms": [
+            47,
+            45,
+            45
+          ]
+        },
+        "table": {
+          "pre_ms": 254,
+          "stream_ms": 2,
+          "total_ms": 256,
+          "verify_ms": 120,
+          "profile_count": 101,
+          "table_count": 48,
+          "cache_misses": 0,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 198808,
+          "total_samples_ms": [
+            253,
+            256,
+            266
+          ]
+        },
+        "dispatch": {
+          "pre_ms": 41,
+          "stream_ms": 4,
+          "total_ms": 45,
+          "verify_ms": 34,
+          "profile_count": 101,
+          "table_count": 0,
+          "cache_misses": 120,
+          "repairs": 0,
+          "scan_budget": 225,
+          "buy_budget": 0,
+          "state_bytes": 3280,
+          "total_samples_ms": [
+            45,
+            44,
+            49
+          ]
+        },
+        "portfolio": {
+          "pre_ms": 1,
+          "stream_ms": 13,
+          "total_ms": 14,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 0,
+          "repairs": 12,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 11204,
+          "total_samples_ms": [
+            14,
+            14,
+            15
+          ]
+        }
+      }
+    },
+    {
+      "p": 8,
+      "mode": "diffuse",
+      "blocks": 24,
+      "events": 6000,
+      "replays": 3,
+      "mask_ms": 34,
+      "shared_masks_bytes": 51182,
+      "stats": {
+        "raw": {
+          "pre_ms": 1,
+          "stream_ms": 49,
+          "total_ms": 50,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 10552,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 92550,
+          "total_samples_ms": [
+            51,
+            50,
+            49
+          ]
+        },
+        "antichain": {
+          "pre_ms": 44,
+          "stream_ms": 8,
+          "total_ms": 52,
+          "verify_ms": 39,
+          "profile_count": 96,
+          "table_count": 0,
+          "cache_misses": 10552,
+          "repairs": 0,
+          "scan_budget": 21089,
+          "buy_budget": 0,
+          "state_bytes": 94144,
+          "total_samples_ms": [
+            52,
+            48,
+            58
+          ]
+        },
+        "table": {
+          "pre_ms": 253,
+          "stream_ms": 3,
+          "total_ms": 257,
+          "verify_ms": 120,
+          "profile_count": 96,
+          "table_count": 48,
+          "cache_misses": 0,
+          "repairs": 0,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 198682,
+          "total_samples_ms": [
+            257,
+            254,
+            257
+          ]
+        },
+        "dispatch": {
+          "pre_ms": 42,
+          "stream_ms": 8,
+          "total_ms": 49,
+          "verify_ms": 33,
+          "profile_count": 96,
+          "table_count": 0,
+          "cache_misses": 10552,
+          "repairs": 0,
+          "scan_budget": 21089,
+          "buy_budget": 0,
+          "state_bytes": 94144,
+          "total_samples_ms": [
+            56,
+            49,
+            49
+          ]
+        },
+        "portfolio": {
+          "pre_ms": 1,
+          "stream_ms": 26,
+          "total_ms": 27,
+          "verify_ms": 0,
+          "profile_count": 0,
+          "table_count": 0,
+          "cache_misses": 0,
+          "repairs": 288,
+          "scan_budget": 0,
+          "buy_budget": 0,
+          "state_bytes": 11954,
+          "total_samples_ms": [
+            28,
+            26,
+            27
+          ]
+        }
+      }
+    }
+  ]
+}

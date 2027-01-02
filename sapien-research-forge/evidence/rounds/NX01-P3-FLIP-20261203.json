@@ -1,0 +1,63 @@
+{
+  "counts": {
+    "relations": 183,
+    "base_cases": 740,
+    "queries": 268626,
+    "positive": 33102,
+    "negative": 235524,
+    "typed_chunks": 280,
+    "rejected": 1318,
+    "random_formulas": 80,
+    "local_cells": 7180,
+    "shift_checks": 9322
+  },
+  "benchmark": [
+    {
+      "n": 32,
+      "m": 48,
+      "queries": 4096,
+      "direct_ms": 9.4574,
+      "query_ms": 2.388,
+      "produce_ms": 0.0205,
+      "local_ms": 0.1932,
+      "compile_ms": 0.0545,
+      "typed_ms": 9.1062,
+      "rank_bytes": 3013,
+      "table_bytes": 506,
+      "wire_bytes": 26775
+    },
+    {
+      "n": 64,
+      "m": 96,
+      "queries": 4096,
+      "direct_ms": 19.9875,
+      "query_ms": 2.7917,
+      "produce_ms": 0.1086,
+      "local_ms": 0.7227,
+      "compile_ms": 0.2955,
+      "typed_ms": 40.0028,
+      "rank_bytes": 11754,
+      "table_bytes": 1884,
+      "wire_bytes": 120036
+    },
+    {
+      "n": 64,
+      "m": 512,
+      "queries": 4096,
+      "direct_ms": 124.7924,
+      "query_ms": 2.6,
+      "produce_ms": 1.1875,
+      "local_ms": 2.4605,
+      "compile_ms": 0.8014,
+      "typed_ms": 237.7546,
+      "rank_bytes": 8384,
+      "table_bytes": 2676,
+      "wire_bytes": 635535
+    }
+  ],
+  "pins": {
+    "VERIFIERS/verify.py": "3656e5bd45eb96644cf4da8830182a1d56ab1f462f70f7ef357a6b695578489b",
+    "TRUSTED_CORE/kernel.py": "affe2012b7483024fd1f1f31b0c89b74cf7845e8037dfce2ce10d019ed93f101"
+  },
+  "python": "3.13.5"
+}

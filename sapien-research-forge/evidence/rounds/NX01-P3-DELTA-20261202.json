@@ -1,0 +1,249 @@
+{
+  "python": "3.13.5",
+  "exhaustive": {
+    "graphs": 1024,
+    "single_edits": 10240,
+    "empty_deltas": 2386,
+    "changed_rows": 9796,
+    "boundary_checks": 15012,
+    "rejected_mutations": 38574
+  },
+  "batch_checks": {
+    "two_edge_batches": 960,
+    "rejected_mutations": 1584
+  },
+  "benchmarks": [
+    {
+      "n": 128,
+      "kind": "local",
+      "batches": 200,
+      "query_checks": 3200,
+      "initial_edges": 283,
+      "modes": {
+        "full": {
+          "update_ns": 401062,
+          "produce_apply_ns": 5489424,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 25600,
+          "verifier_row_visits": 0,
+          "changed_rows": 0,
+          "peak_delta_rows": 0,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 3232,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 6457388,
+          "peak_python_bytes": 174555
+        },
+        "incremental": {
+          "update_ns": 259733,
+          "produce_apply_ns": 1879213,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 2718,
+          "verifier_row_visits": 0,
+          "changed_rows": 1726,
+          "peak_delta_rows": 87,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 3232,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 2652599,
+          "peak_python_bytes": 174747
+        },
+        "cert": {
+          "update_ns": 288565,
+          "produce_apply_ns": 2114961,
+          "encode_decode_ns": 2114189,
+          "verify_apply_ns": 3167492,
+          "producer_row_visits": 2718,
+          "verifier_row_visits": 2718,
+          "changed_rows": 1726,
+          "peak_delta_rows": 87,
+          "certificate_bytes": 87306,
+          "initial_closure_json_bytes": 3232,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 8204389,
+          "peak_python_bytes": 194447
+        }
+      },
+      "auth_probe": {
+        "full_snapshot_sha256_median_ns": 87238,
+        "snapshot_bytes": 5607
+      }
+    },
+    {
+      "n": 128,
+      "kind": "chain",
+      "batches": 200,
+      "query_checks": 3200,
+      "initial_edges": 359,
+      "modes": {
+        "full": {
+          "update_ns": 286297,
+          "produce_apply_ns": 5971223,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 25600,
+          "verifier_row_visits": 0,
+          "changed_rows": 0,
+          "peak_delta_rows": 0,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 5121,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 6917712,
+          "peak_python_bytes": 185819
+        },
+        "incremental": {
+          "update_ns": 248162,
+          "produce_apply_ns": 1544312,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 2096,
+          "verifier_row_visits": 0,
+          "changed_rows": 915,
+          "peak_delta_rows": 86,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 5121,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 2262838,
+          "peak_python_bytes": 186011
+        },
+        "cert": {
+          "update_ns": 294593,
+          "produce_apply_ns": 1726346,
+          "encode_decode_ns": 1519795,
+          "verify_apply_ns": 2426735,
+          "producer_row_visits": 2096,
+          "verifier_row_visits": 2096,
+          "changed_rows": 915,
+          "peak_delta_rows": 86,
+          "certificate_bytes": 52955,
+          "initial_closure_json_bytes": 5121,
+          "final_closure_json_bytes": 5120,
+          "total_median_ns": 7032772,
+          "peak_python_bytes": 190932
+        }
+      },
+      "auth_probe": {
+        "full_snapshot_sha256_median_ns": 113106,
+        "snapshot_bytes": 8123
+      }
+    },
+    {
+      "n": 512,
+      "kind": "local",
+      "batches": 200,
+      "query_checks": 3200,
+      "initial_edges": 1062,
+      "modes": {
+        "full": {
+          "update_ns": 368876,
+          "produce_apply_ns": 19815932,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 102400,
+          "verifier_row_visits": 0,
+          "changed_rows": 0,
+          "peak_delta_rows": 0,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 42520,
+          "final_closure_json_bytes": 76173,
+          "total_median_ns": 22729437,
+          "peak_python_bytes": 463541
+        },
+        "incremental": {
+          "update_ns": 287220,
+          "produce_apply_ns": 7054548,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 10429,
+          "verifier_row_visits": 0,
+          "changed_rows": 9572,
+          "peak_delta_rows": 408,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 42520,
+          "final_closure_json_bytes": 76173,
+          "total_median_ns": 8708228,
+          "peak_python_bytes": 463601
+        },
+        "cert": {
+          "update_ns": 397210,
+          "produce_apply_ns": 7795795,
+          "encode_decode_ns": 12422532,
+          "verify_apply_ns": 8904309,
+          "producer_row_visits": 10429,
+          "verifier_row_visits": 10429,
+          "changed_rows": 9572,
+          "peak_delta_rows": 408,
+          "certificate_bytes": 1417348,
+          "initial_closure_json_bytes": 42520,
+          "final_closure_json_bytes": 76173,
+          "total_median_ns": 30776986,
+          "peak_python_bytes": 626324
+        }
+      },
+      "auth_probe": {
+        "full_snapshot_sha256_median_ns": 419866,
+        "snapshot_bytes": 52682
+      }
+    },
+    {
+      "n": 512,
+      "kind": "chain",
+      "batches": 200,
+      "query_checks": 3200,
+      "initial_edges": 1423,
+      "modes": {
+        "full": {
+          "update_ns": 404103,
+          "produce_apply_ns": 24528439,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 102400,
+          "verifier_row_visits": 0,
+          "changed_rows": 0,
+          "peak_delta_rows": 0,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 79872,
+          "final_closure_json_bytes": 79867,
+          "total_median_ns": 26681402,
+          "peak_python_bytes": 495458
+        },
+        "incremental": {
+          "update_ns": 306005,
+          "produce_apply_ns": 4736671,
+          "encode_decode_ns": 0,
+          "verify_apply_ns": 0,
+          "producer_row_visits": 5946,
+          "verifier_row_visits": 0,
+          "changed_rows": 4455,
+          "peak_delta_rows": 449,
+          "certificate_bytes": 0,
+          "initial_closure_json_bytes": 79872,
+          "final_closure_json_bytes": 79867,
+          "total_median_ns": 6426823,
+          "peak_python_bytes": 495518
+        },
+        "cert": {
+          "update_ns": 410905,
+          "produce_apply_ns": 4820473,
+          "encode_decode_ns": 7137452,
+          "verify_apply_ns": 5654138,
+          "producer_row_visits": 5946,
+          "verifier_row_visits": 5946,
+          "changed_rows": 4455,
+          "peak_delta_rows": 449,
+          "certificate_bytes": 732262,
+          "initial_closure_json_bytes": 79872,
+          "final_closure_json_bytes": 79867,
+          "total_median_ns": 20453139,
+          "peak_python_bytes": 632186
+        }
+      },
+      "auth_probe": {
+        "full_snapshot_sha256_median_ns": 653408,
+        "snapshot_bytes": 93522
+      }
+    }
+  ]
+}

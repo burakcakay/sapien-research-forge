@@ -1,0 +1,74 @@
+{
+  "count": {
+    "relations": 183,
+    "bases": 700,
+    "full_membership_checks": 9608,
+    "kernel_checks": 9608,
+    "canonical_oracle_cases": 700,
+    "indispensability_witnesses": 760,
+    "rejected_mutations": 1300,
+    "random_formulas": 80,
+    "recurrence_rows": 1868,
+    "small_formula_candidates": 521,
+    "small_quotient_relations": 46
+  },
+  "tight": [
+    {
+      "n": 4,
+      "clauses": 6
+    },
+    {
+      "n": 8,
+      "clauses": 28
+    },
+    {
+      "n": 16,
+      "clauses": 120
+    },
+    {
+      "n": 32,
+      "clauses": 496
+    }
+  ],
+  "bench": [
+    {
+      "n": 64,
+      "edges": 63,
+      "reps_per_batch": 10,
+      "scan_or_count": 2080,
+      "dag_or_count": 63,
+      "scan_ms": 6,
+      "dag_ms": 0
+    },
+    {
+      "n": 128,
+      "edges": 127,
+      "reps_per_batch": 10,
+      "scan_or_count": 8256,
+      "dag_or_count": 127,
+      "scan_ms": 26,
+      "dag_ms": 0
+    },
+    {
+      "n": 256,
+      "edges": 255,
+      "reps_per_batch": 10,
+      "scan_or_count": 32896,
+      "dag_or_count": 255,
+      "scan_ms": 126,
+      "dag_ms": 0
+    },
+    {
+      "n": 512,
+      "edges": 511,
+      "reps_per_batch": 10,
+      "scan_or_count": 131328,
+      "dag_or_count": 511,
+      "scan_ms": 692,
+      "dag_ms": 1
+    }
+  ],
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "seed_initial": 20261203,
+  "scope": "V8, integer-ms timings; no Corsa, no formal proof, no overall speedup"
+}

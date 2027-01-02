@@ -1,0 +1,196 @@
+{
+  "status": "PASS",
+  "counts": {
+    "contracts": 11965,
+    "exhaustive_contracts": 11796,
+    "random_contracts": 160,
+    "star_contracts": 9,
+    "support_states": 50263,
+    "labelled_states": 225177,
+    "action_checks": 49418,
+    "strict_state_reductions": 9135,
+    "negative_checks": 59826,
+    "reference_rounds": 6082,
+    "depth_exceeds_pair_bound": 4
+  },
+  "stars": [
+    {
+      "n": 4,
+      "k": 1,
+      "rank": 3,
+      "depth": 1,
+      "support": 3,
+      "labelled": 4,
+      "certificate_bytes": 253
+    },
+    {
+      "n": 4,
+      "k": 2,
+      "rank": 4,
+      "depth": 3,
+      "support": 14,
+      "labelled": 17,
+      "certificate_bytes": 297
+    },
+    {
+      "n": 5,
+      "k": 1,
+      "rank": 3,
+      "depth": 1,
+      "support": 3,
+      "labelled": 5,
+      "certificate_bytes": 261
+    },
+    {
+      "n": 5,
+      "k": 2,
+      "rank": 4,
+      "depth": 3,
+      "support": 19,
+      "labelled": 32,
+      "certificate_bytes": 325
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "rank": 5,
+      "depth": 6,
+      "support": 104,
+      "labelled": 160,
+      "certificate_bytes": 665
+    },
+    {
+      "n": 6,
+      "k": 1,
+      "rank": 3,
+      "depth": 1,
+      "support": 3,
+      "labelled": 6,
+      "certificate_bytes": 269
+    },
+    {
+      "n": 6,
+      "k": 2,
+      "rank": 4,
+      "depth": 3,
+      "support": 24,
+      "labelled": 53,
+      "certificate_bytes": 353
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "rank": 5,
+      "depth": 6,
+      "support": 171,
+      "labelled": 359,
+      "certificate_bytes": 941
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "rank": 6,
+      "depth": 10,
+      "support": 1118,
+      "labelled": 2217,
+      "certificate_bytes": 4731
+    }
+  ],
+  "maxReduction": {
+    "ratio": 576,
+    "labelled": 576,
+    "support": 1,
+    "scope": {
+      "profile": "NX01/operational-rank-depth/1",
+      "o": [
+        0,
+        0,
+        0
+      ],
+      "a": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          1,
+          2,
+          0
+        ]
+      ],
+      "k": 2,
+      "cost": "one copy/action per step; initial observation free",
+      "deps": []
+    },
+    "goal": {
+      "rank": 1,
+      "depth": 0
+    }
+  },
+  "benchmark": [
+    {
+      "n": 4,
+      "k": 2,
+      "median_ms": {
+        "construct": 1,
+        "verify": 0,
+        "reference": 0
+      },
+      "certificate_bytes": 297
+    },
+    {
+      "n": 5,
+      "k": 3,
+      "median_ms": {
+        "construct": 4,
+        "verify": 3,
+        "reference": 5
+      },
+      "certificate_bytes": 665
+    },
+    {
+      "n": 6,
+      "k": 3,
+      "median_ms": {
+        "construct": 7,
+        "verify": 5,
+        "reference": 13
+      },
+      "certificate_bytes": 941
+    },
+    {
+      "n": 6,
+      "k": 4,
+      "median_ms": {
+        "construct": 54,
+        "verify": 48,
+        "reference": 126
+      },
+      "certificate_bytes": 4731
+    }
+  ],
+  "seed": 20261202,
+  "clock": "Date.now integer ms; values near zero are unresolved",
+  "controls": {
+    "cyclic_false_optimum_rejected": true,
+    "duplicate_columns": {
+      "k1": {
+        "rank": 3,
+        "depth": 1
+      },
+      "k2": {
+        "rank": 4,
+        "depth": 3
+      }
+    }
+  },
+  "unmeasured": [
+    "peak RSS",
+    "peak allocations",
+    "energy",
+    "network",
+    "authentication",
+    "actual Corsa runtime"
+  ]
+}

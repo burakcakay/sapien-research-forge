@@ -1,0 +1,289 @@
+{
+  "status": "ANALYTIC_PROOF_AND_FINITE_CHECK_NOT_FORMAL",
+  "small": {
+    "profiles": 1848,
+    "checkedRows": 16800,
+    "coordinateTransitions": 59136,
+    "rejectedMutations": 710
+  },
+  "crc": {
+    "polynomial": 37,
+    "columns": [
+      1,
+      2,
+      4,
+      8,
+      16,
+      5,
+      10,
+      20,
+      13,
+      26,
+      17,
+      7,
+      14,
+      28,
+      29,
+      31
+    ],
+    "exampleResidues": [
+      8,
+      8,
+      8,
+      8,
+      8
+    ],
+    "bench": [
+      {
+        "label": "uniform",
+        "expectedCost": "145/16",
+        "order": [
+          1,
+          6,
+          9,
+          11,
+          12,
+          15,
+          3,
+          8,
+          13,
+          14,
+          4,
+          7,
+          10,
+          2,
+          5,
+          0
+        ],
+        "states": 254,
+        "edges": 1147,
+        "coordinateStates": 65536,
+        "coordinateTransitions": 524288,
+        "certificateAsciiBytes": 5944,
+        "modelAsciiBytes": 230,
+        "mediansMs": {
+          "prepare": 6,
+          "produce": 2,
+          "verify": 14,
+          "literal": 183
+        },
+        "samples": {
+          "prepare": [
+            7,
+            6,
+            6,
+            7,
+            6
+          ],
+          "produce": [
+            1,
+            2,
+            2,
+            2,
+            2
+          ],
+          "verify": [
+            15,
+            14,
+            15,
+            14,
+            14
+          ],
+          "literal": [
+            181,
+            188,
+            202,
+            183,
+            182
+          ]
+        },
+        "exec": {
+          "words": 65536,
+          "accepted": 2048,
+          "rejected": 63488,
+          "negative": 63488,
+          "mutations": 248
+        }
+      },
+      {
+        "label": "BSC_0.1",
+        "expectedCost": "1656504073/156250000",
+        "order": [
+          1,
+          6,
+          9,
+          11,
+          12,
+          15,
+          2,
+          3,
+          5,
+          7,
+          4,
+          8,
+          10,
+          0,
+          14,
+          13
+        ],
+        "states": 254,
+        "edges": 1147,
+        "coordinateStates": 65536,
+        "coordinateTransitions": 524288,
+        "certificateAsciiBytes": 10293,
+        "modelAsciiBytes": 679,
+        "mediansMs": {
+          "prepare": 6,
+          "produce": 2,
+          "verify": 14,
+          "literal": 182
+        },
+        "samples": {
+          "prepare": [
+            6,
+            7,
+            9,
+            6,
+            6
+          ],
+          "produce": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "verify": [
+            14,
+            16,
+            14,
+            14,
+            16
+          ],
+          "literal": [
+            185,
+            182,
+            182,
+            178,
+            182
+          ]
+        },
+        "exec": {
+          "words": 65536,
+          "accepted": 2048,
+          "rejected": 63488,
+          "negative": 63488,
+          "mutations": 248
+        }
+      },
+      {
+        "label": "illustrative_unequal_cost_BSC_0.1",
+        "expectedCost": "1147423429/31250000",
+        "order": [
+          0,
+          2,
+          7,
+          10,
+          12,
+          13,
+          1,
+          3,
+          5,
+          15,
+          8,
+          11,
+          14,
+          4,
+          6,
+          9
+        ],
+        "states": 254,
+        "edges": 1147,
+        "coordinateStates": 65536,
+        "coordinateTransitions": 524288,
+        "certificateAsciiBytes": 10601,
+        "modelAsciiBytes": 679,
+        "mediansMs": {
+          "prepare": 6,
+          "produce": 2,
+          "verify": 14,
+          "literal": 182
+        },
+        "samples": {
+          "prepare": [
+            6,
+            6,
+            6,
+            6,
+            7
+          ],
+          "produce": [
+            2,
+            2,
+            2,
+            2,
+            2
+          ],
+          "verify": [
+            14,
+            14,
+            14,
+            14,
+            14
+          ],
+          "literal": [
+            177,
+            179,
+            182,
+            189,
+            184
+          ]
+        },
+        "exec": {
+          "words": 65536,
+          "accepted": 2048,
+          "rejected": 63488,
+          "negative": 63488,
+          "mutations": 248
+        }
+      }
+    ]
+  },
+  "sameSpanCounterexample": {
+    "columns": [
+      1,
+      1
+    ],
+    "costs": [
+      1,
+      9
+    ],
+    "remainingSets": [
+      [
+        0
+      ],
+      [
+        1
+      ]
+    ],
+    "massNumerators": [
+      2,
+      18
+    ]
+  },
+  "limits": [
+    "rank<=5 checker",
+    "static random-access bits, not physical USB streaming",
+    "full-support coset prior; all columns nonzero",
+    "no actual Corsa/Lean",
+    "not strongest equivalent flat DP comparison",
+    "peak RAM, energy, physical acquisition, development, network and dependency authentication unmeasured"
+  ],
+  "provenance": {
+    "kind": "actual V8 execution object, serialized directly",
+    "parent": "68240fa3093bf2e4b17445d8ba6340ede219ae22",
+    "main": "9af0a9bf576cb29ac30a8d037caf255628a4bfe9",
+    "source": "scripts/check_nx01_acquisition_flats.js",
+    "noFormalProof": true
+  }
+}

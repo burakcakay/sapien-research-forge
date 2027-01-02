@@ -1,0 +1,411 @@
+{
+  "seed_initial": 20261203,
+  "counts": {
+    "models": 240,
+    "profile_checks": 4357,
+    "minimum_subset_checks": 240,
+    "cap_checks": 720,
+    "original_subset_evaluations": 47616,
+    "mutation_rejections": 712,
+    "removed": 660,
+    "columns": 1680
+  },
+  "panels": [
+    {
+      "p": 5,
+      "q": 4,
+      "per": 48,
+      "cheapZero": true,
+      "columns": 725,
+      "dedup": 382,
+      "kept": 20,
+      "queries": 51,
+      "repeats": 5,
+      "times": {
+        "producer": {
+          "median_ms": 6,
+          "samples_ms": [
+            6,
+            6,
+            6,
+            6,
+            6
+          ]
+        },
+        "verify": {
+          "median_ms": 47,
+          "samples_ms": [
+            51,
+            47,
+            48,
+            44,
+            42
+          ]
+        },
+        "raw_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "dedup_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            0,
+            2,
+            2,
+            1
+          ]
+        },
+        "compressed_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            1,
+            0,
+            1,
+            1
+          ]
+        },
+        "raw_queries": {
+          "median_ms": 2,
+          "samples_ms": [
+            2,
+            2,
+            1,
+            1,
+            2
+          ]
+        },
+        "dedup_queries": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            1,
+            2,
+            1,
+            1
+          ]
+        },
+        "compressed_queries": {
+          "median_ms": 1,
+          "samples_ms": [
+            2,
+            1,
+            1,
+            2,
+            1
+          ]
+        }
+      },
+      "original_ascii_bytes": 6212,
+      "retained_ascii_bytes": 150,
+      "certificate_ascii_bytes": 11828
+    },
+    {
+      "p": 8,
+      "q": 5,
+      "per": 32,
+      "cheapZero": true,
+      "columns": 1000,
+      "dedup": 939,
+      "kept": 39,
+      "queries": 187,
+      "repeats": 5,
+      "times": {
+        "producer": {
+          "median_ms": 10,
+          "samples_ms": [
+            11,
+            10,
+            10,
+            10,
+            11
+          ]
+        },
+        "verify": {
+          "median_ms": 88,
+          "samples_ms": [
+            89,
+            88,
+            86,
+            88,
+            89
+          ]
+        },
+        "raw_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "dedup_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            2,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "compressed_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "raw_queries": {
+          "median_ms": 7,
+          "samples_ms": [
+            7,
+            8,
+            7,
+            7,
+            7
+          ]
+        },
+        "dedup_queries": {
+          "median_ms": 7,
+          "samples_ms": [
+            7,
+            10,
+            8,
+            7,
+            7
+          ]
+        },
+        "compressed_queries": {
+          "median_ms": 7,
+          "samples_ms": [
+            7,
+            7,
+            8,
+            7,
+            7
+          ]
+        }
+      },
+      "original_ascii_bytes": 9643,
+      "retained_ascii_bytes": 330,
+      "certificate_ascii_bytes": 19176
+    },
+    {
+      "p": 6,
+      "q": 4,
+      "per": 32,
+      "cheapZero": false,
+      "columns": 480,
+      "dedup": 379,
+      "kept": 105,
+      "queries": 51,
+      "repeats": 5,
+      "times": {
+        "producer": {
+          "median_ms": 4,
+          "samples_ms": [
+            5,
+            6,
+            4,
+            4,
+            4
+          ]
+        },
+        "verify": {
+          "median_ms": 26,
+          "samples_ms": [
+            26,
+            26,
+            25,
+            27,
+            24
+          ]
+        },
+        "raw_index": {
+          "median_ms": 0,
+          "samples_ms": [
+            1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "dedup_index": {
+          "median_ms": 1,
+          "samples_ms": [
+            1,
+            0,
+            1,
+            0,
+            1
+          ]
+        },
+        "compressed_index": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            1,
+            0,
+            1,
+            0
+          ]
+        },
+        "raw_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "dedup_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        "compressed_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "original_ascii_bytes": 4200,
+      "retained_ascii_bytes": 855,
+      "certificate_ascii_bytes": 7993
+    },
+    {
+      "p": 6,
+      "q": 4,
+      "per": 1,
+      "cheapZero": false,
+      "columns": 15,
+      "dedup": 15,
+      "kept": 15,
+      "queries": 51,
+      "repeats": 5,
+      "times": {
+        "producer": {
+          "median_ms": 0,
+          "samples_ms": [
+            1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "verify": {
+          "median_ms": 1,
+          "samples_ms": [
+            0,
+            1,
+            1,
+            0,
+            1
+          ]
+        },
+        "raw_index": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "dedup_index": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "compressed_index": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        "raw_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            1,
+            0,
+            0,
+            0
+          ]
+        },
+        "dedup_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            1,
+            0,
+            0
+          ]
+        },
+        "compressed_queries": {
+          "median_ms": 0,
+          "samples_ms": [
+            0,
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      },
+      "original_ascii_bytes": 130,
+      "retained_ascii_bytes": 130,
+      "certificate_ascii_bytes": 55
+    }
+  ],
+  "scope_controls": 2,
+  "status": "ANALYTIC_PROOF_CANDIDATE_PLUS_FINITE_EXPERIMENT",
+  "unmeasured": [
+    "peak RAM",
+    "energy",
+    "network",
+    "input acquisition",
+    "development",
+    "actual Corsa",
+    "dependency authentication"
+  ],
+  "clock": "Date.now integer ms; query batch = repeats times all listed Q; below-resolution medians not speed ratios"
+}

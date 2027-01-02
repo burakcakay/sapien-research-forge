@@ -1,0 +1,188 @@
+{
+  "status": "PASS",
+  "initialSeed": 20261203,
+  "counts": {
+    "exhaustive": 8192,
+    "feasible": 4427,
+    "infeasible": 3945,
+    "literalLayerChecks": 17028,
+    "negativeControls": 12764,
+    "dependentTargetChecks": 4257,
+    "random": 120,
+    "thetaSmall": 60,
+    "basisRotations": 174
+  },
+  "bench": [
+    {
+      "k": 8,
+      "n": 10,
+      "edges": 16,
+      "p": 3,
+      "cycleRank": 7,
+      "cycleAssignments": "2097152",
+      "maxWidth": 2,
+      "maxStates": 64,
+      "totalStates": 458,
+      "triedTransitions": 3656,
+      "validTransitions": 800,
+      "certificateBytes": 7313,
+      "optimum": 24,
+      "batch": 10,
+      "replays": 5,
+      "medianBatchMs": {
+        "prepare": 1,
+        "produce": 24,
+        "verify": 16,
+        "direct": 1
+      },
+      "rawBatchMs": {
+        "prepare": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "produce": [
+          32,
+          26,
+          23,
+          24,
+          24
+        ],
+        "verify": [
+          18,
+          16,
+          16,
+          16,
+          16
+        ],
+        "direct": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    },
+    {
+      "k": 16,
+      "n": 18,
+      "edges": 32,
+      "p": 3,
+      "cycleRank": 15,
+      "cycleAssignments": "35184372088832",
+      "maxWidth": 2,
+      "maxStates": 64,
+      "totalStates": 1034,
+      "triedTransitions": 8264,
+      "validTransitions": 1824,
+      "certificateBytes": 22830,
+      "optimum": 43,
+      "batch": 10,
+      "replays": 5,
+      "medianBatchMs": {
+        "prepare": 2,
+        "produce": 68,
+        "verify": 41,
+        "direct": 2
+      },
+      "rawBatchMs": {
+        "prepare": [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "produce": [
+          68,
+          68,
+          65,
+          64,
+          69
+        ],
+        "verify": [
+          41,
+          41,
+          42,
+          40,
+          42
+        ],
+        "direct": [
+          2,
+          2,
+          2,
+          1,
+          2
+        ]
+      }
+    },
+    {
+      "k": 24,
+      "n": 26,
+      "edges": 48,
+      "p": 3,
+      "cycleRank": 23,
+      "cycleAssignments": "590295810358705651712",
+      "maxWidth": 2,
+      "maxStates": 64,
+      "totalStates": 1610,
+      "triedTransitions": 12872,
+      "validTransitions": 2848,
+      "certificateBytes": 45124,
+      "optimum": 86,
+      "batch": 10,
+      "replays": 5,
+      "medianBatchMs": {
+        "prepare": 3,
+        "produce": 148,
+        "verify": 78,
+        "direct": 3
+      },
+      "rawBatchMs": {
+        "prepare": [
+          5,
+          3,
+          4,
+          3,
+          3
+        ],
+        "produce": [
+          153,
+          148,
+          148,
+          135,
+          133
+        ],
+        "verify": [
+          78,
+          80,
+          79,
+          76,
+          76
+        ],
+        "direct": [
+          2,
+          3,
+          2,
+          3,
+          3
+        ]
+      }
+    }
+  ],
+  "clock": "Date.now integer milliseconds; 0 is below resolution",
+  "scope": "positive integer installation cost; independent target columns; n<=30,p<=8; finite synthetic tests; not Corsa/formal",
+  "unmeasured": [
+    "peak RAM",
+    "energy",
+    "network",
+    "input acquisition",
+    "development",
+    "authentication",
+    "typed verification",
+    "arbitrary ordering optimization"
+  ]
+}

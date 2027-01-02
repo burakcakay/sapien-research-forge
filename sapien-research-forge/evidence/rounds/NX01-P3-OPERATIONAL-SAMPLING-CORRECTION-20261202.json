@@ -1,0 +1,80 @@
+{
+  "original_unique_larger_contracts": 3,
+  "corrected_panel": {
+    "status": "PASS",
+    "counts": {
+      "contracts": 160,
+      "exhaustive_contracts": 0,
+      "random_contracts": 160,
+      "star_contracts": 0,
+      "support_states": 4188,
+      "labelled_states": 49141,
+      "action_checks": 13558,
+      "strict_state_reductions": 145,
+      "negative_checks": 801,
+      "reference_rounds": 175,
+      "depth_exceeds_pair_bound": 8
+    },
+    "unique_larger_contracts": 160,
+    "stars": [],
+    "maxReduction": {
+      "ratio": 6912.5,
+      "labelled": 13825,
+      "support": 2,
+      "scope": {
+        "profile": "NX01/operational-rank-depth/1",
+        "o": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "a": [
+          [
+            1,
+            2,
+            3,
+            1
+          ],
+          [
+            1,
+            1,
+            2,
+            1
+          ]
+        ],
+        "k": 3,
+        "cost": "one copy/action per step; initial observation free",
+        "deps": []
+      },
+      "goal": {
+        "rank": 2,
+        "depth": 0
+      }
+    },
+    "benchmark": [],
+    "seed": 20261202,
+    "clock": "Date.now integer ms; values near zero are unresolved",
+    "controls": {
+      "cyclic_false_optimum_rejected": true,
+      "duplicate_columns": {
+        "k1": {
+          "rank": 3,
+          "depth": 1
+        },
+        "k2": {
+          "rank": 4,
+          "depth": 3
+        }
+      }
+    },
+    "unmeasured": [
+      "peak RSS",
+      "peak allocations",
+      "energy",
+      "network",
+      "authentication",
+      "actual Corsa runtime"
+    ]
+  }
+}

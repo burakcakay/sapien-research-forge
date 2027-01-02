@@ -1,0 +1,269 @@
+{
+  "python": "3.13.5",
+  "small_relations": 183,
+  "translation_checks": 1386,
+  "pnp_mutations_rejected": 183,
+  "star_mutations_rejected": 4,
+  "clock_mutations_rejected": 32,
+  "clock_contracts": 16,
+  "clock_root_candidates": 5719,
+  "rows": [
+    {
+      "name": "PNP-32",
+      "model_bytes": 754,
+      "output_bytes": 6,
+      "certificate_bytes": 252,
+      "direct": {
+        "median_us": 588.066,
+        "peak_python_bytes": 48744
+      },
+      "produce": {
+        "median_us": 617.06,
+        "peak_python_bytes": 48744
+      },
+      "encode": {
+        "median_us": 4.898,
+        "peak_python_bytes": 1174
+      },
+      "decode": {
+        "median_us": 3.004,
+        "peak_python_bytes": 2304
+      },
+      "verify": {
+        "median_us": 596.729,
+        "peak_python_bytes": 47736
+      },
+      "cold_direct": {
+        "median_us": 600.064,
+        "peak_python_bytes": 48520
+      },
+      "cold_certified": {
+        "median_us": 1234.129,
+        "peak_python_bytes": 78290
+      },
+      "cached_100_reads": {
+        "median_us": 149.114,
+        "peak_python_bytes": 6332
+      },
+      "result": [
+        8192
+      ],
+      "pinned_scc_reference": {
+        "median_us": 32722.102,
+        "peak_python_bytes": 793990
+      }
+    },
+    {
+      "name": "PNP-128",
+      "model_bytes": 3511,
+      "output_bytes": 93,
+      "certificate_bytes": 11354,
+      "direct": {
+        "median_us": 2814.48,
+        "peak_python_bytes": 254012
+      },
+      "produce": {
+        "median_us": 3086.839,
+        "peak_python_bytes": 254012
+      },
+      "encode": {
+        "median_us": 31.267,
+        "peak_python_bytes": 14998
+      },
+      "decode": {
+        "median_us": 36.816,
+        "peak_python_bytes": 12964
+      },
+      "verify": {
+        "median_us": 2831.535,
+        "peak_python_bytes": 242432
+      },
+      "cold_direct": {
+        "median_us": 3158.909,
+        "peak_python_bytes": 254012
+      },
+      "cold_certified": {
+        "median_us": 6444.489,
+        "peak_python_bytes": 380562
+      },
+      "cached_100_reads": {
+        "median_us": 182.335,
+        "peak_python_bytes": 15061
+      },
+      "result": [
+        8,
+        151115727451828646838272,
+        2417851639229258349412352,
+        10633823966279326983230456482242756608
+      ],
+      "pinned_scc_reference": {
+        "median_us": 709097.41,
+        "peak_python_bytes": 4281710
+      }
+    },
+    {
+      "name": "OOG-32",
+      "model_bytes": 274,
+      "output_bytes": 2,
+      "certificate_bytes": 57,
+      "direct": {
+        "median_us": 2.374,
+        "peak_python_bytes": 1024
+      },
+      "produce": {
+        "median_us": 2.244,
+        "peak_python_bytes": 1024
+      },
+      "encode": {
+        "median_us": 2.874,
+        "peak_python_bytes": 851
+      },
+      "decode": {
+        "median_us": 1.743,
+        "peak_python_bytes": 1434
+      },
+      "verify": {
+        "median_us": 3.515,
+        "peak_python_bytes": 1064
+      },
+      "cold_direct": {
+        "median_us": 3.535,
+        "peak_python_bytes": 1024
+      },
+      "cold_certified": {
+        "median_us": 11.357,
+        "peak_python_bytes": 1588
+      },
+      "cached_100_reads": {
+        "median_us": 133.601,
+        "peak_python_bytes": 5711
+      },
+      "result": 17
+    },
+    {
+      "name": "OOG-256",
+      "model_bytes": 2479,
+      "output_bytes": 3,
+      "certificate_bytes": 421,
+      "direct": {
+        "median_us": 9.384,
+        "peak_python_bytes": 8192
+      },
+      "produce": {
+        "median_us": 10.476,
+        "peak_python_bytes": 8192
+      },
+      "encode": {
+        "median_us": 6.7,
+        "peak_python_bytes": 1283
+      },
+      "decode": {
+        "median_us": 5.698,
+        "peak_python_bytes": 2358
+      },
+      "verify": {
+        "median_us": 15.554,
+        "peak_python_bytes": 10544
+      },
+      "cold_direct": {
+        "median_us": 11.026,
+        "peak_python_bytes": 8192
+      },
+      "cold_certified": {
+        "median_us": 40.151,
+        "peak_python_bytes": 11716
+      },
+      "cached_100_reads": {
+        "median_us": 132.119,
+        "peak_python_bytes": 5812
+      },
+      "result": 129
+    },
+    {
+      "name": "CHRONON-(3, 7, 4, 'coarse')",
+      "model_bytes": 16,
+      "output_bytes": 2,
+      "certificate_bytes": 1112,
+      "direct": {
+        "median_us": 704.832,
+        "peak_python_bytes": 11248
+      },
+      "produce": {
+        "median_us": 649.839,
+        "peak_python_bytes": 13288
+      },
+      "encode": {
+        "median_us": 16.204,
+        "peak_python_bytes": 1954
+      },
+      "decode": {
+        "median_us": 12.769,
+        "peak_python_bytes": 9378
+      },
+      "verify": {
+        "median_us": 167.762,
+        "peak_python_bytes": 10776
+      },
+      "cold_direct": {
+        "median_us": 660.245,
+        "peak_python_bytes": 11248
+      },
+      "cold_certified": {
+        "median_us": 880.206,
+        "peak_python_bytes": 18912
+      },
+      "cached_100_reads": {
+        "median_us": 133.141,
+        "peak_python_bytes": 5711
+      },
+      "result": 81,
+      "conditional_source_formula": {
+        "median_us": 0.35,
+        "peak_python_bytes": 0
+      }
+    },
+    {
+      "name": "CHRONON-(5, 6, 6, 'pulse')",
+      "model_bytes": 15,
+      "output_bytes": 3,
+      "certificate_bytes": 3326,
+      "direct": {
+        "median_us": 1601.193,
+        "peak_python_bytes": 30448
+      },
+      "produce": {
+        "median_us": 1721.964,
+        "peak_python_bytes": 35668
+      },
+      "encode": {
+        "median_us": 29.164,
+        "peak_python_bytes": 4787
+      },
+      "decode": {
+        "median_us": 31.467,
+        "peak_python_bytes": 23838
+      },
+      "verify": {
+        "median_us": 545.392,
+        "peak_python_bytes": 41496
+      },
+      "cold_direct": {
+        "median_us": 1629.285,
+        "peak_python_bytes": 30448
+      },
+      "cold_certified": {
+        "median_us": 2309.268,
+        "peak_python_bytes": 64092
+      },
+      "cached_100_reads": {
+        "median_us": 143.877,
+        "peak_python_bytes": 5812
+      },
+      "result": 625,
+      "conditional_source_formula": {
+        "median_us": 0.37,
+        "peak_python_bytes": 32
+      }
+    }
+  ]
+}

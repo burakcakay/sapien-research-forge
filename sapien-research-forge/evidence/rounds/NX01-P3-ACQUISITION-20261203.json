@@ -1,0 +1,137 @@
+{
+  "status": "FINITE_PASS_NOT_FORMAL",
+  "seed": 20261203,
+  "counts": {
+    "contracts": 4196,
+    "feasible": 3348,
+    "infeasible": 848,
+    "verified": 4196,
+    "orders": 3348,
+    "mutations_rejected": 1280,
+    "quotient_states": 33354,
+    "literal_nonterminal_states": 52967,
+    "nonuniform_coset_contracts": 2048
+  },
+  "subspaces_n3": 16,
+  "counterexample": {
+    "adaptive_numerator": 2328,
+    "best_fixed_numerator": 3120,
+    "total_weight": 208,
+    "rejected_unsupported_prior": true
+  },
+  "greedy_trap": {
+    "opt_numerator": 36,
+    "greedy_numerator": 48,
+    "total_weight": 8
+  },
+  "bench": [
+    {
+      "n": 4,
+      "sensors": 10,
+      "quotient_rows": 34,
+      "literal_nonterminal_states": 52,
+      "certificate_bytes_ascii": 666,
+      "source_bytes_ascii": 137,
+      "producer_ms": [
+        1,
+        1,
+        0,
+        0,
+        1
+      ],
+      "verify_ms": [
+        0,
+        1,
+        1,
+        1,
+        0
+      ],
+      "literal_ms": [
+        0,
+        0,
+        0,
+        0,
+        1
+      ],
+      "median_ms": [
+        1,
+        1,
+        0
+      ],
+      "value": 204,
+      "total_weight": 46
+    },
+    {
+      "n": 5,
+      "sensors": 12,
+      "quotient_rows": 143,
+      "literal_nonterminal_states": 403,
+      "certificate_bytes_ascii": 2857,
+      "source_bytes_ascii": 186,
+      "producer_ms": [
+        4,
+        3,
+        5,
+        3,
+        4
+      ],
+      "verify_ms": [
+        3,
+        3,
+        4,
+        4,
+        4
+      ],
+      "literal_ms": [
+        3,
+        3,
+        5,
+        5,
+        5
+      ],
+      "median_ms": [
+        4,
+        4,
+        5
+      ],
+      "value": 624,
+      "total_weight": 160
+    },
+    {
+      "n": 6,
+      "sensors": 14,
+      "quotient_rows": 492,
+      "literal_nonterminal_states": 2461,
+      "certificate_bytes_ascii": 13788,
+      "source_bytes_ascii": 265,
+      "producer_ms": [
+        14,
+        14,
+        17,
+        14,
+        17
+      ],
+      "verify_ms": [
+        15,
+        15,
+        16,
+        15,
+        18
+      ],
+      "literal_ms": [
+        23,
+        23,
+        22,
+        27,
+        29
+      ],
+      "median_ms": [
+        14,
+        15,
+        23
+      ],
+      "value": 1360,
+      "total_weight": 328
+    }
+  ]
+}
