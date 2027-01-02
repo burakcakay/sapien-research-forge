@@ -1,0 +1,408 @@
+{
+  "schema": "bkm.ataraxia.joint.v1",
+  "id": "BKM-252",
+  "slot_utc": "2027-01-02T09:11:00Z",
+  "status": "RESEARCH_DRAFT_NOT_PEER_REVIEWED",
+  "previous": {
+    "id": "BKM-251",
+    "path": "BKM/runs/20270102T081100Z-BKM-251.json",
+    "commit": "f2af7289a48a8183e425eecf170f528a3d91dab4",
+    "checkpoint_blob": "d5b54a8d52e9e44087f15eff3627cf6af7489fbd",
+    "frontier": "Ξ-ANCHOR-DRIFT-RENEWAL-VALIDATION"
+  },
+  "source_ledger": [
+    {
+      "citation": "Suarez-Revelo et al.",
+      "date": "2016-08",
+      "doi": "10.1109/embc.2016.7590861",
+      "pmid": "28268483",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/28268483/",
+      "type": "within-subject human methodological conference study",
+      "species": "human",
+      "n": 15,
+      "control": "two eyes-closed EEG sessions 4–6 weeks apart; alternate preprocessing",
+      "measurement": "ICC of PSD by band",
+      "effect": "reliability varied by band and preprocessing; higher theta/alpha; robust average reference and ICA improved some beta/gamma reliability",
+      "uncertainty": null,
+      "confounder": "small sample; resting EEG not learned skill; processing and reference dependence",
+      "access": "abstract only",
+      "new_unique": true
+    },
+    {
+      "citation": "Derendinger et al.",
+      "date": "2024-01-23",
+      "doi": "10.1097/hjh.0000000000003667",
+      "pmid": "38288945",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38288945/",
+      "type": "prospective human paired method comparison (negative)",
+      "species": "human",
+      "n": 166,
+      "control": "simultaneous 24h cuff-based vs cuffless; first cuff value used to calibrate",
+      "measurement": "change from calibration, mmHg",
+      "effect": "SBP changes 7.4 vs 1.8; DBP 6.6 vs 1.6",
+      "uncertainty": "SD 13.2 vs 8.3 and 6.8 vs 5.8 respectively; both p<0.0001",
+      "confounder": "shared baseline calibration; comparator not truth; device-specific",
+      "access": "abstract only",
+      "new_unique": false
+    },
+    {
+      "citation": "Proenca et al.",
+      "date": "2019-07",
+      "doi": "10.1109/embc.2019.8857740",
+      "pmid": "31947115",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/31947115/",
+      "type": "human repeated method comparison conference study",
+      "species": "human",
+      "n": 13,
+      "control": "oscillometric comparator over 3 months; 11 in trend subgroup",
+      "measurement": "DBP trend concordance %",
+      "effect": "97.7% mean concordance in 11; calibration stable over 3 months",
+      "uncertainty": "SD 5.2 percentage points",
+      "confounder": "small healthy sample; comparator uncertainty; device-specific; authors overlap with 2026 Proenca",
+      "access": "abstract only",
+      "new_unique": true
+    },
+    {
+      "citation": "Vybornova et al.",
+      "date": "2021-08-01",
+      "doi": "10.1097/mbp.0000000000000531",
+      "pmid": "33675592",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/33675592/",
+      "type": "human prospective paired validation",
+      "species": "human",
+      "n": 86,
+      "control": "double-blinded auscultation; first two references used for calibration; seated; one month",
+      "measurement": "SBP/DBP agreement, mmHg",
+      "effect": "mean differences 0.46 / 0.39",
+      "uncertainty": "SD 7.75 / 6.86",
+      "confounder": "seated only; reference used in initial calibration; device-specific; commercial device",
+      "access": "abstract only",
+      "new_unique": true
+    },
+    {
+      "citation": "Wang et al.",
+      "date": "2023-02-25",
+      "doi": "10.3390/bios13030321",
+      "pmid": "36979533",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/36979533/",
+      "type": "human paired device validation",
+      "species": "human",
+      "n": null,
+      "control": "cuffed monitor; weekly measurements for one month after calibration",
+      "measurement": "SBP/DBP agreement, mmHg",
+      "effect": "baseline mean differences -1.36 / -2.11; reported stable through week 5",
+      "uncertainty": "SD 7.24 / 5.71 baseline",
+      "confounder": "sample size not extracted; proprietary model; reference uncertainty",
+      "access": "abstract only",
+      "new_unique": false
+    },
+    {
+      "citation": "Proença et al.",
+      "date": "2026-09-25",
+      "doi": "10.1080/08037051.2026.2707794",
+      "pmid": "42775845",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/42775845/",
+      "type": "human feasibility paired method comparison",
+      "species": "human",
+      "n": 30,
+      "control": "validated oscillometric monitor; four visits in six weeks",
+      "measurement": "between-visit change agreement, mmHg",
+      "effect": "SBP/DBP difference 0.2/-0.1; no observed temporal drift",
+      "uncertainty": "SD 12.8/7.4; concordance 83%/86% for significant changes",
+      "confounder": "substantial reference variability; antihypertensive treatment context; authors overlap with 2019 study",
+      "access": "abstract only",
+      "new_unique": false
+    }
+  ],
+  "source_summary": {
+    "reviewed": 6,
+    "new_unique": 3,
+    "duplicates": 3,
+    "independent_historical_cohorts_verified": false
+  },
+  "BKM": {
+    "type": "mathematical_derivation_application_of_interval_intersection_and_known_gauge_nonidentifiability",
+    "state_model": {
+      "state": "x=(k,b,c) with k latent capability, b primary observation bias, c anchor bias",
+      "observation": "y=H(x)+epsilon=(k+b,k+c)+epsilon; independent witness r=Delta c+eta only under transport validity",
+      "dynamics": "dx/dt=F(x,u,v,w;theta); dk/dt=f(k,u,v,w;theta), db/dt=g_b(w,theta), dc/dt=g_c(w,theta); optional probe can modify k; no empirical coefficients",
+      "u": "voluntary low intensity operator",
+      "v": "external feedback; zero in retention arm",
+      "w": "context, arousal, acquisition, time and nuisance"
+    },
+    "derivation": "For changes Y=Delta y, A=Delta a, let |Delta b|<=B, |Delta c|<=C, Delta k in [-K,K], |r-Delta c|<=e. Sharp feasible interval I=[-K,K] intersect [Y-B,Y+B] intersect [A-C,A+C] intersect [A-r-e,A-r+e]. Each feasible k uniquely sets b=Y-k,c=A-k and satisfies witness. Empty intersection rejects model, no silent clipping. Without independent witness gauge k->k+h,b->b-h,c->c-h preserves both readings; shared drift is not identified. Sensor bench witness does not bound biological interface drift without independently validated bridge.",
+    "assumptions": [
+      "common target, additive change units, calibrated simultaneous bounds, no unmodeled change noise or noise absorbed in budgets",
+      "witness error budget includes target-interface transport and probe reactivity; not assumed available for subjective states"
+    ],
+    "falsification": "Pre-register disjoint first-terminal cohorts, frozen raw replay, bench check and independent criterion measured under matched context. An externally justified truth change outside I falsifies budgets/model. Compare fixed versus recalibrated analysis of same raw trace; separate retraining from audit.",
+    "control_status": {
+      "voluntary_causal_control": null,
+      "selectivity": null,
+      "bidirectional": null,
+      "retention": null,
+      "generalization": null
+    }
+  },
+  "ATARAXIA": {
+    "version_candidate": "v0.107-ANCHOR-BRIDGE-FAILURE-HISTORY",
+    "base": "ATARAXIA-12",
+    "operators": [
+      "SCAN",
+      "LOCK",
+      "DECOUPLE",
+      "RELEASE",
+      "EUPHORIA",
+      "SILENT",
+      "TRANSFER"
+    ],
+    "architecture": {
+      "OBSERVER": "track frozen raw signal, primary map, anchor, independent witness; abstain for invalid transport",
+      "SELECTOR": "choose renewal only if conservative history-conditioned value positive and safety separately approved",
+      "OPERATOR": "unchanged; natural breathing; SCAN ablation candidate",
+      "LEARNER": "held-out participant and chronological first-contact cohorts; freeze audit policy and reference budgets",
+      "GUARD": "veto empty interval, missing independent anchor, invalid transport or unknown safety; no audit overriding safety"
+    },
+    "experiment": {
+      "design": "Randomized matched-time SCAN vs time-matched neutral external attention crossed with no optional audit vs blinded audit; independent first-terminal cohorts at days 1,7,28; active control equal contact, expectancy and arousal measured; assess raw replay and independent criterion without feedback; no earlier probe for retention cohorts",
+      "metrics": [
+        "attention: task accuracy/RT",
+        "return from mind wandering: latency or probe-derived rate",
+        "acceptance: prespecified validated scale",
+        "emotion regulation: reactivity and recovery separate",
+        "interoceptive accuracy: independent validated task, not self-rated awareness",
+        "positive affect: validated report",
+        "cognitive cost: time and workload",
+        "safety: adverse events and withdrawals"
+      ],
+      "analysis": "pre-register contrasts, multiple comparisons, missingness and bounds; separate daily-life transfer from trained task; heterogeneity by frozen strata; independent external replication; dose/order held fixed, SCAN removal only if noninferiority and safety separately established",
+      "status": "design only"
+    }
+  },
+  "HOLODATA": {
+    "nodes": [
+      "latent_capability",
+      "primary_bias",
+      "anchor_bias",
+      "primary_readout",
+      "anchor_readout",
+      "independent_witness",
+      "renewal_failure_history",
+      "conditional_renewal_probability",
+      "audit_cost",
+      "feedback_free_retention"
+    ],
+    "edges": [
+      {
+        "from": "latent_capability",
+        "to": "primary_readout",
+        "sign": "+",
+        "evidence": "model",
+        "conditions": "additive scale"
+      },
+      {
+        "from": "anchor_bias",
+        "to": "anchor_readout",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "primary_bias",
+        "to": "primary_readout",
+        "sign": "+",
+        "evidence": "model"
+      },
+      {
+        "from": "independent_witness",
+        "to": "anchor_bias_uncertainty",
+        "sign": "-",
+        "evidence": "analytic conditional",
+        "conditions": "target interface transport valid"
+      },
+      {
+        "from": "preprocessing",
+        "to": "EEG_repeatability",
+        "sign": "context-dependent",
+        "evidence": "28268483",
+        "conditions": "band and reference"
+      },
+      {
+        "from": "calibration_and_reference",
+        "to": "BP_tracking_agreement",
+        "sign": "context-dependent",
+        "evidence": [
+          "38288945",
+          "31947115",
+          "33675592",
+          "36979533",
+          "42775845"
+        ],
+        "conditions": "method comparison only"
+      },
+      {
+        "from": "renewal_failure_history",
+        "to": "conditional_renewal_probability",
+        "sign": "-",
+        "evidence": "synthetic persistent latent type only"
+      },
+      {
+        "from": "audit_cost",
+        "to": "net_value",
+        "sign": "-",
+        "evidence": "analytic"
+      }
+    ]
+  },
+  "execution": {
+    "language": "JavaScript",
+    "code": "function test(){\nlet checks=0,feasible=0,viol=0,strict=0,signNew=0;\nfor(let y=-8;y<=8;y++)for(let a=-9;a<=9;a++)for(let r=-5;r<=5;r++)for(let e=0;e<=2;e++){\n const L0=Math.max(-5,y-3,a-4),U0=Math.min(5,y+3,a+4);\n const L=Math.max(L0,a-r-e),U=Math.min(U0,a-r+e);\n let xs=[];\n for(let x=-5;x<=5;x++)if(Math.abs(y-x)<=3&&Math.abs(a-x)<=4&&Math.abs(a-x-r)<=e)xs.push(x);\n checks++; if((L<=U)!==(xs.length>0)||xs.length&&(L!==xs[0]||U!==xs[xs.length-1]))viol++;\n if(xs.length){feasible++;if(U-L<U0-L0)strict++;if(L>0&&L0<=0||U<0&&U0>=0)signNew++;}\n}\nconst H=28,g=5,cost=8,life=3,setup=25,p=.6;\nfunction dp(p){let v=[0],act=[\"stop\"];for(let h=1;h<=H;h++){let s=Math.min(life,h),audit=-cost+p*(g*s+v[h-s])+(1-p)*v[h-1];let wait=v[h-1];v[h]=Math.max(0,wait,audit);act[h]=audit>Math.max(0,wait)+1e-10?\"audit\":\"wait\";}return {v,act};}\nconst iid=dp(p),good=dp(1),bad=dp(0);\nfunction evalFixed(prob,act){let v=[0];for(let h=1;h<=H;h++){let s=Math.min(life,h);v[h]=act[h]===\"audit\"?-cost+prob*(g*s+v[h-s])+(1-prob)*v[h-1]:v[h-1];}return v[H];}\nlet persist=[0];for(let h=1;h<=H;h++){let s=Math.min(life,h);persist[h]=Math.max(persist[h-1],0,-cost+p*(g*s+good.v[h-s]));}\nreturn {lattice:{checks,feasible,viol,strict,signNew},economics:{H,g,cost,life,setup,p,iidGross:iid.v[H],iidNet:iid.v[H]-setup,frozenIidPolicyUnderPersistent:.6*evalFixed(1,iid.act)+.4*evalFixed(0,iid.act)-setup,persistentAwareNet:persist[H]-setup,robustIfHistoryLowerBoundZero:bad.v[H]-setup,optionalRobust:0,policy:iid.act},witness:{y:0,a:0,worlds:[{x:3,b:-3,c:-3},{x:-3,b:3,c:3}],samePair:true}}}\n",
+    "output": {
+      "lattice": {
+        "checks": 10659,
+        "feasible": 3203,
+        "viol": 0,
+        "strict": 2325,
+        "signNew": 740
+      },
+      "economics": {
+        "H": 28,
+        "g": 5,
+        "cost": 8,
+        "life": 3,
+        "setup": 25,
+        "p": 0.6,
+        "iidGross": 12.189876481172506,
+        "iidNet": -12.810123518827494,
+        "frozenIidPolicyUnderPersistent": -70.4,
+        "persistentAwareNet": 9.600000000000001,
+        "robustIfHistoryLowerBoundZero": -25,
+        "optionalRobust": 0,
+        "policy": [
+          "stop",
+          "wait",
+          "wait",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit",
+          "audit"
+        ]
+      },
+      "witness": {
+        "y": 0,
+        "a": 0,
+        "worlds": [
+          {
+            "x": 3,
+            "b": -3,
+            "c": -3
+          },
+          {
+            "x": -3,
+            "b": 3,
+            "c": 3
+          }
+        ],
+        "samePair": true
+      }
+    },
+    "classification": "exhaustive finite integer lattice and deterministic DP, synthetic; not human data"
+  },
+  "APOLLO_69": {
+    "objective": "maximize incremental net value relative to no acquisition subject to independent safety and validity",
+    "recurrence": "V(h)=max(0,V(h-1),-c+p_h(g min(L,h)+V(h-min(L,h)))+(1-p_h)V(h-1)); iid only; history must be state for nonstationary audit",
+    "cost_units": "arbitrary synthetic",
+    "comparison": "iid and persistent types have same initial success rate; posterior after failure differs. If conditional lower bound zero, no guaranteed positive value; choose no acquisition. Fixed costs and mandatory clinical costs not measured.",
+    "output": {
+      "H": 28,
+      "g": 5,
+      "cost": 8,
+      "life": 3,
+      "setup": 25,
+      "p": 0.6,
+      "iidGross": 12.189876481172506,
+      "iidNet": -12.810123518827494,
+      "frozenIidPolicyUnderPersistent": -70.4,
+      "persistentAwareNet": 9.600000000000001,
+      "robustIfHistoryLowerBoundZero": -25,
+      "optionalRobust": 0,
+      "policy": [
+        "stop",
+        "wait",
+        "wait",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit",
+        "audit"
+      ]
+    }
+  },
+  "transfer": {
+    "BKM_to_ATARAXIA": "Require independent witness on anchor bias before claiming retained learning; compare blind replay to human re-audit; use held-out conditional audit histories.",
+    "ATARAXIA_to_BKM": "Can SCAN/feedback probe change target-interface drift independently of bench sensor drift? What minimally reactive external criterion exists for subjective awareness?"
+  },
+  "negative_null": [
+    "Two agreeing channels can share arbitrary common drift within budgets.",
+    "Pooled renewal success does not identify conditional success or amortization.",
+    "No new biological access or clinical superiority established."
+  ],
+  "red_team": [
+    "A bench calibration does not capture skin/contact/context or subjective measurement shifts.",
+    "Common target and additive drift assumptions may fail; interval is sharp only within specified model.",
+    "Persistent two-type mixture illustrative, not population estimate; conditional rates require adequate independent longitudinal samples and missingness handling.",
+    "Publication novelty is not participant independence; abstracts only, no raw reanalysis.",
+    "Safety not inferred from economic or measurement bounds."
+  ],
+  "next_frontier": {
+    "id": "Ξ-ANCHOR-BRIDGE-FAILURE-HISTORY",
+    "question": "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?"
+  },
+  "open_questions": [
+    "Can a target-relevant independent witness bound common-mode anchor drift and can held-out sequential failure histories establish a conservative conditional renewal-success bound, rather than a pooled rate, across contexts and feedback-free first-contact cohorts?",
+    "Independent reference for subjective states, actual resource costs, selectivity, bidirectionality, generalization and retention remain open."
+  ],
+  "safety": "Literature, math, simulation and supervised research design only; no risky self-experiment; stop discomfort/adverse events and consult qualified professional when needed; not clinical treatment."
+}
